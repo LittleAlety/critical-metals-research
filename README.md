@@ -1,6 +1,17 @@
 # Critical Metals Research Observatory
 
-v0.2 | 2026-11-27 | 独立预研种子知识库（不是已完成的研究报告）
+> **当前入口：Master Research Plan v1.0**
+> - 📋 [**MASTER_RESEARCH_PLAN.md**](MASTER_RESEARCH_PLAN.md) —— 13 阶段总方案（每阶段 9 项：目的/前置/任务/技术路线/文件结构/验收/失败预案/分工/交付物）
+> - ▶️ 第一轮执行 Prompt：[P00](prompts/P00/PROMPT.md) · [P01](prompts/P01/PROMPT.md) · [P02](prompts/P02/PROMPT.md) · [P03](prompts/P03/PROMPT.md)
+> - 📊 已有证据库：[**判定摘要**](reports/VERDICT_SUMMARY.md) · [判定书 v9](reports/decision.md) · [数据需求书](reports/W5_data_requirements.md)
+> - 📜 台账：[DECISIONS](DECISIONS.md)（325 条） · [EVIDENCE_LEDGER](EVIDENCE_LEDGER.md)（236 条）
+> - ⚖️ [DATA_NOTICE.md](DATA_NOTICE.md)：本仓库**不重分发**第三方原始数据
+
+---
+
+## 项目概况
+
+v0.3 | 2026-11-29 | 独立预研种子知识库 + Master Plan v1.0（不是已完成的研究报告）
 
 本项目探索稀土与关键金属的选择性分离、配体设计、配位化学、物性、计算化学与 AI 筛选。先积累可核验证据，再选择问题。与其他仓库无研究依赖。
 
