@@ -1,0 +1,49 @@
+{
+  "name": "toolProbe",
+  "date": "2026-11-27T11:55:50+08:00",
+  "purpose": "SYS-01 — record the actual tool inventory and DSH state before creating members/tasks",
+  "available": [
+    "team_overview (ok)",
+    "team_task_list (ok, board empty: total 0)",
+    "team_member_add / team_member_edit / team_member_delete / team_capacity_set / team_message (present in schema)",
+    "team_task_add / team_task_update (present in schema)",
+    "create_goal / get_goal / update_goal (present; get_goal -> null)",
+    "schedule_list (ok, 0 items) / schedule_create / schedule_edit / schedule_view",
+    "subagent / subagent_fork / send_message / list_agents / interrupt_agent / wait_agent"
+  ],
+  "team_state": {
+    "engine": "session (delegationEngine resolved from profile config `delegationEngine: auto` -> sessionController present)",
+    "root": "session-0a520c9c-b934-4a6c-8b15-d647844eebc0",
+    "members": 0,
+    "capacity_max": "null (session engine: no Team member ceiling)",
+    "compaction": "NOT mounted in either scope — action=compact cannot run"
+  },
+  "lead_diagnostics": [
+    "last turn failed (EAC_UPSTREAM_FAILED): HTTP 502 at 2026-11-27 03:01:38 UTC (11:01 +08:00) — transient upstream; not a plugin/tool fault"
+  ],
+  "profile_verified": {
+    "dsh_version": "0.2.2-rc.5 (from D:/个人/deepseek/resources/app.asar package.json)",
+    "plugin": "dsh-team-conductor @ 1.8.2 (F:/.../default-workspace/work/dsh-team-conductor/package.json), loaded by profiles/desktop/cordis.patch.yml",
+    "kernel_team_entities": "agent-team / tool-agent-team / ui-agent-team disabled (per profile) — plugin session engine replaces them",
+    "autoAssign": "profile config does not set autoAssign.enabled=false -> defaults to ON (15s, 1/tick). DEC-003 requires auto-dispatch OFF initially. NOT changed by Lead (global config untouched); instead the board is seeded manually and members are assigned explicitly.",
+    "stale_sidecars": "14 team side-car JSON files; newest write 2026-11-26 20:27, oldest 2026-11-19. Old conductor subagent sessions do not migrate; not part of this Team.",
+    "credentials": "NOT read (forbidden by standards/SAFETY_AND_BUDGET.md)"
+  },
+  "dsh_home_layout": "/c/Users/Little Alety/.dsh: .credentials.yaml* (off-limits), agent-team-members/ (empty dir), dsh-team-conductor/teams/*.json, sessions/ (13 workspace dirs), storages/, profiles/, deepseek-harness-background/, channel-pack/, dsh-runtimes/, workbuddy-*",
+  "sessions_note": "sessions/F-~5077~5077~505A~70B9~4E1C~897F-- = workspace F:\\偷偷做点东西 (current workdir)",
+  "revision_notes": [
+    {
+      "date": "2026-11-27T20:23+08:00",
+      "issue": "shell tool: earlier note said ops_bash unavailable. Correction: it IS dispatchable here; rejections seen were transient dispatch flakiness, retry succeeds. Shell routing: bash (ops_bash), never PowerShell for this project.",
+      "evidence": "successful ops_bash calls before and after each rejection"
+    },
+    {
+      "date": "2026-11-27T20:23+08:00",
+      "issue": "autoAssign: earlier note inferred OFF from DEC-003. Correction: LIVE STATE IS ON. profiles/desktop/cordis.patch.yml team-conductor.config omits autoAssign, and lib/index.js:3829 defaults `enabled: raw.autoAssign?.enabled !== false`; the dispatcher interval is installed at lib/index.js:3997-4005 (15s, 1/tick). Turning it off requires editing the global profile, which is forbidden => left as-is; mitigation is explicit assign by Lead + per-round team_task_list re-verification (see reports/setup.md section 4)."
+    },
+    {
+      "date": "2026-11-27T20:23+08:00",
+      "issue": "sidecars: all 14 JSON sidecars in dsh-team-conductor/teams/ belong to OTHER projects (largest = electrolyte-ML v2.1 with members wp0-evidence-auditor etc.). None belongs to this Team; this Team has no sidecar and 0 members, matching team_overview. root-lead.json is a stale conductor record (member alpha)."
+    }
+  ]
+}

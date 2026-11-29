@@ -1,0 +1,21 @@
+# 第三方原始数据——不纳入版本控制（见 DATA_NOTICE.md）
+datasets/raw/
+datasets/processed/
+datasets/*.pdf
+datasets/**/*.pdf
+
+# 本地环境 / 凭证 / 日志
+.env
+.env.*
+*.key
+*.pem
+*.log
+__pycache__/
+.venv/
+.dsh/
+*.tgz
+
+# 系统文件
+Thumbs.db
+desktop.ini
+.DS_Store
