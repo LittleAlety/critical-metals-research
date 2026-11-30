@@ -1,0 +1,4 @@
+model_id,features,split,MAE,RMSE,Bias,direction_acc,PI_coverage,rejection_rate,AD_coverage,n_train,n_test,note
+B0,mean,leave-one-source-group-out,0.6335,0.7784,-0.0765,0.4679,N/A,N/A,N/A,31,4761,First iteration
+B1,condition,leave-one-source-group-out,0.8465,0.9748,0.1045,0.4772,N/A,N/A,N/A,31,4761,First iteration
+B2,structure,leave-one-source-group-out,0.6588,0.7656,0.1206,0.6859,N/A,N/A,N/A,31,4761,First iteration
