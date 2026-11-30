@@ -1,0 +1,52 @@
+{
+  "metal_pair": "Nd/Dy",
+  "n_sources": 18,
+  "n_pairs_total": 55,
+  "wls_coefficients": {
+    "intercept": null,
+    "ether_frac": null,
+    "rot": null,
+    "mw": null
+  },
+  "wls_r_squared": 0.7232575472952407,
+  "bootstrap": {
+    "B": 2000,
+    "successful": 0,
+    "failed": 0,
+    "ci_95": {
+      "intercept": [
+        -2.2488454097235,
+        -0.20954630109646522
+      ],
+      "ether_frac": [
+        -1.8046397496734279,
+        -0.3682887527605514
+      ],
+      "rot": [
+        -0.045800029436564416,
+        0.027314899668405175
+      ],
+      "mw": [
+        0.0008282535710456757,
+        0.006184840966790445
+      ]
+    },
+    "boot_mean": {
+      "intercept": -1.0754889785458124,
+      "ether_frac": -1.0259185871217404,
+      "rot": -0.003375269136768314,
+      "mw": 0.003083985452821512
+    }
+  },
+  "icc": {
+    "between_var": 1.8222513552578832,
+    "within_var": 0.15405425233720363,
+    "total_var": 0.6792274143677879,
+    "icc": 0.9220493775126873
+  },
+  "interpretation": {
+    "icc_threshold": 0.5,
+    "icc_above_threshold": true,
+    "note": "Source-level n small; ecological estimate only directional hint"
+  }
+}
