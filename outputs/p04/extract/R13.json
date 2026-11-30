@@ -1,30 +1,42 @@
 {
-  "ref_no": "R13",
-  "doi": "10.1039/d4gc01089b",
-  "title": "Improved separation of rare earth elements using hydrophobic deep eutectic solvents: liquid-liquid extraction to selective dissolution",
-  "year": 2024,
-  "access_level": "OA",
-  "fulltext_source": "PMC13725688",
-  "fulltext_chars": 25091,
-  "has_si": true,
-  "si_status": "REFERENCED",
-  "experiment_type": "DES extraction/dissolution",
-  "ligands": ["beta-diketone-phosphine oxide DES"],
-  "metals": ["Nd", "Dy", "Co", "Fe"],
-  "conditions": {},
-  "records": [],
-  "records_count": 0,
-  "reported_form": "SF_only",
-  "derived_only": true,
-  "derived_note": "Paper reports separation factors (SF) for Nd/Dy/Co pairs but NOT per-metal distribution coefficients (D). LLE mode: SF_Dy/Nd=16. Dissolution mode: SF_Nd/Dy=4.0. No numerical D values for individual metals.",
-  "figure_or_table": "Fig. 4, Fig. 6",
-  "page": null,
-  "second_agent_checked": false,
-  "confidence": "HIGH",
-  "uncertainty": null,
-  "extraction_problems": [
-    "DATA_FORMAT: Values reported as SF only, not D",
-    "SCOPE: Mixed feed system with multiple metals - not per-metal D values"
-  ],
-  "notes": "This is a T3-type candidate for C218 validation but provides SF not D. Hanada 2024 reports dissolution-based SF_Nd/Dy=4.0 vs LLE SF_Nd/Dy=16, showing mechanism-dependent selectivity."
+ "ref_no": "R13",
+ "doi": "10.1039/d4gc01089b",
+ "title": "Improved separation of rare earth elements using hydrophobic deep eutectic solvents: liquid-liquid extraction to selective dissolution",
+ "year": 2024,
+ "access_level": "OA_FULL",
+ "fulltext_source": "PMC13725688",
+ "fulltext_chars": 25091,
+ "has_si": true,
+ "si_status": "REFERENCED",
+ "experiment_type": "DES extraction/dissolution",
+ "ligands": [
+  {
+   "name": "beta-diketone-phosphine oxide DES",
+   "composition_status": "UNKNOWN",
+   "concentration": null,
+   "smiles_if_given": null
+  }
+ ],
+ "metals": [
+  "Nd",
+  "Dy",
+  "Co",
+  "Fe"
+ ],
+ "conditions": {},
+ "records": [],
+ "records_count": 0,
+ "reported_form": "SF_only",
+ "derived_only": true,
+ "derived_note": "Paper reports separation factors (SF) for Nd/Dy/Co pairs but NOT per-metal distribution coefficients (D). LLE mode: SF_Dy/Nd=16. Dissolution mode: SF_Nd/Dy=4.0. No numerical D values for individual metals.",
+ "figure_or_table": "Fig. 4, Fig. 6",
+ "page": null,
+ "second_agent_checked": false,
+ "confidence": "HIGH",
+ "uncertainty": null,
+ "extraction_problems": [
+  "DATA_FORMAT: Values reported as SF only, not D",
+  "SCOPE: Mixed feed system with multiple metals - not per-metal D values"
+ ],
+ "notes": "This is a T3-type candidate for C218 validation but provides SF not D. Hanada 2024 reports dissolution-based SF_Nd/Dy=4.0 vs LLE SF_Nd/Dy=16, showing mechanism-dependent selectivity."
 }

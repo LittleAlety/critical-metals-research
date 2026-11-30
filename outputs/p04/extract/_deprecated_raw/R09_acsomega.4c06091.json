@@ -1,0 +1,42 @@
+{
+  "ref_no": "R09",
+  "doi": "10.1021/acsomega.4c06091",
+  "title": "Using Diglycolamide Extractants in an Imidazolium-Based Ionic Liquid for Rare Earth Element Extraction and Recovery",
+  "year": 2024,
+  "access_level": "OA",
+  "fulltext_source": "Europe PMC fullTextXML",
+  "fulltext_chars": 127027,
+  "has_si": true,
+  "si_status": "NOT_ATTEMPTED",
+  "experiment_type": "BATCH_LLE",
+  "ligands": [
+    {"name": "TODGA", "composition_status": "KNOWN", "concentration": null, "smiles_if_given": null},
+    {"name": "DODGAA", "composition_status": "KNOWN", "concentration": null, "smiles_if_given": null}
+  ],
+  "metals": ["Yb"],
+  "conditions": {
+    "temperature": "28°C",
+    "phase_ratio": "1:1",
+    "acid": "HNO3",
+    "pH": null,
+    "ionic_strength": null,
+    "equilibration_time": "10 min",
+    "analytical_method": null
+  },
+  "records": [],
+  "records_count": 0,
+  "reported_form": "E%",
+  "derived_only": false,
+  "derived_note": null,
+  "figure_or_table": "Table 1",
+  "page": "40134-40144",
+  "second_agent_checked": false,
+  "confidence": "LOW",
+  "uncertainty": "Study compares TODGA vs DODGAA in ionic liquid for Yb extraction. Table 1 shows extraction conditions but only for Yb, not full lanthanide series. No per-metal D values across lanthanide series reported.",
+  "extraction_problems": [
+    "Only Yb tested, not full lanthanide series",
+    "E% values reported, not D values",
+    "Tables describe methodology, not quantitative extraction data"
+  ],
+  "notes": "DGA-based extraction study but limited to single metal (Yb). Does not meet P04 requirement for per-metal D/logD series."
+}

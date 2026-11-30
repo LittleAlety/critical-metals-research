@@ -1,0 +1,42 @@
+{
+  "ref_no": "R06",
+  "doi": "10.1007/s44211-026-00889-y",
+  "title": "Effect of ligand alkyl chain length on lanthanide extraction using liposomes incorporating diglycolamic acid",
+  "year": 2026,
+  "access_level": "OA",
+  "fulltext_source": "Europe PMC fullTextXML",
+  "fulltext_chars": 81181,
+  "has_si": true,
+  "si_status": "NOT_ATTEMPTED",
+  "experiment_type": "BATCH_ADSORPTION",
+  "ligands": [
+    {"name": "DODGAA", "composition_status": "KNOWN", "concentration": "119-121 µmol/g-EL", "smiles_if_given": null},
+    {"name": "DDDGAA", "composition_status": "KNOWN", "concentration": "124 µmol/g-EL", "smiles_if_given": null},
+    {"name": "DDdDGAA", "composition_status": "KNOWN", "concentration": "119 µmol/g-EL", "smiles_if_given": null}
+  ],
+  "metals": ["La","Ce","Pr","Nd","Sm","Eu","Gd","Tb","Dy","Ho","Er","Tm","Yb","Lu"],
+  "conditions": {
+    "temperature": "298 K",
+    "phase_ratio": null,
+    "acid": "pH 3.0 (HNO3)",
+    "pH": 3.0,
+    "ionic_strength": null,
+    "equilibration_time": "15 min",
+    "analytical_method": "ICP-MS"
+  },
+  "records": [],
+  "records_count": 0,
+  "reported_form": "D",
+  "derived_only": false,
+  "derived_note": null,
+  "figure_or_table": "Fig 8",
+  "page": "269-279",
+  "second_agent_checked": false,
+  "confidence": "MEDIUM",
+  "uncertainty": "Paper reports per-metal distribution ratios D for 14 lanthanides (La-Lu except Pm) in Fig 8, but numeric values are in image only and not extractable as text from XML. Authors state 'data not shared'.",
+  "extraction_problems": [
+    "Numeric D values only in Figure 8 image, not in XML text",
+    "Authors did not share underlying data"
+  ],
+  "notes": "Liposome-based system (not traditional solvent extraction), but uses DGAA ligands comparable to D16. Per-metal D values reported graphically. Requires image extraction or author contact for numeric values."
+}

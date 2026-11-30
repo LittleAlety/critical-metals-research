@@ -1,34 +1,29 @@
 # P04 文献抽取校验报告
 
 - 校验脚本: `scripts/p04_validate_extract.py`
-- 文件数: 22
-- 结果: {'PASS': 22}
+- 文件数: 17
+- 结果: {'PASS_WITH_WARNING': 4, 'PASS': 13}
 - 通过篇数提取记录总数: 18
 
 | 文件 | 判定 | 记录数 | DOI | 错误 | 警告 |
 |---|---|---:|---|---|---|
-| R01_10.1007_s44211-026-00889-y.json | PASS | 0 | 10.1007/s44211-026-00889-y |  |  |
-| R02_10.1021_acs.est.5c16688.json | PASS | 0 | 10.1021/acs.est.5c16688 |  |  |
-| R03_10.1021_acs.iecr.5c02137.json | PASS | 0 | 10.1021/acs.iecr.5c02137 |  |  |
-| R04_10.1021_acsomega.4c06091.json | PASS | 0 | 10.1021/acsomega.4c06091 |  |  |
-| R05_10.1021_acsomega.6c06153.json | PASS | 0 | 10.1021/acsomega.6c06153 |  |  |
-| R06_10.1021_acsomega.6c07482.json | PASS | 0 | 10.1021/acsomega.6c07482 |  |  |
-| R07_10.1021_acsomega.6c07645.json | PASS | 0 | 10.1021/acsomega.6c07645 |  |  |
-| R08_10.1021_acssuschemeng.5c11109.json | PASS | 0 | 10.1021/acssuschemeng.5c11109 |  |  |
-| R09_10.1038_s41598-026-48985-3.json | PASS | 0 | 10.1038/s41598-026-48985-3 |  |  |
-| R10_10.1038_s42004-025-01565-4.json | PASS | 0 | 10.1038/s42004-025-01565-4 |  |  |
-| R11_10.1038_s42004-025-01668-y.json | PASS | 0 | 10.1038/s42004-025-01668-y |  |  |
-| R12_10.1039_d4gc01089b.json | PASS | 0 | 10.1039/d4gc01089b |  |  |
+| R01_acsomega.6c06153.json | PASS_WITH_WARNING | 0 | 10.1021/acsomega.6c06153 |  | reported_form 非标准值: E% (group-level) + SF |
+| R02_acsomega.6c07645.json | PASS | 0 | 10.1021/acsomega.6c07645 |  |  |
+| R03_membranes16080268.json | PASS | 0 | 10.3390/membranes16080268 |  |  |
+| R04_acsomega.6c07482.json | PASS | 0 | 10.1021/acsomega.6c07482 |  |  |
+| R05_d6sc03531k.json | PASS | 0 | 10.1039/d6sc03531k |  |  |
+| R06_anal_sci.2026.00889y.json | PASS | 0 | 10.1007/s44211-026-00889-y |  |  |
+| R07_acs.est.5c16688.json | PASS | 0 | 10.1021/acs.est.5c16688 |  |  |
+| R08_acs.iecr.5c02137.json | PASS | 0 | 10.1021/acs.iecr.5c02137 |  |  |
+| R09_acsomega.4c06091.json | PASS | 0 | 10.1021/acsomega.4c06091 |  |  |
+| R10_sci_rep.2026.48985-3.json | PASS | 0 | 10.1038/s41598-026-48985-3 |  |  |
+| R11_commun_chem.2025.1565.json | PASS | 0 | 10.1038/s42004-025-01565-4 |  |  |
+| R12_commun_chem.2025.1668.json | PASS | 0 | 10.1038/s42004-025-01668-y |  |  |
+| R13.json | PASS_WITH_WARNING | 0 | 10.1039/d4gc01089b |  | reported_form 非标准值: SF_only |
 | R13_10.1039_d4ra08474h.json | PASS | 12 | 10.1039/d4ra08474h |  |  |
-| R14_10.1039_d4sc05061d.json | PASS | 0 | 10.1039/d4sc05061d |  |  |
-| R15_10.1039_d6sc00975a.json | PASS | 0 | 10.1039/d6sc00975a |  |  |
-| R16_10.1039_d6sc03531k.json | PASS | 0 | 10.1039/d6sc03531k |  |  |
+| R14.json | PASS_WITH_WARNING | 0 | 10.1039/d4sc05061d |  | reported_form 非标准值: qualitative |
+| R15.json | PASS_WITH_WARNING | 0 | 10.1039/d6sc00975a |  | reported_form 非标准值: SF_only |
 | R17_10.3390_ma17112648.json | PASS | 6 | 10.3390/ma17112648 |  |  |
-| R18_10.3390_membranes15070188.json | PASS | 0 | 10.3390/membranes15070188 |  |  |
-| R19_10.3390_membranes16020069.json | PASS | 0 | 10.3390/membranes16020069 |  |  |
-| R20_10.3390_membranes16080268.json | PASS | 0 | 10.3390/membranes16080268 |  |  |
-| R21_10.3390_polym18141742.json | PASS | 0 | 10.3390/polym18141742 |  |  |
-| R22_10.55730_1300-0527.3745.json | PASS | 0 | 10.55730/1300-0527.3745 |  |  |
 
 ## 校验规则
 

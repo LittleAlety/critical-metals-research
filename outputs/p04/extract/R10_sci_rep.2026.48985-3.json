@@ -1,41 +1,50 @@
 {
-  "ref_no": "R10",
-  "doi": "10.1038/s41598-026-48985-3",
-  "title": "Eco friendly obtained zirconium oxide crystals for efficient separation of rare earth elements from acidic media",
-  "year": 2026,
-  "access_level": "OA",
-  "fulltext_source": "Europe PMC fullTextXML",
-  "fulltext_chars": 152640,
-  "has_si": false,
-  "si_status": "NOT_AVAILABLE",
-  "experiment_type": "SOLID_PHASE_ADSORPTION",
-  "ligands": [
-    {"name": "ZrO2", "composition_status": "KNOWN", "concentration": "0.01-0.125 g", "smiles_if_given": null}
-  ],
-  "metals": ["La", "Eu", "Sm"],
-  "conditions": {
-    "temperature": "298-338 K",
-    "phase_ratio": null,
-    "acid": "HNO3",
-    "pH": "1.0-5.0 (optimal 3.5)",
-    "ionic_strength": null,
-    "equilibration_time": "4 h",
-    "analytical_method": "UV-Vis, ICP-MS"
-  },
-  "records": [],
-  "records_count": 0,
-  "reported_form": "E%",
-  "derived_only": false,
-  "derived_note": null,
-  "figure_or_table": "Table 2 (isotherm parameters), Fig 8 (E% vs pH)",
-  "page": "14693",
-  "second_agent_checked": false,
-  "confidence": "LOW",
-  "uncertainty": "Solid-phase adsorption study, not liquid-liquid extraction. Tables report Langmuir/Freundlich isotherm parameters (Q0, b, KF, n) but not per-metal D values. E% values are reported in figures.",
-  "extraction_problems": [
-    "Wrong experiment type - solid-phase adsorption, not liquid-liquid extraction",
-    "No per-metal D/logD values reported",
-    "Only 3 metals tested (La, Eu, Sm), not full lanthanide series"
-  ],
-  "notes": "ZrO2 nanoparticle adsorption study. Not suitable for P04 D/logD extraction which requires liquid-liquid extraction equilibrium data."
+ "ref_no": "R10",
+ "doi": "10.1038/s41598-026-48985-3",
+ "title": "Eco friendly obtained zirconium oxide crystals for efficient separation of rare earth elements from acidic media",
+ "year": 2026,
+ "access_level": "OA_FULL",
+ "fulltext_source": "Europe PMC fullTextXML",
+ "fulltext_chars": 152640,
+ "has_si": false,
+ "si_status": "NOT_AVAILABLE",
+ "experiment_type": "SOLID_PHASE_ADSORPTION",
+ "ligands": [
+  {
+   "name": "ZrO2",
+   "composition_status": "UNKNOWN",
+   "concentration": "0.01-0.125 g",
+   "smiles_if_given": null
+  }
+ ],
+ "metals": [
+  "La",
+  "Eu",
+  "Sm"
+ ],
+ "conditions": {
+  "temperature": "298-338 K",
+  "phase_ratio": null,
+  "acid": "HNO3",
+  "pH": "1.0-5.0 (optimal 3.5)",
+  "ionic_strength": null,
+  "equilibration_time": "4 h",
+  "analytical_method": "UV-Vis, ICP-MS"
+ },
+ "records": [],
+ "records_count": 0,
+ "reported_form": "E%",
+ "derived_only": false,
+ "derived_note": null,
+ "figure_or_table": "Table 2 (isotherm parameters), Fig 8 (E% vs pH)",
+ "page": "14693",
+ "second_agent_checked": false,
+ "confidence": "LOW",
+ "uncertainty": "Solid-phase adsorption study, not liquid-liquid extraction. Tables report Langmuir/Freundlich isotherm parameters (Q0, b, KF, n) but not per-metal D values. E% values are reported in figures.",
+ "extraction_problems": [
+  "Wrong experiment type - solid-phase adsorption, not liquid-liquid extraction",
+  "No per-metal D/logD values reported",
+  "Only 3 metals tested (La, Eu, Sm), not full lanthanide series"
+ ],
+ "notes": "ZrO2 nanoparticle adsorption study. Not suitable for P04 D/logD extraction which requires liquid-liquid extraction equilibrium data."
 }

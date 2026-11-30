@@ -1,30 +1,48 @@
 {
-  "ref_no": "R14",
-  "doi": "10.1039/d4sc05061d",
-  "title": "Metadynamics investigation of lanthanide solvation free energy landscapes and insights into separations energetics",
-  "year": 2024,
-  "access_level": "OA",
-  "fulltext_source": "PMC11444240",
-  "fulltext_chars": 43573,
-  "has_si": true,
-  "si_status": "NOT_FETCHED",
-  "experiment_type": "Computational (metadynamics MD)",
-  "ligands": ["DMDOHEMA (malonamide)"],
-  "metals": ["La", "Nd", "Eu", "Tb", "Dy", "Ho", "Er", "Tm", "Yb", "Lu"],
-  "conditions": {},
-  "records": [],
-  "records_count": 0,
-  "reported_form": "qualitative",
-  "derived_only": true,
-  "derived_note": "Computational study using metadynamics MD to map free energy landscapes. Mentions 'distribution ratios of La(III) and Eu(III) in Fig. 1(c)' but these are qualitative/simulation results, not experimental D values. No numeric D tables found in full text.",
-  "figure_or_table": "Fig. 1(c)",
-  "page": null,
-  "second_agent_checked": false,
-  "confidence": "HIGH",
-  "uncertainty": null,
-  "extraction_problems": [
-    "DATA_TYPE: Computational/simulation study, not experimental LLE",
-    "DATA_FORMAT: D values mentioned qualitatively but no numeric tables in XML"
-  ],
-  "notes": "Primary value is mechanistic insight into malonamide coordination. Experimental validation mentioned but data appears in figures only (not machine-readable)."
+ "ref_no": "R14",
+ "doi": "10.1039/d4sc05061d",
+ "title": "Metadynamics investigation of lanthanide solvation free energy landscapes and insights into separations energetics",
+ "year": 2024,
+ "access_level": "OA_FULL",
+ "fulltext_source": "PMC11444240",
+ "fulltext_chars": 43573,
+ "has_si": true,
+ "si_status": "NOT_FETCHED",
+ "experiment_type": "Computational (metadynamics MD)",
+ "ligands": [
+  {
+   "name": "DMDOHEMA (malonamide)",
+   "composition_status": "UNKNOWN",
+   "concentration": null,
+   "smiles_if_given": null
+  }
+ ],
+ "metals": [
+  "La",
+  "Nd",
+  "Eu",
+  "Tb",
+  "Dy",
+  "Ho",
+  "Er",
+  "Tm",
+  "Yb",
+  "Lu"
+ ],
+ "conditions": {},
+ "records": [],
+ "records_count": 0,
+ "reported_form": "qualitative",
+ "derived_only": true,
+ "derived_note": "Computational study using metadynamics MD to map free energy landscapes. Mentions 'distribution ratios of La(III) and Eu(III) in Fig. 1(c)' but these are qualitative/simulation results, not experimental D values. No numeric D tables found in full text.",
+ "figure_or_table": "Fig. 1(c)",
+ "page": null,
+ "second_agent_checked": false,
+ "confidence": "HIGH",
+ "uncertainty": null,
+ "extraction_problems": [
+  "DATA_TYPE: Computational/simulation study, not experimental LLE",
+  "DATA_FORMAT: D values mentioned qualitatively but no numeric tables in XML"
+ ],
+ "notes": "Primary value is mechanistic insight into malonamide coordination. Experimental validation mentioned but data appears in figures only (not machine-readable)."
 }
