@@ -750,4 +750,8 @@
 | DEC-640 | **【★★★ 已给 3 个核心 c217 脚本补 zip 标准 7 字段卡】** `c217_model_ladder.py` / `c217_decision_metrics.py` / `c217_condition_extrapolation.py` 现在都有完整 7 字段（量/比较方向/符号约定/统计/来源/独立n/阈值）。**全局 7/7 从 2/55 升到 6/56（11%）**。仍未补的: `c217_b1_no_lnc` / `c217_decision_metrics_full` / `c217_extrapolation_vs_mae` / `c217_lb_lc`（4 个） | 同上 | ★★★ 已补（2026-12-01） |
 | DEC-641 | **【★★★★ 事故记录: 我把 3 个 c217 脚本改坏了】** 首次插入卡片时**把文本放在了 docstring 闭合 `"""` 之后**（成了非法语句）⇒ 3 个脚本全部 `SyntaxError`（`invalid character '§'/'–'/'（'`）。**修复过程**: ①写 `scripts/fix_c217_headers.py` 重建合法头部 ②仍有一个因重复 docstring 块失败 ③用「删除首个 docstring 结束到首个 import 之间内容」的方式清理。**最终 3 个脚本全部 `py_compile` 通过 + `ast.parse` 通过**。**教训: 插入 docstring 内容必须先确认闭合边界, 并在改完后立即 `py_compile` 验证 —— 本项目已第 4 次因覆盖式写入出错** | 本会话 | ★★★★ 已修复（2026-12-01） |
 
+| DEC-642 | **【★★★★ c217 的 CALIBER_CARD 从 1/8 补到 7/8（7/7 合规）】** 分两批逐个补, **每批都 `py_compile` + `ast.parse` 验证**: 第一批 `b1_no_lnc` / `extrapolation_vs_mae`; 第二批 `decision_metrics_full` / `lb_lc`。**c217 现状: 8 个脚本中 7 个有 7/7 卡, 仅 `la_single_source` 为 4/7**（缺量/比较方向/阈值 —— 它是单源描述性脚本）。**全局 7/7 从 2/55 → 11/61（18%）** | `outputs/CALIBER_CARD_CONFORMANCE.csv` | ★★★★ 已补（2026-12-01） |
+| DEC-643 | **【★ 安全措施: 补卡脚本内置备份+回滚】** `scripts/fix_c217_cards_round2.py` 对每个文件: **先复制 `.bak` → 改 → `py_compile` → 失败则 `shutil.move` 回滚**。⇒ **即使再写错也不会留下坏文件**（R81 的教训已固化为流程） | 同上 | ★ 已固化为流程（2026-12-01） |
+| DEC-644 | **【★ 修卡脚本自身也出过一次语法错】** 首次运行 `fix_c217_cards_round2.py` 时报 `SyntaxError: invalid character '）'` —— 原因是**函数 docstring 里嵌了三引号**（`（闭合 """ 之前）`）打断字符串。已改为注释。⇒ **教训: 生成/修复代码的脚本本身也要先 `py_compile`** | 本会话 | 已修复（2026-12-01） |
+
 模板：日期 / 决策 / 候选方案 / 证据 / 反证 / 风险 / 谁批准 / 复查条件。

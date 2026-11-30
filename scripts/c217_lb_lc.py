@@ -3,6 +3,17 @@
 """
 C217 L-B / L-C 两层分析脚本（v2：修复 WLS/bootstrap bug）
 只做 Nd/Dy 的 L-B 和 L-C（最小版本）
+
+CALIBER_CARD（zip 7 字段）
+1. 量: ICC = (MS_between − MS_within)/n0 再除以总方差（无量纲）；L-C 为配体类别层面的 logα 均值差（log10）。
+2. 比较方向: A = 原子序数较小者；logα > 0 表示偏好较轻的 A。不取绝对值、不反转。
+3. 符号约定: log10；alpha = D_A / D_B；ICC 用一元随机效应 ANOVA 的方差分量（**不是** MS_b/(MS_b+MS_w)）。
+4. 统计: 按 reference 聚类；WLS + bootstrap（v2 已修 bug）；小簇不声称精确 CI。
+5. 来源: 只做 Nd/Dy 子集；数据为 outputs/c211/PAIRS_REBUILT.csv（STRICT_SINGLE_PROXY）；源自 D16 xlsx（SHA e0e5df5a89f72496...）。
+6. 独立 n: Nd/Dy 全配体 23 来源 / 65 对；Nd/Dy+酰胺子集 18 来源 / 55 对（**两个口径不可混用**）。
+7. 阈值: 无预定义显著性阈值；ICC 双口径并列报告（0.7450 / 0.7832），不择优。
+
+局限: 来源内醚/无醚对照仅 1 处（ref=5, 2 对）⇒ H1 在群体层面不可识别。
 """
 import os
 import sys

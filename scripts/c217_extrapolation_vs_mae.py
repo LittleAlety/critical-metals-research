@@ -1,6 +1,17 @@
 #!/usr/bin/env python3
 """
 C217 §四 诊断续：条件外推比例 vs B3 MAE 恶化量 相关性
+
+CALIBER_CARD（zip 7 字段）
+1. 量: 外推比例（0–1）与 B3−B2 的 MAE 恶化量（logα 单位）；相关系数 r 与其 p 值。
+2. 比较方向: 外推 vs 非外推来源的 MAE 定向比较；不反转。
+3. 符号约定: log10；logα = logD_A − logD_B，A = 原子序数较小者。
+4. 统计: Pearson 相关（scipy.stats）；按来源计算外推比例；未做多重检验（仅一对变量）。
+5. 来源: outputs/c217/folds_*.json + outputs/c211/PAIRS_REBUILT.csv；源自 D16 xlsx（SHA e0e5df5a89f72496...）。
+6. 独立 n: 31 个 source reference。
+7. 阈值: 无预定义显著性阈值；外推定义 = 超出训练集该条件的 min-max 范围。
+
+局限: 仅 5/31 来源存在外推（比例中位 0%）；结论限于「条件值超出训练范围时」，不可推广为「条件无用」。
 """
 
 import json

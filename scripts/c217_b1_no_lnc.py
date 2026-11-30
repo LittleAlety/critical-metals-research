@@ -2,6 +2,17 @@
 # -*- coding: utf-8 -*-
 """
 C217 B1_no_lnc: 条件-only 去掉 ln_conc_mM
+
+CALIBER_CARD（zip 7 字段）
+1. 量: 目标 = signed logα = logD_A − logD_B（log10）；评价量 = MAE / RMSE / Bias / 方向准确率。
+2. 比较方向: A = 原子序数较小者；logα > 0 表示偏好较轻的 A。不取绝对值、不反转。
+3. 符号约定: log10；logD = log10(D)；alpha = D_A / D_B。
+4. 统计: leave-one-source-group-out（31 折）；与原 B1 同一切分、仅去掉 ln_conc_mM 一个特征。
+5. 来源: outputs/c211/PAIRS_REBUILT.csv（STRICT_SINGLE_PROXY，4,761 对）；源自 D16 au2c00122_si_002.xlsx（SHA e0e5df5a89f72496...）。
+6. 独立 n: 31 个 source reference。
+7. 阈值: 无预定义显著性阈值；用于量化 ln_conc_mM 的边际贡献（实测仅 +1.6%，因与其他来源常量共线）。
+
+局限: 只回答「去掉 lnc 改善多少」，不能单独推断 lnc 的因果作用（见 B1_DECOMPOSITION_CORRECTION.md）。
 """
 import os
 import sys
