@@ -24,6 +24,15 @@ CALIBER_CARD
 6. 局限: `aicd dipole` 物理含义 UNKNOWN（C210 §5 BLOCKED）, 本重建只把它当"必须区分"的
          批次标记使用, 不解释其含义。溶剂身份有 62 行无法识别 ⇒ 这些行只能进 METADATA_MATCHED。
 7. 可复现: python scripts/c211_rebuild_pairs.py
+
+CALIBER_CARD（zip 7 字段，2026-12-01 追加）
+1. 量: 配对数（整数）；每条配对的 logα = logD_A − logD_B（log10，无量纲）。
+2. 比较方向: A = 原子序数较小者，B = 较大者；logα > 0 表示偏好较轻的 A。不取绝对值、不反转。
+3. 符号约定: log10；logD = log10(D)；alpha = D_A / D_B。
+4. 统计: 无推断统计（这是数据重建）；五层分级计数；与原 5,923 对逐条 diff。
+5. 来源: datasets/raw/D16/au2c00122_si_002.xlsx（SHA e0e5df5a89f72496...）；旧版 PAIRS 仅用于 diff。
+6. 独立 n: 独立单位 = source reference（31 个）；6,170 对 / 4,761 STRICT 对是派生量，不是独立实验数。
+7. 阈值: 五层定义预先固定（STRICT_MIXTURE / STRICT_SINGLE_PROXY / METADATA_MATCHED / APPROX_MATCHED / INVALID）；不事后调整分级标准。
 """
 import collections
 import csv

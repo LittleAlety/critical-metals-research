@@ -19,6 +19,15 @@ CALIBER_CARD
 6. 局限: 两包均为"人工转录种子", 未做独立数据库审计; 本整合只解决"重复与分层",
          不解决"转录是否正确"（后者需回原文, 见 C213）。
 7. 可复现: python scripts/c212_integrate.py
+
+CALIBER_CARD（zip 7 字段，2026-12-01 追加）
+1. 量: 记录数（146 / 346 / 492）；文件级 SHA256；SF 计数（direct 141 / derived 71）。
+2. 比较方向: 不适用（去重与整合，无 A/B 方向）。
+3. 符号约定: 不适用（无 log；SF 为比值 D_A/D_B）。
+4. 统计: 集合运算（missing/extra/交集）；哈希比对；无推断统计。
+5. 来源: 两个原始 ZIP（包 A critical_metals_data_pilot.zip、包 B CRST_data_v1.zip）及解压副本；原始归档不改动。
+6. 独立 n: 独立单位 = 数据包 + DOI（4 个）；文件数（146/346）不是独立来源数。
+7. 阈值: 预定义规则 = 「记录级完全相同才算重复」；direct SF 与 derived SF 永不叠加。
 """
 import collections
 import csv

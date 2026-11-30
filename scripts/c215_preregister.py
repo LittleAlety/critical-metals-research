@@ -19,6 +19,15 @@ CALIBER_CARD
 6. 局限: 含醚组 rot 中位 24 vs 无醚 7.5 —— **柔性严重不平衡**; 共有来源仅 4 个。
          这是 H_ether 的**根本可识别性限制**, 预注册必须把它写进反证标准而不是绕过。
 7. 可复现: python scripts/c215_preregister.py
+
+CALIBER_CARD（zip 7 字段，2026-12-01 追加）
+1. 量: 冻结的假设条款数（12 项）；不产生测量量。
+2. 比较方向: 主终点方向在冻结时即固定（含醚 → 偏好重稀土，logα 更负）；不因结果调整。
+3. 符号约定: log10；logα = logD_A − logD_B，A = 原子序数较小者。
+4. 统计: 冻结统计单位（来源）、切分（L3 leave-reference-out）、多重检验策略；不做随机 5-fold 主结论。
+5. 来源: D16 xlsx（SHA e0e5df5a89f72496...）+ C211 配对 + C214 身份；冻结产出哈希。
+6. 独立 n: 独立单位 = source reference（31）；各层 n 分别标注。
+7. 阈值: 显著性水平、效应量阈值、排除规则**全部在看结果前冻结**；任何修改须记录理由与时间。
 """
 import collections
 import csv
