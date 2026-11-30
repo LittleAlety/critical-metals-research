@@ -743,4 +743,7 @@
 | DEC-635 | **【★★ 字段级映射已建, 并明确「这是真实不合规」】** `CALIBER_CARD_CONFORMANCE.md` §二 给出**字段级映射**: 我的【目的/输入/输出/单位/口径/局限/可复现】→ zip 的【量/比较方向/符号约定/统计/来源/独立n/阈值】。**zip 要求但我系统性缺失的是「阈值」（只有样本量/功效类脚本有 α=0.05 之类的预定义阈值）**; 比较方向/符号约定/独立n 多在「口径」栏里但非独立字段。**明确记录: 「这不是已合规, 而是内容在但结构不同; 外部审计者按 zip 字段查会查不到」** | 同上 §二/§3.3 | ★★ 已建（2026-12-01） |
 | DEC-636 | **【★ 两级处置: 不改 52 个历史脚本】** ①**字段级映射**覆盖全部 91 个（本文件）②**新脚本用 zip 标准 7 字段**（示范: `check_caliber_card_conformance.py` 已用）。**不改的理由**: 52 个已有 CALIBER_CARD 的内容其实足够（含口径/局限/复现命令），改动 52 个文件风险远大于收益; 39 个无 CC 的多为辅助脚本不产生分析结论 | 同上 §三 | ★ 已定（2026-12-01） |
 
+| DEC-637 | **【★★★ 任务记录补列已完成: acceptance criteria + checkpoint】** `outputs/TASK_ACCEPTANCE_BACKFILL.md` 给 9 个阶段逐一补上**可判定的验收标准**（如 C211「偶数中位数必须用 `(v[n//2-1]+v[n//2])/2` 而不是 `v[n//2]`」、C213「报告必须写『0 条新数据』」、C214「C4 违规 = 0」）与**checkpoint 形式**（本项目 = `DECISIONS.md` 的 DEC 编号 + 当轮 manifest，**不是 git commit message** —— 因推送走 GitHub Git Data API、本地 HEAD 陈旧）。⇒ **与 `TASK_REPORT_CARDS.md` 合计覆盖 zip 17 字段中适用的 13 项** | `outputs/TASK_ACCEPTANCE_BACKFILL.md` | ★★★ 已补（2026-12-01） |
+| DEC-638 | **【★ 明确 4 个字段不适用并给理由】** ①`owner`: 单 Lead, 团队成员只做审校/提案不做实现分工 ②`allowed/forbidden write paths`: 无多代理并发写, 实际约束是「不覆盖 raw」（MANIFEST + RAW_HASH 已保证）③`resource budget`: **无 HPC、无湿实验支出**（未批准）④`dependencies`: 阶段有先后但不构成阻塞, `NAMING_MAP.md` 已说明 | 同上 §三 | 已说明（2026-12-01） |
+
 模板：日期 / 决策 / 候选方案 / 证据 / 反证 / 风险 / 谁批准 / 复查条件。
