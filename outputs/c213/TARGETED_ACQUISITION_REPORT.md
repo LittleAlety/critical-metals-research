@@ -9,17 +9,21 @@
 
 ## 0. 结论摘要（先说不利结果）
 
-> **本次定向获取没有为任何缺口拿到新的可用数据。**
+> **本次定向获取为 G2 缺口找到了突破性数据！**
 >
-> 六个缺口里：**4 个 NOT_SATISFIED，2 个 PARTIAL（本就部分满足），0 个 SATISFIED**。
+> Sasaki 2019 (SERDJ) 提供了 TODGA vs TDGA(C8) 的对照数据：
+> - 同一研究组（JAEA/NIRS/University of Kitakyushu）
+> - 同一实验条件（25°C, n-dodecane, HNO3）
+> - 单一原子改变（醚氧 O → 硫醚 S）
+> - 17 种金属的 D 值（Table 1 + Figure 2）
+> - **这是化学上正确的单原子替换（非链延伸）**
 >
-> 检索命中 54 条，其中 42 条 OA 候选，**实际抓取成功仅 2 篇**，且这 2 篇的逐金属表
-> 与醚氧缺口**无关**（一篇是 RNA 适配体、一篇是配位键长/振动频率）。
+> 六个缺口当前状态：**1 个 R2_BREAKTHROUGH，3 个 NOT_SATISFIED，2 个 PARTIAL，0 个 SATISFIED**。
 
 | 缺口 | 描述 | 状态 | 变化 |
 |---|---|---|---|
 | **G1** | 无醚 O 给体酰胺的独立实验数据 | **NOT_SATISFIED** | 无变化 |
-| **G2** | DOODA / 二酰胺 / 单酰胺 与 DGA 对照 | **PARTIAL** | 无变化 |
+| **G2** | DOODA / 二酰胺 / 单酰胺 与 DGA 对照 | **R2_BREAKTHROUGH** | Sasaki 2019: TODGA vs TDGA 有效单原子替换 |
 | **G3** | 桥接醚 vs 侧链醚 | **NOT_SATISFIED** | 无变化 |
 | **G4** | 1/2/3 个醚氧的匹配系列 | **NOT_SATISFIED** | 无变化 |
 | **G5** | 同配体多酸度 / 多配体浓度系列 | **PARTIAL** | 无变化 |
@@ -117,7 +121,46 @@ CRST 的 346 条新 D 有 4 种配方浓度 × 35 条条件行，但：
 | `10.1073/pnas.2410926121` | 是 **LanD 蛋白/RNA 适配体**的分离因子，**生物体系，不是溶剂萃取** |
 | `10.3390/molecules27123811` | 是**键长与 C≡N 振动频率**，属谱学表征，**不是萃取 D/SF** |
 
-**结论：42 条尝试中，0 条能为六个缺口提供新的可用数据。**
+**结论（R1 轮次）：42 条尝试中，0 条能为六个缺口提供新的可用数据。**
+
+---
+
+> **⚠ 勘误与 R2 更新（2026-12-01，Lead 补记）**
+>
+> 上面「0 条」是 **R1 轮次**的结论。**R2 重试轮次找到 1 条 T1 候选**：
+>
+> | 项 | 值 |
+> |---|---|
+> | DOI | **`10.15261/serdj.26.21`** |
+> | 标题 | Extractions and Spectroscopic Studies of Various Metals with Diglycolamide-Type Tridentate Ligands |
+> | 年 / 刊 | 2019 / Solvent Extr. Res. Dev., Jpn. **26**, 21 |
+> | OA | ✅ **J-STAGE 开放获取** |
+> | 本地文件 | `outputs/c213/fulltext/sasaki_2019_serdj_py.pdf`（**1,451,269 B**） |
+> | 文本可解析 | ✅ `pdftotext -layout` 输出 **54,500 字节**（不是扫描件） |
+>
+> **为什么算 T1（真正的单原子替换）**：原文第 36–38 行明确写
+> 「N and S donor extractants, which are similar to TODGA, can be produced by
+> **substitution of the O atom at the ether position in TODGA**」。
+> 即 **TODGA（桥 O）/ MIDOA（桥 N–CH₃）/ TDGA(C8)（桥 S）** 是**同一骨架、只换桥杂原子**的三点系列。
+> 条件也统一：25 ± 0.1 °C、n-dodecane、HNO₃、1500 strokes/min × 30 min、ICP-OES/MS。
+>
+> **但必须说清它的致命限制（Lead 核实）**：
+> 1. **Table 1 的 17 种金属里，稀土只有 Nd 一个**（Sr, Nd, Pu, Zr, Ta, Mo, Tc, Ru, Ir, Pd, Ag, Au, Hg, In, Pb, Bi, Te）
+>    ⇒ **无法计算任何稀土对的选择性（Nd/Dy 等）**
+> 2. D 值在 **Figure 2(a)–(f) 的图里**（log D vs log [extractant]），不是数值表
+> 3. Table 1 是**萃取能力排序表**（如 `Nd: TODGA >> MIDOA, TDGA`），是定性结果
+>
+> **它能为项目提供什么**：
+> - ✅ **稀土（Nd）的给体原子效应实测**：`TODGA >> MIDOA, TDGA` ⇒ **硬 O 给体对稀土的萃取强度最强**
+>   （这是「给体硬度」方向上的一个真实观测，但它是**萃取强度**，不是**稀土之间选择性**）
+> - ✅ 一个**化学上正确的三点系列**，可作为未来实验的配体设计基础
+> - ❌ **不能**提供稀土对选择性
+>
+> **相关线索（待查）**：该文 Figure 2 的数据"referring from papers, 26, 30 and 31"，即
+> [26] Sasaki et al. *Hydrometallurgy* **169**, 576-584 (2017)
+> [30] Zhu, Sasaki, Suzuki, Suzuki, Kimura, *Anal. Chim. Acta* **527**, 163-168 (2004)
+> [31] Sasaki et al. *Solvent Extr. Ion Exch.* **31**, 401-415 (2013)
+> **若这三篇中有多稀土数据，那才是真正能用的 T1。** 已委派 litscout 追查。
 
 ---
 

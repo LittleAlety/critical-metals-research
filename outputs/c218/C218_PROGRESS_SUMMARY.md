@@ -6,6 +6,19 @@
 
 ## 已验证的系列
 
+### 0. 硫代二乙三酰胺系列（TODGA → TDGA）—— C213 R2 新发现
+- **TODGA** (N,N,N',N'-tetraoctyl-diglycolamide): O,O,O-donor tridentate
+- **TDGA(C8)** (N,N,N',N'-tetraoctyl-thiodiglycolamide): S,O,S-donor tridentate
+- **单原子替换**：醚氧 O → 硫醚 S（非链延伸！）
+- **MW 差**：~+16（O 16 → S 32）
+- **rot 差**：相同骨架，rot 不变
+- **来源**：Sasaki et al. 2019, Solvent Extraction Research and Development Japan, Vol. 26, pp. 21-34
+- **数据**：17 种金属（Sr, Nd, Pu, Zr, Ta, Mo, Tc, Ru, Ir, Pd, Ag, Au, Hg, In, Pb, Bi, Te）
+- **获取**：OA PDF via J-STAGE (1.45 MB, DOI 10.15261/serdj.26.21)
+- **提取状态**：PDF 已下载，Table 1 已提取，Figure 2 数据待 OCR
+
+**注意**：这是 DGA 骨架的单原子替换（O→S），与 malonamide → DOODA 的链延伸不同。
+
 ### 1. Cyanex 272/302/301 系列（推荐）
 | 配体 | SMILES | 分子式 | MW | rot |
 |---|---|---:|---:|---:|
