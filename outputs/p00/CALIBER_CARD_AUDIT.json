@@ -1,0 +1,1125 @@
+{
+  "summary": {
+    "total_scripts": 73,
+    "with_caliber_card": 38,
+    "without_caliber_card": 35,
+    "coverage_ratio": "52.1%"
+  },
+  "details": [
+    {
+      "file": "build_formula_audit.py",
+      "has_card": false,
+      "found_fields": [],
+      "missing_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "口径",
+        "局限",
+        "可复现"
+      ],
+      "coverage": "0/7"
+    },
+    {
+      "file": "build_p01_core.py",
+      "has_card": false,
+      "found_fields": [
+        "口径"
+      ],
+      "missing_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "局限",
+        "可复现"
+      ],
+      "coverage": "1/7"
+    },
+    {
+      "file": "c210_duplicate_rows.py",
+      "has_card": true,
+      "found_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "口径",
+        "局限",
+        "可复现"
+      ],
+      "missing_fields": [],
+      "coverage": "7/7"
+    },
+    {
+      "file": "c210_field_semantics.py",
+      "has_card": true,
+      "found_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "口径",
+        "局限",
+        "可复现"
+      ],
+      "missing_fields": [],
+      "coverage": "7/7"
+    },
+    {
+      "file": "c210_key_tests.py",
+      "has_card": true,
+      "found_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "口径",
+        "局限",
+        "可复现"
+      ],
+      "missing_fields": [],
+      "coverage": "7/7"
+    },
+    {
+      "file": "c210_phase0_freeze.py",
+      "has_card": true,
+      "found_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "口径",
+        "局限",
+        "可复现"
+      ],
+      "missing_fields": [],
+      "coverage": "7/7"
+    },
+    {
+      "file": "c211_rebuild_pairs.py",
+      "has_card": true,
+      "found_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "口径",
+        "局限",
+        "可复现"
+      ],
+      "missing_fields": [],
+      "coverage": "7/7"
+    },
+    {
+      "file": "c211_validate.py",
+      "has_card": true,
+      "found_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "口径",
+        "局限",
+        "可复现"
+      ],
+      "missing_fields": [],
+      "coverage": "7/7"
+    },
+    {
+      "file": "c212_integrate.py",
+      "has_card": true,
+      "found_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "口径",
+        "局限",
+        "可复现"
+      ],
+      "missing_fields": [],
+      "coverage": "7/7"
+    },
+    {
+      "file": "c213_attempt_fetch.py",
+      "has_card": true,
+      "found_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "口径",
+        "局限",
+        "可复现"
+      ],
+      "missing_fields": [],
+      "coverage": "7/7"
+    },
+    {
+      "file": "c213_targeted.py",
+      "has_card": true,
+      "found_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "口径",
+        "局限",
+        "可复现"
+      ],
+      "missing_fields": [],
+      "coverage": "7/7"
+    },
+    {
+      "file": "c214_ligand_identity.py",
+      "has_card": true,
+      "found_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "口径",
+        "局限",
+        "可复现"
+      ],
+      "missing_fields": [],
+      "coverage": "7/7"
+    },
+    {
+      "file": "c215_preregister.py",
+      "has_card": true,
+      "found_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "口径",
+        "局限",
+        "可复现"
+      ],
+      "missing_fields": [],
+      "coverage": "7/7"
+    },
+    {
+      "file": "c215b_identifiability.py",
+      "has_card": true,
+      "found_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "口径",
+        "局限",
+        "可复现"
+      ],
+      "missing_fields": [],
+      "coverage": "7/7"
+    },
+    {
+      "file": "c215c_revise.py",
+      "has_card": true,
+      "found_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "口径",
+        "局限",
+        "可复现"
+      ],
+      "missing_fields": [],
+      "coverage": "7/7"
+    },
+    {
+      "file": "c217_condition_extrapolation.py",
+      "has_card": false,
+      "found_fields": [],
+      "missing_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "口径",
+        "局限",
+        "可复现"
+      ],
+      "coverage": "0/7"
+    },
+    {
+      "file": "c217_extrapolation_vs_mae.py",
+      "has_card": false,
+      "found_fields": [],
+      "missing_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "口径",
+        "局限",
+        "可复现"
+      ],
+      "coverage": "0/7"
+    },
+    {
+      "file": "c217_la_single_source.py",
+      "has_card": true,
+      "found_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "口径",
+        "局限",
+        "可复现"
+      ],
+      "missing_fields": [],
+      "coverage": "7/7"
+    },
+    {
+      "file": "c217_lb_lc.py",
+      "has_card": false,
+      "found_fields": [],
+      "missing_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "口径",
+        "局限",
+        "可复现"
+      ],
+      "coverage": "0/7"
+    },
+    {
+      "file": "c217_model_ladder.py",
+      "has_card": false,
+      "found_fields": [],
+      "missing_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "口径",
+        "局限",
+        "可复现"
+      ],
+      "coverage": "0/7"
+    },
+    {
+      "file": "c218_fix_data_template.py",
+      "has_card": true,
+      "found_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "口径",
+        "局限",
+        "可复现"
+      ],
+      "missing_fields": [],
+      "coverage": "7/7"
+    },
+    {
+      "file": "caliber_card_audit.py",
+      "has_card": true,
+      "found_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "口径",
+        "局限",
+        "可复现"
+      ],
+      "missing_fields": [],
+      "coverage": "7/7"
+    },
+    {
+      "file": "classify_p01.py",
+      "has_card": false,
+      "found_fields": [
+        "口径"
+      ],
+      "missing_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "局限",
+        "可复现"
+      ],
+      "coverage": "1/7"
+    },
+    {
+      "file": "deep_review_p01.py",
+      "has_card": false,
+      "found_fields": [
+        "口径"
+      ],
+      "missing_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "局限",
+        "可复现"
+      ],
+      "coverage": "1/7"
+    },
+    {
+      "file": "deep_review_p01_v2.py",
+      "has_card": false,
+      "found_fields": [
+        "输出"
+      ],
+      "missing_fields": [
+        "目的",
+        "输入",
+        "单位",
+        "口径",
+        "局限",
+        "可复现"
+      ],
+      "coverage": "1/7"
+    },
+    {
+      "file": "fix_csv_columns.py",
+      "has_card": true,
+      "found_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "口径",
+        "局限",
+        "可复现"
+      ],
+      "missing_fields": [],
+      "coverage": "7/7"
+    },
+    {
+      "file": "fix_p00_manifest.py",
+      "has_card": false,
+      "found_fields": [
+        "口径"
+      ],
+      "missing_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "局限",
+        "可复现"
+      ],
+      "coverage": "1/7"
+    },
+    {
+      "file": "fix_p01_structure.py",
+      "has_card": false,
+      "found_fields": [],
+      "missing_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "口径",
+        "局限",
+        "可复现"
+      ],
+      "coverage": "0/7"
+    },
+    {
+      "file": "p00_collect.py",
+      "has_card": false,
+      "found_fields": [],
+      "missing_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "口径",
+        "局限",
+        "可复现"
+      ],
+      "coverage": "0/7"
+    },
+    {
+      "file": "p00_generate.py",
+      "has_card": false,
+      "found_fields": [],
+      "missing_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "口径",
+        "局限",
+        "可复现"
+      ],
+      "coverage": "0/7"
+    },
+    {
+      "file": "p00_recalc_manifest.py",
+      "has_card": false,
+      "found_fields": [],
+      "missing_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "口径",
+        "局限",
+        "可复现"
+      ],
+      "coverage": "0/7"
+    },
+    {
+      "file": "p01_repair_csv.py",
+      "has_card": true,
+      "found_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "口径",
+        "局限",
+        "可复现"
+      ],
+      "missing_fields": [],
+      "coverage": "7/7"
+    },
+    {
+      "file": "p01_selfcheck.py",
+      "has_card": true,
+      "found_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "口径",
+        "局限",
+        "可复现"
+      ],
+      "missing_fields": [],
+      "coverage": "7/7"
+    },
+    {
+      "file": "p02_freeze.py",
+      "has_card": false,
+      "found_fields": [
+        "口径"
+      ],
+      "missing_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "局限",
+        "可复现"
+      ],
+      "coverage": "1/7"
+    },
+    {
+      "file": "p02_pair_availability.py",
+      "has_card": false,
+      "found_fields": [
+        "口径"
+      ],
+      "missing_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "局限",
+        "可复现"
+      ],
+      "coverage": "1/7"
+    },
+    {
+      "file": "p02_score_pairs.py",
+      "has_card": false,
+      "found_fields": [
+        "口径"
+      ],
+      "missing_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "局限",
+        "可复现"
+      ],
+      "coverage": "1/7"
+    },
+    {
+      "file": "p02_update_freeze.py",
+      "has_card": false,
+      "found_fields": [
+        "口径"
+      ],
+      "missing_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "局限",
+        "可复现"
+      ],
+      "coverage": "1/7"
+    },
+    {
+      "file": "p02b_positive_control.py",
+      "has_card": false,
+      "found_fields": [
+        "口径"
+      ],
+      "missing_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "局限",
+        "可复现"
+      ],
+      "coverage": "1/7"
+    },
+    {
+      "file": "p03_docs.py",
+      "has_card": false,
+      "found_fields": [
+        "口径"
+      ],
+      "missing_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "局限",
+        "可复现"
+      ],
+      "coverage": "1/7"
+    },
+    {
+      "file": "p03_entry_test.py",
+      "has_card": false,
+      "found_fields": [
+        "口径"
+      ],
+      "missing_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "局限",
+        "可复现"
+      ],
+      "coverage": "1/7"
+    },
+    {
+      "file": "p03_schema.py",
+      "has_card": false,
+      "found_fields": [
+        "口径"
+      ],
+      "missing_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "局限",
+        "可复现"
+      ],
+      "coverage": "1/7"
+    },
+    {
+      "file": "p03_schema_v11.py",
+      "has_card": false,
+      "found_fields": [
+        "口径"
+      ],
+      "missing_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "局限",
+        "可复现"
+      ],
+      "coverage": "1/7"
+    },
+    {
+      "file": "p04_build_db.py",
+      "has_card": true,
+      "found_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "口径",
+        "局限",
+        "可复现"
+      ],
+      "missing_fields": [],
+      "coverage": "7/7"
+    },
+    {
+      "file": "p04_coverage.py",
+      "has_card": true,
+      "found_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "口径",
+        "局限",
+        "可复现"
+      ],
+      "missing_fields": [],
+      "coverage": "7/7"
+    },
+    {
+      "file": "p04_cross_lit.py",
+      "has_card": true,
+      "found_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "口径",
+        "局限",
+        "可复现"
+      ],
+      "missing_fields": [],
+      "coverage": "7/7"
+    },
+    {
+      "file": "p04_d16_doi_crossref.py",
+      "has_card": true,
+      "found_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "口径",
+        "局限",
+        "可复现"
+      ],
+      "missing_fields": [],
+      "coverage": "7/7"
+    },
+    {
+      "file": "p04_d16_doi_lookup.py",
+      "has_card": true,
+      "found_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "口径",
+        "局限",
+        "可复现"
+      ],
+      "missing_fields": [],
+      "coverage": "7/7"
+    },
+    {
+      "file": "p04_d16_doi_openalex.py",
+      "has_card": true,
+      "found_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "口径",
+        "局限",
+        "可复现"
+      ],
+      "missing_fields": [],
+      "coverage": "7/7"
+    },
+    {
+      "file": "p04_extract_tables.py",
+      "has_card": true,
+      "found_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "口径",
+        "局限",
+        "可复现"
+      ],
+      "missing_fields": [],
+      "coverage": "7/7"
+    },
+    {
+      "file": "p04_extraction_log.py",
+      "has_card": true,
+      "found_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "口径",
+        "局限",
+        "可复现"
+      ],
+      "missing_fields": [],
+      "coverage": "7/7"
+    },
+    {
+      "file": "p04_fetch_all_core.py",
+      "has_card": true,
+      "found_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "口径",
+        "局限",
+        "可复现"
+      ],
+      "missing_fields": [],
+      "coverage": "7/7"
+    },
+    {
+      "file": "p04_fetch_fulltext.py",
+      "has_card": true,
+      "found_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "口径",
+        "局限",
+        "可复现"
+      ],
+      "missing_fields": [],
+      "coverage": "7/7"
+    },
+    {
+      "file": "p04_manual_extract.py",
+      "has_card": true,
+      "found_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "口径",
+        "局限",
+        "可复现"
+      ],
+      "missing_fields": [],
+      "coverage": "7/7"
+    },
+    {
+      "file": "p04_normalize_extract.py",
+      "has_card": true,
+      "found_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "口径",
+        "局限",
+        "可复现"
+      ],
+      "missing_fields": [],
+      "coverage": "7/7"
+    },
+    {
+      "file": "p04_pairs.py",
+      "has_card": true,
+      "found_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "口径",
+        "局限",
+        "可复现"
+      ],
+      "missing_fields": [],
+      "coverage": "7/7"
+    },
+    {
+      "file": "p04_push_stats.py",
+      "has_card": false,
+      "found_fields": [],
+      "missing_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "口径",
+        "局限",
+        "可复现"
+      ],
+      "coverage": "0/7"
+    },
+    {
+      "file": "p04_raw_manifest.py",
+      "has_card": true,
+      "found_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "口径",
+        "局限",
+        "可复现"
+      ],
+      "missing_fields": [],
+      "coverage": "7/7"
+    },
+    {
+      "file": "p04_scan_per_metal.py",
+      "has_card": true,
+      "found_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "口径",
+        "局限",
+        "可复现"
+      ],
+      "missing_fields": [],
+      "coverage": "7/7"
+    },
+    {
+      "file": "p04_selftest_validator.py",
+      "has_card": true,
+      "found_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "口径",
+        "局限",
+        "可复现"
+      ],
+      "missing_fields": [],
+      "coverage": "7/7"
+    },
+    {
+      "file": "p04_source_doi.py",
+      "has_card": true,
+      "found_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "口径",
+        "局限",
+        "可复现"
+      ],
+      "missing_fields": [],
+      "coverage": "7/7"
+    },
+    {
+      "file": "p04_validate_extract.py",
+      "has_card": true,
+      "found_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "口径",
+        "局限",
+        "可复现"
+      ],
+      "missing_fields": [],
+      "coverage": "7/7"
+    },
+    {
+      "file": "p04_verify.py",
+      "has_card": true,
+      "found_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "口径",
+        "局限",
+        "可复现"
+      ],
+      "missing_fields": [],
+      "coverage": "7/7"
+    },
+    {
+      "file": "phase01_closure.py",
+      "has_card": false,
+      "found_fields": [
+        "口径"
+      ],
+      "missing_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "局限",
+        "可复现"
+      ],
+      "coverage": "1/7"
+    },
+    {
+      "file": "push_via_api.py",
+      "has_card": false,
+      "found_fields": [],
+      "missing_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "口径",
+        "局限",
+        "可复现"
+      ],
+      "coverage": "0/7"
+    },
+    {
+      "file": "rebuild_p01_from_crossref.py",
+      "has_card": false,
+      "found_fields": [
+        "口径"
+      ],
+      "missing_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "局限",
+        "可复现"
+      ],
+      "coverage": "1/7"
+    },
+    {
+      "file": "repo_consistency_audit.py",
+      "has_card": false,
+      "found_fields": [],
+      "missing_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "口径",
+        "局限",
+        "可复现"
+      ],
+      "coverage": "0/7"
+    },
+    {
+      "file": "retry_429.py",
+      "has_card": false,
+      "found_fields": [
+        "口径"
+      ],
+      "missing_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "局限",
+        "可复现"
+      ],
+      "coverage": "1/7"
+    },
+    {
+      "file": "search_p01_epmc.py",
+      "has_card": false,
+      "found_fields": [
+        "口径",
+        "可复现"
+      ],
+      "missing_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "局限"
+      ],
+      "coverage": "2/7"
+    },
+    {
+      "file": "update_state_p01.py",
+      "has_card": false,
+      "found_fields": [],
+      "missing_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "口径",
+        "局限",
+        "可复现"
+      ],
+      "coverage": "0/7"
+    },
+    {
+      "file": "update_state_p02.py",
+      "has_card": false,
+      "found_fields": [],
+      "missing_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "口径",
+        "局限",
+        "可复现"
+      ],
+      "coverage": "0/7"
+    },
+    {
+      "file": "update_state_p03.py",
+      "has_card": false,
+      "found_fields": [],
+      "missing_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "口径",
+        "局限",
+        "可复现"
+      ],
+      "coverage": "0/7"
+    },
+    {
+      "file": "verify_dois.py",
+      "has_card": false,
+      "found_fields": [
+        "输出",
+        "口径"
+      ],
+      "missing_fields": [
+        "目的",
+        "输入",
+        "单位",
+        "局限",
+        "可复现"
+      ],
+      "coverage": "2/7"
+    },
+    {
+      "file": "verify_dois_v2.py",
+      "has_card": false,
+      "found_fields": [
+        "口径"
+      ],
+      "missing_fields": [
+        "目的",
+        "输入",
+        "输出",
+        "单位",
+        "局限",
+        "可复现"
+      ],
+      "coverage": "1/7"
+    }
+  ]
+}

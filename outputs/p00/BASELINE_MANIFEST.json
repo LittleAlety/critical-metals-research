@@ -1,25 +1,151 @@
 {
   "phase": "P00",
-  "timestamp_utc": "2026-11-30T09:53:07Z",
+  "snapshot_at": "2026-11-30T14:33:04Z",
+  "snapshot_scope": "仓库全量（含 C210–C218 产出），基于当前 working tree 扫描",
   "git_head": "61ff982d973222b8f2a4ea4a92d44e05d5726494",
   "git_tag": "p00-baseline",
-  "file_count": 902,
-  "total_bytes": 49434974,
-  "manifest_sha256": "c40bcc4a26ae4ec4a0280311ef28a81fdfdd5f37a7964ce639902fc283d0b4ba",
+  "file_count": 763,
+  "total_bytes": 56895287,
+  "file_count_previous_claim": 902,
+  "total_bytes_previous_claim": 49434974,
+  "known_prior_error": "此前记录 file_count=902, total_bytes=49434974；实测 file_count=763, total_bytes=56895287；差异原因：未明确排除规则、或扫描时点不同",
+  "exclusion_rules": [
+    ".git/",
+    "__pycache__/",
+    ".pytest_cache/",
+    ".dsh/",
+    "node_modules/",
+    "BASELINE_MANIFEST.json（自身不参与统计）"
+  ],
+  "by_extension": {
+    "": {
+      "count": 6,
+      "bytes": 1253
+    },
+    ".csv": {
+      "count": 81,
+      "bytes": 6074719
+    },
+    ".jpg": {
+      "count": 1,
+      "bytes": 17066
+    },
+    ".json": {
+      "count": 86,
+      "bytes": 2784215
+    },
+    ".log": {
+      "count": 4,
+      "bytes": 13356
+    },
+    ".md": {
+      "count": 274,
+      "bytes": 2097161
+    },
+    ".orig": {
+      "count": 1,
+      "bytes": 2669
+    },
+    ".pdf": {
+      "count": 6,
+      "bytes": 17331665
+    },
+    ".py": {
+      "count": 180,
+      "bytes": 1362402
+    },
+    ".sh": {
+      "count": 4,
+      "bytes": 11254
+    },
+    ".sha256": {
+      "count": 1,
+      "bytes": 35898
+    },
+    ".txt": {
+      "count": 48,
+      "bytes": 362277
+    },
+    ".xlsx": {
+      "count": 5,
+      "bytes": 9944199
+    },
+    ".xml": {
+      "count": 63,
+      "bytes": 9353648
+    },
+    ".xyz": {
+      "count": 1,
+      "bytes": 407688
+    },
+    ".zip": {
+      "count": 2,
+      "bytes": 7095817
+    }
+  },
+  "sample_sha256": [
+    {
+      "path": ".gitattributes",
+      "sha256": "f81f0788222c0fc6d8eab9a3ec6743983237c139514f6cd387df83d6484522d2",
+      "bytes": 185
+    },
+    {
+      "path": "agents\\ROLE_BRIEFS.md",
+      "sha256": "320e0ddbad24457b5b84ca7f256df7a1b512d5e4fa073f0eaca80976a662f260",
+      "bytes": 1367
+    },
+    {
+      "path": "agents\\SCHEDULE_PROMPTS.md",
+      "sha256": "6d1723d71f405521e03914aa9f6059a962b312bc34711546fc6f3975bcec2d22",
+      "bytes": 1132
+    },
+    {
+      "path": "agents\\START_PROMPT.md",
+      "sha256": "db9cab31be62400588ff0ba1d0332b4356b268679d724accae4f0c615abde933",
+      "bytes": 6573
+    },
+    {
+      "path": "agents\\toolProbe.2026-11-27.json",
+      "sha256": "bc4c60572dde2ab97e60d76f99ecc6be0a4cbf89edd0e174846d517e50dc1481",
+      "bytes": 3929
+    },
+    {
+      "path": "analyze_sample.py",
+      "sha256": "c099d0403cc2549993680c1e05e501bd557bbb9131a2fb628424f54a7aca8f1e",
+      "bytes": 3785
+    },
+    {
+      "path": "analyze_sample2.py",
+      "sha256": "ea321e16779a637a65e36ddfd1bca0fe680157ab73a53bc1cf71b18a3bf78b02",
+      "bytes": 3775
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "9847f70cca8f8d7ce534cff0045c498e8c6f6cb764797347f98073fdc0e5228f",
+      "bytes": 2051
+    },
+    {
+      "path": "check.txt",
+      "sha256": "762d0d20d4731ad2234e55cd55bcbf82b8c0abf46f57d07d0a941aa6765e3d22",
+      "bytes": 500
+    },
+    {
+      "path": "check_acid_type.py",
+      "sha256": "9596b9255b53ee78475c45f8b426585d748d939db64b78585217ed0dd728ac70",
+      "bytes": 1948
+    }
+  ],
   "blocked_items": [
-    "MANIFEST.sha256 has 9 mismatches with current tree (modified/untracked files)",
-    "sympy not installed; formula verification performed by sampling only",
-    "No CI/CD detected (.github/workflows missing)",
-    "No requirements.txt / environment.yml found",
-    "LICENSE type undetermined (file exists, 21 lines, but type not checked)"
+    "git tag p00-baseline 本地不存在（git tag -l 为空）",
+    "MANIFEST.sha256 历史存在 9 处不匹配（P00 审计时记录）",
+    "sympy 未安装，公式验证仅采样执行"
   ],
   "known_defects": [
-    "CALIBER_CARD missing in 21 early audit scripts (w1-w23)",
-    "Uncommitted changes in 7 tracked files and 11 untracked files",
-    "MANIFEST.sha256 out of sync with working tree",
-    "No automated tests in tests/ directory",
-    "No GitHub Actions CI",
-    "Missing sympy for formula verification",
-    "datasets/raw/ excluded from version control but contains data; no provenance metadata in manifest"
-  ]
+    "CALIBER_CARD missing in early audit scripts (w1-w23)",
+    "无 CI/CD (.github/workflows 缺失)",
+    "无 requirements.txt / environment.yml",
+    "datasets/raw/ 排除在版本控制外，无来源元数据",
+    "FORMULA_AUDIT.md 历史仅覆盖 169/448 条（见 FORMULA_AUDIT 修复）"
+  ],
+  "manifest_sha256": "ea273525419eca995f166a9ee4bd2c53ba87b1051dab5a7d7f6da71ce242ef04"
 }
