@@ -413,4 +413,8 @@
 | DEC-398 | **【C217 L-B 判定链完整】** 修正后链路: ①WLS 系数有值（ether_frac −1.032）; ②bootstrap 1998/2000 有效; ③**ICC 0.783 > 0.5** ⇒ 触发 §16 判定 #5' ⇒ **来源主导，不报 ether_frac 点估计**; ④报告须在 CI 旁注明「该 CI 不含 0 但被判定不可解释，不得作为醚氧效应证据」 | `outputs/c217/C217_LBC_REPORT.md`; DEC-394/396 | 待 auditor 修完数字（2026-11-30） |
 | DEC-399 | **【C217 三层结果汇总（当前）】** L-A: ref=5 单源，δ 全正（中位 +4.08）、85/91 含醚更偏重稀土，**但结构差为 −CH₂−O− 插入 + 金属浓度为占位 0 ⇒ 双重不可归因**; L-B: **ICC 0.783 ⇒ 来源主导，不可识别**; L-C: 含醚组 22 对/6 来源中位 −0.540 vs 无醚 33 对/13 来源中位 +0.215（方向与 L-A 一致但含醚来源仅 6 个）。**三层无一支持「醚氧有因果效应」** | `outputs/c217/`; `C217_LBC_REPORT.md` | 已汇总（2026-11-30） |
 
+| DEC-400 | **【ICC 修复合格】** auditor 已改用 `(MS_b−MS_w)/n0` 公式: ms_b 1.8223 / ms_w 0.1541 / n0 2.9968 / var_b **0.5567** / var_w 0.1541 / 重建 **0.7107** vs 实测方差 0.6792（偏差 **4.64% < 10%** 断言通过）/ **ICC = 0.7832**。bootstrap 1998/2000 | `outputs/c217/LB_RESULT.json` | ✅ 已修（2026-11-30） |
+| DEC-401 | **【C218 T3 两个候选均不成立】** ①`10.1039/d4gc01089b` 实为「hydrophobic deep eutectic solvents」分离稀土 —— DES 体系，非 single-vs-mixed 四值设计; ②litscout 把 PMCID `PMC12606718` 写进 doi 列，实为 "Polynuclear Complexes of Nd and Dy with N₂O₃…"（DOI `10.1021/acs.inorgchem.5c03477`）—— 配位化学论文，非萃取竞争实验。⇒ **T3 = NOT_FOUND**（C212 已确认现存 0 条，找不到属预期） | 本会话 OpenAlex/EPMC 核实 | 已核实（2026-11-30） |
+| DEC-402 | **【T3 判据已冻结】** 同一论文必须同时报告 ①A 单独 D_A ②B 单独 D_B ③A+B 共存时的 D_A 与 D_B —— **四值齐备**才算 single_mixed_match。只有 separation factor 或只有 mixed 条件的不算 | 本会话 team_message; `outputs/c218/` | 已冻结（2026-11-30） |
+
 模板：日期 / 决策 / 候选方案 / 证据 / 反证 / 风险 / 谁批准 / 复查条件。

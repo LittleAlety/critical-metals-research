@@ -58,17 +58,21 @@
     }
   },
   "icc": {
-    "between_var": 1.822251355257883,
-    "within_var": 0.1540542523372036,
-    "total_var": 0.6792274143677879,
-    "reconstruction": 1.9763056075950867,
-    "assertion": "abs(total - (between + within)) < 1e-6",
-    "icc": 0.9220493775126873
+    "ms_between": 1.8222513552578832,
+    "ms_within": 0.15405425233720363,
+    "n0": 2.996791443850267,
+    "var_between": 0.5566610603964438,
+    "var_within": 0.15405425233720363,
+    "sample_var": 0.6792274143677879,
+    "reconstruction": 0.7107153127336474,
+    "assertion": "abs(var_b+var_w - sample_var)/sample_var < 0.10 => 4.64%",
+    "icc": 0.7832405611964941
   },
   "interpretation": {
     "icc_threshold": 0.5,
     "icc_above_threshold": true,
     "verdict": "SOURCE_DOMINATED",
-    "note": "ICC=0.92 => 来源间方差占绝对主导，暴露效应不可识别"
-  }
+    "note": "ICC=0.78 => 来源间方差占绝对主导，暴露效应不可识别"
+  },
+  "ci_warning": "ether_frac bootstrap CI [-1.88, -0.07] 不含 0，但按预注册 §16 判定 #5'（ICC > 0.5 -> 来源主导），该区间被判定为不可解释，不得作为醚氧效应的证据。"
 }

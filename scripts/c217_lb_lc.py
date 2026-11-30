@@ -304,46 +304,47 @@ print(f"ci_lower = {ci_lower}")
 print(f"ci_upper = {ci_upper}")
 
 # ============================================================
-# 7. ICC（同一套方差分解，断言加得上）
+# 7. ICC（一元随机效应 ANOVA，方差分量公式）
 # ============================================================
 print()
 print("=== ICC ===")
 
 all_vals = []
-for ref, rows in ref_groups.items():
-    all_vals.extend([r['log_alpha'] for r in rows])
+ref_vals = defaultdict(list)
+for p in nd_dy_aligned:
+    ref_vals[p['reference']].append(p['log_alpha'])
+    all_vals.append(p['log_alpha'])
 
 overall_mean = sum(all_vals) / len(all_vals)
 n_total = len(all_vals)
-n_groups = len(ref_groups)
+n_groups = len(ref_vals)
 
-# 总方差（分子/分母用 n_total-1）
-total_var = sum((x - overall_mean)**2 for x in all_vals) / (n_total - 1)
+# SS / MS
+ss_between = sum(len(vs) * (statistics.mean(vs) - overall_mean)**2 for vs in ref_vals.values())
+ss_within = sum((x - statistics.mean(vs))**2 for vs in ref_vals.values() for x in vs)
+ms_between = ss_between / (n_groups - 1)
+ms_within = ss_within / (n_total - n_groups)
 
-# 来源间方差（between）
-between_sum = 0
-for ref, rows in ref_groups.items():
-    n_k = len(rows)
-    mean_k = sum(r['log_alpha'] for r in rows) / n_k
-    between_sum += n_k * (mean_k - overall_mean)**2
-between_var = between_sum / (n_groups - 1) if n_groups > 1 else 0
+# 有效样本量 n0 (非平衡设计)
+n0 = (n_total - sum(len(vs)**2 for vs in ref_vals.values()) / n_total) / (n_groups - 1)
 
-# 来源内方差（within）
-within_sum = 0
-for ref, rows in ref_groups.items():
-    mean_k = sum(r['log_alpha'] for r in rows) / len(rows)
-    within_sum += sum((r['log_alpha'] - mean_k)**2 for r in rows)
-within_var = within_sum / (n_total - n_groups) if n_total > n_groups else 0
+# 方差分量
+var_between = (ms_between - ms_within) / n0
+var_within = ms_within
 
-# 注意：between_var 和 within_var 用不同分母，不直接相加等于 total_var
-# ICC = between_var / (between_var + within_var) 是标准公式
-icc = between_var / (between_var + within_var) if (between_var + within_var) > 0 else 0
-recon = between_var + within_var  # 仅用于报告，不作断言
+# 断言：方差分量之和 ≈ 实测样本方差
+sample_var = statistics.variance(all_vals)
+recon = var_between + var_within
+assert abs(recon - sample_var) / sample_var < 0.10, \
+    f"方差分解不符: {recon:.4f} vs {sample_var:.4f} ({(recon-sample_var)/sample_var*100:.1f}%)"
 
-print(f"total_var = {total_var:.6f}")
-print(f"between_var = {between_var:.6f}")
-print(f"within_var = {within_var:.6f}")
-print(f"recon = {recon:.6f}")
+icc = var_between / (var_between + var_within) if (var_between + var_within) > 0 else 0
+
+print(f"SS_between = {ss_between:.4f}, df_b = {n_groups-1}, MS_between = {ms_between:.4f}")
+print(f"SS_within  = {ss_within:.4f}, df_w = {n_total-n_groups}, MS_within  = {ms_within:.4f}")
+print(f"n0 = {n0:.4f}")
+print(f"var_between = {var_between:.4f}, var_within = {var_within:.4f}")
+print(f"recon = {recon:.4f} (data sample_var = {sample_var:.4f})")
 print(f"ICC = {icc:.4f}")
 assert icc > 0.5, "ICC <= 0.5, 不应触发来源主导判定"
 print("ICC > 0.5 => 来源主导，暴露效应不可识别")
@@ -447,19 +448,23 @@ lb_result = {
         },
     },
     'icc': {
-        'between_var': float(between_var),
-        'within_var': float(within_var),
-        'total_var': float(total_var),
+        'ms_between': float(ms_between),
+        'ms_within': float(ms_within),
+        'n0': float(n0),
+        'var_between': float(var_between),
+        'var_within': float(var_within),
+        'sample_var': float(sample_var),
         'reconstruction': float(recon),
-        'assertion': 'abs(total - (between + within)) < 1e-6',
+        'assertion': f'abs(var_b+var_w - sample_var)/sample_var < 0.10 => {abs(recon - sample_var) / sample_var * 100:.2f}%',
         'icc': float(icc),
     },
     'interpretation': {
         'icc_threshold': 0.5,
         'icc_above_threshold': bool(icc > 0.5),
         'verdict': 'SOURCE_DOMINATED',
-        'note': 'ICC=0.92 => 来源间方差占绝对主导，暴露效应不可识别'
-    }
+        'note': 'ICC=0.78 => 来源间方差占绝对主导，暴露效应不可识别'
+    },
+    'ci_warning': 'ether_frac bootstrap CI [-1.88, -0.07] 不含 0，但按预注册 §16 判定 #5\'（ICC > 0.5 -> 来源主导），该区间被判定为不可解释，不得作为醚氧效应的证据。'
 }
 
 with open(OUT_DIR / 'LB_RESULT.json', 'w', encoding='utf-8') as f:
