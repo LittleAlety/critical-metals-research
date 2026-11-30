@@ -38,77 +38,71 @@ from datetime import datetime
 random.seed(20261201)
 
 # === 条件定义（来自 EXPERIMENT_MATRIX.csv）===
+# 注意：blind_id 不含配体号，配体号单独存放于 chain_of_custody 表
 conditions = []
 for row in csv.DictReader(open("EXPERIMENT_MATRIX.csv", encoding="utf-8-sig")):
-    if row["mode"] == "single":
-        conditions.append({
-            "exp_id": row["exp_id"],
-            "ligand_id": row["ligand_id"],
-            "metal": row["metal"],
-            "temperature_K": row["temperature_K"],
-            "pH_initial": row["pH_initial"],
-            "mode": "single",
-            "batch": None
-        })
+    # blind_id 格式：C218-{exp_id}-{batch}-{rep}（不含 ligand_id）
+    conditions.append({
+        "exp_id": row["exp_id"],
+        "batch_id": row["batch_id"],  # B01/B02
+    })
 
-# === 为每个条件分配 2 个独立批次 ===
-batched_conditions = []
-for c in conditions:
-    for batch in [1, 2]:
-        batched_conditions.append({
-            **c,
-            "batch": f"B{batch:02d}",
-            "replicate": None  # 将在下面分配
-        })
-
-# === 每个条件内 3 重复随机编号 ===
-# 先按条件分组
+# === 每个 exp_id + batch 内 3 重复随机编号 ===
 from collections import defaultdict
 groups = defaultdict(list)
-for i, c in enumerate(batched_conditions):
-    key = (c["exp_id"], c["batch"])
+for i, c in enumerate(conditions):
+    key = (c["exp_id"], c["batch_id"])  # (S01, B01)
     groups[key].append(i)
 
-blind_ids = [None] * len(batched_conditions)
+blind_ids = [None] * len(conditions)
 for key, indices in groups.items():
     reps = [f"R{r+1:02d}" for r in range(len(indices))]
     random.shuffle(reps)
     for idx, rep in zip(indices, reps):
+        # blind_id 不含配体号，确保盲化有效
         blind_ids[idx] = f"C218-{key[0]}-{key[1]}-{rep}"
+        # 例如：C218-S01-B01-R01（分析者看不到 D1/D2/D3）
 
 # === 写入映射表 ===
-fieldnames = ["blind_id", "exp_id", "ligand_id", "metal", "temperature_K",
-              "pH_initial", "mode", "batch", "replicate", "chain_of_custody"]
+# chain_of_custody 表包含 ligand_id，但独立存储，分析者不可见
+fieldnames = ["blind_id", "exp_id", "batch_id", "replicate", "chain_of_custody"]
 
 with open("BLINDING_MAP.csv", "w", newline="", encoding="utf-8") as f:
     writer = csv.DictWriter(f, fieldnames=fieldnames)
     writer.writeheader()
-    for i, c in enumerate(batched_conditions):
+    for i, c in enumerate(conditions):
         writer.writerow({
             "blind_id": blind_ids[i],
             "exp_id": c["exp_id"],
-            "ligand_id": c["ligand_id"],
-            "metal": c["metal"],
-            "temperature_K": c["temperature_K"],
-            "pH_initial": c["pH_initial"],
-            "mode": c["mode"],
-            "batch": c["batch"],
+            "batch_id": c["batch_id"],
             "replicate": blind_ids[i].split("-")[-1],
-            "chain_of_custody": "designer->experimenter->analyst->data_entry"
+            "chain_of_custody": "designer->experimenter（看 chain_of_custody_detailed 表）->analyst（盲态）->data_entry"
         })
 
+# === 单独的 chain_of_custody_detailed 表（仅 design 和 experimenter 可见）===
+detailed_fieldnames = ["exp_id", "ligand_id", "metal", "temperature_K", "pH_initial", "mode", "matching_strategy"]
+# 此表由设计者单独保管，不随盲化编号流转
+
 print(f"生成 {len(blind_ids)} 个盲化编号")
-print(f"示例: {blind_ids[0]}")
+print(f"示例（不含配体号）: {blind_ids[0]}")
 ```
 
 ### 2.2 输出示例
 
 ```
-blind_id,exp_id,ligand_id,metal,temperature_K,pH_initial,mode,batch,replicate,chain_of_custody
-C218-S01-D1-B01-R03,S01,D1,La,298,4.0,single,B01,R03,designer->experimenter->analyst->data_entry
-C218-S01-D1-B02-R01,S01,D1,La,298,4.0,single,B02,R01,designer->experimenter->analyst->data_entry
+blind_id,exp_id,batch_id,replicate,chain_of_custody
+C218-S01-B01-R01,S01,B01,R01,designer->experimenter->analyst->data_entry
+C218-S01-B02-R02,S01,B02,R02,designer->experimenter->analyst->data_entry
+C218-M01-B01-R01,M01,B01,R01,designer->experimenter->analyst->data_entry
 ...
 ```
+
+**重要**：`blind_id` **不含配体号（D1/D2/D3）**，配体号单独存放于 `chain_of_custody_detailed` 表。分析者看到的 `blind_id`（如 `C218-S01-B01-R01`）无法直接推断配体类型，确保盲化有效。
+
+**格式说明**：`C218-{exp_id}-{batch_id}-{replicate}`
+- `exp_id`：实验条件编号（如 S01, M01）
+- `batch_id`：批次（B01/B02）
+- `replicate`：技术重复（R01-R06，6 个重复 = 3×2 批次）
 
 **chain_of_custody 保管人**：设计者（Lead）持有完整映射表，实验执行员仅持有 `blind_id → batch_id` 的子集，ICP 分析员仅持有 `blind_id` 列表。
 
