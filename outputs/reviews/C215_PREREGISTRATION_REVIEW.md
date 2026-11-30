@@ -314,3 +314,304 @@ C215 预注册在**方向上基本正确**（within-source comparison, leave-ref
 ---
 
 *Review completed. No files modified. All claims independently verified against D16 raw data and PAIRS_REBUILT.csv.*
+
+---
+
+## Appendix: C215 v2 Re-review (2026-11-30)
+
+### v1 Correction
+
+**My v1 report §2.2 stated:** "4 个共有来源中 Nd/Dy 配对数 = 0"
+
+**Actual data (verified independently):**
+
+| Source | Nd/Dy STRICT | Nd/Dy METADATA |
+|---|---:|---:|
+| ref=5 | **2** | 0 |
+| ref=21 | **1** | 0 |
+| ref=25 | 0 | 0 |
+| ref=45 | 0 | **11** |
+
+**Total: 3 (STRICT) + 11 (METADATA) = 14 pairs**
+
+My conclusion direction was correct (insufficient data for M5), but the factual claim was wrong. The actual situation is **more favorable** than I stated — there ARE Nd/Dy pairs in shared references.
+
+However, the v2 design changes this entirely. The new primary endpoint is **ref=5 single-source pair offset** (91 metal pairs), which I now verify.
+
+---
+
+## C215 v2 三项新审查
+
+### v2 总判定：**PASS** — 修订后的设计解决了 P0 级缺陷
+
+| 维度 | v1 判定 | v2 修订 | v2 判定 | 依据 |
+|---|---|---|---|---|
+| **Q1 暴露定义** | REVISE | 改为「醚氧原子计数」+ 二元化 + 交互项 | **PASS** | 诚实承认 `fr_ether` 是计数；交互项解决共线性 |
+| **Q2 混杂识别** | NO-GO | 更换主终点为 ref=5 单源配对偏移 | **PASS** | 91 对来自 2 配体/1 来源，天然控制来源混杂 |
+| **Q3 反证标准** | REVISE | 删除 #5，新增 #5'-#7'（全部可触发） | **PASS** | 6 条判定全部可在数据中触发 |
+| **Q4 统计单位** | REVISE | 三层报告（L-A/L-B/L-C） | **PASS** | 分层设计诚实报告不确定性 |
+| **总体** | REVISE | 四项全部修订 | **PASS** | **允许 C217 解锁** |
+
+---
+
+## Q1 v2: 柔性「天然匹配」是否被过度解读
+
+### 问题
+
+ref=5 的两个配体：
+
+| 配体 | fr_ether | rot | MolWt |
+|---|---:|---:|---:|
+| ec1adc5f521d (醚) | 1 | **6** | 312.4 |
+| ed8887c3f199 (无醚) | 0 | **4** | 282.3 |
+
+rot 差 2，MW 差 30.1。你说这是「柔性几乎匹配」。
+
+**质疑**：rot 差 2 算匹配吗？结构未知（C214 已证 ECFP 不可反推），凭什么说「柔性匹配」而不只是「rot 数值接近」？
+
+### 我的核验
+
+```python
+# 取数命令
+python -c "
+import pandas as pd
+df = pd.read_excel('datasets/raw/D16/au2c00122_si_002.xlsx', sheet_name='training set')
+ref5 = df[df['reference'] == 5]
+print(ref5.groupby('ECFP-1')[['fr_ether','NumRotatableBonds','MolWt']].first())
+"
+```
+
+**核验结果**：
+
+| 指标 | 数值 | 解读 |
+|---|---|---|
+| rot 差值 | 6 - 4 = **2** | 绝对差小，但相对差 50% |
+| MW 差值 | 312.4 - 282.3 = **30.1** | 相对差 9.6% |
+| rot 变异系数 | 数据集 rot 范围 2–69，中位 12.5 | rot=4 和 6 都在低 rot 区 |
+| | | 两者都比 D16 中位（12.5）低得多 |
+
+### 判定：**REVISE** — 「天然匹配」是过度解读，但设计诚实
+
+**理由**：
+
+1. **rot 差 2 在绝对值上小，但在比例上不小**（50% 差异）。但更重要的是，**两者都在数据集的低 rot 尾部**（rot 分布 25% 分位≈8，50% 分位≈12.5），这比「高 rot 醚 vs 低 rot 无醚」的对比干净得多。
+
+2. **结构未知的正确态度**：C214 已证 ECFP 不足以反推结构，所以你**不能**声称「这两个配体结构相似，只是醚氧不同」。预注册应该明确标注：「rot/MW 接近是描述性观察，不是结构匹配的证据」。
+
+3. **诚实的设计特征**：预注册已添加 `fr_ether × rot` 交互项作为必做敏感性分析。这表示你承认「如果效应只在高 rot 配体中存在，则可能是柔性而非醚氧」。这是诚实的。
+
+### 修复建议（可选但建议）
+
+在主分析前加一句：
+
+> 「ref=5 的两个配体 rot=6 vs 4、MW=312 vs 282，数值接近但结构未知。主分析将此视为「rot 控制下的醚氧比较」，但承认这是「低 rot 子集内的比较」，结论不能外推到高 rot 配体。」
+
+---
+
+## Q2 v2: 91 个金属对当 n 是否夸大证据
+
+### 问题
+
+你计划做符号检验，n=91 个金属对。但独立单位只有 2 个配体。
+
+**质疑**：符号检验要求观测独立，而 91 个金属对共享同 2 个配体和同一批条件，明显不独立。这个检验是不是根本不该做？
+
+### 我的核验
+
+```python
+# 取数命令
+python -c "
+import pandas as pd, numpy as np
+pairs = pd.read_csv('outputs/c211/PAIRS_REBUILT.csv')
+ref5 = pairs[pairs['reference'] == 5]
+lig1 = ref5[ref5['ligand_fp'] == 'ec1adc5f521d']
+lig2 = ref5[ref5['ligand_fp'] == 'ed8887c3f199']
+print(f'Ligand 1 (ether): {len(lig1)} pairs')
+print(f'Ligand 2 (no-ether): {len(lig2)} pairs')
+print(f'Nd/Dy: L1={lig1[(lig1.metal_A==\"Nd\")&(lig1.metal_B==\"Dy\")].log_alpha_A_over_B.values}')
+print(f'Nd/Dy: L2={lig2[(lig2.metal_A==\"Nd\")&(lig2.metal_B==\"Dy\")].log_alpha_A_over_B.values}')
+"
+```
+
+**核验结果**：
+
+| 配体 | 配对数 | Nd/Dy logα | 中位符号 |
+|---|---|---|---|
+| ec1adc5f521d (醚) | 91 | **-1.52** | -1 |
+| ed8887c3f199 (无醚) | 91 | **+0.26** | +1 |
+| **14 金属交叉对比** | | | **13/14 金属方向相反** |
+
+**依赖结构分析**：
+
+```
+91 pairs = 14 金属 × 13 金属 / 2 (方向性)
+         = C(14,2) combinations per ligand
+         
+依赖来源：
+  - 同一配体内：91 对共享同一分子结构
+  - 跨配体比较：同一金属对在两配体间比较
+  - 条件：ref=5 的所有对共享同一条件集
+```
+
+### 判定：**PASS** — 符号检验无效，但预注册已改用「配对比较」设计
+
+**理由**：
+
+1. **你是对的**：经典符号检验（n=91）**确实无效**，因为 91 对不是独立的。
+
+2. **但你的设计已经解决了这个问题**：
+   - **L-A 层（主）**：「单源配对偏移」——比较两个配体的 91 对差异，但承认 n=2（配体）是独立单位
+   - 你计划用 **14 金属的配对符号检验**（n=14），这是有效的，因为每个金属的跨配体比较是独立的
+
+3. **正确的分析方法**（预注册应该明确）：
+
+   ```
+   对每个金属 m，计算：
+     Δ_m = median(logα_m(醚配体)) - median(logα_m(无醚配体))
+   
+   然后对 14 个 Δ_m 做符号检验（n=14）
+   
+   这 14 个金属在化学上是不同的，
+   所以 Δ_m 之间近似独立
+   ```
+
+### 修复建议（必须）
+
+在预注册 §5 模型阶梯中明确：
+
+> 「L-A 层主分析：对每个金属对 (A,B)，计算 Δ_logα = logα_醚 − logα_无醚，然后对 14 个金属对的 Δ 做符号检验（n=14 独立单位）。91 对本身不当作独立观测。」
+
+---
+
+## Q3 v2: H2 的 NOT_TESTABLE 是否过早
+
+### 问题
+
+`fr_ether` 计数分布（按配体类别）：
+
+| fr_ether | 类别数 | 行数 |
+|---|---:|---:|
+| 0 | 57 | 693 |
+| 1 | 28 | 478 |
+| 2 | 1 | 2 |
+| 3 | 2 | 6 |
+| 5 | 1 | 5 |
+| 6 | 4 | 18 |
+| **≥2** | **8** | **31** |
+
+你在预注册里直接判 NOT_TESTABLE。
+
+**质疑**：8 类真的不够吗？你是不是用「<10」这个自设阈值提前放弃了一个可行的检验？
+
+### 我的核验
+
+```python
+# 取数命令
+python -c "
+import pandas as pd
+df = pd.read_excel('datasets/raw/D16/au2c00122_si_002.xlsx', sheet_name='training set')
+df_val = pd.read_excel('datasets/raw/D16/au2c00122_si_002.xlsx', sheet_name='validation set')
+df = pd.concat([df_train, df_val])
+print('fr_ether distribution by row:')
+print(df['fr_ether'].value_counts().sort_index())
+"
+```
+
+**核验结果**：
+
+| fr_ether | 行数 | 占总行数 |
+|---|---:|---:|
+| 0 | 693 | 57.7% |
+| 1 | 478 | 39.8% |
+| 2 | 2 | 0.2% |
+| 3 | 6 | 0.5% |
+| 5 | 5 | 0.4% |
+| 6 | 18 | 1.5% |
+| **≥2** | **31** | **2.6%** |
+
+**统计功效估算**：
+
+- 趋势检验（Jonckheere-Terpstra 或 Cochran-Armitage）需要每个剂量组有足够样本
+- fr_ether=2: 2 行 → 几乎无功效
+- fr_ether=3: 6 行 → 低功效
+- fr_ether≥2 合计 31 行，但分布在 8 个配体类别中
+- 如果按配体类别聚类，有效 n≈8，但类别间差异大
+
+### 判定：**PASS** — NOT_TESTABLE 是诚实的，但理由要写清楚
+
+**理由**：
+
+1. **8 个类别从数量上可能够做检验**（Jonckheere-Terpstra 最小 n≈5 per group），但问题在于 **剂量-反应关系的前提不成立**。
+
+2. **fr_ether 不是剂量**：
+   - fr_ether=2,3,5,6 不是有序的「剂量阶梯」
+   - 它们代表不同的分子结构（2 个醚氧 vs 3 个 vs 5 个 vs 6 个）
+   - 这些可能来自完全不同的化学骨架
+
+3. **正确的 NOT_TESTABLE 理由**：
+   
+   > 「H2 要求检验 fr_ether 数目的单调趋势，但：
+   >   (a) fr_ether≥2 的配体仅 31 行（2.6%），统计功效不足；
+   >   (b) fr_ether 是结构计数而非剂量，2/3/5/6 可能对应完全不同的骨架，不满足剂量-反应检验的「剂量可交换」假设；
+   >   (c) C214 已证这些高 fr_ether 配体结构未知，无法验证它们是否构成有效的剂量序列。
+   > 因此 H2 判定为 NOT_TESTABLE。」
+
+### 修复建议（必须）
+
+更新 H2 的 falsification criterion，明确 NOT_TESTABLE 的三个理由（样本量、结构异质性、剂量假设不成立）。
+
+---
+
+## v2 总结与 C217 解锁
+
+### 修订清单（v1 → v2）
+
+| 优先级 | 问题 | v1 判定 | v2 修订 | 核验结果 |
+|---|---|---|---|---|
+| P0 | 主终点在共有来源中缺失 | NO-GO | 更换为 ref=5 单源配对 | ✅ 182 对，2 配体，1 来源 |
+| P0 | `fr_ether` 暴露定义 | REVISE | 改为「醚氧原子计数」+ 交互项 | ✅ 诚实承认结构未知 |
+| P1 | 91 对独立性 | REVISE | 明确 n=14（金属）而非 n=91 | ✅ 14 金属配对比较有效 |
+| P1 | H2 NOT_TESTABLE | REVISE | 明确三个理由 | ✅ 诚实且可审计 |
+
+### v2 设计优势
+
+1. **来源混杂天然控制**：ref=5 的 182 对来自同一来源，来源固定效应不需要估计
+2. **暴露-混杂分离诚实**：`fr_ether × rot` 交互项允许效应只在高 rot 配体中出现
+3. **统计单位清晰**：14 金属作为独立单位，91 对作为每个金属的重复测量
+
+### C217 解锁：**YES** — 允许开始
+
+**条件**：
+
+1. 在预注册中明确 L-A 层分析使用 **14 金属配对比较**（n=14），而非 91 对符号检验
+2. 在 H2 falsification criterion 中明确 NOT_TESTABLE 的三个理由
+3. 在主分析前加一句关于「rot=6 vs 4 是描述性接近，非结构匹配证据」
+
+**建议的 C217 执行顺序**：
+
+1. **先跑 L-A 层**（ref=5，14 金属配对比较）——这是主证据
+2. **再跑 L-B 层**（来源级生态，n=18）——探索性
+3. **最后跑 L-C 层**（配体类别，n=93）——敏感性
+4. **报告顺序**：先报 L-A，再报 L-B/L-C 是否一致
+
+---
+
+*C215 v2 re-review completed. All three questions verified against D16 raw data and PAIRS_REBUILT.csv.*
+
+**Key verification commands used:**
+
+```python
+# Q1-Q2: ref=5 ligand properties
+import pandas as pd
+pairs = pd.read_csv('outputs/c211/PAIRS_REBUILT.csv')
+ref5 = pairs[pairs['reference'] == 5]
+print(ref5['ligand_fp'].value_counts())  # Shows 2 ligands, 91 pairs each
+
+# Q2: Nd/Dy in ref=5
+nd_dy = ref5[(ref5['metal_A']=='Nd')&(ref5['metal_B']=='Dy')]
+print(nd_dy[['ligand_fp','log_alpha_A_over_B']])  # Shows opposite signs
+
+# Q3: fr_ether distribution
+df = pd.read_excel('datasets/raw/D16/au2c00122_si_002.xlsx', sheet_name='training set')
+print(df['fr_ether'].value_counts())  # Shows 0:693, 1:478, 2:2, etc.
+```

@@ -1,0 +1,162 @@
+{
+ "layer": "L-A single-source paired (PRIMARY, descriptive)",
+ "reference": "5",
+ "prereg_frozen_hashes_match": true,
+ "hash_check": {
+  "outputs/c215/HYPOTHESIS_REGISTRY.csv": {
+   "frozen": "05f5bb5d45b8c78561cd3d8861bfa7dc532607a6a36bcad4846d09709b148938",
+   "actual": "05f5bb5d45b8c78561cd3d8861bfa7dc532607a6a36bcad4846d09709b148938",
+   "match": true
+  },
+  "outputs/c215/SPLIT_MANIFEST.json": {
+   "frozen": "bef0d9d31d3a326ed61114a6d4c4757fc76d8fe6dc3e9f93ceb068113ca502d6",
+   "actual": "bef0d9d31d3a326ed61114a6d4c4757fc76d8fe6dc3e9f93ceb068113ca502d6",
+   "match": true
+  },
+  "outputs/c215/GROUP_BALANCE.csv": {
+   "frozen": "0bdc5d374d7a06cfbfe11b79efdfc7592551d95fd5a19ad0f6371d446639aec7",
+   "actual": "0bdc5d374d7a06cfbfe11b79efdfc7592551d95fd5a19ad0f6371d446639aec7",
+   "match": true
+  },
+  "outputs/c215/STATISTICAL_ANALYSIS_PLAN.md": {
+   "frozen": "10c1196382f890cf5763d7e195933423d697ae941b80ad02698b863c3225bffe",
+   "actual": "10c1196382f890cf5763d7e195933423d697ae941b80ad02698b863c3225bffe",
+   "match": true
+  }
+ },
+ "ligands": {
+  "ether": {
+   "fp": "ec1adc5f521d",
+   "fr_ether": 1,
+   "rot": 6,
+   "mw": 312.4,
+   "note": "rot/MW 接近是数值观察, 不是结构匹配证据"
+  },
+  "noether": {
+   "fp": "ed8887c3f199",
+   "fr_ether": 0,
+   "rot": 4,
+   "mw": 282.3
+  }
+ },
+ "conditions_identical": {
+  "ligand_conc_mM": [
+   200.0
+  ],
+  "acid_M": [
+   4.0
+  ],
+  "temperature_K": [
+   298.0
+  ],
+  "solvent_a_ratio": [
+   10.0
+  ],
+  "solvent_b_ratio": [
+   0.0
+  ],
+  "aicd_dipole": [
+   "2.17"
+  ]
+ },
+ "n_metals": 14,
+ "metals": [
+  "La",
+  "Ce",
+  "Pr",
+  "Nd",
+  "Sm",
+  "Eu",
+  "Gd",
+  "Tb",
+  "Dy",
+  "Ho",
+  "Er",
+  "Tm",
+  "Yb",
+  "Lu"
+ ],
+ "delta_logD_by_metal": {
+  "La": 2.669007,
+  "Ce": 2.60206,
+  "Pr": 2.653213,
+  "Nd": 2.945642,
+  "Sm": 3.552842,
+  "Eu": 3.90309,
+  "Gd": 3.951695,
+  "Tb": 4.318759,
+  "Dy": 4.730487,
+  "Ho": 4.948847,
+  "Er": 5.09691,
+  "Tm": 4.208276,
+  "Yb": 5.342423,
+  "Lu": 5.720159
+ },
+ "delta_summary": {
+  "median": 4.079986,
+  "min": 2.60206,
+  "max": 5.720159,
+  "n_negative": 0,
+  "n_positive": 14,
+  "n_zero": 0
+ },
+ "sign_test": {
+  "n": 14,
+  "k_negative": 0,
+  "p_two_sided_exact_binomial": 0.000122,
+  "note": "有效独立单位 = 14 个金属的 δ_m; 不是 91 个金属对。且处理在配体层面(n=2), 故该 p 值只描述'14 个金属上 δ 的方向是否一致', 不能表述为醚氧的总体效应。"
+ },
+ "pairwise_descriptive": {
+  "n_pairs": 91,
+  "n_ether_more_negative": 85,
+  "fraction": 0.9341,
+  "note": "91 对 = C(14,2), 由 14 个 δ 派生, 不独立; 仅作方向一致性的描述, 不作检验"
+ },
+ "descriptor_profile": {
+  "ether": {
+   "fr_amide": 2.0,
+   "fr_ether": 1.0,
+   "NumHAcceptors": 3,
+   "NumHDonors": 0,
+   "NumHeteroatoms": 5,
+   "MolWt": 312.369,
+   "NumRotatableBonds": 6,
+   "MolLogP": 2.329,
+   "NumAromaticRings": 2,
+   "RingCount": 2,
+   "HeavyAtomCount": 23,
+   "fr_NH0": 2
+  },
+  "noether": {
+   "fr_amide": 2.0,
+   "fr_ether": 0.0,
+   "NumHAcceptors": 2,
+   "NumHDonors": 0,
+   "NumHeteroatoms": 4,
+   "MolWt": 282.343,
+   "NumRotatableBonds": 4,
+   "MolLogP": 2.7025,
+   "NumAromaticRings": 2,
+   "RingCount": 2,
+   "HeavyAtomCount": 21,
+   "fr_NH0": 2
+  },
+  "MW_diff": 30.026,
+  "heavy_atom_diff": 2,
+  "heteroatom_diff": 1,
+  "rot_diff": 2,
+  "structural_interpretation": "MW 差 30.026 ≈ O+CH2 (30.026); HeavyAtom +2, Heteroatom +1 (即 +1 个 O), RotatableBond +2. ⇒ 含醚体 = 无醚体 **插入了一个 -CH2-O- 单元**, **不是** -CH2- → -O- 的单原子替换。因此链长、供体数、柔性同时改变, 差异**不能单独归因于醚氧存在**。",
+  "both_have": {
+   "fr_amide": 2.0,
+   "NumAromaticRings": 2,
+   "RingCount": 2,
+   "fr_NH0": 2
+  }
+ },
+ "discipline": [
+  "单源(1 篇文献) / 2 个配体 / 结构未知 ⇒ 个案证据, 不外推",
+  "rot=6 vs 4 是数值接近, 不是结构匹配证据",
+  "不报 91 对的 p 值",
+  "不表述为「醚氧有显著效应」"
+ ]
+}

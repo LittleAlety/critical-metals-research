@@ -9,7 +9,7 @@
   "outputs/c215/HYPOTHESIS_REGISTRY.csv": "05f5bb5d45b8c78561cd3d8861bfa7dc532607a6a36bcad4846d09709b148938",
   "outputs/c215/SPLIT_MANIFEST.json": "bef0d9d31d3a326ed61114a6d4c4757fc76d8fe6dc3e9f93ceb068113ca502d6",
   "outputs/c215/GROUP_BALANCE.csv": "0bdc5d374d7a06cfbfe11b79efdfc7592551d95fd5a19ad0f6371d446639aec7",
-  "outputs/c215/STATISTICAL_ANALYSIS_PLAN.md": "4113eb3e871e089d892fece53e88f24fdef38da1e3bf590a5184d63f62afbbe4"
+  "outputs/c215/STATISTICAL_ANALYSIS_PLAN.md": "10c1196382f890cf5763d7e195933423d697ae941b80ad02698b863c3225bffe"
  },
  "group_sizes": {
   "n_ecfp_classes": 93,
