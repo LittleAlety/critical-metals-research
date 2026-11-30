@@ -1,9 +1,7 @@
-design_id,scaffold,bridge_atom,smiles,MW,rot,commercially_available,lit_reported,note
-D1,malonamide (tetraoctyl),CH2,CCCCN(C(=O)CC(=O)N(CCCC))CCCC,270.42,11,YES,YES,"稳定; rot 差满足; MW 差不符合单原子替换期望"
-D2,diglycolamide (tetraoctyl),O,CCCCN(C(=O)COC(=O)N(CCCC))CCCC,286.42,11,YES,YES,"稳定 (TODGA); rot 差满足; MW 差不符合单原子替换期望"
-D3,dithiomalonamide (tetraoctyl),S,CCCCN(C(=O)CSC(=O)N(CCCC))CCCC,302.48,11,NO,NO,"需合成; rot 差满足; MW 差不符合单原子替换期望"
-D4,N,N-dimethyl-2-methylacetamide (DMAc),CH2,CN(C)C(=O)C,87.12,0,YES,YES,"稳定; rot=0; MW 差不符合单原子替换期望"
-D5,N,N-dimethyl-2-methoxyacetamide (DMMA),O,CN(C)C(=O)COC,117.15,2,UNKNOWN,NO,"需确认商业可得; rot 差=2; MW 差不符合单原子替换期望"
-D6,N,N-dimethyl-2-(methylthio)acetamide (DMTA),S,CN(C)C(=O)CSC,133.22,2,NO,NO,"需合成; rot 差=2; MW 差不符合单原子替换期望"
-D7,bis(2,4,4-trimethylpentyl)phosphinic acid (Cyanex 272),P=O,CC(C)CCCC(C)CCP(=O)(O)CC(C)CCCC(C)C,332.51,13,YES,YES,"稳定; 只有 P=O 和 P=S 两个, 不是三个"
-D8,bis(2,4,4-trimethylpentyl)dithiophosphinic acid (Cyanex 301),P=S,CC(C)CCCC(C)CCP(=S)(S)CC(C)CCCC(C)C,364.65,13,YES,YES,"稳定; 只有 P=O 和 P=S 两个, 不是三个"
+design_id,scaffold,bridge_atom,smiles,formula,MW,rot,commercially_available,lit_reported,verified,note
+D1,Cyanex 272 (phosphinic acid),P=O,CC(C)(C)CC(C)CP(=O)(O)CC(C)CC(C)(C)C,C16H35O2P,290.43,6,YES,YES,YES,"rdkit verified: C16H35O2P MW=290.43 rot=6"
+D2,Cyanex 302 (monothiophosphinic acid),P=O+S,CC(C)(C)CC(C)CP(=O)(S)CC(C)CC(C)(C)C,C16H35OPS,306.50,6,YES,YES,YES,"rdkit verified: C16H35OPS MW=306.50 rot=6; MW diff vs 272 = +16.07 (expected +16.06)"
+D3,Cyanex 301 (dithiophosphinic acid),P=S+S,CC(C)(C)CC(C)CP(=S)(S)CC(C)CC(C)(C)C,C16H35PS2,322.56,6,YES,YES,YES,"rdkit verified: C16H35PS2 MW=322.56 rot=6; MW diff vs 302 = +16.07 (expected +16.06); rot diff = 0"
+REF1,TODGA (diglycolamide),O-CH2,CCCCCCCCN(C(=O)COCC(=O)N(CCCCCCCC))CCCCCCCC,C28H56N2O3,468.77,25,YES,YES,YES,"rdkit verified: C28H56N2O3 MW=468.77 rot=25; reference for comparison"
+REF2,Malonamide (tetraoctyl),CH2-CH2,CCCCCCCCN(C(=O)CC(=O)N(CCCCCCCC))CCCCCCCC,C27H54N2O2,438.74,23,YES,YES,YES,"rdkit verified: C27H54N2O2 MW=438.74 rot=23; reference for comparison; TODGA-Malonamide MW diff = +30.03"
+NA1,Malonamide bridge replacement,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,"NEGATIVE CONCLUSION: malonamide (−CH2−CH2−) bridge replaced by −O− or −S− yields acid anhydride or thioanhydride (R−CO−O−CO−R or R−CO−S−CO−R), which hydrolyzes in aqueous/acid conditions. NOT usable as extractants."
