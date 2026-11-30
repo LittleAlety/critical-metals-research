@@ -1,0 +1,560 @@
+{
+"dc2bf8764570": {
+"fr_amide": 2,
+"fr_ether": 0,
+"MolWt": 345.402,
+"NumHDonors": 0
+},
+"647ad106e181": {
+"fr_amide": 0,
+"fr_ether": 0,
+"MolWt": 787.02,
+"NumHDonors": 0
+},
+"8f7d6a30323c": {
+"fr_amide": 2,
+"fr_ether": 0,
+"MolWt": 618.866,
+"NumHDonors": 0
+},
+"b030b0c95421": {
+"fr_amide": 2,
+"fr_ether": 0,
+"MolWt": 715.124,
+"NumHDonors": 0
+},
+"ec1adc5f521d": {
+"fr_amide": 2,
+"fr_ether": 1,
+"MolWt": 312.369,
+"NumHDonors": 0
+},
+"a7761b4b006f": {
+"fr_amide": 2,
+"fr_ether": 1,
+"MolWt": 356.551,
+"NumHDonors": 0
+},
+"1e2d16e95cb8": {
+"fr_amide": 2,
+"fr_ether": 1,
+"MolWt": 356.551,
+"NumHDonors": 0
+},
+"10f304e9b0f0": {
+"fr_amide": 2,
+"fr_ether": 1,
+"MolWt": 468.767,
+"NumHDonors": 0
+},
+"2cc4afc0a4c5": {
+"fr_amide": 2,
+"fr_ether": 1,
+"MolWt": 384.605,
+"NumHDonors": 0
+},
+"dd99c5137758": {
+"fr_amide": 2,
+"fr_ether": 1,
+"MolWt": 468.767,
+"NumHDonors": 0
+},
+"d5ee6bfc1e67": {
+"fr_amide": 2,
+"fr_ether": 1,
+"MolWt": 609.037,
+"NumHDonors": 0
+},
+"dae0c1427494": {
+"fr_amide": 2,
+"fr_ether": 1,
+"MolWt": 609.037,
+"NumHDonors": 0
+},
+"ed8887c3f199": {
+"fr_amide": 2,
+"fr_ether": 0,
+"MolWt": 282.343,
+"NumHDonors": 0
+},
+"61e0683f847f": {
+"fr_amide": 0,
+"fr_ether": 0,
+"MolWt": 266.318,
+"NumHDonors": 1
+},
+"d9a3b665a7a6": {
+"fr_amide": 2,
+"fr_ether": 1,
+"MolWt": 482.794,
+"NumHDonors": 0
+},
+"c4bdaea93517": {
+"fr_amide": 0,
+"fr_ether": 0,
+"MolWt": 453.594,
+"NumHDonors": 0
+},
+"6dc656433c34": {
+"fr_amide": 2,
+"fr_ether": 0,
+"MolWt": 450.542,
+"NumHDonors": 0
+},
+"187871b68fa3": {
+"fr_amide": 2,
+"fr_ether": 0,
+"MolWt": 506.65,
+"NumHDonors": 0
+},
+"04db80cf2fe1": {
+"fr_amide": 2,
+"fr_ether": 0,
+"MolWt": 506.65,
+"NumHDonors": 0
+},
+"b7d005b8c52c": {
+"fr_amide": 2,
+"fr_ether": 0,
+"MolWt": 506.65,
+"NumHDonors": 0
+},
+"c2a019491cd5": {
+"fr_amide": 1,
+"fr_ether": 0,
+"MolWt": 447.667,
+"NumHDonors": 0
+},
+"fe8eabd1c9be": {
+"fr_amide": 1,
+"fr_ether": 0,
+"MolWt": 425.576,
+"NumHDonors": 0
+},
+"4bc33c7f1ea1": {
+"fr_amide": 1,
+"fr_ether": 0,
+"MolWt": 439.603,
+"NumHDonors": 0
+},
+"7d2a6b0f256b": {
+"fr_amide": 2,
+"fr_ether": 0,
+"MolWt": 698.996,
+"NumHDonors": 0
+},
+"68c946332fe8": {
+"fr_amide": 2,
+"fr_ether": 0,
+"MolWt": 670.942,
+"NumHDonors": 0
+},
+"9de4aacda88e": {
+"fr_amide": 0,
+"fr_ether": 0,
+"MolWt": 405.55,
+"NumHDonors": 0
+},
+"e117ee569efe": {
+"fr_amide": 0,
+"fr_ether": 0,
+"MolWt": 594.852,
+"NumHDonors": 0
+},
+"4f0f375f029f": {
+"fr_amide": 4,
+"fr_ether": 0,
+"MolWt": 755.186,
+"NumHDonors": 0
+},
+"591b13861851": {
+"fr_amide": 0,
+"fr_ether": 0,
+"MolWt": 667.981,
+"NumHDonors": 0
+},
+"9f5b8309626e": {
+"fr_amide": 2,
+"fr_ether": 0,
+"MolWt": 340.552,
+"NumHDonors": 0
+},
+"974db47a962e": {
+"fr_amide": 2,
+"fr_ether": 0,
+"MolWt": 530.672,
+"NumHDonors": 0
+},
+"d319e1e9ebc6": {
+"fr_amide": 2,
+"fr_ether": 0,
+"MolWt": 490.692,
+"NumHDonors": 0
+},
+"2e017f70d926": {
+"fr_amide": 0,
+"fr_ether": 0,
+"MolWt": 278.261,
+"NumHDonors": 4
+},
+"8f5c3b0cb6fc": {
+"fr_amide": 0,
+"fr_ether": 0,
+"MolWt": 346.336,
+"NumHDonors": 4
+},
+"5327a5fa0c62": {
+"fr_amide": 2,
+"fr_ether": 0,
+"MolWt": 401.51,
+"NumHDonors": 0
+},
+"7b52f68dedd6": {
+"fr_amide": 2,
+"fr_ether": 0,
+"MolWt": 401.51,
+"NumHDonors": 0
+},
+"55f1fea19cb6": {
+"fr_amide": 2,
+"fr_ether": 0,
+"MolWt": 401.51,
+"NumHDonors": 0
+},
+"483254d904d5": {
+"fr_amide": 2,
+"fr_ether": 0,
+"MolWt": 448.566,
+"NumHDonors": 0
+},
+"a8a7126d425d": {
+"fr_amide": 2,
+"fr_ether": 1,
+"MolWt": 440.713,
+"NumHDonors": 0
+},
+"30e757a34f85": {
+"fr_amide": 3,
+"fr_ether": 0,
+"MolWt": 861.483,
+"NumHDonors": 0
+},
+"b0fe0a12d8d0": {
+"fr_amide": 0,
+"fr_ether": 0,
+"MolWt": 302.238,
+"NumHDonors": 5
+},
+"d8b3227aa2cf": {
+"fr_amide": 2,
+"fr_ether": 1,
+"MolWt": 524.875,
+"NumHDonors": 0
+},
+"169d7fb5388a": {
+"fr_amide": 2,
+"fr_ether": 1,
+"MolWt": 552.929,
+"NumHDonors": 0
+},
+"2c66a13ec71f": {
+"fr_amide": 2,
+"fr_ether": 1,
+"MolWt": 580.983,
+"NumHDonors": 0
+},
+"b4d9bf7bebe7": {
+"fr_amide": 1,
+"fr_ether": 0,
+"MolWt": 407.579,
+"NumHDonors": 0
+},
+"d00d7c68ce41": {
+"fr_amide": 2,
+"fr_ether": 1,
+"MolWt": 370.578,
+"NumHDonors": 0
+},
+"704e8a2a4f49": {
+"fr_amide": 2,
+"fr_ether": 0,
+"MolWt": 242.363,
+"NumHDonors": 0
+},
+"9a1456964da4": {
+"fr_amide": 2,
+"fr_ether": 0,
+"MolWt": 438.741,
+"NumHDonors": 0
+},
+"438a8b110d3c": {
+"fr_amide": 2,
+"fr_ether": 0,
+"MolWt": 354.579,
+"NumHDonors": 0
+},
+"f8001341509a": {
+"fr_amide": 2,
+"fr_ether": 0,
+"MolWt": 438.741,
+"NumHDonors": 0
+},
+"5e2f48e08b9f": {
+"fr_amide": 2,
+"fr_ether": 0,
+"MolWt": 326.525,
+"NumHDonors": 0
+},
+"768f9a29ea37": {
+"fr_amide": 2,
+"fr_ether": 0,
+"MolWt": 273.336,
+"NumHDonors": 0
+},
+"03bb325de96b": {
+"fr_amide": 2,
+"fr_ether": 0,
+"MolWt": 350.422,
+"NumHDonors": 0
+},
+"73892e95e6a5": {
+"fr_amide": 2,
+"fr_ether": 0,
+"MolWt": 374.444,
+"NumHDonors": 0
+},
+"708565581ca5": {
+"fr_amide": 0,
+"fr_ether": 0,
+"MolWt": 580.564,
+"NumHDonors": 0
+},
+"17453cebc990": {
+"fr_amide": 0,
+"fr_ether": 0,
+"MolWt": 564.6,
+"NumHDonors": 0
+},
+"73bc0612b653": {
+"fr_amide": 0,
+"fr_ether": 0,
+"MolWt": 424.552,
+"NumHDonors": 2
+},
+"7de3429f1a33": {
+"fr_amide": 0,
+"fr_ether": 0,
+"MolWt": 424.552,
+"NumHDonors": 2
+},
+"6fbd160bf180": {
+"fr_amide": 0,
+"fr_ether": 0,
+"MolWt": 536.768,
+"NumHDonors": 2
+},
+"3cef1f35f682": {
+"fr_amide": 2,
+"fr_ether": 0,
+"MolWt": 443.334,
+"NumHDonors": 0
+},
+"467d4af6a456": {
+"fr_amide": 2,
+"fr_ether": 0,
+"MolWt": 471.388,
+"NumHDonors": 0
+},
+"9351a209f948": {
+"fr_amide": 2,
+"fr_ether": 0,
+"MolWt": 567.476,
+"NumHDonors": 0
+},
+"dcf5e32e7277": {
+"fr_amide": 0,
+"fr_ether": 0,
+"MolWt": 635.51,
+"NumHDonors": 0
+},
+"6f0ac749e830": {
+"fr_amide": 0,
+"fr_ether": 0,
+"MolWt": 534.712,
+"NumHDonors": 0
+},
+"433139e2c095": {
+"fr_amide": 1,
+"fr_ether": 0,
+"MolWt": 341.414,
+"NumHDonors": 0
+},
+"ed80de2a4c1b": {
+"fr_amide": 2,
+"fr_ether": 1,
+"MolWt": 412.659,
+"NumHDonors": 0
+},
+"ee8f3151407f": {
+"fr_amide": 2,
+"fr_ether": 1,
+"MolWt": 580.983,
+"NumHDonors": 0
+},
+"9086a10c6b75": {
+"fr_amide": 0,
+"fr_ether": 0,
+"MolWt": 452.384,
+"NumHDonors": 0
+},
+"f00ad9400dff": {
+"fr_amide": 4,
+"fr_ether": 3,
+"MolWt": 1267.962,
+"NumHDonors": 3
+},
+"31f9e763323d": {
+"fr_amide": 9,
+"fr_ether": 3,
+"MolWt": 1354.956,
+"NumHDonors": 6
+},
+"c7eb9d4191b1": {
+"fr_amide": 6,
+"fr_ether": 6,
+"MolWt": 1315.959,
+"NumHDonors": 3
+},
+"4c3f13f76a0e": {
+"fr_amide": 2,
+"fr_ether": 1,
+"MolWt": 354.535,
+"NumHDonors": 0
+},
+"ec4a0fd79041": {
+"fr_amide": 2,
+"fr_ether": 1,
+"MolWt": 368.562,
+"NumHDonors": 0
+},
+"20919f1f7b2d": {
+"fr_amide": 2,
+"fr_ether": 2,
+"MolWt": 370.534,
+"NumHDonors": 0
+},
+"8f1c876953a9": {
+"fr_amide": 1,
+"fr_ether": 0,
+"MolWt": 277.364,
+"NumHDonors": 1
+},
+"e227406215f0": {
+"fr_amide": 0,
+"fr_ether": 6,
+"MolWt": 264.318,
+"NumHDonors": 0
+},
+"3a2e8d8d77df": {
+"fr_amide": 0,
+"fr_ether": 6,
+"MolWt": 372.502,
+"NumHDonors": 0
+},
+"6951d1d7c90b": {
+"fr_amide": 0,
+"fr_ether": 6,
+"MolWt": 360.406,
+"NumHDonors": 0
+},
+"2d885ccce057": {
+"fr_amide": 0,
+"fr_ether": 5,
+"MolWt": 393.439,
+"NumHDonors": 0
+},
+"b9610897e7ba": {
+"fr_amide": 0,
+"fr_ether": 0,
+"MolWt": 360.397,
+"NumHDonors": 0
+},
+"a9f2bd3d156c": {
+"fr_amide": 0,
+"fr_ether": 0,
+"MolWt": 540.584,
+"NumHDonors": 0
+},
+"1524e400a2d5": {
+"fr_amide": 2,
+"fr_ether": 0,
+"MolWt": 502.618,
+"NumHDonors": 0
+},
+"becd5b47f834": {
+"fr_amide": 2,
+"fr_ether": 1,
+"MolWt": 580.983,
+"NumHDonors": 0
+},
+"e32837e3cbc9": {
+"fr_amide": 2,
+"fr_ether": 1,
+"MolWt": 384.605,
+"NumHDonors": 0
+},
+"c344b78f8c3a": {
+"fr_amide": 2,
+"fr_ether": 1,
+"MolWt": 552.929,
+"NumHDonors": 0
+},
+"98a653c3ee9f": {
+"fr_amide": 2,
+"fr_ether": 1,
+"MolWt": 496.821,
+"NumHDonors": 0
+},
+"babeac8363a4": {
+"fr_amide": 2,
+"fr_ether": 1,
+"MolWt": 384.605,
+"NumHDonors": 0
+},
+"b165500332ce": {
+"fr_amide": 2,
+"fr_ether": 1,
+"MolWt": 482.794,
+"NumHDonors": 0
+},
+"6ac17aa3f15c": {
+"fr_amide": 2,
+"fr_ether": 1,
+"MolWt": 609.037,
+"NumHDonors": 0
+},
+"f2bed72f0f3b": {
+"fr_amide": 2,
+"fr_ether": 1,
+"MolWt": 749.307,
+"NumHDonors": 0
+},
+"7ea920421b75": {
+"fr_amide": 2,
+"fr_ether": 1,
+"MolWt": 693.199,
+"NumHDonors": 0
+},
+"8a4cafe5b89e": {
+"fr_amide": 2,
+"fr_ether": 1,
+"MolWt": 669.139,
+"NumHDonors": 0
+},
+"5ac12dcbece2": {
+"fr_amide": 2,
+"fr_ether": 0,
+"MolWt": 539.422,
+"NumHDonors": 0
+}
+}
