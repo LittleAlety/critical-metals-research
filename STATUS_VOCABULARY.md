@@ -52,3 +52,60 @@
 ## 四、一句话
 
 > **6 个状态够用。细分信息放进附注字段，不要靠新造状态词表达。**
+
+---
+
+## 附录（2026-12-01 R93）：实际使用的全仓扫描结果
+
+用 `scripts/check_status_words.py` 扫 **149 份文档**（排除 `_deprecated*`），
+共发现 **213 次、23 个非官方大写词**。
+
+**但其中大部分不是「状态判定违规」** —— 需要按领域分类。
+
+### A. 属于其它合法领域（不算违规，各自有独立词表）
+
+| 词 | 次数 | 所属领域 |
+|---|---:|---|
+| `N/A` / `NA` | 34 | **表格空值占位**（不是状态） |
+| `REJECT` / `PASS_WITH_WARNING` | 41 | **P04 抽取校验的独立三值制**（PASS / PASS_WITH_WARNING / REJECT） |
+| `PROPOSAL` | 13 | **文档状态横幅**（`STATUS: PROPOSAL — 未经批准不得执行`） |
+| `PENDING` | 13 | **审批状态**（`USER_APPROVAL` / 预注册签署栏） |
+| `EXPLORATORY` | 14 | **假设角色标注**（H6 的 `role` 字段） |
+| `COMPUTABLE` / `NOT_COMPUTABLE` | 14 | **决策指标的「可计算性」标注** |
+| `NEEDS_VERIFICATION` | 6 | reviewer 的中间态 |
+| `ACCEPT` | 2 | 代码/方案的采纳动作 |
+| `FAILED_TO_SELECT` | 1 | 决策指标结论 |
+
+**⇒ 这一组共 138 次，是**不同字段类型**，不适用 6 种任务状态词表。**
+
+### B. 真正的历史遗留状态词（应映射为 6 种官方状态）
+
+| 词 | 次数 | 应映射为 |
+|---|---:|---|
+| `NOT_FEASIBLE` | 23 | `NOT_TESTABLE` |
+| `NOT_SUPPORTED` | 11 | `NOT_TESTABLE` |
+| `R2_PARTIAL` | 8 | `REVISE` |
+| `PREVIOUSLY_VERIFIED` | 8 | `PASS` |
+| `PARTIAL_ANSWER` | 5 | `REVISE` |
+| `PASS_WITH_NOTE` | 5 | `PASS` |
+| `UNESTIMABLE` | 4 | `NOT_TESTABLE` |
+| `PASS_WITH_SCOPE_ERROR` | 4 | `PASS`（scope 写在正文） |
+| `NOT_IDENTIFIABLE` | 3 | `NOT_TESTABLE` |
+| `ACCEPT_WITH_CONDITIONS` | 3 | `PASS` |
+| `PASS_WITH_CAVEAT` | 1 | `PASS` |
+| **合计** | **75** | — |
+
+**⇒ 真正的历史遗留只有 75 次（不是 213），且全部已在 §二 的映射表中。**
+
+### B 的处置（不变）
+
+按 §三 第 4 条：**历史文件不追溯重写**。
+理由：改动 75 处会引入新错误风险，而映射表已能让读者正确理解。
+
+### 复核方式
+
+```
+python scripts/check_status_words.py
+```
+
+**输出会列出全部非官方词及其次数；对照本附录即可判断属于 A 类（合法领域）还是 B 类（历史遗留）。**
