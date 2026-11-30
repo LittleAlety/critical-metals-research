@@ -205,3 +205,52 @@ export PYTHONIOENCODING=utf-8
 "$PY" scripts/c213_targeted.py        # → TARGETED_DATA_ACQUISITION.csv, GAP_ANALYSIS.md, BLOCKED_ACCESS_LOG.md
 "$PY" scripts/c213_attempt_fetch.py   # → ATTEMPT_LOG.csv, fulltext/*.xml
 ```
+
+---
+
+## 7. 补充：G1 检索命中中确实存在「可能无醚」的候选（修订 §2.4）
+
+在复核 `SOURCE_NOTES/G1.md` 的 13 条命中时发现，其中**有多条 malonamide / diamide 类文献**，
+这类配体**不含醚氧**（malonamide 是 `R2N-CO-CH2-CO-NR2`，两个羰基之间是亚甲基而非醚氧）。
+这与 DGA（`R2N-CO-CH2-O-CH2-CO-NR2`，中间有醚氧）形成**天然的 matched pair**。
+
+| DOI | 标题关键词 | 结构类 | 是否含醚 |
+|---|---|---|---|
+| `10.1080/07366290701285512` | "Mixtures of **Malonamide** and Dialkyl..." | malonamide | **无醚** |
+| `10.1016/j.hydromet.2017.02.012` | "synergistic effect on lanthanides(III)..." | diamide | 待核 |
+| `10.1039/d0ra05182a` | "alicyclic substituents... extraction ability" | diamide | 待核 |
+| `10.1039/d5qi01056j` | "**phenanthroline diamide**" | 芳香二酰胺 | **无醚**（菲罗啉 N 给体） |
+| `10.70675/789c2741...` | "**Malonamide**, phosphine oxide and calix[4]arene..." | malonamide | **无醚** |
+
+### 7.1 为什么这很重要
+
+**malonamide（无醚）vs diglycolamide（有醚）是 H_ether 最干净的 matched pair：**
+- 同一骨架长度（都是二酰胺）
+- 唯一差别是**中间那个原子**：`-CH2-` vs `-O-`
+- 这正是 W34 要求的"在相近骨架下对比 -CH2- / -O-"的对照
+
+### 7.2 但本次**没有拿到**这些数据
+
+| DOI | 获取状态 | 原因 |
+|---|---|---|
+| `10.1080/07366290701285512` | `NO_PMCID` | Taylor & Francis，不在 Europe PMC |
+| `10.1016/j.hydromet.2017.02.012` | `NO_PMCID` | Elsevier，不在 Europe PMC |
+| `10.1039/d0ra05182a` | **已抓取（PMC9055307）** | 但表是 Cyanex 272 型离子液体的 SF，**不是 malonamide vs DGA 对照** |
+| `10.1039/d5qi01056j` | `NO_PMCID` | RSC，不在 Europe PMC |
+| `10.70675/789c2741...` | `NO_PMCID` | 非标准 DOI，检索失败 |
+
+**结论不变（0 条新数据），但归因更精确**：
+不是"不存在这样的文献"，而是**"这些文献不在 Europe PMC 的 OA 覆盖内"**。
+
+### 7.3 这改变了下一步建议的优先级
+
+原报告 §5 建议「A. 申请 LBNL SAFE」为第一优先。基于本节发现，应调整为：
+
+| 新优先级 | 选项 | 理由 |
+|---|---|---|
+| **1（新）** | **逐篇走 RSC/Elsevier/T&F 的 OA 或机构订阅**，只针对上表 5 篇 | 目标明确、数量少、**直接命中 H_ether 的 matched pair** |
+| 2 | 申请 LBNL SAFE | 覆盖广但不确定是否含 malonamide/DGA 对照 |
+| 3 | 接受缺口，改为边界研究 | 保底方案 |
+
+> **这是一个"检索命中 → 结构判定 → 获取受阻"的完整链条**。
+> 报告的价值不在于"拿到了"，而在于**精确定位了"差哪一步"**。

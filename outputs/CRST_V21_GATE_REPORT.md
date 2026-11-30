@@ -12,11 +12,11 @@
 
 | Gate 条件 | 状态 | 证据 |
 |---|---|---|
-| **C210 reviewer PASS** | ⏳ 待 reviewer | 自检 10/10 对抗性测试 PASS |
-| **C211 reviewer PASS** | ⏳ 待 reviewer | 自检 12/12 独立验证 PASS |
-| **C212 reviewer PASS** | ⏳ 待 reviewer | 492=146+346 逐条成立 |
-| **C213 reviewer PASS** | ⏳ 待 reviewer | 54 条命中，0 条虚报 |
-| **C214 reviewer PASS** | ⏳ 待 reviewer | 124 条注册，C4 违反 0 |
+| **C210 reviewer PASS** | ✅ **PASS** | `outputs/reviews/C210_C214_INDEPENDENT_REVIEW.md` §5 |
+| **C211 reviewer PASS** | ✅ **PASS** | 同上；6,170 对、三层、logα 可复算 |
+| **C212 reviewer PASS** | ✅ **PASS** | 同上；492=146+346 经集合运算验证 |
+| **C213 reviewer PASS** | ✅ **PASS**（带 caveat） | 同上；0 数据如实报告，SAFE 未绕过 |
+| **C214 reviewer PASS** | ✅ **PASS** | 同上；C4 零违反 |
 | **数据独立单位明确** | ✅ | D16: condition_id（110 个）；pilot: record_id（146）；CRST: condition_id（35） |
 | **匹配等级明确** | ✅ | 五级定义 + 三层实测分布（4,761 / 1,309 / 100 / 0 / 0） |
 | **重叠关系明确** | ✅ | 3 组文件 SHA-256 相同；146/146 记录级完全相同；492 = 146 + 346 逐条成立 |
@@ -24,7 +24,13 @@
 | **许可明确** | ✅ | D01 CC BY 4.0；D16 CC BY 4.0；两数据包未标注重分发许可（仅本地分析） |
 | **适用域明确** | ✅ | 见 §三 |
 
-**结论：技术条件全部满足；仅差 reviewer 独立审核。**
+**结论：Gate G-A 判定 PASS。**
+
+reviewer 独立审核完成（`outputs/reviews/C210_C214_INDEPENDENT_REVIEW.md`），五阶段全部 PASS。
+Lead 回应见 `outputs/reviews/LEAD_RESPONSE_TO_REVIEW.md`：接受 PASS，1 项误判已用数据更正
+（validation 覆盖率实测 91.5% vs train 92.6%，不存在 underrepresented），
+但由此**新发现一个 P1 风险**：**1,088 个跨集配对（17.6%）** 说明论文作者的 train/valid split
+不是独立的，C217 必须按 `reference` 分组排除，不能依赖该 split。
 
 ---
 
@@ -115,9 +121,16 @@ D16 的 SI 是**单金属实验表**，无任何同瓶混合进料证据。
 v2.1 的 Stop/pivot 规则：
 > 「如果新数据无法提供结构/条件重叠，停止因果语言，改为边界研究。」
 
-C213 已确认 G1（无醚 O 酰胺）**无法通过本次定向获取解决**。
+C213 已确认 G1（无醚 O 酰胺）**本次未能获取到数据**。
 因此 C215 的研究定位应从"检验醚氧因果效应"调整为
 **"在有醚 O 酰胺子集内刻画选择性的可迁移边界"**。
+
+> **重要修订（C213 §7）**：G1 的 13 条命中里确实存在 **malonamide（无醚）/ diamide** 类文献，
+> 其中 `malonamide vs diglycolamide` 是 H_ether 最干净的 matched pair（只差 `-CH2-` vs `-O-`）。
+> **它们不在 Europe PMC 的 OA 覆盖内**（T&F / Elsevier / RSC），不是不存在。
+> 所以准确表述是：**"数据存在但本次未获取到"**，而非"无醚数据不存在"。
+> 这使 C215 的"改为边界研究"从**唯一选择**变为**当前默认**——
+> 若后续拿到这 5 篇，仍可回到因果检验。
 
 ---
 

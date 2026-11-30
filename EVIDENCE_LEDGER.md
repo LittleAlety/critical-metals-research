@@ -342,4 +342,10 @@
 | C261 | **【C214】124 条配体注册，C4 违反 0**；93 个 D16 指纹全 `UNRESOLVED_STRUCTURAL`（无 SMILES）；商业品 6 / 异构体 3 全部无 SMILES；**TBP 交叉验证 RDKit MW 266.32 == SI 266.32** | **VERIFIED** | DEC-355；`STRUCTURE_EVIDENCE.md` | | |
 | C262 | **【Gate】G-A 技术条件满足；G-B（机制可区分性）不满足 ⇒ C216 DFT 不应启动**，否则即"用计算证明假说" | **DERIVED（判定）** | DEC-356；`CRST_V21_GATE_REPORT.md` §六 | | |
 
+| C263 | **【C213 §7 修订】G1 的"无醚"数据是「未获取」而非「不存在」**：13 条命中含多条 malonamide/diamide 文献。**malonamide（无醚）vs DGA（有醚）只差 `-CH2-` vs `-O-`，是 H_ether 最干净的 matched pair** | **DERIVED（实测，更正）** | DEC-357/358；`TARGETED_ACQUISITION_REPORT.md` §7 | 修正 C259 的表述边界 | |
+
+| C264 | **【Gate G-A PASS】** reviewer 独立审核 C210–C214 全部 PASS，抽检 10 记录 + 5 配对 + 5 结构 + 6 风险 + 3 结论质疑全部完成 | **VERIFIED（独立）** | DEC-360；`C210_C214_INDEPENDENT_REVIEW.md` | | |
+| C265 | **【N-2 误判 + N-2' 真问题】reviewer 推断 validation underrepresented 被实测否定（91.5% vs 92.6%）；但发现 1,088 个跨集配对（17.6%）⇒ 论文作者的 train/valid split 不独立，C217 必须按 reference 分组** | **DERIVED（实测，更正+升级）** | DEC-361；`LEAD_RESPONSE_TO_REVIEW.md` §2.2 | **P1 风险** | |
+| C266 | **【H1 措辞修正】无醚对照是「尚未获取」不是「不可用」** —— G1 有 malonamide/diamide 文献但 NO_PMCID。决定 C215 是永久放弃还是暂时降级因果检验 | **DERIVED（判定）** | DEC-363 | | |
+
 新增字段：来源精确定位、证据支持/反对、适用条件、审核人、日期、替代解释、置信等级。禁止把 C008 标为实验证实。

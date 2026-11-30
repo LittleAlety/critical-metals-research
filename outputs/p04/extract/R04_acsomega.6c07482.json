@@ -1,0 +1,41 @@
+{
+  "ref_no": "R11",
+  "doi": "10.1021/acsomega.6c07482",
+  "title": "Objective-Dependent Active Learning and Calibrated Uncertainty for Sample-Efficient Discovery of Rare-Earth Extractants: A Benchmark on 1,202 Experimental Distribution Coefficients with Prospective Validation",
+  "year": 2026,
+  "access_level": "OA_FULL",
+  "fulltext_source": "Abstract only via Europe PMC; full text blocked",
+  "fulltext_chars": 32281,
+  "has_si": true,
+  "si_status": "NOT_ATTEMPTED",
+  "experiment_type": "BATCH_LLE",
+  "ligands": [{"name": "multiple", "composition_status": "UNKNOWN", "concentration": null, "smiles_if_given": null}],
+  "metals": ["La","Ce","Pr","Nd","Sm","Eu","Gd","Tb","Dy","Ho","Er","Tm","Yb","Lu"],
+  "conditions": {
+    "temperature": null,
+    "phase_ratio": null,
+    "acid": null,
+    "pH": null,
+    "ionic_strength": null,
+    "equilibration_time": null,
+    "analytical_method": "liquid–liquid assay"
+  },
+  "records": [],
+  "records_count": 0,
+  "reported_form": "logD",
+  "derived_only": false,
+  "derived_note": null,
+  "figure_or_table": null,
+  "page": null,
+  "second_agent_checked": false,
+  "confidence": "MEDIUM",
+  "uncertainty": "Abstract confirms dataset contains 1,202 experimental logD measurements for 93 ligands, 14 lanthanides, 45 literature sources. However full text blocked; cannot extract individual D/logD/SF values from abstract alone. Data availability statement mentions GitHub repository but code repo 404, Zenodo not confirmed.",
+  "extraction_problems": [
+    "Europe PMC fullTextXML returned 406",
+    "Europe PMC HTML returned 403",
+    "ACS Omega full text blocked",
+    "1,202 logD values referenced but individual records not extractable from abstract",
+    "Claimed data repository not verified accessible"
+  ],
+  "notes": "This is the key ML benchmark paper. Contains 1,202 logD values (93 ligands, 14 lanthanides). Critical for P04 but full text unavailable via current channels. Abstract mentions prospective validation on 4 new ligands. Records remain empty until full text or SI obtained."
+}

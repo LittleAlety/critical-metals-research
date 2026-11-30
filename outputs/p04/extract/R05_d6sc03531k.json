@@ -1,0 +1,42 @@
+{
+  "ref_no": "R05",
+  "doi": "10.1039/d6sc03531k",
+  "title": "Structural analysis of lanthanide-DOTAM coordination complexes and use of machine learning to rationally design materials with molecular recognition for selective rare earth recovery",
+  "year": 2026,
+  "access_level": "ABSTRACT_ONLY",
+  "fulltext_source": "Europe PMC fullTextXML -> 406; Europe PMC HTML -> 403; Chem Sci -> not attempted",
+  "fulltext_chars": 0,
+  "has_si": true,
+  "si_status": "NOT_ATTEMPTED",
+  "experiment_type": "NONE",
+  "ligands": [
+    {"name": "DOTAM", "composition_status": "SINGLE_COMPOUND", "concentration": null, "smiles_if_given": null}
+  ],
+  "metals": ["La","Ce","Nd","Sm","Eu","Gd","Tb","Dy","Er","Tm","Yb","Lu"],
+  "conditions": {
+    "temperature": null,
+    "phase_ratio": null,
+    "acid": null,
+    "pH": null,
+    "ionic_strength": null,
+    "equilibration_time": null,
+    "analytical_method": null
+  },
+  "records": [],
+  "records_count": 0,
+  "reported_form": "NONE",
+  "derived_only": false,
+  "derived_note": null,
+  "figure_or_table": null,
+  "page": null,
+  "second_agent_checked": false,
+  "confidence": "LOW",
+  "uncertainty": "Abstract describes DFT and ML analysis of DOTAM complexes but does not report experimental D/logD/SF values. This is a computational/design paper, not an experimental extraction study.",
+  "extraction_problems": [
+    "Europe PMC fullTextXML returned 406 Not Acceptable",
+    "Europe PMC HTML returned 403 Cloudflare block",
+    "Abstract reports no experimental distribution coefficients",
+    "Paper focuses on coordination structure and ML design, not extraction experiments"
+  ],
+  "notes": "This paper is primarily a computational study of DOTAM-lanthanide complexes with ML for materials design. While it mentions 'separation factors of ~57' in abstract, this appears to be a theoretical/computational estimate, not experimental D values. Does not report batch LLE data."
+}
