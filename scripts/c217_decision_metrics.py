@@ -172,7 +172,7 @@ print(f"Ligand families: {len(fp_to_indices)}")
 def train_and_predict(X_train, y_train, X_test, model_name):
     """训练模型并返回预测值"""
     if model_name == 'B0':
-        y_pred = np.full(len(y_test), np.mean(y_train))
+        y_pred = np.full(X_test.shape[0], np.mean(y_train))
         return y_pred
     
     scaler = StandardScaler()
@@ -204,11 +204,11 @@ def compute_misselection_cost(X, model_name, split_name, split_dict):
         # 按配体分组，找每组最优
         test_pairs = [pairs[i] for i in test_idx]
         ligand_groups = defaultdict(list)
-        for idx, p in zip(test_idx, test_pairs):
+        for j, (idx, p) in enumerate(zip(test_idx, test_pairs)):
             ligand_groups[p['ligand_fp']].append({
                 'idx': idx,
-                'y_true': y[idx],
-                'y_pred': y_pred[test_idx.index(idx)],
+                'y_true': float(y[idx]),
+                'y_pred': float(y_pred[j]),
                 'metal_pair': p['metal_A'] + '/' + p['metal_B']
             })
         

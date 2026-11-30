@@ -547,4 +547,8 @@
 
 | DEC-493 | **【★ zip 合规扫描: 24 项点名交付物, 0 项实质缺失】** 系统性扫 `03_PROMPTS/*.md` 里所有 `交付：` 行点名的 24 个文件, 与 `outputs/` 实际文件比对。发现 3 处不符: ①`CONDITION_KEY_TESTS.py` 实为 `.md`（脚本在 `scripts/c210_key_tests.py`）②`PAIR_VALIDATION.py` 实为 `.md`（脚本在 `scripts/c211_validate.py`）③`SOURCE_NOTES/` 报缺失 —— **但复查后确认它属 C213 不在 C210**, `outputs/c213/SOURCE_NOTES/` 已有 G1–G6.md ✅。⇒ ①② 已修: 写 `scripts/sync_py_deliverables.py` 把权威脚本**复制**为交付副本（副本头部注明「权威版本在 scripts/」），并用 `py_compile` 校验语法通过。**复扫: 24 项中点名文件仅剩 `SOURCE_NOTES/`（已在 c213 满足）** | `scripts/sync_py_deliverables.py`; 本会话扫描 | ✅ 已修（2026-12-01） |
 
+| DEC-494 | **【★ zip 07 凭证安全: 701 个文本文件 0 疑似凭证】** 按 `07_FAILSAFE_AND_HPC_RULES.md`「不把 API key/HPC token/密码/SSH 私钥写入 Git/Prompt/Markdown/ZIP」, 全仓扫 7 类凭证模式（GitHub PAT classic/fine-grained、OpenAI-style sk-、key=value 形式、PRIVATE KEY、Bearer token）: **701 个文本文件, 0 命中**（已过滤 example/xxx/placeholder 等占位词）。仓库为 public, 此项必须保持 | 本会话扫描 | ✅ 通过（2026-12-01） |
+| DEC-495 | **【★ zip 07 禁止覆盖 raw: 17 个 raw 文件 0 改动】** `outputs/p04/RAW_HASH_MANIFEST.csv` 记录 17 个 raw 数据文件, **全部 SHA 未变**; 另单独核两个关键文件: D16 `au2c00122_si_002.xlsx` = `e0e5df5a89f72496…` ✅、D01 `ree_lgD_pH_data_clean.csv` = `7123e16d716d745d…` ✅ | 同上 | ✅ 通过（2026-12-01） |
+| DEC-496 | **【★ 发现状态词不合规: 自造 9 个额外状态词】** zip 07 要求**统一 6 种状态**（`PASS`/`REVISE`/`BLOCKED`/`NOT_TESTABLE`/`NO_GO`/`FAILED`), 而本项目自造了 9 个（`NOT_FEASIBLE` 22 次、`PASS_WITH_*` 16 次、`NOT_SUPPORTED` 10 次、`NOT_IDENTIFIABLE` 5 次、`PREVIOUSLY_VERIFIED` 5 次、`R2_PARTIAL` 3 次、`UNESTIMABLE` 2 次、`PARTIAL_ANSWER` 2 次、`ACCEPT_WITH_CONDITIONS` 1 次，共 64 次）。⇒ 已写 `STATUS_VOCABULARY.md` 给出映射表 + 后续规则（**顶层判定只用 6 个官方词; 细分信息放附注字段**）。**历史文件不追溯重写**，避免大规模改动引入新错误 | `STATUS_VOCABULARY.md` | ✅ 已建规范（2026-12-01） |
+
 模板：日期 / 决策 / 候选方案 / 证据 / 反证 / 风险 / 谁批准 / 复查条件。
