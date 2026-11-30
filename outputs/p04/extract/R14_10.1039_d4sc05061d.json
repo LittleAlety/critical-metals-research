@@ -1,0 +1,38 @@
+{
+ "ref_no": "R14",
+ "doi": "10.1039/d4sc05061d",
+ "title": "(P01 R14) 配体配位数 DFT",
+ "year": 2025,
+ "access_level": "OA_FULL",
+ "fulltext_source": "EuropePMC fullTextXML PMC11444240",
+ "fulltext_chars": 109220,
+ "has_si": false,
+ "si_status": "NOT_LISTED",
+ "experiment_type": "OTHER",
+ "ligands": [],
+ "metals": [],
+ "conditions": {
+  "temperature": null,
+  "phase_ratio": null,
+  "acid": null,
+  "pH": null,
+  "ionic_strength": null,
+  "equilibration_time": null,
+  "analytical_method": "DFT/MD"
+ },
+ "records": [],
+ "records_count": 0,
+ "reported_form": "NONE",
+ "derived_only": true,
+ "derived_note": "全部为分子动力学/DFT 计算自由能",
+ "figure_or_table": "Table 1",
+ "page": "",
+ "second_agent_checked": false,
+ "confidence": "HIGH",
+ "uncertainty": "Table 1 是配位构型自由能, 计算值",
+ "extraction_problems": [
+  "全部为计算 (MD 自由能), 无实验 D",
+  "按纪律: 模拟不当实验"
+ ],
+ "notes": "计算类, 与 P08 相关但与 P04 无关。"
+}

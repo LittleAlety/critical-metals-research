@@ -1,0 +1,55 @@
+{
+ "ref_no": "R18",
+ "doi": "10.3390/membranes15070188",
+ "title": "(P01 R18) HFRLM 中 D2EHPA 对 Y 的萃取",
+ "year": 2026,
+ "access_level": "OA_FULL",
+ "fulltext_source": "EuropePMC fullTextXML PMC12300411",
+ "fulltext_chars": 193323,
+ "has_si": false,
+ "si_status": "NOT_LISTED",
+ "experiment_type": "MEMBRANE",
+ "ligands": [
+  {
+   "name": "D2EHPA",
+   "composition_status": "ISOMER_MIXTURE",
+   "concentration": "10 v/v% in kerosene",
+   "smiles_if_given": null
+  },
+  {
+   "name": "TBP",
+   "composition_status": "SINGLE_COMPOUND",
+   "concentration": "0-5 v/v% (相改性剂)",
+   "smiles_if_given": null
+  }
+ ],
+ "metals": [
+  "Y"
+ ],
+ "conditions": {
+  "temperature": null,
+  "phase_ratio": "A:O 1.0-1.25",
+  "acid": "HNO3 3 M (反萃)",
+  "pH": "1.5 / 2.5",
+  "ionic_strength": null,
+  "equilibration_time": null,
+  "analytical_method": null
+ },
+ "records": [],
+ "records_count": 0,
+ "reported_form": "D",
+ "derived_only": false,
+ "derived_note": null,
+ "figure_or_table": "Table 7 / Table 9",
+ "page": "",
+ "second_agent_checked": false,
+ "confidence": "MEDIUM",
+ "uncertainty": "Table 7/9 的 Dextraction 值 (91.1 / 96.3 / 546.9 / ...) 数值上像 **%E 而非 D** —— 若 D=91.1, 则 %E=98.9%; 但表头写 DExtraction。单位/定义存疑, 故不录入",
+ "extraction_problems": [
+  "**Table 7/9 表头写 'D_Extraction', 但数值量级 (91.1, 318.9, 546.9) 与 %E 更吻合**",
+  "只有单金属 Y(III) ⇒ 无法构造 A/B 对",
+  "膜过程 (MEMBRANE), 不是批次液液平衡",
+  "按纪律: 定义存疑的数值不录入, 记为 UNRESOLVED 待人工核原文"
+ ],
+ "notes": "这是「表头与数值量级矛盾」的实例。正确做法是不录, 不是猜。若 P05 需要, 应回原文 PDF 核表头单位。"
+}

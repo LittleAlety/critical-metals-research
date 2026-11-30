@@ -1,0 +1,229 @@
+{
+ "phase": "v2.1-Phase0-FREEZE",
+ "frozen_at": "2026-11-30",
+ "git": {
+  "head": {
+   "rc": 0,
+   "out": "61ff982d973222b8f2a4ea4a92d44e05d5726494",
+   "err": ""
+  },
+  "branch": {
+   "rc": 0,
+   "out": "main",
+   "err": ""
+  },
+  "status_short": {
+   "rc": 0,
+   "out": "M DECISIONS.md\n M EVIDENCE_LEDGER.md\n M MANIFEST.sha256\n M PROJECT_STATE.md\n M README.md\n?? MASTER_RESEARCH_PLAN.md\n?? datasets/audit/p01_complete.py\n?? datasets/audit/p01_matrix.py\n?? outputs/\n?? prompts/\n?? reports/daily/2026-11-30.md\n?? scripts/",
+   "err": ""
+  },
+  "last_commit": {
+   "rc": 0,
+   "out": "61ff982d973222b8f2a4ea4a92d44e05d5726494|2026-11-29 23:21:35 +0800|docs: critical metals research evidence base (v0.3)",
+   "err": ""
+  },
+  "remote": {
+   "rc": 0,
+   "out": "origin\thttps://github.com/LittleAlety/critical-metals-research.git (fetch)\norigin\thttps://github.com/LittleAlety/critical-metals-research.git (push)",
+   "err": ""
+  },
+  "fetch_test": {
+   "rc": 128,
+   "out": "",
+   "err": "error: RPC failed; curl 56 Recv failure: Connection was reset\nfatal: expected flush after ref listing"
+  },
+  "n_tracked": 250,
+  "n_dirty": 12
+ },
+ "remote": {
+  "sha": "1afae01cd330e5931cfdbee509591d7fb13bc23a",
+  "date": "2026-11-30T05:34:16Z",
+  "message": "docs: critical metals research evidence base (v0.3)\n\n稀土选择性分离的预研判定与证据链。\n\n核心结论：在 O 给体酰胺类配体中，「有没有醚氧」决定 Nd/Dy 等金属对的方向\n（有醚→重稀土优先、无醚→轻稀土优先）。Nd/Dy 的留一文献交叉验证精度 92.6%，\n并经过 6 个独立角度检验（cluster-robust 置换 p=0.0010–"
+ },
+ "handoff": {
+  "path": "F:\\偷偷做点东西\\_handoff_v21\\Critical-Metals-Research-v2.1-Handoff-2026-11-30",
+  "zips": {
+   "CRST_data_v1.zip": {
+    "bytes": 69583,
+    "sha256": "aa8f9a041158f3ec52b4264508f1cde36e3518aa2d695bdb77c9bb691608d1d7"
+   },
+   "critical_metals_data_pilot.zip": {
+    "bytes": 67591,
+    "sha256": "9c0d6f29fb5a0fbc5803e1510cb5a2b3c6c21e058ad126caf9cdc5116e37dec3"
+   }
+  },
+  "unpacked": {
+   "CRST_data_v1": {
+    "D_combined_review_pool.csv": {
+     "bytes": 83541,
+     "sha256": "ab0e71bc8e871efdcb3f427fb6cf57b9372d3979a39f1c8f5c1211902185e210"
+    },
+    "D_new_loading.csv": {
+     "bytes": 48015,
+     "sha256": "b8684d33db034614fd89e0fdb603237611284f3b0b0e0e0801644de40be7bf1e"
+    },
+    "PRIOR_PILOT_README.md": {
+     "bytes": 5257,
+     "sha256": "54fbdc12efe9930813afa842aaffa8da3b92222600bc06521066583c2ace5766"
+    },
+    "README.md": {
+     "bytes": 5034,
+     "sha256": "8f859545e954db9767f5262e99f465ce05686b1578d2278d3c7fd148c9c8ec6f"
+    },
+    "RESEARCH_DATA_PLAN.md": {
+     "bytes": 6887,
+     "sha256": "93b34aa57b4d7ea924442b0d3be2a461b6faa0cb33f8c72a975b15adfb4d4cff"
+    },
+    "TOMANO_table2_consistency.csv": {
+     "bytes": 1424,
+     "sha256": "c272aaf18f9ba47e60ed8f42d28d8274f7e18c83ae269f41c5dd1b94cf860992"
+    },
+    "aggregate_D.csv": {
+     "bytes": 2349,
+     "sha256": "b0aee1c6e7e71800366d91a0135a5637470a6d84fd18f367b5cb428eedfed086"
+    },
+    "conditions_new_loading.csv": {
+     "bytes": 12495,
+     "sha256": "1bbf1e5b99564ba8e4400a625310a8eff8b49c6c480662e2eadd613d7aa6e8ad"
+    },
+    "cross_section_audit.csv": {
+     "bytes": 1267,
+     "sha256": "b7b7493f4b1edcd978d43a80fe3a1e60d47d8d8cf3474f22e3f2e197e4feb2db"
+    },
+    "extraction_PC88A_quarantine.csv": {
+     "bytes": 1929,
+     "sha256": "35cd69729630c29b6564c0fed701ee0253ff80f148d47ab4e27928051d12cb26"
+    },
+    "loading_capacity.csv": {
+     "bytes": 2025,
+     "sha256": "a4dd7b14885167868e05eb0491ec26b154868c69b907f12535ac179bd56f32ee"
+    },
+    "missing_cells.csv": {
+     "bytes": 8267,
+     "sha256": "ab910b4bbd33e570389551ff51dbefd521c28a60f0bf146b79657f238375acfb"
+    },
+    "pairs_PC88A_quarantine.csv": {
+     "bytes": 12087,
+     "sha256": "6b39b682f5bb6f823ad045855e3c1f68e54fa68cffe78316c5966cadeac6066d"
+    },
+    "pairs_TOMANO_TBP.csv": {
+     "bytes": 21518,
+     "sha256": "ac69eda7bacb1548ebf1a2eaad8634cf47b294abae6479cd33234e9ec3b16d82"
+    },
+    "pairs_new_loading.csv": {
+     "bytes": 39954,
+     "sha256": "92dbeedfb41873af4f187d6fe78d7a07b03fc29346328f94d56105d321371250"
+    },
+    "prior_experimental_logD.csv": {
+     "bytes": 37447,
+     "sha256": "54881b24d66a3ce63154817087e5f40c2217b7fca762566bd7dc9c03d2e27b1c"
+    },
+    "prior_selectivity_pairs.csv": {
+     "bytes": 24624,
+     "sha256": "b4c53659989c8db6e5931f2a1b8775ef03d2c2b0abccb21cecfe25327bba5183"
+    },
+    "response_intervals.csv": {
+     "bytes": 33162,
+     "sha256": "418a6dd1cfce20a472262f9a0252e4047d8dc2a28aa1964b5f3a9261c7588142"
+    },
+    "reversal_candidates.csv": {
+     "bytes": 4909,
+     "sha256": "8e4688efb19f13585ab7d3df04836a6c7ae75e8b88ed3b323df6190fe393fdc0"
+    },
+    "single_mixed_matches.csv": {
+     "bytes": 271,
+     "sha256": "d9954e476bb1dcdd58994fa617a7c328e13900c6b4b6114ea514a25c40ab6b0f"
+    },
+    "target_sources.csv": {
+     "bytes": 7802,
+     "sha256": "8e8a9f9e94e283a2968aee28c760f770ac6d211b591263a9839ca7333f6c8dc4"
+    },
+    "window_observations.csv": {
+     "bytes": 151,
+     "sha256": "d83431d69de0c590c3c7bf79746c03725512b0e6d13ace820eb99a32025382a3"
+    }
+   },
+   "metals_data": {
+    "README.md": {
+     "bytes": 5257,
+     "sha256": "54fbdc12efe9930813afa842aaffa8da3b92222600bc06521066583c2ace5766"
+    },
+    "benchmark.py": {
+     "bytes": 3299,
+     "sha256": "11a9a3485509d48a55a1f1ae3dfa0b1fbb0035b634f14a53b591e74b700f4026"
+    },
+    "build.py": {
+     "bytes": 6274,
+     "sha256": "a1ee9627ecde4903bb59e7a9950efde1a357843425e59443983b7c04175376fb"
+    },
+    "dataset_registry.csv": {
+     "bytes": 4130,
+     "sha256": "634619890127a8f3f238477e57c4f9f06b0552307dfd3bb7cebc55bface25253"
+    },
+    "experimental_logD.csv": {
+     "bytes": 37447,
+     "sha256": "54881b24d66a3ce63154817087e5f40c2217b7fca762566bd7dc9c03d2e27b1c"
+    },
+    "fold_metrics.csv": {
+     "bytes": 12693,
+     "sha256": "68ec0bc98b2fcd49212d72724598ac829c83564ed9fca4477550d1ca9164439b"
+    },
+    "model_metrics.csv": {
+     "bytes": 2122,
+     "sha256": "50adfe4110f3a4c47b07ee83e2af70c1338f9aa74a193891e6200e24bba7a9e4"
+    },
+    "oof_predictions.csv": {
+     "bytes": 250300,
+     "sha256": "c6087cf406339b74ef9779b7f8c0a6970e160cdfafd01cfc26621a638a07ca3e"
+    },
+    "resources.py": {
+     "bytes": 4655,
+     "sha256": "d118953d1001cfc271120ce9c3daed539ac63ea20edb22669b0b4c9f9e5c66ab"
+    },
+    "selectivity_pairs.csv": {
+     "bytes": 24624,
+     "sha256": "b4c53659989c8db6e5931f2a1b8775ef03d2c2b0abccb21cecfe25327bba5183"
+    }
+   }
+  },
+  "manifest_entries": 94
+ },
+ "raw_datasets": {
+  "n_files": 17,
+  "bytes": 30660666,
+  "files": {
+   "datasets/raw/D01/ree_lgD_pH_data_clean.csv": "7123e16d716d745ddb1a89776ae9a8629747259a004111ec3bd1614b97745279",
+   "datasets/raw/D16/au2c00122_si_001.pdf": "42c56185b4bc5dee66ed55aee36eaae3745e260ecb2aaa8d3e4e06df8698324e",
+   "datasets/raw/D16/au2c00122_si_002.xlsx": "e0e5df5a89f724969147062baa5ad89627173fafe92a8326c1c61578c096cde1",
+   "datasets/raw/D16/epmc_suppl.zip": "a488f724cf31a717e035ac8d1fe8733b9de33842e7b1e4847de8586eeda83dd7",
+   "datasets/raw/D20_zenodo_23689464/Ln_SX.xlsx": "21875dad0e69af4d77f91cbeb1a0971b7c3c4424b9883a69ed8f26cfae28b31f",
+   "datasets/raw/D20_zenodo_23689464/LoadingCapacity.xlsx": "af348f81960f5ae78df33e69037a0affeffcf2a480cbcf8d7cb8b6ecda9a929b",
+   "datasets/raw/D20_zenodo_23689464/Solvent_Extraction.zip": "b60321550f69d65d2020250c436621e4c777a24f403c1da808a0e75ddda26a49",
+   "datasets/raw/D20_zenodo_23689464/Stripping.xlsx": "23992dab6228088125cd0987516d5637a788795971e82f983d4870ff8eed39e3",
+   "datasets/raw/D21_pmc13733266/ligand_geometries.xyz": "d6484add894b5f78a873200a36dbb8b6e5e1f0356ea431b4fca5b1eed7402a6e",
+   "datasets/raw/D21_pmc13733266/ligand_rigidity_SI.pdf": "85904f7ff538c69d4ecc8189b7a89236193fe4f65451e41b93a7a8b1505e3eed",
+   "datasets/raw/D22_pmc11421014/chameleon_ligand_SI.pdf": "212117be9916bd38b8bf68c656c4d36c457b567cbfdbd7212639c405d6c81dfb",
+   "datasets/raw/D22_pmc11421014/d22.txt": "41f36376d9fcf06bf0f5358515a3915750d15fd209ca3b05c6b89cadfd9dcbca",
+   "datasets/raw/D24_liu2022_dga/DGA_异构体_Liu2022_RSCAdv_Table1_D值_3M_HNO3.csv": "843600ffbf2c38bf3a931f70e2917dbe743a2cc89d98ce37d54dcb6f2baf4615",
+   "datasets/raw/D24_liu2022_dga/DGA_异构体_Liu2022_RSCAdv_Table2_热力学.csv": "dafba9042dba9d88adc3a8951b3b9e61ce4b2857ae46dd7984c289bd3731fcab",
+   "datasets/raw/D24_liu2022_dga/酰胺类_DGA_Liu2022_RSCAdv_异构体二甘醇酰胺_14金属.pdf": "6325eba173aad0e66664818f387deb3062069d2d7e58de784ff86c514115b061",
+   "datasets/raw/D25_jacsau2022_ml/au2c00122_si_001.pdf": "42c56185b4bc5dee66ed55aee36eaae3745e260ecb2aaa8d3e4e06df8698324e",
+   "datasets/raw/D25_jacsau2022_ml/fulltext.xml": "b0ceefeae3761487a6be26a0b0e85a652eed0c2614c8ce773a6be3efe2219464"
+  }
+ },
+ "environment": {
+  "python": "C:\\Users\\Little Alety\\.dsh\\dsh-runtimes\\dsh-primary-runtime\\dependencies\\python\\python.exe",
+  "python_version": "3.12.14",
+  "platform": "Windows-11-10.0.26100-SP0",
+  "modules": {
+   "numpy": "2.3.5",
+   "pandas": "3.0.1",
+   "openpyxl": "3.1.5",
+   "lxml": "6.1.3",
+   "scipy": "1.18.1",
+   "sklearn": "1.9.1",
+   "rdkit": "2026.09.2",
+   "sympy": null
+  }
+ }
+}

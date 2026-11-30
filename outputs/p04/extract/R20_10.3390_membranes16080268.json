@@ -1,0 +1,38 @@
+{
+ "ref_no": "R20",
+ "doi": "10.3390/membranes16080268",
+ "title": "(P01 R20)",
+ "year": 2026,
+ "access_level": "OA_FULL",
+ "fulltext_source": "EuropePMC fullTextXML PMC13515435",
+ "fulltext_chars": 244886,
+ "has_si": false,
+ "si_status": "NOT_LISTED",
+ "experiment_type": "OTHER",
+ "ligands": [],
+ "metals": [],
+ "conditions": {
+  "temperature": null,
+  "phase_ratio": null,
+  "acid": null,
+  "pH": null,
+  "ionic_strength": null,
+  "equilibration_time": null,
+  "analytical_method": null
+ },
+ "records": [],
+ "records_count": 0,
+ "reported_form": "NONE",
+ "derived_only": false,
+ "derived_note": null,
+ "figure_or_table": "Table 1",
+ "page": "",
+ "second_agent_checked": false,
+ "confidence": "LOW",
+ "uncertainty": "唯一表块是镧系元素基础信息 (二手)",
+ "extraction_problems": [
+  "Table 1 = 'Various relevant information on lanthanide elements and Sc and Y [65]' —— 带引用的二手参考表",
+  "本文若有自己的 D 数据, 应在图中"
+ ],
+ "notes": ""
+}

@@ -1,0 +1,38 @@
+{
+ "ref_no": "R11",
+ "doi": "10.1038/s42004-025-01668-y",
+ "title": "(P01 R11) Am 氧化态化学",
+ "year": 2026,
+ "access_level": "OA_FULL",
+ "fulltext_source": "EuropePMC fullTextXML PMC12391460",
+ "fulltext_chars": 181118,
+ "has_si": false,
+ "si_status": "NOT_LISTED",
+ "experiment_type": "OTHER",
+ "ligands": [],
+ "metals": [],
+ "conditions": {
+  "temperature": null,
+  "phase_ratio": null,
+  "acid": null,
+  "pH": null,
+  "ionic_strength": null,
+  "equilibration_time": null,
+  "analytical_method": null
+ },
+ "records": [],
+ "records_count": 0,
+ "reported_form": "NONE",
+ "derived_only": false,
+ "derived_note": null,
+ "figure_or_table": "Table 1 / Table 2",
+ "page": "",
+ "second_agent_checked": false,
+ "confidence": "LOW",
+ "uncertainty": "研究对象是 Am 而非镧系; 表 1/2 为物性与氧化剂汇总",
+ "extraction_problems": [
+  "主体是锕系 Am 的氧化态化学, 与镧系选择性不直接相关",
+  "Table 1 = Am 各氧化态物性, Table 2 = 氧化剂方法汇总 (均为综述表)"
+ ],
+ "notes": "P01 归入 CORE 但与本项目金属对分离关系弱。"
+}

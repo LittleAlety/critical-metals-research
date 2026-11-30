@@ -81,9 +81,22 @@ CASES = [
 
     ("c5_no_dvalue.json",
      mk(records=[{"metal": "Ce", "ligand": "D2EHPA", "pH": 0.57, "logD": None, "D": None,
-                  "SF": 27, "SF_with": "Nd", "E_pct": None, "T_K": None, "note": "Table 2"}],
+                  "SF": None, "SF_with": None, "E_pct": None, "T_K": None, "note": "Table 2"}],
         records_count=1),
-     "REJECT", "反例: record 既无 D 也无 logD (只有 SF)"),
+     "REJECT", "反例: record 无 D、无 logD、无 SF —— 该行没有任何量化结果"),
+
+    ("c5b_sf_without_pair.json",
+     mk(records=[{"metal": "Ce", "ligand": "D2EHPA", "pH": 0.57, "logD": None, "D": None,
+                  "SF": 27, "SF_with": None, "E_pct": None, "T_K": None, "note": "Table 2"}],
+        records_count=1),
+     "REJECT", "反例: 有 SF=27 但未指明与哪个金属成对 (违反 P03 约束 C2)"),
+
+    ("c5c_sf_with_pair.json",
+     mk(records=[{"metal": "Dy", "ligand": "Cyanex 272", "pH": 2.03, "logD": None, "D": None,
+                  "SF": 18.55, "SF_with": "Pr", "E_pct": None, "T_K": None,
+                  "note": "Table 5 第 3 行"}],
+        records_count=1),
+     "PASS", "正例: SF=18.55 且指明 SF_with=Pr —— 这是合法记录 (只有 SF 没有 D 也可以)"),
 
     ("c6_empty_no_reason.json",
      mk(records=[], records_count=0, extraction_problems=[]),

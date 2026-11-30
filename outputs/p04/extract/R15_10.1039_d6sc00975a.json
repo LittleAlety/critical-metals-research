@@ -1,0 +1,79 @@
+{
+ "ref_no": "R15",
+ "doi": "10.1039/d6sc00975a",
+ "title": "(P01 R15) aapa/oxyaapa/octapa/macropa 稳定常数",
+ "year": 2025,
+ "access_level": "OA_FULL",
+ "fulltext_source": "EuropePMC fullTextXML PMC13075432",
+ "fulltext_chars": 170478,
+ "has_si": false,
+ "si_status": "NOT_LISTED",
+ "experiment_type": "OTHER",
+ "ligands": [
+  {
+   "name": "aapa",
+   "composition_status": "SINGLE_COMPOUND",
+   "concentration": null,
+   "smiles_if_given": null
+  },
+  {
+   "name": "oxyaapa",
+   "composition_status": "SINGLE_COMPOUND",
+   "concentration": null,
+   "smiles_if_given": null
+  },
+  {
+   "name": "octapa",
+   "composition_status": "SINGLE_COMPOUND",
+   "concentration": null,
+   "smiles_if_given": null
+  },
+  {
+   "name": "macropa",
+   "composition_status": "SINGLE_COMPOUND",
+   "concentration": null,
+   "smiles_if_given": null
+  }
+ ],
+ "metals": [
+  "La",
+  "Ce",
+  "Pr",
+  "Nd",
+  "Sm",
+  "Eu",
+  "Gd",
+  "Tb",
+  "Dy",
+  "Ho",
+  "Er",
+  "Tm",
+  "Yb",
+  "Lu"
+ ],
+ "conditions": {
+  "temperature": "25 °C",
+  "phase_ratio": null,
+  "acid": null,
+  "pH": null,
+  "ionic_strength": null,
+  "equilibration_time": null,
+  "analytical_method": "pH potentiometry"
+ },
+ "records": [],
+ "records_count": 0,
+ "reported_form": "NONE",
+ "derived_only": false,
+ "derived_note": null,
+ "figure_or_table": "Table 1",
+ "page": "",
+ "second_agent_checked": false,
+ "confidence": "MEDIUM",
+ "uncertainty": "Table 1 是 14 个镧系 × 4 个配体的 log K, 完整但属水相络合常数",
+ "extraction_problems": [
+  "**14 个镧系齐全**, 但量是 log K (水相稳定常数), 不是 logD (两相分配)",
+  "按纪律: log K ≠ logD, 不能混用",
+  "可作 P06 物种分布的热力学输入"
+ ],
+ "notes": "**这是 22 篇里唯一 14 个镧系齐全的表**, 但口径是 log K。若要利用, 应在 P06 用物种分布模型把它转成 logD, 而不是在 P04 直接当 D。"
+}

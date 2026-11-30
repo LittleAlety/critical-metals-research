@@ -1,0 +1,47 @@
+{
+ "n_pairs_comparable": 3,
+ "verdicts": {
+  "ONE_SIDE_ONLY": 88,
+  "AGREE": 2,
+  "D16_NEAR_ZERO": 1
+ },
+ "rows": [
+  {
+   "pair_alphabetical": "Dy/Nd",
+   "d16_median_log_alpha": 0.2188,
+   "d16_n_pairs": 78,
+   "d16_n_indep_refs": 26,
+   "lit_median_log_sf": 1.1909,
+   "lit_n_records": 2,
+   "lit_sources": "R13",
+   "lit_range_log_sf": "[+0.212, +1.191]",
+   "verdict": "AGREE",
+   "note": ""
+  },
+  {
+   "pair_alphabetical": "Nd/Pr",
+   "d16_median_log_alpha": 0.0669,
+   "d16_n_pairs": 65,
+   "d16_n_indep_refs": 23,
+   "lit_median_log_sf": 0.2788,
+   "lit_n_records": 11,
+   "lit_sources": "R13;R17",
+   "lit_range_log_sf": "[+0.029, +0.447]",
+   "verdict": "AGREE",
+   "note": ""
+  },
+  {
+   "pair_alphabetical": "Dy/Pr",
+   "d16_median_log_alpha": -0.0014,
+   "d16_n_pairs": 63,
+   "d16_n_indep_refs": 22,
+   "lit_median_log_sf": 0.8663,
+   "lit_n_records": 5,
+   "lit_sources": "R13",
+   "lit_range_log_sf": "[+0.262, +1.268]",
+   "verdict": "D16_NEAR_ZERO",
+   "note": ""
+  }
+ ],
+ "discipline": "SF 与 logα 同为无量纲, 可直接比方向; 但 SF 不可反推 D (SF=D_A/D_B, 两者均未知)。文献侧只有 2 篇论文, 样本量不足以做统计检验, 只作方向性提示。"
+}

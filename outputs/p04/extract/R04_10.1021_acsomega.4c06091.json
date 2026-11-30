@@ -1,0 +1,55 @@
+{
+ "ref_no": "R04",
+ "doi": "10.1021/acsomega.4c06091",
+ "title": "(P01 R04) IL 体系中 TODGA/DODGAA 对 Yb 的萃取",
+ "year": 2024,
+ "access_level": "OA_FULL",
+ "fulltext_source": "EuropePMC fullTextXML PMC11425711",
+ "fulltext_chars": 127027,
+ "has_si": false,
+ "si_status": "NOT_LISTED",
+ "experiment_type": "BATCH_LLE",
+ "ligands": [
+  {
+   "name": "TODGA",
+   "composition_status": "SINGLE_COMPOUND",
+   "concentration": "1/10/100 mM",
+   "smiles_if_given": null
+  },
+  {
+   "name": "DODGAA",
+   "composition_status": "SINGLE_COMPOUND",
+   "concentration": "1/10/100 mM",
+   "smiles_if_given": null
+  }
+ ],
+ "metals": [
+  "Yb"
+ ],
+ "conditions": {
+  "temperature": "28 °C",
+  "phase_ratio": "1:1 (Vaq/VIL)",
+  "acid": "nitric acid 1e-5 to 1e-2 M",
+  "pH": null,
+  "ionic_strength": null,
+  "equilibration_time": "10 min",
+  "analytical_method": null
+ },
+ "records": [],
+ "records_count": 0,
+ "reported_form": "NONE",
+ "derived_only": false,
+ "derived_note": null,
+ "figure_or_table": "Table 1 / Table 2",
+ "page": "",
+ "second_agent_checked": false,
+ "confidence": "MEDIUM",
+ "uncertainty": "表 1 是沉淀生成的有/无 (Y/N) 矩阵, 表 2 是 DFT 结合能, 都不是 D",
+ "extraction_problems": [
+  "Table 1 只给 'precipitate formation N/Y', 不是 D 值",
+  "Table 2 是 [Yb(L)3(PF6)3] 的结合能 (TODGA −129.2 / DODGAA −122.9; 原文未在表格内标注单位, 需查表注 t2fn1), 属计算值, 不是实验 D",
+  "实验 D 若存在应在图中 ⇒ figure_only",
+  "只有单个金属 Yb ⇒ 即使有 D 也无法构造任何 A/B 分离因子"
+ ],
+ "notes": "单金属研究, 对本项目「金属对分离」无直接贡献。"
+}

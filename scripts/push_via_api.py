@@ -31,7 +31,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 if not os.path.exists(os.path.join(ROOT, "README.md")):
     raise SystemExit(f"ROOT 解析错误: {ROOT} 下没有 README.md, 拒绝上传")
 
-EXCLUDE_TOP = {".git", "datasets/raw", "datasets/processed"}
+EXCLUDE_TOP = {".git", "datasets/raw", "datasets/processed",
+               "outputs/p04/fulltext", "outputs/c213/fulltext",
+               "outputs/p04/tables"}
 EXCLUDE_NAMES = {"MANIFEST.sha256.lock"}
 # 不入库的目录: 字节码缓存 / 校验器自检用的构造样本
 exclude_DIRS = {"__pycache__", "_selftest"}

@@ -1,0 +1,128 @@
+{
+ "solvent_ab_sums": {
+  "10.0": 1202
+ },
+ "solvent_ab_pairs": {
+  "a=3,b=7": 3,
+  "a=5,b=5": 84,
+  "a=7,b=3": 184,
+  "a=9,b=1": 3,
+  "a=10,b=0": 928
+ },
+ "solvent_ab_constant_sum_10": true,
+ "solvent_a_identity": {
+  "toluene": 168,
+  "n-dodecane": 163,
+  "Isopar L": 160,
+  "CH3Cl": 140,
+  "1-octanol": 122,
+  "meta-nitrobenzotrifluoride": 110,
+  "Dichloromethane": 79,
+  "nitrobenzene": 63,
+  "UNKNOWN": 62,
+  "phenyl trifluoromethyl sulfone": 42,
+  "chloroform": 28,
+  "kerosene": 24,
+  "cyclohexanone": 16,
+  "benzene": 15,
+  "sulfonated kerosene": 4,
+  "TBP": 3,
+  "CCl4": 3
+ },
+ "solvent_b_identity": {
+  "UNKNOWN": 1088,
+  "kerosene": 70,
+  "1-octanol": 41,
+  "n-dodecane": 3
+ },
+ "n_rows_solvent_a_identified": 1140,
+ "n_rows_solvent_b_identified": 114,
+ "n_rows_total": 1202,
+ "keys_with_multiple_ln_conc": 0,
+ "ln_conc_conflict_samples": [],
+ "even_size_groups": 82,
+ "groups_with_median_difference": 78,
+ "median_difference_max_abs": 1.635164,
+ "median_difference_samples": [
+  {
+   "condition_id": "C_D16_00006",
+   "metal": "M_La",
+   "n": 2,
+   "upper_median": 2.858699577,
+   "true_median": 1.5008571885,
+   "delta": -1.357842
+  },
+  {
+   "condition_id": "C_D16_00006",
+   "metal": "M_Ce",
+   "n": 2,
+   "upper_median": 3.069668097,
+   "true_median": 1.434504323,
+   "delta": -1.635164
+  },
+  {
+   "condition_id": "C_D16_00006",
+   "metal": "M_Pr",
+   "n": 2,
+   "upper_median": 2.162564407,
+   "true_median": 0.7621461215,
+   "delta": -1.400418
+  },
+  {
+   "condition_id": "C_D16_00006",
+   "metal": "M_Sm",
+   "n": 2,
+   "upper_median": 0.462397998,
+   "true_median": -0.618286003,
+   "delta": -1.080684
+  },
+  {
+   "condition_id": "C_D16_00006",
+   "metal": "M_Eu",
+   "n": 2,
+   "upper_median": 0.181843588,
+   "true_median": -0.909078206,
+   "delta": -1.090922
+  },
+  {
+   "condition_id": "C_D16_00006",
+   "metal": "M_Gd",
+   "n": 2,
+   "upper_median": -0.207608311,
+   "true_median": -0.9532891575,
+   "delta": -0.745681
+  },
+  {
+   "condition_id": "C_D16_00006",
+   "metal": "M_Tb",
+   "n": 2,
+   "upper_median": -0.408935393,
+   "true_median": -1.0539526985,
+   "delta": -0.645017
+  },
+  {
+   "condition_id": "C_D16_00006",
+   "metal": "M_Dy",
+   "n": 2,
+   "upper_median": -0.638272164,
+   "true_median": -1.319136082,
+   "delta": -0.680864
+  },
+  {
+   "condition_id": "C_D16_00006",
+   "metal": "M_Ho",
+   "n": 2,
+   "upper_median": -0.920818754,
+   "true_median": -1.460409377,
+   "delta": -0.539591
+  },
+  {
+   "condition_id": "C_D16_00006",
+   "metal": "M_Er",
+   "n": 2,
+   "upper_median": -1.096910013,
+   "true_median": -1.5484550065,
+   "delta": -0.451545
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "ref_no": "R19",
+ "doi": "10.3390/membranes16020069",
+ "title": "(P01 R19) REE 膜分离综述",
+ "year": 2025,
+ "access_level": "OA_FULL",
+ "fulltext_source": "EuropePMC fullTextXML PMC12942834",
+ "fulltext_chars": 312269,
+ "has_si": false,
+ "si_status": "NOT_LISTED",
+ "experiment_type": "MEMBRANE",
+ "ligands": [],
+ "metals": [],
+ "conditions": {
+  "temperature": null,
+  "phase_ratio": null,
+  "acid": null,
+  "pH": null,
+  "ionic_strength": null,
+  "equilibration_time": null,
+  "analytical_method": null
+ },
+ "records": [],
+ "records_count": 0,
+ "reported_form": "NONE",
+ "derived_only": false,
+ "derived_note": null,
+ "figure_or_table": "Table 1-9 (全部为综述表)",
+ "page": "",
+ "second_agent_checked": false,
+ "confidence": "LOW",
+ "uncertainty": "9 个表块全部是文献综述汇总表 (SLM/PIM/IIM/NFM/EDM/MOF)",
+ "extraction_problems": [
+  "全部表格为二手综述汇总 (representative studies on ...), 不是本文实测",
+  "按纪律: 综述表数值不进 records"
+ ],
+ "notes": "综述类, 可作 P01 背景但不产生 P04 数据。"
+}

@@ -1,0 +1,46 @@
+{
+ "ref_no": "R10",
+ "doi": "10.1038/s42004-025-01565-4",
+ "title": "(P01 R10) BZmacropa 配体热力学",
+ "year": 2026,
+ "access_level": "OA_FULL",
+ "fulltext_source": "EuropePMC fullTextXML PMC12141661",
+ "fulltext_chars": 163457,
+ "has_si": false,
+ "si_status": "NOT_LISTED",
+ "experiment_type": "OTHER",
+ "ligands": [
+  {
+   "name": "BZmacropa",
+   "composition_status": "SINGLE_COMPOUND",
+   "concentration": null,
+   "smiles_if_given": null
+  }
+ ],
+ "metals": [],
+ "conditions": {
+  "temperature": "25 °C",
+  "phase_ratio": null,
+  "acid": null,
+  "pH": null,
+  "ionic_strength": "0.1 M KCl",
+  "equilibration_time": null,
+  "analytical_method": "pH potentiometry"
+ },
+ "records": [],
+ "records_count": 0,
+ "reported_form": "NONE",
+ "derived_only": false,
+ "derived_note": null,
+ "figure_or_table": "Table 1 / Table 2",
+ "page": "",
+ "second_agent_checked": false,
+ "confidence": "MEDIUM",
+ "uncertainty": "表 1 为质子化常数与稳定常数 (log K), 表 2 为树脂对比 (二手)",
+ "extraction_problems": [
+  "Table 1 = 质子化常数 + Ln3+ 稳定常数 (log K), 是水相络合热力学, 不是两相 D",
+  "**log K 不能当 logD 用** —— 一个是水相络合, 一个是两相分配",
+  "Table 2 = 化学修饰树脂对比 (二手综述表)"
+ ],
+ "notes": "P06 物种分布阶段可用的 log K 源, 但不是 P04 的 D 数据源。"
+}

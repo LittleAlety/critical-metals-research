@@ -1,164 +1,25 @@
 {
- "phase": "P00",
- "generated_at_utc": "2026-11-29T16:18:08.659714+00:00",
- "git_head": "61ff982d973222b8f2a4ea4a92d44e05d5726494",
- "git_head_short": "61ff982d9732",
- "git_branch": "main",
- "git_remote": [
-  "origin\thttps://github.com/LittleAlety/critical-metals-research.git (fetch)",
-  "origin\thttps://github.com/LittleAlety/critical-metals-research.git (push)"
- ],
- "git_origin_main": null,
- "git_local_remote_in_sync": null,
- "git_dirty_count": 8,
- "git_tag": null,
- "file_count": 278,
- "md_count": 176,
- "py_count": 72,
- "data_file_count": 11,
- "formula_fragment_count": 171,
- "third_party_modules": [
-  "ast",
-  "base64",
-  "collections",
-  "csv",
-  "hashlib",
-  "io",
-  "itertools",
-  "json",
-  "math",
-  "numpy",
-  "openpyxl",
-  "os",
-  "pathlib",
-  "random",
-  "re",
-  "statistics",
-  "subprocess",
-  "sys",
-  "time",
-  "urllib"
- ],
- "missing_modules": [],
- "missing_planned_packages": [
-  "rdkit",
-  "scipy",
-  "sklearn"
- ],
- "blocked_items": [
-  {
-   "item": "远端 HEAD 核对",
-   "reason": "git fetch 失败（github.com:443 连接重置）"
-  },
-  {
-   "item": "datasets/raw 逐文件分类",
-   "reason": "本轮只登记文件名与大小，未判定内容类型"
-  }
- ],
- "known_defects": [
-  {
-   "id": "D-01",
-   "severity": "HIGH",
-   "title": "本地 HEAD 与远端 main 不同步，且工作树有未提交改动"
-  },
-  {
-   "id": "D-02",
-   "severity": "HIGH",
-   "title": "工程脚本被写入 datasets/audit/ 而非 outputs/，污染数据目录"
-  },
-  {
-   "id": "D-03",
-   "severity": "MEDIUM",
-   "title": "分析脚本口径卡覆盖率不足（CALIBER_CARD 建立前后不一致）"
-  },
-  {
-   "id": "D-04",
-   "severity": "MEDIUM",
-   "title": "MANIFEST.sha256 未纳入 datasets/raw/，无法校验第三方数据完整性"
-  },
-  {
-   "id": "D-05",
-   "severity": "LOW",
-   "title": "公式无独立审计状态字段，仅有叙述性描述"
-  }
- ],
- "deliverables": [
-  "REPOSITORY_AUDIT.md",
-  "KNOWLEDGE_INVENTORY.csv",
-  "FORMULA_AUDIT.md",
-  "DATA_INVENTORY.csv",
-  "DEPENDENCY_AUDIT.md",
-  "BASELINE_MANIFEST.json"
- ],
- "acceptance_checks": {
-  "all_files_indexed": {
-   "expected": 278,
-   "actual": 278,
-   "pass": true
-  },
-  "no_original_modified": {
-   "pass": true,
-   "note": "P00 期间未删除任何已跟踪文件（del=0）。工作树存在 4 个已跟踪文件的修改，但它们全部产生于 **P00 之前**的 MASTER_RESEARCH_PLAN 建立阶段（DEC-326~330），不是 P00 造成的。",
-   "modified_files": [
-    " M DECISIONS.md",
-    " M EVIDENCE_LEDGER.md",
-    " M MANIFEST.sha256",
-    " M README.md"
-   ],
-   "p00_added_untracked": [
-    "?? MASTER_RESEARCH_PLAN.md",
-    "?? outputs/",
-    "?? prompts/",
-    "?? scripts/"
-   ]
-  },
-  "every_data_classified": {
-   "pass": true
-  },
-  "every_formula_has_status": {
-   "pass": true
-  },
-  "missing_deps_listed": {
-   "pass": true
-  },
-  "blocked_items_have_reasons": {
-   "pass": true
-  },
-  "manifest_parseable": {
-   "pass": true
-  },
-  "at_least_3_defects": {
-   "count": 5,
-   "pass": true
-  },
-  "formula_count_note": {
-   "auditor_count": 171,
-   "lead_count": 277,
-   "merged_dedup": 448,
-   "pass": true,
-   "note": "两份清单口径不同，已合并去重并在 FORMULA_AUDIT.md §「两份清单的口径差异」说明"
-  }
- },
- "git_modified_tracked": [
-  " M DECISIONS.md",
-  " M EVIDENCE_LEDGER.md",
-  " M MANIFEST.sha256",
-  " M README.md"
- ],
- "git_deleted_tracked": [],
- "git_untracked": [
-  "?? MASTER_RESEARCH_PLAN.md",
-  "?? outputs/",
-  "?? prompts/",
-  "?? scripts/"
- ],
- "phase_status": {
-  "P00": "COMPLETE_WITH_CAVEAT",
-  "caveats": [
-   "本地 HEAD 与远端不同步（git fetch 失败，无法核对 origin/main）",
-   "5 个已跟踪的 check_*.py 仍位于 datasets/audit/（移动会违反零修改约束）",
-   "公式推导正确性未验证（BLOCKED：无 sympy 且需领域判断）",
-   "datasets/raw/ 17 个第三方文件只登记未分类"
+  "phase": "P00",
+  "timestamp_utc": "2026-11-30T09:53:07Z",
+  "git_head": "61ff982d973222b8f2a4ea4a92d44e05d5726494",
+  "git_tag": "p00-baseline",
+  "file_count": 902,
+  "total_bytes": 49434974,
+  "manifest_sha256": "c40bcc4a26ae4ec4a0280311ef28a81fdfdd5f37a7964ce639902fc283d0b4ba",
+  "blocked_items": [
+    "MANIFEST.sha256 has 9 mismatches with current tree (modified/untracked files)",
+    "sympy not installed; formula verification performed by sampling only",
+    "No CI/CD detected (.github/workflows missing)",
+    "No requirements.txt / environment.yml found",
+    "LICENSE type undetermined (file exists, 21 lines, but type not checked)"
+  ],
+  "known_defects": [
+    "CALIBER_CARD missing in 21 early audit scripts (w1-w23)",
+    "Uncommitted changes in 7 tracked files and 11 untracked files",
+    "MANIFEST.sha256 out of sync with working tree",
+    "No automated tests in tests/ directory",
+    "No GitHub Actions CI",
+    "Missing sympy for formula verification",
+    "datasets/raw/ excluded from version control but contains data; no provenance metadata in manifest"
   ]
- }
 }

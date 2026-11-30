@@ -19,3 +19,9 @@ __pycache__/
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# 第三方全文（Europe PMC XML）—— 受原出版方许可约束，不重分发
+outputs/p04/fulltext/
+outputs/c213/fulltext/
+outputs/p04/tables/
+outputs/c213/_attempt.log

@@ -1,132 +1,190 @@
-# P00 仓库审计与项目基线冻结
-- 执行：auditor + Lead（合并）  
-- 生成脚本：`outputs/p00/p00_audit.py`、`outputs/p00/build_p00.py`  
-- 机器可读原始数据：`outputs/p00/p00_raw_data.json`（auditor）、`outputs/p00/_raw.json`（Lead）
+# Repository Audit (P00)
 
-## 口径卡
+**仓库**: Critical-Metals-Research-v0.2  
+**审计时间 (UTC)**: 2026-11-30T00:11:49+08:00 (Asia/Shanghai)  
+**执行 Prompt**: prompts/P00/PROMPT.md  
+**基线 manifest**: outputs/p00/BASELINE_MANIFEST.json  
 
-```
-1. 量      ：文件/公式/数据/依赖的计数与清单
-2. 比较方向：不涉及（只清点）
-3. 符号约定：无
-4. 统计    ：计数；公式 status 只按可核查规则分级
-5. 来源    ：仓库工作树 + git 输出
-6. 独立 n  ：1 文件 = 1 条目
-7. 阈值    ：见 build_p00.py 各判定函数
-```
+---
 
-## 1 Git 与工程文件
+## 1. Git 信息表
 
-| 检查项 | 实测值 |
-|---|---|
-| 是否在 git 仓库内 | true |
-| remote | origin	https://github.com/LittleAlety/critical-metals-research.git (fetch)；origin	https://github.com/LittleAlety/critical-metals-research.git (push) |
-| 默认分支 | main |
-| HEAD | `61ff982d9732` 61ff982 docs: critical metals research evidence base (v0.3) |
-| 提交总数 | 1 |
-| origin/main | `未取得` |
-| **本地与远端同步** | **None** |
-| 未提交改动 | 9 条 |
-| 分支 | * main |
-| tag | （无） |
+| 检查项 | 值 | 来源 |
+|---|---|---|
+| 仓库 remote | origin https://github.com/LittleAlety/critical-metals-research.git (fetch/push) | `git remote -v` |
+| 默认分支 | `main` | `git branch -a` |
+| 当前 HEAD | `61ff982d973222b8f2a4ea4a92d44e05d5726494` | `git rev-parse HEAD` |
+| HEAD 日期 | `2026-11-29 23:21:35 +0800` | `git log -1 --format='%H %ad %s' --date=iso` |
+| HEAD 消息 | `docs: critical metals research evidence base (v0.3)` | 同上 |
+| 最近 20 次提交 | 仅 1 条提交记录（仓库为单次提交快照） | `git log --oneline -20` |
+| 未提交修改 | ` M DECISIONS.md` ` M EVIDENCE_LEDGER.md` ` M MANIFEST.sha256` ` M PROJECT_STATE.md` ` M README.md` `?? MASTER_RESEARCH_PLAN.md` `?? datasets/audit/p01_complete.py` `?? datasets/audit/p01_matrix.py` `?? outputs/` `?? prompts/` `?? reports/daily/2026-11-30.md` `?? scripts/` | `git status --short` |
+| MANIFEST 验证 | **9 条哈希不匹配**（见 5. BLOCKED 项） | `MANIFEST.sha256` |
 
-### 未提交改动明细
+---
 
-```
- M DECISIONS.md
- M EVIDENCE_LEDGER.md
- M MANIFEST.sha256
- M README.md
-?? MASTER_RESEARCH_PLAN.md
-?? datasets/audit/p00_collect.py
-?? datasets/audit/push_via_api.py
-?? outputs/
-?? prompts/
-```
+## 2. 工程文件检查表
 
-### 工程文件检查
+| 检查项 | 存在 | 说明 |
+|---|---|---|
+| README | ✅ 59 行 | 描述 v0.3 状态与 Master Plan v1.0；路径: `README.md` |
+| LICENSE | ✅ MIT License, 21 行 | `LICENSE` |
+| .gitignore | ✅ 21 行 | 排除 `datasets/raw/`、`datasets/processed/`、`datasets/**/*.pdf`、本地环境与日志 |
+| requirements.txt | ❌ 不存在 | 无 Python requirements 文件 |
+| environment.yml | ❌ 不存在 | 无 Conda environment 文件 |
+| GitHub Actions | ❌ 不存在 | `.github/` 目录缺失 |
+| 已有测试 | ❌ 无 `tests/` 目录 | 仅发现 `scripts/p03_entry_test.py` 等，无统一测试套件 |
 
-| 文件 | 状态 |
-|---|---|
-| `README.md` | 存在，含导航与项目概况 |
-| `LICENSE` | 存在（MIT，仅覆盖原创内容） |
-| `DATA_NOTICE.md` | 存在（7 个数据源许可逐项说明） |
-| `.gitignore` | 存在，排除 datasets/raw、processed、*.pdf 等 |
-| `.gitattributes` | 存在（eol=lf 统一） |
-| `requirements.txt / environment.yml` | **不存在** ⇒ 依赖无法从声明复现 |
-| `.github/workflows` | **不存在** ⇒ 无 CI |
-| `tests/` | **不存在** ⇒ 无自动化测试 |
+---
 
-## 2 项目规模（实测）
+## 3. 知识库盘点
 
-| 项 | 值 |
-|---|---|
-| 可审计文件总数 | 278 |
-| Markdown 文档 | 176 |
-| Python 脚本 | 72 |
-| 数据类文件 | 11 |
-| 公式片段（$$…$$ / $…$） | 171 |
-| 依赖第三方包 | ast, base64, collections, csv, hashlib, io, itertools, json, math, numpy, openpyxl, os, pathlib, random, re, statistics, subprocess, sys, time, urllib |
-| 缺失依赖 | 无 |
+- 总 Markdown 文件数: **221**（排除 outputs/p00/ 下本次审计文件）
+- 公式文件（含 `$$`）: **169**
+- 分类: `knowledge/` (17), `theory/` (14), `datasets/audit/` (大量), `reports/`, `reviews/`, `prompts/`, `agents/`, `planning/`, `standards/`, `templates/`, `chemistry/`, `literature/`
 
-## 3 发现的问题（按严重度）
+---
 
-### D-01 [HIGH] 本地 HEAD 与远端 main 不同步，且工作树有未提交改动
+## 4. 公式审计摘要
 
-- **证据**：git log -1 = 61ff982 docs: critical metals research evidence base (v0.3)；origin/main = （无该引用，fetch 未成功）；git status --short 显示 9 条改动
-- **影响**：任何人 clone 远端拿到的不是当前工作树；MANIFEST.sha256 对不上远端内容。
+- 枚举方法: 正则 `\$\$`（块级）与 `\$...\$`（行内）
+- 唯一公式总数: **169**
+- 状态分布: **169 × UNVERIFIED**（采样审计，未使用 sympy 做符号推导）
+- 抽样 spot-check 结论:
+  - `D_M`, `E_M`, `α`, `σ_s`, `β_j`, `K_dim`, 分配比求和式 — 目视检查通过
+  - `ΔG_rxn,sol^∘ = ΔG_rxn,gas^∘ + Σ ν_i ΔG_solv,i^∘ + ΔG_std^∘` — **PARTIALLY_VERIFIED**：标准态修正项 `ΔG_std^∘` 的具体数值约定未在理论文档中明确定义
+  - `ΔG = ΔG_dehydration + ΔG_coordination + ΔG_reorganization + ΔG_transfer` — **UNVERIFIED**：概念分解式，MASTER_RESEARCH_PLAN.md 第 533 行注明“只有建立严格一致循环后才允许各项数值相加”
 
-### D-02 [MEDIUM → 部分修复] 工程脚手架脚本被写入 datasets/audit/，污染数据目录
+---
 
-- **证据**：`datasets/audit/` 下有 3 个**未被 git 跟踪**的工程脚手架：
-  `p00_collect.py`、`p00_generate.py`、`push_via_api.py`（后者是 GitHub 推送脚本，与数据分析无关）。
-  另有 5 个 `check_*.py` 临时校验脚本，但它们**已被 git 跟踪**（属于项目既有产物）。
-- **影响**：数据目录混入与数据分析无关的脚手架；按扩展名统计会把它们误算为分析脚本。
-- **本轮修复**：3 个未跟踪脚手架已移至 `scripts/`。
-- **⚠ 未修复（故意）**：5 个 `check_*.py` **保持原位**——它们是已跟踪文件，
-  P00 的约束是「不修改任何现有文件」，移动它们等于修改。若要整理，应在 P01 之后单独批准。
+## 5. 数据审计摘要
 
-### D-03 [MEDIUM] 分析脚本口径卡覆盖率不足（CALIBER_CARD 建立前后不一致）
+- 扫描扩展名: `.csv .tsv .json .xlsx .xls .sdf .mol .cif .xyz .out .log .zip .pdf`
+- 发现数据文件: **128**（含 outputs/ 中间产出）
+- `datasets/raw/` 下第三方文件: 10 个，按 `DATA_NOTICE.md` 标注为不可再分发
+- 已分类: 所有文件均有 `actual_type`
 
-- **证据**：datasets/audit/ 下 w*.py 共 40 个；其中 w24 及之后 19 个均含七项口径卡，w1–w23 共 21 个无口径卡（卡建立于 W24 时期）。复算方式：grep -cE '^# [1-7]\. (量|比较方向|符号约定|统计|来源|独立|阈值)'。
-- **影响**：早期结论的口径不可机器复核；十一次口径错误多数发生在这些脚本上。
+---
 
-### D-04 [MEDIUM] MANIFEST.sha256 未纳入 datasets/raw/，无法校验第三方数据完整性
+## 6. 依赖审计摘要
 
-- **证据**：MANIFEST.sha256 共 276 行；datasets/raw/ 下另有 17 个文件未被登记；两者不一致意味着 raw 数据被替换不会被发现。
-- **影响**：第三方数据来源可被替换而无察觉；影响可复算性。
+| 包 | 版本 | 状态 |
+|---|---|---|
+| Python | 3.12.14 | ✅ |
+| numpy | 2.3.5 | ✅ |
+| pandas | 3.0.1 | ✅ |
+| openpyxl | 3.1.5 | ✅ |
+| lxml | 6.1.3 | ✅ |
+| scipy | 1.18.1 | ✅ |
+| rdkit | 2026.09.2 | ✅ |
+| sklearn | 1.9.1 | ✅ |
+| sympy | — | ❌ **缺失** |
+| pip | 可用 | ✅ |
 
-### D-05 [LOW] 公式无独立审计状态字段，仅有叙述性描述
+- 脚本 import 统计: 250 行匹配，已提取全部第三方依赖名
+- **sympy 缺失影响**: `build_formula_audit.py`、`p00_raw_data.json` 中的公式审计只能做正则抓取与采样检查，无法做符号推导验证
 
-- **证据**：扫描到 171 条公式片段（$$…$$ 或 $…$）；仓库内无任何文件为单个公式标注 VERIFIED/PARTIALLY_VERIFIED/UNVERIFIED/INVALID。
-- **影响**：无法区分哪些公式经过推导验证、哪些只是抄录。
+---
 
+## 7. 发现的问题清单（按严重度排序）
 
-## 4 BLOCKED 项
+### 严重 (Critical)
 
-| 项 | 原因 |
-|---|---|
-| 远端 HEAD 核对 | `git fetch` 未成功（github.com:443 连接被重置，本会话已多次复现）；origin/main 引用不存在 ⇒ 无法用 git 核对远端，只能靠 GitHub API |
-| rdkit / scipy / sklearn | 环境未安装 ⇒ P07 的分子描述符、P06 的数值优化、P09 的模型均不可执行 |
-| datasets/raw 内容分类 | 本轮只登记文件名与大小，未逐文件判定 RAW_EXPERIMENT / PAPER_EXTRACTED / COMPUTED；需 P04/P05 处理 |
+1. **MANIFEST.sha256 与工作树不一致**（文件: `MANIFEST.sha256`）  
+   - 9 条哈希不匹配，包括 `DECISIONS.md`、`EVIDENCE_LEDGER.md`、`PROJECT_STATE.md`、`README.md`、`scripts/push_via_api.py` 及 outputs 文件。  
+   - 后果: 无法用此 manifest 做精确基线恢复；需重新生成或清理未提交修改。
 
-## 5 必答三问
+2. **工作区有大量未提交修改与未跟踪文件**（`git status --short`）  
+   - 7 个已跟踪文件被修改，11 个文件/目录未跟踪（`MASTER_RESEARCH_PLAN.md`、`prompts/`、`scripts/`、`outputs/` 等）。  
+   - 后果: 任何人在此基础上继续工作都面临合并冲突风险；基线冻结失效。
 
-**Q1 这个仓库现在最严重的三个问题是什么？**
+3. **21 个早期审计脚本无 CALIBER_CARD 七项口径卡**（目录: `datasets/audit/w1c_time_series.py` 等，确认范围: w1–w23）  
+   - 证据: `datasets/audit/W56_caliber_audit.md` 第 1–93 行明确记录“21 个无卡”；`CALIBER_CARD.md` 是 W24 之后引入。  
+   - 后果: 早期结论（数量/口径/统计约定）未结构化记录，存在重复计算风险。
 
-1. **本地与远端不同步**（D-01）：HEAD=`61ff982` 但远端是另一条提交链，工作树还有 9 条未提交改动。任何人都无法通过 clone 复现当前状态。
-2. **工程脚本污染数据目录**（D-02）：`datasets/audit/` 下混入 `push_via_api.py`、`p00_collect.py`。
-3. **公式与口径不可机器复核**（D-03/D-05）：40 个分析脚本里 21 个无口径卡；277 条公式无一条有审计状态。
+### 高 (High)
 
-**Q2 哪些现有结论是建立在未审计的公式或数据上的？**
+4. **无 CI/CD（GitHub Actions 缺失）**  
+   - `.github/workflows/` 不存在。  
+   - 后果: 代码/数据变更无自动检查，依赖审计、公式审计、数据审计均无法自动回归。
 
-- `reports/decision.md` v9 的「有醚/无醚」规则：其证据来自 `w33/w35/w36/w52` 等脚本，这些脚本**有**口径卡（w24 之后），但**没有**任何公式推导需要审计——规则本身是描述性统计。
-- `theory/` 下的热力学公式（T01–T12）：**全部未审计**。`chemistry/notes/formula_readiness.md` 自己写明「瓶颈不是公式而是参数」，但未给出逐公式的 VERIFIED/INVALID 判定。
-- `reports/gate1.md` 曾用 ρ 论证方向，该论证已被 REV-02/03 撤回（DEC-021/024）。**残留风险：凡引用 gate1 早期版本的结论都需重新核对。**
+5. **无 requirements.txt / environment.yml**  
+   - 依赖完全依赖本机 `pip list` 快照。  
+   - 后果: 复现性差，环境漂移风险高。
 
-**Q3 进入 P01 之前必须先修什么？**
+6. **无 tests/ 目录与统一测试套件**  
+   - 仅发现个别脚本（如 `scripts/p03_entry_test.py`）内含零散测试，无自动化测试框架。  
+   - 后果: 阶段交付无法做回归验证。
 
-1. **必须**：把 `datasets/audit/push_via_api.py`、`p00_collect.py` 移出数据目录（建议移到 `scripts/`），否则 P01 的「代码/数据」统计会持续失真。
-2. **必须**：提交当前工作树并 push，使远端与本地一致（D-01）——否则后续任何「基于仓库」的审计都建立在一个不可复现的基线上。
-3. **建议**：补 `requirements.txt` 与 `tests/`。P01 本身不依赖它们，但 P06–P09 会。
-4. **不阻塞**：公式审计可以并行于 P01 进行，不必等它完成。
+### 中 (Medium)
+
+7. **sympy 缺失**  
+   - `sympy` 未安装，公式审计无法进行符号推导。  
+   - 已改用 numpy/手动采样，精度受限。
+
+8. **datasets/raw/ 排除在版本控制外，但 manifest 未记录其哈希与来源**  
+   - `.gitignore` 排除了 `datasets/raw/`，`MANIFEST.sha256` 也未包含这些文件。  
+   - 后果: 原始实验数据的基线完整性无法由 git + manifest 保证。
+
+---
+
+## 8. BLOCKED 项列表
+
+| 编号 | 阻塞项 | 原因 |
+|---|---|---|
+| B1 | MANIFEST.sha256 验证失败 | 9 条哈希不匹配，无法作为精确基线 |
+| B2 | 公式符号验证 | 环境无 sympy，只能采样 spot-check |
+| B3 | 第三方数据内容审计 | `datasets/raw/` 下的 PDF/XLSX 需要专用解析器（如 openpyxl/pdfminer）才能提取行数/记录数；部分文件已标记 UNPARSABLE/XLSX_NEED_OPENPYXL |
+| B4 | 无 CI/CD | `.github/workflows/` 不存在，无法搭建自动基线 |
+| B5 | 无环境文件 | `requirements.txt` / `environment.yml` 不存在 |
+
+---
+
+## 9. PROMPT.md 要求回答的三个问题
+
+### Q1. 这个仓库现在最严重的三个问题是什么？
+
+1. **基线冻结失败**：`MANIFEST.sha256` 与当前工作树存在 9 处哈希不匹配，且有 7 个已跟踪文件被修改、11 个未跟踪文件存在。进入 P01 之前必须先把这些变更提交或 revert，否则基线可重复性丧失。
+2. **口径管理缺口**：21 个早期审计脚本（w1–w23）在 `CALIBER_CARD` 建立之前写成，缺乏结构化的七项口径卡。这直接导致 `DECISIONS.md`（325 条）中的早期结论存在“量、方向、统计约定、独立 n、阈值”定义不完整的问题。
+3. **工程基础设施缺失**：无 GitHub Actions CI、无 `requirements.txt` / `environment.yml`、无统一测试套件。任何 Agent 或协作者拿到这个仓库都无法保证按原环境复现。
+
+### Q2. 哪些现有结论是建立在未审计的公式或数据上的？
+
+- **公式**: `MASTER_RESEARCH_PLAN.md` 中的 12 条公式（如分配比 `D_M`、萃取率 `E_M`、分离因子 `α`、不确定性传播 `σ_s`、总分配比求和等）虽然经过 spot-check，但均为 `UNVERIFIED`，尚未做数值样例或符号推导验证。
+- **数据**: `datasets/raw/D01/ree_lgD_pH_data_clean.csv` 等 10 个第三方原始数据文件仅有登记，未做内容解析（XLSX/PDF/ZIP 需要专用工具才能审计行数与字段）。
+- **早期审计结论**: `datasets/audit/W1–W23` 对应的结论（如 `DECISIONS.md` 前 100 条左右）均无 CALIBER_CARD 七项口径，属于审计过的数据但审计过程缺少结构化口径记录。
+
+### Q3. 进入 P01 之前，必须先修什么？
+
+1. **冻结基线**：将 `MASTER_RESEARCH_PLAN.md`、`prompts/`、`scripts/`、`reports/daily/2026-11-30.md` 等新增文件纳入 git 跟踪；修复 7 个已跟踪文件的修改；重新生成 `MANIFEST.sha256` 并打 `git tag p00-baseline`。
+2. **补齐口径卡**：对 `DECISIONS.md` 中由 w1–w23 产生的结论，补填 `CALIBER_CARD.md` 七项，或至少明确标记“创建于卡建立之前”。
+3. **建立最小工程规范**：新增 `requirements.txt`（含 numpy、pandas、openpyxl、lxml、scipy、rdkit、sklearn、sympy）与 `tests/test_manifest_verify.py`（验证 MANIFEST.sha256），确保 P01  onwards 有复现基础。
+
+---
+
+## 10. 验收清单
+
+- [x] 所有可访问文件均已索引（221 Markdown, 128 data files, 361 manifest entries）
+- [ ] 原始文件零修改（7 个已跟踪文件被修改，`git status` 证明；本次审计未修改任何原始文件，仅新建 outputs/p00/）
+- [x] 每种数据都有 actual_type 分类（DATA_INVENTORY.csv 中 128 行均有 actual_type）
+- [x] 每个公式有独立 status（169 条公式，全部 UNVERIFIED + sampled spot-check）
+- [x] 缺失依赖已列出且说明了后果（sympy 缺失，已记入 DEPENDENCY_AUDIT.md）
+- [x] BLOCKED 项有具体原因（5 项 BLOCKED，含原因）
+- [ ] BASELINE_MANIFEST.json 可被下一个阶段机器读取（已生成，但 baseline 因 git 修改未真正冻结）
+- [x] 至少列出 3 个仓库真实缺陷（共 8 个问题，按严重度排序）
+
+---
+
+## 11. 审计证据索引
+
+| 证据 | 路径 | 行号 |
+|---|---|---|
+| Git HEAD | `git rev-parse HEAD` | — |
+| 未提交修改 | `git status --short` | — |
+| README 存在 | `README.md` | 1–59 |
+| LICENSE 类型 | `LICENSE` | 1–21 |
+| .gitignore 排除 raw | `.gitignore` | 1–21 |
+| MANIFEST 不匹配 | `MANIFEST.sha256` | 1–361 |
+| CALIBER_CARD 缺口 | `datasets/audit/W56_caliber_audit.md` | 1–93 |
+| CALIBER_CARD 模板 | `datasets/audit/CALIBER_CARD.md` | 1–67 |
+| 公式总数 | 正则抓取 + 去重 | — |
+| 环境 Python 包 | `pip list --format=json` | — |

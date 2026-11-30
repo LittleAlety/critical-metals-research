@@ -1,0 +1,46 @@
+{
+ "ref_no": "R01",
+ "doi": "10.1007/s44211-026-00889-y",
+ "title": "(P01 R01) 萃取/分离相关研究, 见 DEEP_REVIEW_EXTRACT.csv",
+ "year": 2026,
+ "access_level": "OA_FULL",
+ "fulltext_source": "EuropePMC fullTextXML PMC13013227",
+ "fulltext_chars": 81181,
+ "has_si": false,
+ "si_status": "NOT_LISTED",
+ "experiment_type": "BATCH_LLE",
+ "ligands": [
+  {
+   "name": "见原文",
+   "composition_status": "UNKNOWN",
+   "concentration": null,
+   "smiles_if_given": null
+  }
+ ],
+ "metals": [],
+ "conditions": {
+  "temperature": null,
+  "phase_ratio": null,
+  "acid": null,
+  "pH": null,
+  "ionic_strength": null,
+  "equilibration_time": null,
+  "analytical_method": null
+ },
+ "records": [],
+ "records_count": 0,
+ "reported_form": "NONE",
+ "derived_only": false,
+ "derived_note": null,
+ "figure_or_table": "",
+ "page": "",
+ "second_agent_checked": false,
+ "confidence": "LOW",
+ "uncertainty": "表格只有 3 个块, 均为配体固定化浓度等辅助信息; 无可定位的逐金属 D",
+ "extraction_problems": [
+  "全文 3 个表块均为辅助信息(配体固定化浓度等), 无逐金属 D/logD 表",
+  "正文关键句只有 20 条, 且均为定性描述或方法学公式, 无赋值",
+  "数值可能只在图中 ⇒ figure_only, 按纪律不猜"
+ ],
+ "notes": "XML 文本可读, 但数据不在文本层。"
+}

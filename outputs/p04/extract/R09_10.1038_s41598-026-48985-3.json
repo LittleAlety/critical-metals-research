@@ -1,0 +1,51 @@
+{
+ "ref_no": "R09",
+ "doi": "10.1038/s41598-026-48985-3",
+ "title": "(P01 R09) ZrO2 对 La/Eu/Sm 的吸附",
+ "year": 2025,
+ "access_level": "OA_FULL",
+ "fulltext_source": "EuropePMC fullTextXML PMC13157501",
+ "fulltext_chars": 152640,
+ "has_si": false,
+ "si_status": "NOT_LISTED",
+ "experiment_type": "SOLID_PHASE",
+ "ligands": [
+  {
+   "name": "ZrO2 (无机吸附剂)",
+   "composition_status": "SINGLE_COMPOUND",
+   "concentration": null,
+   "smiles_if_given": null
+  }
+ ],
+ "metals": [
+  "La",
+  "Eu",
+  "Sm"
+ ],
+ "conditions": {
+  "temperature": null,
+  "phase_ratio": null,
+  "acid": null,
+  "pH": null,
+  "ionic_strength": null,
+  "equilibration_time": "kinetics PFO/PSO/Elovich",
+  "analytical_method": null
+ },
+ "records": [],
+ "records_count": 0,
+ "reported_form": "NONE",
+ "derived_only": false,
+ "derived_note": null,
+ "figure_or_table": "Table 1-4",
+ "page": "",
+ "second_agent_checked": false,
+ "confidence": "MEDIUM",
+ "uncertainty": "4 个表块均为吸附模型参数 (动力学 qe/k1/k2、等温线 Qo/b/KF、热力学), 不是 D 或 logD",
+ "extraction_problems": [
+  "Table 1/2/3 是 PFO/PSO/Elovich、Langmuir/Freundlich/D-R/Temkin、热力学参数",
+  "Table 4 是与其它吸附剂的容量对比 (二手)",
+  "**吸附容量 qe (mg/g) 不能换算成萃取 D** —— 固液吸附与液液萃取的分配定义不同",
+  "按纪律: 不把 qe 当 D 记入"
+ ],
+ "notes": "这个案例说明: 有「逐金属数值」≠ 有「D 值」。机械扫描会把本表标成 HAS_PER_METAL_TABLE, 但人工判读必须拒绝。"
+}

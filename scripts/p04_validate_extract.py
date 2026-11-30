@@ -82,9 +82,15 @@ def validate(path):
             warns.append(f"records[{i}] 有多余键 {sorted(extra)}")
         if not r.get("metal"):
             errs.append(f"records[{i}] 缺 metal")
-        # 至少要有 D 或 logD 之一
-        if r.get("D") is None and r.get("logD") is None:
-            errs.append(f"records[{i}] 既无 D 也无 logD")
+        # 一条 record 必须有"某种可用的量化结果": D / logD / (SF 且指明对位金属)
+        has_d = r.get("D") is not None or r.get("logD") is not None
+        has_sf = r.get("SF") is not None
+        if not has_d and not has_sf:
+            errs.append(f"records[{i}] 既无 D/logD 也无 SF")
+        # P03 约束 C2: SF 必须指明与哪个金属成对
+        if has_sf and not r.get("SF_with"):
+            errs.append(f"records[{i}] 有 SF 但缺 SF_with (违反 P03 约束 C2: "
+                        f"separation_factor NOT NULL => separation_factor_with NOT NULL)")
         # 可定位性: 顶层有 figure_or_table, 且该 record 有 note 或顶层定位
         if not (doc.get("figure_or_table") or "").strip():
             errs.append(f"records[{i}] 所属文件无 figure_or_table, 不可定位")

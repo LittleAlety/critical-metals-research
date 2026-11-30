@@ -327,4 +327,19 @@
 | C247 | **【独立核验 14/14 PASS】** 全部从 raw 重算，含 764 行逐行比对、17 文件哈希零修改 | **VERIFIED** | `VERIFY_REPORT.md`；DEC-340 | | |
 | C248 | **【校验器元校验 10/10】** 7 反例全部被拒，3 正例通过；含「商业品给 SMILES」与「只有 SF 无逐金属 D」两个关键反例 | **VERIFIED** | `_SELFTEST.md`；DEC-341 | | |
 
+| C249 | **【v2.1 接管】** 项目切换到 Condition-Aware, Coordination-Informed Selectivity 框架；P00–P04 保留为历史基线 | **DERIVED（决策）** | DEC-342 | | |
+| C250 | **【R-01】`volume ratio of solvent a/b` 恒和 10（1202/1202），是**有机相内部组成比**，不是 O/A。P04 误写为 `phase_ratio_O_A`，1202 行全错；SI 实际无 O/A | **DERIVED（实测，否定性）** | DEC-344；`CONDITION_KEY_TESTS.md` T2 | 撤回 P04 "D16 相比缺失率 0%" | |
+| C251 | **【R-04】ECFP off-by-one：`range(1,2049)` 取的是 ECFP-2..2048+MaxEStateIndex。修正后 95→93 指纹，与 P01 吻合** | **DERIVED（实测，纠错）** | DEC-345；T7 | 第 13 个口径类教训 | |
+| C252 | **【R-03】偶数上中位数偏差：82 组中 78 组受影响，单金属 logD 最大移动 1.6352，374/5923 配对受影响** | **DERIVED（实测）** | DEC-346；T5/T5b/T5c | | |
+| C253 | **【R-05】90 个同键同金属重复行靠 `aicd dipole` 区分；该列既非配体也非溶剂描述符，物理含义 BLOCKED。两套 logD 差最大 3.27 log 单位** | **DERIVED（实测）+ BLOCKED（语义）** | DEC-347；`DUPLICATE_ROW_ANALYSIS.md` | 需回原文 | |
+| C254 | **【C211】配对重建 5923→6170；STRICT_MIXTURE=0、STRICT_SINGLE_PROXY=4761、METADATA_MATCHED=1309、INVALID=100；独立验证 12/12 PASS** | **VERIFIED** | DEC-348；`PAIR_VALIDATION.md` | | |
+| C255 | **【方法学陷阱】旧表方向为字母序（Dy/Nd），新表为原子序数序（Nd/Dy）；不统一方向会产生假 diff（La/Eu +95 / Eu/La −89）。归一化后全部 \|Δn\| ≤ 7** | **DERIVED（实测，纠错）** | DEC-349 | | |
+| C256 | **【关键科学发现】Nd/Dy 方向在 23 个来源中 11 正 : 9 负 : 3 近零，来源中位范围 [−2.60, +1.31]**。Pr/Nd 3:12:5、Tb/Dy 4:11:5、Sm/Eu 8:6:9。来源内一致性 >> 来源间 ⇒ **Nd/Dy 方向由"哪个来源"决定**，P02 的合并中位数掩盖了分歧 | **DERIVED（实测，否定性）** | DEC-350；`PAIR_RECONSTRUCTION_REPORT.md` §4 | **直接影响 H4 与 C215** | |
+| C257 | **【C212】492 = 146 + 346 逐条成立**（集合运算：missing=0, extra=0, prior∩new=0）；3 组文件 SHA-256 相同；146/146 record_id 同名同值 0 冲突 | **VERIFIED** | DEC-351；`DATA_LINEAGE.json` | | |
+| C258 | **【C212】direct SF 141（65+76）vs derived SF 71，不可相加**；另有 202 条同表派生配对与 346 条 D 不独立 | **DERIVED（实测）** | DEC-352 | | |
+| C259 | **【C213】定向获取 0 条新数据**：6 缺口 4 NOT_SATISFIED / 2 PARTIAL / 0 SATISFIED；54 命中、42 OA 候选、实际抓取 2 篇且与缺口无关；33 条 NO_PMCID；LBNL SAFE BLOCKED | **DERIVED（实测，否定性）** | DEC-353；`ATTEMPT_LOG.csv` | 触发 Stop/pivot 规则 | |
+| C260 | **【C213 关键实证】pilot 的酰胺类配体 100% 是 DGA 骨架（含醚氧）**；无醚的只有酸性磷 D2EHPA/DDHPA，不是 O 酰胺 ⇒ **G1 无醚 O 酰胺在现有资产中完全不存在**，独立确认 W54 | **DERIVED（实测，否定性）** | DEC-354；`GAP_ANALYSIS.md` §1.2 | | |
+| C261 | **【C214】124 条配体注册，C4 违反 0**；93 个 D16 指纹全 `UNRESOLVED_STRUCTURAL`（无 SMILES）；商业品 6 / 异构体 3 全部无 SMILES；**TBP 交叉验证 RDKit MW 266.32 == SI 266.32** | **VERIFIED** | DEC-355；`STRUCTURE_EVIDENCE.md` | | |
+| C262 | **【Gate】G-A 技术条件满足；G-B（机制可区分性）不满足 ⇒ C216 DFT 不应启动**，否则即"用计算证明假说" | **DERIVED（判定）** | DEC-356；`CRST_V21_GATE_REPORT.md` §六 | | |
+
 新增字段：来源精确定位、证据支持/反对、适用条件、审核人、日期、替代解释、置信等级。禁止把 C008 标为实验证实。

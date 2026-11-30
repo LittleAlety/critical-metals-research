@@ -1,0 +1,37 @@
+{
+ "ref_no": "R16",
+ "doi": "10.1039/d6sc03531k",
+ "title": "(P01 R16) ML 描述符与设计窗口",
+ "year": 2025,
+ "access_level": "OA_FULL",
+ "fulltext_source": "EuropePMC fullTextXML PMC13418661",
+ "fulltext_chars": 118733,
+ "has_si": false,
+ "si_status": "NOT_LISTED",
+ "experiment_type": "OTHER",
+ "ligands": [],
+ "metals": [],
+ "conditions": {
+  "temperature": null,
+  "phase_ratio": null,
+  "acid": null,
+  "pH": null,
+  "ionic_strength": null,
+  "equilibration_time": null,
+  "analytical_method": "DFT + CatBoost + SHAP"
+ },
+ "records": [],
+ "records_count": 0,
+ "reported_form": "NONE",
+ "derived_only": true,
+ "derived_note": "全部为 ML/DFT 派生量, 无实验 D",
+ "figure_or_table": "Table 1 / Table 2",
+ "page": "",
+ "second_agent_checked": false,
+ "confidence": "HIGH",
+ "uncertainty": "表 1 为描述符定义, 表 2 为 SHAP 设计窗口",
+ "extraction_problems": [
+  "全部为计算/模型派生, 无实验 D"
+ ],
+ "notes": "与 P09 特征工程相关, 与 P04 无关。"
+}

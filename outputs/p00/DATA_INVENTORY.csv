@@ -1,12 +1,129 @@
 path,bytes,format,rows_or_records,declared_type,actual_type,source_ref,has_provenance,redistributable,notes
-agents/toolProbe.2026-11-27.json,3929,json,未解析,DERIVED,DERIVED,本仓库生成,YES,YES,
-datasets/raw/D01/ree_lgD_pH_data_clean.csv,53507,csv,未解析,RAW_EXPERIMENT_OR_THIRDPARTY,RAW_EXPERIMENT_OR_THIRDPARTY,见 datasets/DATASETS.md,YES,NO,
-datasets/raw/D16/au2c00122_si_002.xlsx,9901597,xlsx,未解析,RAW_EXPERIMENT_OR_THIRDPARTY,RAW_EXPERIMENT_OR_THIRDPARTY,见 datasets/DATASETS.md,YES,NO,
-datasets/raw/D16/epmc_suppl.zip,7058917,zip,未解析,RAW_EXPERIMENT_OR_THIRDPARTY,RAW_EXPERIMENT_OR_THIRDPARTY,见 datasets/DATASETS.md,YES,NO,
-datasets/raw/D20_zenodo_23689464/Ln_SX.xlsx,11980,xlsx,未解析,RAW_EXPERIMENT_OR_THIRDPARTY,RAW_EXPERIMENT_OR_THIRDPARTY,见 datasets/DATASETS.md,YES,NO,
-datasets/raw/D20_zenodo_23689464/LoadingCapacity.xlsx,10322,xlsx,未解析,RAW_EXPERIMENT_OR_THIRDPARTY,RAW_EXPERIMENT_OR_THIRDPARTY,见 datasets/DATASETS.md,YES,NO,
-datasets/raw/D20_zenodo_23689464/Solvent_Extraction.zip,36900,zip,未解析,RAW_EXPERIMENT_OR_THIRDPARTY,RAW_EXPERIMENT_OR_THIRDPARTY,见 datasets/DATASETS.md,YES,NO,
-datasets/raw/D20_zenodo_23689464/Stripping.xlsx,11005,xlsx,未解析,RAW_EXPERIMENT_OR_THIRDPARTY,RAW_EXPERIMENT_OR_THIRDPARTY,见 datasets/DATASETS.md,YES,NO,
-datasets/raw/D21_pmc13733266/ligand_geometries.xyz,407688,xyz,未解析,RAW_EXPERIMENT_OR_THIRDPARTY,RAW_EXPERIMENT_OR_THIRDPARTY,见 datasets/DATASETS.md,YES,NO,
-datasets/raw/D24_liu2022_dga/DGA_异构体_Liu2022_RSCAdv_Table1_D值_3M_HNO3.csv,820,csv,未解析,RAW_EXPERIMENT_OR_THIRDPARTY,RAW_EXPERIMENT_OR_THIRDPARTY,见 datasets/DATASETS.md,YES,NO,
-datasets/raw/D24_liu2022_dga/DGA_异构体_Liu2022_RSCAdv_Table2_热力学.csv,1040,csv,未解析,RAW_EXPERIMENT_OR_THIRDPARTY,RAW_EXPERIMENT_OR_THIRDPARTY,见 datasets/DATASETS.md,YES,NO,
+agents/toolProbe.2026-11-27.json,3929,json,10,UNKNOWN,UNKNOWN,,NO,UNKNOWN,
+datasets/raw/D01/ree_lgD_pH_data_clean.csv,53507,csv,765,RAW_EXPERIMENT,RAW_EXPERIMENT,D01 (ree_lgD_pH_data_clean.csv),YES,NO,第三方原始数据，按 DATA_NOTICE.md 不重分发
+datasets/raw/D16/au2c00122_si_001.pdf,710950,pdf,PDF_NEED_PARSER,RAW_EXPERIMENT,RAW_EXPERIMENT,D16 (epmc_suppl / si_001 / si_002),YES,NO,第三方原始数据，按 DATA_NOTICE.md 不重分发
+datasets/raw/D16/au2c00122_si_002.xlsx,9901597,xlsx,XLSX_NEED_OPENPYXL,RAW_EXPERIMENT,RAW_EXPERIMENT,D16 (epmc_suppl / si_001 / si_002),YES,NO,第三方原始数据，按 DATA_NOTICE.md 不重分发
+datasets/raw/D16/epmc_suppl.zip,7058917,zip,ZIP_ARCHIVE,RAW_EXPERIMENT,RAW_EXPERIMENT,D16 (epmc_suppl / si_001 / si_002),YES,NO,第三方原始数据，按 DATA_NOTICE.md 不重分发
+datasets/raw/D20_zenodo_23689464/Ln_SX.xlsx,11980,xlsx,XLSX_NEED_OPENPYXL,RAW_EXPERIMENT,RAW_EXPERIMENT,D20 (zenodo_23689464),YES,NO,第三方原始数据，按 DATA_NOTICE.md 不重分发
+datasets/raw/D20_zenodo_23689464/LoadingCapacity.xlsx,10322,xlsx,XLSX_NEED_OPENPYXL,RAW_EXPERIMENT,RAW_EXPERIMENT,D20 (zenodo_23689464),YES,NO,第三方原始数据，按 DATA_NOTICE.md 不重分发
+datasets/raw/D20_zenodo_23689464/Solvent_Extraction.zip,36900,zip,ZIP_ARCHIVE,RAW_EXPERIMENT,RAW_EXPERIMENT,D20 (zenodo_23689464),YES,NO,第三方原始数据，按 DATA_NOTICE.md 不重分发
+datasets/raw/D20_zenodo_23689464/Stripping.xlsx,11005,xlsx,XLSX_NEED_OPENPYXL,RAW_EXPERIMENT,RAW_EXPERIMENT,D20 (zenodo_23689464),YES,NO,第三方原始数据，按 DATA_NOTICE.md 不重分发
+datasets/raw/D21_pmc13733266/ligand_geometries.xyz,407688,xyz,XYZ_ATOMS,RAW_EXPERIMENT,RAW_EXPERIMENT,D21 (pmc13733266),YES,NO,第三方原始数据，按 DATA_NOTICE.md 不重分发
+datasets/raw/D21_pmc13733266/ligand_rigidity_SI.pdf,642901,pdf,PDF_NEED_PARSER,RAW_EXPERIMENT,RAW_EXPERIMENT,D21 (pmc13733266),YES,NO,第三方原始数据，按 DATA_NOTICE.md 不重分发
+datasets/raw/D22_pmc11421014/chameleon_ligand_SI.pdf,10155324,pdf,PDF_NEED_PARSER,RAW_EXPERIMENT,RAW_EXPERIMENT,D22 (pmc11421014),YES,NO,第三方原始数据，按 DATA_NOTICE.md 不重分发
+datasets/raw/D24_liu2022_dga/DGA_异构体_Liu2022_RSCAdv_Table1_D值_3M_HNO3.csv,820,csv,20,RAW_EXPERIMENT,RAW_EXPERIMENT,D24 (liu2022_dga),YES,NO,第三方原始数据，按 DATA_NOTICE.md 不重分发
+datasets/raw/D24_liu2022_dga/DGA_异构体_Liu2022_RSCAdv_Table2_热力学.csv,1040,csv,17,RAW_EXPERIMENT,RAW_EXPERIMENT,D24 (liu2022_dga),YES,NO,第三方原始数据，按 DATA_NOTICE.md 不重分发
+datasets/raw/D24_liu2022_dga/酰胺类_DGA_Liu2022_RSCAdv_异构体二甘醇酰胺_14金属.pdf,776268,pdf,PDF_NEED_PARSER,RAW_EXPERIMENT,RAW_EXPERIMENT,D24 (liu2022_dga),YES,NO,第三方原始数据，按 DATA_NOTICE.md 不重分发
+datasets/raw/D25_jacsau2022_ml/au2c00122_si_001.pdf,710950,pdf,PDF_NEED_PARSER,RAW_EXPERIMENT,RAW_EXPERIMENT,D25 (jacsau2022_ml),YES,NO,第三方原始数据，按 DATA_NOTICE.md 不重分发
+outputs/c210/C210_EVIDENCE.json,2726,json,14,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/c210/DUPLICATE_ROW_ANALYSIS.json,2305,json,14,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/c210/FIELD_MAPPING.csv,2604,csv,15,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/c210/IMPACTED_RECORDS.csv,216802,csv,1203,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/c210/PHASE0_FREEZE.json,9498,json,7,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/c211/PAIRS_REBUILT.csv,1894748,csv,6171,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/c211/PAIR_DIFF.csv,8857,csv,92,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/c211/PAIR_STATS_BY_TIER.json,14149,json,12,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/c212/CANONICAL_MEASUREMENTS.csv,140315,csv,493,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/c212/CANONICAL_PAIRS.csv,86915,csv,415,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/c212/DATA_LINEAGE.json,5996,json,8,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/c212/DUPLICATE_MAP.csv,1125,csv,6,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/c212/FILE_HASHES.csv,9105,csv,70,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/c213/TARGETED_DATA_ACQUISITION.csv,22367,csv,55,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/c213/_attempt.log,5430,log,UNKNOWN,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/c214/LIGAND_IDENTITY_REGISTRY.csv,37857,csv,125,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/c214/UNRESOLVED_IDENTITIES.csv,34922,csv,111,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p00/BASELINE_MANIFEST.json,3922,json,26,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p01/DEEP_REVIEW.csv,25581,csv,38,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p01/DEEP_REVIEW_EXTRACT.csv,65900,csv,56,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p01/DOI_MASTER.csv,1924,csv,38,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p01/DOI_REJECTED.csv,96,csv,2,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p01/DOI_VERIFICATION.csv,6749,csv,63,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p01/LITERATURE_CANDIDATES.csv,85579,csv,318,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p01/LITERATURE_CLASSIFIED.csv,16177,csv,58,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p01/LITERATURE_CLEAN.csv,2704,csv,6,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p01/LITERATURE_DATABASE.csv,17072,csv,46,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p01/LITERATURE_MATRIX.csv,4995,csv,40,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p01/LITERATURE_MATRIX.xlsx,8764,xlsx,XLSX_NEED_OPENPYXL,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p01/LITERATURE_VERIFIED.csv,14694,csv,58,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p01/P01_CORE_CANDIDATES.csv,72199,csv,214,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p01/_deprecated/DEEP_REVIEW.raw.csv,25581,csv,38,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p01/_deprecated/LITERATURE_DATABASE.raw.csv,14904,csv,40,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p01/dataset_verification.json,12844,json,5,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p01/search_results_direction_a.json,23009,json,5,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p01/search_results_direction_b.json,23579,json,3,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p01/search_results_direction_c.json,13300,json,4,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p01/search_results_direction_d.json,7540,json,1,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p01/search_results_direction_e.json,18224,json,UNPARSABLE,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p01/search_results_direction_f.json,19860,json,5,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p02/METAL_PAIR_COMPARISON.csv,1028,csv,13,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p02/PAIR_DATA_AVAILABILITY.csv,629,csv,13,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p02/POSITIVE_CONTROL_SEARCH.csv,26122,csv,71,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p02/SYSTEM_FREEZE.json,5913,json,12,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p02/WEIGHT_SENSITIVITY.csv,5723,csv,145,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p03/database_schema.json,11233,json,7,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/CROSS_SOURCE_LIT_CHECK.csv,411,csv,4,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/CROSS_SOURCE_LIT_CHECK.json,1248,json,4,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/D01_SOURCE_REFS.csv,75794,csv,641,DERIVED,DERIVED,D01 (ree_lgD_pH_data_clean.csv),YES,YES,项目中间产出
+outputs/p04/D16_REFERENCES.csv,14043,csv,46,DERIVED,DERIVED,D16 (epmc_suppl / si_001 / si_002),YES,YES,项目中间产出
+outputs/p04/DATASET_VERSION.json,5184,json,14,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/EXTRACTION_LOG.csv,6556,csv,25,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/FIELD_CHECK.csv,2215,csv,22,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/FULLTEXT_FETCH.csv,2076,csv,23,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/FULLTEXT_FETCH_ALL.csv,4195,csv,56,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/IMPORT_STATS.json,650,json,10,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/LITERATURE_RECORDS.csv,3911,csv,19,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/MISSINGNESS.csv,1649,csv,19,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/PAIRS.csv,1385132,csv,5924,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/PAIRS_D01_APPROX.csv,338425,csv,838,DERIVED,DERIVED,D01 (ree_lgD_pH_data_clean.csv),YES,YES,项目中间产出
+outputs/p04/PAIR_STATS.json,3854,json,12,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/PER_METAL_SCAN.csv,4418,csv,23,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/RAW_HASH_MANIFEST.csv,2907,csv,18,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/SOURCE_COVERAGE.csv,2451,csv,28,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/SOURCE_SUMMARY.csv,383,csv,3,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/_D16_REFERENCES.openalex_attempt.csv,11649,csv,46,DERIVED,DERIVED,D16 (epmc_suppl / si_001 / si_002),YES,YES,项目中间产出
+outputs/p04/_fetch.log,918,log,UNKNOWN,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/_fetch2.log,2124,log,UNKNOWN,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/_fetch_all.log,3578,log,UNKNOWN,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/db/Condition.csv,216271,csv,918,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/db/Evidence.csv,263331,csv,1967,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/db/Experiment.csv,48695,csv,345,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/db/Ligand.csv,9674,csv,120,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/db/LigandCombination.csv,1010,csv,7,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/db/Measurement.csv,249784,csv,1967,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/db/Metal.csv,1205,csv,18,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/db/Source.csv,148835,csv,686,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/db/TimeSeries.csv,109,csv,1,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/extract/R01_10.1007_s44211-026-00889-y.json,1365,json,25,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/extract/R02_10.1021_acs.est.5c16688.json,1101,json,25,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/extract/R03_10.1021_acs.iecr.5c02137.json,1387,json,25,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/extract/R04_10.1021_acsomega.4c06091.json,1713,json,25,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/extract/R05_10.1021_acsomega.6c06153.json,2353,json,25,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/extract/R06_10.1021_acsomega.6c07482.json,1380,json,25,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/extract/R07_10.1021_acsomega.6c07645.json,1538,json,25,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/extract/R08_10.1021_acssuschemeng.5c11109.json,1220,json,25,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/extract/R09_10.1038_s41598-026-48985-3.json,1598,json,25,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/extract/R10_10.1038_s42004-025-01565-4.json,1405,json,25,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/extract/R11_10.1038_s42004-025-01668-y.json,1124,json,25,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/extract/R12_10.1039_d4gc01089b.json,1163,json,25,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/extract/R13_10.1039_d4ra08474h.json,4925,json,25,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/extract/R14_10.1039_d4sc05061d.json,1033,json,25,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/extract/R15_10.1039_d6sc00975a.json,1956,json,25,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/extract/R16_10.1039_d6sc03531k.json,1033,json,25,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/extract/R17_10.3390_ma17112648.json,3097,json,25,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/extract/R18_10.3390_membranes15070188.json,1800,json,25,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/extract/R19_10.3390_membranes16020069.json,1106,json,25,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/extract/R20_10.3390_membranes16080268.json,1022,json,25,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/extract/R21_10.3390_polym18141742.json,1627,json,25,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/extract/R22_10.55730_1300-0527.3745.json,1489,json,25,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/extract/_selftest/c10_derived_unmarked.json,1178,json,25,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/extract/_selftest/c1_valid.json,1179,json,25,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/extract/_selftest/c2_missing_field.json,1155,json,24,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/extract/_selftest/c3_count_mismatch.json,1179,json,25,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/extract/_selftest/c4_proprietary_smiles.json,1203,json,25,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/extract/_selftest/c5_no_dvalue.json,1169,json,25,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/extract/_selftest/c5b_sf_without_pair.json,1167,json,25,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/extract/_selftest/c5c_sf_with_pair.json,1184,json,25,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/extract/_selftest/c6_empty_no_reason.json,969,json,25,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/extract/_selftest/c7_empty_with_reason.json,1019,json,25,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/extract/_selftest/c8_inconsistent.json,1168,json,25,DERIVED,DERIVED,,NO,YES,项目中间产出
+outputs/p04/extract/_selftest/c9_no_locate.json,1172,json,25,DERIVED,DERIVED,,NO,YES,项目中间产出

@@ -1,0 +1,183 @@
+{
+ "generated_at": "2026-11-30",
+ "packages": {
+  "A_pilot": {
+   "zip": "critical_metals_data_pilot.zip",
+   "sha256": "9c0d6f29fb5a0fbc5803e1510cb5a2b3c6c21e058ad126caf9cdc5116e37dec3",
+   "role": "旧试点数据 (146 D + 136 pairs)"
+  },
+  "B_crst": {
+   "zip": "CRST_data_v1.zip",
+   "sha256": "aa8f9a041158f3ec52b4264508f1cde36e3518aa2d695bdb77c9bb691608d1d7",
+   "role": "扩展/条件响应层 (346 新 D + 202 derived pairs + 76 direct SF)"
+  }
+ },
+ "relationship": "B 是 A 的扩展/整合层, **不是第二个独立外部验证集**。文件级 SHA-256 证明 prior_experimental_logD.csv == experimental_logD.csv, prior_selectivity_pairs.csv == selectivity_pairs.csv。",
+ "decomposition_492": {
+  "pilot_n": 146,
+  "crst_prior_n": 146,
+  "new_d_n": 346,
+  "pool_n": 492,
+  "prior_and_new_id_overlap": 0,
+  "prior_ids_in_pool": 146,
+  "new_ids_in_pool": 346,
+  "expected_union": 492,
+  "missing_from_pool": [],
+  "n_missing_from_pool": 0,
+  "extra_in_pool": [],
+  "n_extra_in_pool": 0,
+  "arithmetic_holds": true,
+  "pilot_prior_same_id_identical": 146,
+  "pilot_prior_same_id_conflicts": 0
+ },
+ "categories": {
+  "D_EXPT_LEGACY": {
+   "n": 146,
+   "file": "metals_data/experimental_logD.csv",
+   "independent_unit": "record_id (146)",
+   "note": "人工转录种子, 4 个出版物块; 不是已证明独立实验室"
+  },
+  "D_EXPT_NEW_LOADING": {
+   "n": 346,
+   "file": "CRST_data_v1/D_new_loading.csv",
+   "independent_unit": "condition_id (35 条) 内多金属",
+   "note": "Afonin 2024 Tables 1-4; 同一论文来源内系列"
+  },
+  "D_POOL_REVIEW": {
+   "n": 492,
+   "file": "CRST_data_v1/D_combined_review_pool.csv",
+   "independent_unit": "= 146 + 346, **不是 492 个独立实验**",
+   "note": "review pool, 不是冻结训练集"
+  },
+  "PAIR_DIRECT_SF": {
+   "n": 141,
+   "file": "selectivity_pairs.csv + pairs_TOMANO_TBP.csv",
+   "independent_unit": "每条 = 一次直接报告",
+   "note": "**与 derived SF 不可相加**",
+   "kind_detail": {
+    "pilot_kinds": {
+     "reported_SF": 65,
+     "derived_from_reported_D": 71
+    },
+    "tomano_n": 76,
+    "tomano_note": "该文件无 kind 列; 全部为 TOMANO3/TBP 论文 Table 2 直接报告 SF",
+    "new_loading_pair_kinds": {
+     "UNKNOWN": 202
+    }
+   }
+  },
+  "PAIR_DERIVED_SF": {
+   "n": 71,
+   "file": "selectivity_pairs.csv (kind != reported_SF)",
+   "independent_unit": "两端 D 若已计入 D_EXPT, 则不是独立观测",
+   "note": "**与 direct SF 不可相加**"
+  },
+  "PAIR_NEW_LOADING": {
+   "n": 202,
+   "file": "pairs_new_loading.csv",
+   "independent_unit": "从同表行 D 派生, **与 D_EXPT_NEW_LOADING 不独立**",
+   "note": ""
+  },
+  "QUARANTINED_PAIRS": {
+   "n": 42,
+   "file": "pairs_PC88A_quarantine.csv",
+   "independent_unit": "隔离, 不进主训练标签",
+   "note": "PC88A 表格/正文冲突"
+  },
+  "QUARANTINED_EXTRACTION": {
+   "n": 8,
+   "file": "extraction_PC88A_quarantine.csv",
+   "independent_unit": "隔离",
+   "note": "从正文 E 换算 D"
+  },
+  "CAPACITY": {
+   "n": 9,
+   "file": "loading_capacity.csv",
+   "independent_unit": "每配方一条",
+   "note": "**不是 D 标签**"
+  },
+  "AGGREGATE_D": {
+   "n": 33,
+   "file": "aggregate_D.csv",
+   "independent_unit": "每条件一条",
+   "note": "总 REE D, **不拆成单元素**"
+  },
+  "MISSING_CELLS": {
+   "n": 75,
+   "file": "missing_cells.csv",
+   "independent_unit": "每缺失格一条",
+   "note": "**不当成零**"
+  },
+  "RESPONSE_INTERVAL": {
+   "n": 171,
+   "file": "response_intervals.csv",
+   "independent_unit": "相邻观测区间",
+   "note": "可能跨过缺失点, 探索性"
+  },
+  "REVERSAL_CANDIDATE": {
+   "n": 14,
+   "file": "reversal_candidates.csv",
+   "independent_unit": "每对一条",
+   "note": "多数至少一端接近零, **不是显著反转**"
+  },
+  "SINGLE_MIXED_MATCH": {
+   "n": 0,
+   "file": "single_mixed_matches.csv",
+   "independent_unit": "—",
+   "note": "**0 条合格匹配, 如实报告**"
+  },
+  "WINDOW_OBSERVATION": {
+   "n": 0,
+   "file": "window_observations.csv",
+   "independent_unit": "—",
+   "note": "**0 条合格窗口标签, 如实报告**"
+  },
+  "TARGET_SOURCE": {
+   "n": 30,
+   "file": "target_sources.csv",
+   "independent_unit": "—",
+   "note": "**30 个待获取目标, 不是 30 个已下载数据集**"
+  },
+  "MODEL_PREDICTION": {
+   "n": 3504,
+   "file": "metals_data/oof_predictions.csv",
+   "independent_unit": "—",
+   "note": "**模型产物, 不并入实验标签**"
+  }
+ },
+ "red_lines": [
+  "不得把两包重叠记录算成独立样本",
+  "不得把派生配对数等同独立实验数",
+  "不得把 492 review pool 当 492 个独立实验",
+  "不得把 target_sources 的 30 条当 30 个已下载数据集",
+  "direct SF 与 derived SF 不得相加",
+  "aggregate_D 不得拆成单元素标签",
+  "missing_cells 不得当成零",
+  "model predictions 不得并入实验标签",
+  "single_mixed_matches / window_observations 为 0 条, 如实报告"
+ ],
+ "file_level_duplicates": [
+  {
+   "sha256": "54fbdc12efe9930813afa842aaffa8da3b92222600bc06521066583c2ace5766",
+   "n_copies": 2,
+   "files": "PRIOR_PILOT_README.md | README.md",
+   "verdict": "EXACT_FILE_DUPLICATE",
+   "rule": "只保留一份 canonical; 两份归档原样保留"
+  },
+  {
+   "sha256": "54881b24d66a3ce63154817087e5f40c2217b7fca762566bd7dc9c03d2e27b1c",
+   "n_copies": 2,
+   "files": "experimental_logD.csv | prior_experimental_logD.csv",
+   "verdict": "EXACT_FILE_DUPLICATE",
+   "rule": "只保留一份 canonical; 两份归档原样保留"
+  },
+  {
+   "sha256": "b4c53659989c8db6e5931f2a1b8775ef03d2c2b0abccb21cecfe25327bba5183",
+   "n_copies": 2,
+   "files": "prior_selectivity_pairs.csv | selectivity_pairs.csv",
+   "verdict": "EXACT_FILE_DUPLICATE",
+   "rule": "只保留一份 canonical; 两份归档原样保留"
+  }
+ ],
+ "n_files_hashed": 69
+}

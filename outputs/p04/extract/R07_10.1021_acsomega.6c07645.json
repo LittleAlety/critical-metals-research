@@ -1,0 +1,48 @@
+{
+ "ref_no": "R07",
+ "doi": "10.1021/acsomega.6c07645",
+ "title": "(P01 R07) 磁场辅助 D2EHPA 萃取 Dy",
+ "year": 2026,
+ "access_level": "OA_FULL",
+ "fulltext_source": "EuropePMC fullTextXML PMC13629374",
+ "fulltext_chars": 87253,
+ "has_si": false,
+ "si_status": "NOT_LISTED",
+ "experiment_type": "BATCH_LLE",
+ "ligands": [
+  {
+   "name": "D2EHPA",
+   "composition_status": "ISOMER_MIXTURE",
+   "concentration": "1000 mM (ligand:metal ≈ 10:1)",
+   "smiles_if_given": null
+  }
+ ],
+ "metals": [
+  "Dy"
+ ],
+ "conditions": {
+  "temperature": null,
+  "phase_ratio": null,
+  "acid": null,
+  "pH": null,
+  "ionic_strength": null,
+  "equilibration_time": "time-series 至 40+ min",
+  "analytical_method": null
+ },
+ "records": [],
+ "records_count": 0,
+ "reported_form": "E%",
+ "derived_only": false,
+ "derived_note": null,
+ "figure_or_table": "正文 %E 赋值句",
+ "page": "",
+ "second_agent_checked": false,
+ "confidence": "MEDIUM",
+ "uncertainty": "正文给出 %E 赋值 (如 5 min 时 67.1% 无场 / 77.4% 有场), 但只有单金属 Dy, 无法构造 A/B 对",
+ "extraction_problems": [
+  "只有单金属 Dy(III), 无第二金属 ⇒ 无法构造任何分离因子",
+  "%E 是时间序列值, 属动力学曲线, 不是平衡 D",
+  "XML 无 table-wrap 块 (0 个表), 数值散落在正文与图中"
+ ],
+ "notes": "**这是本项目唯一的时间序列候选** (P03 v1.1 新增的 TimeSeries 表), 但源数据在图中, 文本层只有零星赋值, 不足以建 TimeSeries 记录。"
+}

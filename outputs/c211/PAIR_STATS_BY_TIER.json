@@ -1,0 +1,568 @@
+{
+ "key_version": "C211-v1",
+ "total_pairs": 6170,
+ "total_conditions": 110,
+ "tiers": {
+  "STRICT_SINGLE_PROXY": 4761,
+  "INVALID": 100,
+  "METADATA_MATCHED": 1309
+ },
+ "tier_conditions": {
+  "STRICT_SINGLE_PROXY": 88,
+  "INVALID": 3,
+  "METADATA_MATCHED": 19
+ },
+ "residual_duplicate_groups": 30,
+ "residual_duplicate_samples": [
+  {
+   "key": "(26, '438a8b110d3c', 600.0, 0.1, 298.0, 10.0, 0.0, 'toluene', 'NOT_USED', 5.0, '2.17')",
+   "metal": "La",
+   "n": 2,
+   "logd_values": [
+    0.544068044,
+    0.568201724
+   ]
+  },
+  {
+   "key": "(26, '438a8b110d3c', 600.0, 0.1, 298.0, 10.0, 0.0, 'toluene', 'NOT_USED', 5.0, '2.17')",
+   "metal": "Pr",
+   "n": 2,
+   "logd_values": [
+    0.462397998,
+    0.477121255
+   ]
+  },
+  {
+   "key": "(26, '438a8b110d3c', 600.0, 0.1, 298.0, 10.0, 0.0, 'toluene', 'NOT_USED', 5.0, '2.17')",
+   "metal": "Nd",
+   "n": 2,
+   "logd_values": [
+    0.278753601,
+    0.612783857
+   ]
+  },
+  {
+   "key": "(26, '438a8b110d3c', 600.0, 0.1, 298.0, 10.0, 0.0, 'toluene', 'NOT_USED', 5.0, '2.17')",
+   "metal": "Sm",
+   "n": 2,
+   "logd_values": [
+    0.322219295,
+    0.653212514
+   ]
+  },
+  {
+   "key": "(26, '438a8b110d3c', 600.0, 0.1, 298.0, 10.0, 0.0, 'toluene', 'NOT_USED', 5.0, '2.17')",
+   "metal": "Eu",
+   "n": 2,
+   "logd_values": [
+    -0.065501549,
+    0.255272505
+   ]
+  },
+  {
+   "key": "(26, '438a8b110d3c', 600.0, 0.1, 298.0, 10.0, 0.0, 'toluene', 'NOT_USED', 5.0, '2.17')",
+   "metal": "Gd",
+   "n": 2,
+   "logd_values": [
+    -0.387216143,
+    0.176091259
+   ]
+  },
+  {
+   "key": "(26, '438a8b110d3c', 600.0, 0.1, 298.0, 10.0, 0.0, 'toluene', 'NOT_USED', 5.0, '2.17')",
+   "metal": "Tb",
+   "n": 2,
+   "logd_values": [
+    -0.040958608,
+    0.447158031
+   ]
+  },
+  {
+   "key": "(26, '438a8b110d3c', 600.0, 0.1, 298.0, 10.0, 0.0, 'toluene', 'NOT_USED', 5.0, '2.17')",
+   "metal": "Dy",
+   "n": 2,
+   "logd_values": [
+    -0.408935393,
+    0.462397998
+   ]
+  },
+  {
+   "key": "(26, '438a8b110d3c', 600.0, 0.1, 298.0, 10.0, 0.0, 'toluene', 'NOT_USED', 5.0, '2.17')",
+   "metal": "Er",
+   "n": 2,
+   "logd_values": [
+    -0.744727495,
+    0.230448921
+   ]
+  },
+  {
+   "key": "(26, 'f8001341509a', 600.0, 0.1, 298.0, 10.0, 0.0, 'toluene', 'NOT_USED', 5.0, '2.17')",
+   "metal": "La",
+   "n": 2,
+   "logd_values": [
+    0.556302501,
+    0.716003344
+   ]
+  }
+ ],
+ "old_total_pairs": 5923,
+ "diff_by_pair": [
+  {
+   "metal_A_light": "La",
+   "metal_B_heavy": "Lu",
+   "direction": "La/Lu",
+   "old_n": 69,
+   "new_n": 76,
+   "old_median": -0.849,
+   "new_median": -0.8526,
+   "delta_n": 7,
+   "delta_median": -0.0036,
+   "old_direction_convention": "ALPHABETICAL",
+   "new_direction_convention": "ATOMIC_NUMBER_ASC"
+  },
+  {
+   "metal_A_light": "Eu",
+   "metal_B_heavy": "Lu",
+   "direction": "Eu/Lu",
+   "old_n": 70,
+   "new_n": 76,
+   "old_median": -0.3072,
+   "new_median": -0.3307,
+   "delta_n": 6,
+   "delta_median": -0.0236,
+   "old_direction_convention": "ALPHABETICAL",
+   "new_direction_convention": "ATOMIC_NUMBER_ASC"
+  },
+  {
+   "metal_A_light": "La",
+   "metal_B_heavy": "Eu",
+   "direction": "La/Eu",
+   "old_n": 89,
+   "new_n": 95,
+   "old_median": -0.2986,
+   "new_median": -0.2986,
+   "delta_n": 6,
+   "delta_median": 0.0,
+   "old_direction_convention": "ALPHABETICAL",
+   "new_direction_convention": "ATOMIC_NUMBER_ASC"
+  },
+  {
+   "metal_A_light": "Dy",
+   "metal_B_heavy": "Er",
+   "direction": "Dy/Er",
+   "old_n": 75,
+   "new_n": 80,
+   "old_median": -0.058,
+   "new_median": -0.0566,
+   "delta_n": 5,
+   "delta_median": 0.0014,
+   "old_direction_convention": "ALPHABETICAL",
+   "new_direction_convention": "ATOMIC_NUMBER_ASC"
+  },
+  {
+   "metal_A_light": "Dy",
+   "metal_B_heavy": "Ho",
+   "direction": "Dy/Ho",
+   "old_n": 63,
+   "new_n": 68,
+   "old_median": -0.0414,
+   "new_median": -0.0414,
+   "delta_n": 5,
+   "delta_median": 0.0,
+   "old_direction_convention": "ALPHABETICAL",
+   "new_direction_convention": "ATOMIC_NUMBER_ASC"
+  },
+  {
+   "metal_A_light": "Ho",
+   "metal_B_heavy": "Er",
+   "direction": "Ho/Er",
+   "old_n": 62,
+   "new_n": 67,
+   "old_median": -0.0164,
+   "new_median": -0.018,
+   "delta_n": 5,
+   "delta_median": -0.0017,
+   "old_direction_convention": "ALPHABETICAL",
+   "new_direction_convention": "ATOMIC_NUMBER_ASC"
+  },
+  {
+   "metal_A_light": "Gd",
+   "metal_B_heavy": "Dy",
+   "direction": "Gd/Dy",
+   "old_n": 80,
+   "new_n": 84,
+   "old_median": -0.1391,
+   "new_median": -0.1297,
+   "delta_n": 4,
+   "delta_median": 0.0094,
+   "old_direction_convention": "ALPHABETICAL",
+   "new_direction_convention": "ATOMIC_NUMBER_ASC"
+  },
+  {
+   "metal_A_light": "Gd",
+   "metal_B_heavy": "Er",
+   "direction": "Gd/Er",
+   "old_n": 75,
+   "new_n": 79,
+   "old_median": -0.2041,
+   "new_median": -0.1941,
+   "delta_n": 4,
+   "delta_median": 0.01,
+   "old_direction_convention": "ALPHABETICAL",
+   "new_direction_convention": "ATOMIC_NUMBER_ASC"
+  },
+  {
+   "metal_A_light": "Gd",
+   "metal_B_heavy": "Ho",
+   "direction": "Gd/Ho",
+   "old_n": 63,
+   "new_n": 67,
+   "old_median": -0.1833,
+   "new_median": -0.1663,
+   "delta_n": 4,
+   "delta_median": 0.0169,
+   "old_direction_convention": "ALPHABETICAL",
+   "new_direction_convention": "ATOMIC_NUMBER_ASC"
+  },
+  {
+   "metal_A_light": "Nd",
+   "metal_B_heavy": "Dy",
+   "direction": "Nd/Dy",
+   "old_n": 78,
+   "new_n": 82,
+   "old_median": -0.2164,
+   "new_median": -0.2164,
+   "delta_n": 4,
+   "delta_median": 0.0,
+   "old_direction_convention": "ALPHABETICAL",
+   "new_direction_convention": "ATOMIC_NUMBER_ASC"
+  },
+  {
+   "metal_A_light": "Nd",
+   "metal_B_heavy": "Er",
+   "direction": "Nd/Er",
+   "old_n": 73,
+   "new_n": 77,
+   "old_median": -0.3297,
+   "new_median": -0.3297,
+   "delta_n": 4,
+   "delta_median": 0.0,
+   "old_direction_convention": "ALPHABETICAL",
+   "new_direction_convention": "ATOMIC_NUMBER_ASC"
+  },
+  {
+   "metal_A_light": "Nd",
+   "metal_B_heavy": "Gd",
+   "direction": "Nd/Gd",
+   "old_n": 77,
+   "new_n": 81,
+   "old_median": -0.1413,
+   "new_median": -0.1413,
+   "delta_n": 4,
+   "delta_median": 0.0,
+   "old_direction_convention": "ALPHABETICAL",
+   "new_direction_convention": "ATOMIC_NUMBER_ASC"
+  },
+  {
+   "metal_A_light": "Nd",
+   "metal_B_heavy": "Ho",
+   "direction": "Nd/Ho",
+   "old_n": 64,
+   "new_n": 68,
+   "old_median": -0.301,
+   "new_median": -0.301,
+   "delta_n": 4,
+   "delta_median": 0.0,
+   "old_direction_convention": "ALPHABETICAL",
+   "new_direction_convention": "ATOMIC_NUMBER_ASC"
+  },
+  {
+   "metal_A_light": "Nd",
+   "metal_B_heavy": "Sm",
+   "direction": "Nd/Sm",
+   "old_n": 79,
+   "new_n": 83,
+   "old_median": -0.1091,
+   "new_median": -0.0969,
+   "delta_n": 4,
+   "delta_median": 0.0122,
+   "old_direction_convention": "ALPHABETICAL",
+   "new_direction_convention": "ATOMIC_NUMBER_ASC"
+  },
+  {
+   "metal_A_light": "Sm",
+   "metal_B_heavy": "Dy",
+   "direction": "Sm/Dy",
+   "old_n": 79,
+   "new_n": 83,
+   "old_median": -0.1397,
+   "new_median": -0.1249,
+   "delta_n": 4,
+   "delta_median": 0.0147,
+   "old_direction_convention": "ALPHABETICAL",
+   "new_direction_convention": "ATOMIC_NUMBER_ASC"
+  },
+  {
+   "metal_A_light": "Sm",
+   "metal_B_heavy": "Er",
+   "direction": "Sm/Er",
+   "old_n": 74,
+   "new_n": 78,
+   "old_median": -0.2705,
+   "new_median": -0.2457,
+   "delta_n": 4,
+   "delta_median": 0.0248,
+   "old_direction_convention": "ALPHABETICAL",
+   "new_direction_convention": "ATOMIC_NUMBER_ASC"
+  },
+  {
+   "metal_A_light": "Sm",
+   "metal_B_heavy": "Gd",
+   "direction": "Sm/Gd",
+   "old_n": 79,
+   "new_n": 83,
+   "old_median": 0.0248,
+   "new_median": 0.0,
+   "delta_n": 4,
+   "delta_median": -0.0248,
+   "old_direction_convention": "ALPHABETICAL",
+   "new_direction_convention": "ATOMIC_NUMBER_ASC"
+  },
+  {
+   "metal_A_light": "Sm",
+   "metal_B_heavy": "Ho",
+   "direction": "Sm/Ho",
+   "old_n": 64,
+   "new_n": 68,
+   "old_median": -0.2293,
+   "new_median": -0.1833,
+   "delta_n": 4,
+   "delta_median": 0.046,
+   "old_direction_convention": "ALPHABETICAL",
+   "new_direction_convention": "ATOMIC_NUMBER_ASC"
+  },
+  {
+   "metal_A_light": "Ce",
+   "metal_B_heavy": "Dy",
+   "direction": "Ce/Dy",
+   "old_n": 62,
+   "new_n": 65,
+   "old_median": -0.3116,
+   "new_median": -0.2553,
+   "delta_n": 3,
+   "delta_median": 0.0564,
+   "old_direction_convention": "ALPHABETICAL",
+   "new_direction_convention": "ATOMIC_NUMBER_ASC"
+  },
+  {
+   "metal_A_light": "Ce",
+   "metal_B_heavy": "Er",
+   "direction": "Ce/Er",
+   "old_n": 63,
+   "new_n": 66,
+   "old_median": -0.301,
+   "new_median": -0.2386,
+   "delta_n": 3,
+   "delta_median": 0.0625,
+   "old_direction_convention": "ALPHABETICAL",
+   "new_direction_convention": "ATOMIC_NUMBER_ASC"
+  },
+  {
+   "metal_A_light": "Ce",
+   "metal_B_heavy": "Ho",
+   "direction": "Ce/Ho",
+   "old_n": 61,
+   "new_n": 64,
+   "old_median": -0.4851,
+   "new_median": -0.2938,
+   "delta_n": 3,
+   "delta_median": 0.1913,
+   "old_direction_convention": "ALPHABETICAL",
+   "new_direction_convention": "ATOMIC_NUMBER_ASC"
+  },
+  {
+   "metal_A_light": "Ce",
+   "metal_B_heavy": "Lu",
+   "direction": "Ce/Lu",
+   "old_n": 59,
+   "new_n": 62,
+   "old_median": -0.5229,
+   "new_median": -0.3292,
+   "delta_n": 3,
+   "delta_median": 0.1937,
+   "old_direction_convention": "ALPHABETICAL",
+   "new_direction_convention": "ATOMIC_NUMBER_ASC"
+  },
+  {
+   "metal_A_light": "Ce",
+   "metal_B_heavy": "Tb",
+   "direction": "Ce/Tb",
+   "old_n": 60,
+   "new_n": 63,
+   "old_median": -0.1611,
+   "new_median": -0.1383,
+   "delta_n": 3,
+   "delta_median": 0.0228,
+   "old_direction_convention": "ALPHABETICAL",
+   "new_direction_convention": "ATOMIC_NUMBER_ASC"
+  },
+  {
+   "metal_A_light": "Ce",
+   "metal_B_heavy": "Yb",
+   "direction": "Ce/Yb",
+   "old_n": 60,
+   "new_n": 63,
+   "old_median": -0.4871,
+   "new_median": -0.3274,
+   "delta_n": 3,
+   "delta_median": 0.1598,
+   "old_direction_convention": "ALPHABETICAL",
+   "new_direction_convention": "ATOMIC_NUMBER_ASC"
+  },
+  {
+   "metal_A_light": "Dy",
+   "metal_B_heavy": "Lu",
+   "direction": "Dy/Lu",
+   "old_n": 65,
+   "new_n": 68,
+   "old_median": -0.1137,
+   "new_median": -0.0731,
+   "delta_n": 3,
+   "delta_median": 0.0406,
+   "old_direction_convention": "ALPHABETICAL",
+   "new_direction_convention": "ATOMIC_NUMBER_ASC"
+  },
+  {
+   "metal_A_light": "Dy",
+   "metal_B_heavy": "Yb",
+   "direction": "Dy/Yb",
+   "old_n": 61,
+   "new_n": 64,
+   "old_median": -0.0669,
+   "new_median": -0.0222,
+   "delta_n": 3,
+   "delta_median": 0.0447,
+   "old_direction_convention": "ALPHABETICAL",
+   "new_direction_convention": "ATOMIC_NUMBER_ASC"
+  },
+  {
+   "metal_A_light": "Er",
+   "metal_B_heavy": "Lu",
+   "direction": "Er/Lu",
+   "old_n": 65,
+   "new_n": 68,
+   "old_median": -0.0064,
+   "new_median": 0.0,
+   "delta_n": 3,
+   "delta_median": 0.0064,
+   "old_direction_convention": "ALPHABETICAL",
+   "new_direction_convention": "ATOMIC_NUMBER_ASC"
+  },
+  {
+   "metal_A_light": "Er",
+   "metal_B_heavy": "Yb",
+   "direction": "Er/Yb",
+   "old_n": 61,
+   "new_n": 64,
+   "old_median": 0.0017,
+   "new_median": 0.0111,
+   "delta_n": 3,
+   "delta_median": 0.0095,
+   "old_direction_convention": "ALPHABETICAL",
+   "new_direction_convention": "ATOMIC_NUMBER_ASC"
+  },
+  {
+   "metal_A_light": "Ho",
+   "metal_B_heavy": "Lu",
+   "direction": "Ho/Lu",
+   "old_n": 58,
+   "new_n": 61,
+   "old_median": -0.029,
+   "new_median": -0.0163,
+   "delta_n": 3,
+   "delta_median": 0.0127,
+   "old_direction_convention": "ALPHABETICAL",
+   "new_direction_convention": "ATOMIC_NUMBER_ASC"
+  },
+  {
+   "metal_A_light": "Ho",
+   "metal_B_heavy": "Yb",
+   "direction": "Ho/Yb",
+   "old_n": 59,
+   "new_n": 62,
+   "old_median": 0.03,
+   "new_median": 0.0281,
+   "delta_n": 3,
+   "delta_median": -0.0018,
+   "old_direction_convention": "ALPHABETICAL",
+   "new_direction_convention": "ATOMIC_NUMBER_ASC"
+  }
+ ],
+ "priority_pairs": {
+  "La/Ce": {
+   "n": 70,
+   "n_conditions": 70,
+   "n_indep_refs": 23,
+   "median_log_alpha": -0.0969,
+   "min": -3.6021,
+   "max": 0.4771,
+   "n_abs_ge_1": 3,
+   "n_abs_ge_2": 3
+  },
+  "Pr/Nd": {
+   "n": 66,
+   "n_conditions": 66,
+   "n_indep_refs": 23,
+   "median_log_alpha": -0.0657,
+   "min": -3.0,
+   "max": 0.9454,
+   "n_abs_ge_1": 1,
+   "n_abs_ge_2": 1
+  },
+  "Nd/Dy": {
+   "n": 82,
+   "n_conditions": 82,
+   "n_indep_refs": 26,
+   "median_log_alpha": -0.2164,
+   "min": -2.6767,
+   "max": 1.9827,
+   "n_abs_ge_1": 29,
+   "n_abs_ge_2": 5
+  },
+  "Sm/Eu": {
+   "n": 79,
+   "n_conditions": 79,
+   "n_indep_refs": 26,
+   "median_log_alpha": 0.0055,
+   "min": -0.5051,
+   "max": 0.727,
+   "n_abs_ge_1": 0,
+   "n_abs_ge_2": 0
+  },
+  "Tb/Dy": {
+   "n": 68,
+   "n_conditions": 68,
+   "n_indep_refs": 23,
+   "median_log_alpha": -0.0235,
+   "min": -0.699,
+   "max": 0.3979,
+   "n_abs_ge_1": 0,
+   "n_abs_ge_2": 0
+  }
+ },
+ "tier_definitions": {
+  "STRICT_MIXTURE": "同一次真实多金属混合实验 + 同一平衡条件 + 同一分析定义。D16 的 SI 无混合进料证据 ⇒ 0 条",
+  "STRICT_SINGLE_PROXY": "独立单金属实验, 但 reference/配体/浓度/酸/T/溶剂比例/溶剂身份/金属浓度/批次标记全部匹配",
+  "METADATA_MATCHED": "上述条件匹配, 但溶剂身份或批次标记为 UNKNOWN",
+  "APPROX_MATCHED": "仅部分条件一致（本重建未产生此类）",
+  "INVALID": "同键下同一金属仍有多行 ⇒ 存在未识别的条件差异"
+ },
+ "discipline": [
+  "phase_ratio_O_A 一律为空: SI 无 O/A 列（C210 R-01）",
+  "金属初始浓度进键（C210 R-02）",
+  "statistics.median 取代上中位数（C210 R-03）",
+  "ECFP 取 index 0..2047（C210 R-04 off-by-one 修正）",
+  "aicd_dipole 作为批次标记进键, 其物理含义 UNKNOWN（C210 R-05）",
+  "溶剂身份进键, 未识别记 UNKNOWN 而非猜测（C210 R-06）"
+ ]
+}

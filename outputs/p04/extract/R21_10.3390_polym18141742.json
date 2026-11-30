@@ -1,0 +1,50 @@
+{
+ "ref_no": "R21",
+ "doi": "10.3390/polym18141742",
+ "title": "(P01 R21) PVDF 膜中 D2EHPA 分离 Nd/Dy",
+ "year": 2026,
+ "access_level": "OA_FULL",
+ "fulltext_source": "EuropePMC fullTextXML PMC13431360",
+ "fulltext_chars": 125031,
+ "has_si": false,
+ "si_status": "NOT_LISTED",
+ "experiment_type": "MEMBRANE",
+ "ligands": [
+  {
+   "name": "D2EHPA (DEPHA)",
+   "composition_status": "ISOMER_MIXTURE",
+   "concentration": "10 / 20 / 30 wt% 负载",
+   "smiles_if_given": null
+  }
+ ],
+ "metals": [
+  "Nd",
+  "Dy"
+ ],
+ "conditions": {
+  "temperature": null,
+  "phase_ratio": null,
+  "acid": "HCl 反萃 1/3/5 M",
+  "pH": "0.7 / 1.85 / 5",
+  "ionic_strength": null,
+  "equilibration_time": "0-60 min (时间序列)",
+  "analytical_method": null
+ },
+ "records": [],
+ "records_count": 0,
+ "reported_form": "SF",
+ "derived_only": false,
+ "derived_note": null,
+ "figure_or_table": "Table 1 / Table 2 (仅参数)",
+ "page": "",
+ "second_agent_checked": false,
+ "confidence": "MEDIUM",
+ "uncertainty": "正文给出 SF 赋值 (pH 0.7 时 Dy/Nd 升至 5.96; pH 5 时 Nd/Dy 升至 1.89), 但无表格支撑, 且是时间依赖的非平衡值",
+ "extraction_problems": [
+  "Table 1/2 只有静电纺丝参数与实验参数, 无数据表",
+  "SF 值只在正文叙述 + 图中, 是 60 min 时间点的非平衡值",
+  "**按纪律: 正文单点叙述 + 非平衡 ⇒ 不录入 records, 记为 figure_only**",
+  "只有 Nd/Dy 一对"
+ ],
+ "notes": "这是本项目最关心的 Nd/Dy 对, 但数据形态是膜过程的非平衡 SF, 与 D16 的平衡液液 D 口径不同, 不可合并。"
+}
