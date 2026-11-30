@@ -1,0 +1,74 @@
+{
+ "Nd/Dy": {
+  "n_strict_pairs": 65,
+  "n_amide_pairs": 55,
+  "n_sources": 18,
+  "n_sources_with_both_groups": 1,
+  "n_pairs_in_both_group_sources": 2,
+  "within_source_estimable": false,
+  "source_level": {
+   "only_ether": 5,
+   "only_noether": 12,
+   "both": 1,
+   "n_sources": 18
+  }
+ },
+ "Eu/Gd": {
+  "n_strict_pairs": 60,
+  "n_amide_pairs": 50,
+  "n_sources": 18,
+  "n_sources_with_both_groups": 1,
+  "n_pairs_in_both_group_sources": 2,
+  "within_source_estimable": false,
+  "source_level": {
+   "only_ether": 6,
+   "only_noether": 11,
+   "both": 1,
+   "n_sources": 18
+  }
+ },
+ "Sm/Eu": {
+  "n_strict_pairs": 61,
+  "n_amide_pairs": 51,
+  "n_sources": 18,
+  "n_sources_with_both_groups": 1,
+  "n_pairs_in_both_group_sources": 2,
+  "within_source_estimable": false,
+  "source_level": {
+   "only_ether": 6,
+   "only_noether": 11,
+   "both": 1,
+   "n_sources": 18
+  }
+ },
+ "Pr/Nd": {
+  "n_strict_pairs": 49,
+  "n_amide_pairs": 39,
+  "n_sources": 15,
+  "n_sources_with_both_groups": 1,
+  "n_pairs_in_both_group_sources": 2,
+  "within_source_estimable": false,
+  "source_level": {
+   "only_ether": 3,
+   "only_noether": 11,
+   "both": 1,
+   "n_sources": 15
+  }
+ },
+ "Tb/Dy": {
+  "n_strict_pairs": 52,
+  "n_amide_pairs": 44,
+  "n_sources": 16,
+  "n_sources_with_both_groups": 1,
+  "n_pairs_in_both_group_sources": 2,
+  "within_source_estimable": false,
+  "source_level": {
+   "only_ether": 5,
+   "only_noether": 10,
+   "both": 1,
+   "n_sources": 16
+  }
+ },
+ "h1_within_source_identifiable": false,
+ "verdict": "H1_NOT_IDENTIFIABLE_WITHIN_SOURCE"
+}

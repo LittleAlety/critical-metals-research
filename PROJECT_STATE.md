@@ -5,6 +5,59 @@
 > 新的研究框架：**Condition-Aware, Coordination-Informed Selectivity and Robust Screening for Rare-Earth Extraction**。
 
 
+## C215 预注册（2026-11-30，已冻结）
+
+> Gate G-A 通过后进入。**核心产出是一个否定性判定**：H1 在 D16 内部不可识别。
+
+| 交付物 | 状态 |
+|---|---|
+| `STATISTICAL_ANALYSIS_PLAN.md` | ✅ 已冻结（含 §0.1 重大修正） |
+| `HYPOTHESIS_REGISTRY.csv` | ✅ 5 条假设 |
+| `SPLIT_MANIFEST.json` | ✅ 主拆分 = L3 leave-reference-out，随机拆分禁用 |
+| `GROUP_BALANCE.csv` | ✅ 分组平衡量化 |
+| `IDENTIFIABILITY_CHECK.md` | ✅ **决定性证据** |
+| `PREREGISTRATION_FREEZE.json` | ✅ 4 个产出哈希已锁 |
+
+### 第一步：暴露分组（好消息）
+
+用 D16 自带 RDKit 描述符（**不从 ECFP 反推结构**）：
+
+| 组 | ECFP 类 | 行数 |
+|---|---:|---:|
+| 含醚酰胺 `fr_amide>0 & fr_ether>0` | 32 | 489 |
+| **无醚酰胺 `fr_amide>0 & fr_ether==0`** | **38** | **509** |
+
+**无醚对照组在 D16 内部存在且不小。** 这修正了「无醚数据完全缺失」的直觉判断
+（W54 说的是「独立外部来源」缺失，与本轮内部对照不矛盾）。
+
+### 第二步：可识别性检查（坏消息，决定性）
+
+| 金属对 | 酰胺对 | 来源 | **同时含两组的来源** | 内 pair | 可估? |
+|---|---:|---:|---:|---:|---|
+| **Nd/Dy** | 55 | 18 | **1** | **2** | ❌ |
+| Eu/Gd | 50 | 18 | 1 | 2 | ❌ |
+| Sm/Eu | 51 | 18 | 1 | 2 | ❌ |
+| Pr/Nd | 39 | 15 | 1 | 2 | ❌ |
+| Tb/Dy | 44 | 16 | 1 | 2 | ❌ |
+
+**`H1_NOT_IDENTIFIABLE_WITHIN_SOURCE`**
+
+> 含醚酰胺与无醚酰胺在 D16 里**几乎从不在同一篇文献中同时出现**。
+> 唯一同时含两组的是 `ref=5`，只有 2 对。
+> ⇒ **不是样本量不够，是「对比本身不存在」。**
+
+### 第三步：主终点降级
+
+原定 M5（来源固定效应）作废 → 改为**来源级生态关联（EXPLORATORY）**，
+n = 18 个来源，每份结果必须随附「无法分离醚氧与来源身份/配体家族/酸体系」。
+
+### C216 判定：不启动
+
+Gate G-B（机制可区分性）不满足：无 matched linker series，93 类全无结构。
+**强行做 DFT = 「用计算证明假说」，v2.1 明确禁止。**
+
+---
+
 ## P01 结构修复（Lead 自主裁决，2026-11-30）
 
 > 用户授权「少量修正与少量自主裁决」，Lead 直接修复了 P01 两个结构性损坏的 CSV。
