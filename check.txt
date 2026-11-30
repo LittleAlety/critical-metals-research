@@ -1,0 +1,15 @@
+# C217 三层结论一致性与措辞终审报告
+
+- **Reviewer**: Lead (Independent Auditor)
+- **Date**: 2026-11-30
+- **Scope**: C217 L-A/L-B/L-C 三层合审
+- **Constraint**: 不修改 `outputs/c217/`、`outputs/c215/` 任何文件
+
+---
+
+## 执行摘要
+
+| 维度 | 判定 | 关键依据 |
+|---|---|---|
+| **A. 三层结论自洽性** | ✅ PASS | L-A/L-C 方向一致不矛盾；L-B 的「不可识别」是独立判断，不否定方向 |
+| **B. ICC 数字** | ✅ PASS | 独立复
