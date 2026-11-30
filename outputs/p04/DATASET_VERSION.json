@@ -1,0 +1,112 @@
+{
+ "dataset_version": "P04-v1.0",
+ "built_at": "2026-11-30",
+ "schema_version": "1.1",
+ "schema_tables": 9,
+ "raw_files": 17,
+ "raw_bytes": 30660666,
+ "raw_hashes": {
+  "datasets/raw/D01/ree_lgD_pH_data_clean.csv": "7123e16d716d745ddb1a89776ae9a8629747259a004111ec3bd1614b97745279",
+  "datasets/raw/D16/au2c00122_si_001.pdf": "42c56185b4bc5dee66ed55aee36eaae3745e260ecb2aaa8d3e4e06df8698324e",
+  "datasets/raw/D16/au2c00122_si_002.xlsx": "e0e5df5a89f724969147062baa5ad89627173fafe92a8326c1c61578c096cde1",
+  "datasets/raw/D16/epmc_suppl.zip": "a488f724cf31a717e035ac8d1fe8733b9de33842e7b1e4847de8586eeda83dd7",
+  "datasets/raw/D20_zenodo_23689464/Ln_SX.xlsx": "21875dad0e69af4d77f91cbeb1a0971b7c3c4424b9883a69ed8f26cfae28b31f",
+  "datasets/raw/D20_zenodo_23689464/LoadingCapacity.xlsx": "af348f81960f5ae78df33e69037a0affeffcf2a480cbcf8d7cb8b6ecda9a929b",
+  "datasets/raw/D20_zenodo_23689464/Solvent_Extraction.zip": "b60321550f69d65d2020250c436621e4c777a24f403c1da808a0e75ddda26a49",
+  "datasets/raw/D20_zenodo_23689464/Stripping.xlsx": "23992dab6228088125cd0987516d5637a788795971e82f983d4870ff8eed39e3",
+  "datasets/raw/D21_pmc13733266/ligand_geometries.xyz": "d6484add894b5f78a873200a36dbb8b6e5e1f0356ea431b4fca5b1eed7402a6e",
+  "datasets/raw/D21_pmc13733266/ligand_rigidity_SI.pdf": "85904f7ff538c69d4ecc8189b7a89236193fe4f65451e41b93a7a8b1505e3eed",
+  "datasets/raw/D22_pmc11421014/chameleon_ligand_SI.pdf": "212117be9916bd38b8bf68c656c4d36c457b567cbfdbd7212639c405d6c81dfb",
+  "datasets/raw/D22_pmc11421014/d22.txt": "41f36376d9fcf06bf0f5358515a3915750d15fd209ca3b05c6b89cadfd9dcbca",
+  "datasets/raw/D24_liu2022_dga/DGA_异构体_Liu2022_RSCAdv_Table1_D值_3M_HNO3.csv": "843600ffbf2c38bf3a931f70e2917dbe743a2cc89d98ce37d54dcb6f2baf4615",
+  "datasets/raw/D24_liu2022_dga/DGA_异构体_Liu2022_RSCAdv_Table2_热力学.csv": "dafba9042dba9d88adc3a8951b3b9e61ce4b2857ae46dd7984c289bd3731fcab",
+  "datasets/raw/D24_liu2022_dga/酰胺类_DGA_Liu2022_RSCAdv_异构体二甘醇酰胺_14金属.pdf": "6325eba173aad0e66664818f387deb3062069d2d7e58de784ff86c514115b061",
+  "datasets/raw/D25_jacsau2022_ml/au2c00122_si_001.pdf": "42c56185b4bc5dee66ed55aee36eaae3745e260ecb2aaa8d3e4e06df8698324e",
+  "datasets/raw/D25_jacsau2022_ml/fulltext.xml": "b0ceefeae3761487a6be26a0b0e85a652eed0c2614c8ce773a6be3efe2219464"
+ },
+ "tables": {
+  "Source": 685,
+  "Experiment": 344,
+  "Ligand": 119,
+  "Metal": 17,
+  "Condition": 917,
+  "Measurement": 1966,
+  "Evidence": 1966,
+  "TimeSeries": 0,
+  "LigandCombination": 6
+ },
+ "source_summary": [
+  {
+   "dataset_id": "D01",
+   "n_sources": 640,
+   "n_sources_with_doi": 0,
+   "doi_resolution_pct": 0.0,
+   "n_experiments": 191,
+   "n_conditions": 764,
+   "n_measurements": 764,
+   "n_metals": 17,
+   "metals": "Ce;Dy;Er;Eu;Gd;Ho;La;Lu;Nd;Pm;Pr;Sc;Sm;Tb;Tm;Y;Yb",
+   "logD_min": -10.79,
+   "logD_max": 6.49
+  },
+  {
+   "dataset_id": "D16",
+   "n_sources": 45,
+   "n_sources_with_doi": 17,
+   "doi_resolution_pct": 37.78,
+   "n_experiments": 153,
+   "n_conditions": 153,
+   "n_measurements": 1202,
+   "n_metals": 14,
+   "metals": "Ce;Dy;Er;Eu;Gd;Ho;La;Lu;Nd;Pr;Sm;Tb;Tm;Yb",
+   "logD_min": -4.0,
+   "logD_max": 3.593
+  }
+ ],
+ "pair_stats": {
+  "total_pairs": 5923,
+  "n_conditions_total": 917,
+  "n_conditions_pairable": 101,
+  "D01": {
+   "n": 0
+  },
+  "D16": {
+   "n": 5923,
+   "n_cond": 101,
+   "median_log_alpha": -0.0248,
+   "min_log_alpha": -6.1052,
+   "max_log_alpha": 5.9489,
+   "n_abs_ge_1": 1381,
+   "n_abs_ge_2": 522
+  },
+  "D01_APPROX": {
+   "n": 837,
+   "n_condition_keys": 116,
+   "n_correlation_groups": 5091,
+   "median_log_alpha": -0.25,
+   "n_abs_ge_1": 375,
+   "note": "D01 严格层 0 对 (每个 subgroup 内只有单一金属); 此层为 P02 所用降级键, 跨 subgroup 配对, 只作方向性参考, 不进任何严格统计。"
+  },
+  "cross_source_common_pairs": 58,
+  "cross_source_direction_agree": 46,
+  "n_abs_log_alpha_ge_1_total": 1381,
+  "n_abs_log_alpha_ge_2_total": 522,
+  "note": "两源 logα 差异大不是错误, 而是'跨源不可合并'的直接证据: 同一金属对在不同来源的介质/配体/条件下方向都可能相反。因此本表禁止跨源求平均。"
+ },
+ "importer": "scripts/p04_build_db.py",
+ "verification": "scripts/p04_verify.py",
+ "hard_constraints": [
+  "D01 与 D16 绝不合并: correlation_group_id 前缀不同, 无共享 original_measurement_id",
+  "D01 的 source_grade 恒为 D: MARIS 未提供来源 DOI, 不可回溯到原始论文",
+  "D16 的配体只以 ECFP2048 指纹出现: 93 个指纹分别登记为 119 个 Ligand 中的未命名条目",
+  "商业萃取剂 (Cyanex 系列/Aliquat 336) 永不赋 SMILES: composition_status=PROPRIETARY_BLEND",
+  "删失: 两源均无删失标记, censoring=NONE 但原文可能把低于检出记为点值",
+  "严格同条件配对必须同 condition_id 且 A!=B"
+ ],
+ "known_gaps": [
+  "D01 无温度/相比/离子强度/金属初始浓度列 (结构性)",
+  "D16 无 pH/离子强度列, 酸类型未按行区分 (结构性)",
+  "D16 45 条引文中仅部分可反查到 DOI",
+  "D01 640 个 source_ref 无一带 DOI"
+ ]
+}

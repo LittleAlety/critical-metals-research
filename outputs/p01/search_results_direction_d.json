@@ -1,0 +1,47 @@
+{
+  "queries": [
+    {
+      "query": "lanthanide AND (\"coordination structure\" OR \"coordination polyhedron\" OR \"coordination number\")",
+      "hits": 1690,
+      "results": [
+        {"id":"42953111","pmid":"42953111","pmcid":"PMC13714807","doi":"10.1039/d6sc04846c","title":"Biasing the dynamic Δ/Λ equilibrium of a helical and luminescent Tb(iii) complex on chiral amine-functionalized silica surfaces.","authors":"Shirai S, Muratsugu S, Hibi K, Yokoyama N, Matsui H, Shiraogawa T, Ehara M, Nakai H, Tada M.","journal":"Chemical science","year":2026,"availability":"Open access"},
+        {"id":"42358722","pmid":"42358722","pmcid":"PMC13291879","doi":"10.1021/jacsau.6c00463","title":"Tunable Natural and Magnetic Circularly Polarized Luminescence in the UVB Region from a Molecular Gd(III) Complex.","authors":"Gherardi L, Gabbani A, Di Bari L, Zinna F.","journal":"JACS Au","year":2026,"availability":"Open access"},
+        {"id":"41271751","pmid":"41271751","pmcid":"PMC12706060","doi":"10.1038/s41467-025-66054-7","title":"Determining molecular structure, coordination geometry, and molecular symmetry using a continuous symmetry operation measure software.","authors":"Nielsen VRM, Just Sørensen T.","journal":"Nature communications","year":2025,"availability":"Open access"},
+        {"id":"42290179","pmid":"42290179","pmcid":"PMC13266377","doi":"10.1002/jcc.70438","title":"Transferable Semiempirical Models for Judd-Ofelt Parameters and Multiphonon Relaxation in Eu3+ Complexes: Toward an Experiment-Free Luminescence Design.","authors":"Neto CMB, Santos GS, de Souza LA, Marques LF, Dutra JDL, Freire RO.","journal":"Journal of computational chemistry","year":2026,"availability":"Subscription required"}
+      ]
+    },
+    {
+      "query": "\"lanthanide contraction\" AND selectivity",
+      "hits": 150,
+      "results": [
+        {"id":"42969522","pmid":"42969522","pmcid":"PMC13733266","doi":"10.1021/acs.inorgchem.6c05141","title":"Ligand Local Rigidity as a Quantitative Descriptor of Lanthanide Size Selectivity.","authors":"Pozdeev AS, Jansone-Popova S, Jiang DE.","journal":"Inorganic chemistry","year":2026,"availability":"Open access"},
+        {"id":"42646243","pmid":"42646243","pmcid":"PMC13515435","doi":"10.3390/membranes16080268","title":"Selective Separation of Rare Earth Elements by Nanofiltration Membranes: Mechanisms, Performance, and Perspectives.","authors":"Feng Z, Jiang W, Tang B, Yang X, Liu K, Zeng G.","journal":"Membranes","year":2026,"availability":"Open access"},
+        {"id":"41873062","pmid":"41873062","doi":"10.1021/acs.langmuir.6c00081","title":"Tailoring Phosphonic Acid-Functionalized Nanofibers via Facile Fabrication for Enhanced Yb(III)/Lu(III) Selective Separation.","authors":"Zhu X, Liu S, Cao X, Zou Q, Li W, Qu S, Liu C, Dai X, Yuan G.","journal":"Langmuir","year":2026,"availability":"Subscription required"},
+        {"id":"43069714","pmid":"43069714","pmcid":"PMC13791238","doi":"10.1002/minf.70064","title":"CoordBind-XAI: Predicting Metal-Ligand Binding Strength and Coordination Sites From SMILES.","authors":"Onawole AT, Sulaiman KO, Alli YA, Aderinto SO, Anumah AO.","journal":"Molecular informatics","year":2026,"availability":"Open access"},
+        {"id":"41115215","pmid":"41115215","pmcid":"PMC12581133","doi":"10.1021/acs.jpca.5c03506","title":"Tuning Lanthanide Binding with Phenanthroline-Based Diamides via Electron-Donating and Electron-Withdrawing Groups.","authors":"Pozdeev AS, Ivanov AS, Jansone-Popova S, Jiang DE.","journal":"The journal of physical chemistry. A","year":2025,"availability":"Open access"}
+      ]
+    },
+    {
+      "query": "\"hydration free energy\" AND lanthanide",
+      "hits": 25,
+      "results": [
+        {"id":"38221754","pmid":"38221754","doi":"10.1021/acs.jctc.3c01162","title":"Modeling Lanthanide Ions in Solution: A Versatile Force Field in Aqueous and Organic Solvents.","authors":"Duvail M, Moreno Martinez D, Žiberna L, Guillam E, Dufrêche JF, Guilbaud P.","journal":"Journal of chemical theory and computation","year":2024,"availability":"Subscription required"},
+        {"id":"38489373","pmid":"38489373","pmcid":"PMC10942105","doi":"10.1126/sciadv.adh1330","title":"Lanthanide transport in angstrom-scale MoS2-based two-dimensional channels.","authors":"Wang M, Xiong Q, Wang M, Lewis NHC, Ying D, Yan G, Hoenig E, Han Y, Lee OS, Peng G, Zhou H, Schatz GC, Liu C.","journal":"Science advances","year":2024,"availability":"Open access"},
+        {"id":"39364072","pmid":"39364072","pmcid":"PMC11444240","doi":"10.1039/d4sc05061d","title":"Metadynamics investigation of lanthanide solvation free energy landscapes and insights into separations energetics.","authors":"Wang X, Peroutka AA, Kravchuk DV, Shafer JC, Wilson RE, Servis MJ.","journal":"Chemical science","year":2024,"availability":"Open access"},
+        {"id":"37047269","pmid":"37047269","pmcid":"PMC10094714","doi":"10.3390/ijms24076297","title":"Lanthanides as Calcium Mimetic Species in Calcium-Signaling/Buffering Proteins: The Effect of Lanthanide Type on the Ca2+/Ln3+ Competition.","authors":"Nikolova V, Kircheva N, Dobrev S, Angelova S, Dudev T.","journal":"International journal of molecular sciences","year":2023,"availability":"Open access"},
+        {"id":"33793233","pmid":"33793233","pmcid":"PMC8173366","doi":"10.1021/acs.jctc.0c01320","title":"Parametrization of Trivalent and Tetravalent Metal Ions for the OPC3, OPC, TIP3P-FB, and TIP4P-FB Water Models.","authors":"Li Z, Song LF, Li P, Merz KM.","journal":"Journal of chemical theory and computation","year":2021,"availability":"Free"}
+      ]
+    },
+    {
+      "query": "\"ligand exchange\" AND lanthanide",
+      "hits": 917,
+      "results": [
+        {"id":"42915474","pmid":"42915474","pmcid":"PMC13592085","doi":"10.1021/acs.jpclett.6c02516","title":"Oleic Acid Binding and Exchange Dynamics on NaYF4 Nanocrystals.","authors":"Dekker AJH, Kikkert M, Lavore F, Witteman L, Weingarth M, Bruijnincx PCA, Rabouw FT.","journal":"The journal of physical chemistry letters","year":2026,"availability":"Open access"},
+        {"id":"42741974","pmid":"42741974","doi":"10.1002/chem.71685","title":"Flexible Zigzag Lanthanide Mesh Frameworks for One-Dimensional Thiophene Crystallization and Oligomerization.","authors":"Yakuwa K, Matsumoto N, Yuasa J.","journal":"Chemistry (Weinheim an der Bergstrasse, Germany)","year":2026,"availability":"Subscription required"},
+        {"id":"43042508","pmid":"43042508","pmcid":"PMC13775508","doi":"10.1039/d6mh01362g","title":"Surface chemistry of zirconia and hafnia colloidal nanocrystals: from fundamentals to applications.","authors":"Salazar Marcano DE, Maksimova E, Chaon I, De Roo J.","journal":"Materials horizons","year":2026,"availability":"Open access"},
+        {"id":"42494416","pmid":"42494416","pmcid":"PMC13392567","doi":"10.1016/j.mtbio.2026.103462","title":"Surface bioengineering of lanthanide nanoparticles for theranostic applications: From hydrophilic modification to multimodal imaging and therapy.","authors":"Tan X, Zhang Y, Wu S, Ma D, Yan J, Lu J, Lin S, Li S, Hong Z, Jiang S, Li G.","journal":"Materials today. Bio","year":2026,"availability":"Open access"},
+        {"id":"42969522","pmid":"42969522","pmcid":"PMC13733266","doi":"10.1021/acs.inorgchem.6c05141","title":"Ligand Local Rigidity as a Quantitative Descriptor of Lanthanide Size Selectivity.","authors":"Pozdeev AS, Jansone-Popova S, Jiang DE.","journal":"Inorganic chemistry","year":2026,"availability":"Open access"}
+      ]
+    }
+  ]
+}

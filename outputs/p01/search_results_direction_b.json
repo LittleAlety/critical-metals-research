@@ -1,0 +1,403 @@
+{
+  "search_metadata": {
+    "source": "Europe PMC",
+    "search_date": "2026-11-30",
+    "search_agent": "pmc-search-b"
+  },
+  "queries": [
+    {
+      "query_number": 1,
+      "query_string": "\"ligand design\" AND (extractant OR chelat*)",
+      "total_hits": 1371,
+      "page_size": 25,
+      "results": [
+        {
+          "id": "42986083",
+          "title": "Unraveling Hierarchical Structure in Ionic Liquid-Extractant Mixtures with X-ray Scattering.",
+          "authors": "Wang X, Peroutka AA, Seifert S, Servis MJ",
+          "journal": "The Journal of Physical Chemistry B",
+          "year": "2026",
+          "doi": "10.1021/acs.jpcb.6c04769",
+          "pmcid": "PMC13746780",
+          "abstract": "Liquid-liquid extraction (LLE) is the predominant method for the selective recovery and separation of many critical materials, including rare earth elements and platinum group metals. Ionic liquids (ILs) have been proposed to replace traditional solvents in LLE to enhance or manipulate separation performance.",
+          "access_status": "Open access"
+        },
+        {
+          "id": "43048250",
+          "title": "Ligand Design for REE Recovery Using Artificial Intelligence.",
+          "authors": "Zhou C, Yang Y, Valdivia JT, Yan W, Crawford C, Qiu J",
+          "journal": "ACS ES&T Engineering",
+          "year": "2026",
+          "doi": "10.1021/acsestengg.6c00533",
+          "pmcid": "PMC13776602",
+          "abstract": "Rare earth elements (REEs) are designated as critical materials due to their urgent need and supply uncertainties. This review explores recent advances in ligand design for REE recovery, especially carbonyl amide-based, phosphorus-containing, β-diketone- and acylpyrazolone-based, macrocyclic, and biologically derived ligands.",
+          "access_status": "Open access"
+        },
+        {
+          "id": "42964970",
+          "title": "Outer-Sphere Hydrogen Bonds Amplify Mutual Actinide Separation.",
+          "authors": "Li B, Zeng Z, Zhang Z, Kang Y, Xu Z, Tang X, Wang L, Xu C",
+          "journal": "ACS Central Science",
+          "year": "2026",
+          "doi": "10.1021/acscentsci.6c01133",
+          "pmcid": "PMC13720919",
+          "abstract": "Mutual actinide separation is critical for nuclear waste remediation, superheavy-element production, and f-block-element-based radiopharmaceuticals. Combining lipophilic TODGA with hydrophilic ligand Phen-2DIHis enables efficient separation of Am(III), Cm(III), and Cf(III) under highly acidic conditions.",
+          "access_status": "Open access"
+        },
+        {
+          "id": "41113817",
+          "title": "Recent Advances in Rare Earth Element Recovery: Liquid-Liquid Extraction and Magnetophoretic Separation.",
+          "authors": "Lake B, Siegrist T, Albrecht TE, Mohammadigoushki H, Humayun M, Ali J",
+          "journal": "Industrial & Engineering Chemistry Research",
+          "year": "2025",
+          "doi": "10.1021/acs.iecr.5c02137",
+          "pmcid": "PMC12533562",
+          "abstract": "The unique physicochemical properties of rare earth elements (REEs) make them imperative for advanced technology. This Review summarizes recent advances in solvent extraction systems including aqueous two-phase systems, nonaqueous systems, and synergistic extractant systems.",
+          "access_status": "Open access"
+        },
+        {
+          "id": "39364072",
+          "title": "The Versatile Role of TPEN as a Metal Chelator: Structure, Properties, and Applications.",
+          "authors": "Kępczyński R",
+          "journal": "Molecules",
+          "year": "2026",
+          "doi": "10.3390/molecules31142482",
+          "pmcid": "PMC13414939",
+          "abstract": "N,N,N',N'-tetrakis(2-pyridylmethyl)ethylenediamine (TPEN) is a powerful pentadentate metal chelator demonstrating high selectivity toward soft and medium metal ions. This review systematizes TPEN complexes with d-, p-, and f-block metals.",
+          "access_status": "Open access"
+        },
+        {
+          "id": "43041906",
+          "title": "Advances in Ligand Development for Wacker-Type Oxidation.",
+          "authors": "Zeng X, Chen L, Wang W, Zhang J, Meng Z",
+          "journal": "ACS Omega",
+          "year": "2026",
+          "doi": "10.1021/acsomega.6c04360",
+          "pmcid": "PMC13382664",
+          "abstract": "Wacker-type oxidation is a cornerstone catalytic transformation. Ligand engineering has emerged as the central strategy to revolutionize this field.",
+          "access_status": "Open access"
+        },
+        {
+          "id": "42518393",
+          "title": "Ligand-Controlled Redox and Photophysical Properties in Photoluminescent Tris-Heteroleptic Ru(II) Pyridyl-Phosphonium Ylide Complexes.",
+          "authors": "Fayafrou O, Busson L, Duhayon C, Sortais JB, Auffrant A, Baslé O, Canac Y",
+          "journal": "Inorganic Chemistry",
+          "year": "2026",
+          "doi": "10.1021/acs.inorgchem.6c02308",
+          "pmcid": null,
+          "abstract": "The ability to tune the redox and photophysical properties of transition metal complexes is crucial for expanding their functional scope across diverse applications. Such modulation is commonly achieved through rational ligand design.",
+          "access_status": "Subscription required"
+        },
+        {
+          "id": "43095098",
+          "title": "Stannylene ambiphilicity enables formation of a trimetallic complex.",
+          "authors": "Kieselbach J, Golz C, Alasadi J, Abbenseth J, Fischer M",
+          "journal": "Chemical Science",
+          "year": "2026",
+          "doi": "10.1039/d6sc07102c",
+          "pmcid": "PMC13798018",
+          "abstract": "Low-valent heavier group 14 tetrylenes combine a stereochemically active lone pair with a vacant p-orbital at a single main group centre, resulting in a unique ambiphilic reactivity profile.",
+          "access_status": "Open access"
+        },
+        {
+          "id": "42004349",
+          "title": "Uranyl Recognition through Cucurbit[7]uril-Bipyridinium Carboxylate Pseudorotaxanes as Supramolecular Chelators.",
+          "authors": "Wang JY, Wu QY, Liang YY, Hu KQ, Yuan LY, Jiao CS, Zhang M, Mei L",
+          "journal": "ACS Omega",
+          "year": "2026",
+          "doi": "10.1021/acsomega.6c04360",
+          "pmcid": "PMC13382664",
+          "abstract": "Exploration of new ligands for actinide recognition is desirable for developing more efficient separation processes. Two novel CB[7]-based bipyridinium carboxylate pseudorotaxane ligands were proposed as efficient chelators for uranyl recognition.",
+          "access_status": "Open access"
+        }
+      ]
+    },
+    {
+      "query_number": 2,
+      "query_string": "(macrocyclic OR \"preorganized\" OR \"pre-organization\") AND lanthanide AND extraction",
+      "total_hits": 307,
+      "page_size": 25,
+      "results": [
+        {
+          "id": "42969522",
+          "title": "Ligand Local Rigidity as a Quantitative Descriptor of Lanthanide Size Selectivity.",
+          "authors": "Pozdeev AS, Jansone-Popova S, Jiang DE",
+          "journal": "Inorganic Chemistry",
+          "year": "2026",
+          "doi": "10.1021/acs.inorgchem.6c05141",
+          "pmcid": "PMC13733266",
+          "abstract": "Separation of the rare-earth elements relies on the small, monotonic contraction in the ionic radius across the trivalent lanthanide series. Ligand preorganization is a powerful strategy for amplifying this size difference. Here, we introduce cavity rigidity as a quantitative framework for lanthanide size selectivity.",
+          "access_status": "Open access"
+        },
+        {
+          "id": "41870393",
+          "title": "Effect of alkyl substituent on the amide of bis-lactam-1,10-phenanthroline ligands for lanthanide extraction.",
+          "authors": "Gao F, Fang D, Xiao C",
+          "journal": "Dalton Transactions",
+          "year": "2026",
+          "doi": "10.1039/d5dt03012a",
+          "pmcid": null,
+          "abstract": "2,9-Diamide-1,10-phenanthroline (DAPhen) and bis-lactam-1,10-phenanthroline (BLPhen) ligands have been demonstrated to extract light lanthanides through size-specific coordination cavities selectively. Ligands with shorter straight-chain alkyl groups exhibited optimal extraction efficiency and selectivity for light lanthanides.",
+          "access_status": "Subscription required"
+        },
+        {
+          "id": "43069304",
+          "title": "A review of synthetic strategies for macrocyclic bifunctional chelators in molecular imaging and radiopharmaceutical applications.",
+          "authors": "Bayat F",
+          "journal": "EJNMMI Radiopharmacy and Chemistry",
+          "year": "2026",
+          "doi": "10.1186/s41181-026-00491-7",
+          "pmcid": "PMC13789936",
+          "abstract": "This review comprehensively surveys the synthetic strategies for macrocyclic polyaminopolycarboxylate chelators used in molecular imaging and targeted radionuclide therapy. Particular emphasis is placed on cyclen-, 1,4,7-triazacyclononane-, cyclam-, and cage-based platforms.",
+          "access_status": "Open access"
+        },
+        {
+          "id": "42738738",
+          "title": "The Synergy of Macrocycles and Heterocycles: A Review of Coordination Behavior, Sensing, and Functional Materials Based on Calixarenes.",
+          "authors": "Kalinin V, Padnya P, Stoikov I",
+          "journal": "Molecules",
+          "year": "2026",
+          "doi": "10.3390/molecules31173079",
+          "pmcid": "PMC13567074",
+          "abstract": "Heterocycle-containing calixarenes have attracted increasing attention owing to the unique combination of the preorganized macrocyclic framework of calixarenes with the structural and functional diversity of heterocyclic building blocks.",
+          "access_status": "Open access"
+        },
+        {
+          "id": "42501354",
+          "title": "Influence of Head-to-Tail Cyclization of Lanmodulin-Inspired Peptides on Lanthanide Affinity and Structure.",
+          "authors": "Gutenthaler-Tietze SM, Kretzschmar J, Tsushima S, Weis P, Steudtner R, Drobot B, Daumann LJ",
+          "journal": "Chemistry",
+          "year": "2026",
+          "doi": "10.1002/chem.71438",
+          "pmcid": "PMC13716023",
+          "abstract": "Head-to-tail cyclized lanmodulin-EF-hand sequence-inspired peptides were examined for complexation behavior toward lanthanides. Results evidence that cyclization can increase Ln affinity and positively impact pre-organization of the metal-free peptide.",
+          "access_status": "Open access"
+        },
+        {
+          "id": "41683986",
+          "title": "Recent Advances in Lanthanide Complexes in Biological Systems: Coordination Principles and Interactions with Biomolecules.",
+          "authors": "Costanzo M, Bianco S, Fik-Jaskółka M, Roviello GN",
+          "journal": "International Journal of Molecular Sciences",
+          "year": "2026",
+          "doi": "10.3390/ijms27031566",
+          "pmcid": "PMC12898644",
+          "abstract": "Lanthanide ions and their complexes have emerged as versatile tools in biology and medicine owing to their unique photophysical, magnetic, and coordination properties. This review integrates current developments in lanthanide coordination chemistry.",
+          "access_status": "Open access"
+        },
+        {
+          "id": "41583869",
+          "title": "Urban Biomining of Rare Earth Elements: Current Status and Future Opportunities.",
+          "authors": "Zhang S, Shen Y",
+          "journal": "ACS Environmental Au",
+          "year": "2026",
+          "doi": "10.1021/acsenvironau.5c00175",
+          "pmcid": "PMC12828617",
+          "abstract": "This review highlights key areas for advancing REE biorecovery technologies: bacteria-derived organic compounds as leaching agents, recombinant biomolecules for selective biosorption, and advanced microbial chassis systems.",
+          "access_status": "Open access"
+        }
+      ]
+    },
+    {
+      "query_number": 3,
+      "query_string": "(phosphine oxide OR \"β-diketone\" OR acylpyrazolone OR amide) AND extraction AND lanthanide",
+      "total_hits": 257,
+      "page_size": 25,
+      "results": [
+        {
+          "id": "41284355",
+          "title": "Morpholine-derived hydrophilic 1,10-phenanthroline-2,9-dicarboxamide for americium-lanthanide separation in phosphine oxide extraction systems.",
+          "authors": "Evsiunina MV, Domnikov KS, Matveev PI, Kalle P, Matazova EV, Gerasimov MA, Lemport PS, Sonin IV, Petrov VG, Kostikova GV, Ustynyuk YA, Nenajdenko VG",
+          "journal": "Dalton Transactions",
+          "year": "2025",
+          "doi": "10.1039/d5dt02131f",
+          "pmcid": null,
+          "abstract": "A new hydrophilic DAPhen derivative was synthesized and investigated as a selective aqueous-phase complexing agent for the separation of Am(III) from lanthanides in phosphine oxide-based extraction systems. Separation factors SF(Eu/Am) of up to 26 were achieved.",
+          "access_status": "Subscription required"
+        },
+        {
+          "id": "41976262",
+          "title": "Comparative Review of O,O'-, N,O-, and N,N'-Bidentate Ligands: Structural and Electronic Properties of β-Diketones, Enaminones, and β-Diketiminates.",
+          "authors": "Conradie J",
+          "journal": "Molecules",
+          "year": "2026",
+          "doi": "10.3390/molecules31071223",
+          "pmcid": "PMC13074520",
+          "abstract": "This review examines and compares three closely related ligand classes, β-diketones (O,O' donors), imino-β-diketones or enaminones (N,O donors), and di-imino-β-diketones or β-diketiminates (N,N' donors), elucidating how systematic substitution of oxygen by nitrogen affects structure and properties.",
+          "access_status": "Open access"
+        },
+        {
+          "id": "41939378",
+          "title": "Modulation of TSIL-Based Ciprofloxacin Structures with pH for the Selective Extraction of Rare Earth Metals, Uranium, Thorium, Titanium, and Zinc.",
+          "authors": "Lledó D, Grindlay G, Gunaratne HQN, de Cózar A, Sirvent A, Sansano JM",
+          "journal": "ACS Omega",
+          "year": "2026",
+          "doi": "10.1021/acsomega.5c13377",
+          "pmcid": "PMC13044669",
+          "abstract": "A novel Task-Specific Ionic Liquid (TSIL) derived from ciprofloxacin enables tunable selectivity toward the extraction of rare earth metal elements. The highest metal-TSIL affinity was found at pH 6.",
+          "access_status": "Open access"
+        },
+        {
+          "id": "41058671",
+          "title": "Synthesis and evaluation of a camphorquinone-derived BTP for minor actinide separation from acidic high-level radioactive liquid waste.",
+          "authors": "Anshul K, Jayaprakasam S, Gattu S, Srinivasan S, Rao GS",
+          "journal": "RSC Advances",
+          "year": "2025",
+          "doi": "10.1039/d5ra05245a",
+          "pmcid": "PMC12498138",
+          "abstract": "A camphorquinone-derived bis-triazinylpyridine was synthesised and systematically evaluated for the selective separation of minor actinides from acidic high-level radioactive liquid waste. Separation factors SF(Am/Eu) of 150-280 were achieved.",
+          "access_status": "Open access"
+        },
+        {
+          "id": "40206710",
+          "title": "Examining the potential of type V DESs for the solvent extraction of metal ions.",
+          "authors": "Schaeffer N, Vaz ICM, Pinheiro MS, Olea F, Hanada T, Dourdain S, Coutinho JAP",
+          "journal": "Green Chemistry",
+          "year": "2025",
+          "doi": "10.1039/d5gc00489f",
+          "pmcid": "PMC11975223",
+          "abstract": "Type V Deep Eutectic Solvents (DESs) were investigated for metal ion extraction, including rare earth elements.",
+          "access_status": "Open access"
+        }
+      ]
+    },
+    {
+      "query_number": 4,
+      "query_string": "\"coordination number\" AND lanthanide AND ligand AND selectivity",
+      "total_hits": 346,
+      "page_size": 25,
+      "results": [
+        {
+          "id": "42916328",
+          "title": "Tracing the Speciation Origin of Acidity-Dependent Extractability from Nitrilotriacetamide-Mediated Am(III)/Eu(III) Selectivity Separation.",
+          "authors": "Wang J, Cheng HJ, Guo YR, Ding SD, Pan QJ",
+          "journal": "Inorganic Chemistry",
+          "year": "2026",
+          "doi": "10.1021/acs.inorgchem.6c03274",
+          "pmcid": null,
+          "abstract": "The performance of nitrilotriacetamide (NTAamide) in extracting and separating Am(III)/Eu(III) is strongly governed by the nitric acid concentration. DFT calculations reveal acidity-weakened metal-oxygen coordination, decreasing the inner-sphere coordination number from nine to eight.",
+          "access_status": "Subscription required"
+        },
+        {
+          "id": "42720365",
+          "title": "QM/MM Reveals Coordination Shift behind Early Lanthanide Preference in Methanol Dehydrogenase XoxF.",
+          "authors": "Alanís-Manzano EI, Velázquez-Libera JL, Millan Pacheco C, Ramírez-Solís A, Saint-Martin H",
+          "journal": "The Journal of Physical Chemistry B",
+          "year": "2026",
+          "doi": "10.1021/acs.jpcb.6c03103",
+          "pmcid": "PMC13573614",
+          "abstract": "A systematic QM/MM study of the full Ln series identifies a substrate-dependent coordination switch: light Ln (La-Gd) maintains 10-coordinate geometry, whereas a discrete transition to 9-coordinate state occurs from Tb onward.",
+          "access_status": "Open access"
+        },
+        {
+          "id": "41115215",
+          "title": "Tuning Lanthanide Binding with Phenanthroline-Based Diamides via Electron-Donating and Electron-Withdrawing Groups.",
+          "authors": "Pozdeev AS, Ivanov AS, Jansone-Popova S, Jiang DE",
+          "journal": "The Journal of Physical Chemistry A",
+          "year": "2025",
+          "doi": "10.1021/acs.jpca.5c03506",
+          "pmcid": "PMC12581133",
+          "abstract": "1,10-phenanthroline-2,9-diamide (DAPhen) ligands are promising in solvent extraction separations of f-elements. By substituting hydrogen atoms on the phenanthroline skeleton, we assess their impact on complexation properties crucial for lanthanide separation.",
+          "access_status": "Open access"
+        },
+        {
+          "id": "42123829",
+          "title": "Synthesis, Spectroscopy Characterization and Biological Evaluation of La(III), Eu(III) and Gd(III) Complexes with Ampicillin.",
+          "authors": "Boldo D, Khripun V, Del Pino KF, Jorge J, Oliveira LDS, Bogo D, Micheletti AC, Duarte AP, Barud HDS, Prada AL, Mazon Cardoso TF, Rocha de Castro G, Amado JRR, Martines MAU",
+          "journal": "Molecules",
+          "year": "2026",
+          "doi": "10.3390/molecules31091465",
+          "pmcid": "PMC13164664",
+          "abstract": "This study reports the synthesis, characterization, DFT calculations and biological evaluation of La(III), Eu(III), and Gd(III) metal complexes with ampicillin. The compounds were characterized indicating a 2:1 metal-to-ligand ratio.",
+          "access_status": "Open access"
+        },
+        {
+          "id": "42633296",
+          "title": "Metal coordination at biological interfaces: Mechanisms, therapeutics, and translation.",
+          "authors": "Chen K, Wang X, Wang Y, Jafari SM, Guo F",
+          "journal": "Materials Today Bio",
+          "year": "2026",
+          "doi": "10.1016/j.mtbio.2026.103499",
+          "pmcid": "PMC13499202",
+          "abstract": "This review discusses metal coordination at biological interfaces with implications for lanthanide applications.",
+          "access_status": "Open access"
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "total_queries": 4,
+    "total_unique_hits": 2281,
+    "most_relevant_papers": [
+      {
+        "rank": 1,
+        "title": "Ligand Design for REE Recovery Using Artificial Intelligence",
+        "doi": "10.1021/acsestengg.6c00533",
+        "relevance": "Comprehensive review on AI-driven ligand design for rare earth element recovery, covering carbonyl amide-based, phosphorus-containing, β-diketone and acylpyrazolone-based, macrocyclic, and biologically derived ligands.",
+        "access_status": "Open access"
+      },
+      {
+        "rank": 2,
+        "title": "Ligand Local Rigidity as a Quantitative Descriptor of Lanthanide Size Selectivity",
+        "doi": "10.1021/acs.inorgchem.6c05141",
+        "relevance": "Introduces cavity rigidity as a quantitative framework for lanthanide size selectivity, directly relevant to preorganized ligand design.",
+        "access_status": "Open access"
+      },
+      {
+        "rank": 3,
+        "title": "Morpholine-derived hydrophilic 1,10-phenanthroline-2,9-dicarboxamide for americium-lanthanide separation",
+        "doi": "10.1039/d5dt02131f",
+        "relevance": "Demonstrates phosphine oxide-based extraction systems for actinide-lanthanide separation with practical separation factors.",
+        "access_status": "Subscription required"
+      },
+      {
+        "rank": 4,
+        "title": "Effect of alkyl substituent on the amide of bis-lactam-1,10-phenanthroline ligands for lanthanide extraction",
+        "doi": "10.1039/d5dt03012a",
+        "relevance": "Investigates preorganized BLPhen ligands with size-specific coordination cavities for lanthanide extraction.",
+        "access_status": "Subscription required"
+      },
+      {
+        "rank": 5,
+        "title": "Tuning Lanthanide Binding with Phenanthroline-Based Diamides via Electron-Donating and Electron-Withdrawing Groups",
+        "doi": "10.1021/acs.jpca.5c03506",
+        "relevance": "Quantum chemical study on tuning DAPhen ligand binding for lanthanide separation.",
+        "access_status": "Open access"
+      },
+      {
+        "rank": 6,
+        "title": "Unraveling Hierarchical Structure in Ionic Liquid-Extractant Mixtures with X-ray Scattering",
+        "doi": "10.1021/acs.jpcb.6c04769",
+        "relevance": "Fundamental study on ionic liquid-extractant mixtures for rare earth element separation.",
+        "access_status": "Open access"
+      },
+      {
+        "rank": 7,
+        "title": "Influence of Head-to-Tail Cyclization of Lanmodulin-Inspired Peptides on Lanthanide Affinity and Structure",
+        "doi": "10.1002/chem.71438",
+        "relevance": "Novel bioinspired approach using cyclized peptides for lanthanide binding and preorganization.",
+        "access_status": "Open access"
+      },
+      {
+        "rank": 8,
+        "title": "Synthesis and evaluation of a camphorquinone-derived BTP for minor actinide separation",
+        "doi": "10.1039/d5ra05245a",
+        "relevance": "Novel extractant design for minor actinide separation from lanthanides in acidic nuclear waste.",
+        "access_status": "Open access"
+      },
+      {
+        "rank": 9,
+        "title": "Comparative Review of O,O'-, N,O-, and N,N'-Bidentate Ligands: Structural and Electronic Properties",
+        "doi": "10.3390/molecules31071223",
+        "relevance": "Comprehensive review of β-diketones and related ligand classes for coordination chemistry.",
+        "access_status": "Open access"
+      },
+      {
+        "rank": 10,
+        "title": "QM/MM Reveals Coordination Shift behind Early Lanthanide Preference",
+        "doi": "10.1021/acs.jpcb.6c03103",
+        "relevance": "Reveals coordination number effects in lanthanide binding, relevant to coordination-based selectivity.",
+        "access_status": "Open access"
+      }
+    ]
+  }
+}

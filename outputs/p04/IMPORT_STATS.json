@@ -1,0 +1,31 @@
+{
+ "Source": 685,
+ "Experiment": 344,
+ "Ligand": 119,
+ "Metal": 17,
+ "Condition": 917,
+ "Measurement": 1966,
+ "Evidence": 1966,
+ "TimeSeries": 0,
+ "LigandCombination": 6,
+ "_checks": {
+  "fk_problems": [],
+  "fk_problem_count": 0,
+  "source_grade_dist": {
+   "D": 764,
+   "B": 1202
+  },
+  "quality_grade_dist": {
+   "Q3": 764,
+   "Q1": 1202
+  },
+  "d01_rows": 764,
+  "d16_rows": 1202,
+  "sha256": {
+   "D01": "7123e16d716d745ddb1a89776ae9a8629747259a004111ec3bd1614b97745279",
+   "D16": "e0e5df5a89f724969147062baa5ad89627173fafe92a8326c1c61578c096cde1"
+  },
+  "doi_resolved_sources": 17,
+  "doi_total_sources": 685
+ }
+}

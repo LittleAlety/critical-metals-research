@@ -1,93 +1,172 @@
 # Project state
 
-- Version: **0.3 深化版**（2026-11-29 新目标 goal-596aa483 启动）
-- Status: **【进行中 —— 新长期目标 goal-596aa483】核心结论仍是「醚氧决定方向」，但正在做三项深化：(1) 泛化性检验 ✅ 已完成（W41/W42，两项都失败，定位了「R06 化学空间极窄」这一根本限制）；(2) 机制探针 ✅ 已完成（W43，醚 AUC=0.930 主导，芳香环是辛普森悖论）；(3) 找更多受控对照 ⏳ 待做。**
-- Scope: 独立关键金属选择性分离研究
-- Current gate: **判定 v9（CONDITIONAL）**：有稳健的描述性规律，但机制未验证、化学分类只 DGA 侧独立确认
-- Last verified: 2026-11-29（241 文件 sha256 全过）
-- Lead session: `session-0a520c9c-b934-4a6c-8b15-d647844eebc0`（root，name=lead）
-- Goal status: **`goal-596aa483` 进行中（120 轮上限）**；前序 goal-fcabf95c 已完成
-- Runtime / plugin: DSH **0.2.2-rc.5**；`dsh-team-conductor` **v1.8.2**；engine = **session**；compaction 未挂载
-- Budget: 24 轮；reviewer 成员 1 名（16 份审校报告）
-- Current tasks: **15 个全部 done（t1–t15）**
-- 当前数字: DEC **278** 条 / EVIDENCE_LEDGER **206** 条 / W 文档 **41** 篇 / 审校 **16** 份 / 文件 **241**
-- Blockers（结项时仍未解）:
-  ① **R06 里唯一的有醚/无醚同论文对照只有 1 个**（ref=5）⇒ W37 的 n=1 无法扩展（W38 已证明）
-  ② **化学分类只 DGA 侧独立验证**（W29 的 4/4，来自论文 SI 合成路线）；其余四类靠描述符推断
-  ③ **机制未解释**——为什么醚氧会改变轻/重稀土偏好，完全空白
-  ④ **H_ether 与 H_flexibility 部分混杂**（phi=0.589；W36 匹配后仍成立但不彻底）
-  ⑤ **学位论文与专利库 BLOCKED**（6 类渠道，OATD/DART/EThOS/BASE/Google Patents/Espacenet 全 403/404/000）
-  ⑥ **幅度不可预测**（动力学主导，D21 已证）
-- 新增限制（W41/W42）: **85% 不可能**——R06 的 70 个酰胺配体最大 Tanimoto **中位 0.80**、最小 0.30，71% 观测在 ≥0.7 区 ⇒ **「92.6%」只适用于与 R06 配体 Tanimoto ≥0.7 的新配体，对真正新骨架无信息**；且 LOSO 因 ECFP 单链接 chaining 而完全由阈值决定（不可用）
-- 新增机制结论（W43）: **`fr_ether` 单变量 AUC=0.930**；柔性次级（0.75–0.81）；**芳香环是辛普森悖论**（控制醚后四格一致：有醚 −1.19/−1.03、无醚 +0.33/+0.22）；**醚氧数目只有 0/1，无法检验剂量**
-- Next action: **目标第 3 项 —— 找更多「同骨架只换连接基」的受控对照**，把 W37 的 n=1 扩大；同时这是唯一能真正扩展化学空间的办法。最小实验设计仍见 `reports/W5_data_requirements.md` v4：
-  **2 骨架 × 2 酸度 × 1 对连接基（-CH₂- vs -O-）× 14 金属 = 112 D 值**
-- Last checkpoint: 2026-11-29T19:40+08:00（W40 完成，等 REV-16 核 92.6%）
+- Version: **1.0 Master Plan 执行中**（2026-11-30）
+- Status: **P00–P03 全部完成；P04 路径 A（已下载原始表）已完成并 14/14 核验通过；P04 路径 B（22 篇文献逐篇抽取）进行中**
 
-## 结项时的最终证据链
+## 当前阶段
 
-| 层 | 证据 | 强度 | 文件 |
+| 阶段 | 状态 | 交付物 | 备注 |
 |---|---|---|---|
-| 1. 全体关联 | 64 个双酰胺，6/6 金属对显著（p=0.0010–0.0230，cluster-robust permutation） | 强 | W33/W35 |
-| 2. 阈值稳健 | ΔlogD 阈值 0.01–0.10 下差距稳定 7–10pp | 强 | W35 |
-| 3. 柔性控制 | 8 对匹配对照，8/8 有醚更负（p=0.0078） | 中 | W36 |
-| 4. 只换连接基 | 同论文同条件，4/6 对翻转（n=1） | 强（机制）/弱（统计） | W37 |
-| 5. 组内一致 | 12 个同论文组，9 个一致 | 中—强 | W38 |
-| 6. 范围 | 只适用 O 给体酰胺；菲罗啉/BTP 类不符 | — | W39 |
-| 7. 可用性 | **Nd/Dy LORO 92.6%**；Eu/Gd 81.5%、Sm/Eu 79.1%、La/Ce 71.7%、Gd/Tb 65.9%、Pr/Nd 59.6% | — | W40 |
+| **P00** 仓库审计 | ✅ **COMPLETE_WITH_CAVEAT** | `outputs/p00/` 6 文件 | 5 个缺陷、4 项 BLOCKED、448 条公式 |
+| **P01** 文献审计 | ✅ **PASS-WITH-CAVEAT** | 初筛 206（≥40）✅、深审 51（≥20）✅、6 个假 DOI 已清、检索日志完整 | caveat：数据集 DOI 重叠只能部分完成、HYPOTHESES 未逐条核 |
+| **P02** 体系选择 | ⚠ **frozen=false** | 12 变体敏感性分析完成；Nd/Dy 全变体前3；**两项验收未达标** | 缺温度/相比列；无阳性对照 |
+| **P03** 数据规范 | ✅ **PASS** | 九表 Schema（v1.1）+ 八条硬约束 + 6/6 测试通过 + raw 零修改 | 过程中发现并修正 SF 自配对缺陷；v1.1 新增 TimeSeries / LigandCombination / correlation_group_id |
+| **P04** 数据收集 | 🔄 **路径 A 完成 / 路径 B 进行中** | `outputs/p04/` 20 文件 + `db/` 九表 | 1966 条入库、5923 严格配对、**14/14 独立核验 PASS**；22 篇文献抽取待 litscout |
 
-## 交付物
+## P04 当前状态（2026-11-30）
+
+### 路径 A：已下载原始表 —— ✅ 完成
+
+| 项 | D01 MARIS | D16 JACS Au SI | 合计 |
+|---|---:|---:|---:|
+| 原始行数 | 764 | 1202 | **1966** |
+| 入库 Measurement | 764 | 1202 | **1966** |
+| 丢弃行 | **0** | **0** | **0** |
+| `source_grade` | 全 **D** | 全 **B** | A 级 0% |
+| `quality_grade` | 全 **Q3** | 全 **Q1** | Q1 61.1% |
+| 来源可解析 DOI | **0/640（0%）** | **17/45（37.8%）** | 17/685 |
+| 严格同条件配对 | **0** | **5923** | 5923 |
+| 降级配对（仅方向参考） | 837 | — | 837 |
+
+**九表落库**：Source 685 / Experiment 344 / Ligand 119 / Metal 17 / Condition 917 /
+Measurement 1966 / Evidence 1966 / TimeSeries 0 / LigandCombination 6。
+**外键零违规，Evidence 与 Measurement 1:1。**
+
+**独立核验 14/14 PASS**（`outputs/p04/VERIFY_REPORT.md`）——全部从 `datasets/raw/` 重算，
+含 D01 764 行逐行比对、D16 logD 极值比对、17 个 raw 文件 SHA-256 零修改。
+
+### 三个必须记住的实测结论
+
+1. **D01 严格同条件配对 = 0 对**，因为 191 个 subgroup **全部内部只有单一金属**。
+   P02 报的「D01 有 11 对 Nd/Dy」用的是跨 subgroup 降级键 —— P04 已把它显式命名为
+   `APPROX_condition` 并**单独落盘**（837 对），绝不与 D16 严格层合并。
+
+2. **D16 的 93 个配体只有 ECFP 指纹，没有名称和 SMILES**。指纹必须进条件键：
+   不加指纹 3533 对，加指纹 **5923 对（+40%）**。每个指纹登记为独立 `Ligand`。
+
+3. **能进核心训练的 Q1 数据全部来自 D16 一个来源**。D01 虽占 39% 行数，
+   但全是 Q3（数字化值）+ D 级（无法回溯原文）⇒ 按 P05 要求 **D01 只能做方向性交叉验证**。
+
+### 路径 B：22 篇文献逐篇抽取 —— 🔄 进行中
+
+- 来源：`outputs/p01/DEEP_REVIEW_EXTRACT.csv` 中 `reports_d_values=="YES"` 的 22 篇
+- 执行人：`litscout`，每篇一个 JSON 到 `outputs/p04/extract/`
+- 校验器已就绪并通过**元校验 10/10**（7 反例全拒 + 3 正例通过）
+- **硬约束**：绝不编造数值；只有 SF 无逐金属 D 的记 0 条；`records: []` 是正确结果
+
+### 环境障碍（实测，非推测）
+
+| 障碍 | 证据 | 应对 |
+|---|---|---|
+| Europe PMC `fullTextXML` 极慢 | 单篇 120,691 B 耗时 **56.1 s** | timeout 90 s，失败 2 次降级 `ABSTRACT_ONLY` |
+| Crossref `api.crossref.org` 持续 429 | 实测 0.7–1.1 s 即拒，25 分钟零进度 | 改用 **OpenAlex**（`filter=year,raw_author_name`） |
+| 标题相似度判据在 ACS 引文上失效 | 首轮 **0/45** | 改「年 + 首作者姓 + (卷 OR 起页)」→ 17/45 |
+
+---
+
+## P00 的四个 caveat（已写入 BASELINE_MANIFEST.json）
+
+1. **本地 HEAD 与远端不同步** —— `git fetch` 失败（github.com:443 连接重置），无法核对 `origin/main`
+2. 5 个已跟踪的 `check_*.py` 仍在 `datasets/audit/`（移动会违反零修改约束）
+3. **公式推导正确性未验证**（BLOCKED：无 sympy 且需领域判断）
+4. `datasets/raw/` 17 个第三方文件只登记未分类
+
+## P00 的五个缺陷
+
+| ID | 严重度 | 问题 |
+|---|---|---|
+| D-01 | HIGH | 本地 HEAD（`61ff982`）与远端不同步，9 条未提交改动 |
+| D-02 | MEDIUM（部分修复） | 3 个未跟踪脚手架已移到 `scripts/`；5 个已跟踪 `check_*.py` 故意保留 |
+| D-03 | MEDIUM | 40 个 `w*.py` 中 21 个（w1–w23）无 CALIBER_CARD 口径卡 |
+| D-04 | MEDIUM | `MANIFEST.sha256` 未纳入 `datasets/raw/`，第三方数据可被替换无察觉 |
+| D-05 | LOW | 448 条公式无一条有审计状态字段 |
+
+## 环境硬约束
+
+- Python: `C:/Users/Little Alety/.dsh/dsh-runtimes/dsh-primary-runtime/dependencies/python/python.exe`
+- **有**：numpy / pandas / openpyxl / lxml / **scipy 1.18.1 / scikit-learn 1.9.1 / rdkit 2026.09.2**（2026-11-30 安装并 import 验证）
+- **无**：sympy / pyscf / ase ⇒ **P06 的符号求根与 P08 的量化计算仍待定**
+- **B-4 阻塞已解除**（原「缺计算依赖」条目关闭）
+
+## 团队
+
+| 成员 | 模型 | 职责 |
+|---|---|---|
+| lead | （自己的） | 编排、审议、写关键交付物 |
+| reviewer (rev) | aiclub/deepseek-v4.1-flash | 独立审校 |
+| auditor (aud) | aiclub/deepseek-v4.1-flash | P00 仓库审计 |
+| litscout (lit) | aiclub/deepseek-v4.1-flash | P01 文献审计 |
+
+## 已知工具限制
+
+- **`team_task_add` / `team_task_update` 不可用**：每次返回整个任务板（约 90KB），
+  任务积累到 17 个后会导致 Lead 上下文超限（实测 481K > 262K）。
+  **规避：用 `team_message` 派活 + 文件系统记录状态。**
+- **`autoAssign` 会误派**：t17 曾被自动派给 reviewer 而非 auditor。
+- **`syncMemberModels` 已关闭**（`cordis.patch.yml`），Lead 保持自己的模型。
+
+## P01 最终状态
+
+**PASS-WITH-CAVEAT** — 详见 `outputs/p01/P01_DELIVERY_SUMMARY.md`
+
+| 项 | 要求 | 实际 |
+|---|---:|---:|
+| 初筛 | ≥40 | **206** ✅ |
+| 深审 | ≥20 | **51** ✅ |
+| 结构化 | ≥10 | 51 ✅ |
+| 2026 三篇 AI 对比 | 3 | 3 ✅ |
+| 数据集 DOI 重叠 | 必须 | ⚠ 部分（MARIS/R08-R09 源 DOI 不可得）|
+| 假 DOI | 0 | 6 个已清 ✅ |
+
+## P01 过程中发现的问题（Lead 独立核验）
+
+| 项 | 结果 |
+|---|---|
+| DOI 核验（43 个，双渠道） | **42 EXISTS_CONFIRMED，1 NOT_FOUND** |
+| 累计假 DOI | **6 个**（5 个已删，1 个待处理：`10.1038/s41467-026-49406-5`）|
+| `DEEP_REVIEW.csv` | **结构损坏**：表头 34 列，数据行 31/32/33/34/35 列混杂，37 行全错位 |
+| `LITERATURE_MATRIX.csv` | 非法 CSV（前 4 行是 `#` 注释）；且「openpyxl unavailable」说法**错误**（实测可用）|
+| 初筛 | 36（要求 ≥40）❌ |
+| 深审 | 0（要求 ≥20）❌ |
+| 结构化 | 10（要求 ≥10）✅ |
+
+## P02 结论（frozen = false）
+
+**主体系候选：Nd/Dy** —— 六项评分 4.664（第 1），且在 **12 个权重变体全部稳居前 3**（唯一做到的对）。
+78 个配对、26 个独立 ref，D01 与 R06 的 Δ 中位同号（−0.93 / −0.22）。
+
+**但两项验收未达标，故 frozen=false：**
+
+1. **关键条件覆盖率 < 80%** —— D01/MARIS 结构性缺失温度列与相比列（不是遗漏）；
+   稀释剂两源均只有密度/logP 等代理
+2. **无阳性对照** —— R06 全为酰胺类，ΔlogD 中位普遍 |Δ|<0.3，缺 α≥10 的易分体系
+
+**两个 blocker 都不是靠再分析能解决的，需要新数据或新数据源。**
+
+## 收口三件套（P00–P03）
 
 | 文件 | 内容 |
 |---|---|
-| `reports/VERDICT_SUMMARY.md` | **单页判定摘要**（给读者） |
-| `reports/decision.md` | 完整判定书 v9 |
-| `reports/W5_data_requirements.md` | 数据需求书 v4（112 D 值最小设计） |
-| `datasets/audit/ree_direction.py` | **判断工具**（2 参数规则 + 不适用判定） |
-| `datasets/audit/W40_usability.md` | 可用性评估 + LORO 精度 |
-| `datasets/audit/CALIBER_CARD.md` | 口径卡（流程约束） |
+| `outputs/PHASE_0_1_COMPLETION_REPORT.md` | 四阶段逐条结论 + 合计量 |
+| `outputs/PHASE_0_1_RECOMMENDATION.md` | **必答 8 问全部作答** |
+| `outputs/PHASE_0_1_BLOCKERS.md` | 7 个 blocker（4 硬 + 3 软）|
 
-每轮追加或更新实际任务 ID、产物、证据编号、未解决问题、下一步、资源消耗及是否需暂停。不得将计划填成已完成事实。
+## 人工审核关口：需要你决定的四件事
 
-## 本轮实际产物（2026-11-28 第二轮+，含 R06 取数与 v3 重判）
+1. **是否接受 P02 的 `frozen=false`**（缺温度/相比列、无阳性对照）就进 P04？
+2. **是否先补阳性对照**（从 P01 的 206 篇 CORE 里筛 α≥10 的有机磷体系）？
+3. **是否安装 rdkit/scipy/sklearn**（否则 P06/P07/P09 无法执行）？
+4. **P03 的 Schema 是否够用**（已知缺陷：无时间序列、无多组分协同、无协方差位置）？
 
-| 产物 | 状态 | 性质 |
-|---|---|---|
-| **`datasets/raw/D16/`（3 文件，17.7 MB）** | **本轮新增：R06 原始 SI** | Europe PMC 官方 API 合法取得；XLSX SHA-256 `e0e5df5a…6cde1` |
-| **`datasets/audit/D16_audit.md`** | **本轮新增** | R06 审计 + 严格七元键配对 + **D01 效应缩水判定（措辞已收紧）** |
-| **`datasets/audit/d16_stats.py`** | **本轮新增** | 可复算脚本（含配体 ECFP 指纹键） |
-| **`reports/gate1.md`（v5）** | **G1 门报告** | ② PASS（STRICT_SINGLE_PROXY）+ 3 条 caveat；修 3 处硬错误 + 撤回错误 ρ 论证 + 方向 B 换理由；**v5 再修口径混用（16 倍→A 为 1.0 倍/B 为 31.9 倍）与 §5.4 交叉引用**；门判定 **PASS-WITH-CAVEAT** |
-| `reviews/gate1.md`（218）、`reviews/gate1-v3.md`（154）、**`reviews/gate1-v4.md`（53 行）** | **三轮** reviewer 审校 | REV-01 REVISE（13 条已采纳）；**REV-02 REVISE（9 条，抓到 3 个 Lead 不会发现的错误）**；**REV-03 REVISE（九条确认已改，另抓口径混用 + 交叉引用 2 处，已修）** |
-| `datasets/raw/D01/ree_lgD_pH_data_clean.csv` | 已下载 | 764 行，SHA-256 `7123e16d…5279` |
-| `datasets/audit/D01_audit.md`、`d01_stats.py` | D01 审计 | 含删失敏感性、Spearman、键敏感性 |
-| `chemistry/notes/shannon_radii.md` | R12 取数 | 497 行；查明 Co/Ni 自旋态反转、Pt²⁺ 跨来源 |
-| `reports/lead-verification.md` | Lead 核查 | Crossref 6 条 + RT ln10/Davies 复算 |
-| `DECISIONS.md` | 更新 | DEC-011~**DEC-024**（含 ρ 口径规则、独立单位 ≤18、配体共线性、**DEC-024 跨口径不可拼接**） |
-| `EVIDENCE_LEDGER.md` | 更新 | **新增 C013–C024**（D02 上游记录级确认、45 来源、R06 条件列、严格配对、D01 缩水、ρ 多口径、D01↔R06 边界、**C020 行级匹配不可行、C021 ρ 对集依赖、C022 独立单位≤18、C023 配体共线**） |
-| `datasets/DATASETS.md` | 更新 | **D16 从 B 级升 A 级且已实测**；D02 上游记录级确认 |
-| `MANIFEST.sha256` | 已重生成 | 见文件 |
+## P04 的前置条件（已具备）
 
-## v0.2 理论层更新
+- 51 篇可取全文的 CORE 文献（`outputs/p01/DEEP_REVIEW_EXTRACT.csv`）
+- 206 篇有 DOI 的初筛池（`outputs/p01/P01_CORE_CANDIDATES.csv`）
+- 七表 Schema + 五条校验（`outputs/p03/`）
+- 两套可直接使用的数据（D01 CC BY 4.0、R06 开放获取）
 
-已交付 T01–T12、合成例题及公式采用规范。**T05 的金属侧参数缺口已由 `shannon_radii.md` 解除**（配体侧与水合侧仍未解，建议改为 PARTIAL_PARAMETERS——留给 chemistry 成员，Lead 未代改）。TH-01/TH-02 仍为 PLANNED。
+## P04 的已知风险
 
-## G3 实际产物（2026-11-28）
-
-| 产物 | 性质 |
-|---|---|
-| `reports/gate3.md`（v2） | **G3 门报告**，判定 PASS-WITH-CAVEAT |
-| `datasets/audit/G3_condition_baseline.md` + `g3_condition_baseline.py` | ① 条件基线（C5' 补丁）：结构 6/8 对优于条件 |
-| `datasets/audit/G3_multiple_testing.md` + `g3_multiple_testing.py` | ② 多重校正：M=91 存活 4 对；**加 k 惩罚只剩 3 对** |
-| `datasets/audit/G3_confound_and_hypothesis.md` + `g3_effect_hypothesis.py` + `g3_sample_size_confound.py` | ③ 样本量混杂排除（T3 p=0.000）；④ C033' 假说（**降为 HYPOTHESIS**） |
-| `datasets/audit/G3_leave_one_condition.md` + `g3_leave_one_condition.py` | ① 留一条件：**只有 Nd/Dy 全过**；La/Ce 与 Gd/Tb 的 D2 = 0.0% |
-| `reviews/gate3.md`（93 行） | REV-05 独立审议：判 REVISE（窄），5 处论证修正，**门判定本身同意** |
-| `DECISIONS.md` | **DEC-034~040**（含 **DEC-038 撤回偏差说、DEC-039 归一化 lift、DEC-040 k 惩罚**） |
-| `EVIDENCE_LEDGER.md` | **C034~C040**（含 **C038 RETRACTED、C039 跨对不可比 lift、C040 k 惩罚**） |
-
-## 三次门判定汇总
-
-| 门 | 判定 | 核心正面结论 | 核心负面结论 |
-|---|---|---|---|
-| **G1** | PASS-WITH-CAVEAT | R06 原始 SI 取得；严格配对可做（153 键/95.3%） | D01 的「100% 方向一致」是方向偏斜 |
-| **G2** | PASS-WITH-CAVEAT | Nd/Dy 有样本外方向预测力 | 「真前瞻 4/4」不具判别性；Pr/Nd 无预测力 |
-| **G3** | PASS-WITH-CAVEAT | 结构优于条件（6/8）、过 M=91 校正、过样本量置换 | **只有 Nd/Dy 全过四项检验**；C033' 仅中等支持 |
+- **D01 的 `source_ref` 是图号不是 DOI** ⇒ 逐篇追溯路径不通
+- **R06 的配体无 SMILES** ⇒ 只能靠 RDKit 描述符反推
+- **P03 Schema 不含时间序列** ⇒ D22 的 7 个时间点在 P04 无法录入

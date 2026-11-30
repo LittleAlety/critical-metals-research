@@ -1,0 +1,280 @@
+{
+  "verification_timestamp": "2026-11-30",
+  "search_agent": "pmc-search-g",
+  "datasets": {
+    "MARIS": {
+      "name": "MARIS Dataset: Rare Earth Element Solvent-Extraction Distribution Coefficients",
+      "doi": "10.17632/v2ntys72b6.1",
+      "source": "Mendeley Data",
+      "publication_date": "2026-09-14",
+      "contributor": "Dilan S. Udawattha",
+      "access_status": "OPEN ACCESS",
+      "dataset_url": "https://data.mendeley.com/datasets/v2ntys72b6/1",
+      "data_points": 764,
+      "systems_count": 20,
+      "extractant_groups": 35,
+      "ree_system_entries": 191,
+      "description": "Dataset compiles experimental data points on rare earth element (REE) solvent-extraction distribution coefficients (lg D) as a function of aqueous-phase pH, assembled from peer-reviewed literature using the Multi-Agent Rare Earth Intelligence System (MARIS), a six-agent AI framework automating literature data extraction, cleaning, and theoretical correction.",
+      "source_dois_extractable": false,
+      "source_doi_list_available": false,
+      "notes": [
+        "Dataset is published on Mendeley Data with open access",
+        "Source citations not directly downloadable from Mendeley Data landing page",
+        "Original papers were extracted using MARIS AI framework from peer-reviewed literature",
+        "20 distinct extractant systems with 35 extractant-condition groups represented",
+        "Covers 191 individual REE-system entries"
+      ],
+      "paywall": false,
+      "verification_method": "web_search, web_fetch"
+    },
+    "R07": {
+      "name": "Objective-Dependent Active Learning and Calibrated Uncertainty for Sample-Efficient Discovery of Rare-Earth Extractants",
+      "doi": "10.1021/acsomega.6c07482",
+      "source": "ACS Omega",
+      "publication_date": "2026-08",
+      "access_status": "OPEN ACCESS (ACS Omega)",
+      "paper_url": "https://pubs.acs.org/doi/10.1021/acsomega.6c07482",
+      "data_points": 1202,
+      "training_points": 1085,
+      "validation_points": 117,
+      "ligands": 93,
+      "lanthanides": 14,
+      "literature_sources": 45,
+      "description": "A benchmark of 1,202 experimental log D measurements for lanthanide extraction compiled from literature. Uses data originally compiled by Liu et al. (2022) with 93 unique ligands, 14 lanthanides, from 45 publication sources.",
+      "source_dataset_doi": "10.1021/jacsau.2c00122",
+      "source_dataset_authors": "Liu, Tongyu; Johnson, Katherine R.; Jansone-Popova, Santa; Jiang, De-en",
+      "source_dataset_publication": "JACS Au 2022, 2(6), 1428-1434",
+      "source_dois_extractable": true,
+      "source_doi_list_available": true,
+      "source_doi_list_location": "Supporting Information (ao6c07482_si_001.pdf)",
+      "notes": [
+        "Paper is published in ACS Omega (Open Access)",
+        "Dataset originally from Liu et al. (2022) JACS Au paper",
+        "45 literature sources cited with median 14 measurements per source",
+        "Group structure recoverable from matrix: ECFP identifies 93 unique ligands",
+        "Integer citation index identifies 45 publication sources",
+        "Data and code available at: https://github.com/krishnaheverage/logd-active-learning-benchmark",
+        "Archived on Zenodo"
+      ],
+      "paywall": false,
+      "verification_method": "web_search, web_fetch"
+    },
+    "R08_R09": {
+      "name": "Predicting rare earth extraction efficiency with organophosphorus ligands: A data-driven machine learning approach",
+      "doi": "10.1016/j.jre.2025.09.016",
+      "source": "Journal of Rare Earths",
+      "publication_date": "2025-09",
+      "publication_volume": "44(7)",
+      "publication_pages": "2204-2214",
+      "access_status": "PAYWALLED (Elsevier)",
+      "paper_url": "https://doi.org/10.1016/j.jre.2025.09.016",
+      "data_points": 3343,
+      "model": "CatBoost",
+      "authors": "Qihan Zhang; Haitao Wang; Ziyi Liu; Zhaomin Hao; Wuping Liao",
+      "description": "A curated database of 3343 extraction data points for predicting distribution ratios using CatBoost machine learning model. Organophosphorus ligands for rare earth separation.",
+      "r08_r09_same_paper": true,
+      "r08_r09_evidence": "Both R08 and R09 refer to the same DOI in citation_matrix.md",
+      "source_dois_extractable": false,
+      "source_doi_list_available": false,
+      "notes": [
+        "Published in Journal of Rare Earths (Elsevier)",
+        "Full text access blocked by paywall during verification",
+        "Abstract indicates 3343 data points with CatBoost model (R² = 0.96)",
+        "Journal has impact factor 9.6 (2025)",
+        "R08 and R09 are confirmed to be the same paper",
+        "SHAP analysis used for feature importance interpretation"
+      ],
+      "paywall": true,
+      "verification_method": "web_search"
+    },
+    "Liu_2022_Source": {
+      "name": "Advancing Rare-Earth Separation by Machine Learning",
+      "doi": "10.1021/jacsau.2c00122",
+      "source": "JACS Au",
+      "publication_date": "2022-06-15",
+      "access_status": "OPEN ACCESS",
+      "paper_url": "https://pubs.acs.org/doi/10.1021/jacsau.2c00122",
+      "data_points": 1202,
+      "ligands": 109,
+      "description": "Original source of 1,202 log D values compiled from scientific literature for lanthanide extraction. Used deep neural networks for prediction.",
+      "supporting_information": "https://pubs.acs.org/doi/10.1021/jacsau.2c00122",
+      "source_dois_extractable": true,
+      "source_doi_list_available": true,
+      "notes": [
+        "Original dataset for R07 (1202 data points, 109 ligands)",
+        "Supporting Information available with data tables",
+        "Published in JACS Au (Open Access)",
+        "Authors from UC Riverside and Oak Ridge National Laboratory"
+      ],
+      "paywall": false,
+      "verification_method": "web_search"
+    }
+  },
+  "standard_databases": {
+    "IUPAC_Stability_Constants": {
+      "name": "IUPAC Stability Constants Database (SC-Database)",
+      "doi": "10.1351/PAC-CON-08-08-21",
+      "version": "4.71 (2008)",
+      "publisher": "Academic Software, Otley, UK",
+      "authors": "Pettit, L.D., Powell, K.J.",
+      "access_status": "COMMERCIAL DATABASE",
+      "url": "http://www.acadsoft.co.uk",
+      "description": "Contains all significant published metal-complex stability constants. Data from book volumes (1957-1974) and journals (1898-2000). 19,000 references covering 8,000 ligands in 85,000 records.",
+      "features": [
+        "Searchable on ligand, reference, or experimental details",
+        "Interactive software for speciation, ionic strength and temperature corrections",
+        "PC-based (32-bit) with fast searching and display"
+      ],
+      "paywall": true,
+      "notes": [
+        "Not freely accessible - requires purchase from Academic Software",
+        "Reference: Pettit, L., Pettit, G. Pure Appl. Chem. 81, 1585-1590 (2009)",
+        "No longer actively maintained according to some sources",
+        "Version 4.71 from 2008 is the latest documented version"
+      ]
+    },
+    "NIST_SRD46": {
+      "name": "NIST Standard Reference Database 46 - Critically Selected Stability Constants of Metal Complexes",
+      "doi": "10.18434/M32154",
+      "version": "8.0",
+      "publisher": "National Institute of Standards and Technology",
+      "access_status": "COMMERCIAL DATABASE",
+      "url": "https://www.nist.gov/srd/srd-46",
+      "description": "Contains critically selected stability constants of metal complexes. Thousands of structured complexation-constant entries spanning thousands of ligands. Now being modernized for machine-actionability.",
+      "features": [
+        "Tens of thousands of structured complexation-constant entries",
+        "Thousands of ligands covered",
+        "Modernized version in development with canonical molecular identifiers"
+      ],
+      "paywall": true,
+      "notes": [
+        "Commercial database from NIST",
+        "Not readily machine-actionable in current version (lacks SMILES/InChI)",
+        "Modernized version with MCP tools being developed (ChemRxiv 2026)",
+        "Legacy version available: https://doi.org/10.18434/M32154"
+      ]
+    },
+    "JESS": {
+      "name": "Joint Expert Speciation System (JESS)",
+      "version": "8.9",
+      "publisher": "Murdoch University",
+      "access_status": "COMMERCIAL/ACADEMIC SOFTWARE",
+      "url": "http://jess.murdoch.edu.au",
+      "description": "World's largest single electronic repository of thermodynamic information relevant to aqueous systems. JESS Parent Database (JPD) contains thermodynamic data for chemical reactions.",
+      "features": [
+        "Largest integrated database of thermodynamic parameters for chemical reactions",
+        "Expert system capability for automatically achieving thermodynamic consistency",
+        "Aqueous solution physicochemical properties database"
+      ],
+      "paywall": true,
+      "notes": [
+        "Developed at Murdoch University, Australia",
+        "Free PDF documentation available on Zenodo",
+        "Commercial software with academic licenses available",
+        "Reference: May et al. JESS papers (2009-2023)"
+      ]
+    },
+    "Cambridge_Structural_Database": {
+      "name": "Cambridge Structural Database (CSD)",
+      "doi": "10.1038/s41598-024-62074-3",
+      "publisher": "Cambridge Crystallographic Data Centre (CCDC)",
+      "access_status": "SUBSCRIPTION DATABASE",
+      "url": "https://www.ccdc.cam.ac.uk/",
+      "description": "Contains tens of thousands of single crystal structures of lanthanide complexes. Used for coordination chemistry analysis and machine learning training.",
+      "data_coverage": {
+        "total_lanthanide_complexes": 49472,
+        "mononuclear_ln_complexes": 27858,
+        "mononuclear_without_cyclopentadienyl": 26156,
+        "with_phenanthroline_derivatives": 2226
+      },
+      "features": [
+        "Python API available for data mining",
+        "Task-specific scripts for searching and analyzing structures",
+        "3D structural information with chemical information extraction"
+      ],
+      "paywall": true,
+      "notes": [
+        "Subscription required for full access",
+        "CSD Python API available for programmatic access",
+        "2024 Scientific Reports paper analyzed 49,472 lanthanide complexes",
+        "Reference: Li et al. Sci Rep 14, 11301 (2024)",
+        "DOI: 10.1038/s41598-024-62074-3"
+      ]
+    },
+    "PubChem": {
+      "name": "PubChem",
+      "publisher": "NCBI/NLM",
+      "access_status": "FREE OPEN ACCESS",
+      "url": "https://pubchem.ncbi.nlm.nih.gov",
+      "description": "Chemical database of molecules and their biological activities. Contains lanthanide compound structures and properties.",
+      "features": [
+        "REST API available (PUG REST)",
+        "Canonical SMILES and InChI identifiers",
+        "Cross-referenced with other NCBI databases"
+      ],
+      "paywall": false,
+      "notes": [
+        "Completely free and open access",
+        "API available for programmatic data retrieval",
+        "Contains compound data for all lanthanide elements"
+      ]
+    },
+    "CAS": {
+      "name": "Chemical Abstracts Service (CAS)",
+      "publisher": "American Chemical Society",
+      "access_status": "SUBSCRIPTION DATABASE",
+      "url": "https://www.cas.org",
+      "description": "Comprehensive chemical information database including ligand structures for rare earth elements.",
+      "paywall": true,
+      "notes": [
+        "Subscription-based access",
+        "Not verified during this search - requires institutional access"
+      ]
+    }
+  },
+  "summary": {
+    "verified_dois": [
+      "10.17632/v2ntys72b6.1",
+      "10.1021/acsomega.6c07482",
+      "10.1021/jacsau.2c00122",
+      "10.1016/j.jre.2025.09.016",
+      "10.1351/PAC-CON-08-08-21",
+      "10.18434/M32154",
+      "10.1038/s41598-024-62074-3"
+    ],
+    "datasets_with_extractable_doi_lists": {
+      "R07": {
+        "available": true,
+        "location": "Supporting Information ao6c07482_si_001.pdf",
+        "source_count": 45
+      },
+      "Liu_2022": {
+        "available": true,
+        "location": "JACS Au Supporting Information",
+        "source_count": "109 ligands"
+      },
+      "MARIS": {
+        "available": false,
+        "reason": "Source citations not directly downloadable from Mendeley Data"
+      },
+      "R08_R09": {
+        "available": false,
+        "reason": "Paywall blocked access to supplementary materials"
+      }
+    },
+    "paywalled_datasets": [
+      "R08/R09 (Journal of Rare Earths)",
+      "IUPAC Stability Constants Database",
+      "NIST SRD 46",
+      "JESS",
+      "Cambridge Structural Database",
+      "CAS"
+    ],
+    "open_access_datasets": [
+      "MARIS (Mendeley Data)",
+      "R07 (ACS Omega)",
+      "Liu 2022 Source (JACS Au)",
+      "PubChem"
+    ]
+  }
+}

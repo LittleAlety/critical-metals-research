@@ -1,0 +1,12 @@
+path,bytes,format,rows_or_records,declared_type,actual_type,source_ref,has_provenance,redistributable,notes
+agents/toolProbe.2026-11-27.json,3929,json,未解析,DERIVED,DERIVED,本仓库生成,YES,YES,
+datasets/raw/D01/ree_lgD_pH_data_clean.csv,53507,csv,未解析,RAW_EXPERIMENT_OR_THIRDPARTY,RAW_EXPERIMENT_OR_THIRDPARTY,见 datasets/DATASETS.md,YES,NO,
+datasets/raw/D16/au2c00122_si_002.xlsx,9901597,xlsx,未解析,RAW_EXPERIMENT_OR_THIRDPARTY,RAW_EXPERIMENT_OR_THIRDPARTY,见 datasets/DATASETS.md,YES,NO,
+datasets/raw/D16/epmc_suppl.zip,7058917,zip,未解析,RAW_EXPERIMENT_OR_THIRDPARTY,RAW_EXPERIMENT_OR_THIRDPARTY,见 datasets/DATASETS.md,YES,NO,
+datasets/raw/D20_zenodo_23689464/Ln_SX.xlsx,11980,xlsx,未解析,RAW_EXPERIMENT_OR_THIRDPARTY,RAW_EXPERIMENT_OR_THIRDPARTY,见 datasets/DATASETS.md,YES,NO,
+datasets/raw/D20_zenodo_23689464/LoadingCapacity.xlsx,10322,xlsx,未解析,RAW_EXPERIMENT_OR_THIRDPARTY,RAW_EXPERIMENT_OR_THIRDPARTY,见 datasets/DATASETS.md,YES,NO,
+datasets/raw/D20_zenodo_23689464/Solvent_Extraction.zip,36900,zip,未解析,RAW_EXPERIMENT_OR_THIRDPARTY,RAW_EXPERIMENT_OR_THIRDPARTY,见 datasets/DATASETS.md,YES,NO,
+datasets/raw/D20_zenodo_23689464/Stripping.xlsx,11005,xlsx,未解析,RAW_EXPERIMENT_OR_THIRDPARTY,RAW_EXPERIMENT_OR_THIRDPARTY,见 datasets/DATASETS.md,YES,NO,
+datasets/raw/D21_pmc13733266/ligand_geometries.xyz,407688,xyz,未解析,RAW_EXPERIMENT_OR_THIRDPARTY,RAW_EXPERIMENT_OR_THIRDPARTY,见 datasets/DATASETS.md,YES,NO,
+datasets/raw/D24_liu2022_dga/DGA_异构体_Liu2022_RSCAdv_Table1_D值_3M_HNO3.csv,820,csv,未解析,RAW_EXPERIMENT_OR_THIRDPARTY,RAW_EXPERIMENT_OR_THIRDPARTY,见 datasets/DATASETS.md,YES,NO,
+datasets/raw/D24_liu2022_dga/DGA_异构体_Liu2022_RSCAdv_Table2_热力学.csv,1040,csv,未解析,RAW_EXPERIMENT_OR_THIRDPARTY,RAW_EXPERIMENT_OR_THIRDPARTY,见 datasets/DATASETS.md,YES,NO,

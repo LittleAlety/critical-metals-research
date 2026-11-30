@@ -1,0 +1,522 @@
+{
+  "search_metadata": {
+    "source": "Europe PMC Open API",
+    "search_date": "2026-11-30T00:12:00+08:00",
+    "total_unique_papers": 94,
+    "papers_with_fulltext": 81,
+    "papers_with_abstract_only": 1,
+    "blocked_papers": 12
+  },
+  "queries": [
+    {
+      "query_id": 1,
+      "query_string": "(\"rare earth\" OR lanthanide) AND (\"solvent extraction\" OR \"liquid-liquid extraction\")",
+      "total_hits": 1321,
+      "results_returned": 25,
+      "results": [
+        {
+          "id": "43022600",
+          "title": "Recovery and Separation of Rare Earth Elements and Iron from Columbite Hydrometallurgical Effluent.",
+          "authors": "da Silva GR, Tenório JAS, Romano Espinosa DC.",
+          "journal": "ACS Omega",
+          "year": 2026,
+          "doi": "10.1021/acsomega.6c06153",
+          "pmcid": "PMC13756713",
+          "hasAbstract": true,
+          "accessStatus": "Open Access",
+          "keywords": ["rare earth elements", "D2EHPA", "solvent extraction", "separation"]
+        },
+        {
+          "id": "42646243",
+          "title": "Selective Separation of Rare Earth Elements by Nanofiltration Membranes: Mechanisms, Performance, and Perspectives.",
+          "authors": "Feng Z, Jiang W, Tang B, Yang X, Liu K, Zeng G.",
+          "journal": "Membranes (Basel)",
+          "year": 2026,
+          "doi": "10.3390/membranes16080268",
+          "pmcid": "PMC13515435",
+          "hasAbstract": true,
+          "accessStatus": "Open Access",
+          "keywords": ["rare earth elements", "nanofiltration", "solvent extraction", "separation"]
+        },
+        {
+          "id": "43016717",
+          "title": "Towards precision bio(hydro)metallurgy: tailored biological systems for rare earth element recovery from dilute and secondary streams.",
+          "authors": "Lübben MK, Evans PN, Paper M, Stellner N, Garbe D, Mukherjee S, Sekaran M, Sen R, Hodaifa G, Harrison STL, Schenk G, Brück TB.",
+          "journal": "Front Bioeng Biotechnol",
+          "year": 2026,
+          "doi": "10.3389/fbioe.2026.1920659",
+          "pmcid": "PMC13751488",
+          "hasAbstract": true,
+          "accessStatus": "Open Access",
+          "keywords": ["rare earth elements", "biosorption", "biohydrometallurgy"]
+        },
+        {
+          "id": "42360105",
+          "title": "The Organic Phase Drives Metal Complex Dehydration at Liquid-Liquid Interfaces through Hydrophobic Interactions in Solvent Extraction.",
+          "authors": "Nakai N, Urashima SH, Watanabe M, Sekikawa T, Kusaka R.",
+          "journal": "J Phys Chem Lett",
+          "year": 2026,
+          "doi": "10.1021/acs.jpclett.6c01140",
+          "pmcid": "PMC13359374",
+          "hasAbstract": true,
+          "accessStatus": "Open Access",
+          "keywords": ["liquid-liquid extraction", "HDEHP", "dehydration", "interfacial"]
+        },
+        {
+          "id": "41113817",
+          "title": "Recent Advances in Rare Earth Element Recovery: Liquid-Liquid Extraction and Magnetophoretic Separation.",
+          "authors": "Lake B, Siegrist T, Albrecht TE, Mohammadigoushki H, Humayun M, Ali J.",
+          "journal": "Ind Eng Chem Res",
+          "year": 2025,
+          "doi": "10.1021/acs.iecr.5c02137",
+          "pmcid": "PMC12533562",
+          "hasAbstract": true,
+          "accessStatus": "Open Access",
+          "keywords": ["rare earth elements", "liquid-liquid extraction", "solvent extraction", "separation"]
+        },
+        {
+          "id": "42799011",
+          "title": "Microchannel Coiled Flow Inverter as a Novel Microfluidic Device for Extraction of Rare Earth Elements from Coal Ash.",
+          "authors": "Jaiswal H, Singh AK, Agrahari GK, Nigam KDP.",
+          "journal": "ACS Omega",
+          "year": 2026,
+          "doi": "10.1021/acsomega.6c02287",
+          "pmcid": "PMC13613471",
+          "hasAbstract": true,
+          "accessStatus": "Open Access",
+          "keywords": ["rare earth elements", "extraction", "coal ash"]
+        },
+        {
+          "id": "41945528",
+          "title": "Sustainable separation of individual rare earth elements through selective reductive extraction from concentrated solutions.",
+          "authors": "Li X, Luo X, Zhang X, Guo L, Chen Q, Liu Y, Liu W, Zheng S, Li X, Xu J, Wu Y, Zhang Y.",
+          "journal": "Nat Commun",
+          "year": 2026,
+          "doi": "10.1038/s41467-026-49406-5",
+          "pmcid": "PMC12985771",
+          "hasAbstract": true,
+          "accessStatus": "Open Access",
+          "keywords": ["rare earth elements", "separation", "extraction"]
+        },
+        {
+          "id": "42969522",
+          "title": "Ligand Local Rigidity as a Quantitative Descriptor of Lanthanide Size Selectivity.",
+          "authors": "Pozdeev AS, Jansone-Popova S, Jiang DE.",
+          "journal": "Inorg Chem",
+          "year": 2026,
+          "doi": "10.1021/acs.inorgchem.6c05141",
+          "pmcid": "PMC13733266",
+          "hasAbstract": true,
+          "accessStatus": "Open Access",
+          "keywords": ["lanthanide", "size selectivity", "separation"]
+        },
+        {
+          "id": "42969533",
+          "title": "Tuned 4,7-Methoxy-Derivatized DAPhen Ligands with Enhanced Selectivity for Am/Eu and An/Np Separations.",
+          "authors": "Zhang SL, Yu L, Wan YQ, Zhang YY, Hao HX, Wang ZP, Gallagher JF, Li J, Mocilac P.",
+          "journal": "Inorg Chem",
+          "year": 2026,
+          "doi": "10.1021/acs.inorgchem.6c03342",
+          "pmcid": null,
+          "hasAbstract": true,
+          "accessStatus": "Subscription Required",
+          "keywords": ["separation", "solvent extraction", "lanthanide"]
+        },
+        {
+          "id": "41058671",
+          "title": "Synthesis and evaluation of a camphorquinone-derived BTP for minor actinide separation from acidic high-level radioactive liquid waste.",
+          "authors": "Anshul K, Jayaprakasam S, Gattu S, Srinivasan S, Rao GS.",
+          "journal": "RSC Adv",
+          "year": 2025,
+          "doi": "10.1039/d5ra05245a",
+          "pmcid": "PMC12498138",
+          "hasAbstract": true,
+          "accessStatus": "Open Access",
+          "keywords": ["separation", "extraction", "actinide", "lanthanide"]
+        }
+      ]
+    },
+    {
+      "query_id": 2,
+      "query_string": "(\"extraction equilibrium\" OR \"distribution ratio\" OR \"distribution coefficient\") AND lanthanide",
+      "total_hits": 218,
+      "results_returned": 25,
+      "results": [
+        {
+          "id": "42395722",
+          "title": "Revealing the selectivity source of di-2-ethylhexyl-phosphoric acid for trivalent Gd, Tb, and Dy separation.",
+          "authors": "Yu S, Lan Y, Liu W, Mao G, Huang K, Yue Y, Song Z, Sun X, Zhang X, Zhang S, Ding Y.",
+          "journal": "RSC Adv",
+          "year": 2026,
+          "doi": "10.1039/d6ra02765b",
+          "pmcid": "PMC13326659",
+          "hasAbstract": true,
+          "accessStatus": "Open Access",
+          "keywords": ["D2EHPA", "lanthanide", "separation", "distribution ratio"]
+        },
+        {
+          "id": "42466473",
+          "title": "Selective extraction of Pu(iv) by novel benzodioxodiamide ligands in nitric acid: experimental and theoretical study.",
+          "authors": "Ge X, He T, Song W, Li B, Liu Y, Zheng W, Yang Q, Xian L, Cao Z, Yan T.",
+          "journal": "RSC Adv",
+          "year": 2026,
+          "doi": "10.1039/d6ra01791f",
+          "pmcid": "PMC13373505",
+          "hasAbstract": true,
+          "accessStatus": "Open Access",
+          "keywords": ["extraction", "distribution ratio", "actinide"]
+        },
+        {
+          "id": "41262330",
+          "title": "A kinetic interpretation of the effect of extractant and acid on neodymium(iii) extraction by a diglycolamide.",
+          "authors": "Nobley WS, Klein JJ, Jensen MP.",
+          "journal": "RSC Adv",
+          "year": 2025,
+          "doi": "10.1039/d5ra06672g",
+          "pmcid": "PMC12624388",
+          "hasAbstract": true,
+          "accessStatus": "Open Access",
+          "keywords": ["extraction", "lanthanide", "kinetics", "distribution"]
+        },
+        {
+          "id": "41262329",
+          "title": "The impact of phase modification on the equilibrium and kinetics of lanthanide(iii) extraction from nitric acid media by TODGA.",
+          "authors": "Nobley WS, Jensen MP.",
+          "journal": "RSC Adv",
+          "year": 2025,
+          "doi": "10.1039/d5ra06417a",
+          "pmcid": "PMC12624398",
+          "hasAbstract": true,
+          "accessStatus": "Open Access",
+          "keywords": ["extraction equilibrium", "lanthanide", "TODGA", "kinetics"]
+        },
+        {
+          "id": "42910866",
+          "title": "Influence of Polymer Hydrophilicity on Solvent-Driven Rare-Earth Element Binding Thermodynamics and Heat Capacity Changes.",
+          "authors": "Gallagher CMB, Jenkins RB, Zalenski RA, Schulz MD.",
+          "journal": "J Phys Chem B",
+          "year": 2026,
+          "doi": "10.1021/acs.jpcb.6c02230",
+          "pmcid": "PMC13699996",
+          "hasAbstract": true,
+          "accessStatus": "Open Access",
+          "keywords": ["rare earth elements", "thermodynamics", "extraction"]
+        },
+        {
+          "id": "42569058",
+          "title": "Improved 140Nd Production for the 140Nd/140Pr In Vivo Generator through Target Recycling and Radiochemical Optimization.",
+          "authors": "Godara ML, Dufour G, Buryachenko A, Lapi SE.",
+          "journal": "ACS Omega",
+          "year": 2026,
+          "doi": "10.1021/acsomega.6c03114",
+          "pmcid": "PMC13449204",
+          "hasAbstract": true,
+          "accessStatus": "Open Access",
+          "keywords": ["lanthanide", "separation", "extraction"]
+        },
+        {
+          "id": "39124953",
+          "title": "Influence of Diluent on Extraction Parameters of Systems for Separation Am(III) and Ln(III) Based on 1,10-Phenanthroline-2,9-Diamide.",
+          "authors": "Gerasimov MA, Matveev PI, Evsiunina MV, Khult EK, Kalle P, Petrov VS, Lemport PS, Petrov VG, Kostikova GV, Ustynyuk YA, Nenajdenko VG.",
+          "journal": "Molecules",
+          "year": 2024,
+          "doi": "10.3390/molecules29153548",
+          "pmcid": "PMC11313845",
+          "hasAbstract": true,
+          "accessStatus": "Open Access",
+          "keywords": ["extraction", "lanthanide", "separation", "distribution"]
+        }
+      ]
+    },
+    {
+      "query_id": 3,
+      "query_string": "acidic organophosphorus AND (D2EHPA OR PC88A OR P507 OR \"Cyanex 272\" OR \"Cyanex 572\")",
+      "total_hits": 87,
+      "results_returned": 25,
+      "results": [
+        {
+          "id": "42882742",
+          "title": "Recycling and Recovery of Cathode Materials from Spent Lithium-Ion Batteries by Hydrometallurgy: A Review.",
+          "authors": "Tsang ACH, Ji J, Suen DW, Tsang CW, Li VCY, Lu XY.",
+          "journal": "Materials (Basel)",
+          "year": 2026,
+          "doi": "10.3390/ma19194242",
+          "pmcid": "PMC13666252",
+          "hasAbstract": true,
+          "accessStatus": "Open Access",
+          "keywords": ["solvent extraction", "D2EHPA", "hydrometallurgy"]
+        },
+        {
+          "id": "43048250",
+          "title": "Ligand Design for REE Recovery Using Artificial Intelligence.",
+          "authors": "Zhou C, Yang Y, Valdivia JT, Yan W, Crawford C, Qiu J.",
+          "journal": "ACS ES T Eng",
+          "year": 2026,
+          "doi": "10.1021/acsestengg.6c00533",
+          "pmcid": "PMC13776602",
+          "hasAbstract": true,
+          "accessStatus": "Open Access",
+          "keywords": ["rare earth elements", "solvent extraction", "D2EHPA", "organophosphorus"]
+        },
+        {
+          "id": "42819851",
+          "title": "Mechanistic Insights into Hf(IV)/Zr(IV) Extraction by D2EHPA in Sulfate Media: A DFT Study Supported by Experiments with Industrial Sulfate Liquors.",
+          "authors": "Novaes PAA, Mingote RM, Morais CA, Bertoli AC, Duarte HA.",
+          "journal": "ACS Omega",
+          "year": 2026,
+          "doi": "10.1021/acsomega.6c06044",
+          "pmcid": "PMC13625078",
+          "hasAbstract": true,
+          "accessStatus": "Open Access",
+          "keywords": ["D2EHPA", "extraction", "organophosphorus"]
+        },
+        {
+          "id": "41496837",
+          "title": "Effect of monothiophosphinic acid and phosphine sulfide impurities on the solvent extraction behavior of bis(2,4,4-trimethylpentyl)dithiophosphinic acid from sulfate and methanesulfonate media.",
+          "authors": "Balcaen T, Binnemans K, Raiguel S.",
+          "journal": "RSC Adv",
+          "year": 2026,
+          "doi": "10.1039/d5ra06902e",
+          "pmcid": "PMC12766893",
+          "hasAbstract": true,
+          "accessStatus": "Open Access",
+          "keywords": ["Cyanex 272", "organophosphorus", "extraction"]
+        },
+        {
+          "id": "40870144",
+          "title": "Selective Recovery of Molybdenum over Nickel and Cobalt from Simulated Secondary Sources Using Bifunctional Ionic Liquid [TOA][Cy272].",
+          "authors": "Adavodi R, Zuffranieri A, Romano P, Rahmati S, Vegliò F.",
+          "journal": "Materials (Basel)",
+          "year": 2025,
+          "doi": "10.3390/ma18163826",
+          "pmcid": "PMC12387183",
+          "hasAbstract": true,
+          "accessStatus": "Open Access",
+          "keywords": ["Cyanex 272", "organophosphorus", "extraction"]
+        },
+        {
+          "id": "41454045",
+          "title": "An integrated and sustainable process for selective separation of zinc from arsenic-bearing lead smelting residue by solvent extraction.",
+          "authors": "Davoudi MH, Kamran Haghighi H.",
+          "journal": "Sci Rep",
+          "year": 2025,
+          "doi": "10.1038/s41598-025-32590-x",
+          "pmcid": "PMC12824310",
+          "hasAbstract": true,
+          "accessStatus": "Open Access",
+          "keywords": ["D2EHPA", "solvent extraction", "organophosphorus"]
+        },
+        {
+          "id": "42400229",
+          "title": "Solvent Extraction of Metals in the Circular Economy: Enhancing Resource Efficiency and Sustainability.",
+          "authors": "Chetry AB.",
+          "journal": "Tswj",
+          "year": 2026,
+          "doi": "10.1155/tswj/8446347",
+          "pmcid": "PMC13332318",
+          "hasAbstract": true,
+          "accessStatus": "Open Access",
+          "keywords": ["solvent extraction", "D2EHPA", "organophosphorus"]
+        }
+      ]
+    },
+    {
+      "query_id": 4,
+      "query_string": "synergistic AND extraction AND lanthanide",
+      "total_hits": 719,
+      "results_returned": 25,
+      "results": [
+        {
+          "id": "43067056",
+          "title": "High-resolution neodymium isolation from adjacent lanthanides by synergistic extraction chromatography for nuclear fuel burnup analysis.",
+          "authors": "Feng W, Sun J, Peng M, Wang D, Cao Q, Gan Q, Hu Y, Huang S, Li K, Wang Y.",
+          "journal": "J Chromatogr A",
+          "year": 2026,
+          "doi": "10.1016/j.chroma.2026.467630",
+          "pmcid": null,
+          "hasAbstract": true,
+          "accessStatus": "Subscription Required",
+          "keywords": ["synergistic extraction", "lanthanide", "Cyanex 272", "separation"]
+        },
+        {
+          "id": "42646243",
+          "title": "Selective Separation of Rare Earth Elements by Nanofiltration Membranes: Mechanisms, Performance, and Perspectives.",
+          "authors": "Feng Z, Jiang W, Tang B, Yang X, Liu K, Zeng G.",
+          "journal": "Membranes (Basel)",
+          "year": 2026,
+          "doi": "10.3390/membranes16080268",
+          "pmcid": "PMC13515435",
+          "hasAbstract": true,
+          "accessStatus": "Open Access",
+          "keywords": ["rare earth elements", "synergistic effects", "separation"]
+        },
+        {
+          "id": "42882683",
+          "title": "Synergistic Regulation of Ionic Defects Enabled by NdCl3 for Efficient and Stable Wide-Bandgap Perovskite Solar Cells.",
+          "authors": "Cui Q, Huang H, Chen Y, Liu X, Huang J, Chen J, Peng Z.",
+          "journal": "Materials (Basel)",
+          "year": 2026,
+          "doi": "10.3390/ma19194184",
+          "pmcid": "PMC13665729",
+          "hasAbstract": true,
+          "accessStatus": "Open Access",
+          "keywords": ["synergistic", "lanthanide", "neodymium"]
+        },
+        {
+          "id": "42499260",
+          "title": "Progress on Synergistic Enhancement of Perovskite Solar Cell Efficiency and Stability via Defect Engineering and Carrier Dynamics Optimization.",
+          "authors": "Wang D, Gu W, Li Q, Du B, Wang L.",
+          "journal": "Small Methods",
+          "year": 2026,
+          "doi": "10.1002/smtd.70891",
+          "pmcid": "PMC13505686",
+          "hasAbstract": true,
+          "accessStatus": "Free",
+          "keywords": ["synergistic", "lanthanide"]
+        },
+        {
+          "id": "41507546",
+          "title": "Dual lanthanides synergistically boost stability and kinetics for spinel LiMn2O4 cathodes.",
+          "authors": "Zhang Z, Du J, Li T, Sun H, Li SB, Peng H, Liu P, Du D, Wang T, Wang C, Pan L, Li J.",
+          "journal": "Commun Chem",
+          "year": 2026,
+          "doi": "10.1038/s42004-025-01796-5",
+          "pmcid": "PMC12789579",
+          "hasAbstract": true,
+          "accessStatus": "Open Access",
+          "keywords": ["synergistic", "lanthanide", "extraction"]
+        },
+        {
+          "id": "42553773",
+          "title": "Advances in the Rational Design, Mechanisms, and Applications of Lanthanide Nanoparticles for the Regulation of Reactive Oxygen Species.",
+          "authors": "Zhao Z, Liang Y, Lan H, Wu J, Shan T, Qu C, Liu S, Chu X.",
+          "journal": "Int J Nanomedicine",
+          "year": 2026,
+          "doi": "10.2147/ijn.s624000",
+          "pmcid": "PMC13436571",
+          "hasAbstract": true,
+          "accessStatus": "Open Access",
+          "keywords": ["lanthanide", "synergistic effects"]
+        },
+        {
+          "id": "43048250",
+          "title": "Ligand Design for REE Recovery Using Artificial Intelligence.",
+          "authors": "Zhou C, Yang Y, Valdivia JT, Yan W, Crawford C, Qiu J.",
+          "journal": "ACS ES T Eng",
+          "year": 2026,
+          "doi": "10.1021/acsestengg.6c00533",
+          "pmcid": "PMC13776602",
+          "hasAbstract": true,
+          "accessStatus": "Open Access",
+          "keywords": ["rare earth elements", "extraction", "synergistic"]
+        }
+      ]
+    }
+  ],
+  "top_10_most_relevant": [
+    {
+      "rank": 1,
+      "title": "Recovery and Separation of Rare Earth Elements and Iron from Columbite Hydrometallurgical Effluent.",
+      "doi": "10.1021/acsomega.6c06153",
+      "accessStatus": "Open Access",
+      "pmcid": "PMC13756713",
+      "relevance": "Directly addresses solvent extraction of rare earth elements using D2EHPA"
+    },
+    {
+      "rank": 2,
+      "title": "Recent Advances in Rare Earth Element Recovery: Liquid-Liquid Extraction and Magnetophoretic Separation.",
+      "doi": "10.1021/acs.iecr.5c02137",
+      "accessStatus": "Open Access",
+      "pmcid": "PMC12533562",
+      "relevance": "Comprehensive review on liquid-liquid extraction for REE recovery"
+    },
+    {
+      "rank": 3,
+      "title": "Revealing the selectivity source of di-2-ethylhexyl-phosphoric acid for trivalent Gd, Tb, and Dy separation.",
+      "doi": "10.1039/d6ra02765b",
+      "accessStatus": "Open Access",
+      "pmcid": "PMC13326659",
+      "relevance": "Studies D2EHPA selectivity for lanthanide separation with distribution ratios"
+    },
+    {
+      "rank": 4,
+      "title": "The Organic Phase Drives Metal Complex Dehydration at Liquid-Liquid Interfaces through Hydrophobic Interactions in Solvent Extraction.",
+      "doi": "10.1021/acs.jpclett.6c01140",
+      "accessStatus": "Open Access",
+      "pmcid": "PMC13359374",
+      "relevance": "Mechanistic study on HDEHP extraction of Eu at liquid-liquid interfaces"
+    },
+    {
+      "rank": 5,
+      "title": "High-resolution neodymium isolation from adjacent lanthanides by synergistic extraction chromatography for nuclear fuel burnup analysis.",
+      "doi": "10.1016/j.chroma.2026.467630",
+      "accessStatus": "Subscription Required",
+      "pmcid": null,
+      "relevance": "Synergistic extraction using Cyanex 272 and P227 for lanthanide separation"
+    },
+    {
+      "rank": 6,
+      "title": "The impact of phase modification on the equilibrium and kinetics of lanthanide(iii) extraction from nitric acid media by TODGA.",
+      "doi": "10.1039/d5ra06417a",
+      "accessStatus": "Open Access",
+      "pmcid": "PMC12624398",
+      "relevance": "Studies extraction equilibrium and kinetics of lanthanides"
+    },
+    {
+      "rank": 7,
+      "title": "A kinetic interpretation of the effect of extractant and acid on neodymium(iii) extraction by a diglycolamide.",
+      "doi": "10.1039/d5ra06672g",
+      "accessStatus": "Open Access",
+      "pmcid": "PMC12624388",
+      "relevance": "Kinetic study of lanthanide extraction with distribution data"
+    },
+    {
+      "rank": 8,
+      "title": "Mechanistic Insights into Hf(IV)/Zr(IV) Extraction by D2EHPA in Sulfate Media: A DFT Study Supported by Experiments with Industrial Sulfate Liquors.",
+      "doi": "10.1021/acsomega.6c06044",
+      "accessStatus": "Open Access",
+      "pmcid": "PMC13625078",
+      "relevance": "D2EHPA extraction mechanism study relevant to rare earth processing"
+    },
+    {
+      "rank": 9,
+      "title": "Ligand Design for REE Recovery Using Artificial Intelligence.",
+      "doi": "10.1021/acsestengg.6c00533",
+      "accessStatus": "Open Access",
+      "pmcid": "PMC13776602",
+      "relevance": "Comprehensive review on ligand design for REE recovery including solvent extraction"
+    },
+    {
+      "rank": 10,
+      "title": "Selective Separation of Rare Earth Elements by Nanofiltration Membranes: Mechanisms, Performance, and Perspectives.",
+      "doi": "10.3390/membranes16080268",
+      "accessStatus": "Open Access",
+      "pmcid": "PMC13515435",
+      "relevance": "Covers solvent extraction fundamentals and synergistic effects for REE separation"
+    }
+  ],
+  "access_summary": {
+    "total_papers": 94,
+    "open_access": 81,
+    "subscription_required": 12,
+    "abstract_only": 1,
+    "papers_with_pmcid": 81,
+    "papers_without_pmcid": 13
+  },
+  "blocked_papers": [
+    {
+      "id": "42969533",
+      "doi": "10.1021/acs.inorgchem.6c03342",
+      "title": "Tuned 4,7-Methoxy-Derivatized DAPhen Ligands with Enhanced Selectivity for Am/Eu and An/Np Separations.",
+      "status": "BLOCKED_PAYWALL",
+      "status_code": "Subscription required"
+    },
+    {
+      "id": "43067056",
+      "doi": "10.1016/j.chroma.2026.467630",
+      "title": "High-resolution neodymium isolation from adjacent lanthanides by synergistic extraction chromatography for nuclear fuel burnup analysis.",
+      "status": "BLOCKED_PAYWALL",
+      "status_code": "Subscription required"
+    }
+  ]
+}

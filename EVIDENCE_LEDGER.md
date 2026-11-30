@@ -315,4 +315,16 @@
 
 | C237 | **Master Research Plan v1.0 + P00–P03 四份执行 Prompt 已建立**；仓库转 public | **DERIVED（交付物）** | `MASTER_RESEARCH_PLAN.md`；`prompts/`；DEC-326~330 | |
 
+| C238 | **【P04 落库完成】1966 条 Measurement 全部入库**：D01 764 + D16 1202，零行丢弃，外键零违规，Evidence 1:1 | **DERIVED（实测）** | `outputs/p04/db/`；`IMPORT_STATS.json`；DEC-331 | | |
+| C239 | **【D16 指纹必须进条件键】加指纹 5923 对 vs 不加 3533 对，差 2390 对（+40%）** | **DERIVED（实测，对照）** | `scripts/p04_build_db.py`；DEC-332 | | |
+| C240 | **【D01 严格同条件配对 = 0 对】191 个 subgroup 全部内部只有单一金属**；P02 报的 D01 配对用的是跨 subgroup 降级键 | **DERIVED（实测，否定性）** | `VERIFY_REPORT.md` T14；`PAIRS_D01_APPROX.csv`；DEC-333 | 修正 P02 表述 | |
+| C241 | **【D16 严格层 Nd/Dy 是唯一强分离对】** Nd/Dy 78 对中位 −0.214 有 28 个 \|logα\|≥1；Pr/Nd 65 对仅 1 个；Tb/Dy、Sm/Eu、Er/Ho 全为 0 个 | **DERIVED（实测）** | `PAIRS.csv`；`PAIR_STATS.json`；DEC-334 | 与 P02 配对数 78/65 逐字吻合 | |
+| C242 | **【跨源不可合并量化】58 个共同金属对中方向一致 46 个（79.3%），12 对反转**；最大分歧 La/Yb Δ=5.49 | **DERIVED（实测，否定性）** | `PAIR_STATS.json`；DEC-335 | | |
+| C243 | **【来源可追溯性】D01 0/640 有 DOI（全 D 级）；D16 17/45 = 37.8%**（OpenAlex 年+作者+卷页判据） | **DERIVED（实测）** | `D01_SOURCE_REFS.csv`；`D16_REFERENCES.csv`；DEC-336 | Crossref 429 限速为环境障碍 | |
+| C244 | **【方法学反例】标题相似度判据在 ACS 引文上 0/45 全灭**；改「年+首作者+卷/页」后达 17/45 | **DERIVED（实测，否定性）** | `EXTRACTION_LOG.md` §二；DEC-337 | 第 12 个口径类教训 | |
+| C245 | **【Q1 数据全部来自单一来源】B 级 61.1% / D 级 38.9% / A 级 0%；Q1 1202 全部来自 D16** ⇒ D01 不能进主训练集 | **DERIVED（实测）** | `SOURCE_COVERAGE.csv`；DEC-338 | P05 的前置约束 | |
+| C246 | **【结构性缺失 vs 数值缺失】** D01 温度/相比/离子强度/金属浓度/酸/初始pH 全 100% ABSENT_STRUCTURAL；D16 pH/离子强度 100% ABSENT_STRUCTURAL | **DERIVED（实测）** | `MISSINGNESS.csv`；DEC-339 | 直接解释 P02 frozen=false | |
+| C247 | **【独立核验 14/14 PASS】** 全部从 raw 重算，含 764 行逐行比对、17 文件哈希零修改 | **VERIFIED** | `VERIFY_REPORT.md`；DEC-340 | | |
+| C248 | **【校验器元校验 10/10】** 7 反例全部被拒，3 正例通过；含「商业品给 SMILES」与「只有 SF 无逐金属 D」两个关键反例 | **VERIFIED** | `_SELFTEST.md`；DEC-341 | | |
+
 新增字段：来源精确定位、证据支持/反对、适用条件、审核人、日期、替代解释、置信等级。禁止把 C008 标为实验证实。
