@@ -25,8 +25,9 @@ v2.1 zip 里的阶段编号是**权威定义**。此前 Lead 把 C215 预注册�
 2. **`outputs/c217/`** = zip 定义的 **C217 条件响应与物理残差模型**，要求 B0–B7 模型阶梯 +
    leave-one-series/source-group/ligand-family-out 三重切分 + MAE/RMSE/方向准确率/PI 覆盖率/拒绝率/适用域。
 
-3. `outputs/c217/` 里此前的三层分析文件已复制到 `outputs/c215_exec/`，
-   原件暂留在 `c217/` 以便历史引用；**新的 C217 模型阶梯产出将写入 `outputs/c217/`**。
+3. `outputs/c217/` **已清空并归还给 zip 的 C217**。此前的三层分析文件已全部归档到
+   `outputs/c215_exec/`（8 个文件，含 `LC_LIGAND_CLASS.csv`），`c217/` 只留一个 `README.md` 说明用途。
+   历史版本见 git 提交 `29b8e7ad` 之前。
 
 ## 为什么必须澄清
 

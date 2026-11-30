@@ -124,9 +124,9 @@ Diamide matched pair (T1) was ruled out chemically. New DOE design uses **Cyanex
 
 | DOI | Title | Year | Metals | 272 vs 301 | Access | Note |
 |-----|-------|------|--------|------------|--------|------|
-| `10.4067/S0717-97072013000200032` | Study of lighter lanthanides with organophosphorus extractants | 2013 | La, Ce, Pr, Nd | YES | UNKNOWN | **Top candidate**: same-paper comparison of 272 vs 301 |
+| `10.4067/S0717-97072013000200032` | Study of lighter lanthanides with organophosphorus extractants | 2013 | La, Ce, Pr, Nd | YES | **OA_OBTAINED_BUT_SCANNED** | PDF obtained via scielo.conicyt.cl but scanned images only; no text layer; data not structured |
 | `10.1080/07366299608918355` | Extraction of Am and lanthanides with Cyanex 272 and 301 | 1996 | Am, Eu, La, Nd | YES | BLOCKED | T&F paywall; SF_Am/Eu=200 reported |
-| `10.1039/c5cp03100a | Accurate quantum chemical modelling of Eu/Am/Cm extraction with Cyanex272 | 2015 | Eu, Am, Cm | YES | BLOCKED | Computational study, not experimental |
+| `10.1039/c5cp03100a` | Accurate quantum chemical modelling of Eu/Am/Cm extraction with Cyanex272 | 2015 | Eu, Am, Cm | YES | BLOCKED | Computational study, not experimental |
 
 ### T2-C2: Cyanex 302 Data Status
 
@@ -140,11 +140,17 @@ Diamide matched pair (T1) was ruled out chemically. New DOE design uses **Cyanex
 
 **Not yet assessed.** Need to check if any of the above papers include mixed-feed experiments.
 
-### Next Steps
+### 诚实结论
 
-1. Verify access to Basualto 2013 (Chilean journal, not in Europe PMC)
-2. If blocked, try interlibrary loan for Jensen 2002
-3. Check if Zhu 1996 companion paper (same year, same journal) has additional data
+**Cyanex 系列的同篇对照文献存在，但定量数据目前均未获取。**
+- Basualto 2013：PDF 已下载，但是扫描件，无数值 D 可提取
+- Zhu 1996 / Jensen 2002：付费墙，无法获取
+- Cao 2015：计算模拟，非实验 D
+
+**下一步：**
+1. 尝试通过 `repositorio.uchile.cl` 获取 Basualto 2013 可读版本
+2. 尝试 OpenAlex 定位 Jensen 2002 的 OA 副本
+3. 若均失败，标记为「边界」并转向 D16 内部配对分析
 
 ---
 
