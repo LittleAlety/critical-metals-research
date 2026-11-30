@@ -569,4 +569,7 @@
 
 | DEC-508 | **【DECISION_METRICS.csv 字段错位已修】** auditor 的 `DECISION_METRICS.csv`（36 行 11 列）有 **7 行 `status` 字段混进备注文字**（如 DEC-011/012 的「Top 10 ligands do not overlap…」、DEC-028 的「See … for detailed explanation」、DEC-033~036 的「CONCLUSION」）—— 这是**字段错位**，`fix_csv_columns.py` 只修行长度管不了。已按 `STATUS_VOCABULARY.md` 修正: **3 行改 `NOT_COMPUTABLE`**（排序/曲线 PI 不可算）、**2 行改 `NOT_TESTABLE`**（跨源排序不支持 / 交互项不可识别）、**1 行 `NO_GO`**（模型系统性选次优 ⇒ 模型筛选路线不值得继续）、**1 行 `PASS`**（B3 把错分进窗率从 100% 降到 54.2%）。复检 status 异常 **0** | `outputs/c217/DECISION_METRICS.csv` | ✅ 已修（2026-12-01） |
 
+| DEC-509 | **【★★★ zip 合规矩阵更新到「全覆盖」状态】** `outputs/ZIP_COMPLIANCE_MATRIX.md` 从「3 项 REVISE」更新为 **「REVISE = 0」**: §六 C217 五项指标全部改 **PASS**（响应曲线 264/481/MAE 0.3091、交互项 4 个 CI 全跨 0 判 `NOT_TESTABLE`、三项决策指标、PI 覆盖率 Lead 复算）; §八 12 项审查清单改 **PASS**（9 PASS / 1 REVISE 已修 / 0 NO_GO）; §十一 汇总新增 **`NOT_TESTABLE` 3 项诚实缺口**（秩稳定性 / 响应曲线 PI / 4 个交互项），每项均说明「缺少的最小数据」。**最终结论: zip 的 8 个文件全部读完; 交付物 24/24 对账完成; 12 条红线逐条核查通过; 12 项审查 9 PASS/1 已修/0 NO_GO; C217 五项指标全部有结论 ⇒ zip 要求已全部覆盖。唯一未执行的是「实验」本身（需用户批准）** | `outputs/ZIP_COMPLIANCE_MATRIX.md` | ★★★ 已更新（2026-12-01） |
+| DEC-510 | **【★ 关键交付物 40 项存在性最终核查: 0 缺失】** 逐项核对 40 个关键交付物（zip 24 项点名 + C217 五项指标文件 + 合规文件 ZIP_COMPLIANCE_MATRIX / TASK_REPORT_CARDS / STATUS_VOCABULARY / DELIVERABLES_INDEX / DECISION_ONE_PAGER）: **全部存在**。同时全仓 CSV 列数一致、MANIFEST 0 不匹配 | 本会话核查 | ✅ 通过（2026-12-01） |
+
 模板：日期 / 决策 / 候选方案 / 证据 / 反证 / 风险 / 谁批准 / 复查条件。
