@@ -446,4 +446,7 @@
 | DEC-419 | **【但 PDF 是扫描件: 「拿到文件」≠「拿到数据」】** `pdftotext -layout` 仅输出 **357 字节页眉**; PDF 内 `/Image` 11 个、`DCTDecode` 1 个; JPEG 流提取 17,064 B **字节截断无法解码**。⇒ **逐金属 D / SF / 实验条件均未获取**。需 OCR（本机无 tesseract）或联系作者 `cbasualt@uchile.cl`。**必须区分 OA_OBTAINED_BUT_SCANNED 与 data_obtained=NO** | `CYANEX_SOURCES.csv`; `CYANEX_NOTES/` | 已记（2026-11-30） |
 | DEC-420 | **【纪律: 该文结论不得量化、不得与 D16 logα 同表】** 「301 比 272 分离好」只能作为**定性方向证据**; 无逐金属 D/SF ⇒ **无法与 D16 的 logα 口径对齐**; 且 C217 已证跨来源方差占 78%（ICC 0.783）⇒ 不可跨来源拼接比较 | 同上 | 已定（2026-11-30） |
 
+| DEC-421 | **【★ 路线纠正：我的 `c217/` 不是 zip 的 C217】** 对照 zip prompt 发现: **zip 的 C217 = 「条件响应与物理残差模型」（B0–B7 模型阶梯 + leave-one-series/source-group/ligand-family-out 三重切分 + MAE/RMSE/方向准确率/PI 覆盖率/拒绝率/适用域）**; 而我此前放在 `outputs/c217/` 的是 **C215 预注册分析的三层执行**（L-A/L-B/L-C）。⇒ **标签错误，已整理**: 三层执行复制到 **`outputs/c215_exec/`**; `outputs/c217/` 归还给真正的 C217 模型阶梯; 新增 `outputs/NAMING_MAP.md` 记载全部阶段对照 | `outputs/NAMING_MAP.md`; zip `03_PROMPTS/04_C217_CONDITION_RESPONSE_MODEL.md` | 已纠正（2026-11-30） |
+| DEC-422 | **【C217 真实要求（要点）】** B0 常数基线 / B1 条件-only / B2 结构-only / B3 结构+条件 / B4 交互 / B5 物种平衡热力学 / B6 物理+残差 / B7 小型 GBDT/RF/GP/MLP/GNN（仅在数据规模与身份质量支持时）。**主验证必须含三重留出**（series / source-group / ligand-scaffold-family），随机 5-fold 仅作诊断。**约束**: 不混合 direct SF 与 derived SF 为重复独立标签; 不用目标泄漏特征（同曲线算出的斜率/阈值/拟合参数）; 预处理器只在训练折拟合; 未见配体家族必须给适用域或拒绝预测 | zip prompt C217 | 已提取（2026-11-30） |
+
 模板：日期 / 决策 / 候选方案 / 证据 / 反证 / 风险 / 谁批准 / 复查条件。
