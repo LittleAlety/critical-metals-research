@@ -3,50 +3,72 @@
   "n_sources": 18,
   "n_pairs_total": 55,
   "wls_coefficients": {
-    "intercept": null,
-    "ether_frac": null,
-    "rot": null,
-    "mw": null
+    "intercept": -1.0320701190410833,
+    "ether_frac": -1.0323474320291683,
+    "rot": -0.00222978900499121,
+    "mw": 0.0029850745947434653
   },
   "wls_r_squared": 0.7232575472952407,
+  "wls_standard_errors": {
+    "intercept": 0.6975991802243298,
+    "ether_frac": 0.38180915613474126,
+    "rot": 0.02462401036037608,
+    "mw": 0.0018581908466888117
+  },
+  "wls_t_stats": {
+    "intercept": -1.479460051414046,
+    "ether_frac": -2.7038309989214895,
+    "rot": -0.09055344650842466,
+    "mw": 1.6064413405451303
+  },
+  "wls_p_values": {
+    "intercept": 0.16116506205417336,
+    "ether_frac": 0.017127657994215673,
+    "rot": 0.929130250038563,
+    "mw": 0.13048960491912198
+  },
   "bootstrap": {
     "B": 2000,
-    "successful": 0,
-    "failed": 0,
+    "successful": 1998,
+    "failed": 2,
+    "assertion": "successful == boots.shape[0]",
     "ci_95": {
       "intercept": [
-        -2.2488454097235,
-        -0.20954630109646522
+        -2.9380297975826237,
+        -0.06306703344771325
       ],
       "ether_frac": [
-        -1.8046397496734279,
-        -0.3682887527605514
+        -1.8846428253030496,
+        -0.06901116807420636
       ],
       "rot": [
-        -0.045800029436564416,
-        0.027314899668405175
+        -0.06557411210430093,
+        0.03130327240607194
       ],
       "mw": [
-        0.0008282535710456757,
-        0.006184840966790445
+        0.00042851533357150985,
+        0.007839586383822657
       ]
     },
     "boot_mean": {
-      "intercept": -1.0754889785458124,
-      "ether_frac": -1.0259185871217404,
-      "rot": -0.003375269136768314,
-      "mw": 0.003083985452821512
+      "intercept": -1.1343519244926867,
+      "ether_frac": -0.9880462686674856,
+      "rot": -0.004791085058890497,
+      "mw": 0.0032320606498697237
     }
   },
   "icc": {
-    "between_var": 1.8222513552578832,
-    "within_var": 0.15405425233720363,
+    "between_var": 1.822251355257883,
+    "within_var": 0.1540542523372036,
     "total_var": 0.6792274143677879,
+    "reconstruction": 1.9763056075950867,
+    "assertion": "abs(total - (between + within)) < 1e-6",
     "icc": 0.9220493775126873
   },
   "interpretation": {
     "icc_threshold": 0.5,
     "icc_above_threshold": true,
-    "note": "Source-level n small; ecological estimate only directional hint"
+    "verdict": "SOURCE_DOMINATED",
+    "note": "ICC=0.92 => 来源间方差占绝对主导，暴露效应不可识别"
   }
 }

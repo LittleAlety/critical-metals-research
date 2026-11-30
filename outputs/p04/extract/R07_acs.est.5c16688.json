@@ -1,0 +1,40 @@
+{
+  "ref_no": "R07",
+  "doi": "10.1021/acs.est.5c16688",
+  "title": "Electrochemical Recovery of Rare-Earth Elements from Coal Fly Ash Using Ionic Liquids as both Extractant and Electrolyte",
+  "year": 2026,
+  "access_level": "OA",
+  "fulltext_source": "Europe PMC fullTextXML",
+  "fulltext_chars": 144643,
+  "has_si": true,
+  "si_status": "NOT_ATTEMPTED",
+  "experiment_type": "ELECTROCHEMICAL",
+  "ligands": [
+    {"name": "[Hbet][Tf2N]", "composition_status": "KNOWN", "concentration": null, "smiles_if_given": null}
+  ],
+  "metals": ["REE"],
+  "conditions": {
+    "temperature": null,
+    "phase_ratio": null,
+    "acid": null,
+    "pH": null,
+    "ionic_strength": null,
+    "equilibration_time": null,
+    "analytical_method": "ICP-MS"
+  },
+  "records": [],
+  "records_count": 0,
+  "reported_form": "NONE",
+  "derived_only": false,
+  "derived_note": null,
+  "figure_or_table": null,
+  "page": null,
+  "second_agent_checked": false,
+  "confidence": "LOW",
+  "uncertainty": "Electrochemical extraction study; no per-metal distribution ratios (D) reported. Study focuses on electrodeposition from coal fly ash, not traditional solvent extraction equilibrium.",
+  "extraction_problems": [
+    "Wrong experiment type - electrochemical, not liquid-liquid extraction",
+    "No D values or separation factors reported"
+  ],
+  "notes": "Not suitable for P04 D/logD extraction. Paper is about electrochemical REE recovery, not traditional extraction with distribution ratios."
+}

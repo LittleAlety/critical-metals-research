@@ -1,0 +1,41 @@
+{
+  "ref_no": "R11",
+  "doi": "10.1038/s42004-025-01565-4",
+  "title": "18-membered macrocycle appended on resin for selective rare earth element extraction and separation",
+  "year": 2025,
+  "access_level": "OA",
+  "fulltext_source": "Europe PMC fullTextXML",
+  "fulltext_chars": 163457,
+  "has_si": true,
+  "si_status": "NOT_ATTEMPTED",
+  "experiment_type": "SOLID_PHASE_EXTRACTION",
+  "ligands": [
+    {"name": "BZmacropa-XAD resin", "composition_status": "KNOWN", "concentration": "30 mg resin", "smiles_if_given": null}
+  ],
+  "metals": ["La", "Ce", "Pr", "Nd", "Sm", "Dy", "Lu", "REE"],
+  "conditions": {
+    "temperature": "22±1°C",
+    "phase_ratio": null,
+    "acid": "pH 5.0 (ammonium acetate buffer)",
+    "pH": 5.0,
+    "ionic_strength": "100 mM",
+    "equilibration_time": "24 h",
+    "analytical_method": "ICP-OES, ICP-MS"
+  },
+  "records": [],
+  "records_count": 0,
+  "reported_form": "E%",
+  "derived_only": false,
+  "derived_note": null,
+  "figure_or_table": "Fig 5, Fig 7, Fig 8",
+  "page": "176",
+  "second_agent_checked": false,
+  "confidence": "MEDIUM",
+  "uncertainty": "Solid-phase extraction study with macrocycle resin. Reports extraction efficiencies (%) and some separation factors for La/Dy and La/Lu pairs, but no comprehensive per-metal D values across full lanthanide series in liquid-liquid extraction format.",
+  "extraction_problems": [
+    "Solid-phase extraction, not traditional liquid-liquid extraction",
+    "Data in supplementary tables (S5-S17) not yet extracted",
+    "Extraction % reported rather than D values"
+  ],
+  "notes": "Has relevant separation data for light REEs (La-Nd) but in solid-phase format. Mixed bioleachate feedstock provides real-world matrix complexity. May be useful for C218 T3 mixed-feed analysis but not standard P04 D extraction."
+}
