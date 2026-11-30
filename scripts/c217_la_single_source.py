@@ -108,6 +108,7 @@ def main():
                          "ligc": float(r[ix["ligand c.c./mM"]]),
                          "acid": float(r[ix["acid c.c./M"]]),
                          "T": float(r[ix["temperature"]]),
+                         "lnc": r[ix["Ln c.c./mM"]],
                          "sa": float(r[ix["volume ratio of solvent a"]]),
                          "sb": float(r[ix["volume ratio of solvent b"]]),
                          "aicd": r[ix["aicd dipole"]]})
@@ -195,6 +196,7 @@ def main():
         },
         "conditions_identical": {
             "ligand_conc_mM": sorted({r["ligc"] for r in rows}),
+            "metal_initial_conc_mM": sorted({str(r["lnc"]) for r in rows}),
             "acid_M": sorted({r["acid"] for r in rows}),
             "temperature_K": sorted({r["T"] for r in rows}),
             "solvent_a_ratio": sorted({r["sa"] for r in rows}),
@@ -269,7 +271,16 @@ def main():
         md.append(f"| {k} | {v} |")
     md += ["",
            "**两配体在同一条 `reference` 下共享全部条件**（配体浓度/酸浓度/温度/溶剂比例/批次标记）。",
-           "这是本次对照唯一的结构优势。\n",
+           "这是本次对照唯一的结构优势。",
+           "",
+           "### ⚠ 但金属初始浓度无法比较\n",
+           f"- 两配体全部 14 个金属的 `Ln c.c./mM` 取值集合 = "
+           f"**{sorted({str(r['lnc']) for r in rows})}**",
+           "- 即 **0（占位值 / 未报告）** —— 不是「两体相同」，是「SI 根本没给」",
+           "",
+           "**后果**：无法验证两组实验是否在相同金属负载下进行。",
+           "负载不同会改变 D（尤其在高 D 区间），因此**「约 12000 倍的 D 差」里可能含负载差异的成分**，",
+           "而不仅来自结构差异。这是本对照**第二重**不可归因来源（第一重是 §3b 的结构差）。\n",
            "## 2. 逐金属 δ_m = logD(含醚) − logD(无醚)\n",
            "| 金属 | logD 含醚 | logD 无醚 | δ_m=醚−无醚 | δ>0? |",
            "|---|---:|---:|---:|---|"]

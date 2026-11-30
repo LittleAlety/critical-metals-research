@@ -398,4 +398,7 @@
 | DEC-386 | **【DEC-385 的致命限制：两体差的是 −CH₂−O− 插入，不是 −CH₂−→−O− 替换】** 结构描述符对比: `fr_amide` 都是 **2**、芳环都是 **2**、`fr_NH0` 都是 **2**（酰胺骨架相同）；但 **MW 差 30.026 ≈ O+CH₂**、`HeavyAtomCount` +2、`NumHeteroatoms` +1（+1 个 O）、`NumRotatableBonds` **+2**。⇒ 含醚体 = 无醚体**插入一个 −CH₂−O− 单元**，**链长/供体数/柔性同时改变**。**⇒ 4 个 log 单位的差异不能归因于「醚氧存在」** —— 一个 −CH₂−O− 螯合臂本身就与"强几个数量级"一致，不需要假设醚氧特殊效应 | `outputs/c217/LA_RESULT.json` `descriptor_profile`; 报告 §3b | **已定（本轮最重要结论）** |
 | DEC-387 | **【预注册 §16 判定 1 措辞过宽，据实收窄】** 原措辞「支持 H1，仅限该来源」**过宽**。本轮收窄为「方向一致，但**不可归因**」。这证明 C215 §19 条件 3（rot 接近≠结构匹配）不仅正确, 而且**比预想更严重**: 不只是 rot, 连 MW 与杂原子数都不同 ⇒ **这根本不是 matched-pair 对照** | `C217_LA_REPORT.md` §5.2 | 已收窄（2026-11-30） |
 
+| DEC-388 | **【Lead 自查补漏：C217 第二重不可归因来源】** C217 原报告只查了配体浓度/酸/温度/溶剂比例，**漏查金属初始浓度**。补查发现 ref=5 两配体全部 14 个金属的 `Ln c.c./mM` 取值集合 = **{0}** —— 是**占位值/未报告**，不是「两体相同」。⇒ **无法验证两组实验是否在相同金属负载下进行**；高 D 区间负载差异会显著改变 D，故「约 12000 倍 D 差」里可能含负载成分。这是本对照的**第二重不可归因来源**（第一重是 §3b 的 −CH₂−O− 插入）。两配体金属覆盖均为完整 14 个（Nd/Gd/Tm 在 validation 表），无缺失偏倚 | `outputs/c217/C217_LA_REPORT.md` §1; `LA_RESULT.json` `conditions_identical.metal_initial_conc_mM` | 已补（2026-11-30） |
+| DEC-389 | **【本轮分工：Lead 少干活】** 用户要求 agent team 非 lead 成员用 `aiclub-deepseekv4.1flash` 且「Lead 尽量少干活」。**三位成员已全部在 `aiclub/deepseek-v4.1-flash`**（team_overview 实测）。本轮委派: auditor→C217 L-B/L-C 两层分析; litscout→C218 外部验证定向检索（重点 T1 matched linker series）; reviewer→独立核验 C217 L-A 五项 | `team_overview`; 本会话 team_message | 已分工（2026-11-30） |
+
 模板：日期 / 决策 / 候选方案 / 证据 / 反证 / 风险 / 谁批准 / 复查条件。

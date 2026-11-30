@@ -43,6 +43,9 @@
   "ligand_conc_mM": [
    200.0
   ],
+  "metal_initial_conc_mM": [
+   "0"
+  ],
   "acid_M": [
    4.0
   ],
