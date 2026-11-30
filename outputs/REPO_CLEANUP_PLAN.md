@@ -20,7 +20,7 @@
 
 | 路径 | 大小 | mtime | 问题 | 建议 | 理由 |
 |------|------|-------|------|------|------|
-| `outputs/c218/EXPERIMENT_MATRIX_v2.csv` | 2005 B | 2026-11-30 23:10 | **部分写入**：仅 13 行（表头+12 示例），权威版本为 `EXPERIMENT_MATRIX.csv`（361 行） | **ARCHIVE** → `_deprecated/` | DoE 部分写入尝试，已废弃 |
+| `outputs/c218/_deprecated/EXPERIMENT_MATRIX_v2.csv` | 2005 B | 2026-11-30 23:10 | **部分写入**：仅 13 行（表头+12 示例），权威版本为 `EXPERIMENT_MATRIX.csv`（361 行） | **ARCHIVE** → `_deprecated/` | DoE 部分写入尝试，已废弃 |
 | `outputs/c218/fulltext/art32_img1.jpg` | 17066 B | 2026-11-30 21:30 | **提取失败**：从 PDF 提取的 JPEG 截断/损坏（17 KB，正常应 >100 KB） | **DELETE** | 无法解码，无保留价值 |
 | `outputs/c218/fulltext/scielo_art32.txt` | 357 B | 2026-11-30 21:30 | **pdftotext 页眉输出**：扫描件 PDF 无文本层，仅提取到页眉 | **DELETE** | 内容为空（仅页眉），已记录在 `T2-C1_basualto2013_alternative_sources.md` |
 | `outputs/p04/tables/PMC13261875_tables.txt` | 0 B | 2026-11-30 16:56 | **零字节文件** | **DELETE** | 空文件，无保留价值 |
@@ -48,7 +48,7 @@
 ```bash
 # 移动至废弃目录
 mkdir -p outputs/c218/_deprecated/
-mv outputs/c218/EXPERIMENT_MATRIX_v2.csv outputs/c218/_deprecated/
+mv outputs/c218/_deprecated/EXPERIMENT_MATRIX_v2.csv outputs/c218/_deprecated/
 ```
 
 **理由：**
@@ -201,7 +201,7 @@ git show 33952f01^:outputs/c218/C218_PROGRESS_SUMMARY.md > outputs/c218/C218_PRO
 ```bash
 # ARCHIVE 部分写入文件
 mkdir -p outputs/c218/_deprecated/
-mv outputs/c218/EXPERIMENT_MATRIX_v2.csv outputs/c218/_deprecated/
+mv outputs/c218/_deprecated/EXPERIMENT_MATRIX_v2.csv outputs/c218/_deprecated/
 
 # DELETE 损坏/空文件
 rm outputs/c218/fulltext/art32_img1.jpg

@@ -270,7 +270,7 @@ Lead 报告：85/91 = 93.4% 的金属对含醚更偏重稀土。
 # 取数命令
 python -c "
 import pandas as pd
-la_ss = pd.read_csv('outputs/c217/LA_SINGLE_SOURCE.csv')
+la_ss = pd.read_csv('outputs/c215_exec/LA_SINGLE_SOURCE.csv')
 opposite = la_ss[la_ss['ether_more_negative'] == False]
 print(opposite[['metal_A', 'metal_B', 'delta_logalpha_ether_minus_noether']])
 "
@@ -379,7 +379,7 @@ print('Expected -CH2- -> -O- replacement = 15.999 - 14.027 = 1.972')
 # Task E: 反向对
 python -c "
 import pandas as pd
-la_ss = pd.read_csv('outputs/c217/LA_SINGLE_SOURCE.csv')
+la_ss = pd.read_csv('outputs/c215_exec/LA_SINGLE_SOURCE.csv')
 opposite = la_ss[la_ss['ether_more_negative'] == False]
 print(opposite[['metal_A', 'metal_B', 'delta_logalpha_ether_minus_noether']])
 "

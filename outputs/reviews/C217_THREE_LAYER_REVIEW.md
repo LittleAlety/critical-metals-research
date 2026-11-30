@@ -54,11 +54,11 @@ python -c "
 import pandas as pd
 
 # L-A: ref=5 single source
-la = pd.read_csv('outputs/c217/LA_SINGLE_SOURCE.csv')
+la = pd.read_csv('outputs/c215_exec/LA_SINGLE_SOURCE.csv')
 print('L-A: 85/91 pairs, direction = ether more negative')
 
 # L-B: source-level
-lb = pd.read_json('outputs/c217/LB_RESULT.json')
+lb = pd.read_json('outputs/c215_exec/LB_RESULT.json')
 print(f'L-B: ICC = {lb[\"icc\"][\"icc\"]:.3f}, verdict = {lb[\"interpretation\"][\"verdict\"]}')
 
 # L-C: ligand class
@@ -196,7 +196,7 @@ print(f'ICC = {icc:.6f}')
 
 ```python
 # 取数命令
-grep -n "不可归因\|Ln c\.c\.|acid type" outputs/c217/C217_LA_REPORT.md
+grep -n "不可归因\|Ln c\.c\.|acid type" outputs/c215_exec/C217_LA_REPORT.md
 ```
 
 ### 核验结果
@@ -307,7 +307,7 @@ print(f'ICC = {icc:.6f}')
 # Task C: CI handling check
 python -c "
 import json
-lb = json.load(open('outputs/c217/LB_RESULT.json'))
+lb = json.load(open('outputs/c215_exec/LB_RESULT.json'))
 print('CI:', lb['bootstrap']['ci_95']['ether_frac'])
 print('ICC:', lb['icc']['icc'])
 print('Warning:', lb.get('ci_warning', 'MISSING'))

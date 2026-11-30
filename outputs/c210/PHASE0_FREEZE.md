@@ -142,4 +142,4 @@ M DECISIONS.md
 | 两份数据包 SHA256 | ✅ 已记录 |
 | 旧知识库版本保留 | ✅ v0.1/v0.2 原始 ZIP 在交接包内未改动 |
 | 重复关系报告 | ✅ 见 §3 核验表 |
-| 团队/Goal/任务板状态 | ✅ 见 `outputs/c210/TEAM_GOAL_STATE.md` |
+| 团队/Goal/任务板状态 | ✅ 见 `outputs/p00/TEAM_GOAL_TASKBOARD_RECORD.json` |
