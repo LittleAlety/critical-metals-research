@@ -551,4 +551,6 @@
 | DEC-495 | **【★ zip 07 禁止覆盖 raw: 17 个 raw 文件 0 改动】** `outputs/p04/RAW_HASH_MANIFEST.csv` 记录 17 个 raw 数据文件, **全部 SHA 未变**; 另单独核两个关键文件: D16 `au2c00122_si_002.xlsx` = `e0e5df5a89f72496…` ✅、D01 `ree_lgD_pH_data_clean.csv` = `7123e16d716d745d…` ✅ | 同上 | ✅ 通过（2026-12-01） |
 | DEC-496 | **【★ 发现状态词不合规: 自造 9 个额外状态词】** zip 07 要求**统一 6 种状态**（`PASS`/`REVISE`/`BLOCKED`/`NOT_TESTABLE`/`NO_GO`/`FAILED`), 而本项目自造了 9 个（`NOT_FEASIBLE` 22 次、`PASS_WITH_*` 16 次、`NOT_SUPPORTED` 10 次、`NOT_IDENTIFIABLE` 5 次、`PREVIOUSLY_VERIFIED` 5 次、`R2_PARTIAL` 3 次、`UNESTIMABLE` 2 次、`PARTIAL_ANSWER` 2 次、`ACCEPT_WITH_CONDITIONS` 1 次，共 64 次）。⇒ 已写 `STATUS_VOCABULARY.md` 给出映射表 + 后续规则（**顶层判定只用 6 个官方词; 细分信息放附注字段**）。**历史文件不追溯重写**，避免大规模改动引入新错误 | `STATUS_VOCABULARY.md` | ✅ 已建规范（2026-12-01） |
 
+| DEC-497 | **【★ zip 00 §H 的 10 字段报告模板不合规: 6 份报告缺约 35 个字段】** `00_MASTER_AGENT_PROMPT.md` 末行要求每个任务报告含 **目标/输入/实际执行命令/版本/独立样本单位/结果/局限/异常/复核人/状态** 十字段。审计 6 份阶段报告: C210 缺 8、C211 缺 6、C212 缺 5、C213 缺 7、C217 缺 3、C218 缺 6。⇒ **不追溯改 6 份已完成报告**（有引入新错误风险），改为新建 **`outputs/TASK_REPORT_CARDS.md`** 按十字段统一补齐全部 8 个阶段（C210–C218，C216 标 `NO_GO` 未启动）。**其中「独立样本单位」与「复核人」是此前最常缺的两项** —— 已在每张卡里显式写明（如 C211「31 个 source reference，4,761 对是派生量不是 4,761 个独立实验」） | `outputs/TASK_REPORT_CARDS.md` | ✅ 已补齐（2026-12-01） |
+
 模板：日期 / 决策 / 候选方案 / 证据 / 反证 / 风险 / 谁批准 / 复查条件。

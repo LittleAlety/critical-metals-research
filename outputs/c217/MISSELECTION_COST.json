@@ -1,0 +1,332 @@
+{
+  "B0": [
+    {
+      "fold": "10",
+      "true_best_fp": "fe8eabd1c9be",
+      "pred_best_fp": "4bc33c7f1ea1",
+      "true_best_val": 0.08981316483516485,
+      "selected_true_val": 0.43701883516483514,
+      "cost": -0.3472056703296703,
+      "n_ligands": 5
+    },
+    {
+      "fold": "16",
+      "true_best_fp": "d319e1e9ebc6",
+      "pred_best_fp": "974db47a962e",
+      "true_best_val": 0.11954667032967034,
+      "selected_true_val": 1.0302803846153845,
+      "cost": -0.9107337142857141,
+      "n_ligands": 2
+    },
+    {
+      "fold": "17",
+      "true_best_fp": "2e017f70d926",
+      "pred_best_fp": "2e017f70d926",
+      "true_best_val": -0.43755121428571436,
+      "selected_true_val": -0.43755121428571436,
+      "cost": 0.0,
+      "n_ligands": 2
+    },
+    {
+      "fold": "18",
+      "true_best_fp": "55f1fea19cb6",
+      "pred_best_fp": "483254d904d5",
+      "true_best_val": -0.36679925274725267,
+      "selected_true_val": 0.27643776923076924,
+      "cost": -0.6432370219780219,
+      "n_ligands": 4
+    },
+    {
+      "fold": "2",
+      "true_best_fp": "b030b0c95421",
+      "pred_best_fp": "8f7d6a30323c",
+      "true_best_val": 0.029145850393700788,
+      "selected_true_val": 1.147404100591716,
+      "cost": -1.1182582501980152,
+      "n_ligands": 3
+    },
+    {
+      "fold": "25",
+      "true_best_fp": "704e8a2a4f49",
+      "pred_best_fp": "704e8a2a4f49",
+      "true_best_val": 0.08389271428571429,
+      "selected_true_val": 0.08389271428571429,
+      "cost": 0.0,
+      "n_ligands": 2
+    },
+    {
+      "fold": "26",
+      "true_best_fp": "9a1456964da4",
+      "pred_best_fp": "5e2f48e08b9f",
+      "true_best_val": 0.20007711111111112,
+      "selected_true_val": 0.2124483611111111,
+      "cost": -0.012371249999999973,
+      "n_ligands": 2
+    },
+    {
+      "fold": "3",
+      "true_best_fp": "2cc4afc0a4c5",
+      "pred_best_fp": "1e2d16e95cb8",
+      "true_best_val": -0.3772513928571429,
+      "selected_true_val": -0.37342474999999997,
+      "cost": -0.0038266428571429034,
+      "n_ligands": 6
+    },
+    {
+      "fold": "31",
+      "true_best_fp": "3cef1f35f682",
+      "pred_best_fp": "3cef1f35f682",
+      "true_best_val": 0.11810371978021979,
+      "selected_true_val": 0.11810371978021979,
+      "cost": 0.0,
+      "n_ligands": 2
+    },
+    {
+      "fold": "5",
+      "true_best_fp": "ec1adc5f521d",
+      "pred_best_fp": "ec1adc5f521d",
+      "true_best_val": -1.0105521428571431,
+      "selected_true_val": -1.0105521428571431,
+      "cost": 0.0,
+      "n_ligands": 2
+    },
+    {
+      "fold": "6",
+      "true_best_fp": "61e0683f847f",
+      "pred_best_fp": "d9a3b665a7a6",
+      "true_best_val": -1.153755088888889,
+      "selected_true_val": 0.3850125164835165,
+      "cost": -1.5387676053724055,
+      "n_ligands": 2
+    },
+    {
+      "fold": "9",
+      "true_best_fp": "187871b68fa3",
+      "pred_best_fp": "04db80cf2fe1",
+      "true_best_val": -0.20024428571428576,
+      "selected_true_val": -0.07959882417582417,
+      "cost": -0.12064546153846159,
+      "n_ligands": 4
+    }
+  ],
+  "B2": [
+    {
+      "fold": "10",
+      "true_best_fp": "fe8eabd1c9be",
+      "pred_best_fp": "c2a019491cd5",
+      "true_best_val": 0.08981316483516485,
+      "selected_true_val": 0.2317564175824176,
+      "cost": -0.14194325274725275,
+      "n_ligands": 5
+    },
+    {
+      "fold": "16",
+      "true_best_fp": "d319e1e9ebc6",
+      "pred_best_fp": "d319e1e9ebc6",
+      "true_best_val": 0.11954667032967034,
+      "selected_true_val": 0.11954667032967034,
+      "cost": 0.0,
+      "n_ligands": 2
+    },
+    {
+      "fold": "17",
+      "true_best_fp": "2e017f70d926",
+      "pred_best_fp": "2e017f70d926",
+      "true_best_val": -0.43755121428571436,
+      "selected_true_val": -0.43755121428571436,
+      "cost": 0.0,
+      "n_ligands": 2
+    },
+    {
+      "fold": "18",
+      "true_best_fp": "55f1fea19cb6",
+      "pred_best_fp": "5327a5fa0c62",
+      "true_best_val": -0.36679925274725267,
+      "selected_true_val": -0.0882282857142857,
+      "cost": -0.27857096703296697,
+      "n_ligands": 4
+    },
+    {
+      "fold": "2",
+      "true_best_fp": "b030b0c95421",
+      "pred_best_fp": "b030b0c95421",
+      "true_best_val": 0.029145850393700788,
+      "selected_true_val": 0.029145850393700788,
+      "cost": 0.0,
+      "n_ligands": 3
+    },
+    {
+      "fold": "25",
+      "true_best_fp": "704e8a2a4f49",
+      "pred_best_fp": "d00d7c68ce41",
+      "true_best_val": 0.08389271428571429,
+      "selected_true_val": 0.5181212500000001,
+      "cost": -0.43422853571428577,
+      "n_ligands": 2
+    },
+    {
+      "fold": "26",
+      "true_best_fp": "9a1456964da4",
+      "pred_best_fp": "5e2f48e08b9f",
+      "true_best_val": 0.20007711111111112,
+      "selected_true_val": 0.2124483611111111,
+      "cost": -0.012371249999999973,
+      "n_ligands": 2
+    },
+    {
+      "fold": "3",
+      "true_best_fp": "2cc4afc0a4c5",
+      "pred_best_fp": "a7761b4b006f",
+      "true_best_val": -0.3772513928571429,
+      "selected_true_val": -0.2984565357142857,
+      "cost": -0.07879485714285717,
+      "n_ligands": 6
+    },
+    {
+      "fold": "31",
+      "true_best_fp": "3cef1f35f682",
+      "pred_best_fp": "3cef1f35f682",
+      "true_best_val": 0.11810371978021979,
+      "selected_true_val": 0.11810371978021979,
+      "cost": 0.0,
+      "n_ligands": 2
+    },
+    {
+      "fold": "5",
+      "true_best_fp": "ec1adc5f521d",
+      "pred_best_fp": "ec1adc5f521d",
+      "true_best_val": -1.0105521428571431,
+      "selected_true_val": -1.0105521428571431,
+      "cost": 0.0,
+      "n_ligands": 2
+    },
+    {
+      "fold": "6",
+      "true_best_fp": "61e0683f847f",
+      "pred_best_fp": "d9a3b665a7a6",
+      "true_best_val": -1.153755088888889,
+      "selected_true_val": 0.3850125164835165,
+      "cost": -1.5387676053724055,
+      "n_ligands": 2
+    },
+    {
+      "fold": "9",
+      "true_best_fp": "187871b68fa3",
+      "pred_best_fp": "6dc656433c34",
+      "true_best_val": -0.20024428571428576,
+      "selected_true_val": 0.27287102197802193,
+      "cost": -0.4731153076923077,
+      "n_ligands": 4
+    }
+  ],
+  "B3": [
+    {
+      "fold": "10",
+      "true_best_fp": "fe8eabd1c9be",
+      "pred_best_fp": "c2a019491cd5",
+      "true_best_val": 0.08981316483516485,
+      "selected_true_val": 0.2317564175824176,
+      "cost": -0.14194325274725275,
+      "n_ligands": 5
+    },
+    {
+      "fold": "16",
+      "true_best_fp": "d319e1e9ebc6",
+      "pred_best_fp": "d319e1e9ebc6",
+      "true_best_val": 0.11954667032967034,
+      "selected_true_val": 0.11954667032967034,
+      "cost": 0.0,
+      "n_ligands": 2
+    },
+    {
+      "fold": "17",
+      "true_best_fp": "2e017f70d926",
+      "pred_best_fp": "2e017f70d926",
+      "true_best_val": -0.43755121428571436,
+      "selected_true_val": -0.43755121428571436,
+      "cost": 0.0,
+      "n_ligands": 2
+    },
+    {
+      "fold": "18",
+      "true_best_fp": "55f1fea19cb6",
+      "pred_best_fp": "5327a5fa0c62",
+      "true_best_val": -0.36679925274725267,
+      "selected_true_val": -0.0882282857142857,
+      "cost": -0.27857096703296697,
+      "n_ligands": 4
+    },
+    {
+      "fold": "2",
+      "true_best_fp": "b030b0c95421",
+      "pred_best_fp": "b030b0c95421",
+      "true_best_val": 0.029145850393700788,
+      "selected_true_val": 0.029145850393700788,
+      "cost": 0.0,
+      "n_ligands": 3
+    },
+    {
+      "fold": "25",
+      "true_best_fp": "704e8a2a4f49",
+      "pred_best_fp": "d00d7c68ce41",
+      "true_best_val": 0.08389271428571429,
+      "selected_true_val": 0.5181212500000001,
+      "cost": -0.43422853571428577,
+      "n_ligands": 2
+    },
+    {
+      "fold": "26",
+      "true_best_fp": "9a1456964da4",
+      "pred_best_fp": "5e2f48e08b9f",
+      "true_best_val": 0.20007711111111112,
+      "selected_true_val": 0.2124483611111111,
+      "cost": -0.012371249999999973,
+      "n_ligands": 2
+    },
+    {
+      "fold": "3",
+      "true_best_fp": "2cc4afc0a4c5",
+      "pred_best_fp": "a7761b4b006f",
+      "true_best_val": -0.3772513928571429,
+      "selected_true_val": -0.2984565357142857,
+      "cost": -0.07879485714285717,
+      "n_ligands": 6
+    },
+    {
+      "fold": "31",
+      "true_best_fp": "3cef1f35f682",
+      "pred_best_fp": "467d4af6a456",
+      "true_best_val": 0.11810371978021979,
+      "selected_true_val": 0.23696327472527476,
+      "cost": -0.11885955494505497,
+      "n_ligands": 2
+    },
+    {
+      "fold": "5",
+      "true_best_fp": "ec1adc5f521d",
+      "pred_best_fp": "ec1adc5f521d",
+      "true_best_val": -1.0105521428571431,
+      "selected_true_val": -1.0105521428571431,
+      "cost": 0.0,
+      "n_ligands": 2
+    },
+    {
+      "fold": "6",
+      "true_best_fp": "61e0683f847f",
+      "pred_best_fp": "61e0683f847f",
+      "true_best_val": -1.153755088888889,
+      "selected_true_val": -1.153755088888889,
+      "cost": 0.0,
+      "n_ligands": 2
+    },
+    {
+      "fold": "9",
+      "true_best_fp": "187871b68fa3",
+      "pred_best_fp": "6dc656433c34",
+      "true_best_val": -0.20024428571428576,
+      "selected_true_val": 0.27287102197802193,
+      "cost": -0.4731153076923077,
+      "n_ligands": 4
+    }
+  ]
+}
