@@ -138,16 +138,16 @@ def compute_metrics(y_true, y_pred):
     }
 
 # 按 group_id 划分
-group_to_indices = {gid: df.index[df['group_id'] == gid].tolist() 
-                    for gid in df['group_id'].unique()}
+group_to_indices = {gid: pairs_df.index[pairs_df['group_id'] == gid].tolist() 
+                    for gid in pairs_df['group_id'].unique()}
 
 results = []
 
 for group_id, test_idx in group_to_indices.items():
-    train_idx = [i for i in df.index if i not in test_idx]
+    train_idx = [i for i in pairs_df.index if i not in test_idx]
     
-    train_df = df.loc[train_idx]
-    test_df = df.loc[test_idx]
+    train_df = pairs_df.loc[train_idx]
+    test_df = pairs_df.loc[test_idx]
     
     if len(test_df) < 2:
         continue
