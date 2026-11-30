@@ -1,12 +1,16 @@
 {
-  "icc": 1.0,
-  "var_between": 0.8315642836932035,
-  "var_within": 0.0,
-  "MS_between": 23.926372344445355,
-  "MS_within": 0.0,
-  "n0": 28.772727272727273,
-  "k_groups": 22,
-  "n_total": 633,
-  "df_between": 21,
-  "df_within": 611
+ "icc": 0.471638,
+ "var_between": 0.840198,
+ "var_within": 0.94125,
+ "MS_between": 23.926372,
+ "MS_within": 0.94125,
+ "n0": 27.356804,
+ "k_groups": 22,
+ "n_total": 633,
+ "df_between": 21,
+ "df_within": 611,
+ "note": "corrected by Lead 2026-12-01; prior version had MS_within=0.0 (bug). Formula: var_b=(MS_b-MS_w)/n0",
+ "reference": {
+  "D16_full_dataset_ICC": 0.4919
+ }
 }
