@@ -1,0 +1,12 @@
+{
+  "icc": 1.0,
+  "var_between": 0.8315642836932035,
+  "var_within": 0.0,
+  "MS_between": 23.926372344445355,
+  "MS_within": 0.0,
+  "n0": 28.772727272727273,
+  "k_groups": 22,
+  "n_total": 633,
+  "df_between": 21,
+  "df_within": 611
+}
