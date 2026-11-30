@@ -8,17 +8,28 @@
 ## Executive Summary
 
 C218 searched for three types of external validation data:
-- **T1 (highest priority):** Matched linker series (malonamide vs diglycolamide with same R groups, MW diff ≈ 1.97)
+- **T1 (highest priority):** Matched linker series — **T1a** = chain extension (MW diff ≈ +30, e.g. MA→DOODA); **T1b** = single-atom replacement (MW diff ≈ +1.97, e.g. CH₂→O)
 - **T2:** Independent Nd/Dy logα sources (DOI ≠ 10.1021/jacsau.2c00122)
-- **T3:** Real mixed feed data (single vs mixed four-value comparison)
+- **T3:** Real mixed feed data — **single_mixed_match** (四值齐备：D_A(single), D_B(single), D_A(mixed), D_B(mixed))
 
-**Result:** Found 1 OA preprint for T2; T1 candidates exist but are paywalled; T3 not found yet.
+**Result:** 
+- T1a candidates identified but inaccessible (paywalled); T1b **does not exist** in diamide family
+- T2: 1 OA preprint (SSRN) verified but precipitation-based, not LLE
+- T3: **NOT_FOUND** — no papers satisfy single_mixed_match 判据
 
 ---
 
 ## T1: Matched Linker Series
 
-### Ideal Candidate Identified
+### Chemistry Correction (2026-11-30)
+
+> **T1a (Chain Extension):** Malonamide → DOODA inserts −CH₂−O−, MW diff = **+30.026**
+> **T1b (Single-Atom Replacement):** −CH₂− → −O− in diamide bridge would give anhydride R₂N−CO−O−CO−NR₂, which **does not exist** as stable diamide
+>
+> **结论：在二酰胺家族里，T1b 化学上不存在。** 可行替代是 `−CH₂− / −O− / −S−` 同骨架系列，但那需要另外检索。
+
+### T1a Candidate (Chain Extension)
+
 | Property | Value |
 |----------|-------|
 | DOI | `10.1081/sei-120030389` |
@@ -27,25 +38,27 @@ C218 searched for three types of external validation data:
 | Authors | Hirokazu Narita, Tsuyoshi Yaita, Shoichi Tachimori (JAEA) |
 | Matched Pair | MA (R2N-CO-CH2-CO-NR2) vs DOODA (R2N-CO-CH2-O-CH2-CO-NR2) |
 | R Groups | N,N'-dimethyl-N,N'-diphenyl on both |
-| MW Diff | ~1.97 (CH2 vs O) |
+| MW Diff | **+30.026** (插入 −CH₂−O−) |
+| rot_diff | +2 |
 
-**Status:** CLOSED access. Narita 2004 is the ideal matched pair but requires institutional access or author contact.
+**Status:** BLOCKED (Taylor & Francis paywall)
 
 ### Other T1 Candidates
-| DOI | Title | Status |
-|-----|-------|--------|
-| 10.1080/07366290701285512 | Malonamide mixtures with dialkylphosphoric acid (2007) | BLOCKED - T&F |
-| 10.1016/j.hydromet.2017.02.012 | Synergistic malonamide/phosphoric acid (2017) | OA candidate - verify access |
-| 10.1039/d5qi01056j | Phenanthroline diamide (2025) | BLOCKED - RSC |
+
+| DOI | Title | Status | mw_diff | Reason |
+|-----|-------|--------|---------|--------|
+| 10.1080/07366290701285512 | Malonamide mixtures with dialkylphosphoric acid (2007) | BLOCKED - T&F | NOT_A_MATCHED_PAIR | 协同体系，非 MA vs DOODA |
+| 10.1016/j.hydromet.2017.02.012 | Synergistic malonamide/phosphoric acid (2017) | OA_CANDIDATE | NOT_A_MATCHED_PAIR | 协同体系，非 MA vs DOODA |
+| 10.1039/d5qi01056j | Phenanthroline diamide (2025) | OA_CANDIDATE | DIFFERENT_SCAFFOLD | 芳香二酰胺，与 DGA 骨架不同 |
 
 ---
 
 ## T2: Independent Nd/Dy logα Sources
 
 ### Verified Candidates
-| DOI | Title | Year | Access | Source Group |
-|-----|-------|------|--------|--------------|
-| 10.2139/ssrn.6838143 | Additive-Free Nd-Dy Separation in Ethanol-Water System via Coordination Control | 2026 | OA | SSRN preprint |
+| DOI | Title | Year | Access | Source Group | Data Type |
+|-----|-------|------|--------|--------------|-----------|
+| 10.2139/ssrn.6838143 | Additive-Free Nd-Dy Separation in Ethanol-Water System via Coordination Control | 2026 | OA (SSRN) | SSRN preprint | **PRECIPITATION** — not extraction |
 | 10.1016/j.seppur.2017.09.062 | Separation process of dysprosium and neodymium from waste neodymium magnet | 2017 | BLOCKED | Elsevier |
 | 10.1016/j.mineng.2017.12.018 | Separation of neodymium and dysprosium from nitrate solutions by solvent extraction with Cyanex272 | 2018 | BLOCKED | Elsevier |
 | 10.1021/acs.jpcb.6b09450 | Selective Crystallization of Phosphoester Coordination Polymer for Nd/Dy Separation | 2016 | BLOCKED | ACS |
@@ -56,17 +69,28 @@ C218 searched for three types of external validation data:
 
 ## T3: Mixed Feed Single vs Mixed Data
 
-**Challenge:** T3 requires a very specific experimental design where the same extraction system is tested with:
-1. Single metal solutions (each metal individually)
-2. Mixed metal solutions (multiple metals competing)
-3. Reported D/logD values for both conditions
+### T3 判据 (Single_Mixed_Match)
 
-**Search Result:** No papers found matching this exact design in initial searches. Most papers report either:
-- Single-metal isotherms only
-- Multi-metal separation factors
-- Precipitation (not solvent extraction D values)
+同一篇论文必须同时报告：
+1. **金属 A 单独存在时的 D_A（single）**
+2. **金属 B 单独存在时的 D_B（single）**
+3. **A、B 同时存在时的 D_A（mixed）**
+4. **A、B 同时存在时的 D_B（mixed）**
 
-**Next Steps:** 
+四值齐备才能算 `single_mixed_match`。**只有 separation factor 或只有 mixed 条件的不算。**
+
+### Search Result: **NOT_FOUND**
+
+| DOI | Title | Year | Status | Reason |
+|-----|-------|------|--------|--------|
+| 10.1039/d4gc01089b | Hanada 2024 DES | 2024 | NOT_FOUND | 报告 E% 和 SF，无 single-vs-mixed 四值 |
+| 10.1021/acs.inorgchem.5c03477 | Shapiro 2026 DOTAM | 2025 | NOT_FOUND | 配位化学/晶体学研究，非萃取实验 |
+
+**Key Finding:** 在现有文献中，**未找到**同时报告 single 和 mixed 条件下 per-metal D 值的论文。
+
+**这符合 C212 预期结果**（现存数据中 T3 = 0 条），不是失败。
+
+### Next Steps
 - Search for "competition" or "interference" in lanthanide extraction
 - Check if D16 source (jacsau.2c00122) has mixed-feed experiments that weren't extracted
 - Look for thesis dissertations which often include comprehensive comparison data

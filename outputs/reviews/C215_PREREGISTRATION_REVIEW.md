@@ -615,3 +615,31 @@ print(nd_dy[['ligand_fp','log_alpha_A_over_B']])  # Shows opposite signs
 df = pd.read_excel('datasets/raw/D16/au2c00122_si_002.xlsx', sheet_name='training set')
 print(df['fr_ether'].value_counts())  # Shows 0:693, 1:478, 2:2, etc.
 ```
+
+---
+
+## Appendix: v1 错误更正（2026-11-30）
+
+**原 v1 §2.2 错误**：
+
+> 「4 个共有来源中 Nd/Dy 配对数 = 0（Ref 5: 0 对、Ref 21: 0 对、Ref 25: 0 对、Ref 45: 0 对）」
+
+**独立核验**（取数命令）：
+
+```bash
+"$PY" -c "import csv,io;[print(p['reference'],p['pair_tier']) for p in csv.DictReader(io.open('outputs/c211/PAIRS_REBUILT.csv',encoding='utf-8-sig')) if p['reference'] in {'5','21','25','45'} and p['metal_A']=='Nd' and p['metal_B']=='Dy']"
+```
+
+**实际值**：
+
+| 来源 | Nd/Dy STRICT | Nd/Dy METADATA |
+|---|---:|---:|
+| ref=5 | **2** | 0 |
+| ref=21 | **1** | 0 |
+| ref=25 | 0 | 0 |
+| ref=45 | 0 | **11** |
+
+**总计：14 对，不是 0。**
+
+v1 结论方向正确（「不可识别」），但事实描述错误。已更正。
+

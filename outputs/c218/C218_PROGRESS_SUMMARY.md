@@ -16,13 +16,27 @@ C218 searched for three types of external validation data to break the D16 singl
 
 ## T1: Matched Linker Series (malonamide vs diglycolamide)
 
-### Status: BLOCKED — No accessible data
+### Status: **CHEMISTRY CORRECTION APPLIED** — BLOCKED — No accessible data
 
-**Ideal Candidate:**
+> ⚠️ **CRITICAL CORRECTION (2026-11-30):** The Narita 2004 MA→DOODA transformation was initially classified as "single-atom replacement (CH₂ vs O, MW diff ~1.97)". This is **WRONG**. 
+>
+> **Actual transformation:** Malonamide → DOODA is **chain extension** inserting −CH₂−O− into the diamide backbone:
+> - MA: R₂N−CO−CH₂−CO−NR₂ (MW ~275)
+> - DOODA: R₂N−CO−CH₂−**O**−CH₂−CO−NR₂ (MW ~305)
+> - MW difference: **+30.03**, rotational difference: **+2**
+>
+> True single-atom replacement (−CH₂− → −O−) in a diamide would give an **anhydride** (R₂N−CO−O−CO−NR₂), which **does not exist** as a stable diamide. See `SOURCE_NOTES/T1b_matched_pair_correction.md` for full analysis.
+
+**T1a Candidate (Chain Extension):**
 - **Narita 2004** (`10.1081/sei-120030389`): MA vs DOODA with same R groups (N,N'-dimethyl-N,N'-diphenyl)
-- MW diff = 1.97 (CH₂ vs O)
+- MW diff = **+30.026**（插入 −CH₂−O−，非单原子替换）
 - **Access:** CLOSED — Taylor & Francis paywall
 - **Alternative routes:** JAEA institutional repository, author contact (Hirokazu Narita, AIST)
+
+**T1b Candidate Search (Single-Atom Replacement):**
+- Searching for CH₂/O/S replacement in **non-diamide scaffolds**: crown ethers, thioethers, etc.
+- **Thiodiglycolamide (TDGA):** R₂N−CO−CH₂−**S**−CH₂−CO−NR₂ exists but full data not yet found
+- See `EXTERNAL_SOURCES.csv` for current candidates
 
 **Other Candidates:**
 - `10.1080/07366290701285512` — BLOCKED (T&F)
@@ -30,10 +44,10 @@ C218 searched for three types of external validation data to break the D16 singl
 - `10.1039/d5qi01056j` — BLOCKED (RSC, NO_PMCID)
 
 ### Why T1 Matters
-Malonamide (R2N-CO-CH2-CO-NR2) vs diglycolamide (R2N-CO-CH2-O-CH2-CO-NR2) is the cleanest matched pair for testing H_ether:
-- Same backbone length
-- Only difference: central atom (CH2 vs O)
-- Exactly what W34 requires for "near scaffold, -CH2- vs -O-"
+The ideal matched pair for testing H_ether would have:
+- Same backbone except one atom change (C→O or C→S)
+- **T1a reality:** Chain extension (MA→DOODA) tests incremental spacer effect
+- **T1b search:** Still seeking true single-atom replacement in alternative scaffolds
 
 ---
 
@@ -45,39 +59,36 @@ Malonamide (R2N-CO-CH2-CO-NR2) vs diglycolamide (R2N-CO-CH2-O-CH2-CO-NR2) is the
 
 | DOI | Title | Year | Access | Relevance |
 |-----|-------|------|--------|-----------|
-| `10.2139/ssrn.6838143` | Additive-Free Nd-Dy Separation in Ethanol-Water System | 2026 | OA (SSRN) | Coordination control, not extraction |
+| `10.2139/ssrn.6838143` | Additive-Free Nd-Dy Separation in Ethanol-Water System | 2026 | OA (SSRN) | **PRECIPITATION** — not extraction |
 | `10.1016/j.seppur.2017.09.062` | Separation of Nd/Dy from waste magnets | 2017 | BLOCKED (Elsevier) | Solvent extraction, Cyanex272 |
 | `10.1016/j.mineng.2017.12.018` | Nd/Dy separation from nitrate solutions | 2018 | BLOCKED (Elsevier) | Same author as T1 candidate |
 | `10.1021/acs.jpcb.6b09450` | Selective crystallization for Nd/Dy separation | 2016 | BLOCKED (ACS) | Precipitation, not extraction |
 
-**Key Finding:** The SSRN preprint (2026) is the only currently accessible Nd/Dy separation source, but it's a coordination chemistry study, not solvent extraction.
+**Key Finding:** 
+- **SSRN preprint (2026):** Only accessible Nd/Dy separation source, but it's **precipitation-based** (coordination control → selective crystallization), NOT liquid-liquid extraction.
+- **No accessible T2 sources:** All solvent extraction Nd/Dy logα data is paywalled.
+- **Implication:** Cannot validate D16 Nd/Dy selectivity patterns with external LLE data.
 
 ---
 
 ## T3: Mixed Feed Single vs Mixed Data
 
-### Status: **STRONG CANDIDATE FOUND**
+### Status: **NOT_FOUND** — T3 判据未满足
 
-**Hanada 2024** (`10.1039/d4gc01089b`, Green Chem 26:9671-9675)
+> **T3 正确判据**（single_mixed_match）：同一篇论文必须同时报告
+> ① 金属 A 单独存在时的 D_A（single）
+> ② 金属 B 单独存在时的 D_B（single）
+> ③ A、B 同时存在时的 D_A 和 D_B（mixed）
+> 四值齐备才能算 `single_mixed_match`。只有 separation factor 或只有 mixed 条件的不算。
 
-**Why This Is Perfect for T3:**
+**Candidates Evaluated:**
 
-1. **Direct comparison:** LLE (single metal) vs dissolution (mixed metal oxides)
-2. **Separation factors reported:** SF_Nd/Dy = 4.0 (LLE) vs SF_Nd/Dy = 936 (dissolution)
-3. **Same metals:** Nd and Dy tested in both systems
-4. **Independent of D16:** Uses deep eutectic solvents (DES), completely different chemistry
-5. **OA:** Full text available in Europe PMC (PMC13725688)
+| DOI | Title | Status | Reason |
+|-----|-------|--------|--------|
+| `10.1039/d4gc01089b` | Hanada 2024 DES | NOT_FOUND | DES 体系，报告 E% 和 SF，无 single-vs-mixed 四值 |
+| `10.1021/acs.inorgchem.5c03477` | Shapiro 2026 DOTAM | NOT_FOUND | 配位化学/晶体学研究，非萃取实验 |
 
-**Data Points:**
-- LLE: E% for Nd(III), Dy(III), Fe(III), Co(II) at pH 1-3
-- Dissolution: Nd₂O₃, Dy₂O₃, Fe₂O₃, CoO in HBTA/TBPO with additives
-- SF values: Dy/Co = 785, Nd/Co = 312, Nd/Dy = 936 (with acetic acid)
-
-**Limitations:**
-1. Non-traditional extraction system (DES)
-2. Only 4 metals (not full lanthanide series)
-3. Some data in supplementary figures (S1-S6)
-4. D values not explicitly reported (E% and SF only)
+**Key Finding:** 在现有文献中，**未找到**同时报告 single 和 mixed 条件下 per-metal D 值的论文。这符合 C212 的预期结果（现存数据中 T3 = 0 条），不是失败。
 
 ---
 
@@ -100,17 +111,60 @@ If T1 data remains inaccessible, C218 documents:
 
 | File | Status | Notes |
 |------|--------|-------|
-| `EXTERNAL_SOURCES.csv` | ✅ Updated | 10 candidates (4 T1, 4 T2, 2 T3) |
+| `EXTERNAL_SOURCES.csv` | ✅ **FINAL** | 11 candidates; corrected T1a/T1b classification; mw_diff 列填满；T3 标记为 NOT_FOUND |
 | `BLOCKED_LOG.md` | ✅ Created | Access barriers documented |
-| `C218_SEARCH_REPORT.md` | ✅ Created | Initial search report |
-| `SOURCE_NOTES/T3_Hanada2024.md` | ✅ Created | Detailed analysis of key T3 candidate |
-| `C218_PROGRESS_SUMMARY.md` | ✅ Created | This file |
+| `C218_SEARCH_REPORT.md` | ✅ Updated | 补 T3 判据与 T1a/T1b 化学区别 |
+| `SOURCE_NOTES/T1a_malonamide_dooda.md` | ✅ **NEW** | T1a 详细分析 |
+| `SOURCE_NOTES/T1b_matched_pair_correction.md` | ✅ **FINAL** | 化学修正文档 |
+| `C218_PROGRESS_SUMMARY.md` | ✅ **FINAL** | 本文件 |
 
 ---
 
-## Next Actions
+## Summary of Findings
 
-1. Extract numeric SF/E% values from Hanada 2024 supplementary figures
-2. Attempt to access Narita 2004 via institutional repository
-3. Search for additional T2 candidates with full lanthanide D series
-4. Continue T3 search for papers with explicit single-vs-mixed D comparisons
+### ❌ T3: Mixed Feed Validation
+- **T3 = NOT_FOUND:** 未找到同时报告 single 和 mixed 条件下 per-metal D 值的论文
+- 这符合 C212 预期结果（现存数据中 T3 = 0 条）
+- Hanada 2024 是 DES 体系，报告 E% 和 SF，不满足 single_mixed_match 判据
+
+### ❌ T1: Matched Pair Validation  
+- **Chemistry correction applied:** MA→DOODA is chain extension (T1a), not single-atom replacement
+- **True T1b does not exist** in diamide family (would require anhydride)
+- 3 个 T1a 候选中，2 个为协同体系（NOT_A_MATCHED_PAIR），1 个为不同骨架（DIFFERENT_SCAFFOLD）
+
+### ❌ T2: Independent Nd/Dy logα
+- **SSRN 6838143** verified: precipitation-based, NOT LLE
+- No accessible sources for external Nd/Dy logα validation
+
+### 最诚实的结论
+> **在二酰胺家族里，「只差一个桥原子」的 matched pair 在化学上不存在。**
+> 可行的替代是 `−CH₂− / −O− / −S−` 同骨架系列，但那需要另外检索。
+
+---
+
+## Final Deliverables
+
+| File | Status | Contents |
+|------|--------|----------|
+| `EXTERNAL_SOURCES.csv` | ✅ **COMPLETE** | 12 candidates; T1a (Narita 2004, mw_diff=+30.026); T1b (NOT_FOUND); T1其他 (NOT_A_MATCHED_PAIR/DIFFERENT_SCAFFOLD); T2 (SSRN 6838143, precipitation-based); T3 (NOT_FOUND) |
+| `C218_PROGRESS_SUMMARY.md` | ✅ **COMPLETE** | MW diff corrected to +30.026; T3 = NOT_FOUND; 最诚实结论 |
+| `C218_SEARCH_REPORT.md` | ✅ **COMPLETE** | T3 判据、T1a/T1b 化学区别、更新后的候选列表 |
+| `BLOCKED_LOG.md` | ✅ **COMPLETE** | SSRN 标记为 precipitation-based; T3 = NOT_FOUND |
+| `SOURCE_NOTES/T1a_malonamide_dooda.md` | ✅ **NEW** | Narita 2004 详细分析 |
+| `SOURCE_NOTES/T1a_mixture_phosphoric.md` | ✅ **NEW** | 协同体系分析 (NOT_A_MATCHED_PAIR) |
+| `SOURCE_NOTES/T1a_phenanthroline_diamide.md` | ✅ **NEW** | 芳香二酰胺分析 (DIFFERENT_SCAFFOLD) |
+| `SOURCE_NOTES/T1b_matched_pair_correction.md` | ✅ **COMPLETE** | 化学修正文档 |
+| `SOURCE_NOTES/SSRN_6838143.md` | ✅ **NEW** | SSRN 论文验证 (precipitation-based) |
+| `SOURCE_NOTES/T3_criteria.md` | ✅ **NEW** | single_mixed_match 判据 |
+
+---
+
+## Honest Conclusion
+
+> **在二酰胺家族里，「只差一个桥原子」的 matched pair 在化学上不存在。**
+> 
+> Malonamide → DOODA 是链延长（+30.026 Da），不是单原子替换。
+> 
+> 真正的单原子替换（CH₂ → O）会产生酸酐（anhydride），这在化学上不稳定，无法作为萃取剂。
+> 
+> **可行的替代：** 搜索 `−CH₂− / −O− / −S−` 同骨架系列（冠醚、硫醚等），但那需要另外检索策略。
