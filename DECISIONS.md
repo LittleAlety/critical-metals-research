@@ -545,4 +545,6 @@
 
 | DEC-492 | **【★ 重读 zip 发现 C217 还有三项指标从未做过】** `03_PROMPTS/04_C217_CONDITION_RESPONSE_MODEL.md` 的「目标与指标」要求: ①MAE/RMSE/Bias/方向/校准/PI覆盖/拒绝率/适用域 ✅ 已做 ②结构×条件**交互项的效应区间** ⚠️ 只有 B4 的 MAE, **未给交互项本身的区间** ③**条件响应曲线的留出区间预测误差** ❌ 未做 ④**决策指标: 候选排序稳定性 / 误选成本 / 窗口误差** ❌ 未做。⇒ **这是本阶段唯一剩下的实质缺口, 不是维护性工作**。已委派 auditor 补做三项 + 交互项区间, 交付 `RESPONSE_CURVES.csv` / `DECISION_METRICS.csv` / `C217_METRICS_ADDENDUM.md` | zip prompt C217 | 已派（2026-12-01） |
 
+| DEC-493 | **【★ zip 合规扫描: 24 项点名交付物, 0 项实质缺失】** 系统性扫 `03_PROMPTS/*.md` 里所有 `交付：` 行点名的 24 个文件, 与 `outputs/` 实际文件比对。发现 3 处不符: ①`CONDITION_KEY_TESTS.py` 实为 `.md`（脚本在 `scripts/c210_key_tests.py`）②`PAIR_VALIDATION.py` 实为 `.md`（脚本在 `scripts/c211_validate.py`）③`SOURCE_NOTES/` 报缺失 —— **但复查后确认它属 C213 不在 C210**, `outputs/c213/SOURCE_NOTES/` 已有 G1–G6.md ✅。⇒ ①② 已修: 写 `scripts/sync_py_deliverables.py` 把权威脚本**复制**为交付副本（副本头部注明「权威版本在 scripts/」），并用 `py_compile` 校验语法通过。**复扫: 24 项中点名文件仅剩 `SOURCE_NOTES/`（已在 c213 满足）** | `scripts/sync_py_deliverables.py`; 本会话扫描 | ✅ 已修（2026-12-01） |
+
 模板：日期 / 决策 / 候选方案 / 证据 / 反证 / 风险 / 谁批准 / 复查条件。
