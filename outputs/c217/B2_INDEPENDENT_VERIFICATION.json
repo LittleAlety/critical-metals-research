@@ -1,0 +1,29 @@
+{
+  "model": "B2",
+  "split": "leave-one-source-group-out",
+  "n_folds": 31,
+  "n_total": 4761,
+  "n_nonzero": 4593,
+  "n_zero": 168,
+  "mae_mean": 0.6588195014435385,
+  "mae_std": 0.4775735343510975,
+  "rmse_mean": 0.7655708683852106,
+  "bias_mean": -0.12055677241519183,
+  "direction_acc_mean": 0.6858715259117721,
+  "direction_acc_std": 0.2481756162666758,
+  "confusion_matrix": {
+    "tn": 1827,
+    "fp": 503,
+    "fn": 900,
+    "tp": 1363
+  },
+  "precision": 0.7304394426580921,
+  "recall": 0.6022978347326557,
+  "f1": 0.6602082828772099,
+  "global_majority_baseline": 0.5072937078162421,
+  "oracle_within_source_upper_bound": 0.7986657631501598,
+  "auditor_mae": 0.6588,
+  "auditor_direction_acc": 0.686,
+  "mae_diff": 1.950144353846106e-05,
+  "direction_acc_diff": -0.0001284740882279145
+}

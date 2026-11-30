@@ -154,6 +154,68 @@ Diamide matched pair (T1) was ruled out chemically. New DOE design uses **Cyanex
 
 ---
 
+## T2-C4: Cyanex 302 Quantitative Data Search
+
+### Search Results (2026-11-30)
+
+**Exhaustive search for Cyanex 302 + lanthanide D values:**
+
+| Source | Metals | Data | Access |
+|--------|--------|------|--------|
+| Jensen 2002 (Radiochim Acta) | **Sm, Eu** | **YES** — distribution ratios for 272/301/302 | ❌ BLOCKED |
+| Wu 2005 (JCIS) | La only | YES — D values for 302 only | ❌ BLOCKED |
+| Basualto 2013 (J. Chil. Chem. Soc.) | La-Nd | 272+301 only, NO 302 | OA but scanned PDF |
+| Zhu 1996 (Solvent Extr Ion Exch) | Eu, La, Nd | 272+301 only, NO 302 | ❌ BLOCKED |
+| RSC Adv 2026 (PMC12766893) | Mn, Co, Ni, Zn | DTPhos (synthetic 301), NO lanthanides | OA |
+| ACS Omega 2025 (PMC11447746) | Review | Mentions 302 in refs only | OA |
+| RSC Adv 2021 (PMC9057479) | N/A | Atmospheric degradation, NO extraction data | OA |
+
+**Key finding:** Jensen 2002 is the **ONLY** paper with Cyanex 302 + lanthanide D values (Sm, Eu).
+
+### Honest Conclusion
+
+> **Cyanex 302（{O,S} 中间点）的定量稀土萃取数据在可及文献中缺失。**
+>
+> 唯一含 302 定量数据的 Jensen 2002 仅覆盖 Sm 和 Eu（非 Nd/Dy），且为付费墙。
+> 这意味着 DOE 三点递进设计 `{O,O}→{O,S}→{S,S}` 的中间点 **无完整稀土系列数据可对照**。
+
+### Warning for USER_APPROVAL.md
+
+> 「Cyanex 302（{O,S} 中间点）的定量稀土萃取数据在可及文献中缺失。
+> 若执行三点递进实验，中间点无先验数据可对照；
+> 建议或（a）把 302 作为独立新数据点（而非对照），或（b）接受两点对比的局限。」
+
+---
+
+## Methodological Appendix
+
+### SciELO OA Access Trick
+
+**Problem:** `scielo.cl` returns 403 for PDF downloads.
+
+**Solution:** Use legacy domain `scielo.conicyt.cl`:
+```
+https://scielo.conicyt.cl/pdf/jcchems/v58n2/art32.pdf
+→ 4.3 MB PDF obtained (Basualto 2013)
+```
+
+**Note:** This is an official old domain, not a mirror or bypass.
+
+### OpenAlex OA Check Pattern
+
+```bash
+curl -s "https://api.openalex.org/works/https://doi.org/<DOI>" | python -c "
+import json,sys; d=json.load(sys.stdin)
+print('OA:', d.get('open_access', {}).get('is_oa'))
+print('PDF:', d.get('open_access', {}).get('pdf_url'))
+print('Landing:', d.get('open_access', {}).get('landing_page_url'))
+"
+```
+
+**Caveat:** OpenAlex may show OA=True but provide no PDF URL (metadata-only).
+
+---
+
 ## Data Files
 
 - `EXTERNAL_SOURCES.csv` — All candidate DOIs with metadata

@@ -1,0 +1,11 @@
+C217 §四 诊断结论
+=================
+
+Pearson r = 0.7072, p = 0.0000
+Spearman ρ = 0.3485, p = 0.0547
+
+Sources with extrapolation: 5/31
+Mean MAE degradation (B3-B2) for extrapolated sources: 0.8338
+Mean MAE degradation (B3-B2) for non-extrapolated sources: 0.0227
+
+Conclusion: STRUCTURAL_EXTRAPOLATION: 条件外推与 MAE 恶化显著相关，B3 变差是结构性外推

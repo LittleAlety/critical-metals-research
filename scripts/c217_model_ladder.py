@@ -297,6 +297,11 @@ def run_cv(X, model_name, split_name, split_dict, y_full, refs_full):
         all_train_idx.extend(train_idx)
         all_test_idx.extend(test_idx)
     
+    # 保存 per-fold 结果用于诊断
+    if split_name == 'leave-one-source-group-out':
+        with open(OUT_DIR / f'folds_{model_name}_{split_name.replace("-", "_")}.json', 'w', encoding='utf-8') as f_fold:
+            json.dump(fold_results, f_fold, indent=2, ensure_ascii=False)
+
     # 汇总
     mae_vals = [r['MAE'] for r in fold_results]
     rmse_vals = [r['RMSE'] for r in fold_results]

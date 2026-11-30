@@ -40,3 +40,39 @@
 **下一步：**
 - 搜索 "competition" 或 "interference" 研究
 - 检查 D16 原始数据是否有未提取的 mixed-feed 实验
+
+---
+
+## ⚠️ Critical Gap: Cyanex 302 ({O,S}) Quantitative Data Missing
+
+**Context:** DOE design uses `{O,O} → {O,S} → {S,S}` progression:
+- Cyanex 272: {O,O} — data abundant
+- **Cyanex 302: {O,S} — quantitative lanthanide data MISSING**
+- Cyanex 301: {S,S} — data abundant
+
+**The ONLY paper with Cyanex 302 + lanthanide D values:**
+- **Jensen 2002** (`10.1524/ract.2002.90.4_2002.205`)
+- Tests: Sm, Eu (not Nd/Dy)
+- Data: Distribution ratios for 272, 301, 302
+- Status: **BLOCKED** (Radiochimica Acta paywall, De Gruyter)
+- OpenAlex: OA=False, no OA locations found
+
+**Why this is critical:**
+Without 302 data, the three-point DOE progression cannot be anchored at the {O,S} intermediate. The design would degrade to a two-point comparison ({O,O} vs {S,S}), losing the ability to test monotonicity of the O→S substitution effect.
+
+---
+
+## Cyanex 302 Search Summary
+
+| Paper | Metals | 302 Data | Access | Verdict |
+|-------|--------|----------|--------|---------|
+| Jensen 2002 | Sm, Eu | YES | BLOCKED | Critical gap |
+| Wu 2005 | La only | YES | BLOCKED | Partial (La only) |
+| Basualto 2013 | La-Nd | NO | OA_SCANNED | 272+301 only |
+| Zhu 1996 | Eu, La, Nd | NO | BLOCKED | 272+301 only |
+| RSC Adv 2026 | Mn, Co, Ni, Zn | NO | OA | Wrong metals |
+
+**Honest conclusion:**
+> **Cyanex 302（{O,S} 中间点）的定量稀土萃取数据在可及文献中缺失。**
+> 若执行三点递进实验，中间点无先验数据可对照；
+> 建议或（a）把 302 作为独立新数据点（而非对照），或（b）接受两点对比的局限。
