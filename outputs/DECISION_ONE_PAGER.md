@@ -195,4 +195,4 @@ MIDOA（桥 `−N(CH₃)−`）在酸性下**会质子化**，机理从络合变
 ---
 
 *本文件是决策辅助，不是实验指令。`STATUS: PROPOSAL — 未经用户批准，不得执行`*
-*详细依据：`outputs/c218/`（提案与 DOE）、`outputs/c217/`（模型阶梯）、`outputs/V21_CLOSING_REPORT.md`（结项报告）*
+*详细依据：**`outputs/R41_R67_SYNTHESIS.md`（27 轮分析的单一入口）**、`outputs/c218/`（提案与 DOE）、`outputs/c217/`（模型阶梯）、`outputs/V21_CLOSING_REPORT.md`（结项报告）*
