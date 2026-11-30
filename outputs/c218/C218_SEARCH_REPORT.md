@@ -109,9 +109,50 @@ If external validation cannot be obtained, C218 documents this in BLOCKED_LOG.md
 
 ---
 
+## T2-C: Cyanex 272/301/302 Series
+
+### Background
+
+Diamide matched pair (T1) was ruled out chemically. New DOE design uses **Cyanex 272/301/302** series:
+- Cyanex 272: {O,O} donor, MW 290.43
+- Cyanex 302: {O,S} donor, MW 306.50
+- Cyanex 301: {S,S} donor, MW 322.56
+
+**Key advantage:** Same R groups, same rot count (6), single-variable O→S substitution.
+
+### T2-C1: Same-Paper 272 vs 301 Comparison
+
+| DOI | Title | Year | Metals | 272 vs 301 | Access | Note |
+|-----|-------|------|--------|------------|--------|------|
+| `10.4067/S0717-97072013000200032` | Study of lighter lanthanides with organophosphorus extractants | 2013 | La, Ce, Pr, Nd | YES | UNKNOWN | **Top candidate**: same-paper comparison of 272 vs 301 |
+| `10.1080/07366299608918355` | Extraction of Am and lanthanides with Cyanex 272 and 301 | 1996 | Am, Eu, La, Nd | YES | BLOCKED | T&F paywall; SF_Am/Eu=200 reported |
+| `10.1039/c5cp03100a | Accurate quantum chemical modelling of Eu/Am/Cm extraction with Cyanex272 | 2015 | Eu, Am, Cm | YES | BLOCKED | Computational study, not experimental |
+
+### T2-C2: Cyanex 302 Data Status
+
+**302 data is scarce.** Only 2 papers found:
+1. Jensen 2002 (Radiochim Acta) - all three extractants, but only La+Eu for lanthanides
+2. Wu 2005 (JCIS) - Cyanex 302 only, La only
+
+**Conclusion:** {O,S} intermediate point is not well characterized in literature.
+
+### T2-C3: Mixed Feed Data
+
+**Not yet assessed.** Need to check if any of the above papers include mixed-feed experiments.
+
+### Next Steps
+
+1. Verify access to Basualto 2013 (Chilean journal, not in Europe PMC)
+2. If blocked, try interlibrary loan for Jensen 2002
+3. Check if Zhu 1996 companion paper (same year, same journal) has additional data
+
+---
+
 ## Data Files
 
 - `EXTERNAL_SOURCES.csv` — All candidate DOIs with metadata
 - `BLOCKED_LOG.md` — Access barriers and alternative routes
+- `CYANEX_SOURCES.csv` — Cyanex series candidate DOIs
+- `CYANEX_NOTES/` — Per-paper analysis
 - `SOURCE_NOTES/` — (To be populated when papers are accessed)
 
