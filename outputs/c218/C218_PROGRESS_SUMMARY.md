@@ -1,5 +1,9 @@
 # C218 进度摘要
 
+> **⚠ 配体方案已变更（2026-12-01）**：本文档写于「Cyanex 方案」时期。**Lead 裁定已改为 DGA 系列（TODGA vs TDGA）** —— 因 **Cyanex 不含醚氧，无法检验 H_ether 假说**。正文中「Cyanex / 272 / 302 / 301」应读作历史对照；**现行方案见 `LEAD_RULING_LIGAND_SERIES.md`、`EXPERIMENT_MATRIX_POWERED.csv`、`PREREGISTRATION_C218.md`**。
+
+
+
 ## 关键发现（2026-11-30 修正版）
 
 **结论：二酰胺单原子桥替换化学不可行（会水解），真正的三配体系列是 Cyanex 272/302/301 磷系。**

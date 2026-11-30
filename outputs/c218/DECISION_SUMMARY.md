@@ -1,5 +1,9 @@
 # C218 实验提案 — 一页决策摘要
 
+> **⚠ 配体方案已变更（2026-12-01）**：本文档写于「Cyanex 方案」时期。**Lead 裁定已改为 DGA 系列（TODGA vs TDGA）** —— 因 **Cyanex 不含醚氧，无法检验 H_ether 假说**。正文中「Cyanex / 272 / 302 / 301」应读作历史对照；**现行方案见 `LEAD_RULING_LIGAND_SERIES.md`、`EXPERIMENT_MATRIX_POWERED.csv`、`PREREGISTRATION_C218.md`**。
+
+
+
 > ## ⚠ 本文档的部分样品数已过时（2026-12-01）
 >
 > 本文档写于 **R65–R72 的样本量重算之前**。其中出现的旧样品数

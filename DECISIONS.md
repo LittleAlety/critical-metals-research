@@ -782,4 +782,7 @@
 | DEC-661 | **【★★★ 4 份含旧样品数的文档已加显式过时声明（不删原文）】** 写 `scripts/mark_stale_sample_numbers.py`, 给 `DECISION_SUMMARY` / `DOE_PROPOSAL` / `COST_SAFETY` / `C218_CROSS_DOC_CONSISTENCY` 各插入一个**过时声明块**: 列出作废数字（24/27/54/66/72/78）、说明作废原因（对 logα=0.048 欠功效、RSD 10% 时检出力仅 20–30%）、给出**现行权威数字表**（P0 42 / 最小 30 / 推荐 42 / 完整 ≈68）、并指明权威出处（DESIGN_SPEC_FROM_DATA / DECISION_METRICS_GAP / EXPERIMENT_MATRIX_POWERED / USER_APPROVAL）。**4/4 插入成功, 每份文件长度均增加（未截断）** | 4 份 c218 文档 | ★★★ 已加（2026-12-01） |
 | DEC-662 | **【★ 处置升级: 从「记录为已知过时」改为「显式声明」】** R89 我只在 DECISIONS 里记录这 4 份「已知过时」; 本轮改为**在文档顶部加可见声明**。理由: **只在 DECISIONS 记录 ≠ 读者会看到** —— 若有人直接打开 `DOE_PROPOSAL.md`, 他看到的仍是「54 样品」而不知道已作废。⇒ **规则: 「已知过时」必须写在**该文档自己**的开头, 不能只写在外部台账里** | 同上 | ★ 已升级（2026-12-01） |
 
+| DEC-663 | **【★★★★ 发现更严重的「幽灵内容」: 提案对象仍是 Cyanex】** `DOE_PROPOSAL.md` 的**标题**仍写「C218 DOE 提案：**Cyanex 272/302/301 系列**萃取机理验证实验」—— 而 Lead 在 R23 已裁定改为 **DGA 系列（TODGA/TDGA）**。⇒ **任何人打开这份主提案, 会以为实验对象是 Cyanex**（一个原理上无法检验假说的方案）。**已改标题为「DGA 系列（TODGA / TDGA）」并加变更声明块**（说明裁定理由 + 指明现行方案文件） | `outputs/c218/DOE_PROPOSAL.md` | ★★★★ 已修复（2026-12-01） |
+| DEC-664 | **【★★★ 另 2 份文档已加配体变更声明】** `DECISION_SUMMARY.md`（9 处 Cyanex）/ `C218_PROGRESS_SUMMARY.md`（6 处 Cyanex）均已加显式声明: 「本文档写于 Cyanex 方案时期; Lead 裁定已改 DGA（因 Cyanex 不含醚氧, 无法检验 H_ether）; 现行方案见 LEAD_RULING / EXPERIMENT_MATRIX_POWERED / PREREGISTRATION_C218」。⇒ **这正是 R88-R90 教训的延伸: 不只是「数字」会幽灵化, 「方案对象」也会** | 同上 | ★★★ 已加（2026-12-01） |
+
 模板：日期 / 决策 / 候选方案 / 证据 / 反证 / 风险 / 谁批准 / 复查条件。

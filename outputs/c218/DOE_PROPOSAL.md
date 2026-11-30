@@ -1,6 +1,13 @@
 STATUS: PROPOSAL — 未经用户批准，不得执行
 
-# C218 DOE 提案：Cyanex 272/302/301 系列萃取机理验证实验
+# C218 DOE 提案：**DGA 系列（TODGA / TDGA）** 萃取机理验证实验
+
+> **⚠ 提案对象已变更（2026-12-01）**：本文档正文写于「Cyanex 方案」时期。
+> **Lead 裁定（`LEAD_RULING_LIGAND_SERIES.md`）已改为 DGA 系列** ——
+> 决定性理由：**Cyanex 272/302/301 均不含醚氧，原理上无法检验 H_ether 假说**；
+> 而 **TODGA 的桥 O 就是那个醚氧**，TODGA→TDGA 的 −O−→−S− 替换即 H_ether 的直接检验。
+> **正文中所有「Cyanex」「272/302/301」应读作历史对照，现行方案见**：
+> `LEAD_RULING_LIGAND_SERIES.md`、`EXPERIMENT_MATRIX_POWERED.csv`、`PREREGISTRATION_C218.md`、`DESIGN_SPEC_FROM_DATA.md`。
 
 > ## ⚠ 本文档的部分样品数已过时（2026-12-01）
 >
