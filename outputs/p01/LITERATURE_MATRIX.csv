@@ -1,45 +1,43 @@
-paper_id,doi,direction_A_traditional,direction_B_novel,direction_C_AI_ML,direction_D_coordination,direction_E_thermo,direction_F_computation,direction_G_datasets,title,year,access_status,deep_review
-P001,10.1021/acsomega.6c07482,0,0,1,0,0,0,0,Objective-Dependent Active Learning and Calibrated Uncertainty for Sample-Efficient Discovery of Rare-Earth Extractants,2026,OA_FULL,YES
-P002,10.1021/jacsau.2c00122,0,0,1,0,0,0,1,Advancing Rare-Earth Separation by Machine Learning,2022,OA_FULL,YES
-P003,10.1021/jacs.6c04301,1,1,1,0,0,0,0,Coupling High-Throughput DFT Automated Experimentation and Adaptive Design for REE Separations,2026,OA_FULL,YES
-P004,10.1021/acsestengg.6c00533,0,1,1,0,0,0,0,Ligand Design for REE Recovery Using Artificial Intelligence,2026,OA_FULL,NO
-P005,10.1039/d6sc03531k,0,1,1,1,0,0,0,Structural analysis of lanthanide-DOTAM coordination complexes and ML for selective REE recovery,2026,OA_FULL,YES
-P006,10.1039/d6ra02308h,0,0,1,0,0,0,0,AI-driven magnetic property prediction for next-generation spintronics,2026,OA_FULL,NO
-P007,10.2147/ijn.s624000,0,0,1,0,0,0,0,PhaseTransfer: A transfer learning framework for phase diagram mapping,2026,OA_FULL,NO
-P008,10.1021/acsomega.6c07639,0,0,1,0,0,0,0,Reduced-Feature Hybrid ML for Coal Ash Sintering Prediction,2026,OA_FULL,NO
-P009,10.2196/87728,0,0,1,0,0,0,0,Participant-Aware Model Validation for Repeated-Measures Data,2026,OA_FULL,NO
-P010,10.1039/d6sc05188j,0,0,0,0,0,1,0,Recent progress in boron nanoclusters: from borophene to boron buckminsterfullerene,2026,OA_FULL,NO
-P011,10.1002/minf.70064,0,1,1,1,0,0,0,CoordBind-XAI: Predicting Metal-Ligand Binding Strength From SMILES,2026,OA_FULL,NO
-P012,10.1039/d6ra03903k,0,0,0,1,0,1,0,Metal-organic frameworks (MOFs) for nonlinear optical properties,2026,OA_FULL,NO
-P013,10.1038/s41598-025-29887-2,1,0,0,1,0,1,0,Experimental and theoretical insight into TSBDGA complexation with Nd3+/Eu3+,2025,OA_FULL,NO
-P014,10.1021/acs.iecr.5c04482,0,0,0,0,0,1,0,Unveiling the Constraints of COSMO-SAC for PEG-Water LLE,2026,OA_FULL,NO
-P015,10.1039/d6ra05129d,0,0,0,0,0,1,0,COSMOSol: efficient solvent screening with open-source COSMO-SAC,2026,OA_FULL,NO
-P016,10.1021/acs.jctc.3c01162,0,0,0,1,1,0,0,Modeling Lanthanide Ions in Solution: A Versatile Force Field,2024,ABSTRACT_ONLY,YES
-P017,10.1039/d4sc05061d,0,0,0,1,0,1,0,Metadynamics investigation of lanthanide solvation free energy landscapes,2024,OA_FULL,YES
-P018,10.1021/acs.inorgchem.6c05141,0,1,0,1,0,0,0,Ligand Local Rigidity as Quantitative Descriptor of Lanthanide Size Selectivity,2026,ABSTRACT_ONLY,NO
-P019,10.1021/acs.jpca.5c03506,0,1,0,1,0,0,0,Tuning Lanthanide Binding with Phenanthroline-Based Diamides,2025,ABSTRACT_ONLY,NO
-P020,10.1039/d6cp00202a,1,0,0,1,0,1,0,First water-to-ligand substitution dictates Co2+/Ni2+ extraction selectivity,2026,OA_FULL,YES
-P021,10.1039/C3CS60275C,1,1,0,1,1,0,0,Solvent extraction: the coordination chemistry behind extractive metallurgy,2014,OA_FULL,YES
-P022,10.1016/j.mineng.2013.10.021,1,0,0,0,1,0,0,A critical review on solvent extraction of rare earths,2014,OA_FULL,YES
-P023,10.1021/acs.jpca.7b01444,1,0,0,1,1,1,0,Extraction Behaviors of Heavy Rare Earths with Organophosphoric Extractants,2017,ABSTRACT_ONLY,YES
-P024,10.1021/jacsau.4c00770,0,0,0,1,0,1,0,On the Importance of Configuration Search to Lanthanide Selectivity Predictivity,2025,OA_FULL,YES
-P025,10.1351/pac199365112373,0,0,0,0,0,0,0,Nomenclature for liquid-liquid distribution,1993,OA_FULL,NO
-P026,10.1039/C2CC37874D,1,0,0,1,0,0,0,Exploiting outer-sphere interactions to enhance metal recovery,2013,OA_FULL,YES
-P027,10.1107/S0567739476001551,0,0,0,1,0,0,0,Revised effective ionic radii,1976,OA_FULL,YES
-P028,10.1021/acs.jctc.8b01176,0,0,0,0,0,1,0,GFN2-xTB: An accurate tight-binding quantum chemical method,2019,OA_FULL,YES
-P029,10.1021/acs.jcim.0c01041,0,0,0,1,0,1,1,tmQM Dataset—Quantum Geometries of 86k Transition Metal Complexes,2020,OA_FULL,YES
-P030,10.1038/s41597-019-0151-1,0,0,0,0,1,0,1,AqSolDB: curated reference set of aqueous solubility,2019,OA_FULL,YES
-P031,10.3390/membranes16080268,1,0,0,1,0,0,0,Selective Separation of Rare Earth Elements by Nanofiltration Membranes,2026,OA_FULL,YES
-P032,10.1039/d6ra02765b,1,0,0,1,0,1,0,Revealing selectivity source of D2EHPA for Gd/Tb/Dy separation,2026,OA_FULL,YES
-P033,10.1021/acs.langmuir.6c00081,1,1,0,1,0,0,0,Tailoring Phosphonic Acid-Functionalized Nanofibers for Yb/Lu Separation,2026,ABSTRACT_ONLY,YES
-P034,10.1080/07366299.2026.2720200,1,0,0,1,0,0,0,Third-Phase Formation in Diglycolamides Systems,2026,ABSTRACT_ONLY,YES
-P035,10.1021/acs.jcim.6c01281,0,0,0,1,0,1,1,tmQM-RDF Data Set: Knowledge Graph of Transition Metal Complexes,2026,ABSTRACT_ONLY,YES
-P036,10.17632/v2ntys72b6.1,1,0,0,0,0,0,1,MARIS Dataset: REE Solvent-Extraction Distribution Coefficients,2026,OA_FULL,YES
-P037,10.1016/j.jre.2025.09.016,1,0,1,0,0,0,1,Predicting rare earth extraction efficiency with CatBoost,2026,BLOCKED_PAYWALL,YES
-P039,10.1021/acs.jctc.3c01162,0,0,0,1,1,0,0,Modeling Lanthanide Ions in Solution,2024,ABSTRACT_ONLY,YES
-P040,10.3390/molecules29153548,1,0,0,0,0,0,0,Influence of Diluent on Extraction Parameters of Systems for Separation Am(III) and Ln(III),2024,OA_FULL,YES
-P041,10.3390/ma19194242,1,0,0,0,0,0,0,Recycling and Recovery of Cathode Materials from Spent Lithium-Ion Batteries,2026,OA_FULL,NO
-P042,10.1039/d5ra06902e,1,0,0,0,0,0,0,Effect of monothiophosphinic acid impurities on solvent extraction behavior,2026,OA_FULL,NO
-P043,10.1155/tswj/8446347,0,0,0,0,0,0,0,Solvent Extraction of Metals in the Circular Economy,2026,OA_FULL,NO
-P044,10.1021/acsomega.6c06153,1,0,0,0,0,0,0,Recovery and Separation of Rare Earth Elements and Iron from Columbite,2026,OA_FULL,NO
-P045,10.3390/membranes16080268,1,0,0,1,0,0,0,Selective Separation of Rare Earth Elements by Nanofiltration Membranes,2026,OA_FULL,YES
+﻿"paper_id","doi","direction_A_traditional","direction_B_novel","direction_C_AI_ML","direction_D_coordination","direction_E_thermo","direction_F_computation","direction_G_datasets","title","year","access_status","deep_review"
+"P001","10.1021/acsomega.6c07482","0","0","1","0","0","0","0","Objective-Dependent Active Learning and Calibrated Uncertainty for Sample-Efficient Discovery of Rare-Earth Extractants","2026","OA_FULL","YES"
+"P002","10.1021/jacsau.2c00122","0","0","1","0","0","0","1","Advancing Rare-Earth Separation by Machine Learning","2022","OA_FULL","YES"
+"P003","10.1021/jacs.6c04301","1","1","1","0","0","0","0","Coupling High-Throughput DFT Automated Experimentation and Adaptive Design for REE Separations","2026","OA_FULL","YES"
+"P004","10.1021/acsestengg.6c00533","0","1","1","0","0","0","0","Ligand Design for REE Recovery Using Artificial Intelligence","2026","OA_FULL","NO"
+"P005","10.1039/d6sc03531k","0","1","1","1","0","0","0","Structural analysis of lanthanide-DOTAM coordination complexes and ML for selective REE recovery","2026","OA_FULL","YES"
+"P006","10.1039/d6ra02308h","0","0","1","0","0","0","0","AI-driven magnetic property prediction for next-generation spintronics","2026","OA_FULL","NO"
+"P007","10.2147/ijn.s624000","0","0","1","0","0","0","0","PhaseTransfer: A transfer learning framework for phase diagram mapping","2026","OA_FULL","NO"
+"P008","10.1021/acsomega.6c07639","0","0","1","0","0","0","0","Reduced-Feature Hybrid ML for Coal Ash Sintering Prediction","2026","OA_FULL","NO"
+"P009","10.2196/87728","0","0","1","0","0","0","0","Participant-Aware Model Validation for Repeated-Measures Data","2026","OA_FULL","NO"
+"P010","10.1039/d6sc05188j","0","0","0","0","0","1","0","Recent progress in boron nanoclusters: from borophene to boron buckminsterfullerene","2026","OA_FULL","NO"
+"P011","10.1002/minf.70064","0","1","1","1","0","0","0","CoordBind-XAI: Predicting Metal-Ligand Binding Strength From SMILES","2026","OA_FULL","NO"
+"P012","10.1039/d6ra03903k","0","0","0","1","0","1","0","Metal-organic frameworks (MOFs) for nonlinear optical properties","2026","OA_FULL","NO"
+"P013","10.1038/s41598-025-29887-2","1","0","0","1","0","1","0","Experimental and theoretical insight into TSBDGA complexation with Nd3+/Eu3+","2025","OA_FULL","NO"
+"P014","10.1021/acs.iecr.5c04482","0","0","0","0","0","1","0","Unveiling the Constraints of COSMO-SAC for PEG-Water LLE","2026","OA_FULL","NO"
+"P015","10.1039/d6ra05129d","0","0","0","0","0","1","0","COSMOSol: efficient solvent screening with open-source COSMO-SAC","2026","OA_FULL","NO"
+"P016","10.1021/acs.jctc.3c01162","0","0","0","1","1","0","0","Modeling Lanthanide Ions in Solution: A Versatile Force Field","2024","ABSTRACT_ONLY","YES"
+"P017","10.1039/d4sc05061d","0","0","0","1","0","1","0","Metadynamics investigation of lanthanide solvation free energy landscapes","2024","OA_FULL","YES"
+"P018","10.1021/acs.inorgchem.6c05141","0","1","0","1","0","0","0","Ligand Local Rigidity as Quantitative Descriptor of Lanthanide Size Selectivity","2026","ABSTRACT_ONLY","NO"
+"P019","10.1021/acs.jpca.5c03506","0","1","0","1","0","0","0","Tuning Lanthanide Binding with Phenanthroline-Based Diamides","2025","ABSTRACT_ONLY","NO"
+"P020","10.1039/d6cp00202a","1","0","0","1","0","1","0","First water-to-ligand substitution dictates Co2+/Ni2+ extraction selectivity","2026","OA_FULL","YES"
+"P021","10.1039/C3CS60275C","1","1","0","1","1","0","0","Solvent extraction: the coordination chemistry behind extractive metallurgy","2014","OA_FULL","YES"
+"P022","10.1016/j.mineng.2013.10.021","1","0","0","0","1","0","0","A critical review on solvent extraction of rare earths","2014","OA_FULL","YES"
+"P023","10.1021/acs.jpca.7b01444","1","0","0","1","1","1","0","Extraction Behaviors of Heavy Rare Earths with Organophosphoric Extractants","2017","ABSTRACT_ONLY","YES"
+"P024","10.1021/jacsau.4c00770","0","0","0","1","0","1","0","On the Importance of Configuration Search to Lanthanide Selectivity Predictivity","2025","OA_FULL","YES"
+"P025","10.1351/pac199365112373","0","0","0","0","0","0","0","Nomenclature for liquid-liquid distribution","1993","OA_FULL","NO"
+"P026","10.1039/C2CC37874D","1","0","0","1","0","0","0","Exploiting outer-sphere interactions to enhance metal recovery","2013","OA_FULL","YES"
+"P027","10.1107/S0567739476001551","0","0","0","1","0","0","0","Revised effective ionic radii","1976","OA_FULL","YES"
+"P028","10.1021/acs.jctc.8b01176","0","0","0","0","0","1","0","GFN2-xTB: An accurate tight-binding quantum chemical method","2019","OA_FULL","YES"
+"P029","10.1021/acs.jcim.0c01041","0","0","0","1","0","1","1","tmQM Dataset—Quantum Geometries of 86k Transition Metal Complexes","2020","OA_FULL","YES"
+"P030","10.1038/s41597-019-0151-1","0","0","0","0","1","0","1","AqSolDB: curated reference set of aqueous solubility","2019","OA_FULL","YES"
+"P031","10.3390/membranes16080268","1","0","0","1","0","0","0","Selective Separation of Rare Earth Elements by Nanofiltration Membranes","2026","OA_FULL","YES"
+"P032","10.1039/d6ra02765b","1","0","0","1","0","1","0","Revealing selectivity source of D2EHPA for Gd/Tb/Dy separation","2026","OA_FULL","YES"
+"P033","10.1021/acs.langmuir.6c00081","1","1","0","1","0","0","0","Tailoring Phosphonic Acid-Functionalized Nanofibers for Yb/Lu Separation","2026","ABSTRACT_ONLY","YES"
+"P034","10.1080/07366299.2026.2720200","1","0","0","1","0","0","0","Third-Phase Formation in Diglycolamides Systems","2026","ABSTRACT_ONLY","YES"
+"P035","10.1021/acs.jcim.6c01281","0","0","0","1","0","1","1","tmQM-RDF Data Set: Knowledge Graph of Transition Metal Complexes","2026","ABSTRACT_ONLY","YES"
+"P036","10.17632/v2ntys72b6.1","1","0","0","0","0","0","1","MARIS Dataset: REE Solvent-Extraction Distribution Coefficients","2026","OA_FULL","YES"
+"P037","10.1016/j.jre.2025.09.016","1","0","1","0","0","0","1","Predicting rare earth extraction efficiency with CatBoost","2026","BLOCKED_PAYWALL","YES"
+"P040","10.3390/molecules29153548","1","0","0","0","0","0","0","Influence of Diluent on Extraction Parameters of Systems for Separation Am(III) and Ln(III)","2024","OA_FULL","YES"
+"P041","10.3390/ma19194242","1","0","0","0","0","0","0","Recycling and Recovery of Cathode Materials from Spent Lithium-Ion Batteries","2026","OA_FULL","NO"
+"P042","10.1039/d5ra06902e","1","0","0","0","0","0","0","Effect of monothiophosphinic acid impurities on solvent extraction behavior","2026","OA_FULL","NO"
+"P043","10.1155/tswj/8446347","0","0","0","0","0","0","0","Solvent Extraction of Metals in the Circular Economy","2026","OA_FULL","NO"
+"P044","10.1021/acsomega.6c06153","1","0","0","0","0","0","0","Recovery and Separation of Rare Earth Elements and Iron from Columbite","2026","OA_FULL","NO"
