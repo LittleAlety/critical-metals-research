@@ -1,12 +1,17 @@
 # P04 文献抽取校验报告
 
 - 校验脚本: `scripts/p04_validate_extract.py`
-- 文件数: 17
-- 结果: {'PASS_WITH_WARNING': 4, 'PASS': 13}
+- 文件数: 22
+- 结果: {'PASS': 18, 'PASS_WITH_WARNING': 4}
 - 通过篇数提取记录总数: 18
 
 | 文件 | 判定 | 记录数 | DOI | 错误 | 警告 |
 |---|---|---:|---|---|---|
+| B-08.json | PASS | 0 | 10.1021/acssuschemeng.5c11109 |  |  |
+| B-18.json | PASS | 0 | 10.3390/membranes15070188 |  |  |
+| B-19.json | PASS | 0 | 10.3390/membranes16020069 |  |  |
+| B-21.json | PASS | 0 | 10.3390/polym18141742 |  |  |
+| B-22.json | PASS | 0 | 10.55730/1300-0527.3745 |  |  |
 | R01_acsomega.6c06153.json | PASS_WITH_WARNING | 0 | 10.1021/acsomega.6c06153 |  | reported_form 非标准值: E% (group-level) + SF |
 | R02_acsomega.6c07645.json | PASS | 0 | 10.1021/acsomega.6c07645 |  |  |
 | R03_membranes16080268.json | PASS | 0 | 10.3390/membranes16080268 |  |  |

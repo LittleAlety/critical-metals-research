@@ -1,0 +1,31 @@
+{
+  "ref_no": "B-21",
+  "doi": "10.3390/polym18141742",
+  "title": "Separation of Light and Heavy Rare Earth Elements via Electrospun Supported Liquid Membrane",
+  "year": 2026,
+  "access_level": "OA_FULL",
+  "fulltext_source": "PMC13431360",
+  "fulltext_chars": 55417,
+  "has_si": true,
+  "si_status": "NOT_FETCHED",
+  "experiment_type": "MEMBRANE",
+  "ligands": [
+    {"name": "D2EHPA", "composition_status": "SINGLE_COMPOUND", "concentration": null, "smiles_if_given": null},
+    {"name": "P507", "composition_status": "SINGLE_COMPOUND", "concentration": null, "smiles_if_given": null},
+    {"name": "P204", "composition_status": "SINGLE_COMPOUND", "concentration": null, "smiles_if_given": null},
+    {"name": "TODGA", "composition_status": "SINGLE_COMPOUND", "concentration": null, "smiles_if_given": null}
+  ],
+  "metals": ["La", "Ce", "Pr", "Nd", "Sm", "Eu", "Gd", "Tb", "Dy", "Ho", "Er", "Tm", "Yb", "Lu"],
+  "conditions": {"temperature": null, "phase_ratio": null, "acid": null, "pH": null, "ionic_strength": null, "equilibration_time": null, "analytical_method": null},
+  "records": [],
+  "records_count": 0,
+  "reported_form": "NONE",
+  "derived_only": false,
+  "figure_or_table": "",
+  "page": "",
+  "second_agent_checked": false,
+  "confidence": "LOW",
+  "uncertainty": "Supported liquid membrane (SLM) process, not batch LLE; D values mentioned but not in extractable format",
+  "extraction_problems": ["MEMBRANE: Electrospun supported liquid membrane (SLM), not batch liquid-liquid extraction", "DATA_FORMAT: Separation factor SF=2 for LREE/HREE mentioned but no per-metal D values", "SCOPE: Describes membrane preparation and performance, not equilibrium D measurements"],
+  "notes": ""
+}

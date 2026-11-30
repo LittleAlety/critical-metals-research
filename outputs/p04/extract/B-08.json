@@ -1,0 +1,28 @@
+{
+  "ref_no": "B-08",
+  "doi": "10.1021/acssuschemeng.5c11109",
+  "title": "CMPO-Functionalized Silica Sorbents for pH-Tunable Separation and Enrichment of Rare-Earth Elements from Environmental Matrices",
+  "year": 2026,
+  "access_level": "OA_FULL",
+  "fulltext_source": "PMC12958340",
+  "fulltext_chars": 64665,
+  "has_si": true,
+  "si_status": "NOT_FETCHED",
+  "experiment_type": "SOLID_PHASE",
+  "ligands": [
+    {"name": "CMPO", "composition_status": "SINGLE_COMPOUND", "concentration": null, "smiles_if_given": null}
+  ],
+  "metals": ["La", "Ce", "Pr", "Nd", "Sm", "Eu", "Gd", "Tb", "Dy", "Ho", "Er", "Tm", "Yb", "Lu"],
+  "conditions": {"temperature": null, "phase_ratio": null, "acid": null, "pH": null, "ionic_strength": null, "equilibration_time": null, "analytical_method": null},
+  "records": [],
+  "records_count": 0,
+  "reported_form": "NONE",
+  "derived_only": false,
+  "figure_or_table": "",
+  "page": "",
+  "second_agent_checked": false,
+  "confidence": "LOW",
+  "uncertainty": "Solid-phase sorbent, not liquid-liquid extraction; no per-metal D values",
+  "extraction_problems": ["SOLID_PHASE: CMPO-functionalized silica sorbent, not liquid-liquid extraction", "DATA_FORMAT: Adsorption isotherms reported, not distribution coefficients D", "SCOPE: Full lanthanide series tested but as adsorption, not LLE"],
+  "notes": ""
+}

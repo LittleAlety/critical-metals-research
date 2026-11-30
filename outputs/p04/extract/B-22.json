@@ -1,0 +1,28 @@
+{
+  "ref_no": "B-22",
+  "doi": "10.55730/1300-0527.3745",
+  "title": "Selective extraction of scandium from other rare earth elements using a hydrophobic protic ionic liquid composed of decanoic acid and TOA",
+  "year": 2025,
+  "access_level": "BLOCKED",
+  "fulltext_source": null,
+  "fulltext_chars": 0,
+  "has_si": false,
+  "si_status": "NOT_LISTED",
+  "experiment_type": "BATCH_LLE",
+  "ligands": [
+    {"name": "protic ionic liquid (decanic acid + TOA)", "composition_status": "PROPRIETARY_BLEND", "concentration": null, "smiles_if_given": null}
+  ],
+  "metals": ["Sc", "La", "Ce", "Pr", "Nd", "Eu", "Gd", "Dy", "Ho", "Yb", "Lu"],
+  "conditions": {"temperature": null, "phase_ratio": null, "acid": null, "pH": null, "ionic_strength": null, "equilibration_time": null, "analytical_method": null},
+  "records": [],
+  "records_count": 0,
+  "reported_form": "NONE",
+  "derived_only": false,
+  "figure_or_table": "",
+  "page": "",
+  "second_agent_checked": false,
+  "confidence": "LOW",
+  "uncertainty": "Focuses on Sc selectivity, not Nd/Dy pair; no full-text access to verify D values",
+  "extraction_problems": ["PAYWALL: Full text not accessible (no OA PMC ID)", "SCOPE: Sc selective extraction, not Nd/Dy separation", "DATA_FORMAT: Extraction efficiency %E reported but no per-metal D values in abstract"],
+  "notes": ""
+}

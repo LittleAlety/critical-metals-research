@@ -1,0 +1,9 @@
+design_id,scaffold,bridge_atom,smiles,MW,rot,commercially_available,lit_reported,note
+D1,malonamide (tetraoctyl),CH2,CCCCN(C(=O)CC(=O)N(CCCC))CCCC,270.42,11,YES,YES,"稳定; rot 差满足; MW 差不符合单原子替换期望"
+D2,diglycolamide (tetraoctyl),O,CCCCN(C(=O)COC(=O)N(CCCC))CCCC,286.42,11,YES,YES,"稳定 (TODGA); rot 差满足; MW 差不符合单原子替换期望"
+D3,dithiomalonamide (tetraoctyl),S,CCCCN(C(=O)CSC(=O)N(CCCC))CCCC,302.48,11,NO,NO,"需合成; rot 差满足; MW 差不符合单原子替换期望"
+D4,N,N-dimethyl-2-methylacetamide (DMAc),CH2,CN(C)C(=O)C,87.12,0,YES,YES,"稳定; rot=0; MW 差不符合单原子替换期望"
+D5,N,N-dimethyl-2-methoxyacetamide (DMMA),O,CN(C)C(=O)COC,117.15,2,UNKNOWN,NO,"需确认商业可得; rot 差=2; MW 差不符合单原子替换期望"
+D6,N,N-dimethyl-2-(methylthio)acetamide (DMTA),S,CN(C)C(=O)CSC,133.22,2,NO,NO,"需合成; rot 差=2; MW 差不符合单原子替换期望"
+D7,bis(2,4,4-trimethylpentyl)phosphinic acid (Cyanex 272),P=O,CC(C)CCCC(C)CCP(=O)(O)CC(C)CCCC(C)C,332.51,13,YES,YES,"稳定; 只有 P=O 和 P=S 两个, 不是三个"
+D8,bis(2,4,4-trimethylpentyl)dithiophosphinic acid (Cyanex 301),P=S,CC(C)CCCC(C)CCP(=S)(S)CC(C)CCCC(C)C,364.65,13,YES,YES,"稳定; 只有 P=O 和 P=S 两个, 不是三个"
