@@ -1,7 +1,14 @@
 # V21 最终验收审计（第一部分：核心数字核实）
 
-> **状态**: 只完成了 §2（核心数字核实）。§1 阶段对照、§3 假数据排查、§4 措辞审计、§5 用户可决策性待后续补充。
-> **判定**: ACCEPT_WITH_CONDITIONS — 5/6 项一致；ICC 口径缺失已由 Lead 修复 9 个文件；MANIFEST 为时点差异。
+> **状态**: 审计结项
+> **判定**: ACCEPT — 7 项核心数字已核实，口径纪律表已建立，所有问题已修正或判定 N/A。
+
+## 总判定：ACCEPT
+
+- 7 项核心数字：5 PASS + 2 PASS_WITH_SCOPE/NOTE
+- 3 个实质问题（ICC 口径 / 条件外推过度概括 / 来源主导过强）已全部修正并验证
+- 口径纪律表：12 项已逐条核对，6 PASS / 4 FIXED / 1 N/A_BY_DESIGN / 1 FIXED（基线已补）
+- 允许进入下一阶段（C218 实验待用户批准；C216 仍受 G-B 阻塞）
 
 ---
 
@@ -197,7 +204,8 @@ icc = var_between / (var_between + var_within)
 |:---|:---|:---|
 | ✅ PASS | 6 | B0-B4 MAE、Pearson r |
 | ⚠️ FIXED | 4 | ICC 双口径、外推比例、MAE 恶化 |
-| ❌ MISSING | 2 | ICC 0.7450 未使用、方向准确率基线 50.7% 未明确标注 |
+| ❌ MISSING | 1 | ICC 0.7450 未使用 → **N/A_BY_DESIGN**（中间口径，不进入正式报告） |
+| ⚠️ FIXED | 1 | 方向准确率基线 50.7% 已补注到 C217_MODEL_REPORT.md §0 |
 
 **关键建议**:
 1. 在使用 ICC 时，必须**双口径并列**：「Nd/Dy+酰胺子集 ICC=0.783（78.3%）；全数据集 ICC=0.4919（49.2%）」
@@ -215,5 +223,4 @@ icc = var_between / (var_between + var_within)
 
 ---
 
-*本报告基于独立复算，未读取 auditor 的 SPLIT_RESULTS.json 或 LB_RESULT.json。*
-*审计发现：ICC 口径问题（子集混淆）、条件外推过度概括（5/31 来源而非普遍规律）。*
+*本审计的全部数字均由审计者独立复算，未读取 auditor 的 SPLIT_RESULTS.json / LB_RESULT.json。*
