@@ -7,7 +7,8 @@
       "true_best_val": 0.08981316483516485,
       "selected_true_val": 0.43701883516483514,
       "cost": -0.3472056703296703,
-      "n_ligands": 5
+      "n_ligands": 5,
+      "regret": true
     },
     {
       "fold": "16",
@@ -16,7 +17,8 @@
       "true_best_val": 0.11954667032967034,
       "selected_true_val": 1.0302803846153845,
       "cost": -0.9107337142857141,
-      "n_ligands": 2
+      "n_ligands": 2,
+      "regret": true
     },
     {
       "fold": "17",
@@ -25,7 +27,8 @@
       "true_best_val": -0.43755121428571436,
       "selected_true_val": -0.43755121428571436,
       "cost": 0.0,
-      "n_ligands": 2
+      "n_ligands": 2,
+      "regret": false
     },
     {
       "fold": "18",
@@ -34,7 +37,8 @@
       "true_best_val": -0.36679925274725267,
       "selected_true_val": 0.27643776923076924,
       "cost": -0.6432370219780219,
-      "n_ligands": 4
+      "n_ligands": 4,
+      "regret": true
     },
     {
       "fold": "2",
@@ -43,7 +47,8 @@
       "true_best_val": 0.029145850393700788,
       "selected_true_val": 1.147404100591716,
       "cost": -1.1182582501980152,
-      "n_ligands": 3
+      "n_ligands": 3,
+      "regret": true
     },
     {
       "fold": "25",
@@ -52,7 +57,8 @@
       "true_best_val": 0.08389271428571429,
       "selected_true_val": 0.08389271428571429,
       "cost": 0.0,
-      "n_ligands": 2
+      "n_ligands": 2,
+      "regret": false
     },
     {
       "fold": "26",
@@ -61,7 +67,8 @@
       "true_best_val": 0.20007711111111112,
       "selected_true_val": 0.2124483611111111,
       "cost": -0.012371249999999973,
-      "n_ligands": 2
+      "n_ligands": 2,
+      "regret": true
     },
     {
       "fold": "3",
@@ -70,7 +77,8 @@
       "true_best_val": -0.3772513928571429,
       "selected_true_val": -0.37342474999999997,
       "cost": -0.0038266428571429034,
-      "n_ligands": 6
+      "n_ligands": 6,
+      "regret": true
     },
     {
       "fold": "31",
@@ -79,7 +87,8 @@
       "true_best_val": 0.11810371978021979,
       "selected_true_val": 0.11810371978021979,
       "cost": 0.0,
-      "n_ligands": 2
+      "n_ligands": 2,
+      "regret": false
     },
     {
       "fold": "5",
@@ -88,7 +97,8 @@
       "true_best_val": -1.0105521428571431,
       "selected_true_val": -1.0105521428571431,
       "cost": 0.0,
-      "n_ligands": 2
+      "n_ligands": 2,
+      "regret": false
     },
     {
       "fold": "6",
@@ -97,7 +107,8 @@
       "true_best_val": -1.153755088888889,
       "selected_true_val": 0.3850125164835165,
       "cost": -1.5387676053724055,
-      "n_ligands": 2
+      "n_ligands": 2,
+      "regret": true
     },
     {
       "fold": "9",
@@ -106,7 +117,8 @@
       "true_best_val": -0.20024428571428576,
       "selected_true_val": -0.07959882417582417,
       "cost": -0.12064546153846159,
-      "n_ligands": 4
+      "n_ligands": 4,
+      "regret": true
     }
   ],
   "B2": [
@@ -117,7 +129,8 @@
       "true_best_val": 0.08981316483516485,
       "selected_true_val": 0.2317564175824176,
       "cost": -0.14194325274725275,
-      "n_ligands": 5
+      "n_ligands": 5,
+      "regret": true
     },
     {
       "fold": "16",
@@ -126,7 +139,8 @@
       "true_best_val": 0.11954667032967034,
       "selected_true_val": 0.11954667032967034,
       "cost": 0.0,
-      "n_ligands": 2
+      "n_ligands": 2,
+      "regret": false
     },
     {
       "fold": "17",
@@ -135,7 +149,8 @@
       "true_best_val": -0.43755121428571436,
       "selected_true_val": -0.43755121428571436,
       "cost": 0.0,
-      "n_ligands": 2
+      "n_ligands": 2,
+      "regret": false
     },
     {
       "fold": "18",
@@ -144,7 +159,8 @@
       "true_best_val": -0.36679925274725267,
       "selected_true_val": -0.0882282857142857,
       "cost": -0.27857096703296697,
-      "n_ligands": 4
+      "n_ligands": 4,
+      "regret": true
     },
     {
       "fold": "2",
@@ -153,7 +169,8 @@
       "true_best_val": 0.029145850393700788,
       "selected_true_val": 0.029145850393700788,
       "cost": 0.0,
-      "n_ligands": 3
+      "n_ligands": 3,
+      "regret": false
     },
     {
       "fold": "25",
@@ -162,7 +179,8 @@
       "true_best_val": 0.08389271428571429,
       "selected_true_val": 0.5181212500000001,
       "cost": -0.43422853571428577,
-      "n_ligands": 2
+      "n_ligands": 2,
+      "regret": true
     },
     {
       "fold": "26",
@@ -171,7 +189,8 @@
       "true_best_val": 0.20007711111111112,
       "selected_true_val": 0.2124483611111111,
       "cost": -0.012371249999999973,
-      "n_ligands": 2
+      "n_ligands": 2,
+      "regret": true
     },
     {
       "fold": "3",
@@ -180,7 +199,8 @@
       "true_best_val": -0.3772513928571429,
       "selected_true_val": -0.2984565357142857,
       "cost": -0.07879485714285717,
-      "n_ligands": 6
+      "n_ligands": 6,
+      "regret": true
     },
     {
       "fold": "31",
@@ -189,7 +209,8 @@
       "true_best_val": 0.11810371978021979,
       "selected_true_val": 0.11810371978021979,
       "cost": 0.0,
-      "n_ligands": 2
+      "n_ligands": 2,
+      "regret": false
     },
     {
       "fold": "5",
@@ -198,7 +219,8 @@
       "true_best_val": -1.0105521428571431,
       "selected_true_val": -1.0105521428571431,
       "cost": 0.0,
-      "n_ligands": 2
+      "n_ligands": 2,
+      "regret": false
     },
     {
       "fold": "6",
@@ -207,7 +229,8 @@
       "true_best_val": -1.153755088888889,
       "selected_true_val": 0.3850125164835165,
       "cost": -1.5387676053724055,
-      "n_ligands": 2
+      "n_ligands": 2,
+      "regret": true
     },
     {
       "fold": "9",
@@ -216,7 +239,8 @@
       "true_best_val": -0.20024428571428576,
       "selected_true_val": 0.27287102197802193,
       "cost": -0.4731153076923077,
-      "n_ligands": 4
+      "n_ligands": 4,
+      "regret": true
     }
   ],
   "B3": [
@@ -227,7 +251,8 @@
       "true_best_val": 0.08981316483516485,
       "selected_true_val": 0.2317564175824176,
       "cost": -0.14194325274725275,
-      "n_ligands": 5
+      "n_ligands": 5,
+      "regret": true
     },
     {
       "fold": "16",
@@ -236,7 +261,8 @@
       "true_best_val": 0.11954667032967034,
       "selected_true_val": 0.11954667032967034,
       "cost": 0.0,
-      "n_ligands": 2
+      "n_ligands": 2,
+      "regret": false
     },
     {
       "fold": "17",
@@ -245,7 +271,8 @@
       "true_best_val": -0.43755121428571436,
       "selected_true_val": -0.43755121428571436,
       "cost": 0.0,
-      "n_ligands": 2
+      "n_ligands": 2,
+      "regret": false
     },
     {
       "fold": "18",
@@ -254,7 +281,8 @@
       "true_best_val": -0.36679925274725267,
       "selected_true_val": -0.0882282857142857,
       "cost": -0.27857096703296697,
-      "n_ligands": 4
+      "n_ligands": 4,
+      "regret": true
     },
     {
       "fold": "2",
@@ -263,7 +291,8 @@
       "true_best_val": 0.029145850393700788,
       "selected_true_val": 0.029145850393700788,
       "cost": 0.0,
-      "n_ligands": 3
+      "n_ligands": 3,
+      "regret": false
     },
     {
       "fold": "25",
@@ -272,7 +301,8 @@
       "true_best_val": 0.08389271428571429,
       "selected_true_val": 0.5181212500000001,
       "cost": -0.43422853571428577,
-      "n_ligands": 2
+      "n_ligands": 2,
+      "regret": true
     },
     {
       "fold": "26",
@@ -281,7 +311,8 @@
       "true_best_val": 0.20007711111111112,
       "selected_true_val": 0.2124483611111111,
       "cost": -0.012371249999999973,
-      "n_ligands": 2
+      "n_ligands": 2,
+      "regret": true
     },
     {
       "fold": "3",
@@ -290,7 +321,8 @@
       "true_best_val": -0.3772513928571429,
       "selected_true_val": -0.2984565357142857,
       "cost": -0.07879485714285717,
-      "n_ligands": 6
+      "n_ligands": 6,
+      "regret": true
     },
     {
       "fold": "31",
@@ -299,7 +331,8 @@
       "true_best_val": 0.11810371978021979,
       "selected_true_val": 0.23696327472527476,
       "cost": -0.11885955494505497,
-      "n_ligands": 2
+      "n_ligands": 2,
+      "regret": true
     },
     {
       "fold": "5",
@@ -308,7 +341,8 @@
       "true_best_val": -1.0105521428571431,
       "selected_true_val": -1.0105521428571431,
       "cost": 0.0,
-      "n_ligands": 2
+      "n_ligands": 2,
+      "regret": false
     },
     {
       "fold": "6",
@@ -317,7 +351,8 @@
       "true_best_val": -1.153755088888889,
       "selected_true_val": -1.153755088888889,
       "cost": 0.0,
-      "n_ligands": 2
+      "n_ligands": 2,
+      "regret": false
     },
     {
       "fold": "9",
@@ -326,7 +361,8 @@
       "true_best_val": -0.20024428571428576,
       "selected_true_val": 0.27287102197802193,
       "cost": -0.4731153076923077,
-      "n_ligands": 4
+      "n_ligands": 4,
+      "regret": true
     }
   ]
 }
