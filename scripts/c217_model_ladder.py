@@ -2,7 +2,19 @@
 # -*- coding: utf-8 -*-
 """
 C217 模型阶梯：B0–B7（leave-one-source-group-out + leave-one-series-out + leave-one-ligand-family-out）
+
+CALIBER_CARD（zip 7 字段）
+1. 量: 目标 = signed logα = logD_A − logD_B（无量纲，log10 底）；评价量 = MAE / RMSE / Bias / 方向准确率 / PI 覆盖率 / 拒绝率 / AD 覆盖率。
+2. 比较方向: A = 原子序数较小的金属，B = 较大的；logα > 0 表示偏好较轻的 A。方向只按此约定，不取绝对值、不反转。
+3. 符号约定: 全部为 log10；logD = log10(D)；alpha = D_A / D_B。
+4. 统计: 三重切分（source / series / ligand-family）各自 leave-one-out；不做随机 5-fold 主结论；来源聚类重采样。
+5. 来源: outputs/c211/PAIRS_REBUILT.csv 的 STRICT_SINGLE_PROXY 层（4,761 对 / 31 来源），源自 D16 au2c00122_si_002.xlsx（SHA e0e5df5a89f72496...）。
+6. 独立 n: 31 个 source reference（4,761 对是派生量，不是独立实验数）。
+7. 阈值: 无预定义显著性阈值；B5/B6 因缺 6/6 必需参数判 NOT_TESTABLE，B7 因有效独立单位仅 31 判 NOT_TESTABLE。
+
+局限: 条件特征多为来源级常量（见 COLUMN_CONDITION_VS_SOURCE.md）；ln_conc_mM 在 95.7% 来源内恒定。
 """
+
 import os
 import sys
 import json

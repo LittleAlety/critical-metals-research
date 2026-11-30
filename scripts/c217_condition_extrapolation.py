@@ -2,6 +2,17 @@
 """
 C217 §四 诊断：条件外推 vs MAE 恶化
 分析 leave-one-source-group-out 切分下，条件值外推比例与 B3 性能恶化的相关性
+
+CALIBER_CARD（zip 7 字段）
+1. 量: 外推比例 = 测试来源中条件值超出训练范围的行占比（0-1）；关联对象 = B3 相对 B2 的 MAE 恶化量（logα 单位）。
+2. 比较方向: 外推 vs 非外推来源的 MAE 定向比较；不反转、不取绝对值。
+3. 符号约定: log10；logα = logD_A − logD_B，A = 原子序数较小者。
+4. 统计: 按来源计算外推比例；Pearson 相关 r；未做多重检验（仅一对变量）。
+5. 来源: outputs/c211/PAIRS_REBUILT.csv（STRICT_SINGLE_PROXY）+ outputs/c217/folds_*.json；源自 D16 xlsx（SHA e0e5df5a89f72496...）。
+6. 独立 n: 31 个 source reference。
+7. 阈值: 无预定义显著性阈值；外推定义 = 超出训练集该条件的 min-max 范围。
+
+局限: 仅 5/31 来源存在外推（外推比例中位 0%）；结论只适用「条件值超出训练范围时」，不可推广为「条件无用」。
 """
 
 import pandas as pd

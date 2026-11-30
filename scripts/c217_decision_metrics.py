@@ -7,6 +7,17 @@ C217 决策指标与条件响应曲线（补 zip 缺口）
 - 任务 2.3: 窗口误差
 - 任务 1: 条件响应曲线留出区间预测误差
 - 任务 3: B4 交互项效应区间
+
+CALIBER_CARD（zip 7 字段）
+1. 量: 误选成本 = 真实最优 logα − 选中配体真实 logα（log10）；秩稳定性 = Kendall tau / top-3 重合率；窗口误差 = |logα|<=1 窗内外 MAE；曲线 MAE；交互项系数。
+2. 比较方向: 配体「最优」定义为 logα 均值最低（最偏重稀土）；方向固定，不随结果调整。
+3. 符号约定: log10；误选成本 <0 表示选中的比真实最优差（regret）。
+4. 统计: leave-one-source-group-out（31 折）；bootstrap 按来源重抽；12 个有效折属小簇，不声称精确 CI。
+5. 来源: outputs/c211/PAIRS_REBUILT.csv（STRICT_SINGLE_PROXY，4,761 对），源自 D16 xlsx（SHA e0e5df5a89f72496...）。
+6. 独立 n: 31 个 source reference（误选成本仅 12 折有 >=2 候选配体）。
+7. 阈值: 窗口定义为 |logα| <= 1.0（工程可比区间）；一致性 >=90% 视为方向一致；均无事后调整。
+
+局限: 秩稳定性 NOT_COMPUTABLE（候选配体跨折不重叠）；响应曲线 PI NOT_COMPUTABLE（未持久化逐点残差）。
 """
 
 import os, sys, json, csv, hashlib, itertools
