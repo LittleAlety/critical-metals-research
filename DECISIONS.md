@@ -567,4 +567,6 @@
 | DEC-506 | **【`DECISION_METRICS.csv` 已建（19 行）】** 汇总五项决策指标的机器可读版本（model / metric / value / basis / n_or_scope / status / note），列数自检 0 错位。**状态词按 `STATUS_VOCABULARY.md`**: 不可算的标 `NOT_TESTABLE`，选错的标 `FAILED_TO_SELECT` | `outputs/c217/DECISION_METRICS.csv` | ✅ 已建（2026-12-01） |
 | DEC-507 | **【响应曲线 PI 覆盖率: `NOT_COMPUTABLE` 且原因具体】** `RESPONSE_CURVES.json` 只存每曲线 `mae` 与 `n_held_out`, **未存逐点残差** ⇒ 无法对 481 留出点逐点判定是否落在区间内。**若补算需改脚本保存逐点 y_true/y_pred**, 再用「留一曲线」残差分位数建 90% 区间。**注意: 模型级 PI（0.8352）不能代替曲线级** —— 前者随机留出来源, 后者留出条件内插点, 难度不同（曲线 MAE 0.309 vs 总体 0.660） | 同上 | 已说明（2026-12-01） |
 
+| DEC-508 | **【DECISION_METRICS.csv 字段错位已修】** auditor 的 `DECISION_METRICS.csv`（36 行 11 列）有 **7 行 `status` 字段混进备注文字**（如 DEC-011/012 的「Top 10 ligands do not overlap…」、DEC-028 的「See … for detailed explanation」、DEC-033~036 的「CONCLUSION」）—— 这是**字段错位**，`fix_csv_columns.py` 只修行长度管不了。已按 `STATUS_VOCABULARY.md` 修正: **3 行改 `NOT_COMPUTABLE`**（排序/曲线 PI 不可算）、**2 行改 `NOT_TESTABLE`**（跨源排序不支持 / 交互项不可识别）、**1 行 `NO_GO`**（模型系统性选次优 ⇒ 模型筛选路线不值得继续）、**1 行 `PASS`**（B3 把错分进窗率从 100% 降到 54.2%）。复检 status 异常 **0** | `outputs/c217/DECISION_METRICS.csv` | ✅ 已修（2026-12-01） |
+
 模板：日期 / 决策 / 候选方案 / 证据 / 反证 / 风险 / 谁批准 / 复查条件。
