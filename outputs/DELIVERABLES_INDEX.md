@@ -59,7 +59,7 @@
 
 | 文件 | 内容 |
 |---|---|
-| `DECISIONS.md` | **489 条决策记录**（DEC-001…DEC-489），含每一次修正与其理由 |
+| `DECISIONS.md` | **491 条决策记录**（DEC-001…DEC-491，无缺号），含每一次修正与其理由 |
 | `EVIDENCE_LEDGER.md` | 证据台账（C001… 含 RETRACTED 标记） |
 | `MANIFEST.sha256` | 当前状态哈希（**0 不匹配**）；历史版本 `MANIFEST.sha256.p00-baseline` |
 | `MANIFEST_README.md` | 说明「清单必然过期」的固有特性 |
