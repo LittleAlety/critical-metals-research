@@ -115,5 +115,34 @@
   "method": "cluster bootstrap, 以 reference 为重抽单位, B=2000",
   "small_cluster_rule": "若某来源的 pair 数 < 3, 该来源在来源内分析中标记 UNESTIMABLE, 不用点估计冒充"
  },
- "sequence_hash": "b0cbce1ef94294b1b9b4120ce4720e181363d916801e8be0e61257c4683a9eb1"
+ "sequence_hash": "b0cbce1ef94294b1b9b4120ce4720e181363d916801e8be0e61257c4683a9eb1",
+ "v2_analysis_layers": {
+  "L_A_single_source_paired": {
+   "used_for": "PRIMARY (descriptive, single source)",
+   "unit": "metal pair (n=91)",
+   "independent_unit": "2 ligands",
+   "reference": "5",
+   "warning": "不得外推为总体醚效应"
+  },
+  "L_B_source_level_ecological": {
+   "used_for": "EXPLORATORY",
+   "unit": "reference (n=18 amide sources)",
+   "warning": "与来源身份/配体家族/酸体系完全混杂"
+  },
+  "L_C_ligand_class": {
+   "used_for": "SENSITIVITY (Reviewer 建议)",
+   "unit": "ECFP class",
+   "warning": "类别仅出现在 1–4 个来源, 标准误更大"
+  }
+ },
+ "falsification_v2": {
+  "deleted": [
+   "原判定#5: ≥3 个共有来源方向不一致 —— Reviewer 指出无法触发, 已删"
+  ],
+  "added": [
+   "判定#5': 来源级 ICC > 0.5 → 报「来源主导, 暴露效应不可识别」",
+   "判定#6': 单源一致率低于符号检验 MDE 下限 → 报「不可检出」而非「无效应」",
+   "判定#7': ref 单源结果只能作个案证据, 不得外推"
+  ]
+ }
 }

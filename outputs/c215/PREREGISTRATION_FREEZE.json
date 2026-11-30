@@ -6,10 +6,10 @@
   "outputs/c214/LIGAND_IDENTITY_REGISTRY.csv": "a9506da008804f516c4bd5e7574531254252fe0e3f7d35dedc7d2a71d51e3fdd"
  },
  "outputs": {
-  "outputs/c215/HYPOTHESIS_REGISTRY.csv": "d6ea208df1f9b9461b73df0883f906ab94057a0f234bc4dbc55917447ec45307",
-  "outputs/c215/SPLIT_MANIFEST.json": "f4145a0c0dece9d265c093f35e08f48e7807540e1a1cc85f572c018ce8135560",
+  "outputs/c215/HYPOTHESIS_REGISTRY.csv": "05f5bb5d45b8c78561cd3d8861bfa7dc532607a6a36bcad4846d09709b148938",
+  "outputs/c215/SPLIT_MANIFEST.json": "bef0d9d31d3a326ed61114a6d4c4757fc76d8fe6dc3e9f93ceb068113ca502d6",
   "outputs/c215/GROUP_BALANCE.csv": "0bdc5d374d7a06cfbfe11b79efdfc7592551d95fd5a19ad0f6371d446639aec7",
-  "outputs/c215/STATISTICAL_ANALYSIS_PLAN.md": "bad5506aadda4799376071ae9616a235bc80fe3adb94652172abcd100beee048"
+  "outputs/c215/STATISTICAL_ANALYSIS_PLAN.md": "4113eb3e871e089d892fece53e88f24fdef38da1e3bf590a5184d63f62afbbe4"
  },
  "group_sizes": {
   "n_ecfp_classes": 93,
@@ -66,5 +66,53 @@
    "n_pairs_in_both_group_sources": 2,
    "within_source_estimable": false
   }
- }
+ },
+ "version": "v2 (post-reviewer REVISE)",
+ "revised_at": "2026-11-30",
+ "revision_basis": "outputs/reviews/C215_PREREGISTRATION_REVIEW.md (REVISE)",
+ "primary_design": {
+  "reference": "5",
+  "ether_ligand_fp": "ec1adc5f521d",
+  "noether_ligand_fp": "ed8887c3f199",
+  "ether_fr_ether_count": 1.0,
+  "ether_rot": 6.0,
+  "ether_mw": 312.369,
+  "noether_fr_ether_count": 0.0,
+  "noether_rot": 4.0,
+  "noether_mw": 282.343,
+  "rot_difference": 2.0,
+  "n_metal_pairs_with_both_groups": 91,
+  "n_pairs_total_in_source": 182,
+  "independent_unit": "2 ligands (NOT 91 metal pairs)",
+  "n_metal_pairs_for_sign_test": 91
+ },
+ "single_source_candidates": [
+  {
+   "reference": "5",
+   "n_metal_pairs_with_both": 91,
+   "n_ether_ligands": 1,
+   "n_noether_ligands": 1,
+   "ether_fps": [
+    "ec1adc5f521d"
+   ],
+   "noether_fps": [
+    "ed8887c3f199"
+   ],
+   "is_clean_1v1": true
+  },
+  {
+   "reference": "25",
+   "n_metal_pairs_with_both": 3,
+   "n_ether_ligands": 1,
+   "n_noether_ligands": 1,
+   "ether_fps": [
+    "d00d7c68ce41"
+   ],
+   "noether_fps": [
+    "704e8a2a4f49"
+   ],
+   "is_clean_1v1": true
+  }
+ ],
+ "exposure_label_warning": "`fr_ether` 是 RDKit 的**醚氧原子计数**(0-6), 不是结构类型标志; 不区分桥接/侧链/环醚。任何报告必须写成「醚氧原子数」而非「醚氧类型」。"
 }

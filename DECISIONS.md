@@ -387,4 +387,9 @@
 | DEC-377 | **【C216 不应启动】** Gate G-B（机制可区分性）不满足: 要分离醚氧与柔性/骨架需 matched linker series（同骨架 −CH2−/−O−/−S− 对照）, 而 93 类全无结构、无醚组与含醚组非同一骨架家族。C213 已定位 malonamide vs DGA 这组最干净对照但数据未获取。**强行做 DFT = 「用计算证明假说」, v2.1 明确禁止** | `outputs/CRST_V21_GATE_REPORT.md`; DEC-356 | 已定（2026-11-30） |
 | DEC-378 | **【环境限制：aiclub 提供方不可用】** 用户要求 agent team 成员用 `aiclub-deepseekv4.1flash`, 但本会话 `list_subagent_models` 仅返回 `deepseek-account`, `aiclub` 被判定 "not allowed for this Session"。**无法按要求切换模型**, 现有成员继续用原模型。如实记录, 不假装已切换 | 本会话工具返回 | BLOCKED（2026-11-30） |
 
+| DEC-379 | **【C215 审核 REVISE，四项已落实】** Reviewer 判 REVISE（Q1 暴露定义、Q3 反证标准、Q4 统计单位）并对 C217 给 NO-GO。Lead 全部接受并修订为 v2: ①曝光改称「醚氧**原子计数**」(0–6, 与 rot 相关 r=0.243, 不区分桥接/侧链) + 新增 `fr_ether×rot` 交互必做; ②**删除无法触发的判定#5**（≥3 共有来源方向不一致），新增 #5'(来源 ICC>0.5→来源主导)/#6'(MDE 下限)/#7'(单源不可外推); ③统计单位改三层分别报告 | `outputs/reviews/C215_PREREGISTRATION_REVIEW.md`; `LEAD_RESPONSE_TO_C215_REVIEW.md` | 已修订（2026-11-30） |
+| DEC-380 | **【更正 Reviewer 的事实错误】** Reviewer §2.2 称「4 个共有来源 Nd/Dy 配对数 = 0」。**实测: ref=5 有 2 对(STRICT)、ref=21 有 1 对(STRICT)、ref=45 有 11 对(METADATA)、ref=25 为 0** ⇒ 不是 0 而是 3+11。**方向对、数字错** —— 与 Lead 自己被反复打回时犯的同类错误（描述"应该是什么样"而非"磁盘上是什么样"）。已在回应中要求 Reviewer 以后每个关键数字附取数命令 | `LEAD_RESPONSE_TO_C215_REVIEW.md` §2 | 已更正（2026-11-30） |
+| DEC-381 | **【C215 v2 新主终点：ref=5 单源配对偏移】** 原群体 ether 系数作废。新主终点 = **ref=5 内含醚 vs 无醚配体在 91 个金属对上的 logα 配对偏移**。关键: 这两个配体 **rot=6 vs 4、MW=312.4 vs 282.3 —— 柔性天然匹配**，是全数据集唯一一处能排除「fr_ether 只是柔性代理」的对照。**独立单位 = 2 个配体，不得用 91 冒充**。ref=25 提供第二组 1v1（3 金属对）作弱复现 | `outputs/c215/PREREGISTRATION_FREEZE.json` `primary_design`; SAP §14 | 已冻结 v2（2026-11-30） |
+| DEC-382 | **【H2 预先判定 NOT_TESTABLE】** `fr_ether` 计数实测分布 **0:57 / 1:28 / 2:1 / 3:2 / 5:1 / 6:4 类**，≥2 合计仅 **8 类 < 10** ⇒ 预注册即判 H2 `NOT_TESTABLE`。**这不是「无剂量效应」，是「无法检验」**（与 W49 一致） | `outputs/c215/HYPOTHESIS_REGISTRY.csv`; SAP §17 | 已冻结（2026-11-30） |
+
 模板：日期 / 决策 / 候选方案 / 证据 / 反证 / 风险 / 谁批准 / 复查条件。
