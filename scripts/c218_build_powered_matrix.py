@@ -18,6 +18,15 @@ CALIBER_CARD
    - **`blind_id` 不含配体 ID**（盲化要求）
 6. 局限: 具体 pH 值待 P0 预实验确定（匹配萃取强度）；成本未询价。
 7. 可复现: python scripts/c218_build_powered_matrix.py
+
+CALIBER_CARD（zip 7 字段，2026-12-01 追加）
+1. 量: 矩阵行数（30）/ 测量数（60）/ 每单元 pH 点数（3）/ 斜率自由度（4）。
+2. 比较方向: 主对比 E1(TODGA) vs E3(TDGA)；E2(MIDOA) 仅探索，不参与判读。
+3. 符号约定: log10；logα = logD_Nd − logD_Dy（同一 pH、同一批次内配对）。
+4. 统计: 每 pH 点 n=4（2 批次 × 2 重复）；RSD ≤2% 时 SE(logα)=0.0061。
+5. 来源: 效应量与样本量依据 c218_sample_size_recalc 与 D16 实测。
+6. 独立 n: 独立单位 = **批次**（主对比 2 批 / E2 1 批）。
+7. 阈值: 预定义可检出下限 |Δlogα| ≥ 0.05（RSD 2%、n=4、80% power）；`pH_eq` 全空 + `blind_id` 不含配体 ID（脚本断言）。
 """
 import csv
 import io

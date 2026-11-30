@@ -11,6 +11,15 @@ CALIBER_CARD
          先写进 findings, 留到 C210/C211 再动手。
 6. 局限: 远端 main 因 github.com:443 连接重置无法 `git fetch` 核对, 只能记录远端 API 视角的 HEAD。
 7. 可复现: python scripts/c210_phase0_freeze.py
+
+CALIBER_CARD（zip 7 字段，2026-12-01 追加）
+1. 量: 哈希条目数 / 文件数 / 环境版本字符串；不产生测量量。
+2. 比较方向: 不适用（状态快照）。
+3. 符号约定: SHA256 十六进制；无 log。
+4. 统计: 无推断统计；哈希比对为确定性。
+5. 来源: Git HEAD/远端、两份原始 ZIP、D16 xlsx、环境版本。
+6. 独立 n: 独立单位 = 被冻结的对象（数据包 2 / 原始文件 17 / 脚本 N）。
+7. 阈值: 无显著性阈值；合格线 = 所有记录项均可复查且哈希一致。
 """
 import hashlib
 import io

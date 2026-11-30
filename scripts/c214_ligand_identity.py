@@ -17,6 +17,15 @@ CALIBER_CARD
    - 用 RDKit 计算分子量/InChIKey 只对**已知结构**做, 不对推测结构做
 6. 局限: D16 SI 不含任何配体名称或结构; 这是**结构性缺失**, 不可在项目内解决。
 7. 可复现: python scripts/c214_ligand_identity.py
+
+CALIBER_CARD（zip 7 字段，2026-12-01 追加）
+1. 量: 登记条数（124 = 93 ECFP + 31 命名）；有 SMILES 的条数（5）。
+2. 比较方向: 不适用（身份恢复）。
+3. 符号约定: 不适用。
+4. 统计: 仅计数；交叉验证（如 TBP 的 RDKit MW 与 SI 描述符是否一致）。
+5. 来源: D16 xlsx 的 RDKit 描述符 + 文献结构图/SI；不引入外部不可验证结构。
+6. 独立 n: 独立单位 = ECFP 子结构类别（93），**不是 93 个配体**（9/93 类跨分子量）。
+7. 阈值: **C4 违规必须 = 0**（无一条结构由 ECFP 反推）；不确定结构留 UNKNOWN；商业混合物不赋唯一 SMILES。
 """
 import collections
 import csv

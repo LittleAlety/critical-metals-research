@@ -18,6 +18,15 @@ CALIBER_CARD
 6. 局限: 1 篇文献、2 个配体、结构未知 ⇒ **单源个案, 不可外推**。
          处理的分配在配体层面(n=2), 故 p 值只描述"14 个金属上方向是否一致"。
 7. 可复现: python scripts/c217_la_single_source.py
+
+CALIBER_CARD（zip 7 字段，2026-12-01 追加）
+1. 量: 含醚 vs 无醚的 logD / logα 差值（log10）；配对偏移量。
+2. 比较方向: A = 原子序数较小者；logα > 0 表示偏好较轻的 A。不取绝对值。
+3. 符号约定: log10；logα = logD_A − logD_B；方向预测（含醚更负）在预注册中已冻结。
+4. 统计: 单来源内配对符号检验；独立单位 = **2 个配体**（不是 91 个金属对）。
+5. 来源: datasets/raw/D16/au2c00122_si_002.xlsx（只读）+ outputs/c211/PAIRS_REBUILT.csv + c215 冻结件。
+6. 独立 n: **2 个配体**（唯一可做来源内对照的来源 ref=5）。
+7. 阈值: 预注册 v3 §19 已冻结算法与判定；**不事后调整**。
 """
 import collections
 import csv

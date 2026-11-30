@@ -18,6 +18,15 @@ CALIBER_CARD
 6. 局限: 本机对 Crossref 限速 (429), 检索主用 OpenAlex + Europe PMC;
          未做全文级人工阅读的条目一律标 NOT_READ。
 7. 可复现: python scripts/c213_targeted.py
+
+CALIBER_CARD（zip 7 字段，2026-12-01 追加）
+1. 量: 候选记录数（54）/ 尝试次数 / 获取状态计数；新数据条数。
+2. 比较方向: 不适用（检索与可获取性判定）。
+3. 符号约定: 不适用。
+4. 统计: 仅计数；**不把搜到的论文数当已获得数据量**。
+5. 来源: Europe PMC / OpenAlex / J-STAGE / SciELO；每条记 DOI + 页/表/图 + 许可 + 访问状态。
+6. 独立 n: 独立单位 = 来源（DOI），不是 PDF 文件数。
+7. 阈值: 付费墙/登录墙记 BLOCKED 且**不绕过**；无「搜到即算获得」的宽松判定。
 """
 import collections
 import csv

@@ -9,6 +9,15 @@ CALIBER_CARD
 5. 口径: 每条检查独立实现（例如中位数用 numpy 而非 statistics）, 避免"用同一段错代码自证"。
 6. 局限: 只验证结构/算术一致性, 不验证 `aicd dipole` 的物理含义（那是 BLOCKED）。
 7. 可复现: python scripts/c211_validate.py
+
+CALIBER_CARD（zip 7 字段，2026-12-01 追加）
+1. 量: 通过/失败的验证项数（12 项）。
+2. 比较方向: A = 原子序数较小者；logα > 0 表示偏好较轻的 A。不取绝对值。
+3. 符号约定: log10；logα = logD_A − logD_B。
+4. 统计: 无推断统计；**从原始 SI 独立重算**，不复用重建脚本的中间结果。
+5. 来源: datasets/raw/D16/au2c00122_si_002.xlsx（SHA e0e5df5a89f72496...）+ outputs/c211/PAIRS_REBUILT.csv。
+6. 独立 n: 独立单位 = source reference（31）。
+7. 阈值: 预定义合格线 = 12/12 全 PASS；任一 FAIL 即整体不通过。
 """
 import collections
 import csv

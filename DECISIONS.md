@@ -758,4 +758,7 @@
 | DEC-646 | **【★★★ 再补 4 个基础脚本的 zip 7 字段（追加式，不替换旧卡）】** 写 `scripts/append_zip_cards.py`（**带备份+回滚+py_compile+ast.parse 双验证**）, 给 `c210_key_tests` / `c211_rebuild_pairs` / `c212_integrate` / `c215_preregister` **追加** zip 标准 7 字段块（保留原有旧版 CALIBER_CARD 作为上下文）。⇒ **全局 7/7: 11/61 → 16/62（26%）**; **关键脚本 7/7: 7/20 → 11/20** | 同上 | ★★★ 已补（2026-12-01） |
 | DEC-647 | **【★ 追加式比替换式安全】** 本轮 4 个脚本**已有旧版 CALIBER_CARD**, 采取「**追加 zip 7 字段块**」而非替换 ⇒ 保留原有【目的/输入/输出/单位/口径/局限/可复现】信息, 同时满足 zip 字段要求。**4/4 一次通过, 无回滚**（对比 R81 替换式 3 个全坏） | 同上 | ★ 已验证（2026-12-01） |
 
+| DEC-648 | **【★★★★★ 20/20 关键脚本全部达 7/7】** 用 `scripts/append_zip_cards_round2.py`（追加式 + 备份回滚 + py_compile/ast 双验证）一次补完剩余 **9 个**: `c210_phase0_freeze` / `c211_validate` / `c213_targeted` / `c214_ligand_identity` / `c215b_identifiability` / `c217_la_single_source` / `c210_aicd_dipole_test` / `c218_sample_size_recalc` / `c218_build_powered_matrix`。**9/9 一次通过、零回滚**。⇒ **产出关键数字的 20 个脚本现在全部 7/7**; **全局 7/7: 11/61 → 26/63（41%）** | `outputs/CALIBER_CARD_CONFORMANCE.csv` | ★★★★★ 已完成（2026-12-01） |
+| DEC-649 | **【★ 每张卡写的是具体内容而非模板填空】** 例: `c215b_identifiability` 的「统计」栏写「**只做计数与分组重叠统计, 不估计任何效应量 ⇒ 因此不构成『看结果后改设计』**」; `c214` 的「阈值」栏写「**C4 违规必须 = 0（无一条结构由 ECFP 反推）**」; `c217_la_single_source` 的「独立 n」写「**2 个配体**（不是 91 个金属对）」; `c218_build_powered_matrix` 的「阈值」写「**可检出下限 |Δlogα| ≥ 0.05**, `pH_eq` 全空 + `blind_id` 不含配体 ID（脚本断言）」。⇒ **卡片承载的是口径纪律, 不是格式合规** | 同上 | ★ 已记录（2026-12-01） |
+
 模板：日期 / 决策 / 候选方案 / 证据 / 反证 / 风险 / 谁批准 / 复查条件。

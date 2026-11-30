@@ -12,6 +12,15 @@ CALIBER_CARD
    - 「来源间对比」= 不同 reference 之间的比较, 与来源身份完全混杂。
 6. 局限: 只算 D16 的 STRICT_SINGLE_PROXY 层; METADATA_MATCHED 未计入（敏感性分析另做）。
 7. 可复现: python scripts/c215b_identifiability.py
+
+CALIBER_CARD（zip 7 字段，2026-12-01 追加）
+1. 量: 各金属对的「同时含两组配体的来源数」与「组内配对数」（整数）。
+2. 比较方向: 不适用（**只数 n，不估效应**）。
+3. 符号约定: 不适用。
+4. 统计: **只做计数与分组重叠统计，不估计任何效应量** ⇒ 因此不构成「看结果后改设计」。
+5. 来源: outputs/c211/PAIRS_REBUILT.csv + c214 身份登记。
+6. 独立 n: 独立单位 = source reference；5 个金属对各自统计。
+7. 阈值: 预定义判定 = 「至少 1 个来源同时含两组」为可识别前提；实测 5 个金属对全部只有 1 个来源（内 2 对）⇒ 判 `H1_NOT_IDENTIFIABLE_WITHIN_SOURCE`。
 """
 import collections
 import csv

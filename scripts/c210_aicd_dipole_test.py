@@ -10,6 +10,15 @@ CALIBER_CARD
 5. 口径: 命中 = |候选值 − aicd| < 0.02（considering 数值到 2 位小数）。
 6. 局限: 若所有候选命中率都低，说明 aicd 不由这两个偶极矩决定，仍 BLOCKED。
 7. 可复现: python scripts/c210_aicd_dipole_test.py
+
+CALIBER_CARD（zip 7 字段，2026-12-01 追加）
+1. 量: 候选公式命中率（0–1）；|候选值 − aicd| 的绝对值。
+2. 比较方向: 不适用（公式检验）。
+3. 符号约定: 偶极矩按 SI 原始单位（未标注）；比值为体积比。
+4. 统计: 仅命中计数；无推断统计。
+5. 来源: datasets/raw/D16/au2c00122_si_002.xlsx（SHA e0e5df5a89f72496...）。
+6. 独立 n: 独立单位 = 公式（10 种），不是行数（1,202 行）。
+7. 阈值: 命中容差预定义 |差| < 0.02；实测 10 种公式全部 0/1202 ⇒ 维持 BLOCKED。
 """
 import collections
 import io

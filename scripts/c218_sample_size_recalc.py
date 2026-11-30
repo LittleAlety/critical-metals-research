@@ -10,6 +10,15 @@ CALIBER_CARD
 5. 口径: 80% power, α=0.05 双侧; SE(logα)=sqrt(2/n)·RSD/ln10; 需 SE ≤ 效应/2.8016
 6. 局限: 成本只有相对倍数（`UNKNOWN_NEEDS_QUOTE`）；未含分析耗材与人工。
 7. 可复现: python scripts/c218_sample_size_recalc.py
+
+CALIBER_CARD（zip 7 字段，2026-12-01 追加）
+1. 量: 所需重复数 n（整数）；样品数；相对成本倍数。
+2. 比较方向: 各方案相对现状的倍数；不反转。
+3. 符号约定: log10；SE(logα) = sqrt(2/n)·RSD/ln10。
+4. 统计: 80% power、α=0.05 双侧；z 值 1.96 + 0.8416 = 2.8016。
+5. 来源: 效应量来自 D16 实测跨来源中位 logα（Nd/Dy 0.048 等）；RSD 假设 2/3/5/10%。
+6. 独立 n: 独立单位 = 金属对（3 个）；RSD 档 4 档。
+7. 阈值: 预定义判定 SE ≤ 效应/2.8016；**成本为相对量，绝对预算 UNKNOWN_NEEDS_QUOTE（未询价）**。
 """
 import csv
 import io
