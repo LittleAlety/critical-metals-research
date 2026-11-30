@@ -761,4 +761,7 @@
 | DEC-648 | **【★★★★★ 20/20 关键脚本全部达 7/7】** 用 `scripts/append_zip_cards_round2.py`（追加式 + 备份回滚 + py_compile/ast 双验证）一次补完剩余 **9 个**: `c210_phase0_freeze` / `c211_validate` / `c213_targeted` / `c214_ligand_identity` / `c215b_identifiability` / `c217_la_single_source` / `c210_aicd_dipole_test` / `c218_sample_size_recalc` / `c218_build_powered_matrix`。**9/9 一次通过、零回滚**。⇒ **产出关键数字的 20 个脚本现在全部 7/7**; **全局 7/7: 11/61 → 26/63（41%）** | `outputs/CALIBER_CARD_CONFORMANCE.csv` | ★★★★★ 已完成（2026-12-01） |
 | DEC-649 | **【★ 每张卡写的是具体内容而非模板填空】** 例: `c215b_identifiability` 的「统计」栏写「**只做计数与分组重叠统计, 不估计任何效应量 ⇒ 因此不构成『看结果后改设计』**」; `c214` 的「阈值」栏写「**C4 违规必须 = 0（无一条结构由 ECFP 反推）**」; `c217_la_single_source` 的「独立 n」写「**2 个配体**（不是 91 个金属对）」; `c218_build_powered_matrix` 的「阈值」写「**可检出下限 |Δlogα| ≥ 0.05**, `pH_eq` 全空 + `blind_id` 不含配体 ID（脚本断言）」。⇒ **卡片承载的是口径纪律, 不是格式合规** | 同上 | ★ 已记录（2026-12-01） |
 
+| DEC-650 | **【★★★ 双向验证通过: 20/20 脚本未因补卡破坏】** ①20 个关键脚本 **`py_compile` + `ast.parse` 双验证 20/20 通过** ②抽查前 5 个确认 **`CALIBER_CARD` 确实在 `ast.get_docstring()` 可见的模块级 docstring 内（5/5）** —— 即卡片不是插在无效位置。⇒ **补卡未破坏任何脚本** | `outputs/CALIBER_CARD_CONFORMANCE.md` §6.4 | ★★★ 已验证（2026-12-01） |
+| DEC-651 | **【★ 符合性文档已更新至最终状态】** `CALIBER_CARD_CONFORMANCE.md` 新增 §六: ①最终数字（全局 4%→41%; **关键脚本 7/20→20/20**）②补的过程含两次犯错（R81 替换式改坏 3 个、R82 过度声称）③剩余 32 个无卡脚本的性质（多为状态维护/运维脚本, **不产出任何统计量**）④双向验证结果 | 同上 | ✅ 已更新（2026-12-01） |
+
 模板：日期 / 决策 / 候选方案 / 证据 / 反证 / 风险 / 谁批准 / 复查条件。
