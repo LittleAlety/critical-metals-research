@@ -348,4 +348,8 @@
 | C265 | **【N-2 误判 + N-2' 真问题】reviewer 推断 validation underrepresented 被实测否定（91.5% vs 92.6%）；但发现 1,088 个跨集配对（17.6%）⇒ 论文作者的 train/valid split 不独立，C217 必须按 reference 分组** | **DERIVED（实测，更正+升级）** | DEC-361；`LEAD_RESPONSE_TO_REVIEW.md` §2.2 | **P1 风险** | |
 | C266 | **【H1 措辞修正】无醚对照是「尚未获取」不是「不可用」** —— G1 有 malonamide/diamide 文献但 NO_PMCID。决定 C215 是永久放弃还是暂时降级因果检验 | **DERIVED（判定）** | DEC-363 | | |
 
+| C267 | **【auditor 全量复算五任务全一致】** 独立重算 solvent a+b 恒和 10、ECFP index、指纹 93、三层 4761/1309/100、Nd/Dy 11:9:3 —— 全部与 Lead 一致 | **VERIFIED（独立）** | DEC-364；`AUDITOR_C211_RECOMPUTE.md` | | |
+| C268 | **【auditor 解释错误】`MaxEStateIndex` 有 104 个不同取值，不是恒定**；两种指纹方式数量都 93 但**集合不相交（对称差 186）** | **DERIVED（实测，纠错）** | DEC-365 | | |
+| C269 | **【N-3 重大：ECFP 不足以唯一标识配体】9/93 个指纹组内含多个 MolWt，273 行（22.7%）受影响，典型差值 112.216 ≈ C₈H₁₆**。ECFP 是子结构指纹，不记录数量/分子总长度 ⇒ 差一个辛基的配体指纹可完全相同 | **DERIVED（实测，否定性）** | DEC-366/367；`LEAD_RESPONSE_TO_AUDITOR.md` §3 | **P1；C215 必须声明为"子结构类别"** | |
+
 新增字段：来源精确定位、证据支持/反对、适用条件、审核人、日期、替代解释、置信等级。禁止把 C008 标为实验证实。

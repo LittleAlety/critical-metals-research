@@ -370,4 +370,10 @@
 | DEC-362 | **【N-1 部分采纳：保留 MISSING_PLACEHOLDER_ZERO 与 UNKNOWN 的区分】** reviewer 建议统一简化为 `UNKNOWN`。**Lead 不改**：三者含义不同 —— `MISSING_PLACEHOLDER_ZERO`（描述符为 0/0 占位）、`UNKNOWN`（描述符存在但不在 SI 的 16 种溶剂表内）、`NOT_USED`（ratio=0，该溶剂未使用）。合并会丢失"为什么不知道"，违反 v2.1「所有缺失值保留 missing reason」。**采纳底层关切**：C215 增加 `identity_missing_reason` 枚举列 | `LEAD_RESPONSE_TO_REVIEW.md` §2.1 | 部分采纳（2026-11-30） |
 | DEC-363 | **【H1 措辞的强制修正：不是 unavailable，是 not yet acquired】** reviewer 建议写 "noether control unavailable"。**Lead 修正为"尚未获取到"**（依据 DEC-357：G1 有 malonamide/diamide 文献，只是 `NO_PMCID`）。这个区别决定了 C215 是"永久放弃因果检验"还是"暂时降级"——**若后续拿到那 5 篇，H1 可恢复为完整 matched-pair 检验** | `LEAD_RESPONSE_TO_REVIEW.md` §3.1 | 已修正（2026-11-30） |
 
+| DEC-364 | **【auditor 全量复算：五任务全部一致】** 独立重算（未读 Lead 代码）：solvent a+b 恒和 10（0 例外）、ECFP index 0..2047、指纹 93 个、三层配对 4761/1309/100、Nd/Dy 23 refs 11正:9负:3近零。**C211 核心数字经受两路独立核验** | `outputs/reviews/AUDITOR_C211_RECOMPUTE.md` | 已核验（2026-11-30） |
+| DEC-365 | **【auditor 的一处解释错误：off-by-one 不是"恰好不影响"】** auditor 称 `MaxEStateIndex` "在所有行中值恒定，不贡献差异"。**实测：`MaxEStateIndex` 有 104 个不同取值**。两种指纹方式数量都是 93 纯属巧合，但**集合完全不相交（对称差 186）**。这是"用数量相等反推语义等价"——本项目反复出现的"把「有证据」当「已证明」"的同型错误 | `outputs/reviews/LEAD_RESPONSE_TO_AUDITOR.md` §2 | 已更正（2026-11-30） |
+| DEC-366 | **【N-3 重大发现：ECFP 不足以唯一标识配体】** 由 DEC-365 的检查进一步发现：用 `MolWt` 检验指纹纯度，**9/93 个指纹组内部含多个不同分子量**，共 **273 行（22.7%）**受影响。典型差值 **112.216 ≈ C₈H₁₆**（一个辛基）。最严重两组：`10f304e9b0f0`（122 行，4 个不同 MolWt）、`2cc4afc0a4c5`（79 行，2 个）。**原因：ECFP 是子结构指纹，只记录"存在哪些局部子结构"，不记录数量或分子总长度** ⇒ 差一个辛基的配体 ECFP 可以完全相同 | `LEAD_RESPONSE_TO_AUDITOR.md` §3 | **已定（P1，2026-11-30）** |
+| DEC-367 | **【N-3 对 C214 的表述修正】** C214 注册的 93 条应准确表述为「**93 个 ECFP 子结构类别**」，而非「93 个配体」。已在 `STRUCTURE_EVIDENCE.md` §2.1b 补写。**不改变配对数**（MolWt 不在键里），但**破坏"配体身份"维度的解释力** —— C215 必须把 `ligand_fp` 声明为子结构指纹，不能当分子身份 | `outputs/c214/STRUCTURE_EVIDENCE.md` §2.1b | 已修正（2026-11-30） |
+| DEC-368 | **【三路核验的层次与各自价值】** Lead 自检（12/12 结构性）→ reviewer 抽样比对（10+5+5，发现 N-2' 跨集泄漏 1,088 对）→ auditor 全量重算（5 任务，发现 N-3 ECFP 纯度）。**三次核验各自发现了一个 Lead 单独没发现的问题**。这是"多路独立核验 > 自己检查自己"的直接证据 | `LEAD_RESPONSE_TO_AUDITOR.md` §5 | 已定（2026-11-30） |
+
 模板：日期 / 决策 / 候选方案 / 证据 / 反证 / 风险 / 谁批准 / 复查条件。

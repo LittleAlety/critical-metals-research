@@ -86,6 +86,7 @@ Lead 回应见 `outputs/reviews/LEAD_RESPONSE_TO_REVIEW.md`：接受 PASS，1 �
 | ❌ O/A 相关的 E↔D 换算 | SI 无 O/A 列 | C210 §1 |
 | ❌ 酸类型效应 | 全部 `NOT_SPECIFIED_IN_SI` | C210 §7 |
 | ❌ 跨骨架泛化 | 93 个配体无结构，无法做 scaffold 拆分 | C214 §2.1 |
+| ❌ **把 ligand_fp 当分子身份** | **9/93 个指纹内部含多个 MolWt（差 112.216≈C₈H₁₆），273 行受影响（22.7%）** | **N-3（auditor 复算发现）** |
 | ❌ 条件独立性检验 | 可比酸度层仅 4 个（W53） | 沿用 |
 
 ---
@@ -149,6 +150,8 @@ C213 已确认 G1（无醚 O 酰胺）**本次未能获取到数据**。
 | B-23 | single_mixed / window = 0 | **结构性** | 需 LBNL SAFE 或 DOE |
 | B-24 | 两包未做独立数据库审计 | UNRESOLVED | 需回原文 |
 | B-25 | G1 无醚 O 酰胺缺失 | **BLOCKED** | 需 SAFE 或作者 |
+| **N-3** | **ECFP 不足以唯一标识配体**（9/93 组、273 行、22.7%） | **结构性** | 否（SI 无结构）；C215 必须声明为"子结构类别" |
+| **N-2'** | **1,088 个跨集配对（17.6%）** ⇒ 作者 train/valid split 不独立 | **结构性** | 否；C217 必须按 reference 分组 |
 
 ---
 
