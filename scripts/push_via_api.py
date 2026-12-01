@@ -35,8 +35,10 @@ EXCLUDE_TOP = {".git", "datasets/raw", "datasets/processed",
                "outputs/p04/fulltext", "outputs/c213/fulltext",
                "outputs/p04/tables"}
 EXCLUDE_NAMES = {"MANIFEST.sha256.lock"}
-# 不入库的目录: 字节码缓存 / 校验器自检用的构造样本
-exclude_DIRS = {"__pycache__", "_selftest"}
+# 不入库的目录: 仅字节码缓存
+# **`_selftest` 不再排除** —— 它是 P04 抽取校验器的合成夹具（13 个 JSON + README），
+# 不含任何第三方文献内容, 且是「校验证据」, 应随仓库分发（2026-12-01 修正）。
+exclude_DIRS = {"__pycache__"}
 
 
 def token():

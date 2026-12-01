@@ -20,8 +20,13 @@ Thumbs.db
 desktop.ini
 .DS_Store
 
-# 第三方全文（Europe PMC XML）—— 受原出版方许可约束，不重分发
+# 第三方全文（Europe PMC XML / PDF）—— 受原出版方许可约束，不重分发
 outputs/p04/fulltext/
 outputs/c213/fulltext/
 outputs/p04/tables/
+# 但从全文中**抽取**的结构化表格（tables/*.csv 之外的原始表快照）也属再分发，保持排除；
+# 抽取结果本身（extract/*.json、EXTRACTION_LOG.csv）**不在此列**，应当入库。
+
+# 抽取自检夹具（合成数据，非真实文献内容）—— 应入库，此处显式放行
+!outputs/p04/extract/_selftest/
 outputs/c213/_attempt.log
