@@ -22,6 +22,18 @@
 > **仍然成立的**：全数据集 22,444 行 / 150 DOI / 有 SMILES 与酸类型的**整体规模优势**；
 > 以及**其余 6 个来源**是否也来自 D16 仍在核查中（见 `OVERLAP_WITH_D16.md`）。
 
+
+> ## 🔴 追加更正（2026-12-01 20:30）：SMILES 列有系统性错误
+>
+> **本文档 §一 说「`Extractant_SMILES` 100% 非空，218 个可解析」—— 这个数字对，但内容不可信。**
+>
+> 实测：**`(PhSO3Na)2-BTBP`（含三嗪的芳香配体）的 SMILES 是 TODGA 的结构**
+> （`CCCCCCCCN(CCCCCCCC)C(=O)COCC(=O)N(CCCCCCCC)CCCCCCCC`）。
+> **同一个 TODGA SMILES 被赋给了 22 个不同的配体名。**
+>
+> **⇒ 本文档 §二 的「173 含酰胺 / 94 有醚 / 79 无醚」与「7 个来源同时含两组」
+> 全部基于 SMILES 分类，现均不可信。** 详见 `SMILES_INTEGRITY_ISSUE.md`。
+
 ---
 
 - 日期：2026-12-01
