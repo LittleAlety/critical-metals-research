@@ -27,9 +27,28 @@ v2.1 zip 里的阶段编号是**权威定义**。此前 Lead 把 C215 预注册�
 2. **`outputs/c217/`** = zip 定义的 **C217 条件响应与物理残差模型**，要求 B0–B7 模型阶梯 +
    leave-one-series/source-group/ligand-family-out 三重切分 + MAE/RMSE/方向准确率/PI 覆盖率/拒绝率/适用域。
 
-3. `outputs/c217/` **已清空并归还给 zip 的 C217**。此前的三层分析文件已全部归档到
-   `outputs/c215_exec/`（8 个文件，含 `LC_LIGAND_CLASS.csv`），`c217/` 只留一个 `README.md` 说明用途。
+3. **（2026-12-01 更新）`outputs/c217/` 现已收录 R41–R95 的 12 份新分析**，共 33 个文件：
+
+   | 文件 | 内容 |
+   |---|---|
+   | `C217_MODEL_REPORT.md` / `MODEL_LADDER.csv` | zip 要求的 B0–B7 模型阶梯 |
+   | `C217_VERDICT.md` | 结项判定（7 条「无法检验核心假说」理由） |
+   | `C217_METRICS_ADDENDUM.md` / `DECISION_METRICS.csv` | zip 要求的五项决策指标 |
+   | `COLUMN_CONDITION_VS_SOURCE.md` | **245 列 × 45 来源分类**：条件其实是来源标签 |
+   | `B1_LNC_CONTAMINATION.md` / `B1_DECOMPOSITION*.md` | `ln` 负载是来源常量；**含一处已更正错误** |
+   | `B2_SOURCE_CONFOUNDING.md` | 90% 配体类别只属 1 来源 |
+   | `METAL_PAIR_CROSS_SOURCE_VARIATION.md` | **91 金属对 0 个方向一致** |
+   | `CONDITION_EFFECT_LOCAL_VS_GLOBAL.md` | **条件效应局部可学、全局不可聚合** |
+   | `LANTHANIDE_CONTRACTION_EXPLORATORY.md` | 镧系收缩解释 26% 方差（唯一不受来源混杂） |
+   | `CHEMICAL_DISTANCE_STABILITY.md` | 符号一致率随 ΔZ 下降（p=0.0004） |
+
+   **此前的三层分析仍在 `outputs/c215_exec/`（8 个文件）**，未移动。
    历史版本见 git 提交 `29b8e7ad` 之前。
+
+4. **（2026-12-01 新增）`outputs/d01_replication/`** = R36–R40 的**跨数据集复制检验**。
+   用 D01（MARIS，633 对 / 22 组）独立检验 D16 的两项核心结论：
+   **ICC 0.4716 vs 0.4919（差 0.02）**、**B1−B0 = +11.7% vs +34%（同向）**。
+   **边界**：D01 的 Nd/Dy 仅 11 对 / 3 组 ⇒ 无法做 Nd/Dy 子集复制。
 
 ## 为什么必须澄清
 
