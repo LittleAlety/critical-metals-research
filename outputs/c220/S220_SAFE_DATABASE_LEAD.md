@@ -15,7 +15,13 @@
 
 **官方引用论文**（`safe.lanl.gov/about` 明确要求引用）：
 
-> Garcia Leite, L. da; Zhang, Baosen; Acar, Zafer; Elowitt, Jackson; **Augustine, Logan J.**; **Clark, Aurora E.**; Karamalis, Victor; Perez, Danny; Schrier, Joshua; Taylor, Michael; Yang, Ping. (2025). "**Creation of the Separation Archive for Elements (SAFE) Database**." *Solvent Extraction and Ion Exchange*, 1–6. **DOI: 10.1080/07366299.2025.2564381**
+> Garcia Leite, L. da; Zhang, Baosen; Acar, Zafer; Elowitt, Jackson; **Augustine, Logan J.**; **Clark, Aurora E.**; Karamalis, Victor; Perez, Danny; Schrier, Joshua; Taylor, Michael; Yang, Ping. (2025). "**Creation of the Separation Archive for Elements (SAFE) Database**." *Solvent Extraction and Ion Exchange*, **43(7), 847–852**. **DOI: 10.1080/07366299.2025.2564381**
+
+**补充核实（2026-12-02 第二轮检索）**：
+- **卷期页已确认**：43(7), 847–852，**共 6 页**，online 2025-09-29
+- **文体是「致编辑的信」（Dear Editors）** —— 摘要开头即 "Dear Editors, Readers of SX&IX know that..."
+- **⇒ 它是数据库发布公告，不是研究论文。** 引用时不能把它当「方法学依据」，只能当「数据来源声明」
+- 作者机构：University of Utah（化学系，da Silva Garcia Leite）+ LANL（Zhang/Augustine/Clark/Perez/Taylor/Yang）+ Fordham（Schrier）
 
 ---
 
