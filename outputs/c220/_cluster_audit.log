@@ -1,0 +1,83 @@
+Rows=16083 sentinel<1e-12 removed=6; DOI=106
+
+=== original DOI×metal×acid ===
+DOI clusters=35 groups=345 ligand-level n=1457 p=15 R2=0.159
+term                        beta    CR1_SE       t         p      Holm
+MolWt                    +0.0002    0.0046    0.05    0.9603         1
+MolLogP                  -0.2690    0.1329   -2.02   0.05088    0.5597
+TPSA                     +0.0272    0.0228    1.20    0.2394         1
+NumHDonors               -0.7768    0.2694   -2.88  0.006776   0.08809
+NumHAcceptors            -0.0373    0.1617   -0.23    0.8189         1
+NumRotatableBonds        +0.0766    0.0498    1.54    0.1338         1
+RingCount                +0.4570    0.2618    1.75   0.08997    0.8997
+FractionCSP3             +2.5949    1.1378    2.28   0.02896    0.3475
+nO                       -0.0783    0.2366   -0.33    0.7429         1
+nN                       -0.6224    0.1583   -3.93 0.0003946  0.005524
+nS                       -0.0372    0.3290   -0.11    0.9106         1
+nP                       -0.6437    0.1342   -4.80 3.155e-05 0.0004732
+nC                       +0.0063    0.0831    0.08    0.9402         1
+fr_amide                 +0.2523    0.2297    1.10    0.2797         1
+n_ether                  -0.4510    0.2624   -1.72    0.0947    0.8997
+LODO DOI-fold median/mean MAE model=0.492/0.849, baseline=0.367/0.529; model wins 16/35 DOI folds
+
+=== strict + solvent + temp + ligand concentration ===
+DOI clusters=30 groups=362 ligand-level n=1299 p=15 R2=0.151
+term                        beta    CR1_SE       t         p      Holm
+MolWt                    -0.1054    0.0853   -1.24    0.2267         1
+MolLogP                  -0.2614    0.1780   -1.47    0.1527         1
+TPSA                     +0.0436    0.0502    0.87    0.3922         1
+NumHDonors               -1.0034    0.5568   -1.80   0.08192         1
+NumHAcceptors            -0.1830    0.2934   -0.62    0.5378         1
+NumRotatableBonds        +0.1239    0.0516    2.40   0.02298    0.3447
+RingCount                +0.0149    0.4690    0.03    0.9749         1
+FractionCSP3             +1.7704    1.0133    1.75   0.09118         1
+nO                       +1.3169    1.0661    1.24    0.2266         1
+nN                       +1.0336    0.8954    1.15    0.2578         1
+nS                       +3.7201    3.0889    1.20    0.2382         1
+nP                       +2.5453    2.2482    1.13    0.2669         1
+nC                       +1.4320    1.1339    1.26    0.2167         1
+fr_amide                 +0.0802    0.3200    0.25     0.804         1
+n_ether                  -0.4160    0.1927   -2.16   0.03927    0.5497
+LODO DOI-fold median/mean MAE model=0.354/0.587, baseline=0.323/0.422; model wins 11/30 DOI folds
+
+=== strict + solvent + temp + ligand conc + metal conc + O/A + modifier ===
+DOI clusters=29 groups=366 ligand-level n=1304 p=15 R2=0.152
+term                        beta    CR1_SE       t         p      Holm
+MolWt                    -0.1051    0.0850   -1.24    0.2264         1
+MolLogP                  -0.2606    0.1780   -1.46    0.1545         1
+TPSA                     +0.0432    0.0503    0.86    0.3976         1
+NumHDonors               -1.0010    0.5574   -1.80   0.08331         1
+NumHAcceptors            -0.1809    0.2934   -0.62    0.5425         1
+NumRotatableBonds        +0.1226    0.0516    2.37   0.02467    0.3701
+RingCount                +0.0106    0.4704    0.02    0.9822         1
+FractionCSP3             +1.7405    0.9956    1.75   0.09139         1
+nO                       +1.3156    1.0610    1.24    0.2253         1
+nN                       +1.0345    0.8907    1.16    0.2553         1
+nS                       +3.7112    3.0799    1.20    0.2383         1
+nP                       +2.5377    2.2399    1.13    0.2668         1
+nC                       +1.4293    1.1300    1.26    0.2163         1
+fr_amide                 +0.0819    0.3207    0.26    0.8003         1
+n_ether                  -0.4156    0.1930   -2.15   0.04006    0.5609
+LODO DOI-fold median/mean MAE model=0.349/0.589, baseline=0.316/0.422; model wins 12/29 DOI folds
+
+=== exclude CORDIS ===
+DOI clusters=34 groups=303 ligand-level n=1131 p=15 R2=0.251
+term                        beta    CR1_SE       t         p      Holm
+MolWt                    -0.4927    0.1582   -3.11  0.003793   0.04552
+MolLogP                  +0.1793    0.3422    0.52    0.6039         1
+TPSA                     -0.0006    0.1937   -0.00    0.9975         1
+NumHDonors               -0.8073    1.3164   -0.61    0.5439         1
+NumHAcceptors            +5.0597    2.3623    2.14   0.03968    0.2778
+NumRotatableBonds        +0.1495    0.0439    3.40  0.001761    0.0229
+RingCount                -1.1450    0.4021   -2.85   0.00753    0.0753
+FractionCSP3             +9.1182    3.2878    2.77  0.009056    0.0815
+nO                       +7.9896    2.9810    2.68   0.01139   0.09113
+nN                       +0.9165    3.0978    0.30    0.7692         1
+nS                      +11.8579    3.0651    3.87 0.0004876  0.007314
+nP                       -0.7221    1.3504   -0.53    0.5964         1
+nC                       +6.6464    2.1746    3.06  0.004416   0.04858
+fr_amide                 +1.3432    1.6818    0.80    0.4302         1
+n_ether                  -5.5483    1.5366   -3.61     0.001     0.014
+LODO DOI-fold median/mean MAE model=0.725/0.817, baseline=0.360/0.509; model wins 10/34 DOI folds
+
+Saved F:\偷偷做点东西\Critical-Metals-Research-v0.2\outputs\c220\C220_ROBUSTNESS.csv

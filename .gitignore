@@ -30,3 +30,6 @@ outputs/p04/tables/
 # 抽取自检夹具（合成数据，非真实文献内容）—— 应入库，此处显式放行
 !outputs/p04/extract/_selftest/
 outputs/c213/_attempt.log
+
+# 根目录一次性验证脚本（2026-12-02 清理，保留供追溯，不入版本控制）
+_deprecated_root_scratch/
