@@ -50,6 +50,30 @@ v2.1 zip 里的阶段编号是**权威定义**。此前 Lead 把 C215 预注册�
    **ICC 0.4716 vs 0.4919（差 0.02）**、**B1−B0 = +11.7% vs +34%（同向）**。
    **边界**：D01 的 Nd/Dy 仅 11 对 / 3 组 ⇒ 无法做 Nd/Dy 子集复制。
 
+5. **（2026-12-02 新增）`outputs/c219/`** = **对用户提供的「24 项文件」数据集的质量审计**。
+   核心产出：
+   | 文件 | 结论 |
+   |---|---|
+   | `NEW_DATASET_ASSESSMENT.md` | 22,444 行 / 150 DOI；**SMILES 与酸类型是 D16 缺的**；顶部有两次自我更正 |
+   | `SMILES_INTEGRITY_ISSUE.md` | **`(PhSO3Na)2-BTBP` 的 SMILES 竟是 TODGA**，19 个 SMILES 被多个配体名共用 |
+   | `OVERLAP_WITH_D16.md` | **来源 A = D16 的 `ref=5`**（14 个无醚 logD 逐字符相同）；30 个 DOI 是 D16 老数据 |
+   | `ACID_TYPE_BACKFILL.md` | 给 D16 补酸类型：**39/45 来源可判定，其中 38 个 HNO₃**（置换对照 8% vs 72%） |
+   | `CORRECTED_WORKBOOK_VERIFICATION.md` | 逐条核验用户修正版的 5 条声明（4 条完全属实） |
+   | `CORDIS_1274_ROWS_PROVENANCE.md` | 1,274 行最可能出自 `10.1021/jacs.5c19738`；CORDIS 只是项目号 |
+   | `WITHIN_DOI_LIGAND_CONTRAST.md` | 同 DOI 内换配体 logD 跨度中位 **0.91** vs 跨来源 **2.246** |
+   | `D16_SOURCE_DOI_RECOVERY.md` | D16 的 45 条题录 → **28 个 DOI 已确认**（2 条主题跑题已降级） |
+
+6. **（2026-12-02 新增）`outputs/c220/`** = **在修正合并工作簿上做「控制来源后的结构回归」**。
+   | 文件 | 结论 |
+   |---|---|
+   | `C220_STRUCTURE_WITHIN_DOI.md` | 原始分析（顶部有 2026-12-02 更正声明，**不得直接引用其 8/15 显著性**） |
+   | **`C220_ROBUSTNESS_AUDIT.md`** | **当前有效结论**：DOI 聚类后 `n_ether` 在原组键 Holm p=0.900、严格条件 p=0.580；CORDIS 敏感性 p=0.008；LODO 只测条件化残差且不优于基线 |
+   | `REVIEWER_ROBUSTNESS.md` | 独立审校（REVISE）；关键发现是单/多变量样本不匹配（616/11 vs 1457/35） |
+   | `C220_ROBUSTNESS.csv` | 6 个模型的完整系数/CR1 SE/Holm/LODO 表 |
+   | `C220_DOI_JACKKNIFE.csv` | 30 个 DOI 逐一剔除的 `n_ether` 系数 |
+
+   **⇒ 引用 C220 时必须指明是「原始分析」还是「稳健性审计」；当前以 `C220_ROBUSTNESS_AUDIT.md` 为准。**
+
 ## 为什么必须澄清
 
 若把「三层探索性分析」误当成「C217 模型阶梯」，会跳过 v2.1 要求的：
