@@ -64,6 +64,9 @@ OpenAlex filter = (publication_year:Y, biblio.volume:V, biblio.first_page:P)
 | UNVERIFIED（PARSE_FAIL，缺首页） | 2 | 4% |
 | **UNVERIFIED（TITLE_OFF_TOPIC，主动降级）** | **2** | 4% |
 
+> **注**：初跑的原始输出是 VERIFIED 30 条，经 §3.4 的「主题合理性」终检降级 2 条后为 **28 条**。
+> 终检脚本 `scripts/c219_doi_theme_check.py` 的白名单在看到结果前即已定义。
+
 ### 3.4 那 2 条主动降级的（重要）
 
 | ref | 题录 | 匹配到的 DOI | 问题 |
