@@ -539,3 +539,16 @@
 | C354 | **CSV 漏记 4 项关键条件**：Table 1 实际为 **3 M HNO₃ / 40:60 (v/v)% n-octanol:kerosene / O:A=1:1 / [Ln³⁺]init=3 mM / [L]=0.024 M** | DERIVED（原文核对） | 同上 §三 | CSV 仅记 acid/HNO3/3 M；**与 Mowafy（甲苯）、Shimada（氯仿）溶剂均不同** |
 | C355 | **原文作者定性描述与数据吻合**：p.792「LII 对 La/Ce 更强，LI 对重稀土更强」；p.793「La/Ce 的 ΔG，LI 更大；Pr–Lu，LI 更小」 | **VERIFIED（逐字读到原文）** | 同上 §四 | 分界线正是 La/Ce vs Pr–Lu，与实测完全一致 |
 | C356 | **9.47× 的机制来源：两端朝相反方向变化**：Lu 的 LI/LII=6.98×，La 的 LI/LII=0.74× ⇒ 比值 9.47× | DERIVED（实测+原文） | 同上 §4.2 | 解释了为何 Lu/La 配体间差异（9.47×）大于中段 Gd/Eu（2.00×） |
+
+---
+
+## 附录 O：C236 Chen 2020 校验与跨文献冲突（2026-12-03）
+
+| Claim ID | 主张（限定范围） | 类型 | 来源 | 状态/限制 |
+|---|---|---|---|---|
+| C357 | **Chen 2020 转录 44/44 全对**：Table 4 NMR 4/4 + Table 5 logβ 12/12 + Table 1 SF 28/28 | **VERIFIED（逐值核对原文 PDF）** | `outputs/c236/C236_CHEN2020_CROSSLIT.md`; `1-s2.0-S0020169320311282-main.pdf` | 条件：0.10 M / 30:70 n-octanol:kerosene / 1000 ppm / 25 °C / 60 min |
+| C358 | **Chen 明确报告 `replicate_count = 3`**（三次重复） | **VERIFIED（原文）** | 同上 §一; `chen2020_table1_SF.csv` | **本项目第一次看到重复次数明确的来源** |
+| C359 | **跨文献排序冲突：THDGA vs TODGA 相反**：Chen **TBDGA>TODGA>THDGA>T2EHDGA**（3.0 M / n-octanol:kerosene）vs Mowafy **TBDGA>THDGA>TODGA>T2EHDGA**（1.5 M / 甲苯） | DERIVED（两文献对比） | 同上 §二 | Chen 归因于「TODGA 溶解度更好」，非配位化学；我未独立验证该归因 |
+| C360 | **链长效应方向随溶剂翻转 ⇒ DEC-827 链长假设下调**：若链长对萃取强度方向都翻转，其对选择性的影响更不可跨条件推广 | DERIVED（推论） | 同上 §2.2; DEC-847 | 假设等级从「可检验」降为「弱假设，需受控数据」 |
+| C361 | **Chen 内部 logβ 序 ≠ 萃取序，但 NMR 序 = 萃取序**：logβ₃ TODGA>TBDGA>THDGA>T2EHDGA；NMR Δδ 与萃取强度均为 TBDGA>TODGA>THDGA>T2EHDGA | DERIVED（原文数据对比） | 同上 §三 | 可能因 NMR 测 CDCl₃ 有机相、logβ 测甲醇 |
+| C362 | **用 logβ 作计算参照的警告**：气相/隐式溶剂结合能更接近 logβ（甲醇）而非萃取序（有机相） | DERIVED（方法学建议） | 同上 §3.1; DEC-849 | 引用 Chen logβ 时必须说明溶剂差异 |
