@@ -453,3 +453,15 @@
 | C317 | **`n_ether` 定义 = 脂肪族醚氧**（SMARTS `[OD2]([#6])[#6]`，排除酯/酸酐）。RDKit 实测：TODGA→1、链状 DGA→1、**糠环→0（芳香氧不计）** | DERIVED（实测） | 同上 §三 | 定义合理（脂肪醚氧≠芳香杂环氧），但「醚氧」只指 DGA 骨架链中氧 |
 | C318 | **含醚 vs 不含醚描述性对比**：4,381 组中仅 **26 组（0.6%）** 同组内两组都有，来自 **2 个 DOI**；中位 **ΔlogD=−0.077**（范围 −2.799~+2.608），正 12 / 负 14；两个 DOI 方向相反（`PROC-353-1293` +0.895 vs `cordis` −0.193） | DERIVED（实测） | `outputs/c228/C228_ETHER_DESCRIPTIVE.md`; `C228_ETHER_DESCRIPTIVE.csv` | **不可称效应量**：非随机分组、未检验、仅 2 DOI |
 | C319 | **两组在其它描述符上也系统性不同**：含醚组 vs 不含醚组 —— **MolWt −17.516 Da、TPSA +9.230、nO +1.000** ⇒ **不是「只差一个醚氧」** | DERIVED（实测） | 同上 §2.4 | ⇒ 精确匹配无对照（C315）+ 粗略分组有混杂（C319）⇒ 醚氧在本数据不可分离 |
+
+---
+
+## 附录 H：S229 外部检索与两层区分（2026-12-02）
+
+| Claim ID | 主张（限定范围） | 类型 | 来源 | 状态/限制 |
+|---|---|---|---|---|
+| C320 | **文献明确记载：加入 DGA（即插入醚氧/三齿化）会提高轻-重稀土之间的分离因子** | **VERIFIED（逐字核对）** | **US 2012/0160061 A1 段[0018]**（已下载 PDF，第 3 页）: "the presence of the diglycolamide ... is also expressed by an increase in the separation factor between «lightweight» lanthanides and «heavy» lanthanides" | 专利 式(I): `R(R)N–C(O)–CH₂–O–CH₂–C(O)–N(R)R`，醚氧在骨架中间 |
+| C321 | **文献把 DGA 与丙二酰胺的区别描述为「多一个醚氧」＋「该氧提供第三配位点使其三齿」** | AUTHOR_REPORTED（**仅检索片段**） | WANG 2021 博士论文（HAL `tel-03357924`）: "un atome d'oxygène d'éther entre les deux… fournit également un troisième site… les ligands de la DGA sont tridentés" | **未读原文**（HAL 有反爬验证）；同观点见 IAEA P1665CD Track6（片段）与 CEA `cea-01153306`（片段） |
+| C322 | **丙二酰胺偏好轻稀土（"reverse property"）** | AUTHOR_REPORTED（**仅检索片段**） | IAEA P1665CD Track6 Fuel Cycles PDF: "malonamide DMDOHEMA shows the reverse property and extracts more strongly light Ln(III)" | 已下载该 260 页 PDF（`F:/偷偷做点东西/IAEA_P1665_Track6.pdf`）但**未定位到具体页** |
+| C323 | **本项目数据复现第一层**：`ref=5` 的 DMDPDGA（含醚）vs 二甲基二苯基丙二酰胺（无醚），差 +C₁H₂O₁；**14/14 金属 δ>0，中位 ΔlogD +4.080**，范围 [+2.602, +5.720]，含醚体相对更偏好重稀土 | DERIVED（实测） | `outputs/c215_exec/C217_LA_REPORT.md` §75；C219 用修正工作簿复算得 +4.048（一致） | 方向与文献 C320/C322 一致 |
+| C324 | **主结论改写为两层**：**(A) 三齿化效应可复现**（C320/C322/C323）；**(B) 醚氧独立电子效应不可识别**（C226 共线 8/9、C227 matched pair 0 个） | DERIVED（综合判定） | `outputs/c229/S229_WEB_RESEARCH_REFINEMENT.md` §四 | **不是「醚氧没用」，是「三齿化可复现、独立效应不可识别」**；「三齿 vs 二齿」同时还改螯合环 5→6 元、柔性、分子量，不能只归给醚氧 |
