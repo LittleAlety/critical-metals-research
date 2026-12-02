@@ -465,3 +465,16 @@
 | C322 | **丙二酰胺偏好轻稀土（"reverse property"）** | AUTHOR_REPORTED（**仅检索片段**） | IAEA P1665CD Track6 Fuel Cycles PDF: "malonamide DMDOHEMA shows the reverse property and extracts more strongly light Ln(III)" | 已下载该 260 页 PDF（`F:/偷偷做点东西/IAEA_P1665_Track6.pdf`）但**未定位到具体页** |
 | C323 | **本项目数据复现第一层**：`ref=5` 的 DMDPDGA（含醚）vs 二甲基二苯基丙二酰胺（无醚），差 +C₁H₂O₁；**14/14 金属 δ>0，中位 ΔlogD +4.080**，范围 [+2.602, +5.720]，含醚体相对更偏好重稀土 | DERIVED（实测） | `outputs/c215_exec/C217_LA_REPORT.md` §75；C219 用修正工作簿复算得 +4.048（一致） | 方向与文献 C320/C322 一致 |
 | C324 | **主结论改写为两层**：**(A) 三齿化效应可复现**（C320/C322/C323）；**(B) 醚氧独立电子效应不可识别**（C226 共线 8/9、C227 matched pair 0 个） | DERIVED（综合判定） | `outputs/c229/S229_WEB_RESEARCH_REFINEMENT.md` §四 | **不是「醚氧没用」，是「三齿化可复现、独立效应不可识别」**；「三齿 vs 二齿」同时还改螯合环 5→6 元、柔性、分子量，不能只归给醚氧 |
+
+---
+
+## 附录 I：C230 v6 归档分析（2026-12-02）
+
+| Claim ID | 主张（限定范围） | 类型 | 来源 | 状态/限制 |
+|---|---|---|---|---|
+| C325 | **SAFE_REE_Research_Archive_v6 完整性与规模**：24 文件、5 层互斥共 **7,988 条**；SHA256SUMS **9/9 通过**；`verify_v2.py` 复现 831/488/421 | DERIVED（实测） | `SAFE_REE_Research_Archive_v6.zip`; `outputs/c230/C230_V6_ARCHIVE_ANALYSIS.md` | 最高可信层 `table_source_pilot` 仅 **138 条、2 篇论文** |
+| C326 | **首次获得「醚氧恒定、只换取代基」的 9 配体系列**：Mowafy 2014，9 个 DGA（`nEther` 全为 1）× 8 金属，条件全同（1.5 M HNO₃/0.1 M/25 °C/甲苯/15 min） | DERIVED（实测） | 同上 §二 | 单一文献、单一酸度、单一溶剂 |
+| C327 | **该系列选择性斜率 CV = 7.1%**：均值 +0.0649、SD 0.0046、范围 +0.0562~+0.0707（1.26×），9 个全部为正且 t>5；而绝对强度 La 跨 0.26 log、Lu 跨 0.31 log（1.8–2.0×） | DERIVED（实测） | 同上 §2.2/§2.3 | ⇒ 取代基主要调强度，几乎不调选择性方向 |
+| C328 | **三对同分异构体强度可差 0.24 log，方向不变**：TBDGA−TIBDGA +0.021（非全同向）；T2EHDGA−TODGA +0.057（非全同向）；D2EHDODGA−TODGA −0.184；D2EHDODGA−T2EHDGA **−0.235、8/8 全负** | DERIVED（实测） | 同上 §2.4 | 同分子式、只差支链 |
+| C329 | **一个无醚配体显示酸度依赖的符号翻转**：Shimada 2004 `DMDPhPDA`（C21H19N3O2, nEther=0, 吡啶二酰胺, 0.5 M/25°C/氯仿），斜率 1M +0.008(ns) / **2M −0.023(t=−4.6)** / 3M +0.014 / 4M +0.087 / **5M +0.166(t=11.7)** | DERIVED（实测） | 同上 §三 | **与 Mowafy 对照有 4 项混淆**（文献/溶剂/浓度/配体类别），不能称「醚氧造成」 |
+| C330 | **C230 补 (A) 层但不碰 (B) 层**：①支持「方向是 DGA 类别属性、非取代基属性」（CV 7.1%）②**(B) 仍不可识别** —— 9 个配体醚氧数全为 1，**无任何醚氧变异** ⇒ 依然没有「只改醚氧」的对照 | DERIVED（综合判定） | 同上 §五 | 未推翻 C226/C227 |
