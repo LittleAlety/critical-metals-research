@@ -241,12 +241,24 @@ def main():
     print("=" * 78)
     print("【这些行是否进入 C222 回归】")
     print("=" * 78)
-    in_reg = [x for x in rows if "TWE" in x["name"]]
-    print(f'  通过全部过滤链的 TWE 行: {len(in_reg)}')
-    if in_reg:
-        print(f'    涉及名字: {len({x["name"] for x in in_reg})}')
-        print(f'    涉及 DOI: {len({x["doi"] for x in in_reg})}')
-        print(f'    涉及金属: {sorted({x["metal"] for x in in_reg})}')
+    in_filter = [x for x in rows if "TWE" in x["name"]]
+    print(f'  通过行级过滤链的 TWE 行: {len(in_filter)}')
+    if in_filter:
+        print(f'    涉及名字: {len({x["name"] for x in in_filter})}')
+        print(f'    涉及 DOI: {len({x["doi"] for x in in_filter})}')
+        print(f'    涉及金属: {sorted({x["metal"] for x in in_filter})}')
+
+    # 真正进入回归的：其所属组键必须满足「组内≥2结构且MolWt有变异」
+    _gr = collections.defaultdict(list)
+    for x in rows:
+        _gr[tuple(x[k] for k in KEYS)].append(x)
+    _qual_keys = {k for k, v in _gr.items()
+                  if len({x["structure_id"] for x in v}) >= 2
+                  and len({round(x["MolWt"], 4) for x in v}) >= 2}
+    in_reg = [x for x in in_filter if tuple(x[k] for k in KEYS) in _qual_keys]
+    print(f'  **真正进入回归的 TWE 行: {len(in_reg)}**（组内需≥2结构）')
+    if not in_reg:
+        print('    ⇒ 全部 TWE 行都落在「组内仅 1 结构」的组键里，无法进入组内中心化回归')
 
     # ---- 基准模型（C222 主分析口径）----
     X, y, cl, ng = build(rows)
@@ -287,7 +299,8 @@ def main():
         w.writerow(["twe_rows_lanthanide", diag["lanth"]])
         w.writerow(["twe_names", len(diag["names"])])
         w.writerow(["twe_multi_smiles_names", len(multi)])
-        w.writerow(["twe_rows_in_regression", len(in_reg)])
+        w.writerow(["twe_rows_passing_row_filter", len(in_filter)])
+        w.writerow(["twe_rows_actually_in_regression", len(in_reg)])
         w.writerow(["beta_base", b0])
         w.writerow(["beta_dropped", b1])
         w.writerow(["delta_pct", pct])
