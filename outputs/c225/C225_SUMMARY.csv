@@ -1,0 +1,9 @@
+﻿item,value
+n_doi,9
+n_positive,5
+n_negative,4
+binom_p,0.5
+beta_fixed_effect,-0.015789094123435148
+I2_pct,94.1670762667643
+beta_random_effect,0.017717343231101926
+tau2,0.17064282866847688
