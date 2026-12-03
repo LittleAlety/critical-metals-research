@@ -1,0 +1,10 @@
+﻿panel,series,finding,evidence_grade,source
+a_linear_chain,R=R'=C1…C8 直链系列,log D_Pr 随链长 1.25 → −0.47，单调下降,L1（图内读数）+ L2（正文排序）,10.1021/acs.inorgchem.0c02861 Fig.5
+b_branched,R=C8 / R=C8(2-乙基己基) 等支链系列,log D_Pr 0.67 → −0.47,L1（图内读数）+ L2（正文排序）,10.1021/acs.inorgchem.0c02861 Fig.5
+c_branched_size,"3,5,5-三甲基己基 / 5,9-二甲基癸基 / 4-丁基癸基",log D_Pr −0.45 → −1.50,L1（图内读数）+ L2（正文排序）,10.1021/acs.inorgchem.0c02861 Fig.5
+d_steric,取代位置 β/δ/ε/γ 序列,**立体位阻减小 ⇒ log D_Gd 单调升高**,L1（图内读数）+ L2（正文排序）,10.1021/acs.inorgchem.0c02861 Fig.5
+e_sub_position,"取代位置 3/4/5/6（支链 N,N′-烷基）",非单调：3(2.35) → 4(1.75) → 5(0.9) → 6(1.1),L1（图内读数）+ L2（正文排序）,10.1021/acs.inorgchem.0c02861 Fig.5
+f_steric2,取代位置 12/13/14/15,非单调：12(1.6) → 13(0.55) → 14(0.25) → 15(1.1),L1（图内读数）+ L2（正文排序）,10.1021/acs.inorgchem.0c02861 Fig.5
+g_selectivity,La…Sm 的 log D 与 SF,随取代基尺寸变化,L1（图内读数）+ L2（正文排序）,10.1021/acs.inorgchem.0c02861 Fig.5
+h_slope_vs_size,斜率 vs 取代基尺寸,**斜率随取代基尺寸增大而下降**,L1（图内读数）+ L2（正文排序）,10.1021/acs.inorgchem.0c02861 Fig.5
+i_slope_vs_steric,斜率 vs 立体位阻,**斜率随立体位阻增大而下降**,L1（图内读数）+ L2（正文排序）,10.1021/acs.inorgchem.0c02861 Fig.5
