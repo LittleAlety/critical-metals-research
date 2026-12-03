@@ -660,3 +660,6 @@
 | C454 | ★ 预组织能（DFT PBE0）：La 381.784、Eu 378.659、Yb 364.189 kJ/mol（随原子序数单调下降） | DERIVED（DFT 计算，L2） | PLAN_E/g07_zhao2026/zhao2026_table2_preorg_energy.csv; DEC-977 | ★ **注意口径**：这是「配体调整为预组织构象所需能量」，**不是** H05 定义的「预组织构象占比」⇒ H05 不升级（DEC-978） |
 | C455 | ★ ESI-MS 直接测得 DMDODGA 与 La/Eu/Yb 的 1:3 复合物：m/z 668/672/685 = [La/Eu/Yb-L3-NO3]2+；自由配体 m/z 385 | OBSERVED（ESI-MS 图内峰位，L1） | PLAN_E/g07_zhao2026/zhao2026_esims_peaks.csv; DEC-977 | ★ H08 的第四条独立路径，且针对本项目的 LI 配体 |
 | C456 | ★ 机制：轻稀土成键主要经 5d 轨道，重稀土主要经 4f 轨道；重稀土配位共价性更强、配合物更稳定 | OBSERVED（IGMH/EDA/ETS-NOCV 分析，正文明示，L2） | PLAN_E/g07_zhao2026/zhao2026_key_quotes.csv; DEC-977 | ⇒ H06 的机制层答案；与本项目 PC05「Ln–O 以离子性为主」相容 |
+| C457 | ★ 相改性剂（HDEHP）使 LOC/CAC 单调上升：0.2 M TEHDGA/n-DD 的 LOC/CAC = 0.23/3.58；+0.05 M HDEHP 0.29/4.49；+0.1 M 0.33/5.80；+0.15 M 0.39/6.23；+0.25 M 0.52/8.14 | OBSERVED（印刷表格逐格读取，L2） | PLAN_E/g08_swami2018_pm/swami2018_pm_table1_loc_cac.csv; DEC-982 | ★ CAC 提升 2.28× ⇒ 三相被抑制；体系为硝酸萃取，仅 Nd |
+| C458 | ★ 三相的质子化驱动机制：酸↑ ⇒ 配体质子化 ⇒ 极性↑ ⇒ 聚集尺寸↑ ⇒ 聚集体溶胀 ⇒ 三相；金属溶剂合物极性高于溶剂相 ⇒ 粒子间作用↑ ⇒ 更大更松散的聚集体 | OBSERVED（正文明示，L2） | PLAN_E/g08_swami2018_pm/swami2018_pm_key_quotes.csv; DEC-982 | ★ 三相不是单纯的浓度过饱和 |
+| C459 | ★ 自聚集尺寸 ~2 nm 的独立交叉验证：本文 DLS 得 ~2 nm，Campbell et al. 的 VPO 独立方法得 1.26 nm（0.1 M TEHDGA/n-庚烷）⇒ 可比 | OBSERVED（正文引述，L2） | PLAN_E/g08_swami2018_pm/swami2018_pm_key_quotes.csv; DEC-982 | ★ 两种不同技术（光散射 vs 蒸气压渗透）互相印证自聚集尺寸 |

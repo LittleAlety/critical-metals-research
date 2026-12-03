@@ -1,0 +1,6 @@
+﻿organic_phase,HDEHP_M,initial_HNO3_M,LOC_M,CAC_M,evidence_grade,source
+0.2 M TEHDGA/n-DD,0.00,4,0.23,3.58,L2（印刷表格逐格读取）,"10.1039/C8NJ01074A Table 1, 印刷 p.12"
+0.2 M TEHDGA + 0.05 M HDEHP/n-DD,0.05,5,0.29,4.49,L2（印刷表格逐格读取）,"10.1039/C8NJ01074A Table 1, 印刷 p.12"
+0.2 M TEHDGA + 0.1 M HDEHP/n-DD,0.10,6,0.33,5.80,L2（印刷表格逐格读取）,"10.1039/C8NJ01074A Table 1, 印刷 p.12"
+0.2 M TEHDGA + 0.15 M HDEHP/n-DD,0.15,7,0.39,6.23,L2（印刷表格逐格读取）,"10.1039/C8NJ01074A Table 1, 印刷 p.12"
+0.2 M TEHDGA + 0.25 M HDEHP/n-DD,0.25,9,0.52,8.14,L2（印刷表格逐格读取）,"10.1039/C8NJ01074A Table 1, 印刷 p.12"
