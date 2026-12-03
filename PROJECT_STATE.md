@@ -16,7 +16,7 @@
 > ### 本文件的正确读法
 > - **本节** = 2026-12-01 19:10 的真实状态
 > - **以下各节** = 2026-11-30 的历史记录（保留供追溯，**其中的"当前"字样已过时**）
-> - 最新进展请读 `DECISIONS.md`（已到 **DEC-1014**）与 `outputs/R41_R67_SYNTHESIS.md`
+> - 最新进展请读 `DECISIONS.md`（已到 **DEC-1017**）与 `outputs/R41_R67_SYNTHESIS.md`
 > - **C220 2026-12-02 更正**：原始普通 OLS 的 8/15 显著与"醚氧独立效应"表述已被 DOI 聚类/条件敏感性审计 supersede；当前以 `outputs/c220/C220_ROBUSTNESS_AUDIT.md` 为准。
 > - **C222 重做**（结构单位+条件完整+剔除问题DOI）确认 C220，差异 <1%；**且发现 C221 标记的问题数据镧系行数=0，从未进入回归**。
 > - **C223 同一样本增量检验**：`n_ether` ΔR²=+0.0151、VIF=4.73（共线不严重）⇒ **"共线性产物"说法撤回**。
@@ -376,6 +376,34 @@
 >   y：六个十倍程标签 ⇒ 残差 0.0178；3 M 锚点 13/14 命中、**回归残差 0.0287 log**，
 >   独立于刻度标定地验证了 Table 1）。
 >   **★ 可复用判据：当图中有印刷表格给出同一位置的值时，应当用「刻度定位 + 表格值锚定」，
+>   **㉞ ★★★ PE-G23：取得 H06 的目标文献 Ellis 2020 (Inorg. Chem.) —— 应变 vs 协调能的竞争（DEC-1017）**。
+>   `10.1021/acs.inorgchem.6b02156`（ORNL + 阿贡 + 匹兹堡）：「"Straining" to Separate the
+>   Rare Earths: How the Lanthanide Contraction Impacts Chelation by Diglycolamide Ligands」。
+>   **★ 方法**：液-液萃取 + **溶液相 XAS** + **DFT**，跨镧系系列。
+>   **★ 关键判据**：
+>   **① Figure 5b：TMDGA 配体的应变能 ΔΔE_strain 对离子半径呈「二次依赖」**；
+>   **② Figure 5a：预测的水相选择性 ΔΔG_aq(La/Ln) 对 1/r**（La 0 → Lu ~8.8 kcal/mol）；
+>   **③ 机制原文**：「A steeper increase in ΔΔE_strain for smaller Ln(III) is consistent with
+>   the predicted nonlinear increase in the Ln(III) binding affinity with decreasing the size
+>   of the metal ion and **diminished ability of DGA to separate this group of Ln(III)**」；
+>   **④ Table 2（NBO，L2）**：每个配体的总相互作用能 **La 148.4 → Eu 164.8 → Lu 183.4 kcal/mol**
+>   （收缩的**结合增益 +35.0 kcal/mol**），而 **Ln 上电荷反而 +2.19 → +2.07**；
+>   **⑤ 该文用 TODGA 与 TMDGA（不是本项目 LI）⇒ 数值不可直接比较，机理与形状可参照**。
+>   **㉟ ★★ PE-G24：★ 自我纠错 —— 撤销 DEC-1008/1009 的错误前提（DEC-1015/1016）**。
+>   **★ 错误**：DEC-1008/1009 称「配体 3/9/10 的取代基总数完全相同（2×Me+2×n-C8），
+>   仅分配方式不同」，据此把 H15 的「效应可能非单调」升级为 SUPPORTED。
+>   **★ 核查**（`scripts/pe_g24_composition_check.py`，把臂内逗号**展开**后统计多重集）：
+>   **配体 3 = Me×1+Oct×1**（**二取代基 DGA**）、**9 = Me×2+Oct×2**、**10 = Me×1+Oct×2**
+>   ⇒ **三者总组成互不相同，不存在「同一集合、不同分配」的配体对**。
+>   **★ ⇒ 「分布不均衡实测强烈非单调（D_Nd 跨 2410×、先降后升）」已撤销**；
+>   **H15 的升级已撤回**（非单调性改由**支化位置**系列 B 32→211→97 支持，
+>   H15 整体仍 SUPPORTED_WEAK）。
+>   **★ 由此确立的普适纪律（DEC-1016）**：判断两个分子是否构成 matched 对照，
+>   **必须比较「总取代基组成多重集」（臂内逗号须展开），而不是比较「臂」** ——
+>   这是 DEC-921（口径一致）在结构对照场景下的具体化。
+>   **★ 直接后果：已取得文献中真正的「同总组成异构体对」为零**
+>   ⇒ **H01 的「matched N substitution arrangements」在现有文献中不可得**
+>   ⇒ **H15 的「分布不均衡」子主张缺 matched 对照**。
 >   而不是尝试从像素中识别对象。**
 >   分布不均衡（完全匹配，3 点，非单调）、支化位置（**不匹配**，臂身份同变）。
 >   但其位置不由对称性单一决定」。**
