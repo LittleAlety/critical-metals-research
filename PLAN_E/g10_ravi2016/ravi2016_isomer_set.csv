@@ -1,0 +1,6 @@
+﻿abbrev,R1,R2,nature,note,same_CO_ratio_group,evidence_grade,source
+TODGA,n-octyl,n-octyl,四条正辛基（对称）,最高,GROUP_A_same_CO,L2（正文明示）,10.1080/01496395.2015.1085874 印刷 p.34
+D²DHDGA,n-decyl,n-hexyl,二癸基+二己基,对称性最低,GROUP_A_same_CO,L2（正文明示）,10.1080/01496395.2015.1085874 印刷 p.34
+DEHDODGA,2-ethylhexyl,n-octyl,2-乙基己基+辛基（支化）,不对称,GROUP_A_same_CO,L2（正文明示）,10.1080/01496395.2015.1085874 印刷 p.34
+DBD³DGA,n-butyl,n-dodecyl,二丁基+二十二烷基,不对称,GROUP_A_same_CO,L2（正文明示）,10.1080/01496395.2015.1085874 印刷 p.34
+TEHDGA,2-ethylhexyl,2-ethylhexyl,四条 2-乙基己基（对称）,最低,GROUP_A_same_CO,L2（正文明示）,10.1080/01496395.2015.1085874 印刷 p.34

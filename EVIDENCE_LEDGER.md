@@ -667,3 +667,6 @@
 | C461 | ★ 「斜率相同但 D 高数个量级」：iPDdDGA 与 TODGA 的平均化学计量相近，但 iPDdDGA 萃取效率高数个量级 | OBSERVED（摘要明示，L2） | PLAN_E/g09_kolesar2024/kolesar2024_key_quotes.csv; DEC-985 | ★ 模式级独立证实：取代基不对称改变结合亲和力而非化学计量（与本项目 LI/LII 同型） |
 | C462 | ★ C/O 比是三相的定量调控变量；HODGA 在 3 M HNO₃ 痕量 Nd 即三相，ODdDGA 在 5 M HNO₃ + 105 mmol/L Nd 才三相 | OBSERVED（正文明示，L2） | PLAN_E/g09_kolesar2024/kolesar2024_key_quotes.csv; DEC-986 | ⇒ 亲脂性的可计算代理量（本项目已算 16 个 C/O 比：MODGA 8.00 → DDdDGA 16.67） |
 | C463 | ★ 链长↑ ⇒ 分配比↓（归因位阻），与本项目「链长↑ ⇒ SF↓」方向一致但响应量不同 | OBSERVED（正文引述，L2） | PLAN_E/g09_kolesar2024/kolesar2024_key_quotes.csv; DEC-986 | ★ D 与 SF 不可互推（DEC-921） |
+| C464 | ★ 同 C/O 比的 5 个 DGA 同分异构体（TODGA/D²DHDGA/DEHDODGA/DBD³DGA/TEHDGA）的 D_Am(III) 排序：TODGA > D²DHDGA > DEHDODGA > DBD³DGA > TEHDGA；同为正构时 TODGA > D²DHDGA > DBD³DGA | OBSERVED（正文明示排序，L2） | PLAN_E/g10_ravi2016/ravi2016_isomer_set.csv; DEC-987 | ★ **亲脂性（C/O 比）相同但行为显著不同** ⇒ H03 的反例；★ 支化与链长效应均被隔离 |
+| C465 | ★ 「即使 C/O 比相同，三相形成行为与萃取结果仍显著不同」（Ravi 2016 摘要原句） | OBSERVED（摘要明示，L2） | PLAN_E/g10_ravi2016/ravi2016_key_quotes.csv; DEC-987 | ★ H03 从「无证据」变为「已有反例」 |
+| C466 | ★ Kolesar 2024 的 10 篇 DGA 实验数据源 DOI 全部反查定位（含 Liu 2022 = 本项目 LI/LII 原文） | OBSERVED（结构化全文 XML 参考文献提取，L2） | PLAN_E/g09_kolesar2024/kolesar2024_dga_source_refs.csv; DEC-989 | ★ H01「需镧系 SF」的完整候选清单；已取得 3/10 |
