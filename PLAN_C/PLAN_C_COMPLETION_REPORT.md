@@ -283,6 +283,26 @@
 **⇒ 对后续工作的建议**：**优先寻找「表格形式」或「图内印制方程」的数据**，
 而不是尝试数字化密集曲线图。
 
+### 7.2 ★ 缺口处置的最终结论（PLAN D 检索后，DEC-943）
+
+**「稀释剂对 Lu/La 选择性」的缺口已做过确定性检索，结论是：无法用可获取的文献补上。**
+
+检索过程（Crossref，10/10 查询成功，285 条去重）找到 **2 条标题直接命中的 2025 年文献**：
+
+| DOI | 标题要点 | 状态 |
+|---|---|---|
+| `10.1080/07366299.2025.2511130` | 「The Effect of Diluents **and Phase Modifiers** on **Lanthanide(III) and Actinide(III)** Extraction」（Nobley & Jensen, *Sep. Extr. Ion Exch.* 2025） | 无 PMC、无开放许可 ⇒ **付费墙** |
+| `10.1016/j.molliq.2025.128619` | 「Influence of diluents and Hofmeister series on diglycolamide **aggregation**」（Bawankule & Howarter, *J. Mol. Liquids* 2025） | 无 PMC、无开放许可 ⇒ **付费墙** |
+
+**⇒ 应作为明确的负面结论写入判定表**：
+
+> **条件 → 选择性 在「稀释剂」这一维度上，目前只有 Eu/Am 的证据（Kajan 2021，L2 级，23 行配位数 + 46 行热力学），
+> 不能外推到 Lu/La。** 该缺口经 Crossref 确定性检索后确认**无可获取的文献可补**，
+> 不是「尚未检索」而是「检索后确认受出版商限制」。
+
+**★ 这个负面结论本身有价值**：它把一个开放缺口变成了**有边界的已知限制**，
+避免后续重复投入检索。
+
 ---
 
 ## 八、建议的下一步
