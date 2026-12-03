@@ -112,10 +112,17 @@ def main():
         if m not in ("La", "Ce", "Pr"):
             heavy.append(n2 - n1)
     print("  ★ LI 全部 n > 2.0（无 1:2 物种）；LII 的 La/Ce/Pr n < 2.0（有 1:2 物种）")
-    print("  ★ 排除 La/Ce/Pr 后 11 个金属的 n 差：均值 %+.4f、范围 %+.4f ~ %+.4f"
+    print("\n  ★ 排除 La/Ce/Pr 后 11 个金属的 n 差：均值 %+.4f、范围 %+.4f ~ %+.4f"
           % (sum(heavy) / len(heavy), min(heavy), max(heavy)))
     print("  ⇒ 结构改变（LI→LII）**几乎不改变配位数**，主要改变萃取强度")
     print("  ⇒ 因此 9.47× 的选择性差**不能归因于配位数变化**")
+    print("\n  ★★ 但必须限定适用范围（DEC-905，依据 Kajan 2021）：")
+    print("     · **条件改变（稀释剂）对 n 的影响远大于结构改变**：")
+    print("       Kajan 2021 实测 TODGA 的 n 在烷烃中 3.3–3.7、伯醇 2.74–2.86、仲醇 2.80–2.83")
+    print("       ⇒ **仅换稀释剂，n 跨度 0.96（Eu）~1.45（Am）**，是本处结构效应 0.069 的 **14–21 倍**")
+    print("     · **n 不是配体的固有属性**，而是「配体 × 金属 × 稀释剂」的三元函数")
+    print("       （同一稀释剂 1-辛醇下 Eu 2.74 vs Am 2.25，差 0.49）")
+    print("     · ⇒ **不得把 n 当作跨条件比较的不变量**")
 
     rows_a = []
     for m in ORDER:

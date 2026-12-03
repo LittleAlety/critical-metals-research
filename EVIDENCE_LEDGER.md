@@ -607,3 +607,8 @@
 | C401 | ★ PLAN C 判定：H02 从 COUNTEREVIDENCED_WEAK 下调为 NOT_IDENTIFIABLE | DERIVED（综合判定） | PLAN_C/PLAN_C_COMPLETION_REPORT.md §三; DEC-879 | 其余不变：SUPPORTED_WEAK 2 / PARTIAL 1 / PENDING 8 / NOT_IDENTIFIABLE 6 / SUPPORTED 0 |
 | C402 | PLAN C 验收：7 个工作包 6 完成，PC02 部分（酸度/浓度扫描未数字化） | DERIVED（验收） | PLAN_C/PLAN_C_COMPLETION_REPORT.md §六; DEC-880 | 三项审计全部完成（来源独立性、条件完整性、转录 8/8） |
 | C403 | 剩余缺口与 P0 下一步：数字化 Liu2020 Fig2/Fig3 与 Liu2022 Fig3/Fig4 | DERIVED（规划） | 同上 §七 | P1：Kajan RSC Adv 2021 (10.1039/D1RA07534A) 稀释剂专题；P3 暂缓训练模型 |
+| C404 | ★ Kajan 2021 稀释剂效应全文已获取（Europe PMC，PMC9043636，CC BY-NC 3.0） | OBSERVED（全文） | PLAN_D/raw/literature/KAJAN2021_DILUENT_EFFECT.md; DEC-904 | RSC 全部入口 403/404；Europe PMC fullTextXML 200（173,296 B，sha256 e8039987…931aa）；未绕过付费墙 |
+| C405 | ★ 配位数 n 随稀释剂大幅变化：烷烃 3.3–3.7 / 伯醇 2.74–2.86 / 仲醇 2.80–2.83 / 仲酮 2.84–3.00（Eu） | OBSERVED（表 3、4） | PLAN_D/raw/literature/kajan2021_ligand_numbers.csv; DEC-905 | 跨度 0.96（Eu）~1.45（Am），是 LI/LII 结构效应 0.069 的 14–21 倍 |
+| C406 | ★ n 是「配体 × 金属 × 稀释剂」三元函数：同一稀释剂 1-辛醇下 Eu 2.74 vs Am 2.25（差 0.49） | OBSERVED（表 4） | 同上; DEC-905 | ⇒ 不得把 n 当作跨条件比较的不变量 |
+| C407 | ★ 两条性质不同的条件通路：相改性剂「改选择性但不改内球配位」vs 稀释剂「改选择性且改配位数」 | DERIVED（综合） | PLAN_D/raw/literature/KAJAN2021_DILUENT_EFFECT.md §三; DEC-906; PLAN_C/analysis/PC02/PC02B_PM24_SOURCE_VERIFICATION.md | ⇒ 物种（内球配位）既非选择性的必要条件也非充分条件 |
+| C408 | Kajan 2021 只研究 Eu/Am，不含镧系全系列 ⇒ 不能直接给出 Lu/La 选择性 | OBSERVED（范围限制） | PLAN_D/raw/literature/KAJAN2021_DILUENT_EFFECT.md §五; DEC-904 | 且配体不同（TODGA vs DMDODGA）、酸度不同（4 M vs 3 M）⇒ 不可直接定量比较 |
