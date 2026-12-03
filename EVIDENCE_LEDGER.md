@@ -623,3 +623,5 @@
 | C417 | ★ Liu2020 Table 2 的 ΔG 列：12/14 用错符号公式（ΔH+TΔS），Sm/Eu 与两式均不符（偏差 0.60/1.48 kJ/mol） | OBSERVED（热力学自洽性检验） | PLAN_D/raw/literature/LIU2020_THERMO_SELFCONSISTENCY.md; DEC-938 | 反解温度 311.2/330.0 K 互不相同 ⇒ 非统一温度差异；反解 ΔS 差 −2.00/−4.98、ΔH 差 −0.60/−1.48 均非整齐值 ⇒ 疑原文用了不同中间量 |
 | C418 | ★ Liu2020 印出 ΔG 全部 ΔH<0（放热）且 ΔS<0（熵减）；若 ΔG=ΔH+TΔS 则 ΔG 更负 ⇒ 热力学不自洽 | DERIVED（物理一致性） | 同上; DEC-938 | 正确公式下 ΔG 比 ΔH 略不负（La: −13.53 → −10.28） |
 | C419 | Liu2022 的 LI 列已用正确公式 ΔH−TΔS（La −10.28、Nd −17.31 与重算完全一致，Lu −37.18 vs −37.17） | OBSERVED（交叉核对） | outputs/c248/LEAD_REF16_DEEP_CHECK.md; DEC-938 | ⇒ Liu2022 静默修正了符号错误但未说明；使用 Liu2020 热力学数据须重算或引用 Liu2022 |
+| C420 | ★ Liu2022 的 LII 列（自己测的数据）13/14 满足 ΔG=ΔH−TΔS（13 行偏差 ≤0.01）；LI 列 14/14 与 Liu2020 重算一致 | OBSERVED（自洽性检验） | PLAN_D/raw/literature/LIU2022_THERMO_SELFCONSISTENCY.md; scripts/pd_liu2022_thermo_check.py; DEC-941 | ⇒ 错误确实发生在 Liu2020 原始计算/排版环节，而非 Liu2022 |
+| C421 | Liu2022 的 Nd 一行：印出 ΔG −15.46 与 ΔH/ΔS 推出的 −16.86 偏离 1.40 kJ/mol，而传播 σ=1.70 ⇒ 仅 0.8σ | DERIVED（不确定度传播） | scripts/pd_nd_check.py; DEC-941 | 原文文本层确认 ΔS 确印 −64.55 ± 4.92（转录无误）⇒ 偏差来自原文自身；但偏差在 1σ 内 ⇒ 不足以断言错误，不宜直接采用，建议以 ΔH/ΔS 重算 |
