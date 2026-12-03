@@ -1,0 +1,5 @@
+﻿abbrev,multiset_M,arm1,arm2,arm1_C,arm2_C,arm_C_diff,same_arm_kind,arms_equivalent,total_C,ravi2016_D_rank
+TODGA,octyl×4,octyl,octyl,8,8,0,1,YES,32,1
+D²DHDGA,decyl×2;hexyl×2,decyl,hexyl,10,6,4,0,NO,32,2
+DEHDODGA,2-ethylhexyl×2;octyl×2,2-ethylhexyl,octyl,8,8,0,0,NO,32,3
+TEHDGA,2-ethylhexyl×4,2-ethylhexyl,2-ethylhexyl,8,8,0,1,YES,32,5
