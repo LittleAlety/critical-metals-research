@@ -1,5 +1,5 @@
-source,figure,axis_calib,metal,x_px,y_px,value,digitization_uncertainty
-# NOTE: This file intentionally contains only the header row.
-# No figure reading was performed for this task because Liu 2022 Table 1
-# provides complete D values for 14 metals in exact tabular form.
-# Figure reading is unnecessary when precise tables are available.
+﻿"source","figure","axis_calib","metal","x_px","y_px","value","digitization_uncertainty"
+"# NOTE: This file intentionally contains only the header row.","","","","","","",""
+"# No figure reading was performed for this task because Liu 2022 Table 1","","","","","","",""
+"# provides complete D values for 14 metals in exact tabular form.","","","","","","",""
+"# Figure reading is unnecessary when precise tables are available.","","","","","","",""

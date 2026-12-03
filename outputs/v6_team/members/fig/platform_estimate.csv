@@ -1,5 +1,5 @@
-ligand,doi,n_metals,segment,z_range,metals,logD_slope,se,z_star_estimate,platform_ratio,loocv_top,loocv_robustness,note
-LI,10.1039/d1ra07020g,14,La-Er,57-68,"La,Ce,Pr,Nd,Sm,Eu,Gd,Tb,Dy,Ho,Er",0.3055,0.025,Er,6.22,Er 7/14,50%,留一元素检验不稳定（ Eu 3, Sm 2, Tb 1, Ho 1）；平台位置不稳健
-LI,10.1039/d1ra07020g,14,Tm-Lu,69-71,"Tm,Yb,Lu",0.0491,0.012,,,
-LII,10.1039/d1ra07020g,14,La-Tb,57-65,"La,Ce,Pr,Nd,Sm,Eu,Gd,Tb",0.1556,0.015,Tb,1.14,Tb 10/14,71%,留一元素检验较稳健（Nd 2, Sm 2, Ho 1）
-LII,10.1039/d1ra07020g,14,Dy-Lu,66-71,"Dy,Ho,Er,Tm,Yb,Lu",0.1369,0.014,,,
+﻿"ligand","doi","n_metals","segment","z_range","metals","logD_slope","se","z_star_estimate","platform_ratio","loocv_top","loocv_robustness","note"
+"LI","10.1039/d1ra07020g","14","La-Er","57-68","La,Ce,Pr,Nd,Sm,Eu,Gd,Tb,Dy,Ho,Er","0.3055","0.025","Er","6.22","Er 7/14","50%","留一元素检验不稳定（ Eu 3, Sm 2, Tb 1, Ho 1）；平台位置不稳健"
+"LI","10.1039/d1ra07020g","14","Tm-Lu","69-71","Tm,Yb,Lu","0.0491","0.012","","","","",""
+"LII","10.1039/d1ra07020g","14","La-Tb","57-65","La,Ce,Pr,Nd,Sm,Eu,Gd,Tb","0.1556","0.015","Tb","1.14","Tb 10/14","71%","留一元素检验较稳健（Nd 2, Sm 2, Ho 1）"
+"LII","10.1039/d1ra07020g","14","Dy-Lu","66-71","Dy,Ho,Er,Tm,Yb,Lu","0.1369","0.014","","","","",""
