@@ -114,15 +114,30 @@ def main():
     print("  ★ LI 全部 n > 2.0（无 1:2 物种）；LII 的 La/Ce/Pr n < 2.0（有 1:2 物种）")
     print("\n  ★ 排除 La/Ce/Pr 后 11 个金属的 n 差：均值 %+.4f、范围 %+.4f ~ %+.4f"
           % (sum(heavy) / len(heavy), min(heavy), max(heavy)))
-    print("  ⇒ 结构改变（LI→LII）**几乎不改变配位数**，主要改变萃取强度")
-    print("  ⇒ 因此 9.47× 的选择性差**不能归因于配位数变化**")
-    print("\n  ★★ 但必须限定适用范围（DEC-905，依据 Kajan 2021）：")
-    print("     · **条件改变（稀释剂）对 n 的影响远大于结构改变**：")
-    print("       Kajan 2021 实测 TODGA 的 n 在烷烃中 3.3–3.7、伯醇 2.74–2.86、仲醇 2.80–2.83")
-    print("       ⇒ **仅换稀释剂，n 跨度 0.96（Eu）~1.45（Am）**，是本处结构效应 0.069 的 **14–21 倍**")
-    print("     · **n 不是配体的固有属性**，而是「配体 × 金属 × 稀释剂」的三元函数")
-    print("       （同一稀释剂 1-辛醇下 Eu 2.74 vs Am 2.25，差 0.49）")
-    print("     · ⇒ **不得把 n 当作跨条件比较的不变量**")
+    print("  ⇒ 中重稀土（11 个）：结构改变对 n 影响很小（+0.069）")
+    print("  ★ 但 La/Ce/Pr 三个例外：LII 的 n 更小（对应 1:2 物种）")
+    print("     La %+.4f、Ce %+.4f、Pr %+.4f"
+          % (eq["Liu2022"]["La"][0] - eq["Liu2020"]["La"][0],
+             eq["Liu2022"]["Ce"][0] - eq["Liu2020"]["Ce"][0],
+             eq["Liu2022"]["Pr"][0] - eq["Liu2020"]["Pr"][0]))
+
+    # ★★ 口径修正（DEC-919）：n 差与选择性必须同口径
+    print("\n  ★★ 口径修正（DEC-919）：不能拿「11 金属平均」配「Lu/La 端点」")
+    nLu = eq["Liu2020"]["Lu"][0], eq["Liu2022"]["Lu"][0]
+    nLa = eq["Liu2020"]["La"][0], eq["Liu2022"]["La"][0]
+    span_li = nLu[0] - nLa[0]
+    span_lii = nLu[1] - nLa[1]
+    d_span = span_lii - span_li
+    print("     n(Lu)  : LI %.4f  LII %.4f  差 %+.4f" % (nLu[0], nLu[1], nLu[1] - nLu[0]))
+    print("     n(La)  : LI %.4f  LII %.4f  差 %+.4f" % (nLa[0], nLa[1], nLa[1] - nLa[0]))
+    print("     n(Lu)-n(La): LI %.4f  LII %.4f  **差 %+.4f**" % (span_li, span_lii, d_span))
+    sel_log = math.log10(sf_li / sf_lii)
+    print("     选择性 Lu/La 差: %.2f× = **%.4f log 单位**" % (sf_li / sf_lii, sel_log))
+    print("     ⇒ **n 的变化量只能解释选择性变化的 %.0f%%**（%.4f / %.4f）"
+          % (100 * abs(d_span) / sel_log, abs(d_span), sel_log))
+    print("     ⇒ 剩余 %.0f%% 需其他解释（配位几何、内球不对称性、外球结构）"
+          % (100 * (1 - abs(d_span) / sel_log)))
+    print("     ★ 修正后的论证比原来更强：给出了定量解释力上限，而非定性对比")
 
     rows_a = []
     for m in ORDER:
