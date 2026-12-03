@@ -1,0 +1,11 @@
+﻿diluent,ligand,condition,observed,source_page
+n-dodecane,THDGA,1 M HNO3 + 2 g/L Nd(III),三相形成,印刷 p.10
+n-dodecane,TODGA,1 M HNO3 + 7 g/L Nd(III),三相形成,印刷 p.10
+n-dodecane,TDDGA,1 M HNO3 + 7 g/L Nd(III),**未观察到三相**,印刷 p.10
+n-dodecane,TDdDGA,1 M HNO3 + 7 g/L Nd(III),**未观察到三相**,印刷 p.10
+n-dodecane,THDGA,2 M HNO3（纯酸）,三相形成,印刷 p.6
+n-dodecane,TODGA,5 M HNO3（纯酸）,三相形成,印刷 p.6
+n-dodecane,TDDGA,浓硝酸（~16 M）,**未观察到三相**,印刷 p.6
+n-dodecane,TDdDGA,浓硝酸（~16 M）,**未观察到三相**,印刷 p.6
+n-dodecane,TDDGA,7 g/L Nd(III) + 8 M HNO3,三相形成,印刷 p.11
+n-dodecane,TDdDGA,7 g/L Nd(III) + 10 M HNO3,**未观察到三相**,印刷 p.11

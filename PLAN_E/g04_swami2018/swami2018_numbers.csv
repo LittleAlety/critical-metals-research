@@ -1,0 +1,8 @@
+﻿quantity,value,unit,meaning,source_page
+self_aggregate_avg_size_nDD,2.0,nm,0.2 M alkyl DGA 自聚集于 n-DD 的平均聚集体尺寸,印刷 p.11
+third_phase_avg_size_at_4M,25.0,nm,TODGA/n-DD + 4 M HNO3 的平均聚集体尺寸,印刷 p.9
+third_phase_avg_size_at_5M,45.0,nm,TODGA/n-DD + 5 M HNO3 三相的平均聚集体尺寸,印刷 p.9
+DLS_repeat_count,5,次,散射数据至少记录 5 次,印刷 p.5
+DLS_std_dev,5.0,%,DLS 数据的标准偏差,印刷 p.5
+PDI_self_aggregation_max,0.1,,自聚集样品的 PDI < 0.1,印刷 p.5
+PDI_after_extraction_range,0.2-0.5,,载酸/载金属样品的 PDI 范围,印刷 p.5

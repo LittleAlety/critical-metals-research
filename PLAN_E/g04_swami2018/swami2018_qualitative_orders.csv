@@ -1,0 +1,6 @@
+﻿quantity,ordering,original_phrase,meaning,evidence_grade,source
+self_aggregation_tendency,THDGA < TODGA < TDDGA < TDdDGA,The tendency of self-aggregation increased in the order,0.2 M DGA/n-DD 自聚集（未载金属/酸）,L2（原文结论段明示）,"10.1021/acs.iecr.8b02396, 印刷 p.11-12"
+acid_or_Nd_loaded_aggregate_size,TDdDGA < TDDGA < TODGA < THDGA,the aggregate size and their distribution increased in the order,载有 HNO3/Nd(III) 后的聚集尺寸（**与自聚集方向相反**）,L2（原文结论段明示）,"10.1021/acs.iecr.8b02396, 印刷 p.11-12"
+dispersion_of_loaded_aggregates,THDGA < TODGA < TDDGA < TDdDGA,The dispersive interaction of acid or Nd(III) extracted DGAs increased in the order,载金属后的分散性（与聚集尺寸同向）,L2（原文结论段明示）,"10.1021/acs.iecr.8b02396, 印刷 p.11-12"
+Nd_loading_in_organic,TDdDGA < TDDGA < TODGA < THDGA,The amount of Nd(III) loaded in organic phase increases in the order of,**Nd(III) 装载量（短链装载更多）**,L2（原文结论段明示）,"10.1021/acs.iecr.8b02396, 印刷 p.11-12"
+third_phase_tendency,TDdDGA < TDDGA < TODGA < THDGA,the tendency of third phase formation increased in order,三相倾向（短链更易三相）,L2（原文结论段明示）,"10.1021/acs.iecr.8b02396, 印刷 p.11-12"
