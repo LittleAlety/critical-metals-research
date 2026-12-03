@@ -663,3 +663,7 @@
 | C457 | ★ 相改性剂（HDEHP）使 LOC/CAC 单调上升：0.2 M TEHDGA/n-DD 的 LOC/CAC = 0.23/3.58；+0.05 M HDEHP 0.29/4.49；+0.1 M 0.33/5.80；+0.15 M 0.39/6.23；+0.25 M 0.52/8.14 | OBSERVED（印刷表格逐格读取，L2） | PLAN_E/g08_swami2018_pm/swami2018_pm_table1_loc_cac.csv; DEC-982 | ★ CAC 提升 2.28× ⇒ 三相被抑制；体系为硝酸萃取，仅 Nd |
 | C458 | ★ 三相的质子化驱动机制：酸↑ ⇒ 配体质子化 ⇒ 极性↑ ⇒ 聚集尺寸↑ ⇒ 聚集体溶胀 ⇒ 三相；金属溶剂合物极性高于溶剂相 ⇒ 粒子间作用↑ ⇒ 更大更松散的聚集体 | OBSERVED（正文明示，L2） | PLAN_E/g08_swami2018_pm/swami2018_pm_key_quotes.csv; DEC-982 | ★ 三相不是单纯的浓度过饱和 |
 | C459 | ★ 自聚集尺寸 ~2 nm 的独立交叉验证：本文 DLS 得 ~2 nm，Campbell et al. 的 VPO 独立方法得 1.26 nm（0.1 M TEHDGA/n-庚烷）⇒ 可比 | OBSERVED（正文引述，L2） | PLAN_E/g08_swami2018_pm/swami2018_pm_key_quotes.csv; DEC-982 | ★ 两种不同技术（光散射 vs 蒸气压渗透）互相印证自聚集尺寸 |
+| C460 | ★ DGA 取代基设计矩阵 16 种（全部不对称）：支化端 吡咯烷基/哌啶基/吗啉基/甲基/己基/2-乙基己基 × 另一端 辛基/癸基/十二烷基；含 MODGA(=DMDODGA=本项目 LI) 与 iPDdDGA 等 | OBSERVED（结构化全文 XML 表格逐格提取，L2） | PLAN_E/g09_kolesar2024/kolesar2024_table1_dga_matrix.csv; DEC-984 | ★ H01/H02 的完整设计矩阵 + 原始文献地图 |
+| C461 | ★ 「斜率相同但 D 高数个量级」：iPDdDGA 与 TODGA 的平均化学计量相近，但 iPDdDGA 萃取效率高数个量级 | OBSERVED（摘要明示，L2） | PLAN_E/g09_kolesar2024/kolesar2024_key_quotes.csv; DEC-985 | ★ 模式级独立证实：取代基不对称改变结合亲和力而非化学计量（与本项目 LI/LII 同型） |
+| C462 | ★ C/O 比是三相的定量调控变量；HODGA 在 3 M HNO₃ 痕量 Nd 即三相，ODdDGA 在 5 M HNO₃ + 105 mmol/L Nd 才三相 | OBSERVED（正文明示，L2） | PLAN_E/g09_kolesar2024/kolesar2024_key_quotes.csv; DEC-986 | ⇒ 亲脂性的可计算代理量（本项目已算 16 个 C/O 比：MODGA 8.00 → DDdDGA 16.67） |
+| C463 | ★ 链长↑ ⇒ 分配比↓（归因位阻），与本项目「链长↑ ⇒ SF↓」方向一致但响应量不同 | OBSERVED（正文引述，L2） | PLAN_E/g09_kolesar2024/kolesar2024_key_quotes.csv; DEC-986 | ★ D 与 SF 不可互推（DEC-921） |
