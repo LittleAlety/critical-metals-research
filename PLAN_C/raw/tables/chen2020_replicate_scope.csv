@@ -1,0 +1,6 @@
+measurement_scope,replicate_count,source_statement,applicability,caveat
+Extraction experiments / Table 1 SF,3,All extraction experiments performed in triplicate,Applies to D measurements underlying SF; Table 1 SF rows inherit extraction experiment replication,± semantics still not identified as SD/SE
+Fluorescence titration / Table 5 logβ,3,Fluorescence spectroscopy titration was run in triplicate,Applies to fluorescence titration-derived logβ values,Do not assume applies to NMR or microcalorimetry
+NMR / Table 4 Δδ,,No replicate count identified in inspected Methods,No replicate count assigned,Single reported value per ligand in Table 4
+Microcalorimetry / Table 5 ΔH,,Method reports 45–50 injections per titration set,Injection count is not independent replicate count,No independent replicate count assigned
+Derived ΔS and ΔG / Table 5,,Calculated from thermodynamic fit/relations,Do not count as independent measurements,Preserve derivation lineage

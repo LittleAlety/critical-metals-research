@@ -1,0 +1,5 @@
+﻿condition_id,source,source_file,ligand_key,acid,acid_M,ligand_M,diluent,O_A,temp_C,contact_min,feed_mM,replicates,replicate_note,page
+C_Liu2020,Liu2020_JRNC_325_409,s10967-020-07242-1.pdf (外部，未入 raw/tables),DMDODGA,HNO3,3.0,0.024,40/60 (V/V)% 1-octanol/kerosene,1:1,25,120,3.0,3,3 extraction experiments × 2 aliquots = 6 samples averaged; SD/SE not reported,p.410 Experimental + Fig 2/3/4 captions
+C_Liu2022,Liu2022_RSCAdv_12_790,raw/tables/liu2022_table1_D_condition_aware.csv,LII,HNO3,3.0,0.024,40/60 (v/v)% n-octanol/kerosene,1:1,,30,3.0,,Table1 未报重复；± 语义未定义,p.791-792 Table1 + Experimental
+C_Mowafy2014,Mowafy2014_SPT_128_18,raw/tables/mowafy2014_table1_D_transcribed.csv,ALL_MOWAFY_10,HNO3,1.5,0.1,toluene,1:1,25,15,5.0,,Table1 未报重复；无 ±,printed p.19-20 Table1
+C_Chen2020,Chen2020_ICA_513_119928,raw/tables/chen2020_transcription_audit_44.csv,TODGA,HNO3,3.0,0.1,30/70 (v/v) n-octanol/kerosene,1:1,25,60,,3,萃取实验与荧光滴定 triplicate；仅报 ± ，语义未定义。进料 1000 ppm 单金属,p.5 Table1 caption

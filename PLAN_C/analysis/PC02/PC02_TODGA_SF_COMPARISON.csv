@@ -1,0 +1,11 @@
+﻿metal_pair,SF_Mowafy_1p5M_toluene,SF_Chen_3M_octanolkerosene,SF_ratio_Chen_over_Mowafy,direction_Mowafy,direction_Chen,direction_flip
+Nd/La,2.08,5.19,2.4952,heavy,heavy,False
+Eu/La,3.373333,15.5,4.5949,heavy,heavy,False
+Gd/La,2.88,18.7,6.4931,heavy,heavy,False
+Er/La,6.826667,64.1,9.3896,heavy,heavy,False
+Eu/Nd,1.621795,2.99,1.8436,heavy,heavy,False
+Gd/Nd,1.384615,3.61,2.6072,heavy,heavy,False
+Er/Nd,3.282051,12.3,3.7477,heavy,heavy,False
+Gd/Eu,0.853755,1.2,1.4056,light,heavy,True
+Er/Eu,2.023715,4.12,2.0359,heavy,heavy,False
+Er/Gd,2.37037,3.41,1.4386,heavy,heavy,False

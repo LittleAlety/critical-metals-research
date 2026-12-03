@@ -1,0 +1,13 @@
+﻿descriptor,LI_value,LII_value,identical_for_LI_LII,min_across_ligands,max_across_ligands,n_unique_values,usable_for_model
+MolWt,384.605,384.605,True,312.369,805.415,6,False
+TPSA,49.85,49.85,True,49.85,49.85,1,False
+MolLogP,4.6408,4.6408,True,2.329,16.3438,10,False
+NumRotatableBonds,18,18,True,6.0,48.0,10,False
+BertzCT,340.5694,356.5694,False,299.833,692.2048,11,True
+BalabanJ,3.6802,4.1832,False,1.8014,5.2612,11,True
+Kappa2,18.272,18.272,True,8.0994,47.5765,10,False
+Chi0v,18.4329,18.4329,True,13.3069,39.6461,10,False
+FractionCSP3,0.9091,0.9091,True,0.2222,0.9615,6,False
+RingCount,0,0,True,0.0,2.0,2,False
+n_ether,1,1,True,1.0,1.0,1,False
+n_amide,2,2,True,2.0,2.0,1,False

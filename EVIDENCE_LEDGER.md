@@ -579,3 +579,31 @@
 | C380 | ★ 拿到 ref.16 原文（DOI `10.1007/s10967-020-07242-1`）：LI = DMDODGA，条件与 LII 五项一致 | **VERIFIED（读原文）** | s10967-020-07242-1.pdf（SHA256 9f66f9b5…521327）; outputs/c247/LEAD_REF16_OBTAINED.md | 稀释剂/O:A/[Ln]/[配体]/酸五项一致；接触时间 2 h vs 30 min 不同 ⇒ 9.47× 非条件伪影 |
 | C381 | ★ ref.16 原文 Table 2 的 ΔG 用错符号（12/14 为 ΔH+TΔS），Liu 2022 已静默修正 | **VERIFIED（复算）** | outputs/c248/LEAD_REF16_DEEP_CHECK.md | Liu 2022 的 LI 列 ΔG 与 ΔH−TΔS 自洽（最大偏差 0.02）⇒ 反证 LI 列确来自本文 |
 | C382 | ★ ref.16 配位数：La/Ce/Pr = 1:2，其余 11 个 = 1:3 ⇒ 选择性随 [L] 预测变 10 倍 | DERIVED（推导） | 同上 | [L] 0.012→0.12 M：Nd/La 11.5×、Lu/La 10.2×、Lu/Nd 0.9×；未实测浓度扫描 ⇒ SUPPORTED_WEAK |
+
+---
+
+## 附录 Q：PLAN C（PC01–PC07，2026-12-03）
+
+| Claim ID | 主张（限定范围） | 类型 | 来源 | 状态/限制 |
+|---|---|---|---|---|
+| C383 | PLAN C 启动：H01–H17 冻结，转 Structure × Condition × Speciation | DERIVED（阶段划分） | PLAN_C/PLAN_C_COMPLETION_REPORT.md; DEC-869 | 工作包 PC01–PC07；raw 永不修改、normalized 可修订但必须有 correction ledger；基线 commit b0f3d2f7c6a6 |
+| C384 | ★ DMDODGA 跨实验室：绝对 D 差 0.5×–342×，SF 差 0.10×–672×，方向 7/7 一致 | DERIVED（实测） | PLAN_C/analysis/PC01/PC01_REPORT.md; DEC-870 | 独立批次 = 2；672× 是两端反向（La 0.5×、Lu 342×）的合效应，非均匀缩放 |
+| C385 | ★ 相改性剂让 TODGA 的 Lu/La 从 120 掉到 15–21（8×），仅变一个条件 | **VERIFIED（原文核对）** | PLAN_C/analysis/PC02/PC02_REPORT.md; DEC-871 | PM24：0.1 M TODGA / 3 M HNO₃ / n-dodecane / 30 min；Lu/Ho 几乎不变（0/8 区间不重叠） |
+| C386 | 跨文献 TODGA：方向 9/10 一致，Gd/Eu 翻转（0.854→1.200），SF 比 1.41–9.39× | DERIVED（实测） | PLAN_C/analysis/PC02/PC02_REPORT.md; DEC-872 | 两 SF 都紧邻 1 ⇒ 「接近等值跨过 1」，与「远离 1 仍崩 8 倍」是两种现象 |
+| C387 | ★ PM24 转录 35/35 一致；不确定性 = 括号末位、源自 triplicate 的 2σ | **VERIFIED（PMC11579732 全文）** | PLAN_C/analysis/PC02/PC02B_PM24_SOURCE_VERIFICATION.md; CL-017/018 | 原文脚注 a + Experimental 明确；SF 的括号值是否为 2σ 未明说 |
+| C388 | ★ PM24 机制：三法（FT-IR/UV-vis/TRLIFS）证明内球不变、内球 H₂O = 0 | **VERIFIED（原文）** | 同上; CL-019 | 原文明确「Solvent extraction is more than metal–extractant coordination chemistry」；机制归于外球/超分子，属推测 |
+| C389 | ★ 物种不是选择性的充分原因：两条独立通路 | DERIVED（综合判定） | 同上 §四; DEC-874 | 相改性剂：内球不变、选择性 8×；取代基 LI/LII：内球变、选择性 9.47× |
+| C390 | ★ Mowafy 表含 3 组同分异构体，组内只差 1.16–1.64× | **VERIFIED（R/R′ 重建 + RDKit）** | PLAN_C/analysis/PC03/PC03_REPORT.md; DEC-875 | C36 三个 / C20 两个 / C28 两个，全部严格同条件；10 个配体 Lu/La 全在 4.81–8.82 |
+| C391 | ★ 三种支化形式效应方向不一致：全支化无影响、异丁基单点异常、半支化系统性降低 | DERIVED（逐金属 ΔlogD） | 同上 | T2EHDGA |ΔlogD|≤0.1；TIBDGA 仅 Nd −0.286；D2EHDODGA 系统性 −0.2（7/8 负） |
+| C392 | ★ 链长与支化可分离：链长用正构系列，支化用同链长对照 | DERIVED（设计审计） | PLAN_C/analysis/PC04/PC04_REPORT.md; DEC-876 | 混合型配体（DMDODGA/DIBDODGA/D2EHDODGA）不可用于任一变量 |
+| C393 | ★ Nd/Dy 随链长严格单调（0.510→0.295，1.73×），Lu/La 无趋势 | DERIVED（实测） | 同上 | 4 个正构点 C4/C6/C8/C12；仅 1 个金属对单调 |
+| C394 | ★ 支化效应依赖链长：C4 掉 43%、C8 只掉 9% ⇒ 链长×支化交互 | DERIVED（实测） | 同上 | 2 个链长各一对，无法刻画交互形式 |
+| C395 | ★ 醚氧配位弱于酰胺氧：键长 +0.191~0.217 Å、BCP 比 0.583–0.613、IR 位移小（三法一致 10/10） | DERIVED（实测） | PLAN_C/analysis/PC05/PC05_REPORT.md; DEC-877 | DFT 模型 [LnL₂]³⁺ 省略硝酸根 |
+| C396 | Ln–O 以离子性为主（∇²ρ 全正，30/30）；La/Ce/Pr = 1:2，其余 1:3 | DERIVED（实测） | 同上 | QTAIM 分类为描述性判据；配位数来自 slope analysis + Pitzer |
+| C397 | LII 两酰胺氧不等价（Δ≤0.024 Å），LI 等价（Δ≤0.001 Å） | DERIVED（实测） | 同上 | 键长与 BCP 两个独立量互证 |
+| C398 | ★ LI/LII 在 12 个常用描述符中 10 个完全相同，只有 BertzCT/BalabanJ 能区分 | DERIVED（RDKit） | PLAN_C/analysis/PC06/PC06_REPORT.md; DEC-878 | 而两者 Lu/La 差 9.47× ⇒ 2D 描述符在此失效 |
+| C399 | TPSA / n_ether / n_amide 在全部 11 个分子上是常数（零信息量） | DERIVED（实测） | 同上 | 因为全部配体都是单醚氧双酰胺 DGA ⇒ 醚氧数无变异 |
+| C400 | 11 个不同分子（12 条目，LI = DMDODGA）；计算-实验重叠 2 配体 × 5 金属 | DERIVED（归一化） | 同上 | 需名称归一化 LI=DMDODGA，否则误判为 1 个重叠 |
+| C401 | ★ PLAN C 判定：H02 从 COUNTEREVIDENCED_WEAK 下调为 NOT_IDENTIFIABLE | DERIVED（综合判定） | PLAN_C/PLAN_C_COMPLETION_REPORT.md §三; DEC-879 | 其余不变：SUPPORTED_WEAK 2 / PARTIAL 1 / PENDING 8 / NOT_IDENTIFIABLE 6 / SUPPORTED 0 |
+| C402 | PLAN C 验收：7 个工作包 6 完成，PC02 部分（酸度/浓度扫描未数字化） | DERIVED（验收） | PLAN_C/PLAN_C_COMPLETION_REPORT.md §六; DEC-880 | 三项审计全部完成（来源独立性、条件完整性、转录 8/8） |
+| C403 | 剩余缺口与 P0 下一步：数字化 Liu2020 Fig2/Fig3 与 Liu2022 Fig3/Fig4 | DERIVED（规划） | 同上 §七 | P1：Kajan RSC Adv 2021 (10.1039/D1RA07534A) 稀释剂专题；P3 暂缓训练模型 |

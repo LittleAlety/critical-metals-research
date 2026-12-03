@@ -1,0 +1,4 @@
+source,DOI,dataset_scope,acid,acid_concentration,ligand_concentration,organic_phase,O_A,feed,temperature,contact_time_min,replicate_count,notes
+Chen2020,10.1016/j.ica.2020.119928,Table 1 SF / extraction,HNO3,3.0 M,0.10 M DGA,30/70 v/v n-octanol/kerosene,1:1,single-metal 1000 ppm,25.0 ± 0.5,60,3,All extraction experiments performed in triplicate; ± semantics unspecified
+Mowafy2014,10.1016/j.seppur.2014.03.005,Table 1 D,HNO3,1.5 M,0.10 M DGA,toluene,1:1,Ln feed reported as 5 mM in SAFE row audit,25 ± 0.5,15,not stated in inspected source text,Table 1 source values; source paper does not establish triplicate in inspected method text
+Liu2022,10.1039/d1ra07020g,Table 1 LII D,HNO3,3.0 M,not specified for Table 1,40/60 v/v n-octanol/kerosene,1:1,initial Ln 3 mM,not stated in inspected method text,30,not stated,LII conditions only; LI values are prior ref.16

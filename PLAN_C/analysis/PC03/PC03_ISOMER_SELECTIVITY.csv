@@ -1,0 +1,8 @@
+﻿ligand,n_branch,structure,Lu_La,Nd_Dy,slope_logD_per_Z,R2
+TODGA,0,4× n-octyl,7.08,0.361111,0.364635,0.9188
+D2EHDODGA,2,2× n-octyl + 2× 2-ethylhexyl,6.5385,0.308475,0.24306,0.9005
+T2EHDGA,4,4× 2-ethylhexyl,8.8194,0.326572,0.465977,0.9192
+TBDGA,0,4× n-butyl,7.0632,0.509766,0.417246,0.9576
+TIBDGA,4,4× isobutyl,8.1728,0.291577,0.473024,0.9363
+THDGA,0,4× n-hexyl,7.8977,0.411032,0.448317,0.9728
+DIBDODGA,2,2× n-octyl + 2× isobutyl,4.8068,0.3125,0.301728,0.8656
