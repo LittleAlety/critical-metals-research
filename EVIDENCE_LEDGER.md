@@ -697,3 +697,5 @@
 | C457 | ★ Liu 2022 Table 1 的 28 个 D 值与本项目转录逐值一致（最大偏差 0.0000）；交叉点 Ce–Pr；SF_Lu/La：LI 4825.5714、LII 509.3684、比 9.4736× | OBSERVED（印刷表格逐格读取，L2） | PLAN_E/g19_liu2022/liu2022_table1_vs_project.csv; DEC-1010 | ★ 身份：Liu2022 Table 1 是 Liu2020 同一实验的**印刷表格版本**（LI 列标 'Literature: 16'） |
 | C458 | ★ H07 本介质直接实测：D_Ln 随酸度（0.5–6 M HNO₃）先升后微降，**峰值在 3.0–4.0 M HNO₃**；机理为盐析（NO₃⁻）+ H+ 竞争 | OBSERVED（正文明示，L2） | PLAN_E/g19_liu2022/LIU2022_TABLE1_VERIFICATION.md; DEC-1011 | ★ 与本项目「n 对酸度不敏感」相容 ⇒ 平台成因非配位数变化 |
 | C459 | ★ H14 本介质直接实测：**全程未观察到三相**（0.5–6 M HNO₃） | OBSERVED（正文明示，L2） | PLAN_E/g19_liu2022/LIU2022_TABLE1_VERIFICATION.md; DEC-1012 | ★ 本项目 9.47× 不可能是三相伪影；剩余缺口为「改变辛醇含量时的三相边界」 |
+| C460 | ★ Lᴵ(DMDODGA) 的酸度曲线行为（Liu 2020 印刷正文）：「D_Ln increases firstly, then gradually declines with increasing nitric acid concentration」，高酸度下饱和；上升源于质量作用定律与 NO₃⁻ 盐析 | OBSERVED（印刷正文，L2） | PLAN_E/g21_liu2020_fig2/; DEC-1013 | ★★ 与 Lᴵᴵ 的「先升后微降、峰值 3–4 M」**形状与机理一致** ⇒ 平台未移动 |
+| C461 | ★ Liu2020 Fig.2 的确定性标定：x STEP=124.00 px/M（0 M@92.5 ≡ 左轴 91，自洽差 1.5 px）；y 六个十倍程标签拟合残差 0.0178；3 M 锚点 13/14 命中，锚点回归残差 0.0287 log | DERIVED（图像标定，L1） | scripts/pe_g21_liu2020_fig2.py; DEC-1014 | ★ 双锚定方案有效；★ 八次迭代的教训已固化 |
