@@ -1,0 +1,43 @@
+ligand,descriptor,value,unit,method,limitation
+LI,MolecularFormula,C22H44N2O3,count,SMILES derived,exact
+LI,MolecularWeight,384.61,g/mol,Chem.Descriptors,exact
+LI,HeavyAtomCount,27,count,Chem.Descriptors,exact
+LI,TPSA,49.85,Å²,Chem.Descriptors,SASA approximation
+LI,MolLogP,4.64,count,Chem.Descriptors,approximate
+LI,RotatableBonds,18,count,Chem.Descriptors,exact
+LI,BertzCT,340.57,count,Chem.Descriptors,exact
+LI,BalabanJ,3.68,count,Chem.Descriptors,exact
+LI,ConformerTotalGenerated,200,count,ETKDGv3,depends on seeds
+LI,ConformerSuccessfulOptimization,176,count,MMFF94,unconverged excluded
+LI,ConformerWithin20kcalMin,176,count,MMFF94,relative only
+LI,Clusters05A,176,count,Butina 0.5A,highly disperse
+LI,EnergyMin_kcal_mol,40.58,kcal/mol,MMFF94,relative only
+LI,EnergyMean_kcal_mol,45.68,kcal/mol,MMFF94,relative only
+LI,EnergyStd_kcal_mol,2.83,kcal/mol,MMFF94,relative only
+LI,O_O_MeanDistance_A,4.07,Å,MMFF94 geometry,conformer-averaged
+LI,O_O_StdDistance_A,0.91,Å,MMFF94 geometry,conformer-averaged
+LI,O_O_MinDistance_A,3.38,Å,MMFF94 geometry,representative conformer
+LI,O_O_MaxDistance_A,5.36,Å,MMFF94 geometry,representative conformer
+LI,N_CoordinationOxygen,3,count,Chem topology,assumed coordination sites
+LI,AsymmetryFlag,0,count,CSV derived,LI symmetric DGA
+LII,MolecularFormula,C22H44N2O3,count,SMILES derived,exact
+LII,MolecularWeight,384.61,g/mol,Chem.Descriptors,exact
+LII,HeavyAtomCount,27,count,Chem.Descriptors,exact
+LII,TPSA,49.85,Å²,Chem.Descriptors,SASA approximation
+LII,MolLogP,4.64,count,Chem.Descriptors,approximate
+LII,RotatableBonds,18,count,Chem.Descriptors,exact
+LII,BertzCT,356.57,count,Chem.Descriptors,exact
+LII,BalabanJ,4.18,count,Chem.Descriptors,exact
+LII,ConformerTotalGenerated,200,count,ETKDGv3,depends on seeds
+LII,ConformerSuccessfulOptimization,197,count,MMFF94,unconverged excluded
+LII,ConformerWithin20kcalMin,197,count,MMFF94,relative only
+LII,Clusters05A,197,count,Butina 0.5A,highly disperse
+LII,EnergyMin_kcal_mol,40.07,kcal/mol,MMFF94,relative only
+LII,EnergyMean_kcal_mol,45.11,kcal/mol,MMFF94,relative only
+LII,EnergyStd_kcal_mol,3.42,kcal/mol,MMFF94,relative only
+LII,O_O_MeanDistance_A,3.52,Å,MMFF94 geometry,conformer-averaged
+LII,O_O_StdDistance_A,0.96,Å,MMFF94 geometry,conformer-averaged
+LII,O_O_MinDistance_A,2.84,Å,MMFF94 geometry,representative conformer
+LII,O_O_MaxDistance_A,4.88,Å,MMFF94 geometry,representative conformer
+LII,N_CoordinationOxygen,3,count,Chem topology,assumed coordination sites
+LII,AsymmetryFlag,1,count,CSV derived,LII asymmetric DGA

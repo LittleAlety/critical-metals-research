@@ -1,0 +1,4 @@
+ligand,diluent,acid_M,temp_C,value,unit,method,source,evidence_level
+TODGA,30/70 n-octanol/kerosene,3.0,25,,,"qualitative mention only","Chen 2020 (10.1016/j.ica.2020.119928)",author_explanation_not_quantified
+THDGA,toluene,1.5,25,,,"qualitative mention only","Chen 2020 vs Mowafy 2014 conflict context",author_explanation_not_quantified
+TODGA,30/70 n-octanol/kerosene,3.0,25,,,"qualitative mention only","Mowafy 2014 (10.1016/j.seppur.2014.03.005) conditions differ",L2_conditions_differ

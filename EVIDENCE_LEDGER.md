@@ -552,3 +552,30 @@
 | C360 | **链长效应方向随溶剂翻转 ⇒ DEC-827 链长假设下调**：若链长对萃取强度方向都翻转，其对选择性的影响更不可跨条件推广 | DERIVED（推论） | 同上 §2.2; DEC-847 | 假设等级从「可检验」降为「弱假设，需受控数据」 |
 | C361 | **Chen 内部 logβ 序 ≠ 萃取序，但 NMR 序 = 萃取序**：logβ₃ TODGA>TBDGA>THDGA>T2EHDGA；NMR Δδ 与萃取强度均为 TBDGA>TODGA>THDGA>T2EHDGA | DERIVED（原文数据对比） | 同上 §三 | 可能因 NMR 测 CDCl₃ 有机相、logβ 测甲醇 |
 | C362 | **用 logβ 作计算参照的警告**：气相/隐式溶剂结合能更接近 logβ（甲醇）而非萃取序（有机相） | DERIVED（方法学建议） | 同上 §3.1; DEC-849 | 引用 Chen logβ 时必须说明溶剂差异 |
+
+---
+
+## 附录 P：v6 团队工作 C237–C251（2026-12-03）
+
+| Claim ID | 主张（限定范围） | 类型 | 来源 | 状态/限制 |
+|---|---|---|---|---|
+| C363 | Mowafy 2014 的 TDDGA 是 C12（十二烷基），不是 C10 | **VERIFIED（读源 PDF 表头）** | original_pdfs/Mowafy2014_SPT_128_18-24.pdf p.20 Table 1; outputs/c237/LEAD_MOWAFY_SOURCE_RECHECK.md | 表头 R=C12H25 与正文「from C4H9 to C8H17 or C12H25」两处一致；此前 C230/C232 按 C10 计算有误 |
+| C364 | Mowafy Table 1 转录 80/80 无差异；原文有 7 处印刷问题 | **VERIFIED（逐值核对）** | 同上 | 印刷问题：`3.2o`/`Nd(II)`/`La(II)`/`Gy(III)`/`0.57 P`/`3.40 P`/正文 TODGA-Nd 1.57 vs 表 1.56；CSV 未跟，处理正确 |
+| C365 | Mowafy 原文无 T2EHGGA 三相记载（phase 的记录无依据） | **VERIFIED（逐字读原文）** | 同上 | 第3页「third phase / three phase / 三相」零命中 ⇒ H14 不得采用该数据点 |
+| C366 | 包内有 Liu 2022 已发表 DFT 100 条（B3LYP/[LnL2]3+，5 金属 × 2 配体） | DERIVED（包内数据清点） | web_extension_v5/LIU22Q_values.csv; outputs/c238/LEAD_LIU2022_DFT.md | evidence_type=published_DFT；引用已发表 DFT ≠ 我们做了 DFT |
+| C367 | 醚氧 Ln–O 键比酰胺氧长 0.19–0.22 Å（10/10 一致） | DERIVED（实测） | 同上 | La 2.724 vs 2.507；Lu 2.509 vs 2.318 |
+| C368 | 醚氧 BCP 电子密度仅酰胺氧的 0.58–0.61；∇²ρ 全为正 ⇒ 离子性为主 | DERIVED（实测） | outputs/c239/LEAD_LIU2022_QTAIM.md | 10/10 一致；LII 两酰胺氧不等价（Δ 0.0024–0.0041）而 LI 等价（0.0000–0.0002） |
+| C369 | 全包 133 个 CSV 中只有 LI/LII 两个分子有 SMILES | **VERIFIED（全包扫描）** | outputs/c240/LEAD_STRUCTURE_AVAILABILITY.md | Mowafy 10 配体、Chen 4 配体均无结构 ⇒ 此前「10 个 SMILES 全部 nEther=1」的依据须改为「骨架定义」 |
+| C370 | DMDPhDGA 应为 C18H20N2O3（双侧甲基+苯基），DMDODGA 应为 C22H44N2O3 | **VERIFIED（读原文 R/R′ + RDKit）** | outputs/c241/LEAD_DMDPhDGA_FIX.md | 成员按名推 SMILES 两处出错：苄基/单苯基、链长与取代模式 |
+| C371 | H02 的支化距离是二值变量（0/2），线性回归不适用；两组 t 检验 p=0.6925 | DERIVED（Lead 复算） | outputs/c242/LEAD_H02_H15_RECHECK.md | statistician 报 slope=1.050/p=0.4232 不成立 |
+| C372 | H15 的 Nd/Dy 呈三类单调：链长 −0.413（跨度 1.8×）、支化 −0.509（跨度 0.049） | DERIVED（Lead 复算） | 同上 | 支持「不同结构变量不是同一变量」；但 KW p=0.159 不显著，仅描述性 |
+| C373 | ★ Liu 2022 的 LI = Mowafy 2014 的 DMDODGA（同一化合物） | **VERIFIED（命名 + R/R′ + 分子式）** | outputs/c243/LEAD_SAME_COMPOUND_CROSSLAB.md | 均为 N,N′-二甲基-N,N′-二辛基 DGA，C22H44N2O3 |
+| C374 | ★ 同一化合物两实验室：Lu/La 选择性差 672 倍（4826 vs 7.2）；逐金属 D 比 0.5×–342× | DERIVED（实测） | 同上 | Liu 3 M/辛醇-煤油 vs Mowafy 1.5 M/甲苯；**酸度与稀释剂同时变，不可单独归因** |
+| C375 | ★ 同一 TODGA 换条件：Gd/Eu 从 0.854（Eu 优先）翻到 1.20（Gd 优先）；10 对中 9 对同向 | DERIVED（实测） | outputs/c244/LEAD_GDEU_FLIP_NOT_UNIQUE.md | ⇒ Gd/Eu 翻转可由条件解释 ⇒ H09 打回 NOT_IDENTIFIABLE |
+| C376 | 同一化合物跨实验室：绝对 D 可差 3 个数量级，但 SF 只差 1.41–9.39×（中位 2.55×） | DERIVED（实测） | 同上 | ⇒ 选择性远比绝对强度稳健 |
+| C377 | ★ Mowafy 有 3 组同分异构体（C36 3 个、C20 2 个、C28 2 个），全部严格同条件 | **VERIFIED（按 R/R′ 重建 + RDKit 分组）** | outputs/c245/LEAD_3_ISOMER_GROUPS.md | 满足 H01 要求的 ≥3 对，且条件同源 |
+| C378 | Mowafy 10 个配体全部「两端均衡」，无一不均衡；组内 Lu/La 只差 1.16–1.64× | DERIVED（实测） | 同上 | vs Liu 的「均衡→不均衡」9.47× ⇒ 差 5–8 倍 |
+| C379 | ★ 同分子式、同条件、同碳数下：支化让 Nd/Dy 变小（0.510→0.292；0.361→0.327）⇒ 支化增强重稀土选择性 | DERIVED（实测，2/2） | outputs/c246/LEAD_LINEAR_VS_BRANCHED.md | 与 H02「支化抑制重稀土」前提方向相反；但两对支化都在 C2，未检验距离梯度 |
+| C380 | ★ 拿到 ref.16 原文（DOI `10.1007/s10967-020-07242-1`）：LI = DMDODGA，条件与 LII 五项一致 | **VERIFIED（读原文）** | s10967-020-07242-1.pdf（SHA256 9f66f9b5…521327）; outputs/c247/LEAD_REF16_OBTAINED.md | 稀释剂/O:A/[Ln]/[配体]/酸五项一致；接触时间 2 h vs 30 min 不同 ⇒ 9.47× 非条件伪影 |
+| C381 | ★ ref.16 原文 Table 2 的 ΔG 用错符号（12/14 为 ΔH+TΔS），Liu 2022 已静默修正 | **VERIFIED（复算）** | outputs/c248/LEAD_REF16_DEEP_CHECK.md | Liu 2022 的 LI 列 ΔG 与 ΔH−TΔS 自洽（最大偏差 0.02）⇒ 反证 LI 列确来自本文 |
+| C382 | ★ ref.16 配位数：La/Ce/Pr = 1:2，其余 11 个 = 1:3 ⇒ 选择性随 [L] 预测变 10 倍 | DERIVED（推导） | 同上 | [L] 0.012→0.12 M：Nd/La 11.5×、Lu/La 10.2×、Lu/Nd 0.9×；未实测浓度扫描 ⇒ SUPPORTED_WEAK |

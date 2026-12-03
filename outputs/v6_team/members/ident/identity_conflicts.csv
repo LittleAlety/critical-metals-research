@@ -1,0 +1,10 @@
+ligand_as_printed,normalized_candidate,issue,evidence
+T2EHGGA,T2EHDGA,printed_vs_normalized_name_conflict,"mowafy2014_table1_D_transcribed.csv: Table 1 prints T2EHGGA; article text uses T2EHDGA. Same compound (N,N,N',N'-tetra-2-ethylhexyl diglycolamide)."
+TDDGA,TDDGA,source_typography_error,"Mowafy2014 Table 1: TDDGA R = C12H25 (dodecyl), not C10. Structure annotation in PDF shows dodecyl branch."
+3.2o,3.20,source_typography_error,Mowafy2014 Table 1: value appears as '3.2o' in PDF (likely 3.20). Transcribed as 3.2.
+Nd(II),Nd(III),source_typography_error,Mowafy2014 Table 1: printed as 'Nd(II)' but lanthanides are trivalent in DGA extraction.
+La(II),La(III),source_typography_error,Mowafy2014 Table 1: printed as 'La(II)' but lanthanides are trivalent in DGA extraction.
+Gy(III),Dy(III),source_typography_error,Mowafy2014 Table 1: printed as 'Gy(III)' likely typo for Dy(III) (dysprosium).
+0.57 P,0.57,source_typography_error,Mowafy2014 Table 1: value printed with trailing artifact. Transcribed as 0.57.
+3.40 P,3.40,source_typography_error,Mowafy2014 Table 1: value printed with trailing artifact. Transcribed as 3.40.
+DMDPhDGA,DMDPhDGA,structure_error_phenyl_vs_benzyl,"Current SMILES CN(C)C(=O)COCC(=O)N(C)Cc1ccccc1 is N-methyl-N-benzyl (C14H20N2O3). Source PDF Table 1 states R=R'=Ph (both phenyls), so correct SMILES should be CN(c1ccccc1)C(=O)COCC(=O)N(C)c1ccccc1 (C18H20N2O3, 2 phenyl rings). Verify against original source."

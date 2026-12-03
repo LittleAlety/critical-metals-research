@@ -1,0 +1,7 @@
+ligand,diluent,acid_M,temp_C,value,unit,method,source,evidence_level
+HDODGA,n-dodecane (IDA 10-30 vol%),0.0,298,2.46-7.29,nm,DLS Zavg,"DLS24 10.1039/D3NJ02840B Table 3-5",L2_hydrodynamic_diameter_only
+HD2DGA,n-dodecane (IDA 10-30 vol%),0.0,298,4.94-9.02,nm,DLS Zavg,"DLS24 10.1039/D3NJ02840B Table 4",L2_hydrodynamic_diameter_only
+HDODGA,n-dodecane (IDA 30 vol%),0.001-2.98,298,4.49-7.8,nm,DLS Zavg (acid-equilibrated),"DLS24 10.1039/D3NJ02840B Table 5",L2_hydrodynamic_diameter_only
+HD2DGA,n-dodecane (IDA 30 vol%),0.001-2.98,298,5.5-9.02,nm,DLS Zavg (acid-equilibrated),"DLS24 10.1039/D3NJ02840B Table 5",L2_hydrodynamic_diameter_only
+HDODGA,n-dodecane (IDA 30 vol%),0.001-2.98,298,0.5-39.92,mM,organic equilibrium loading (Nd co-extraction),"DLS24 10.1039/D3NJ02840B Table 6-7",L2_loading_not_aggregation_number
+HD2DGA,n-dodecane (IDA 30 vol%),0.001-2.98,298,0.5-36.43,mM,organic equilibrium loading (Nd co-extraction),"DLS24 10.1039/D3NJ02840B Table 7",L2_loading_not_aggregation_number

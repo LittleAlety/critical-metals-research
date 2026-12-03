@@ -1,0 +1,52 @@
+normalized_name,original_forms,source_files
+BDDDGA,BDdDGA,web_extension_v5\IR25_values.csv; web_extension_v5\new_numeric_values_v5.csv
+CPSNDGA,cPSNDGA,web_extension\patent_stamberga_overlap.csv
+D2EHDODGA,D2EHDODGA,agent_team\staging\fig\curve_inventory.csv
+DDHPA,DDHPA,web_extension_v5\PAT23_values.csv; web_extension_v5\new_numeric_values_v5.csv
+DEDODGA,DEDODGA,web_extension\patent_stamberga_overlap.csv
+DIBDODGA,DIBDODGA,agent_team\staging\fig\curve_inventory.csv
+DMD2EHDGA,DMD2EHDGA,web_extension_v4\ETH25_values.csv; web_extension_v4\new_web_numeric_values_v4.csv; web_extension_v4\thermodynamic_consistency_check.csv
+DMD2MHDGA,DMD2MHDGA,web_extension_v4\METH25_values.csv; web_extension_v4\new_web_numeric_values_v4.csv; web_extension_v4\thermodynamic_consistency_check.csv
+DMDDECDDGA,DMDdecdDGA,web_extension\patent_stamberga_overlap.csv
+DMDDECHDGA,DMDdecHDGA,web_extension\patent_stamberga_overlap.csv
+DMDEHDGA,DMDEHDGA,web_extension_v4\ETH25_values.csv; web_extension_v4\new_web_numeric_values_v4.csv; web_extension_v4\thermodynamic_consistency_check.csv
+DMDETHDGA,DMDetHDGA,web_extension\patent_stamberga_overlap.csv
+DMDMHDGA,DMDMHDGA,web_extension_v4\METH25_values.csv; web_extension_v4\new_web_numeric_values_v4.csv; web_extension_v4\thermodynamic_consistency_check.csv
+DMDOADGA,DMDOaDGA,web_extension\patent_stamberga_overlap.csv
+DMDODGA,DMDODGA,agent_team\staging\fig\curve_inventory.csv; agent_team\staging\phase\phase_behavior_staged.csv; web_extension\patent_stamberga_overlap.csv; web_extension_v4\RAD25_values.csv; web_extension_v4\new_web_numeric_values_v4.csv; web_extension_v5\PAT23_values.csv; web_extension_v5\new_numeric_values_v5.csv
+DMDPHDGA,DMDPhDGA,agent_team\staging\fig\curve_inventory.csv
+DODDBDGA,DODDbDGA,web_extension\patent_stamberga_overlap.csv
+DODDDDGA,DODDdDGA,web_extension\patent_stamberga_overlap.csv
+DODDMDGA,DODDmDGA,web_extension\patent_stamberga_overlap.csv
+DODHTDGA,DODHtDGA,web_extension\patent_stamberga_overlap.csv
+DPDODGA,DPDODGA,web_extension\patent_stamberga_overlap.csv
+EDASIDGA,EDASiDGA,web_extension_v5\SOLID24_values.csv; web_extension_v5\new_numeric_values_v5.csv
+EDTA,EDTA,web_extension_v5\SOLID24_secondary_complexation_comparators.csv
+HD2DGA,HD2DGA,agent_team\staging\phase\aggregation_staged.csv; agent_team\staging\phase\phase_behavior_staged.csv; web_extension_v5\DLS24_values.csv; web_extension_v5\categorical_and_missing_observations.csv; web_extension_v5\new_numeric_values_v5.csv
+HD3DGA,HD3DGA,web_extension_v5\categorical_and_missing_observations.csv
+HDODGA,HDODGA,agent_team\staging\phase\aggregation_staged.csv; agent_team\staging\phase\phase_behavior_staged.csv; web_extension_v5\DLS24_values.csv; web_extension_v5\categorical_and_missing_observations.csv; web_extension_v5\new_numeric_values_v5.csv
+HEDTA,HEDTA,web_extension_v5\SOLID24_secondary_complexation_comparators.csv
+IBDDDGA,iBDdDGA,web_extension_v5\IR25_values.csv; web_extension_v5\new_numeric_values_v5.csv
+IDA,IDA,web_extension_v5\SOLID24_secondary_complexation_comparators.csv
+IPDDDGA,iPDdDGA,web_extension_v5\IR25_values.csv; web_extension_v5\new_numeric_values_v5.csv
+LI,LI,agent_team\staging\fig\curve_inventory.csv; audit\liu2022_20_descriptor_recheck.csv; audit\liu2022_condition_applicability.csv; audit\liu2022_structure_verification.csv; audit\liu2022_table1_D_condition_aware.csv; audit\liu2022_transcription_audit.csv; data\ISO21_table_values.csv; data\new_web_table_values.csv; web_extension_v5\LIU22Q_values.csv; web_extension_v5\new_numeric_values_v5.csv
+LII,LII,agent_team\staging\fig\curve_inventory.csv; audit\liu2022_20_descriptor_recheck.csv; audit\liu2022_condition_applicability.csv; audit\liu2022_structure_verification.csv; audit\liu2022_table1_D_condition_aware.csv; audit\liu2022_transcription_audit.csv; data\ISO21_table_values.csv; data\new_web_table_values.csv; web_extension_v5\LIU22Q_values.csv; web_extension_v5\new_numeric_values_v5.csv
+MEASIDGA,MeASiDGA,web_extension_v5\SOLID24_values.csv; web_extension_v5\new_numeric_values_v5.csv
+MMTODGA,MMTODGA,web_extension\patent_stamberga_overlap.csv
+NTA,NTA,web_extension_v5\SOLID24_secondary_complexation_comparators.csv
+PDDDGA,PDdDGA,web_extension_v5\IR25_values.csv; web_extension_v5\new_numeric_values_v5.csv
+PIPDDDGA,pipDdDGA,web_extension_v5\IR25_values.csv; web_extension_v5\new_numeric_values_v5.csv
+PNDDDGA,PnDdDGA,web_extension_v5\IR25_values.csv; web_extension_v5\new_numeric_values_v5.csv
+T2EHDGA,T2EHDGA,agent_team\staging\fig\curve_inventory.csv; audit\chen2020_transcription_audit_44.csv; audit\cross_literature_ranking.csv; web_extension\patent_stamberga_overlap.csv; web_extension_v4\RAD25_values.csv; web_extension_v4\new_web_numeric_values_v4.csv
+T2EHGGA,T2EHGGA,agent_team\staging\phase\phase_behavior_staged.csv
+TBDGA,TBDGA,agent_team\staging\fig\curve_inventory.csv; audit\chen2020_transcription_audit_44.csv; audit\cross_literature_ranking.csv; web_extension\tbdga2017_reported_enthalpy.csv; web_extension_v4\IL18_values.csv; web_extension_v4\new_web_numeric_values_v4.csv
+TDDGA,TDDGA,agent_team\staging\fig\curve_inventory.csv; audit\cross_literature_ranking.csv
+TDODGAA,T-DODGAA,web_extension_v5\SH24PH_values.csv; web_extension_v5\categorical_and_missing_observations.csv; web_extension_v5\new_numeric_values_v5.csv
+THDGA,THDGA,agent_team\staging\fig\curve_inventory.csv; agent_team\staging\phase\phase_behavior_staged.csv; agent_team\staging\phase\solubility_staged.csv; audit\chen2020_transcription_audit_44.csv; audit\cross_literature_ranking.csv
+TIBDGA,TIBDGA,agent_team\staging\fig\curve_inventory.csv
+TODGA,TODGA,agent_team\staging\fig\curve_inventory.csv; agent_team\staging\phase\phase_behavior_staged.csv; agent_team\staging\phase\solubility_staged.csv; audit\chen2020_transcription_audit_44.csv; audit\cross_literature_ranking.csv; data\DIL21_table_values.csv; data\PM23_table_values.csv; data\PM24_table_values.csv; data\new_web_table_values.csv; web_extension\patent_stamberga_overlap.csv; web_extension_v4\IL18_values.csv; web_extension_v4\KIN25_values.csv; web_extension_v4\RAD25_values.csv; web_extension_v4\new_web_numeric_values_v4.csv; web_extension_v5\IR25_values.csv; web_extension_v5\PAT23_values.csv; web_extension_v5\new_numeric_values_v5.csv
+TODGA/DECANOICACID(SUBSEQUENTEXTRACTION),TODGA/decanoic acid (subsequent extraction),web_extension_v5\HES25_values.csv; web_extension_v5\new_numeric_values_v5.csv
+[A336][BDGA],[A336][BDGA],web_extension_v4\IL18_values.csv; web_extension_v4\new_web_numeric_values_v4.csv
+[A336][DHDGA],[A336][DHDGA],web_extension_v5\FIL24PAT_values.csv; web_extension_v5\new_numeric_values_v5.csv
+[A336][ODGA],[A336][ODGA],web_extension_v4\IL18_values.csv; web_extension_v4\new_web_numeric_values_v4.csv
+[OCGBOET][DHDGA],[OcGBOEt][DHDGA],web_extension_v5\FIL24PAT_values.csv; web_extension_v5\new_numeric_values_v5.csv

@@ -1,0 +1,3 @@
+ligand,smiles,formula,total_conformers_generated,successful_optimizations,failed_optimizations,within_20kcal,n_clusters_05A,n_oxygen_atoms,min_energy_kcal_mol,mean_energy_kcal_mol,energy_std_kcal_mol,mean_O_O_distance_A,std_O_O_distance_A,min_O_O_distance_A,max_O_O_distance_A,method,note
+LI,CCCCCCCCN(C)C(=O)COCC(=O)N(C)CCCCCCCC,C22H44N2O3,200,176,24,176,176,3,40.578,45.676,2.827,4.067,0.914,3.379,5.358,ETKDGv3 + MMFF94,"MMFF energy is force-field only, not QM; H05 descriptive proxy only"
+LII,CCCCCCCCN(CCCCCCCC)C(=O)COCC(=O)N(C)C,C22H44N2O3,200,197,3,197,197,3,40.067,45.105,3.415,3.521,0.958,2.841,4.875,ETKDGv3 + MMFF94,"MMFF energy is force-field only, not QM; H05 descriptive proxy only"

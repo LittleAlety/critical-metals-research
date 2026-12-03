@@ -1,0 +1,11 @@
+ligand_as_printed,normalized_ligand,identity_status,acid,acid_M,ligand_M,diluent,temperature_C,O_A,contact_min,feed_mM,condition_scope,condition_source,note
+TBDGA,TBDGA,name matches,HNO3,1.5,0.1,toluene,25 ± 0.5,1:1,15,5,same for all 10 ligands in Table 1,p.19 (Experimental) + p.20 (Table 1 caption),"Table 1 标题未单独列出条件；条件来自正文 '1.5 M HNO3 solution by 0.1 M of the different four groups of diglycolamides in toluene' (p.19)"
+THDGA,THDGA,name matches,HNO3,1.5,0.1,toluene,25 ± 0.5,1:1,15,5,same for all 10 ligands in Table 1,p.19 (Experimental) + p.20 (Table 1 caption),
+TODGA,TODGA,name matches,HNO3,1.5,0.1,toluene,25 ± 0.5,1:1,15,5,same for all 10 ligands in Table 1,p.19 (Experimental) + p.20 (Table 1 caption),
+TDDGA,TDDGA,name matches,HNO3,1.5,0.1,toluene,25 ± 0.5,1:1,15,5,same for all 10 ligands in Table 1,p.19 (Experimental) + p.20 (Table 1 caption),
+TIBDGA,TIBDGA,name matches,HNO3,1.5,0.1,toluene,25 ± 0.5,1:1,15,5,same for all 10 ligands in Table 1,p.19 (Experimental) + p.20 (Table 1 caption),
+T2EHGGA,T2EHDGA,source Table 1 prints T2EHGGA; article text and prior identity crosswalk use T2EHDGA,HNO3,1.5,0.1,toluene,25 ± 0.5,1:1,15,5,same for all 10 ligands in Table 1,p.19 (Experimental) + p.20 (Table 1 caption),"表印 T2EHGGA；正文 p.19、p.20 均用 T2EHDGA。N=8 金属（La/Nd/Sm/Eu/Gd/Dy/Er/Lu）"
+DMDPhDGA,DMDPhDGA,name matches,HNO3,1.5,0.1,toluene,25 ± 0.5,1:1,15,5,same for all 10 ligands in Table 1,p.19 (Experimental) + p.20 (Table 1 caption),
+DMDODGA,DMDODGA,name matches,HNO3,1.5,0.1,toluene,25 ± 0.5,1:1,15,5,same for all 10 ligands in Table 1,p.19 (Experimental) + p.20 (Table 1 caption),
+DIBDODGA,DIBDODGA,name matches,HNO3,1.5,0.1,toluene,25 ± 0.5,1:1,15,5,same for all 10 ligands in Table 1,p.19 (Experimental) + p.20 (Table 1 caption),
+D2EHDODGA,D2EHDODGA,name matches,HNO3,1.5,0.1,toluene,25 ± 0.5,1:1,15,5,same for all 10 ligands in Table 1,p.19 (Experimental) + p.20 (Table 1 caption),
