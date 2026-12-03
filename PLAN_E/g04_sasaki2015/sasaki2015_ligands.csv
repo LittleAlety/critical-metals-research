@@ -1,0 +1,13 @@
+﻿abbrev,alkyl_description,chain_c,water_solubility,n_dodecane_solubility,category
+TMDGA,tetramethyl,1,unlimited,low,短链·水溶
+TEDGA,tetraethyl,2,unlimited,low,短链·水溶
+TPDGA,tetrapropyl,3,57 mM,low,
+TBDGA,tetrabutyl,4,2.3 mM,low,
+TADGA,tetraamyl,5,0.27 mM,low,
+THDGA,tetrahexyl,6,0.11 mM,moderate,
+TODGA,tetraoctyl,8,0.042 mM,moderate,
+TDDGA,tetradecyl,10,0.042 mM,moderate,
+TDdDGA,tetradodecyl,12,limited,moderate,链长最长·装载容量最高
+TEHDGA,tetra-2-ethylhexyl,8,limited,low,**支化**
+DMDPDGA,"N,N-二甲基-N,N'-二苯基",,limited,insoluble,**芳基·不对称**
+TPhDGA,tetra-phenyl,,limited,insoluble,芳基
