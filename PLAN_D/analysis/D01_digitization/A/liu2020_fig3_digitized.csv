@@ -1,0 +1,15 @@
+panel,metal,n_points,slope_digitized,intercept_digitized,r_squared,slope_printed,intercept_printed,delta_slope,delta_intercept,status
+p1,La,0,,,,2.0339,3.2965,,,INSUFFICIENT
+p1,Ce,0,,,,2.159,3.6938,,,INSUFFICIENT
+p1,Pr,0,,,,2.1132,3.8445,,,INSUFFICIENT
+p1,Nd,0,,,,3.095,5.7359,,,INSUFFICIENT
+p2,Sm,1,,,,2.8473,6.2325,,,INSUFFICIENT
+p2,Eu,1,,,,2.94,6.37,,,INSUFFICIENT
+p2,Gd,0,,,,3.027,6.2837,,,INSUFFICIENT
+p2,Tb,1,,,,2.856,6.2711,,,INSUFFICIENT
+p2,Dy,1,,,,2.9494,6.7932,,,INSUFFICIENT
+p3,Ho,1,,,,3.0372,7.2277,,,INSUFFICIENT
+p3,Er,1,,,,2.9722,7.011,,,INSUFFICIENT
+p3,Tm,1,,,,3.0353,7.2181,,,INSUFFICIENT
+p3,Yb,1,,,,2.9071,6.841,,,INSUFFICIENT
+p3,Lu,1,,,,3.0621,7.0424,,,INSUFFICIENT

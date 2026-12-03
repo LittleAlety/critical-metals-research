@@ -1,0 +1,5 @@
+﻿fig_id,pdf,page,x0_pt,y0_pt,x1_pt,y1_pt,result,note
+Liu2020_Fig2,s10967-020-07242-1.pdf,3,290,400,560,660,NO_FITZ,p.411 右上图区；含 14 条曲线 + 内嵌小图
+Liu2020_Fig3,s10967-020-07242-1.pdf,5,70,570,540,730,NO_FITZ,p.413 顶部三 panel
+Liu2022_Fig3,d1ra07020g.pdf,2,290,60,570,300,NO_FITZ,p.791 右下双 panel + 双 y 轴
+Liu2022_Fig4,d1ra07020g.pdf,3,60,60,560,260,NO_FITZ,p.792 底部三 panel

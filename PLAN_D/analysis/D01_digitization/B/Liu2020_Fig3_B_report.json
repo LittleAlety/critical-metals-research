@@ -1,0 +1,90 @@
+{
+  "method": "predict-search",
+  "limitation": "Assumes printed equations are correct; cannot independently discover equation errors",
+  "calibration": {
+    "p1": {
+      "frame": [
+        88,
+        10,
+        690,
+        518
+      ],
+      "x": {
+        "px0": 134,
+        "val0": -2.0,
+        "px1": 690,
+        "val1": -0.8
+      },
+      "y": {
+        "px0": 10,
+        "val0": 3.5,
+        "px1": 518,
+        "val1": -1.0
+      },
+      "metals": [
+        "La",
+        "Ce",
+        "Pr",
+        "Nd"
+      ]
+    },
+    "p2": {
+      "frame": [
+        798,
+        10,
+        1376,
+        518
+      ],
+      "x": {
+        "px0": 821,
+        "val0": -2.2,
+        "px1": 1360,
+        "val1": -0.8
+      },
+      "y": {
+        "px0": 10,
+        "val0": 4.5,
+        "px1": 518,
+        "val1": 0.0
+      },
+      "metals": [
+        "Sm",
+        "Eu",
+        "Gd",
+        "Tb",
+        "Dy"
+      ]
+    },
+    "p3": {
+      "frame": [
+        1466,
+        10,
+        2030,
+        518
+      ],
+      "x": {
+        "px0": 1486,
+        "val0": -2.0,
+        "px1": 2010,
+        "val1": -0.8
+      },
+      "y": {
+        "px0": 10,
+        "val0": 4.5,
+        "px1": 518,
+        "val1": 0.5
+      },
+      "metals": [
+        "Ho",
+        "Er",
+        "Tm",
+        "Yb",
+        "Lu"
+      ]
+    }
+  },
+  "total_points": 57,
+  "residual_rms_px": 2.633838933755982,
+  "residual_mean_px": 0.5096041126011304,
+  "residual_max_px": 8.332746666666594
+}

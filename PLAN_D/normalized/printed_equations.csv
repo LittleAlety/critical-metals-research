@@ -1,0 +1,29 @@
+﻿fig_id,source,doi,panel,metal,atomic_number,slope_n,intercept_b,eq_form,coordination_number_n,selftest_x,selftest_pred_logD,evidence_grade,grade_note,condition_summary
+Liu2020_Fig3,Liu2020,10.1007/s10967-020-07242-1,p1,La,57,2.0339,3.2965,logD = 2.0339*log[L] + 3.2965,2.0339,-1.6,0.0423,L2,原文图内印制值，已 6-9 倍放大逐字核对,DMDODGA 变化; 40/60 1-octanol/kerosene; O:A=1:1; [Ln]=3 mM; 3 M HNO3
+Liu2020_Fig3,Liu2020,10.1007/s10967-020-07242-1,p1,Ce,58,2.1590,3.6938,logD = 2.1590*log[L] + 3.6938,2.1590,-1.6,0.2394,L2,原文图内印制值，已 6-9 倍放大逐字核对,DMDODGA 变化; 40/60 1-octanol/kerosene; O:A=1:1; [Ln]=3 mM; 3 M HNO3
+Liu2020_Fig3,Liu2020,10.1007/s10967-020-07242-1,p1,Pr,59,2.1132,3.8445,logD = 2.1132*log[L] + 3.8445,2.1132,-1.6,0.4634,L2,原文图内印制值，已 6-9 倍放大逐字核对,DMDODGA 变化; 40/60 1-octanol/kerosene; O:A=1:1; [Ln]=3 mM; 3 M HNO3
+Liu2020_Fig3,Liu2020,10.1007/s10967-020-07242-1,p1,Nd,60,3.0950,5.7359,logD = 3.0950*log[L] + 5.7359,3.0950,-1.6,0.7839,L2,原文图内印制值，已 6-9 倍放大逐字核对,DMDODGA 变化; 40/60 1-octanol/kerosene; O:A=1:1; [Ln]=3 mM; 3 M HNO3
+Liu2020_Fig3,Liu2020,10.1007/s10967-020-07242-1,p2,Sm,62,2.8473,6.2325,logD = 2.8473*log[L] + 6.2325,2.8473,,,L2,原文图内印制值，已 6-9 倍放大逐字核对,DMDODGA 变化; 40/60 1-octanol/kerosene; O:A=1:1; [Ln]=3 mM; 3 M HNO3
+Liu2020_Fig3,Liu2020,10.1007/s10967-020-07242-1,p2,Eu,63,2.9400,6.3700,logD = 2.9400*log[L] + 6.3700,2.9400,,,L2,原文图内印制值，已 6-9 倍放大逐字核对,DMDODGA 变化; 40/60 1-octanol/kerosene; O:A=1:1; [Ln]=3 mM; 3 M HNO3
+Liu2020_Fig3,Liu2020,10.1007/s10967-020-07242-1,p2,Gd,64,3.0270,6.2837,logD = 3.0270*log[L] + 6.2837,3.0270,,,L2,原文图内印制值，已 6-9 倍放大逐字核对,DMDODGA 变化; 40/60 1-octanol/kerosene; O:A=1:1; [Ln]=3 mM; 3 M HNO3
+Liu2020_Fig3,Liu2020,10.1007/s10967-020-07242-1,p2,Tb,65,2.8560,6.2711,logD = 2.8560*log[L] + 6.2711,2.8560,,,L2,原文图内印制值，已 6-9 倍放大逐字核对,DMDODGA 变化; 40/60 1-octanol/kerosene; O:A=1:1; [Ln]=3 mM; 3 M HNO3
+Liu2020_Fig3,Liu2020,10.1007/s10967-020-07242-1,p2,Dy,66,2.9494,6.7932,logD = 2.9494*log[L] + 6.7932,2.9494,,,L2,原文图内印制值，已 6-9 倍放大逐字核对,DMDODGA 变化; 40/60 1-octanol/kerosene; O:A=1:1; [Ln]=3 mM; 3 M HNO3
+Liu2020_Fig3,Liu2020,10.1007/s10967-020-07242-1,p3,Ho,67,3.0372,7.2277,logD = 3.0372*log[L] + 7.2277,3.0372,,,L2,原文图内印制值，已 6-9 倍放大逐字核对,DMDODGA 变化; 40/60 1-octanol/kerosene; O:A=1:1; [Ln]=3 mM; 3 M HNO3
+Liu2020_Fig3,Liu2020,10.1007/s10967-020-07242-1,p3,Er,68,2.9722,7.0110,logD = 2.9722*log[L] + 7.0110,2.9722,,,L2,原文图内印制值，已 6-9 倍放大逐字核对,DMDODGA 变化; 40/60 1-octanol/kerosene; O:A=1:1; [Ln]=3 mM; 3 M HNO3
+Liu2020_Fig3,Liu2020,10.1007/s10967-020-07242-1,p3,Tm,69,3.0353,7.2181,logD = 3.0353*log[L] + 7.2181,3.0353,,,L2,原文图内印制值，已 6-9 倍放大逐字核对,DMDODGA 变化; 40/60 1-octanol/kerosene; O:A=1:1; [Ln]=3 mM; 3 M HNO3
+Liu2020_Fig3,Liu2020,10.1007/s10967-020-07242-1,p3,Yb,70,2.9071,6.8410,logD = 2.9071*log[L] + 6.8410,2.9071,,,L2,原文图内印制值，已 6-9 倍放大逐字核对,DMDODGA 变化; 40/60 1-octanol/kerosene; O:A=1:1; [Ln]=3 mM; 3 M HNO3
+Liu2020_Fig3,Liu2020,10.1007/s10967-020-07242-1,p3,Lu,71,3.0621,7.0424,logD = 3.0621*log[L] + 7.0424,3.0621,,,L2,原文图内印制值，已 6-9 倍放大逐字核对,DMDODGA 变化; 40/60 1-octanol/kerosene; O:A=1:1; [Ln]=3 mM; 3 M HNO3
+Liu2022_Fig4,Liu2022,10.1039/d1ra07020g,p1,La,57,1.8423,2.1234,logD = 1.8423*log[L] + 2.1234,1.8423,,,L2,原文图内印制值，已 6-9 倍放大逐字核对,LII 0.012-0.12 M; 40/60 n-octanol/kerosene; O:A=1:1; [Ln]=3 mM; 3 M HNO3
+Liu2022_Fig4,Liu2022,10.1039/d1ra07020g,p1,Ce,58,1.8623,2.7127,logD = 1.8623*log[L] + 2.7127,1.8623,,,L2,原文图内印制值，已 6-9 倍放大逐字核对,LII 0.012-0.12 M; 40/60 n-octanol/kerosene; O:A=1:1; [Ln]=3 mM; 3 M HNO3
+Liu2022_Fig4,Liu2022,10.1039/d1ra07020g,p1,Pr,59,1.9578,3.2429,logD = 1.9578*log[L] + 3.2429,1.9578,,,L2,原文图内印制值，已 6-9 倍放大逐字核对,LII 0.012-0.12 M; 40/60 n-octanol/kerosene; O:A=1:1; [Ln]=3 mM; 3 M HNO3
+Liu2022_Fig4,Liu2022,10.1039/d1ra07020g,p1,Nd,60,2.8625,5.3611,logD = 2.8625*log[L] + 5.3611,2.8625,,,L2,原文图内印制值，已 6-9 倍放大逐字核对,LII 0.012-0.12 M; 40/60 n-octanol/kerosene; O:A=1:1; [Ln]=3 mM; 3 M HNO3
+Liu2022_Fig4,Liu2022,10.1039/d1ra07020g,p2,Sm,62,2.9960,5.7446,logD = 2.9960*log[L] + 5.7446,2.9960,,,L2,原文图内印制值，已 6-9 倍放大逐字核对,LII 0.012-0.12 M; 40/60 n-octanol/kerosene; O:A=1:1; [Ln]=3 mM; 3 M HNO3
+Liu2022_Fig4,Liu2022,10.1039/d1ra07020g,p2,Eu,63,3.1106,5.9240,logD = 3.1106*log[L] + 5.9240,3.1106,,,L2,原文图内印制值，已 6-9 倍放大逐字核对,LII 0.012-0.12 M; 40/60 n-octanol/kerosene; O:A=1:1; [Ln]=3 mM; 3 M HNO3
+Liu2022_Fig4,Liu2022,10.1039/d1ra07020g,p2,Gd,64,3.1611,5.9267,logD = 3.1611*log[L] + 5.9267,3.1611,,,L2,原文图内印制值，已 6-9 倍放大逐字核对,LII 0.012-0.12 M; 40/60 n-octanol/kerosene; O:A=1:1; [Ln]=3 mM; 3 M HNO3
+Liu2022_Fig4,Liu2022,10.1039/d1ra07020g,p2,Tb,65,3.0472,6.4171,logD = 3.0472*log[L] + 6.4171,3.0472,,,L2,原文图内印制值，已 6-9 倍放大逐字核对,LII 0.012-0.12 M; 40/60 n-octanol/kerosene; O:A=1:1; [Ln]=3 mM; 3 M HNO3
+Liu2022_Fig4,Liu2022,10.1039/d1ra07020g,p2,Dy,66,2.9093,6.0572,logD = 2.9093*log[L] + 6.0572,2.9093,,,L2,原文图内印制值，已 6-9 倍放大逐字核对,LII 0.012-0.12 M; 40/60 n-octanol/kerosene; O:A=1:1; [Ln]=3 mM; 3 M HNO3
+Liu2022_Fig4,Liu2022,10.1039/d1ra07020g,p3,Ho,67,2.9756,6.2011,logD = 2.9756*log[L] + 6.2011,2.9756,,,L2,原文图内印制值，已 6-9 倍放大逐字核对,LII 0.012-0.12 M; 40/60 n-octanol/kerosene; O:A=1:1; [Ln]=3 mM; 3 M HNO3
+Liu2022_Fig4,Liu2022,10.1039/d1ra07020g,p3,Er,68,3.1151,6.7048,logD = 3.1151*log[L] + 6.7048,3.1151,,,L2,原文图内印制值，已 6-9 倍放大逐字核对,LII 0.012-0.12 M; 40/60 n-octanol/kerosene; O:A=1:1; [Ln]=3 mM; 3 M HNO3
+Liu2022_Fig4,Liu2022,10.1039/d1ra07020g,p3,Tm,69,3.0718,6.7964,logD = 3.0718*log[L] + 6.7964,3.0718,,,L2,原文图内印制值，已 6-9 倍放大逐字核对,LII 0.012-0.12 M; 40/60 n-octanol/kerosene; O:A=1:1; [Ln]=3 mM; 3 M HNO3
+Liu2022_Fig4,Liu2022,10.1039/d1ra07020g,p3,Yb,70,3.0676,6.8517,logD = 3.0676*log[L] + 6.8517,3.0676,,,L2,原文图内印制值，已 6-9 倍放大逐字核对,LII 0.012-0.12 M; 40/60 n-octanol/kerosene; O:A=1:1; [Ln]=3 mM; 3 M HNO3
+Liu2022_Fig4,Liu2022,10.1039/d1ra07020g,p3,Lu,71,3.1698,7.1470,logD = 3.1698*log[L] + 7.1470,3.1698,,,L2,原文图内印制值，已 6-9 倍放大逐字核对,LII 0.012-0.12 M; 40/60 n-octanol/kerosene; O:A=1:1; [Ln]=3 mM; 3 M HNO3
