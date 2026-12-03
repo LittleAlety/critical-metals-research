@@ -620,3 +620,6 @@
 | C414 | Kajan 2021 热力学：Eu/Am 全部 46 行 ΔH 为负（焓驱动）；烷烃 ΔH 均值 −116.7 vs 伯醇 −32.6 kJ/mol（Am） | OBSERVED（表 4、5，双方法核对） | PLAN_D/raw/literature/kajan_thermo_verified.csv; PLAN_D/raw/literature/KAJAN_THERMO_AUDIT.md; DEC-937 | 配体不同（TODGA vs DMDODGA）、酸度不同（4 M vs 3 M）⇒ 不可与 LI 直接比较 |
 | C415 | ★ PC01 的 7/7 方向一致中仅 4 对可作强证据（双方 SF ≥4 倍偏离 1）；Gd/Eu 的 Mowafy SF=1.135 几乎为 1 | OBSERVED（审计） | PLAN_D/analysis/D06_pc01_audit/D06_PC01_AUDIT.md; PLAN_C/analysis/PC01/PC01_REPORT.md §4.4.1; DEC-925 | 二元判定须附量化（DEC-921 补充规则） |
 | C416 | ★ D01 数字化三重自检：A/B/Lead 自报 12/10/12 条通过，实际仅 1/2/3 条通过 ⇒ 数字化结果不得作独立测量 | DERIVED（三重自检） | PLAN_D/analysis/D01_digitization/final_selfcheck_summary.csv; DEC-935 | R²>0.999 判据（读线 signature）+ 采样位置竖直厚度 ≥6 px + 独立锚点；28 条印制方程不受影响 |
+| C417 | ★ Liu2020 Table 2 的 ΔG 列：12/14 用错符号公式（ΔH+TΔS），Sm/Eu 与两式均不符（偏差 0.60/1.48 kJ/mol） | OBSERVED（热力学自洽性检验） | PLAN_D/raw/literature/LIU2020_THERMO_SELFCONSISTENCY.md; DEC-938 | 反解温度 311.2/330.0 K 互不相同 ⇒ 非统一温度差异；反解 ΔS 差 −2.00/−4.98、ΔH 差 −0.60/−1.48 均非整齐值 ⇒ 疑原文用了不同中间量 |
+| C418 | ★ Liu2020 印出 ΔG 全部 ΔH<0（放热）且 ΔS<0（熵减）；若 ΔG=ΔH+TΔS 则 ΔG 更负 ⇒ 热力学不自洽 | DERIVED（物理一致性） | 同上; DEC-938 | 正确公式下 ΔG 比 ΔH 略不负（La: −13.53 → −10.28） |
+| C419 | Liu2022 的 LI 列已用正确公式 ΔH−TΔS（La −10.28、Nd −17.31 与重算完全一致，Lu −37.18 vs −37.17） | OBSERVED（交叉核对） | outputs/c248/LEAD_REF16_DEEP_CHECK.md; DEC-938 | ⇒ Liu2022 静默修正了符号错误但未说明；使用 Liu2020 热力学数据须重算或引用 Liu2022 |
