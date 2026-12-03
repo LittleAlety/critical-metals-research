@@ -694,3 +694,6 @@
 | C488 | ★ 该三点序列上的非单调：D_La 3.690/0.340/4.130；D_Sm >3000/23.2/259；SF_Sm/La 22/69/63；D_Nd 0.200/3.61/482（跨 2410×，先降后升） | OBSERVED（印刷表格，L2） | PLAN_E/g18_h15/H15_OPERATION_CONTRAST_TABLE.md; DEC-1008 | ★★ 「分布不均衡」实测强烈非单调（首次） |
 | C489 | ★ 三类结构操作的 matched 性核对：链长（完全匹配，4 点，严格单调）、分布不均衡（完全匹配，3 点，非单调）、支化位置（**不匹配**，臂身份同变） | DERIVED（匹配性逐条核对） | PLAN_E/g18_h15/H15_OPERATION_CONTRAST_TABLE.md; DEC-1009 | ★ 只有「支化位置」缺少真正匹配的对照 |
 | C490 | ★ H15 三子主张逐项定级：不同变量 SUPPORTED；支化距离独立 SUPPORTED_WEAK（结构性不可达）；效应可能非单调 **SUPPORTED（由 SUPPORTED_WEAK 升级）** | DERIVED（判定） | PLAN_E/g18_h15/H15_OPERATION_CONTRAST_TABLE.md; DEC-1009 | ★ 整体仍 SUPPORTED_WEAK（不可达的子主张不能由另两支补偿） |
+| C457 | ★ Liu 2022 Table 1 的 28 个 D 值与本项目转录逐值一致（最大偏差 0.0000）；交叉点 Ce–Pr；SF_Lu/La：LI 4825.5714、LII 509.3684、比 9.4736× | OBSERVED（印刷表格逐格读取，L2） | PLAN_E/g19_liu2022/liu2022_table1_vs_project.csv; DEC-1010 | ★ 身份：Liu2022 Table 1 是 Liu2020 同一实验的**印刷表格版本**（LI 列标 'Literature: 16'） |
+| C458 | ★ H07 本介质直接实测：D_Ln 随酸度（0.5–6 M HNO₃）先升后微降，**峰值在 3.0–4.0 M HNO₃**；机理为盐析（NO₃⁻）+ H+ 竞争 | OBSERVED（正文明示，L2） | PLAN_E/g19_liu2022/LIU2022_TABLE1_VERIFICATION.md; DEC-1011 | ★ 与本项目「n 对酸度不敏感」相容 ⇒ 平台成因非配位数变化 |
+| C459 | ★ H14 本介质直接实测：**全程未观察到三相**（0.5–6 M HNO₃） | OBSERVED（正文明示，L2） | PLAN_E/g19_liu2022/LIU2022_TABLE1_VERIFICATION.md; DEC-1012 | ★ 本项目 9.47× 不可能是三相伪影；剩余缺口为「改变辛醇含量时的三相边界」 |
