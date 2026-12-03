@@ -1,0 +1,4 @@
+﻿topic,quote,page,relevance
+third_phase_chain_mismatch,"the DGAs with shorter alkyl chain and the n-paraffins with longer chain length, if present in the solvent phase, were susceptible to early third phase formation",p.4 (abstract),短链 DGA + 长链烷烃 ⇒ 更早三相；给出 H02 与 H14 的连接判据
+LOC_CAC_definition,"The concentration of nitric acid or metal ion in organic phase above which organic phase splits into two phases is called as limiting organic phase concentration (LOC), and the corresponding aqueous phase concentration is known as the critical aqueous phase concentration (CAC)",p.6,LOC/CAC 的标准定义；本项目 H17（溶解度）的可量化指标
+study_design,the DGAs ranging from tetrahexyl DGA to tetradodecyl DGA have been prepared and diluted in different n-paraffins such as n-octane to n-tetradecane and studied for the extraction of nitric acid in 0.2 M tetraalkyl DGA in n-paraffin,p.6,研究设计：DGA 链长 C6→C14 × 烷烃链长 C8→C16 的二维矩阵

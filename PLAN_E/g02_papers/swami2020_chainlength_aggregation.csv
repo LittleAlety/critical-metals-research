@@ -1,0 +1,5 @@
+﻿diluent,carbon_no,saxs_peak_nm,read_precision_nm,series_label,evidence_grade,read_method,source_doi
+n-octane,8,4.5,0.5,0.2 M TODGA/n-octane,L1,office_render 渲染第 2 页目视读取峰顶横坐标,10.1016/j.molstruc.2020.128795
+n-decane,10,5.5,0.5,0.2 M TODGA/n-decane,L1,office_render 渲染第 2 页目视读取峰顶横坐标,10.1016/j.molstruc.2020.128795
+n-dodecane,12,9.0,0.5,0.2 M TODGA/n-dodecane,L1,office_render 渲染第 2 页目视读取峰顶横坐标,10.1016/j.molstruc.2020.128795
+n-tetradecane,16,13.0,0.5,0.2 M TODGA/n-tetradecane,L1,office_render 渲染第 2 页目视读取峰顶横坐标,10.1016/j.molstruc.2020.128795

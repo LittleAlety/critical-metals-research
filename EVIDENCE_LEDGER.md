@@ -633,3 +633,5 @@
 | C427 | ★ Liu2020 Table 2 转录经原文渲染逐格核对确认一字不差；ΔG 符号错误获解析证明：残差 ≡ 2·T·ΔS（12/14 行偏差 ≤0.006 kJ/mol） | OBSERVED（原文核对 + 恒等式） | scripts/pd_liu2020_thermo_explain.py; DEC-951 | Sm/Eu 两例外（0.60/1.48），与 DEC-938 识别的同两例一致 |
 | C428 | ★ Liu2022 LI 列 14/14 满足 ΔG=ΔH−TΔS（已修正）；LII 列 13/14（仅 Nd 0.8σ） | DERIVED（自洽性检验） | PLAN_D/raw/literature/thermo_master_table.csv; DEC-941; DEC-951 | Kajan 两表偏差均 ≤0.09（舍入级） |
 | C429 | ★ Diluent 族配位数（Kajan 2021）：烷烃 3.3–3.7 / 伯醇 2.74–2.86 / 仲醇 2.80–2.83 / 仲酮 2.84–3.00 | OBSERVED（表 3/4，双方法核对） | PLAN_D/raw/literature/kajan_thermo_verified.csv; DEC-937 | ⇒ 条件→选择性的通路在**配位数层面**亦有体现；与相改性剂（内球不变却改 8×）形成对照 |
+| C430 | ★ 稀释剂链长 → SAXS 聚集尺寸峰位：n-octane 4.5 / n-decane 5.5 / n-dodecane 9.0 / n-tetradecane 13.0 nm（C8→C16 共 2.89×，单调） | OBSERVED（图内读数，L1） | PLAN_E/g02_papers/swami2020_chainlength_aggregation.csv; DEC-953 | ★ 读图估值 ±0.5 nm，非原文表格数；体系为 TODGA+锕系，仅机制类比 |
+| C431 | ★ 第三相的「链长反向匹配」判据：短链 DGA + 长链 n-烷烃 ⇒ 更早三相形成；并给出 LOC/CAC 的标准定义 | OBSERVED（原文引述） | PLAN_E/g02_papers/swami2020_key_quotes.csv; DEC-953 | ⇒ 为 H14 提供定性判据、为 H17 提供可量化指标定义，但均无数值 ⇒ 判定不变 |
