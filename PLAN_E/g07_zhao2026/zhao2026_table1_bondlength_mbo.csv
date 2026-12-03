@@ -1,0 +1,4 @@
+﻿element,O_ether_len_A,O_carbonyl_1_len_A,O_carbonyl_2_len_A,O_ether_avg_A,O_carbonyl_avg_A,O_ether_MBO,O_carbonyl_MBO,MBO_avg,evidence_grade,method
+La,2.724,2.507,2.507,2.724,2.507,0.100,0.315,0.208,L2（印刷表格逐格读取）,"DFT B3LYP/6-311G(d)/RECP, gas phase"
+Eu,2.548,2.399,2.393,2.548,2.396,0.113,0.318,0.215,L2（印刷表格逐格读取）,"DFT B3LYP/6-311G(d)/RECP, gas phase"
+Yb,2.464,2.314,2.318,2.464,2.316,0.120,0.321,0.221,L2（印刷表格逐格读取）,"DFT B3LYP/6-311G(d)/RECP, gas phase"
