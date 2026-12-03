@@ -78,5 +78,5 @@ Liu2022 Table 2 的 LI 列（标注 "16" 即 ref.16）使用正确公式：
 
 ---
 *检验时间：2026-12-03 23:00 CST*
-*脚本：见 `scripts/pd_liu2020_thermo_check.py`（待入库）*
+*脚本：`scripts/pd_liu2020_thermo_check.py`（已入库，可复现）*
 *数据来源：`outputs/c248/LEAD_REF16_DEEP_CHECK.md`*
