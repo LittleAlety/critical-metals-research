@@ -1,0 +1,8 @@
+﻿Entry_ID,doi,metal,D,historical_doi_rows,candidate_match_count,historical_ids,metal_col,D_col,status
+0,10.1002/chem.201806161,La,0.321764175025074,55,1,SAFE_8717,Metal_Name,obsDvaluesValue,candidate overlap only; not identity proof
+1,10.1002/chem.201806161,Ce,0.622257083673024,55,1,SAFE_8718,Metal_Name,obsDvaluesValue,candidate overlap only; not identity proof
+2,10.1002/chem.201806161,Pr,0.757525025877192,55,1,SAFE_8719,Metal_Name,obsDvaluesValue,candidate overlap only; not identity proof
+3,10.1002/chem.201806161,Nd,0.775259748862946,55,2,SAFE_16210;SAFE_8720,Metal_Name,obsDvaluesValue,candidate overlap only; not identity proof
+4,10.1002/chem.201806161,Sm,0.83099419493534,55,1,SAFE_8721,Metal_Name,obsDvaluesValue,candidate overlap only; not identity proof
+5,10.1002/chem.201806161,Eu,0.83099419493534,55,1,SAFE_8722,Metal_Name,obsDvaluesValue,candidate overlap only; not identity proof
+3112,10.2298/jsc171109043h,Pr,15.35348243768212,96,1,SAFE_14058,Metal_Name,obsDvaluesValue,candidate overlap only; not identity proof
