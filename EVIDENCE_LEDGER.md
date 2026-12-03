@@ -690,3 +690,7 @@
 | C484 | ★ 17 个假说的维度隔离卡（维度/混淆/隔离条件/已有证据/缺的一步），缺口三类：文献可得 8 个、口径澄清 4 个、必须新实验 5 个 | DERIVED（定义与混淆分析） | PLAN_E/g16_dimension_isolation/dimension_isolation_table.csv; DEC-1005 | ★ 纯数据研究约束下的可达边界：12 个假说可推到可判定终态，5 个标注为需实验 |
 | C485 | ★ H02 原始命题（支化越靠近酰胺氮 ⇒ 重稀土抑制越强）的检验：系列 A（4/5/6，SF_Sm/La 56→20→13）严格单调递减支持原命题；系列 B（13/14/15，32→211→97）非单调不成立；且两系列的支化位置与臂身份同时变化 ⇒ 非干净的位置隔离实验 | OBSERVED（印刷表格逐格读取，L2） | PLAN_E/g16_dimension_isolation/H02_PREDICTION_TEST.md; DEC-1006 | ★ H02 维持 NOT_IDENTIFIABLE，理由精确化为「位置与臂身份结构性纠缠」；真正隔离需同一臂/同一碳数/仅支化点不同的配体（目前不存在） |
 | C486 | ★ 「可识别性」是比「结论对错」更基础的判定，且可在拿到数据前通过定义与混淆分析论证；由此每个假说都能给出「需要什么样的实验/文献」的具体清单 | DERIVED（方法论） | scripts/pe_g16_dim_isolation.py; DEC-1007 | ★ 直接服务于「假设完全结论」：结论也可以是「每个假说被定位到可判定或结构性不可判定的终态」 |
+| C487 | ★ 真正 matched 的三点序列（同一取代基集合 2×Me+2×n-C8，仅分配方式不同）：配体 9（完全均衡）/ 10（中度）/ 3（最大不均衡） | OBSERVED（印刷表格，L2） | PLAN_E/g18_h15/H15_contrast_summary.csv; DEC-1008 | ★ 首次得到「分布不均衡」这一操作上的干净三点对照 |
+| C488 | ★ 该三点序列上的非单调：D_La 3.690/0.340/4.130；D_Sm >3000/23.2/259；SF_Sm/La 22/69/63；D_Nd 0.200/3.61/482（跨 2410×，先降后升） | OBSERVED（印刷表格，L2） | PLAN_E/g18_h15/H15_OPERATION_CONTRAST_TABLE.md; DEC-1008 | ★★ 「分布不均衡」实测强烈非单调（首次） |
+| C489 | ★ 三类结构操作的 matched 性核对：链长（完全匹配，4 点，严格单调）、分布不均衡（完全匹配，3 点，非单调）、支化位置（**不匹配**，臂身份同变） | DERIVED（匹配性逐条核对） | PLAN_E/g18_h15/H15_OPERATION_CONTRAST_TABLE.md; DEC-1009 | ★ 只有「支化位置」缺少真正匹配的对照 |
+| C490 | ★ H15 三子主张逐项定级：不同变量 SUPPORTED；支化距离独立 SUPPORTED_WEAK（结构性不可达）；效应可能非单调 **SUPPORTED（由 SUPPORTED_WEAK 升级）** | DERIVED（判定） | PLAN_E/g18_h15/H15_OPERATION_CONTRAST_TABLE.md; DEC-1009 | ★ 整体仍 SUPPORTED_WEAK（不可达的子主张不能由另两支补偿） |

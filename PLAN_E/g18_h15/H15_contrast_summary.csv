@@ -1,0 +1,7 @@
+﻿operation,contrast_source,truly_matched,metric,value_or_sequence,monotonic,evidence_grade,note
+chain_length,Mowafy2014 TBDGA→THDGA→TODGA→TDDGA,YES,SF_Nd_Dy,0.510;0.411;0.361;0.295,strictly_monotonic_decreasing,L2,支化恒 0，纯链长对照
+distribution_asymmetry,Stamberga2020 lig9 vs lig10,YES,SF_Sm_La,22 vs 69,two_points_only,L2,同取代基集合（2×Me+2×n-C8），仅分配不同
+distribution_asymmetry,Stamberga2020 lig9 vs lig10,YES,D_Sm,>3000 vs 23.2,two_points_only,L2,分布不均衡使 D 变 1–2 数量级
+branching_position,Stamberga2020 lig4/5/6 (beta/delta/eps),NO,SF_Sm_La,56;20;13,strictly_monotonic_decreasing,L2,"臂身份同变（2-EH→4-BuDec→5,9-DiMeDec）"
+branching_position,Stamberga2020 lig13/14/15 (gam/delta/eps),NO,SF_Sm_La,32;211;97,NON_MONOTONIC,L2,★ 非单调仅出现在此操作
+branching_position,Mowafy2014 T2EHDGA vs TODGA,PARTIAL,SF_Nd_Dy,0.295 vs 0.361,two_points_only,L2,位置与基团性质同变
