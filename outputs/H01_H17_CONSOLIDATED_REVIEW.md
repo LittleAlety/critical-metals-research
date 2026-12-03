@@ -549,8 +549,14 @@ SF_Sm/La **32 → 211 → 97** ⇒ 「效应可能非单调」仍成立，但**�
 
 **★ 由此确立的判定纪律（DEC-1016）**：判断两个分子是否构成 matched 对照，
 **必须比较「总取代基组成多重集」（臂内逗号须展开），而不是比较「臂」**。
-**★ 直接后果**：**已取得文献中真正的「同总组成异构体对」为零**
-⇒ **H01 的「matched N substitution arrangements」在现有文献中不可得**。
+**⚠ 【2026-12-04 PE-G25 修正 · DEC-1018】** 上句「为零 / 不可得」**是错的** ——
+该推论只查了 Stamberga 一家。**系统审计后**：
+- **本项目的 LI 与 LII 本身就是真正的同分异构体对**（Liu 2022 原文自述为「Two **isomeric** diglycolamide extractants」：
+  Lᴵ = N,N′-dimethyl-N,N′-dioctyl；Lᴵᴵ = N,N-dimethyl-N′,N′-dioctyl
+  ⇒ 总组成相同 Me×2+Oct×2，仅分配方式不同）
+- **Kolesar 2024 的 16 个 DGA 中有 6 个同分异构体组**
+  （C12H25、C14H30、**C16H34 三者一组**、C18H38、C20H42 等）
+⇒ **H01 的「matched N substitution arrangements」实际有多组可得**，**且本项目的核心对照就是其中最干净的一对**。
 
 **局限**
 - 只在 Mowafy 的单一体系内成立（1.5 M HNO₃ / 甲苯 / 0.1 M）
