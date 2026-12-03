@@ -1,0 +1,6 @@
+﻿element,logD_lig9,logD_lig10,logSF_9_over_La,logSF_10_over_La,difference,pair_type,evidence_grade
+La,0.557,-0.408,0.000,0.000,0.000,"isomer_pair(9,10)",L1（图像提取，经 Table 1 反标定自校验）
+Ce,0.933,-0.126,0.376,0.282,0.094,"isomer_pair(9,10)",L1（图像提取，经 Table 1 反标定自校验）
+Pr,1.310,0.310,0.753,0.718,0.035,"isomer_pair(9,10)",L1（图像提取，经 Table 1 反标定自校验）
+Nd,1.780,0.557,1.223,0.965,0.258,"isomer_pair(9,10)",L1（图像提取，经 Table 1 反标定自校验）
+Sm,3.392,1.274,2.835,1.682,1.153,"isomer_pair(9,10)",L1（图像提取，经 Table 1 反标定自校验）
