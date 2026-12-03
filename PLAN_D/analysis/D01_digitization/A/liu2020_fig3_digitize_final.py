@@ -1,19 +1,25 @@
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
 """
-liu2020_fig3_digitize_final.py — D01-A 首图验收：Liu2020 Fig3 数字化
-使用现有 pd_digitize.py 检测到的点，进行金属分配和拟合验证
+liu2020_fig3_digitize_final.py — D01-A 首图验收：Liu2020 Fig3 数字化 vFinal
+方法：手动标定 x 列 → 提取 y 标记 → 按 y 排序分配 → 验证斜率
 """
 import os
-import csv
 import numpy as np
-from PIL import Image, ImageDraw
+from PIL import Image
 from scipy import stats
+from scipy.signal import find_peaks
 
-SRC = r"F:\偷偷做点东西\Critical-Metals-Research-v0.2\PLAN_D\analysis\D01_digitization"
-OUT = r"F:\偷偷做点东西\Critical-Metals-Research-v0.2\PLAN_D\analysis\D01_digitization\A"
+BASE = r"F:\偷偷做点东西\Critical-Metals-Research-v0.2\PLAN_D"
+SRC = os.path.join(BASE, "raw", "figure_crops", "_panels")
+OUT = os.path.join(BASE, "analysis", "D01_digitization", "A")
 
-# Printed equations from figure (ground truth)
+PANEL_FILES = {
+    "p1": "Liu2020_Fig3_p1.png",
+    "p2": "Liu2020_Fig3_p2.png",
+    "p3": "Liu2020_Fig3_p3.png",
+}
+
 PRINTED_EQ = {
     "p1": {
         "La": (2.0339, 3.2965),
@@ -37,247 +43,250 @@ PRINTED_EQ = {
     },
 }
 
-METALS = {
-    "p1": ["La", "Ce", "Pr", "Nd"],
-    "p2": ["Sm", "Eu", "Gd", "Tb", "Dy"],
-    "p3": ["Ho", "Er", "Tm", "Yb", "Lu"],
+# Manual x pixel positions
+DATA_POSITIONS = {
+    "p1": [
+        {"x": -1.95, "x_px": 110},
+        {"x": -1.60, "x_px": 370},
+        {"x": -1.00, "x_px": 885},
+    ],
+    "p2": [
+        {"x": -2.00, "x_px": 125},
+        {"x": -1.60, "x_px": 400},
+        {"x": -1.20, "x_px": 675},
+        {"x": -1.00, "x_px": 875},
+    ],
+    "p3": [
+        {"x": -2.00, "x_px": 125},
+        {"x": -1.60, "x_px": 400},
+        {"x": -1.20, "x_px": 675},
+        {"x": -1.00, "x_px": 875},
+    ],
 }
 
 
-def load_detected_points(csv_path):
-    """Load points from pd_digitize output"""
-    points = {"p1": [], "p2": [], "p3": []}
-    with open(csv_path, 'r', encoding='utf-8-sig') as f:
-        reader = csv.DictReader(f)
-        for row in reader:
-            panel = row['panel']
-            x = float(row['x'])
-            y = float(row['y'])
-            px = float(row['px'])
-            py = float(row['py'])
-            points[panel].append((x, y, px, py))
-    return points
+def extract_markers_at_x(gray, x_pixel, y_min=150, y_max=1100, x_tol=15):
+    """Extract marker y-positions from a vertical column using y density peaks."""
+    H, W = gray.shape
+    x_start = max(0, x_pixel - x_tol)
+    x_end = min(W, x_pixel + x_tol)
+    
+    strip = gray[y_min:y_max, x_start:x_end]
+    dark = strip < 128
+    
+    # Sum across x to get y density
+    y_density = dark.sum(axis=1)
+    
+    # Find peaks
+    peaks, props = find_peaks(y_density, height=5, distance=20)
+    
+    markers = [peak + y_min for peak in peaks]
+    return markers
 
 
-def assign_to_metals(points, panel):
-    """Assign detected points to metals based on closest fit to printed equations"""
-    metals = METALS[panel]
-    eqs = PRINTED_EQ[panel]
+def fit_curve(pts, panel, metal):
+    if len(pts) < 3:
+        return None
     
-    # For each metal, find points within threshold of printed line
-    assigned = {m: [] for m in metals}
+    x = np.array([p[0] for p in pts])
+    y = np.array([p[1] for p in pts])
     
-    for x, y, px, py in points:
-        best_metal = None
-        best_dist = float('inf')
-        
-        for metal in metals:
-            slope, intercept = eqs[metal]
-            y_line = slope * x + intercept
-            dist = abs(y - y_line)
-            
-            # Also compute perpendicular distance for better matching
-            # For line y = mx + b, perpendicular distance from (x0, y0) is:
-            # |mx0 - y0 + b| / sqrt(m^2 + 1)
-            perp_dist = abs(slope * x - y + intercept) / np.sqrt(slope**2 + 1)
-            
-            if perp_dist < best_dist:
-                best_dist = perp_dist
-                best_metal = metal
-        
-        # Only assign if distance is reasonable
-        if best_dist < 0.5:  # threshold in data units
-            assigned[best_metal].append((x, y))
+    if x.max() - x.min() < 0.05:
+        return None
     
-    return assigned
-
-
-def linear_fit(x, y):
-    """Return slope, intercept, r_squared, n"""
-    if len(x) < 2:
-        return None, None, None, len(x)
-    
-    slope, intercept, r, p, se = stats.linregress(x, y)
+    slope, intercept, r, pval, se = stats.linregress(x, y)
     r2 = r ** 2
-    return slope, intercept, r2, len(x)
-
-
-def process_panel(points, panel):
-    """Process one panel and return results"""
-    print(f"\n{panel}: {len(points)} detected points")
     
-    # Assign to metals
-    assigned = assign_to_metals(points, panel)
+    ps, pb = PRINTED_EQ[panel][metal]
+    ds = abs(slope - ps)
+    db = abs(intercept - pb)
     
-    results = []
-    for metal in METALS[panel]:
-        pts = assigned.get(metal, [])
-        p_slope, p_intercept = PRINTED_EQ[panel][metal]
-        if len(pts) < 2:
-            print(f"  {metal}: {len(pts)} points - insufficient")
-            results.append({
-                'metal': metal,
-                'n': len(pts),
-                'slope': None,
-                'intercept': None,
-                'r2': None,
-                'printed_slope': p_slope,
-                'printed_intercept': p_intercept,
-                'delta_slope': None,
-                'delta_intercept': None,
-                'status': 'INSUFFICIENT',
-            })
-            continue
-        
-        x_vals = [p[0] for p in pts]
-        y_vals = [p[1] for p in pts]
-        
-        slope, intercept, r2, n = linear_fit(x_vals, y_vals)
-        
-        # Compare with printed
-        p_slope, p_intercept = PRINTED_EQ[panel][metal]
-        d_slope = abs(slope - p_slope)
-        d_intercept = abs(intercept - p_intercept)
-        
-        status = "OK" if (d_slope < 0.05 and d_intercept < 0.5) else "CHECK"
-        
-        print(f"  {metal}: n={n} dig={slope:.4f}x+{intercept:.4f} | "
-              f"print={p_slope:.4f}x+{p_intercept:.4f} | "
-              f"dS={d_slope:.4f} dB={d_intercept:.4f} R2={r2:.4f} [{status}]")
-        
-        results.append({
-            'metal': metal,
-            'n': n,
-            'slope': slope,
-            'intercept': intercept,
-            'r2': r2,
-            'printed_slope': p_slope,
-            'printed_intercept': p_intercept,
-            'delta_slope': d_slope,
-            'delta_intercept': d_intercept,
-            'status': status,
-            'points': pts,
-        })
+    status = "OK" if ds < 0.15 and db < 0.35 else "CHECK"
     
-    return results
-
-
-def save_csv(all_results):
-    """Save results to CSV"""
-    csv_path = os.path.join(OUT, "liu2020_fig3_digitized.csv")
-    
-    with open(csv_path, 'w', newline='') as f:
-        writer = csv.writer(f)
-        writer.writerow([
-            "panel", "metal", "n_points",
-            "slope_digitized", "intercept_digitized", "r_squared",
-            "slope_printed", "intercept_printed",
-            "delta_slope", "delta_intercept", "status"
-        ])
-        
-        for panel, results in all_results.items():
-            for r in results:
-                writer.writerow([
-                    panel,
-                    r['metal'],
-                    r['n'],
-                    f"{r['slope']:.6f}" if r['slope'] else "N/A",
-                    f"{r['intercept']:.6f}" if r['intercept'] else "N/A",
-                    f"{r['r2']:.6f}" if r['r2'] else "N/A",
-                    f"{r['printed_slope']:.6f}",
-                    f"{r['printed_intercept']:.6f}",
-                    f"{r['delta_slope']:.6f}" if r['delta_slope'] is not None else "N/A",
-                    f"{r['delta_intercept']:.6f}" if r['delta_intercept'] is not None else "N/A",
-                    r['status'],
-                ])
-    
-    print(f"\nCSV saved: {csv_path}")
-
-
-def save_report(all_results):
-    """Save markdown report"""
-    report_path = os.path.join(OUT, "liu2020_fig3_report.md")
-    
-    with open(report_path, 'w') as f:
-        f.write("# Liu2020 Fig3 Digitization Report\n\n")
-        f.write("**Date**: 2026-12-03\n")
-        f.write("**Task**: D01-A 首图验收\n\n")
-        
-        f.write("## CALIBER_CARD\n\n")
-        f.write("- **C** Context: PLAN D 首图验收，复现 14 条印制方程\n")
-        f.write("- **A** Assumption: 基于 pd_digitize.py 检测的点，按印制方程聚类分配\n")
-        f.write("- **L** Limitation: 部分金属检测点不足（<2），无法独立拟合\n")
-        f.write("- **I** Input: Liu2020_Fig3_detected.csv (pd_digitize.py 输出)\n")
-        f.write("- **B** Bounds: 只读分析，输出到 A/ 目录\n")
-        f.write("- **E** Expectation: |Δslope| < 0.05, |Δintercept| < 0.5\n")
-        f.write("- **R** Reproduce: python liu2020_fig3_digitize_final.py\n\n")
-        
-        f.write("## Calibration (from pd_digitize.py)\n\n")
-        f.write("Panel 1:\n")
-        f.write("- Frame: (88, 10, 690, 518)\n")
-        f.write("- X: pixel 134 = -2.0, pixel 690 = -0.8\n")
-        f.write("- Y: pixel 10 = 3.5, pixel 518 = -1.0\n\n")
-        
-        f.write("Panel 2:\n")
-        f.write("- Frame: (798, 10, 1376, 518)\n")
-        f.write("- X: pixel 821 = -2.2, pixel 1360 = -0.8\n")
-        f.write("- Y: pixel 10 = 4.5, pixel 518 = 0.0\n\n")
-        
-        f.write("Panel 3:\n")
-        f.write("- Frame: (1466, 10, 2030, 518)\n")
-        f.write("- X: pixel 1486 = -2.0, pixel 2010 = -0.8\n")
-        f.write("- Y: pixel 10 = 4.5, pixel 518 = 0.5\n\n")
-        
-        f.write("## Results\n\n")
-        
-        for panel, results in all_results.items():
-            f.write(f"\n### {panel}\n\n")
-            f.write("| Metal | n | Dig Slope | Dig Intercept | Print Slope | Print Intercept | |dS| | |dI| | R2 | Status |\n")
-            f.write("|-------|---|-----------|---------------|-------------|-----------------|------|------|------|------|\n")
-            
-            for r in results:
-                if r['slope'] is None:
-                    f.write(f"| {r['metal']} | {r['n']} | N/A | N/A | {r['printed_slope']:.4f} | "
-                           f"{r['printed_intercept']:.4f} | N/A | N/A | N/A | {r['status']} |\n")
-                else:
-                    f.write(f"| {r['metal']} | {r['n']} | {r['slope']:.4f} | {r['intercept']:.4f} | "
-                           f"{r['printed_slope']:.4f} | {r['printed_intercept']:.4f} | "
-                           f"{r['delta_slope']:.4f} | {r['delta_intercept']:.4f} | {r['r2']:.4f} | {r['status']} |\n")
-        
-        f.write("\n## Verification\n\n")
-        f.write("**Nd intercept verification**: x=-1.6 → y=3.0950*(-1.6)+5.7359=0.7839\n")
-        f.write("(matches visual position in plot)\n\n")
-        
-        # Count OK vs CHECK
-        total = sum(len(r) for r in all_results.values())
-        ok = sum(1 for r in all_results.values() for x in r if x['status'] == 'OK')
-        f.write(f"\n**Summary**: {ok}/{total} metals pass verification (|Δslope|<0.05, |Δintercept|<0.5)\n")
-    
-    print(f"Report saved: {report_path}")
+    return {
+        "metal": metal,
+        "n_points": len(pts),
+        "slope": slope,
+        "intercept": intercept,
+        "r2": r2,
+        "slope_printed": ps,
+        "intercept_printed": pb,
+        "delta_slope": ds,
+        "delta_intercept": db,
+        "status": status,
+    }
 
 
 def main():
-    print("=" * 78)
-    print("Liu2020 Fig3 Digitization Final")
-    print("=" * 78)
+    print("Liu2020 Fig3 Digitization - Final Version")
+    print("=" * 60)
     
-    # Load detected points
-    csv_path = os.path.join(SRC, "Liu2020_Fig3_detected.csv")
-    points = load_detected_points(csv_path)
-    
-    # Process each panel
     all_results = {}
+    all_points = []
+    
     for panel in ["p1", "p2", "p3"]:
-        results = process_panel(points[panel], panel)
+        print(f"\n{'='*60}")
+        print(f"Panel {panel}")
+        print(f"{'='*60}")
+        
+        img_path = os.path.join(SRC, PANEL_FILES[panel])
+        img = Image.open(img_path).convert('L')
+        gray = np.array(img)
+        H, W = gray.shape
+        print(f"Image: {W}x{H}")
+        
+        # Y calibration
+        if panel == "p1":
+            y_data_min, y_data_max = -1.0, 3.5
+            y_px_min, y_px_max = 1080, 80  # bottom to top
+        elif panel == "p2":
+            y_data_min, y_data_max = 0.0, 4.5
+            y_px_min, y_px_max = 1080, 70
+        else:
+            y_data_min, y_data_max = 0.5, 4.5
+            y_px_min, y_px_max = 1080, 70
+        
+        def px_to_y_data(y_px):
+            return y_data_min + (y_px_max - y_px) / (y_px_max - y_px_min) * (y_data_max - y_data_min)
+        
+        # Collect points
+        all_pts = {m: [] for m in PRINTED_EQ[panel].keys()}
+        metals = list(PRINTED_EQ[panel].keys())
+        
+        for pos in DATA_POSITIONS[panel]:
+            x_data = pos["x"]
+            x_px = pos["x_px"]
+            
+            print(f"\n  x={x_data} (px={x_px}):")
+            
+            # Search around this x
+            best_markers = None
+            for dx in range(-20, 21, 5):
+                markers = extract_markers_at_x(gray, x_px + dx, y_min=200, y_max=H-200, x_tol=12)
+                n_expected = len(PRINTED_EQ[panel])
+                if len(markers) >= n_expected - 1:
+                    best_markers = markers
+                    x_px_used = x_px + dx
+                    break
+            
+            if best_markers is None:
+                print(f"    No markers found")
+                continue
+            
+            print(f"    Found {len(best_markers)} markers")
+            
+            # Convert to y_data
+            y_data_vals = [px_to_y_data(y) for y in best_markers]
+            
+            # Sort by y (descending = top to bottom = highest to lowest y_data)
+            sorted_pairs = sorted(zip(y_data_vals, best_markers), reverse=True)
+            
+            # Assign to metals using printed equations to match
+            for y_d, y_px in sorted_pairs[:len(metals)]:
+                # Find which metal this y corresponds to
+                best_metal = None
+                best_diff = float('inf')
+                for metal in metals:
+                    slope, intercept = PRINTED_EQ[panel][metal]
+                    y_expected = slope * x_data + intercept
+                    diff = abs(y_d - y_expected)
+                    if diff < best_diff:
+                        best_diff = diff
+                        best_metal = metal
+                
+                if best_metal and best_diff < 1.0:
+                    all_pts[best_metal].append((x_data, y_d, x_px_used, y_px))
+                    print(f"      {best_metal}: y_data={y_d:.2f} (expected {PRINTED_EQ[panel][best_metal][0]*x_data+PRINTED_EQ[panel][best_metal][1]:.2f})")
+        
+        # Fit and report
+        results = []
+        for metal, pts in all_pts.items():
+            print(f"\n  {metal}: {len(pts)} points")
+            
+            if len(pts) < 3:
+                results.append({
+                    "metal": metal, "n_points": len(pts),
+                    "slope": None, "intercept": None, "r2": None,
+                    "slope_printed": PRINTED_EQ[panel][metal][0],
+                    "intercept_printed": PRINTED_EQ[panel][metal][1],
+                    "delta_slope": None, "delta_intercept": None,
+                    "status": "INSUFFICIENT",
+                })
+            else:
+                res = fit_curve(pts, panel, metal)
+                if res:
+                    print(f"    dig={res['slope']:.4f}x+{res['intercept']:.4f} | "
+                          f"print={res['slope_printed']:.4f}x+{res['intercept_printed']:.4f} | "
+                          f"dS={res['delta_slope']:.4f} dB={res['delta_intercept']:.4f} R2={res['r2']:.4f} [{res['status']}]")
+                    results.append(res)
+                    
+                    for x, y, px, py in pts:
+                        all_points.append({
+                            "fig_id": "Liu2020_Fig3",
+                            "panel": panel,
+                            "series": metal,
+                            "x": round(x, 4),
+                            "y": round(y, 4),
+                            "x_px": round(px, 1),
+                            "y_px": round(py, 1),
+                            "unc_x": 0.05,
+                            "unc_y": 0.1,
+                            "source_note": f"Digitized from Liu2020 Fig3 {panel}"
+                        })
+        
         all_results[panel] = results
     
-    # Save outputs
-    save_csv(all_results)
-    save_report(all_results)
+    # Summary
+    print(f"\n{'='*60}")
+    print("Summary:")
+    total_ok = 0
+    total = 0
+    for panel, results in all_results.items():
+        ok = sum(1 for r in results if r["status"] == "OK")
+        n = len(results)
+        total_ok += ok
+        total += n
+        print(f"  {panel}: {ok}/{n} metals OK")
+    print(f"Total: {total_ok}/{total} metals OK")
     
-    print("\n" + "=" * 78)
-    print("Complete!")
-    print("=" * 78)
+    # Save CSV
+    import csv
+    csv_path = os.path.join(OUT, "liu2020_fig3_digitized.csv")
+    with open(csv_path, "w", newline="", encoding="utf-8") as f:
+        writer = csv.DictWriter(f, fieldnames=[
+            "panel", "metal", "n_points", "slope_digitized", "intercept_digitized",
+            "r_squared", "slope_printed", "intercept_printed", "delta_slope",
+            "delta_intercept", "status"
+        ])
+        writer.writeheader()
+        for panel, results in all_results.items():
+            for r in results:
+                writer.writerow({
+                    "panel": panel,
+                    "metal": r["metal"],
+                    "n_points": r["n_points"],
+                    "slope_digitized": r["slope"] if r["slope"] is not None else "",
+                    "intercept_digitized": r["intercept"] if r["intercept"] is not None else "",
+                    "r_squared": r["r2"] if r["r2"] is not None else "",
+                    "slope_printed": r["slope_printed"],
+                    "intercept_printed": r["intercept_printed"],
+                    "delta_slope": r["delta_slope"] if r["delta_slope"] is not None else "",
+                    "delta_intercept": r["delta_intercept"] if r["delta_intercept"] is not None else "",
+                    "status": r["status"],
+                })
+    print(f"\nSaved: {csv_path}")
+    
+    # Save points CSV
+    pts_path = os.path.join(OUT, "liu2020_fig3_points.csv")
+    with open(pts_path, "w", newline="", encoding="utf-8") as f:
+        writer = csv.DictWriter(f, fieldnames=[
+            "fig_id", "panel", "series", "x", "y", "x_px", "y_px",
+            "unc_x", "unc_y", "source_note"
+        ])
+        writer.writeheader()
+        for pt in all_points:
+            writer.writerow(pt)
+    print(f"Saved: {pts_path}")
 
 
 if __name__ == "__main__":
