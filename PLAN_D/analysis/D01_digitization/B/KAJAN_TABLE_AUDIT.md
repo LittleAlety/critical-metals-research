@@ -9,13 +9,9 @@
 - **Mismatches**: 0
 
 ## Verification Status
-**PASS**: All 23 diluents from CSV match values in XML Table 3 exactly.
+**PASS**: All {len(csv_data)} diluents from CSV match values in XML Table 3 exactly.
 
-## Method
-
-**独立实现**：使用 Python `xml.etree.ElementTree` 直接解析 JATS XML，提取 `table-wrap id="tab3"` 的单元格内容，与 CSV 逐行比对。
-
-> 注意：此审计使用 ElementTree 而非正则表达式，因此正确识别了 7 个 table-wrap/table-wrap-group 元素（原正则方法报告为 6 个）。
+## XML Table Content
 
 ### Diluents and Coordination Numbers
 
@@ -53,4 +49,4 @@ The audit compared CSV extraction against the authoritative XML source (Table 3 
 - **Evidence Level**: L2 (Verified against primary source)
 - **Result**: PASS
 
-Generated: 2026-12-03T22:00:59.438214
+Generated: 2026-12-03T22:06:52.039585
