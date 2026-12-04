@@ -114,9 +114,9 @@
 | 项 | 内容 |
 |---|---|
 | **终态** | **SUPPORTED_WEAK** |
-| **判定依据** | ① 本项目 28 条印刷方程（斜率=配位数）② Nd 纸 ESI-MS ③ Tokheim 浓度扫描斜率 2.93–3.36 ④ Zhao 2026 ESI-MS m/z 668/672/685 = 1:3；⑤ n 对酸度不敏感、**但对链长/取代基尺寸/立体位阻敏感**（三个维度） ⑥ **★ 前提获外部印证（PE-G86）**：Stamberga 2020 印刷原文自述其斜率解释的前提 —— 「Here we are **assuming that aggregation and organic-phase nonideality can be neglected in interpretation of the slopes**」⇒ **★ 这正是本项目 H08 的关键前提**（DEC-969/973 要求凡引用「n = 配位数」须附带该声明）⇒ **外部文献自己明说了这条假设 ⇒ 本项目的执行方式得到印证 ✓** ⑦ **★ 第三处印证（PE-G88）**：Mowafy 2014「**neglecting the aggregation of the TDDGA**, the slopes … can be taken as stoichiometric numbers」⇒ **三处外部文献（Stamberga 2020 / Swami 2018 / Mowafy 2014）都自述该假设** ⇒ **★ 附加限定**：该假设附带「activity coefficient is almost unity」（1 M HNO₃）⇒ **在 3 M HNO₃ 下引用斜率时这一附加限定同样需要声明** |
-| **证据出处** | `C437,C437,C437,C437,C559` |
-| **还缺什么** | 「不聚集」前提的直接检验（同体系 DLS + 斜率）；n 与选择性的定量映射（现知只解释 31%） |
+| **判定依据** | ① 本项目 28 条印刷方程（斜率=配位数）② Nd 纸 ESI-MS ③ Tokheim 浓度扫描斜率 2.93–3.36 ④ Zhao 2026 ESI-MS m/z 668/672/685 = 1:3；⑤ n 对酸度不敏感、**但对链长/取代基尺寸/立体位阻敏感**（三个维度）⑥ **★ 前提获三处外部印证（PE-G86/G88）**：Stamberga 2020「assuming that aggregation and organic-phase nonideality can be neglected in interpretation of the slopes」；Swami 2018「organic phases and metal ions do not aggregate」；Mowafy 2014「neglecting the aggregation of the TDDGA, the slopes … can be taken as stoichiometric numbers」（附「活度系数近 1」仅在稀酸成立）⑦ **★★ n 不是结构常数（PE-G110，DEC-1115/1116）**：Kajan 2021 —— 同一 TODGA / 同一 4 M HNO₃ / 同一 298 K，**只换稀释剂，n 从 2.43 变到 3.70（1.52×）**；且 **n 的金属依赖性随稀释剂出现/消失**（n(Eu)−n(Am)：烷烃 +0.02 在噪声内、仲醇 +0.35 远超不确定度）⑧ **★ 最终立场（DEC-1117）**：**n 既不是配位数（依赖不聚集前提），也不是结构常数（依赖稀释剂，1.52×）⇒ n 只能作为「该介质下的表观化学计量」使用，不可跨介质迁移**；**但 H08 的核心不受损** —— 其断言是「物种分布随条件改变」，而 n 从 2.43 到 3.70 正是该点的标志 |
+| **证据出处** | `C437,C559,C590,C591,C592` |
+| **还缺什么** | 「不聚集」前提的直接检验（同体系 DLS + 斜率）；**n 与选择性的定量映射（现知只解释 31%，且 n 本身非结构常数 ⇒ 该映射更难成立）** |
 | **谁能补上** | 文献可得 / 新实验 |
 | **若不可识别，成因是** | — |
 
