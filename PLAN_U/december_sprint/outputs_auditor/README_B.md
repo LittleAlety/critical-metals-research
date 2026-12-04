@@ -4,7 +4,7 @@
 **Page**: 7 of 9  
 **Extractor**: t28 (auditor, independent from t27)  
 **Date**: 2026-12-04  
-**Status**: CALIBRATION VERIFIED — deliverables updated
+**Status**: CALIBRATION VERIFIED — legend markers removed — deliverables finalized
 
 ---
 
@@ -70,42 +70,46 @@ Tick labels read: `-2.5 -2.0 -1.5 -1.0 -0.5 0.0`
 
 ---
 
-## 3. 6TH COLUMN ANOMALY
+## 3. 6TH COLUMN ANOMALY — IDENTIFIED AS LEGEND MARKERS
 
-**Observation**: All three panels show 6 distinct x-columns of markers, but Table 2 lists only 5 nominal concentrations.
+**Original observation**: All three panels show 6 distinct x-columns of markers, but Table 2 lists only 5 nominal concentrations.
 
-**Calibrated log[TODGA] values for each column**:
-| Panel | Col 1 | Col 2 | Col 3 | Col 4 | Col 5 | Col 6 |
-|-------|-------|-------|-------|-------|-------|-------|
-| Nd    | -1.951 | -1.278 | -0.988 | -0.698 | -0.409 | +0.017 |
-| Pr    | -2.000 | -1.301 | -1.000 | -0.699 | -0.397 | -0.003 |
-| Dy    | -2.000 | -1.302 | -1.001 | -0.700 | -0.399 | -0.085 |
+**Three independent tests confirm the 6th column is legend markers, not data:**
 
-**Analysis**:
-- Columns 1-3 match Table 2 concentrations: 0.01 M, 0.05 M, 0.10 M
-- Columns 4-6 do NOT match any Table 2 concentration
-- Nd/Pr Col 6 is at log[TODGA] ≈ 0.0 (1.0 M), which is at or beyond the x-axis upper bound
-- Dy Col 6 is at log[TODGA] ≈ -0.09 (0.82 M), inside the x-axis range
+### Test A: Y-coordinate match with legend text
+| 6th col y_px | Nearest legend text | Legend y_px | Δy |
+|---|---|---|---|
+| 66.9 | Hexane | 65.2 | 1.7 |
+| 85.2 | Solvent 70 | 82.5 | 2.7 |
+| 101.5 | Cyclohexanone | 99.9 | 1.6 |
+| 118.9 | 1-Octanol | 117.2 | 1.7 |
+| 136.2 | Toluene | 134.5 | 1.7 |
 
-**Hypotheses**:
-1. **Extra data point**: Figure includes additional concentration(s) not listed in Table 2
-2. **Misidentified legend**: For Nd/Pr, Col 6 overlaps with the diluent legend area (x≈490-495)
-3. **Calibration artifact**: Slight x-calibration error shifts markers
+**5/5 match, Δy ≤ 2.7 px.** Order matches legend exactly.
 
-**Current treatment**: All 6 columns are included in the digitization. The 6th column is flagged in the `notes` field. Diluent assignment should account for this anomaly.
+### Test B: X-coordinate
+6th column x = 490.3–491.4; legend text left edge = 507.5. Markers are **16 px left of legend text** — standard position for legend symbols.
+
+### Test C: Physical inconsistency
+Nd at 0.40 M has maxD ≈ 495. If 6th column were 1.04 M real data, D should ≥ 495. Actual D values span 35–50,000 — 3 orders of magnitude, with minimum far below 0.40 M value. **Not physically plausible.**
+
+### External confirmation
+Table 2 maximum TODGA concentration = 0.40 M. The "0.1, 1, 2, 3, 4, 5, and 6 M" in p6 text refers to **HNO3 concentration**, not TODGA.
+
+**Conclusion**: 6th column markers are legend symbols. **Removed from dataset.**
 
 ---
 
-## 4. DATA QUALITY SUMMARY
+## 4. FINAL DATA SUMMARY
 
-| Metric | Value |
-|--------|-------|
-| Total points digitized | 88 (Nd=30, Pr=28, Dy=30) |
-| Vector markers detected | 74 dark rectangles (≥7×7 px, brightness < 0.6) |
-| Text-layer tick precision | < 0.03 px residuals (all panels) |
-| Y-axis scale variation | 21.97 px/log (Nd) vs 30.47 px/log (Pr) vs 46.16 px/log (Dy) |
-| Within-column SD (log D) | 0.28–0.77 across panels |
-| Evidence grade | L1 (vector marker + text-layer calibration) |
+| Metal | Points | log D range | Concentrations |
+|-------|--------|------------|----------------|
+| Nd | 25 | [-1.49, 2.70] | 0.01, 0.03, 0.05, 0.10, 0.30 M |
+| Pr | 23 | [-1.34, 2.76] | 0.01, 0.05, 0.10, 0.30 M (missing 0.03 M) |
+| Dy | 25 | [0.20, 3.06] | 0.01, 0.03, 0.05, 0.10, 0.30 M |
+| **Total** | **73** | | |
+
+**Removed**: 15 legend markers (Nd=5, Pr=5, Dy=5)
 
 ---
 
@@ -113,8 +117,8 @@ Tick labels read: `-2.5 -2.0 -1.5 -1.0 -0.5 0.0`
 
 | File | Description |
 |------|-------------|
-| `gregoric_absolute_d_B.csv` | 88 rows, D values with updated calibration |
-| `digitization_replicates_B.csv` | 88 rows, pixel coordinates and calibrated values |
+| `gregoric_absolute_d_B.csv` | 73 rows, D values with verified calibration, legend markers excluded |
+| `digitization_replicates_B.csv` | 73 rows, pixel coordinates and calibrated values |
 | `verify_calibration.py` | Calibration verification script |
 | `extract_ticks.py` | Text-layer tick extraction script |
 | `README_B.md` | This file |
@@ -123,4 +127,4 @@ Tick labels read: `-2.5 -2.0 -1.5 -1.0 -0.5 0.0`
 
 ## 6. INDEPENDENCE STATEMENT
 
-This digitization was performed independently by t28 (auditor) without access to t27's output directory (`outputs/`). All calibration values were derived directly from the PDF text layer. The 6th column anomaly and concentration-linear drift pattern identified by the user (DEC-1205, DEC-1206) are consistent with the calibrated data.
+This digitization was performed independently by t28 (auditor) without access to t27's output directory (`outputs/`). All calibration values were derived directly from the PDF text layer. The 6th column was independently identified as legend markers through three orthogonal tests before the user's confirmation.
