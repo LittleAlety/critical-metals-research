@@ -2,7 +2,15 @@
 
 **性质**：数据/计算研究（**不做湿实验、不合成、不采购、不外包**）
 **范围**：以 N,N′-双取代基二甘醇酰胺（DGA）萃取镧系（及锕系）的选择性机理为对象
-**成果索引**：逐条证据见 `DECISIONS.md`（DEC-001..DEC-1038）与 `EVIDENCE_LEDGER.md`（C001..C517）；假说逐条见 `outputs/H01_H17_CONSOLIDATED_REVIEW.md`
+**成果索引**
+
+| 文件 | 内容 |
+|---|---|
+| `DECISIONS.md` | 逐条决策与证据链（DEC-001..DEC-1049）|
+| `EVIDENCE_LEDGER.md` | 逐条台账（C001..C528）|
+| `outputs/H01_H17_CONSOLIDATED_REVIEW.md` | 17 个假说的逐条详情 |
+| **`outputs/HYPOTHESIS_TERMINAL_TABLE.md`** | **17 个假说的终态总表**（终态 / 依据 / 证据出处 / 缺什么 / 谁来做）|
+| `scripts/selfcheck.py` + `scripts/commit_gate.sh` | 交叉引用一致性门禁（11 项检查，退出码判定）|
 
 **本文件中的每个数字都由 `scripts/pe_g39_core_gather.py` 从原始数据现算，不依赖叙述转述。**
 
