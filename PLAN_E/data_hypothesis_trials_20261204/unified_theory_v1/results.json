@@ -1,0 +1,2003 @@
+{
+  "design": {
+    "commonCurves": 14,
+    "commonSources": [
+      "Liu2020_2022",
+      "Mowafy2014",
+      "PM24",
+      "Nomizu"
+    ],
+    "calibrationCurves": 15,
+    "calibrationSources": [
+      "Liu2020_2022",
+      "Mowafy2014",
+      "PM24",
+      "Nomizu",
+      "Chen2020"
+    ],
+    "commonTestRows": 28,
+    "calibrationTestRows": 70,
+    "description": "Unscaled template uses only La; scaled template and radius2 use La/Lu. Source held out wholly for template; source-equal training and score. Three-anchor models consume extra Eu, predict only nonanchors. Same evaluation rows for three-anchor comparison; Nd-only sensitivity equalizes metal identity. No tuning, no independent batch claim."
+  },
+  "shared": [
+    {
+      "source": "Liu2020_2022",
+      "id": "LI",
+      "span": 3.6835487484738323,
+      "shape": {
+        "Nd": {
+          "f": 0.3352709925566459,
+          "range": [
+            0.3286932230665303,
+            0.34201453066168624
+          ]
+        },
+        "Eu": {
+          "f": 0.6094382040205023,
+          "range": [
+            0.6019665550905735,
+            0.6170494257344442
+          ]
+        }
+      }
+    },
+    {
+      "source": "Liu2020_2022",
+      "id": "LII",
+      "span": 2.707032016819776,
+      "shape": {
+        "Nd": {
+          "f": 0.37480493302424256,
+          "range": [
+            0.36715963235498644,
+            0.38261236189672365
+          ]
+        },
+        "Eu": {
+          "f": 0.4904366686129832,
+          "range": [
+            0.47870458271731225,
+            0.502249015741106
+          ]
+        }
+      }
+    },
+    {
+      "source": "Mowafy2014",
+      "id": "TBDGA",
+      "span": 0.8489989148801443,
+      "shape": {
+        "Nd": {
+          "f": 0.5169816996896827,
+          "range": null
+        },
+        "Eu": {
+          "f": 0.589921708410783,
+          "range": null
+        }
+      }
+    },
+    {
+      "source": "Mowafy2014",
+      "id": "THDGA",
+      "span": 0.8975021324399453,
+      "shape": {
+        "Nd": {
+          "f": 0.4669953335960692,
+          "range": null
+        },
+        "Eu": {
+          "f": 0.6554543834264285,
+          "range": null
+        }
+      }
+    },
+    {
+      "source": "Mowafy2014",
+      "id": "TODGA",
+      "span": 0.8500332576897689,
+      "shape": {
+        "Nd": {
+          "f": 0.37744216019207566,
+          "range": null
+        },
+        "Eu": {
+          "f": 0.6212218792700933,
+          "range": null
+        }
+      }
+    },
+    {
+      "source": "Mowafy2014",
+      "id": "TDDGA",
+      "span": 0.8846065812979305,
+      "shape": {
+        "Nd": {
+          "f": 0.2721369011561222,
+          "range": null
+        },
+        "Eu": {
+          "f": 0.5037532273555035,
+          "range": null
+        }
+      }
+    },
+    {
+      "source": "PM24",
+      "id": "none_0.0",
+      "span": 2.0791812460476247,
+      "shape": {
+        "Nd": {
+          "f": 0.26755844485649277,
+          "range": [
+            0.20835571033435776,
+            0.3217263382430937
+          ]
+        },
+        "Eu": {
+          "f": 0.5518360219797334,
+          "range": [
+            0.4373083569918011,
+            0.6577752672109525
+          ]
+        }
+      }
+    },
+    {
+      "source": "PM24",
+      "id": "chlorooctane_5.0",
+      "span": 2.041392685158225,
+      "shape": {
+        "Nd": {
+          "f": 0.4423891559707174,
+          "range": [
+            0.362583796235496,
+            0.5254612271806532
+          ]
+        },
+        "Eu": {
+          "f": 0.6456686871397311,
+          "range": [
+            0.5311328436381019,
+            0.7684334466025158
+          ]
+        }
+      }
+    },
+    {
+      "source": "PM24",
+      "id": "chlorooctane_10.0",
+      "span": 1.2304489213782739,
+      "shape": {
+        "Nd": {
+          "f": 0.4521134450214732,
+          "range": [
+            0.3167767836930774,
+            0.6272489936647647
+          ]
+        },
+        "Eu": {
+          "f": 0.5447165188485479,
+          "range": [
+            0.3749244134567402,
+            0.767568815150774
+          ]
+        }
+      }
+    },
+    {
+      "source": "PM24",
+      "id": "chlorooctane_30.0",
+      "span": 1.1760912590556813,
+      "shape": {
+        "Nd": {
+          "f": 0.5119160496196309,
+          "range": [
+            0.373114300021637,
+            0.6711877414712397
+          ]
+        },
+        "Eu": {
+          "f": 0.6087991370752127,
+          "range": [
+            0.40548385513169294,
+            0.8402798251446781
+          ]
+        }
+      }
+    },
+    {
+      "source": "PM24",
+      "id": "octane nitrile_5.0",
+      "span": 1.2787536009528289,
+      "shape": {
+        "Nd": {
+          "f": 0.5108196866766357,
+          "range": [
+            0.4085269361858739,
+            0.6227354843288515
+          ]
+        },
+        "Eu": {
+          "f": 0.6250934885797972,
+          "range": [
+            0.4666745659495367,
+            0.7962934298405108
+          ]
+        }
+      }
+    },
+    {
+      "source": "PM24",
+      "id": "octane nitrile_10.0",
+      "span": 1.3010299956639813,
+      "shape": {
+        "Nd": {
+          "f": 0.3667257913420846,
+          "range": [
+            0.20801459767650946,
+            0.5578858913022596
+          ]
+        },
+        "Eu": {
+          "f": 0.5020733695244101,
+          "range": [
+            0.20801459767650946,
+            0.8368288369533894
+          ]
+        }
+      }
+    },
+    {
+      "source": "PM24",
+      "id": "octane nitrile_30.0",
+      "span": 1.3222192947339193,
+      "shape": {
+        "Nd": {
+          "f": 0.455340497393906,
+          "range": [
+            0.33719451705849546,
+            0.5804820237218407
+          ]
+        },
+        "Eu": {
+          "f": 0.5658577438599278,
+          "range": [
+            0.39315404884838884,
+            0.75
+          ]
+        }
+      }
+    },
+    {
+      "source": "Nomizu",
+      "id": "TODGA_DOODA_aq",
+      "span": 2.8314431588415765,
+      "shape": {
+        "Nd": {
+          "f": 0.2806767811443473,
+          "range": null
+        },
+        "Eu": {
+          "f": 0.7303696772748387,
+          "range": null
+        }
+      }
+    }
+  ],
+  "cycles": [
+    {
+      "group": "Liu2020_2022",
+      "base": "LI",
+      "target": "LII",
+      "metal": "Nd",
+      "interaction_log10": -0.220378091272996,
+      "interval": [
+        -0.253481597485425,
+        -0.1875364368546455
+      ],
+      "excludes_zero": true
+    },
+    {
+      "group": "Liu2020_2022",
+      "base": "LI",
+      "target": "LII",
+      "metal": "Eu",
+      "interaction_log10": -0.9172675695340853,
+      "interval": [
+        -0.9576781053994896,
+        -0.877461060517039
+      ],
+      "excludes_zero": true
+    },
+    {
+      "group": "Liu2020_2022",
+      "base": "LI",
+      "target": "LII",
+      "metal": "Lu",
+      "interaction_log10": -0.9765167316540562,
+      "interval": [
+        -1.0119357870044081,
+        -0.9413841906371858
+      ],
+      "excludes_zero": true
+    },
+    {
+      "group": "PM24",
+      "base": "none_0.0",
+      "target": "chlorooctane_5.0",
+      "metal": "Nd",
+      "interaction_log10": 0.34678748622465627,
+      "interval": [
+        0.1346985738974562,
+        0.5528419686577808
+      ],
+      "excludes_zero": true
+    },
+    {
+      "group": "PM24",
+      "base": "none_0.0",
+      "target": "chlorooctane_5.0",
+      "metal": "Eu",
+      "interaction_log10": 0.17069622716897515,
+      "interval": [
+        -0.17567144802066847,
+        0.5238782727224642
+      ],
+      "excludes_zero": false
+    },
+    {
+      "group": "PM24",
+      "base": "none_0.0",
+      "target": "chlorooctane_5.0",
+      "metal": "Lu",
+      "interaction_log10": -0.03778856088939975,
+      "interval": [
+        -0.24303804868629464,
+        0.14612803567823818
+      ],
+      "excludes_zero": false
+    },
+    {
+      "group": "PM24",
+      "base": "none_0.0",
+      "target": "chlorooctane_10.0",
+      "metal": "Nd",
+      "interaction_log10": 0,
+      "interval": [
+        -0.21208891232720006,
+        0.20605448243312452
+      ],
+      "excludes_zero": false
+    },
+    {
+      "group": "PM24",
+      "base": "none_0.0",
+      "target": "chlorooctane_10.0",
+      "metal": "Eu",
+      "interaction_log10": -0.4771212547196624,
+      "interval": [
+        -0.8050055242152928,
+        -0.13917917572291005
+      ],
+      "excludes_zero": true
+    },
+    {
+      "group": "PM24",
+      "base": "none_0.0",
+      "target": "chlorooctane_10.0",
+      "metal": "Lu",
+      "interaction_log10": -0.8487323246693508,
+      "interval": [
+        -1.1047353505200133,
+        -0.6382721639824072
+      ],
+      "excludes_zero": true
+    },
+    {
+      "group": "PM24",
+      "base": "none_0.0",
+      "target": "chlorooctane_30.0",
+      "metal": "Nd",
+      "interaction_log10": 0.04575749056067513,
+      "interval": [
+        -0.166331421766525,
+        0.25181197299379965
+      ],
+      "excludes_zero": false
+    },
+    {
+      "group": "PM24",
+      "base": "none_0.0",
+      "target": "chlorooctane_30.0",
+      "metal": "Eu",
+      "interaction_log10": -0.43136376415898714,
+      "interval": [
+        -0.7970365945440174,
+        -0.06345846178479175
+      ],
+      "excludes_zero": true
+    },
+    {
+      "group": "PM24",
+      "base": "none_0.0",
+      "target": "chlorooctane_30.0",
+      "metal": "Lu",
+      "interaction_log10": -0.9030899869919433,
+      "interval": [
+        -1.1047353505200133,
+        -0.7212463990471711
+      ],
+      "excludes_zero": true
+    },
+    {
+      "group": "PM24",
+      "base": "none_0.0",
+      "target": "octane nitrile_5.0",
+      "metal": "Nd",
+      "interaction_log10": 0.09691001300805646,
+      "interval": [
+        -0.08715017571890016,
+        0.2852357284807493
+      ],
+      "excludes_zero": false
+    },
+    {
+      "group": "PM24",
+      "base": "none_0.0",
+      "target": "octane nitrile_5.0",
+      "metal": "Eu",
+      "interaction_log10": -0.3480265583402047,
+      "interval": [
+        -0.6800667876069929,
+        -0.0020059826975986628
+      ],
+      "excludes_zero": true
+    },
+    {
+      "group": "PM24",
+      "base": "none_0.0",
+      "target": "octane nitrile_5.0",
+      "metal": "Lu",
+      "interaction_log10": -0.8004276450947958,
+      "interval": [
+        -0.9700367766225568,
+        -0.6382721639824072
+      ],
+      "excludes_zero": true
+    },
+    {
+      "group": "PM24",
+      "base": "none_0.0",
+      "target": "octane nitrile_10.0",
+      "metal": "Nd",
+      "interaction_log10": -0.07918124604762483,
+      "interval": [
+        -0.3424226808222062,
+        0.1549019599857432
+      ],
+      "excludes_zero": false
+    },
+    {
+      "group": "PM24",
+      "base": "none_0.0",
+      "target": "octane nitrile_10.0",
+      "metal": "Eu",
+      "interaction_log10": -0.49415459401844264,
+      "interval": [
+        -1.0145205387579237,
+        -0.03542973818454831
+      ],
+      "excludes_zero": true
+    },
+    {
+      "group": "PM24",
+      "base": "none_0.0",
+      "target": "octane nitrile_10.0",
+      "metal": "Lu",
+      "interaction_log10": -0.7781512503836434,
+      "interval": [
+        -1.0669467896306133,
+        -0.5528419686577808
+      ],
+      "excludes_zero": true
+    },
+    {
+      "group": "PM24",
+      "base": "none_0.0",
+      "target": "octane nitrile_30.0",
+      "metal": "Nd",
+      "interaction_log10": 0.04575749056067513,
+      "interval": [
+        -0.166331421766525,
+        0.25181197299379965
+      ],
+      "excludes_zero": false
+    },
+    {
+      "group": "PM24",
+      "base": "none_0.0",
+      "target": "octane nitrile_30.0",
+      "metal": "Eu",
+      "interaction_log10": -0.3991790807875859,
+      "interval": [
+        -0.7592480336546177,
+        -0.03542973818454831
+      ],
+      "excludes_zero": true
+    },
+    {
+      "group": "PM24",
+      "base": "none_0.0",
+      "target": "octane nitrile_30.0",
+      "metal": "Lu",
+      "interaction_log10": -0.7569619513137054,
+      "interval": [
+        -0.9420080530223134,
+        -0.585026652029182
+      ],
+      "excludes_zero": true
+    }
+  ],
+  "rankOne": [
+    {
+      "group": "Liu2020_2022",
+      "base": "LI",
+      "target": "LII",
+      "metal": "Nd",
+      "difference": 0.03953394046759667,
+      "interval": [
+        0.025145101693300198,
+        0.053919138830193336
+      ],
+      "disjoint": true
+    },
+    {
+      "group": "Liu2020_2022",
+      "base": "LI",
+      "target": "LII",
+      "metal": "Eu",
+      "difference": -0.11900153540751912,
+      "interval": [
+        -0.13834484301713196,
+        -0.09971753934946748
+      ],
+      "disjoint": true
+    },
+    {
+      "group": "PM24",
+      "base": "none_0.0",
+      "target": "chlorooctane_5.0",
+      "metal": "Nd",
+      "difference": 0.1748307111142246,
+      "interval": [
+        0.04085745799240231,
+        0.3171055168462955
+      ],
+      "disjoint": true
+    },
+    {
+      "group": "PM24",
+      "base": "none_0.0",
+      "target": "chlorooctane_5.0",
+      "metal": "Eu",
+      "difference": 0.09383266515999777,
+      "interval": [
+        -0.1266424235728506,
+        0.3311250896107147
+      ],
+      "disjoint": false
+    },
+    {
+      "group": "PM24",
+      "base": "none_0.0",
+      "target": "chlorooctane_10.0",
+      "metal": "Nd",
+      "difference": 0.18455500016498044,
+      "interval": [
+        -0.004949554550016333,
+        0.418893283330407
+      ],
+      "disjoint": false
+    },
+    {
+      "group": "PM24",
+      "base": "none_0.0",
+      "target": "chlorooctane_10.0",
+      "metal": "Eu",
+      "difference": -0.007119503131185478,
+      "interval": [
+        -0.28285085375421226,
+        0.3302604581589729
+      ],
+      "disjoint": false
+    },
+    {
+      "group": "PM24",
+      "base": "none_0.0",
+      "target": "chlorooctane_30.0",
+      "metal": "Nd",
+      "difference": 0.24435760476313811,
+      "interval": [
+        0.05138796177854327,
+        0.462832031136882
+      ],
+      "disjoint": true
+    },
+    {
+      "group": "PM24",
+      "base": "none_0.0",
+      "target": "chlorooctane_30.0",
+      "metal": "Eu",
+      "difference": 0.056963115095479355,
+      "interval": [
+        -0.25229141207925954,
+        0.40297146815287704
+      ],
+      "disjoint": false
+    },
+    {
+      "group": "PM24",
+      "base": "none_0.0",
+      "target": "octane nitrile_5.0",
+      "metal": "Nd",
+      "difference": 0.24326124182014291,
+      "interval": [
+        0.08680059794278017,
+        0.41437977399449377
+      ],
+      "disjoint": true
+    },
+    {
+      "group": "PM24",
+      "base": "none_0.0",
+      "target": "octane nitrile_5.0",
+      "metal": "Eu",
+      "difference": 0.07325746660006383,
+      "interval": [
+        -0.19110070126141576,
+        0.3589850728487097
+      ],
+      "disjoint": false
+    },
+    {
+      "group": "PM24",
+      "base": "none_0.0",
+      "target": "octane nitrile_10.0",
+      "metal": "Nd",
+      "difference": 0.09916734648559183,
+      "interval": [
+        -0.11371174056658426,
+        0.3495301809679019
+      ],
+      "disjoint": false
+    },
+    {
+      "group": "PM24",
+      "base": "none_0.0",
+      "target": "octane nitrile_10.0",
+      "metal": "Eu",
+      "difference": -0.0497626524553233,
+      "interval": [
+        -0.44976066953444305,
+        0.3995204799615883
+      ],
+      "disjoint": false
+    },
+    {
+      "group": "PM24",
+      "base": "none_0.0",
+      "target": "octane nitrile_30.0",
+      "metal": "Nd",
+      "difference": 0.1877820525374132,
+      "interval": [
+        0.015468178815401745,
+        0.3721263133874829
+      ],
+      "disjoint": true
+    },
+    {
+      "group": "PM24",
+      "base": "none_0.0",
+      "target": "octane nitrile_30.0",
+      "metal": "Eu",
+      "difference": 0.01402172188019446,
+      "interval": [
+        -0.26462121836256364,
+        0.3126916430081989
+      ],
+      "disjoint": false
+    }
+  ],
+  "sourcePred": [
+    {
+      "source": "Liu2020_2022",
+      "id": "LI",
+      "metal": "Nd",
+      "truth": 1.2349870450316125,
+      "unscaled": 0.5903582816390588,
+      "scaled": 1.3734942419932785,
+      "radius2": 0.9043749525255638,
+      "template": 0.3728725573571802
+    },
+    {
+      "source": "Liu2020_2022",
+      "id": "LI",
+      "metal": "Eu",
+      "truth": 2.2448953336918613,
+      "unscaled": 1.1494436925865306,
+      "scaled": 2.3337469183324577,
+      "radius2": 1.734125580343962,
+      "template": 0.6335593954876736
+    },
+    {
+      "source": "Liu2020_2022",
+      "id": "LII",
+      "metal": "Nd",
+      "truth": 1.0146089537586165,
+      "unscaled": 0.5903582816390588,
+      "scaled": 1.0093779509593552,
+      "radius2": 0.6646231986778762,
+      "template": 0.3728725573571802
+    },
+    {
+      "source": "Liu2020_2022",
+      "id": "LII",
+      "metal": "Eu",
+      "truth": 1.327627764157776,
+      "unscaled": 1.1494436925865306,
+      "scaled": 1.7150655681421152,
+      "radius2": 1.274405142356874,
+      "template": 0.6335593954876736
+    },
+    {
+      "source": "Mowafy2014",
+      "id": "TBDGA",
+      "metal": "Nd",
+      "truth": 0.43891690204943323,
+      "unscaled": 0.8469893903886242,
+      "scaled": 0.301470065656606,
+      "radius2": 0.2084439234466779,
+      "template": 0.3550888704011658
+    },
+    {
+      "source": "Mowafy2014",
+      "id": "TBDGA",
+      "metal": "Eu",
+      "truth": 0.5008428903049956,
+      "unscaled": 1.5729644359614536,
+      "scaled": 0.5258212018944683,
+      "radius2": 0.3996881367697157,
+      "template": 0.6193426077213539
+    },
+    {
+      "source": "Mowafy2014",
+      "id": "THDGA",
+      "metal": "Nd",
+      "truth": 0.4191293077419757,
+      "unscaled": 0.8469893903886242,
+      "scaled": 0.31869301839073766,
+      "radius2": 0.22035230258680907,
+      "template": 0.3550888704011658
+    },
+    {
+      "source": "Mowafy2014",
+      "id": "THDGA",
+      "metal": "Eu",
+      "truth": 0.5882717068423291,
+      "unscaled": 1.5729644359614536,
+      "scaled": 0.5558613111408316,
+      "radius2": 0.42252227744296944,
+      "template": 0.6193426077213539
+    },
+    {
+      "source": "Mowafy2014",
+      "id": "TODGA",
+      "metal": "Nd",
+      "truth": 0.3208383890175337,
+      "unscaled": 0.8469893903886242,
+      "scaled": 0.30183734927648315,
+      "radius2": 0.2086978725032058,
+      "template": 0.3550888704011658
+    },
+    {
+      "source": "Mowafy2014",
+      "id": "TODGA",
+      "metal": "Eu",
+      "truth": 0.5280592577841178,
+      "unscaled": 1.5729644359614536,
+      "scaled": 0.526461814467459,
+      "radius2": 0.4001750803253719,
+      "template": 0.6193426077213539
+    },
+    {
+      "source": "Mowafy2014",
+      "id": "TDDGA",
+      "metal": "Nd",
+      "truth": 0.2407340937767301,
+      "unscaled": 0.8469893903886242,
+      "scaled": 0.3141139517025192,
+      "radius2": 0.2171862216555651,
+      "template": 0.3550888704011658
+    },
+    {
+      "source": "Mowafy2014",
+      "id": "TDDGA",
+      "metal": "Eu",
+      "truth": 0.44562342026875107,
+      "unscaled": 1.5729644359614536,
+      "scaled": 0.5478745468685321,
+      "radius2": 0.4164513641376231,
+      "template": 0.6193426077213539
+    },
+    {
+      "source": "PM24",
+      "id": "none_0.0",
+      "metal": "Nd",
+      "truth": 0.5563025007672873,
+      "unscaled": 0.7581410081194564,
+      "scaled": 0.7236269908358711,
+      "radius2": 0.5104749710358614,
+      "template": 0.34803458919775965
+    },
+    {
+      "source": "PM24",
+      "id": "none_0.0",
+      "metal": "Eu",
+      "truth": 1.1473671077937864,
+      "unscaled": 1.4566536979566795,
+      "scaled": 1.2980293264528593,
+      "radius2": 0.9788281983335975,
+      "template": 0.6242983044024278
+    },
+    {
+      "source": "PM24",
+      "id": "chlorooctane_5.0",
+      "metal": "Nd",
+      "truth": 0.9030899869919435,
+      "unscaled": 0.7581410081194564,
+      "scaled": 0.7104752645703543,
+      "radius2": 0.501197225499164,
+      "template": 0.34803458919775965
+    },
+    {
+      "source": "PM24",
+      "id": "chlorooctane_5.0",
+      "metal": "Eu",
+      "truth": 1.3180633349627615,
+      "unscaled": 1.4566536979566795,
+      "scaled": 1.2744379919637991,
+      "radius2": 0.9610382586430086,
+      "template": 0.6242983044024278
+    },
+    {
+      "source": "PM24",
+      "id": "chlorooctane_10.0",
+      "metal": "Nd",
+      "truth": 0.5563025007672873,
+      "unscaled": 0.7581410081194564,
+      "scaled": 0.428238784880714,
+      "radius2": 0.302096500098623,
+      "template": 0.34803458919775965
+    },
+    {
+      "source": "PM24",
+      "id": "chlorooctane_10.0",
+      "metal": "Eu",
+      "truth": 0.670245853074124,
+      "unscaled": 1.4566536979566795,
+      "scaled": 0.7681671752702526,
+      "radius2": 0.5792655657815734,
+      "template": 0.6242983044024278
+    },
+    {
+      "source": "PM24",
+      "id": "chlorooctane_30.0",
+      "metal": "Nd",
+      "truth": 0.6020599913279624,
+      "unscaled": 0.7581410081194564,
+      "scaled": 0.40932043820451997,
+      "radius2": 0.28875075347242096,
+      "template": 0.34803458919775965
+    },
+    {
+      "source": "PM24",
+      "id": "chlorooctane_30.0",
+      "metal": "Eu",
+      "truth": 0.7160033436347992,
+      "unscaled": 1.4566536979566795,
+      "scaled": 0.7342317788509783,
+      "radius2": 0.553675294236949,
+      "template": 0.6242983044024278
+    },
+    {
+      "source": "PM24",
+      "id": "octane nitrile_5.0",
+      "metal": "Nd",
+      "truth": 0.6532125137753437,
+      "unscaled": 0.7581410081194564,
+      "scaled": 0.44505048419277365,
+      "radius2": 0.3139561347281634,
+      "template": 0.34803458919775965
+    },
+    {
+      "source": "PM24",
+      "id": "octane nitrile_5.0",
+      "metal": "Eu",
+      "truth": 0.7993405494535817,
+      "unscaled": 1.4566536979566795,
+      "scaled": 0.7983237048233499,
+      "radius2": 0.6020062395775319,
+      "template": 0.6242983044024278
+    },
+    {
+      "source": "PM24",
+      "id": "octane nitrile_10.0",
+      "metal": "Nd",
+      "truth": 0.47712125471966244,
+      "unscaled": 0.7581410081194564,
+      "scaled": 0.4528034400748767,
+      "radius2": 0.3194253750681172,
+      "template": 0.34803458919775965
+    },
+    {
+      "source": "PM24",
+      "id": "octane nitrile_10.0",
+      "metal": "Eu",
+      "truth": 0.6532125137753437,
+      "unscaled": 1.4566536979566795,
+      "scaled": 0.8122308202697215,
+      "radius2": 0.612493426946086,
+      "template": 0.6242983044024278
+    },
+    {
+      "source": "PM24",
+      "id": "octane nitrile_30.0",
+      "metal": "Nd",
+      "truth": 0.6020599913279624,
+      "unscaled": 0.7581410081194564,
+      "scaled": 0.4601780490720711,
+      "radius2": 0.3246277146186294,
+      "template": 0.34803458919775965
+    },
+    {
+      "source": "PM24",
+      "id": "octane nitrile_30.0",
+      "metal": "Eu",
+      "truth": 0.7481880270062005,
+      "unscaled": 1.4566536979566795,
+      "scaled": 0.8254592637505598,
+      "radius2": 0.622468836002899,
+      "template": 0.6242983044024278
+    },
+    {
+      "source": "Nomizu",
+      "id": "TODGA_DOODA_aq",
+      "metal": "Nd",
+      "truth": 0.7947203518168365,
+      "unscaled": 0.7003841641651514,
+      "scaled": 1.1259506046671568,
+      "radius2": 0.6951682866738567,
+      "template": 0.3976596179058791
+    },
+    {
+      "source": "Nomizu",
+      "id": "TODGA_DOODA_aq",
+      "metal": "Eu",
+      "truth": 2.068000226145172,
+      "unscaled": 1.0555308001797463,
+      "scaled": 1.6235928713082928,
+      "radius2": 1.3329748963065666,
+      "template": 0.5734153151683082
+    }
+  ],
+  "sourceScores": {
+    "unscaled": {
+      "source_equal_MAE": 0.5746925461733097,
+      "source_equal_RMSE": 0.6855476895762002,
+      "by_source": {
+        "Liu2020_2022": {
+          "n": 4,
+          "MAE": 0.5856287870471719,
+          "RMSE": 0.6758880707537637
+        },
+        "Mowafy2014": {
+          "n": 8,
+          "MAE": 0.7746749172018057,
+          "RMSE": 0.8273267751817627
+        },
+        "PM24": {
+          "n": 14,
+          "MAE": 0.38506367363570565,
+          "RMSE": 0.4707562365019273
+        },
+        "Nomizu": {
+          "n": 2,
+          "MAE": 0.5534028068085555,
+          "RMSE": 0.7190249143163999
+        }
+      }
+    },
+    "scaled": {
+      "source_equal_MAE": 0.17968812614581636,
+      "source_equal_RMSE": 0.2353269399438858,
+      "by_source": {
+        "Liu2020_2022": {
+          "n": 4,
+          "MAE": 0.1550068970964657,
+          "RMSE": 0.21048412235238545
+        },
+        "Mowafy2014": {
+          "n": 8,
+          "MAE": 0.06143766257728937,
+          "RMSE": 0.0765317896603717
+        },
+        "PM24": {
+          "n": 14,
+          "MAE": 0.11448914106591056,
+          "RMSE": 0.13322426709927898
+        },
+        "Nomizu": {
+          "n": 2,
+          "MAE": 0.38781880384359974,
+          "RMSE": 0.39192561630773703
+        }
+      }
+    },
+    "radius2": {
+      "source_equal_MAE": 0.2653740250069189,
+      "source_equal_RMSE": 0.34478034858128676,
+      "by_source": {
+        "Liu2020_2022": {
+          "n": 4,
+          "MAE": 0.31114755568389757,
+          "RMSE": 0.351963340732064
+        },
+        "Mowafy2014": {
+          "n": 8,
+          "MAE": 0.12361234861474105,
+          "RMSE": 0.1417174206750146
+        },
+        "PM24": {
+          "n": 14,
+          "MAE": 0.20944749823824435,
+          "RMSE": 0.23758263812827135
+        },
+        "Nomizu": {
+          "n": 2,
+          "MAE": 0.4172886974907926,
+          "RMSE": 0.5244868202245804
+        }
+      }
+    }
+  },
+  "calibration": [
+    {
+      "source": "Liu2020_2022",
+      "id": "LI",
+      "metal": "Ce",
+      "end": "Lu",
+      "truth": 0.7318189159509503,
+      "radius2": 0.292491053470647,
+      "quad3": 0.4423512401162552,
+      "piece3": 0.3786414366557201
+    },
+    {
+      "source": "Liu2020_2022",
+      "id": "LI",
+      "metal": "Pr",
+      "end": "Lu",
+      "truth": 1.0197095890118901,
+      "radius2": 0.5938139859981373,
+      "quad3": 0.8710247724551002,
+      "piece3": 0.7687160960879048
+    },
+    {
+      "source": "Liu2020_2022",
+      "id": "LI",
+      "metal": "Nd",
+      "end": "Lu",
+      "truth": 1.2349870450316125,
+      "radius2": 0.9043749525255638,
+      "quad3": 1.284129283489955,
+      "piece3": 1.1707497622114214
+    },
+    {
+      "source": "Liu2020_2022",
+      "id": "LI",
+      "metal": "Sm",
+      "end": "Lu",
+      "truth": 2.0645916800027635,
+      "radius2": 1.4762960913412733,
+      "quad3": 1.9686348448788706,
+      "piece3": 1.9111246867958689
+    },
+    {
+      "source": "Liu2020_2022",
+      "id": "LI",
+      "metal": "Gd",
+      "end": "Lu",
+      "truth": 2.4451592293802613,
+      "radius2": 1.9983212295689463,
+      "quad3": 2.507139090814495,
+      "piece3": 2.439868892610159
+    },
+    {
+      "source": "Liu2020_2022",
+      "id": "LI",
+      "metal": "Tb",
+      "end": "Lu",
+      "truth": 2.7645497190644672,
+      "radius2": 2.269121770024547,
+      "quad3": 2.7540492968187373,
+      "piece3": 2.6397167905014074
+    },
+    {
+      "source": "Liu2020_2022",
+      "id": "LI",
+      "metal": "Dy",
+      "end": "Lu",
+      "truth": 2.9004451619837672,
+      "radius2": 2.5467780203651076,
+      "quad3": 2.984201890428172,
+      "piece3": 2.844624128845606
+    },
+    {
+      "source": "Liu2020_2022",
+      "id": "LI",
+      "metal": "Ho",
+      "end": "Lu",
+      "truth": 3.313550871333505,
+      "radius2": 2.809388858125635,
+      "quad3": 3.1804463758075454,
+      "piece3": 3.03842811388051
+    },
+    {
+      "source": "Liu2020_2022",
+      "id": "LI",
+      "metal": "Er",
+      "end": "Lu",
+      "truth": 3.528434597195507,
+      "radius2": 3.0556301126226995,
+      "quad3": 3.345526402622677,
+      "piece3": 3.220151521826997
+    },
+    {
+      "source": "Liu2020_2022",
+      "id": "LI",
+      "metal": "Tm",
+      "end": "Lu",
+      "truth": 3.5421582736477326,
+      "radius2": 3.284215144006019,
+      "quad3": 3.4823705664632665,
+      "piece3": 3.3888448262587563
+    },
+    {
+      "source": "Liu2020_2022",
+      "id": "LI",
+      "metal": "Yb",
+      "end": "Lu",
+      "truth": 3.5681472242357106,
+      "radius2": 3.4939100012222317,
+      "quad3": 3.5940199629208065,
+      "piece3": 3.543597384517171
+    },
+    {
+      "source": "Liu2020_2022",
+      "id": "LII",
+      "metal": "Ce",
+      "end": "Lu",
+      "truth": 0.7857043882740895,
+      "radius2": 0.21495104325860703,
+      "quad3": 0.2305665960288572,
+      "piece3": 0.22392798293095068
+    },
+    {
+      "source": "Liu2020_2022",
+      "id": "LII",
+      "metal": "Pr",
+      "end": "Lu",
+      "truth": 0.7234124608036787,
+      "radius2": 0.43639261535451,
+      "quad3": 0.4652782037238751,
+      "piece3": 0.45461755682074234
+    },
+    {
+      "source": "Liu2020_2022",
+      "id": "LII",
+      "metal": "Nd",
+      "end": "Lu",
+      "truth": 1.0146089537586165,
+      "radius2": 0.6646231986778762,
+      "quad3": 0.7041939074007275,
+      "piece3": 0.692379669495249
+    },
+    {
+      "source": "Liu2020_2022",
+      "id": "LII",
+      "metal": "Sm",
+      "end": "Lu",
+      "truth": 1.3183928868808663,
+      "radius2": 1.0849268079382688,
+      "quad3": 1.1362289046378184,
+      "piece3": 1.1302362996072757
+    },
+    {
+      "source": "Liu2020_2022",
+      "id": "LII",
+      "metal": "Gd",
+      "end": "Lu",
+      "truth": 1.2270744329020074,
+      "radius2": 1.4685619541685369,
+      "quad3": 1.5215811872321876,
+      "piece3": 1.5145715781196007
+    },
+    {
+      "source": "Liu2020_2022",
+      "id": "LII",
+      "metal": "Tb",
+      "end": "Lu",
+      "truth": 1.93582535261767,
+      "radius2": 1.667572686275485,
+      "quad3": 1.718102527148491,
+      "piece3": 1.7061889874304652
+    },
+    {
+      "source": "Liu2020_2022",
+      "id": "LII",
+      "metal": "Dy",
+      "end": "Lu",
+      "truth": 1.9464264072248543,
+      "radius2": 1.8716216647648938,
+      "quad3": 1.9172015861491503,
+      "piece3": 1.9026574703947752
+    },
+    {
+      "source": "Liu2020_2022",
+      "id": "LII",
+      "metal": "Ho",
+      "end": "Lu",
+      "truth": 2.3711651177825903,
+      "radius2": 2.0646138020553666,
+      "quad3": 2.1032782957935354,
+      "piece3": 2.0884798779275195
+    },
+    {
+      "source": "Liu2020_2022",
+      "id": "LII",
+      "metal": "Er",
+      "end": "Lu",
+      "truth": 2.4368737482053917,
+      "radius2": 2.2455759679725675,
+      "quad3": 2.2757833960808727,
+      "piece3": 2.262719232002667
+    },
+    {
+      "source": "Liu2020_2022",
+      "id": "LII",
+      "metal": "Tm",
+      "end": "Lu",
+      "truth": 2.4293697352908983,
+      "radius2": 2.4135626136703543,
+      "quad3": 2.4342105691103795,
+      "piece3": 2.424465111265769
+    },
+    {
+      "source": "Liu2020_2022",
+      "id": "LII",
+      "metal": "Yb",
+      "end": "Lu",
+      "truth": 2.676693609624867,
+      "radius2": 2.5676669111856043,
+      "quad3": 2.5780984502402613,
+      "piece3": 2.572844376750175
+    },
+    {
+      "source": "Mowafy2014",
+      "id": "TBDGA",
+      "metal": "Nd",
+      "end": "Lu",
+      "truth": 0.43891690204943323,
+      "radius2": 0.2084439234466779,
+      "quad3": 0.28365189240112243,
+      "piece3": 0.26119778767838975
+    },
+    {
+      "source": "Mowafy2014",
+      "id": "TBDGA",
+      "metal": "Sm",
+      "end": "Lu",
+      "truth": 0.5150367837379898,
+      "radius2": 0.3402625742661441,
+      "quad3": 0.4377671836200202,
+      "piece3": 0.4263776566785166
+    },
+    {
+      "source": "Mowafy2014",
+      "id": "TBDGA",
+      "metal": "Gd",
+      "end": "Lu",
+      "truth": 0.5274263730310583,
+      "radius2": 0.46058099711288336,
+      "quad3": 0.5613491906311564,
+      "piece3": 0.548026748816568
+    },
+    {
+      "source": "Mowafy2014",
+      "id": "TBDGA",
+      "metal": "Dy",
+      "end": "Lu",
+      "truth": 0.731546355686983,
+      "radius2": 0.5869914920024952,
+      "quad3": 0.6736205523112786,
+      "piece3": 0.6459780500304636
+    },
+    {
+      "source": "Mowafy2014",
+      "id": "TBDGA",
+      "metal": "Er",
+      "end": "Lu",
+      "truth": 0.786452527101483,
+      "radius2": 0.7042737390041615,
+      "quad3": 0.7616858852276402,
+      "piece3": 0.7368561746128773
+    },
+    {
+      "source": "Mowafy2014",
+      "id": "THDGA",
+      "metal": "Nd",
+      "end": "Lu",
+      "truth": 0.4191293077419757,
+      "radius2": 0.22035230258680907,
+      "quad3": 0.34358603609727884,
+      "piece3": 0.30679335048049894
+    },
+    {
+      "source": "Mowafy2014",
+      "id": "THDGA",
+      "metal": "Sm",
+      "end": "Lu",
+      "truth": 0.6260602677317288,
+      "radius2": 0.35970173888441526,
+      "quad3": 0.5194701412519402,
+      "piece3": 0.5008075720131706
+    },
+    {
+      "source": "Mowafy2014",
+      "id": "THDGA",
+      "metal": "Gd",
+      "end": "Lu",
+      "truth": 0.6693591497259006,
+      "radius2": 0.4868939404103786,
+      "quad3": 0.6520099630739378,
+      "piece3": 0.6301801720675858
+    },
+    {
+      "source": "Mowafy2014",
+      "id": "THDGA",
+      "metal": "Dy",
+      "end": "Lu",
+      "truth": 0.8052536434188924,
+      "radius2": 0.6205262534060106,
+      "quad3": 0.7624742767440899,
+      "piece3": 0.717180023927611
+    },
+    {
+      "source": "Mowafy2014",
+      "id": "THDGA",
+      "metal": "Er",
+      "end": "Lu",
+      "truth": 0.8422687499953925,
+      "radius2": 0.744508822684328,
+      "quad3": 0.8385828048211663,
+      "piece3": 0.7978975159670664
+    },
+    {
+      "source": "Mowafy2014",
+      "id": "TODGA",
+      "metal": "Nd",
+      "end": "Lu",
+      "truth": 0.3208383890175337,
+      "radius2": 0.2086978725032058,
+      "quad3": 0.30377901216242686,
+      "piece3": 0.2753915700237071
+    },
+    {
+      "source": "Mowafy2014",
+      "id": "TODGA",
+      "metal": "Sm",
+      "end": "Lu",
+      "truth": 0.4904267214991995,
+      "radius2": 0.34067711913882653,
+      "quad3": 0.46394662778636475,
+      "piece3": 0.44954749938504435
+    },
+    {
+      "source": "Mowafy2014",
+      "id": "TODGA",
+      "metal": "Gd",
+      "end": "Lu",
+      "truth": 0.4593924877592308,
+      "radius2": 0.46114212697331514,
+      "quad3": 0.5885375986808664,
+      "piece3": 0.571694796403597
+    },
+    {
+      "source": "Mowafy2014",
+      "id": "TODGA",
+      "metal": "Dy",
+      "end": "Lu",
+      "truth": 0.7604224834232121,
+      "radius2": 0.5877066288753724,
+      "quad3": 0.6972268020202655,
+      "piece3": 0.662279965183274
+    },
+    {
+      "source": "Mowafy2014",
+      "id": "TODGA",
+      "metal": "Er",
+      "end": "Lu",
+      "truth": 0.8342086975841306,
+      "radius2": 0.7051317618651791,
+      "quad3": 0.777714659250917,
+      "piece3": 0.7463238742652151
+    },
+    {
+      "source": "Mowafy2014",
+      "id": "TDDGA",
+      "metal": "Nd",
+      "end": "Lu",
+      "truth": 0.2407340937767301,
+      "radius2": 0.2171862216555651,
+      "quad3": 0.23887547515250518,
+      "piece3": 0.2323999277318165
+    },
+    {
+      "source": "Mowafy2014",
+      "id": "TDDGA",
+      "metal": "Sm",
+      "end": "Lu",
+      "truth": 0.14073300379153186,
+      "radius2": 0.35453344791106095,
+      "quad3": 0.38265283763527125,
+      "piece3": 0.37936820782171876
+    },
+    {
+      "source": "Mowafy2014",
+      "id": "TDDGA",
+      "metal": "Gd",
+      "end": "Lu",
+      "truth": 0.1743003514378003,
+      "radius2": 0.4798981178018799,
+      "quad3": 0.5089586937492294,
+      "piece3": 0.5051166299130172
+    },
+    {
+      "source": "Mowafy2014",
+      "id": "TDDGA",
+      "metal": "Dy",
+      "end": "Lu",
+      "truth": 0.7709428777334691,
+      "radius2": 0.6116103659150185,
+      "quad3": 0.636593352097999,
+      "piece3": 0.6286215208200995
+    },
+    {
+      "source": "Mowafy2014",
+      "id": "TDDGA",
+      "metal": "Er",
+      "end": "Lu",
+      "truth": 0.8182421901479225,
+      "radius2": 0.7338115204144091,
+      "quad3": 0.7503686301270606,
+      "piece3": 0.743207980859887
+    },
+    {
+      "source": "PM24",
+      "id": "none_0.0",
+      "metal": "Nd",
+      "end": "Lu",
+      "truth": 0.5563025007672873,
+      "radius2": 0.5104749710358614,
+      "quad3": 0.635782666693258,
+      "piece3": 0.5983707785652884
+    },
+    {
+      "source": "PM24",
+      "id": "none_0.0",
+      "metal": "Ho",
+      "end": "Lu",
+      "truth": 1.8955551347999868,
+      "radius2": 1.585761184534373,
+      "quad3": 1.7081991890700838,
+      "piece3": 1.6613373636943143
+    },
+    {
+      "source": "PM24",
+      "id": "chlorooctane_5.0",
+      "metal": "Nd",
+      "end": "Lu",
+      "truth": 0.9030899869919435,
+      "radius2": 0.501197225499164,
+      "quad3": 0.7666432862861072,
+      "piece3": 0.6873916626881181
+    },
+    {
+      "source": "PM24",
+      "id": "chlorooctane_5.0",
+      "metal": "Ho",
+      "end": "Lu",
+      "truth": 1.8621313793130372,
+      "radius2": 1.5569404007803187,
+      "quad3": 1.8163074398445298,
+      "piece3": 1.7170375036923735
+    },
+    {
+      "source": "PM24",
+      "id": "chlorooctane_10.0",
+      "metal": "Nd",
+      "end": "Lu",
+      "truth": 0.5563025007672873,
+      "radius2": 0.302096500098623,
+      "quad3": 0.3697398127757493,
+      "piece3": 0.3495442131902218
+    },
+    {
+      "source": "PM24",
+      "id": "chlorooctane_10.0",
+      "metal": "Ho",
+      "end": "Lu",
+      "truth": 1.0504570947857301,
+      "radius2": 0.9384454302783568,
+      "quad3": 1.0045396328803788,
+      "piece3": 0.9792427898582164
+    },
+    {
+      "source": "PM24",
+      "id": "chlorooctane_30.0",
+      "metal": "Nd",
+      "end": "Lu",
+      "truth": 0.6020599913279624,
+      "radius2": 0.28875075347242096,
+      "quad3": 0.4094407109175857,
+      "piece3": 0.3734074955398723
+    },
+    {
+      "source": "PM24",
+      "id": "chlorooctane_30.0",
+      "metal": "Ho",
+      "end": "Lu",
+      "truth": 0.9712758487381052,
+      "radius2": 0.8969876347364576,
+      "quad3": 1.0149136526044076,
+      "piece3": 0.9697787414504453
+    },
+    {
+      "source": "PM24",
+      "id": "octane nitrile_5.0",
+      "metal": "Nd",
+      "end": "Lu",
+      "truth": 0.6532125137753437,
+      "radius2": 0.3139561347281634,
+      "quad3": 0.46067304255621255,
+      "piece3": 0.4168692161962422
+    },
+    {
+      "source": "PM24",
+      "id": "octane nitrile_5.0",
+      "metal": "Ho",
+      "end": "Lu",
+      "truth": 1.0297894708318556,
+      "radius2": 0.9752867042395904,
+      "quad3": 1.1186436252321421,
+      "piece3": 1.0637753102556307
+    },
+    {
+      "source": "PM24",
+      "id": "octane nitrile_10.0",
+      "metal": "Nd",
+      "end": "Lu",
+      "truth": 0.47712125471966244,
+      "radius2": 0.3194253750681172,
+      "quad3": 0.34969977850522377,
+      "piece3": 0.3406610471760103
+    },
+    {
+      "source": "PM24",
+      "id": "octane nitrile_10.0",
+      "metal": "Ho",
+      "end": "Lu",
+      "truth": 1.0334237554869499,
+      "radius2": 0.9922765852956372,
+      "quad3": 1.0218576698882624,
+      "piece3": 1.0105358288809536
+    },
+    {
+      "source": "PM24",
+      "id": "octane nitrile_30.0",
+      "metal": "Nd",
+      "end": "Lu",
+      "truth": 0.6020599913279624,
+      "radius2": 0.3246277146186294,
+      "quad3": 0.41809919948223007,
+      "piece3": 0.39019233616847776
+    },
+    {
+      "source": "PM24",
+      "id": "octane nitrile_30.0",
+      "metal": "Ho",
+      "end": "Lu",
+      "truth": 1.1283992687178066,
+      "radius2": 1.0084373543755198,
+      "quad3": 1.0997682341562751,
+      "piece3": 1.0648123251970363
+    },
+    {
+      "source": "Nomizu",
+      "id": "TODGA_DOODA_aq",
+      "metal": "Pr",
+      "end": "Lu",
+      "truth": 0.6180480967120927,
+      "radius2": 0.4564485671529366,
+      "quad3": 0.8553698979772462,
+      "piece3": 0.7081421733532931
+    },
+    {
+      "source": "Nomizu",
+      "id": "TODGA_DOODA_aq",
+      "metal": "Nd",
+      "end": "Lu",
+      "truth": 0.7947203518168365,
+      "radius2": 0.6951682866738567,
+      "quad3": 1.2416553300924553,
+      "piece3": 1.0784960602287716
+    },
+    {
+      "source": "Nomizu",
+      "id": "TODGA_DOODA_aq",
+      "metal": "Sm",
+      "end": "Lu",
+      "truth": 1.5593080109070125,
+      "radius2": 1.1347884210802652,
+      "quad3": 1.843290544276297,
+      "piece3": 1.7605303130038779
+    },
+    {
+      "source": "Nomizu",
+      "id": "TODGA_DOODA_aq",
+      "metal": "Gd",
+      "end": "Lu",
+      "truth": 2.312459457444763,
+      "radius2": 1.5360548647483376,
+      "quad3": 2.2682713161697388,
+      "piece3": 2.171465858721729
+    },
+    {
+      "source": "Nomizu",
+      "id": "TODGA_DOODA_aq",
+      "metal": "Tb",
+      "end": "Lu",
+      "truth": 2.1633601822507593,
+      "radius2": 1.7442118324011462,
+      "quad3": 2.4420487990449833,
+      "piece3": 2.2775181321126965
+    },
+    {
+      "source": "Nomizu",
+      "id": "TODGA_DOODA_aq",
+      "metal": "Dy",
+      "end": "Lu",
+      "truth": 2.548184610545108,
+      "radius2": 1.9576385967033998,
+      "quad3": 2.587115229305387,
+      "piece3": 2.3862552731844513
+    },
+    {
+      "source": "Nomizu",
+      "id": "TODGA_DOODA_aq",
+      "metal": "Ho",
+      "end": "Lu",
+      "truth": 2.631781872947651,
+      "radius2": 2.159500363925233,
+      "quad3": 2.693472222155984,
+      "piece3": 2.4891002539025626
+    },
+    {
+      "source": "Nomizu",
+      "id": "TODGA_DOODA_aq",
+      "metal": "Er",
+      "end": "Lu",
+      "truth": 2.746893556653202,
+      "radius2": 2.3487792802852114,
+      "quad3": 2.765955737543216,
+      "piece3": 2.585534495865751
+    },
+    {
+      "source": "Nomizu",
+      "id": "TODGA_DOODA_aq",
+      "metal": "Tm",
+      "end": "Lu",
+      "truth": 2.8902346663063563,
+      "radius2": 2.524486340926677,
+      "quad3": 2.809642722635405,
+      "piece3": 2.6750541186868926
+    },
+    {
+      "source": "Nomizu",
+      "id": "TODGA_DOODA_aq",
+      "metal": "Yb",
+      "end": "Lu",
+      "truth": 2.8920946026904804,
+      "radius2": 2.6856730414298546,
+      "quad3": 2.829736696599947,
+      "piece3": 2.7571758762312424
+    },
+    {
+      "source": "Chen2020",
+      "id": "TODGA",
+      "metal": "Pr",
+      "end": "Yb",
+      "truth": 0.49968708261840383,
+      "radius2": 0.326515356690475,
+      "quad3": 0.460147250564246,
+      "piece3": 0.4076034736828184
+    },
+    {
+      "source": "Chen2020",
+      "id": "TODGA",
+      "metal": "Nd",
+      "end": "Yb",
+      "truth": 0.7151673578484579,
+      "radius2": 0.49728082727701556,
+      "quad3": 0.6790070684402585,
+      "piece3": 0.6207775176287447
+    },
+    {
+      "source": "Chen2020",
+      "id": "TODGA",
+      "metal": "Gd",
+      "end": "Yb",
+      "truth": 1.271841606536499,
+      "radius2": 1.0987995979213931,
+      "quad3": 1.3307124531267285,
+      "piece3": 1.3000515331314935
+    },
+    {
+      "source": "Chen2020",
+      "id": "TODGA",
+      "metal": "Er",
+      "end": "Yb",
+      "truth": 1.8068580295188175,
+      "radius2": 1.6801728818497157,
+      "quad3": 1.7840930039731617,
+      "piece3": 1.7391494383845831
+    }
+  ],
+  "calibrationScores": {
+    "radius2": {
+      "source_equal_MAE": 0.24670840709454897,
+      "source_equal_RMSE": 0.2938374208782538,
+      "by_source": {
+        "Liu2020_2022": {
+          "n": 22,
+          "MAE": 0.31989381627926716,
+          "RMSE": 0.35760997932526517
+        },
+        "Mowafy2014": {
+          "n": 20,
+          "MAE": 0.14905280444644237,
+          "RMSE": 0.1668653871692622
+        },
+        "PM24": {
+          "n": 14,
+          "MAE": 0.20046548025640623,
+          "RMSE": 0.23445477048803884
+        },
+        "Nomizu": {
+          "n": 10,
+          "MAE": 0.3914335812947343,
+          "RMSE": 0.436050734234509
+        },
+        "Chen2020": {
+          "n": 4,
+          "MAE": 0.17269635319589471,
+          "RMSE": 0.17568128119609833
+        }
+      }
+    },
+    "quad3": {
+      "source_equal_MAE": 0.10978563242453362,
+      "source_equal_RMSE": 0.15336223365018548,
+      "by_source": {
+        "Liu2020_2022": {
+          "n": 22,
+          "MAE": 0.1600400163720517,
+          "RMSE": 0.20568139927787074
+        },
+        "Mowafy2014": {
+          "n": 20,
+          "MAE": 0.08340659754514326,
+          "RMSE": 0.11671496956026277
+        },
+        "PM24": {
+          "n": 14,
+          "MAE": 0.11077264284597098,
+          "RMSE": 0.12929898973566162
+        },
+        "Nomizu": {
+          "n": 10,
+          "MAE": 0.15537490695994158,
+          "RMSE": 0.20794392446529095
+        },
+        "Chen2020": {
+          "n": 4,
+          "MAE": 0.0393339983995606,
+          "RMSE": 0.041397426898602145
+        }
+      }
+    },
+    "piece3": {
+      "source_equal_MAE": 0.13210471965780646,
+      "source_equal_RMSE": 0.16219114626217865,
+      "by_source": {
+        "Liu2020_2022": {
+          "n": 22,
+          "MAE": 0.19257008671373518,
+          "RMSE": 0.23494750204040518
+        },
+        "Mowafy2014": {
+          "n": 20,
+          "MAE": 0.10055763327910164,
+          "RMSE": 0.1255516145288094
+        },
+        "PM24": {
+          "n": 14,
+          "MAE": 0.13216659387437657,
+          "RMSE": 0.15797830224553375
+        },
+        "Nomizu": {
+          "n": 10,
+          "MAE": 0.16463129270068694,
+          "RMSE": 0.17296498912266406
+        },
+        "Chen2020": {
+          "n": 4,
+          "MAE": 0.07059799172113185,
+          "RMSE": 0.07544714415268265
+        }
+      }
+    }
+  },
+  "calibrationNdScores": {
+    "radius2": {
+      "source_equal_MAE": 0.21092642438284748,
+      "source_equal_RMSE": 0.23551702711040162,
+      "by_source": {
+        "Liu2020_2022": {
+          "n": 2,
+          "MAE": 0.3402989237933945,
+          "RMSE": 0.34043676686769897
+        },
+        "Mowafy2014": {
+          "n": 4,
+          "MAE": 0.14123459309835373,
+          "RMSE": 0.16260388169568574
+        },
+        "PM24": {
+          "n": 7,
+          "MAE": 0.2556600093080671,
+          "RMSE": 0.2786018338742219
+        },
+        "Nomizu": {
+          "n": 1,
+          "MAE": 0.09955206514297987,
+          "RMSE": 0.09955206514297987
+        },
+        "Chen2020": {
+          "n": 1,
+          "MAE": 0.2178865305714423,
+          "RMSE": 0.2178865305714423
+        }
+      }
+    },
+    "quad3": {
+      "source_equal_MAE": 0.1764619694088044,
+      "source_equal_RMSE": 0.23843504224628495,
+      "by_source": {
+        "Liu2020_2022": {
+          "n": 2,
+          "MAE": 0.1797786424081157,
+          "RMSE": 0.22223012915226745
+        },
+        "Mowafy2014": {
+          "n": 4,
+          "MAE": 0.06243156919308486,
+          "RMSE": 0.08675898500119365
+        },
+        "PM24": {
+          "n": 7,
+          "MAE": 0.1570043677590034,
+          "RMSE": 0.16212511753937162
+        },
+        "Nomizu": {
+          "n": 1,
+          "MAE": 0.4469349782756188,
+          "RMSE": 0.4469349782756188
+        },
+        "Chen2020": {
+          "n": 1,
+          "MAE": 0.036160289408199375,
+          "RMSE": 0.036160289408199375
+        }
+      }
+    },
+    "piece3": {
+      "source_equal_MAE": 0.16798152771822628,
+      "source_equal_RMSE": 0.19622917532045064,
+      "by_source": {
+        "Liu2020_2022": {
+          "n": 2,
+          "MAE": 0.19323328354177932,
+          "RMSE": 0.23233396236990764
+        },
+        "Mowafy2014": {
+          "n": 4,
+          "MAE": 0.08595901416781511,
+          "RMSE": 0.10763168978860525
+        },
+        "PM24": {
+          "n": 7,
+          "MAE": 0.18254979224988865,
+          "RMSE": 0.19372067751293348
+        },
+        "Nomizu": {
+          "n": 1,
+          "MAE": 0.2837757084119351,
+          "RMSE": 0.2837757084119351
+        },
+        "Chen2020": {
+          "n": 1,
+          "MAE": 0.0943898402197132,
+          "RMSE": 0.0943898402197132
+        }
+      }
+    }
+  },
+  "pmClosure": [
+    {
+      "id": "none_0.0",
+      "closure_log": 0.020493871408286957,
+      "endpoint_overlap": true
+    },
+    {
+      "id": "chlorooctane_5.0",
+      "closure_log": -0.0031700467895063866,
+      "endpoint_overlap": true
+    },
+    {
+      "id": "chlorooctane_10.0",
+      "closure_log": 0.024128156063381034,
+      "endpoint_overlap": true
+    },
+    {
+      "id": "chlorooctane_30.0",
+      "closure_log": -0.02872415126189498,
+      "endpoint_overlap": true
+    },
+    {
+      "id": "octane nitrile_5.0",
+      "closure_log": 0.006308374982332721,
+      "endpoint_overlap": true
+    },
+    {
+      "id": "octane nitrile_10.0",
+      "closure_log": -0.06348625752110659,
+      "endpoint_overlap": true
+    },
+    {
+      "id": "octane nitrile_30.0",
+      "closure_log": 0.010299956639812091,
+      "endpoint_overlap": true
+    }
+  ]
+}
