@@ -482,7 +482,7 @@ H03 原命题：「**亲脂性偏向整体强度，局部位阻偏向选择性�
 
 ---
 
-### H06 镧系收缩 vs 应变 —— PENDING
+### H06 镧系收缩结合增益与配位应变竞争 —— SUPPORTED_WEAK（★ 本轮升级）
 
 **解决了什么**
 - 有**键长收缩**的证据（键长数据在 PC05 中，10/10 三法一致）
@@ -504,6 +504,43 @@ H03 原命题：「**亲脂性偏向整体强度，局部位阻偏向选择性�
 - 键长收缩是**相关性**，不能直接归因于选择性
 
 ---
+
+**★★★★★ 2026-12-04 PE-G58~G61：判定升级 PENDING → SUPPORTED_WEAK**
+
+**★ 关键突破 1：Zhao 2026 的「预组织能」≡ Ellis 2020 的「strain energy」**
+
+- **逐字定义**：
+  - Zhao 2026：「The pre-organization energy of a ligand refers to **the energy required for
+    the ligand molecule to adjust its own structure in order to better coordinate with a metal
+    ion before the coordination occurs**」（PBE0/6-311G(d)/RECP 气相）
+  - Ellis 2020：「ΔΔEstrain (kcal/mol) denotes **strain energy per ligand upon complexation
+    with Gd(III)/Lu(III) relative to complexation with La(III)**」
+- **数值反算自校验**（Zhao Table 2 给出 `free_ligand_E_a_u`、`n`、`preorg_ligands_E_a_u`）：
+  `preorg_energy = E(配合物中的配体) − n×E(自由配体)`
+  ⇒ La/Eu/Yb 反算值与印刷值差 **−1.087 / −0.587 / −1.870 kJ/mol**
+  ⇒ **全部在「E 列只印 3 位小数」的舍入容差（±4）内 ⇒ 定义核实成立**
+- **⇒ H06 的「形变能」一侧在「本项目条件 + 本项目配体（DMDODGA = Lᴵ）」上已具备数据**
+
+**★ 关键突破 2：定量冲突 ⇒ 一条更强的结论**
+
+| 金属 | Ellis 2020 ΔΔE_steric（TMDGA, HCl） | Zhao 2026 预组织能 Δ vs La（DMDODGA, 本项目条件）|
+|---|---|---|
+| La | 0.00 | 0.000 |
+| Eu | **+0.345** | **−0.249** |
+| Yb | **+0.870** | **−1.402** |
+| Lu | **+0.890** | （未测）|
+
+**★ 三种解释逐一排除**：
+1. **记号方向** —— **不能解释**：Ellis 正文「a steeper increase in ΔΔEstrain for smaller Ln(III)」
+   意味着「小离子处应变能更高」，与 Zhao 的「小离子处预组织能更低」在**物理上**相反；
+2. **参考态不同** —— **已排除**（反算证实公式与基准相同）；
+3. **★ 配体与体系不同（最可能）** —— TMDGA（两臂 n-C8）vs DMDODGA（Me + n-C8）。
+
+**★ ⇒ 应变项的方向依赖配体骨架 ⇒ 「收缩结合增益 vs 配位应变竞争」的胜负随配体而变**
+**★ ⇒ H06 由「机制待定」推进到「机制本身是配体依赖的」这一更强命题**
+
+**★ 仍缺的**：「结合增益」一侧的同体系定量值（Zhao 的 Table 1 键长与 MBO 可作部分替代）；
+以及本项目的 SF 数据与该机制的定量对应。
 
 ### H07 平台位置是否随取代基移动 —— PENDING（★ 形态改变）
 
