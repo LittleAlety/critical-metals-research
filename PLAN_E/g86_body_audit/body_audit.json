@@ -1,0 +1,807 @@
+{
+  "Stamberga2020": {
+    "pdf": "stamberga2020_sar.pdf",
+    "n_sentences": 238,
+    "n_flagged": 13,
+    "flagged": [
+      {
+        "sentence": "Indicative of the daunting nature of the separation challenge, the adjacent lanthanide selectivity is quite low, with the reported selectivity for neodymium over praseodymium in the REE(III)-HCl- EHEHPA system being just 1.17.14 The pH-swing mechanism by which the organophosphorus acids operate requires the consumption of acid and base involving saponiﬁcation to overcome the adverse liberation of acid encountered during REE extraction.15 These drawbacks could be addressed, however, by using neutral organic compounds, where the swing of the coanion concentration drives extraction and stripping equilibria in the liquid−liquid separation process.",
+        "limit_kw": [
+          "\\bhowever\\b"
+        ],
+        "relevant_kw": [
+          "selectivity"
+        ]
+      },
+      {
+        "sentence": "Most studies reported so far have looked at the separation of REE(s) by DGAs from nitric acid media,21−23,25−33 whereas only a few studies have focused on the separation of REE(s) from hydrochloric acid.34−39 While hydrochloric acid oﬀers cost and environmental advantages for hydrometallurgical REE applications, new questions arise regarding how to control the selectivity and overcome weaker extraction of hydrophilic chloride salts into a nonpolar diluent using neutral extracting agents.",
+        "limit_kw": [
+          "\\bonly\\b",
+          "\\bwhereas\\b"
+        ],
+        "relevant_kw": [
+          "selectivity"
+        ]
+      },
+      {
+        "sentence": "It has been shown that the shortening of N,N′-alkyl substituents leads to reduced steric hindrance around the metal binding site, which results in an improved extraction eﬃciency of lanthanides(III).40 However, shortening the alkyl substituents can negatively aﬀect the solubility of DGAs in hydrocarbon solvents and phase disengagement.",
+        "limit_kw": [
+          "\\bhowever\\b"
+        ],
+        "relevant_kw": [
+          "solubility"
+        ]
+      },
+      {
+        "sentence": "However, these spacious groups, if placed too close to the DGA oxygen atoms, sterically reduce the binding strength with lanthanides(III), resulting in decreased extrac- tion eﬃciency.22,28,40,42 To the best of our knowledge, N,N′- alkyl substituents with branching only at the nearest two carbon atoms to amide nitrogen (α34 and β positions) have been investigated in lanthanide(III) extraction and the interplay between the extractant structure and performance in lanthanide separation from hydrochloric acid is unexplored.",
+        "limit_kw": [
+          "\\bonly\\b",
+          "\\bhowever\\b"
+        ],
+        "relevant_kw": [
+          "branch"
+        ]
+      },
+      {
+        "sentence": "Consequently, N,N′- alkyl substituents of DGA not only inﬂuence the intra- lanthanide selectivity but also play a role in the observed phase-disengagement and gelling behaviors that may be encountered under saturated solvent loading conditions.46 The DGAs presented in Figure 2 can be separated into two main groups: compounds 4−11, which have two or one short N-alkyl substituent, and compounds 12−15, where each N- alkyl substituent is at least six carbon atoms long.",
+        "limit_kw": [
+          "\\bonly\\b"
+        ],
+        "relevant_kw": [
+          "selectivity"
+        ]
+      },
+      {
+        "sentence": "Similar to 4, the extraction curve of 6 levels oﬀstarting at terbium(III), whereas 5 shows a steady increase in extraction throughout the series with good selectivity among adjacent lanthanides (e.g., SFEu/Sm = 2.2, SFTb/Gd = 1.9, and SFEr/Ho = 2.0).",
+        "limit_kw": [
+          "\\bwhereas\\b"
+        ],
+        "relevant_kw": [
+          "selectivity",
+          "\\bGd\\b"
+        ]
+      },
+      {
+        "sentence": "Among all compounds, only 9 formed a third phase at the 0.1 M DGA concentration when contacted with a 3 M HCl solution containing lanthanides(III).",
+        "limit_kw": [
+          "\\bonly\\b"
+        ],
+        "relevant_kw": [
+          "third phase"
+        ]
+      },
+      {
+        "sentence": "A similar behavior has been observed in a study by Mowafy and Mohamed,25 where the DGA with four n-dodecyl substituents showed greater extraction strength than TODGA (1), whereas N,N,N′,N′-tetra(n-hexyl)diglycolamide was stronger than either of these extracting agents.",
+        "limit_kw": [
+          "\\bwhereas\\b"
+        ],
+        "relevant_kw": [
+          "TODGA"
+        ]
+      },
+      {
+        "sentence": "The majority of the DGAs display similar selectivity among the light lanthanides- (III); however, compounds with branched N,N′-alkyl sub- stituents that are weak extractants are also the least eﬀective in achieving good adjacent lanthanide separation (e.g., 2 and 13 in Figure 5i).",
+        "limit_kw": [
+          "\\bhowever\\b"
+        ],
+        "relevant_kw": [
+          "branch",
+          "selectivity"
+        ]
+      },
+      {
+        "sentence": "Here we are assuming that aggregation and organic-phase nonideality can be neglected in interpretation of the slopes, as discussed previously.24 EXAFS Spectroscopy.",
+        "limit_kw": [
+          "assum(?:e|es|ed|ing|ption)",
+          "\\bneglect(?:ed|ing)?\\b"
+        ],
+        "relevant_kw": [
+          "slope",
+          "aggregat"
+        ]
+      },
+      {
+        "sentence": "This will also explain seemingly inconsistent elongation of the Eu−O bonds by ∼0.01−0.02 Å and at the same time contractions of the Eu−C bonds by ∼0.02 Å for 11, compared to 1 and 13, which can be reconciled by assuming water/alcohol coordination with a slightly longer Eu−O bond compared to the Eu−Oa(amide) bond.",
+        "limit_kw": [
+          "assum(?:e|es|ed|ing|ption)"
+        ],
+        "relevant_kw": [
+          "\\bEu\\b"
+        ]
+      },
+      {
+        "sentence": "However, EXAFS modeling suggests outer-sphere ion pairing (Table SI17), supporting previous work31,38 for outer-sphere interaction between the [Nd- (TODGA)3]3+ complex and chloride counterions.",
+        "limit_kw": [
+          "\\bhowever\\b"
+        ],
+        "relevant_kw": [
+          "TODGA"
+        ]
+      },
+      {
+        "sentence": "This further reinforces the assumption that an apparently longer EXAFS-derived Eu−Oa(amide) bond for 11 compared to 1 and 13 is a reﬂection of mixed coordination, where one of the three ligands with shorter Eu− Oa(amide) bonds is replaced by water/alcohol molecules with longer Eu−O bonds.",
+        "limit_kw": [
+          "assum(?:e|es|ed|ing|ption)"
+        ],
+        "relevant_kw": [
+          "\\bEu\\b"
+        ]
+      }
+    ]
+  },
+  "Ellis2020": {
+    "pdf": "strain2020_lanthanide_contraction.pdf",
+    "n_sentences": 244,
+    "n_flagged": 8,
+    "flagged": [
+      {
+        "sentence": "However, the role of ligand architecture, especially for multidentate chelates, is much less well- understood beyond such ideas as size-match selectivity in macrocycles.5 Steric strain can have a pronounced eﬀect on ion recognition by multidentate receptors6 but remains underex- plored for lanthanide ion separation.",
+        "limit_kw": [
+          "\\bhowever\\b"
+        ],
+        "relevant_kw": [
+          "selectivity"
+        ]
+      },
+      {
+        "sentence": "DFT studies are usually focused on actinide−lanthanide separation with DGAs, having only been performed on up to three lanthanides across the series with stoichiometric species that do not reﬂect experiment (i.e., 1:1 and 2:1 DGA/Ln).15 Here we present a study that converges extractive experi- ments with solution-phase EXAFS and DFT simulations, spanning the lanthanide series under conditions that are relevant to adjacent lanthanide separation processes.",
+        "limit_kw": [
+          "\\bonly\\b"
+        ],
+        "relevant_kw": [
+          "stoichiometr"
+        ]
+      },
+      {
+        "sentence": "(b) The extraction of lanthanides by 0.1 M TODGA organic phase from 3 M HCl as a function of ionic radii assuming coordination numbers of nine (taken from Shannon).30 The average adjacent lanthanide separation factors (SF = DLn1/DLn2) for the ﬁrst and last four adjacent lanthanides are shown.",
+        "limit_kw": [
+          "assum(?:e|es|ed|ing|ption)"
+        ],
+        "relevant_kw": [
+          "TODGA",
+          "coordination number",
+          "\\bSF\\b"
+        ]
+      },
+      {
+        "sentence": "The positions of the α and β C shells for all the lanthanides in Table 1 fall between 0.9 and 1 Å and 1.1−1.2 Å behind the inner-sphere O shell, just like in the previously characterized homoleptic [Ln(TODGA)3]3+ spe- cies.14 The reason why only one O shell was used to approximate the combined ether and amido donor contributions to the EXAFS, but two C shells were used for the separate Ca and Cb contributions, is because of the expected interatomic distance resolution (Δr) of EXAFS data given by Δr ≥π/(2Δk).31 With a data range of (Δk = 9−9.5 Å−1), the interatomic distance resolution is calculated to be greater than or equal to 0.17 Å.",
+        "limit_kw": [
+          "\\bonly\\b"
+        ],
+        "relevant_kw": [
+          "TODGA"
+        ]
+      },
+      {
+        "sentence": "However, the magnitude of predicted selectivity pertaining to aqueous-phase systems is consistently larger than in the extraction studies.",
+        "limit_kw": [
+          "\\bhowever\\b"
+        ],
+        "relevant_kw": [
+          "selectivity"
+        ]
+      },
+      {
+        "sentence": "Compared to TODGA, DOODA exhibits opposite selectivity in extractant-phase complexation studies,45 while PDAM shows no selectivity in the aqueous phase for Lu3+ over La3+.46 The structures of the La3+, Gd 3+, and Lu3+ complexes (only one ligand is shown for clarity) along with the vectors representing the direction of the ideal metal position with respect to each donor are depicted in Figure 7.",
+        "limit_kw": [
+          "\\bonly\\b"
+        ],
+        "relevant_kw": [
+          "TODGA",
+          "selectivity",
+          "\\bGd\\b"
+        ]
+      },
+      {
+        "sentence": "However, incorporating DOODA and PDAM into a more rigid framework could be a successful strategy in achieving high selectivity for light Ln(III).",
+        "limit_kw": [
+          "\\bhowever\\b"
+        ],
+        "relevant_kw": [
+          "selectivity"
+        ]
+      },
+      {
+        "sentence": "Only one ligand in the considered complexes is visualized for clarity. ΔΔEstrain (kcal/mol) denotes strain energy per ligand upon complexation with Gd(III)/ Lu(III) relative to complexation with La(III).",
+        "limit_kw": [
+          "\\bonly\\b"
+        ],
+        "relevant_kw": [
+          "La\\(III\\)",
+          "\\bGd\\b"
+        ]
+      }
+    ]
+  },
+  "Ravi2016": {
+    "pdf": "Solvent extraction behavior of trivalent metal ions in diglycolamides having same carbon to oxygen ratio.pdf",
+    "n_sentences": 181,
+    "n_flagged": 6,
+    "flagged": [
+      {
+        "sentence": "However, these derivatives have the limitations such as third phase formation during the extraction of trivalent metal ions from HLLW (10-15).",
+        "limit_kw": [
+          "\\bhowever\\b"
+        ],
+        "relevant_kw": [
+          "third phase"
+        ]
+      },
+      {
+        "sentence": "However, the barren organic phase and nitric acid media were employed for the third phase formation studies of nitric acid.",
+        "limit_kw": [
+          "\\bhowever\\b"
+        ],
+        "relevant_kw": [
+          "third phase"
+        ]
+      },
+      {
+        "sentence": "Since the distribution ratio of Am(III) and Eu(III) exceeded a value of 300 at acidities greater than 3 M, and became lower than 10−3 at 0.01 M nitric acid, the distribution ratios are compared only in the acidity range 0.1 M to 3 M.",
+        "limit_kw": [
+          "\\bonly\\b"
+        ],
+        "relevant_kw": [
+          "Am\\(III\\)",
+          "Eu\\(III\\)",
+          "\\bAm\\b",
+          "\\bEu\\b"
+        ]
+      },
+      {
+        "sentence": "However, the distribution ratio of Am(III) decreased in the order TODGA > D2DHDGA > DEHDODGA > DBD3DGA >TEHDGA.",
+        "limit_kw": [
+          "\\bhowever\\b"
+        ],
+        "relevant_kw": [
+          "TODGA",
+          "TEHDGA",
+          "Am\\(III\\)",
+          "\\bAm\\b"
+        ]
+      },
+      {
+        "sentence": "It is worth mentioning that these DGAs are structural isomers, having the same carbon to oxygen ratio, but differing only in the nature of alkyl group attached to amidic nitrogen atom.",
+        "limit_kw": [
+          "\\bonly\\b"
+        ],
+        "relevant_kw": [
+          "isomer"
+        ]
+      },
+      {
+        "sentence": "SEPARATION SCIENCE AND TECHNOLOGY 37 Downloaded by [RMIT University] at 01:18 27 January 2016 (aggregates) readily in the diluents of shorter chain length, whereas the DGAs with shorter alkyl groups readily form third phase in longer paraffinic diluents.",
+        "limit_kw": [
+          "\\bwhereas\\b"
+        ],
+        "relevant_kw": [
+          "third phase",
+          "aggregat"
+        ]
+      }
+    ]
+  },
+  "Zhao2025": {
+    "pdf": "zhao2025_net_branched.pdf",
+    "n_sentences": 269,
+    "n_flagged": 6,
+    "flagged": [
+      {
+        "sentence": "In this study, two asymmetric diglycolamides with branched chains were synthesized:",
+        "limit_kw": [
+          "\\bin\\s+this\\s+study"
+        ],
+        "relevant_kw": [
+          "branch"
+        ]
+      },
+      {
+        "sentence": "However, symmetric diglycolamides with long alkyl chains of this type tend to form a third phase during the extraction process [18,19].",
+        "limit_kw": [
+          "\\bhowever\\b"
+        ],
+        "relevant_kw": [
+          "third phase"
+        ]
+      },
+      {
+        "sentence": "In this study, we synthesized two asymmetric diglycolamides with branched chains using a two-step method [25]:",
+        "limit_kw": [
+          "\\bin\\s+this\\s+study"
+        ],
+        "relevant_kw": [
+          "branch"
+        ]
+      },
+      {
+        "sentence": "Conclusions In this study, two asymmetric diglycolamides, DMDEHDGA (LI) and DMD2EHDGA (LII), with branched chains were synthesized.",
+        "limit_kw": [
+          "\\bin\\s+this\\s+study"
+        ],
+        "relevant_kw": [
+          "DMDEHDGA",
+          "DMD2EHDGA",
+          "branch"
+        ]
+      },
+      {
+        "sentence": "The slope method indicated that both ligands formed only 2:1 complexes with Ln(III).",
+        "limit_kw": [
+          "\\bonly\\b"
+        ],
+        "relevant_kw": [
+          "slope"
+        ]
+      },
+      {
+        "sentence": "This may be due to the stronger electron-donating effect of the alkyl branched chain on the O atoms and because these are only 2:1-type complexes, where the alkyl branch has less impact on spatial resis­ tance at the ligand center, enhancing extraction performance.",
+        "limit_kw": [
+          "\\bonly\\b"
+        ],
+        "relevant_kw": [
+          "branch"
+        ]
+      }
+    ]
+  },
+  "Zhao2026": {
+    "pdf": "zhao2026_net_dmdodga.pdf",
+    "n_sentences": 261,
+    "n_flagged": 6,
+    "flagged": [
+      {
+        "sentence": "However, symmetric diglycola­ mides containing longer alkyl chains tend to form a third phase during the extraction process, which affects extraction efficiency and the safety of spent fuel reprocessing [30,31].",
+        "limit_kw": [
+          "\\bhowever\\b"
+        ],
+        "relevant_kw": [
+          "third phase"
+        ]
+      },
+      {
+        "sentence": "However, the coordination chemical behavior of diglycolamides with Ln(III) has not been thoroughly studied, especially regarding the structural characteristics of the complexes, which is crucial for designing and synthesizing diglycolamides with better selectivity [40,41].",
+        "limit_kw": [
+          "\\bhowever\\b"
+        ],
+        "relevant_kw": [
+          "selectivity"
+        ]
+      },
+      {
+        "sentence": "In contrast, the binding energy between DMDODGA and Yb(III) is stronger, resulting in rapid changes in NMR signals.",
+        "limit_kw": [
+          "\\bcontrast\\b"
+        ],
+        "relevant_kw": [
+          "DMDODGA",
+          "DMDODGA",
+          "Yb\\(III\\)",
+          "\\bYb\\b"
+        ]
+      },
+      {
+        "sentence": "However, in the previous extraction experiments, it was found through the slope method that DMDODGA forms a 2:1 complex with La.",
+        "limit_kw": [
+          "\\bhowever\\b"
+        ],
+        "relevant_kw": [
+          "DMDODGA",
+          "DMDODGA",
+          "slope"
+        ]
+      },
+      {
+        "sentence": "However, the visualized interactions in the figure do not intuitively show the differences in interactions when DMDODGA co­ ordinates with lanthanide elements.",
+        "limit_kw": [
+          "\\bhowever\\b"
+        ],
+        "relevant_kw": [
+          "DMDODGA",
+          "DMDODGA"
+        ]
+      },
+      {
+        "sentence": "In contrast, the 4f orbitals of Eu(III) and Yb(III) show varying degrees of contribution, implying that in these two complexes, bonding is primarily facilitated by the 4f orbitals.",
+        "limit_kw": [
+          "\\bcontrast\\b"
+        ],
+        "relevant_kw": [
+          "Eu\\(III\\)",
+          "Yb\\(III\\)",
+          "\\bEu\\b",
+          "\\bYb\\b"
+        ]
+      }
+    ]
+  },
+  "Liu2022": {
+    "pdf": "d1ra07020g.pdf",
+    "n_sentences": 146,
+    "n_flagged": 4,
+    "flagged": [
+      {
+        "sentence": "Asymmetric diglycolamides (ADGAs), which have two diﬀerent alkyl substituents attached to the amide N atom, in contrast to symmetric DGAs with four same alkyl substituents such as N,N,N0,N0-tetraoctyl diglycolamide (TODGA) and N,N,N0,N0-tetra- 2-ethyl-hexyl diglycolamide (TEHDGA), have gained more and more attention recently.4–8 The structure of DGAs, especially the alkyl substituents on the amide N atom, imposes signicant inuence on their physiochemical performances and extraction behaviors.",
+        "limit_kw": [
+          "\\bcontrast\\b"
+        ],
+        "relevant_kw": [
+          "TODGA",
+          "TEHDGA"
+        ]
+      },
+      {
+        "sentence": "Third phase formation was not observed during all the extraction processes.",
+        "limit_kw": [
+          "\\bnot\\s+(?:observed|detected|reported|shown)\\b"
+        ],
+        "relevant_kw": [
+          "third phase"
+        ]
+      },
+      {
+        "sentence": "Except that the average bond length of La–LII is slightly less than that of La–LI, the average bond lengths of other M–LII (M ¼ Sm, Eu, and Ho) complexes are slightly less than those of M–LI complexes.",
+        "limit_kw": [
+          "\\bexcept\\b"
+        ],
+        "relevant_kw": [
+          "\\bEu\\b"
+        ]
+      },
+      {
+        "sentence": "However, for the Sm, Eu, Ho, and Lu the corresponding LI complexes possess MOs with the largest component 4f orbital.",
+        "limit_kw": [
+          "\\bhowever\\b"
+        ],
+        "relevant_kw": [
+          "\\bEu\\b"
+        ]
+      }
+    ]
+  },
+  "Liu2020": {
+    "pdf": "s10967-020-07242-1.pdf",
+    "n_sentences": 160,
+    "n_flagged": 2,
+    "flagged": [
+      {
+        "sentence": "It is obvious that the stripping efficient of light lanthanide elements can reach more than 70% after a single stripping, but for heavy Fig. 3 Effect of free DMDODGA concentration on the distribution ratios of Ln(III) by DMDODGA in 40/60 (V/V)% 1-octanol/kerosene, O:A = 1:1, [Ln(III)] = 3 mmol/L, ­[HNO3] = 3 mol/L 414 Journal of Radioanalytical and Nuclear Chemistry (2020) 325:409–416 1 3 lanthanides, the stripping efficiencies can only reach 35%, which implies again that DMDODGA has better affinity for heavy lanthanides.",
+        "limit_kw": [
+          "\\bonly\\b"
+        ],
+        "relevant_kw": [
+          "DMDODGA",
+          "DMDODGA"
+        ]
+      },
+      {
+        "sentence": "Conclusion The extraction and stripping performances of triva- lent lanthanide elements (except for Pm) form ­HNO3 by DMDODGA in 40/60(v/v%) 1-octanol/kerosene were stud- ied.",
+        "limit_kw": [
+          "\\bexcept\\b"
+        ],
+        "relevant_kw": [
+          "DMDODGA",
+          "DMDODGA"
+        ]
+      }
+    ]
+  },
+  "Swami2018": {
+    "pdf": "swami2018_nd.pdf",
+    "n_sentences": 284,
+    "n_flagged": 19,
+    "flagged": [
+      {
+        "sentence": "However, at certain conditions of loading of HNO3 and Nd(III), the organic phase underwent splitting into two phases namely “third phase” and “diluent phase medium”.",
+        "limit_kw": [
+          "\\bhowever\\b"
+        ],
+        "relevant_kw": [
+          "third phase",
+          "Nd\\(III\\)"
+        ]
+      },
+      {
+        "sentence": "However, at certain conditions of metal loading in organic phase at a specified acidity, the polar-polar interactions among the aggregates are significantly large as compared to their dispersive interactions with n-DD[14].",
+        "limit_kw": [
+          "\\bhowever\\b"
+        ],
+        "relevant_kw": [
+          "aggregat"
+        ]
+      },
+      {
+        "sentence": "However, the reason for the formation of third phase in case of DGAs with smaller alkyl chain length and absence of third phase in DGAs with longer alkyl chain length is not known.",
+        "limit_kw": [
+          "\\bhowever\\b"
+        ],
+        "relevant_kw": [
+          "third phase"
+        ]
+      },
+      {
+        "sentence": "However, the concentration of nitric acid in presence of Nd(III) in organic and aqueous phases were determined by initially complexing the Nd(III) with potassium oxalate followed by titrating the nitric acid (known as free acidity) present in organic or aqueous phase by sodium hydroxide to phenolphthalein end point.",
+        "limit_kw": [
+          "\\bhowever\\b"
+        ],
+        "relevant_kw": [
+          "Nd\\(III\\)"
+        ]
+      },
+      {
+        "sentence": "Even though the extraction of nitric was similar, the splitting of organic phase was observed only in case of THDGA and TODGA, after contacting the 0.2 M solution of these diglycolamides in n-DD with 2 M and 5 M nitric acid, respectively.",
+        "limit_kw": [
+          "\\bonly\\b"
+        ],
+        "relevant_kw": [
+          "TODGA",
+          "THDGA"
+        ]
+      },
+      {
+        "sentence": "However, the third phase was not observed in case of TDDGA and TDdDGA even after contacting the 0.2 M solution of these DGAs in n-DD with concentrated nitric acid [3].",
+        "limit_kw": [
+          "\\bnot\\s+(?:observed|detected|reported|shown)\\b",
+          "\\bhowever\\b"
+        ],
+        "relevant_kw": [
+          "TDDGA",
+          "TDdDGA",
+          "third phase"
+        ]
+      },
+      {
+        "sentence": "However, the average aggregate size obtained after equilibration with 1 M nitric acid increases in the order of TDdDGA < TDDGA < TODGA < THDGA, as shown in figure 4.",
+        "limit_kw": [
+          "\\bhowever\\b"
+        ],
+        "relevant_kw": [
+          "TODGA",
+          "THDGA",
+          "TDDGA",
+          "TDdDGA"
+        ]
+      },
+      {
+        "sentence": "In contrast to this, the distribution is skewed towards smaller aggregate size in case of DGAs having longer alkyl chain length as shown in figure 4.",
+        "limit_kw": [
+          "\\bcontrast\\b"
+        ],
+        "relevant_kw": [
+          "aggregat"
+        ]
+      },
+      {
+        "sentence": "However, when 0.2 M TODGA/n-DD was contacted with 5 M nitric acid, the organic phase undergoes splitting into two phases namely the third phase and “diluent rich phase”.",
+        "limit_kw": [
+          "\\bhowever\\b"
+        ],
+        "relevant_kw": [
+          "TODGA",
+          "third phase"
+        ]
+      },
+      {
+        "sentence": "A similar aggregation and third phase behavior was also observed for 0.2 M THDGA/n-DD, when contacted with 2 M nitric acid (not shown). 3.5 Comparison of aggregation in different DGAs Figure 6 shows that the aggregation behavior of 0.2 M alkyl DGAs/n-DD obtained after contacting the organic phase with 3 M nitric acid.",
+        "limit_kw": [
+          "\\bnot\\s+(?:observed|detected|reported|shown)\\b"
+        ],
+        "relevant_kw": [
+          "THDGA",
+          "third phase",
+          "aggregat"
+        ]
+      },
+      {
+        "sentence": "Since THDGA forms the third phase with 2 M nitric acid, its aggregation behavior is not shown in the plot.",
+        "limit_kw": [
+          "\\bnot\\s+(?:observed|detected|reported|shown)\\b"
+        ],
+        "relevant_kw": [
+          "THDGA",
+          "third phase",
+          "aggregat"
+        ]
+      },
+      {
+        "sentence": "However, the aggregation behavior is significantly different, as shown in figure 6.",
+        "limit_kw": [
+          "\\bhowever\\b"
+        ],
+        "relevant_kw": [
+          "aggregat"
+        ]
+      },
+      {
+        "sentence": "It is important to note that third phase was not observed in the present system even after equilibrating the organic phase (0.2 M TDDGA/n-DD) with concentrated nitric acid.",
+        "limit_kw": [
+          "\\bnot\\s+(?:observed|detected|reported|shown)\\b"
+        ],
+        "relevant_kw": [
+          "TDDGA",
+          "third phase"
+        ]
+      },
+      {
+        "sentence": "However, the third phase was not observed in case of TDDGA and TDdDGA.",
+        "limit_kw": [
+          "\\bnot\\s+(?:observed|detected|reported|shown)\\b",
+          "\\bhowever\\b"
+        ],
+        "relevant_kw": [
+          "TDDGA",
+          "TDdDGA",
+          "third phase"
+        ]
+      },
+      {
+        "sentence": "Therefore, the loading behavior of Nd(III) at higher concentrations of nitric acid (up to 10 M) could not studied for these DGAs.",
+        "limit_kw": [
+          "\\bcould not\\b"
+        ],
+        "relevant_kw": [
+          "Nd\\(III\\)"
+        ]
+      },
+      {
+        "sentence": "However, third phase formation was not observed in case of 0.2 M TDdDGA/n-DD, even at initial Nd(III) concentration of 7 g/L in 10 M HNO3.",
+        "limit_kw": [
+          "\\bnot\\s+(?:observed|detected|reported|shown)\\b",
+          "\\bhowever\\b"
+        ],
+        "relevant_kw": [
+          "TDdDGA",
+          "third phase",
+          "Nd\\(III\\)"
+        ]
+      },
+      {
+        "sentence": "In contrast to this, the aggregation tendency of acid or Nd(III) extracted organic phase increased in order TDdDGA < TDDGA < TODGA < THDGA.",
+        "limit_kw": [
+          "\\bcontrast\\b"
+        ],
+        "relevant_kw": [
+          "TODGA",
+          "THDGA",
+          "TDDGA",
+          "TDdDGA"
+        ]
+      },
+      {
+        "sentence": "However, the third phase was observed in TDDGA when the concentration of nitric acid was increased to 8 M at the initial Nd(III) concentration of 7 g/L.",
+        "limit_kw": [
+          "\\bhowever\\b"
+        ],
+        "relevant_kw": [
+          "TDDGA",
+          "third phase",
+          "Nd\\(III\\)"
+        ]
+      },
+      {
+        "sentence": "Since the dodecyl group attached to the DGA interacted efficiently with n-DD, the third phase was not observed for TDdDGA, even after contacting the 0.2 M solution of TDdDGA/n-DD with 7 g/L in 10 M.",
+        "limit_kw": [
+          "\\bnot\\s+(?:observed|detected|reported|shown)\\b"
+        ],
+        "relevant_kw": [
+          "TDdDGA",
+          "third phase"
+        ]
+      }
+    ]
+  },
+  "Sasaki2015": {
+    "pdf": "sasaki2015_alkyl.pdf",
+    "n_sentences": 235,
+    "n_flagged": 3,
+    "flagged": [
+      {
+        "sentence": "TEHDGA is the only DGA derivative in this study having a branched-alkyl chain; lower loading capacity than that of a normal-octyl analog suggests that the branching could result in steric hindrance in the metal-complex.",
+        "limit_kw": [
+          "\\bonly\\b",
+          "\\bin\\s+this\\s+study"
+        ],
+        "relevant_kw": [
+          "TEHDGA",
+          "branch"
+        ]
+      },
+      {
+        "sentence": "This simplified analysis assumes that the extractants do not aggregate, that the number of metal ions in each complex is 1, and that acid extraction does not have an effect on slopes.",
+        "limit_kw": [
+          "assum(?:e|es|ed|ing|ption)"
+        ],
+        "relevant_kw": [
+          "slope",
+          "aggregat"
+        ]
+      },
+      {
+        "sentence": "In contrast, DGA extractions into CL and TL give not only low D(Ln) values but also low SF(Ln/La).",
+        "limit_kw": [
+          "\\bonly\\b",
+          "\\bcontrast\\b"
+        ],
+        "relevant_kw": [
+          "\\bSF\\b"
+        ]
+      }
+    ]
+  },
+  "Ravi2012": {
+    "pdf": "ravi2012_tuning.pdf",
+    "n_sentences": 249,
+    "n_flagged": 7,
+    "flagged": [
+      {
+        "sentence": "The distribution ratio of Am(III) and Eu(III) increased with increase in the concentration of nitric acid; whereas, the distribution ratio of Sr(II) reached a maximum at 4 M nitric acid followed by decrease at higher acidities.",
+        "limit_kw": [
+          "\\bwhereas\\b"
+        ],
+        "relevant_kw": [
+          "Am\\(III\\)",
+          "Eu\\(III\\)",
+          "\\bAm\\b",
+          "\\bEu\\b"
+        ]
+      },
+      {
+        "sentence": "The distribution ratio of Am(III) in 0.1 M DHDODGA/n-dodecane could not be measured above 4 M nitric acid due to its third-phase formation.",
+        "limit_kw": [
+          "\\bcould not\\b"
+        ],
+        "relevant_kw": [
+          "Am\\(III\\)",
+          "\\bAm\\b"
+        ]
+      },
+      {
+        "sentence": "However, the distribution ratio of Eu(III) is always higher than Am(III) at all acidities in all DGAs -1.8 -1.6 -1.4 -1.2 -1.0 -0.8 -0.6 -2.5 -2.0 -1.5 log[H +] org-2log[H +] aq log[DGA] free DHDODGA, intercept: -1.097, K H : 0.08.",
+        "limit_kw": [
+          "\\bhowever\\b"
+        ],
+        "relevant_kw": [
+          "Am\\(III\\)",
+          "Eu\\(III\\)",
+          "\\bAm\\b",
+          "\\bEu\\b"
+        ]
+      },
+      {
+        "sentence": "However, 0.1 M TODGA/n-dodecane forms third-phase with 6 M nitric acid and with a solution of 8 mM neodymium in 3 M HNO3 at 298 K [13].",
+        "limit_kw": [
+          "\\bhowever\\b"
+        ],
+        "relevant_kw": [
+          "TODGA"
+        ]
+      },
+      {
+        "sentence": "The third-phase is observed only when the initial concentration of nitric acid is increased above 3.6, 6, 7, and 12 M in DHDODGA, TODGA, D2DODGA and D3DODGA systems respectively.",
+        "limit_kw": [
+          "\\bonly\\b"
+        ],
+        "relevant_kw": [
+          "TODGA"
+        ]
+      },
+      {
+        "sentence": "Under these conditions, the neodym- ium(III) concentration in organic phase is *31 mM, which corresponds to the Nd:DGA stoichiometry is 1:3.",
+        "limit_kw": [
+          "\\bunder\\s+these\\s+conditions"
+        ],
+        "relevant_kw": [
+          "stoichiometr"
+        ]
+      },
+      {
+        "sentence": "However, the LOC of nitric acid and neodymium (III) increased in the order of DHDODGA \\ TODGA \\ D2DODGA \\ D3DO DGA.",
+        "limit_kw": [
+          "\\bhowever\\b"
+        ],
+        "relevant_kw": [
+          "TODGA"
+        ]
+      }
+    ]
+  }
+}

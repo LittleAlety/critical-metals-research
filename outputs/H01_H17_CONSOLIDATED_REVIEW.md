@@ -678,6 +678,25 @@ radius」）为模型 `logD = a·(1/r)² + b·(1/r) + c`（**不是事后拟合*
 Gd 被误写为 1.000 Å（实为 0.938）** ⇒ 修正后 RMS 残差由 0.3461 降至 0.2291 log。
 **★ 纪律：离群点先查输入，不是先归因于模型；外部常数表同样需要核查。**
 
+**★★★★★ 2026-12-04 PE-G86/G87：★ 表述须补两条限定**
+
+**★ 限定①（Ellis 2020，印刷正文）**：
+> 「**the magnitude of predicted selectivity pertaining to aqueous-phase systems is
+> consistently larger than in the extraction studies**」
+
+⇒ **ΔΔG_aq(La/Ln) 的 8.8 kcal/mol 是**上界性质**，不可当作实测值。
+
+**★ 限定②（Zhao 2026，「n」的两个含义）**：
+
+| 量 | 含义 | 值 | 条件 |
+|---|---|---|---|
+| **n_struct** | 配合物中的**配体数** | **3**（[Ln·L3]³⁺，配位数 6）| **溶液**（NMR 滴定 / ESI-MS）|
+| **n_slope** | 斜率法的金属:配体比 | **2:1**（**只对 La 陈述**）| **萃取体系** |
+
+原文：「the formation of complexes with **various structures in the extraction system**」
+⇒ **PE-G62 的反算用 n_struct = 3，且反算自校验通过 ⇒ 数值不受影响 ✓**
+⇒ **但该量宜改称「配合物相对于 3 个自由配体的构象重排能（含配位数假设）」**
+
 ### H07 平台位置是否随取代基移动 —— PENDING（★ 形态改变）
 
 **解决了什么**
@@ -812,6 +831,16 @@ analysis**」—— 本项目三条独立发现（n 对酸度不敏感、Tokheim
 **★ 这是本轮最重要的定量边界：物种有影响，但只占约三分之一。**
 
 ---
+
+**★★★★★ 2026-12-04 PE-G86：★ 关键前提获外部印证**
+
+**Stamberga 2020 印刷正文逐字**：
+> 「Here we are **assuming that aggregation and organic-phase nonideality can be neglected
+> in interpretation of the slopes**」
+
+**★ ⇒ 这正是本项目 H08 的关键前提**（「n = 配位数」的解读依赖「萃取剂不聚集」，
+DEC-969/973 要求：凡引用「n = 配位数」必须附带该声明）
+⇒ **外部文献自己明说了这条假设 ⇒ 本项目的执行方式得到印证 ✓**
 
 ### H09 Eu/Gd 反转机制 —— NOT_IDENTIFIABLE
 

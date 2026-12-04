@@ -417,6 +417,16 @@ PM24 的「相改性剂使 Lu/La 变 8× 且内球配位不变」正是「多维
 | **H12 聚集与性能非单调** | **NOT_IDENTIFIABLE（维持；★ 子命题获原文级自证）** | **★ 原文逐字**：「The tendency of self-aggregation increased in the order **THDGA < TODGA < TDDGA < TDdDGA**. **In contrast to this**, the aggregation tendency of acid or Nd(III) extracted organic phase increased in order **TDdDGA < TDDGA < TODGA < THDGA**」⇒ **★ 原文本身用「In contrast to this」指出两方向相反** ⇒ 子命题「结构/条件 → 聚集量与性能量均非单调」由「本项目解读」升级为**原文级自证**；本项目五条排序转录与原文逐条对应无误 |
 | **（全局）** | — | **★ 三条高价值图注限定的核实**：①Stamberga Fig.3 的「>97% 萃取」红线 —— **影响为零**（本项目未转录该图，但风险已登记）；②Ellis Fig.2 的「**CN=9 假设**」—— **影响有限**（本项目用 Zhao 2026 DFT + 自有实验 logD，不依赖其曲线；Shannon 的 CN 约定已在 PE-G62 标注为外部常数）；③Swami Fig.6 的「**THDGA 在 2 M HNO₃ 形成三相**」—— **影响为零**（Figure 6 本身用 3 M；两条排序已分别标注）⇒ **★ 保留长期限定：酸度 ≤ 2 M 的 THDGA 聚集数据不可用** |
 
+#### 判定更新（PE-G86/G87，2026-12-04，DEC-1082~1084）
+
+**★ 「限定语审计」的两条路径（图注 + 正文）已合流并固化。**
+
+| 假说 | 判定 | 依据更新 |
+|---|---|---|
+| **H08 1:2/1:3 物种竞争** | **SUPPORTED_WEAK（★ 前提获外部印证）** | **★ Stamberga 2020 原文自述其解释假设**：「Here we are **assuming that aggregation and organic-phase nonideality can be neglected in interpretation of the slopes**」⇒ **★ 这正是本项目 H08 的关键前提**（DEC-969/973 要求：凡引用「n = 配位数」必须附带该声明）⇒ **外部文献自己明说了这条假设 ⇒ 本项目的执行方式得到印证 ✓** |
+| **H06 收缩增益 vs 应变** | **SUPPORTED_WEAK（★ 表述须补两条限定）** | **★ 限定①**：Ellis 原文「**the magnitude of predicted selectivity pertaining to aqueous-phase systems is consistently larger than in the extraction studies**」⇒ **ΔΔG_aq 的 8.8 kcal/mol 是上界性质**，不可当作实测；**★ 限定②**：Zhao 2026 的「n」有两个含义（**n_struct = 3**（溶液，[Ln·L3]³⁺）／**n_slope = 2:1**（萃取体系，只对 La 陈述））⇒ PE-G62 的反算用 n_struct=3 **不受影响 ✓**（反算自校验仍通过），但该量宜改称「**配合物相对于 3 个自由配体的构象重排能（含配位数假设）**」 |
+| **Ravi 2016 的引用** | — | **★ 限定**：原文「the distribution ratios are compared **only in the acidity range 0.1 M to 3 M**」⇒ 本项目引用其 3 M 数据在区间内 ✓ |
+
 #### 新增可引用事实（不改变判定，但可供后续引用）
 
 | 事实 | 数值 | 来源 |
