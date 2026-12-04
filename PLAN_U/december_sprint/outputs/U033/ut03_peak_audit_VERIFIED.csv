@@ -1,0 +1,11 @@
+﻿diluent,sf_pair,sequence,max_position,n_internal_peaks,P_conservative,verdict
+Solvent 70,SF_Dy_Nd,"39.0 → 6.2 → 4.8 → 4.4 → 2.5",leftmost,0,,NOT_SIGNIFICANT
+Solvent 70,SF_Dy_Pr,"51.7 → 9.0 → 5.0 → 5.0 → 2.7",leftmost,0,,NOT_SIGNIFICANT
+Hexane,SF_Dy_Nd,"30.8 → 9.2 → 3.6 → 1.4 → 1.5",leftmost,0,,NOT_SIGNIFICANT
+Hexane,SF_Dy_Pr,"37.7 → 10.4 → 4.2 → 1.5 → 1.6",leftmost,0,,NOT_SIGNIFICANT
+1-Octanol,SF_Dy_Nd,"30.0 → 11.7 → 4.2 → 2.5 → 2.5",leftmost,0,,NOT_SIGNIFICANT
+1-Octanol,SF_Dy_Pr,"26.3 → 12.9 → 3.9 → 2.6 → 2.3",leftmost,0,,NOT_SIGNIFICANT
+Cyclohexanone,SF_Dy_Nd,"14.4 → 11.8 → 12.1 → 3.8 → 1.8",leftmost,1,-0.0221,NOT_SIGNIFICANT
+Cyclohexanone,SF_Dy_Pr,"14.2 → 7.3 → 4.9 → 1.8 → 1.4",leftmost,0,,NOT_SIGNIFICANT
+Toluene,SF_Dy_Nd,"14.0 → 18.4 → 14.2 → 7.4 → 2.2",internal,1,0.0904,SIGNIFICANT
+Toluene,SF_Dy_Pr,"13.2 → 20.0 → 15.8 → 7.7 → 2.3",internal,1,0.0685,SIGNIFICANT

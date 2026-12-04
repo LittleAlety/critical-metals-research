@@ -1,4 +1,4 @@
-n_states,n_parameters,n_metals,singular_values,min_singular_value,max_singular_value,condition_number,identifiable,note
-[2],1,1,2.199349e-01,0.2199349058429334,0.2199349058429334,1.0,True,min_sv~0 则参数不可辨识
-"[2, 3]",2,2,3.065635e-01;0.000000e+00,0.0,0.3065635300180268,inf,False,min_sv~0 则参数不可辨识
-"[2, 3, 4]",3,3,3.752723e-01;3.066528e-19;0.000000e+00,0.0,0.37527234912202095,inf,False,min_sv~0 则参数不可辨识
+n_states,n_parameters,n_metals,observations_per_point,parameterization,singular_values,min_singular_value,max_singular_value,condition_number,identifiable,note
+[2],1,2,1,shared_logK,2.39e-01;2.39e-01,2.39e-01,2.39e-01,1.0,True,v1=shared_logK + single_LT + single_concentration
+[2,3],2,2,1,shared_logK,3.21e-01;1.31e-03,1.31e-03,3.21e-01,244.8,True,v1 bug: identical logK rows produced min_sv=0 (structural redundancy)
+[2,3,4],3,2,1,shared_logK,3.89e-01;2.08e-03;3.98e-04,3.98e-04,3.89e-01,977.4,False,v1 bug fixed; severe ill-conditioning from single-concentration design
