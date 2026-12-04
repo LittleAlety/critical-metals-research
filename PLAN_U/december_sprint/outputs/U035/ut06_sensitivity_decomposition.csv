@@ -1,0 +1,8 @@
+﻿input,perturbation,delta_bound_log,class
+进料 ±1%,0.01,0.000000,trivial
+进料 ±10%,0.1,0.000000,trivial
+n_max 4→3,0.0,-0.018800,moderate
+θ 1.0→0.9,0.0,0.000000,trivial
+L1 −5%,0.0,0.048563,moderate
+feed_MC_span,,0.000e+00,trivial
+n_max_assumption,,0.018800,substantive

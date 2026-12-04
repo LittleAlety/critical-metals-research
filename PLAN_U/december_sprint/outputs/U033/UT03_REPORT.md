@@ -85,7 +85,38 @@ This contrasts with the endpoint maxima at 0.01 M, where:
 - Error bars in the source table are asymmetric or single-valued; the audit uses the provided `err` as symmetric for conservatism.
 - The 2 peaks occur only in Toluene; whether this reflects a real chemical effect (e.g., aromatic diluent behavior) or sample variation cannot be determined from this dataset alone.
 
-## 8. Files
+## 8. Caveats
+
+- The audit treats each diluent×pair as one series; no cross-series pooling was performed.
+- Error bars in the source table are asymmetric or single-valued; the audit uses the provided `err` as symmetric for conservatism.
+- The 2 peaks occur only in Toluene; whether this reflects a real chemical effect (e.g., aromatic diluent behavior) or sample variation cannot be determined from this dataset alone.
+
+## 9. Robustness Check: Cyclohexanone Dy/Nd
+
+**Question**: If the error at the 0.1 M candidate peak (SF = 12.1) were smaller than the reported ±0.6, could it become significant?
+
+**Answer**: No. The peak is **structurally impossible** to declare significant under the conservative criterion, regardless of its error magnitude.
+
+**Reasoning**:
+```
+P_vs_left = log10( (12.1 − e_peak) / (11.8 + 0.3) )
+         = log10( (12.1 − e_peak) / 12.1 )
+```
+
+For `P_vs_left > 0`, we require:
+```
+(12.1 − e_peak) / 12.1 > 1
+⇒ 12.1 − e_peak > 12.1
+⇒ e_peak < 0
+```
+
+This is impossible for any non‑negative error. Even with **zero error** (`e_peak = 0`), the ratio is exactly 1.0, giving `P = 0` (not > 0).
+
+**Conclusion**: The Cyclohexanone Dy/Nd candidate at 0.1 M **cannot** be rescued by assuming a smaller peak error. The binding constraint is the **left neighbor's upper bound** (`11.8 + 0.3 = 12.1`), which equals the peak's nominal value. To achieve significance, the peak's central value would need to **exceed 12.1**, or the left neighbor's central value would need to be lower.
+
+**Robustness verdict**: The `NOT_SIGNIFICANT` classification for this series is **robust to any error assumption**.
+
+## 10. Files
 
 - `ut03_peak_audit.csv` — pointwise and conservative P values for all 10 series, with `max_position` column distinguishing endpoint maxima from internal peaks
 - `UT03_REPORT.md` — this document
