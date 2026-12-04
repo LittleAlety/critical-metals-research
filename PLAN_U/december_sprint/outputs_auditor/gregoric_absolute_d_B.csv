@@ -1,89 +1,89 @@
-﻿metal,panel,logD_measured,x_px,y_px,status
-Nd,Nd,-0.371,284.1,190.5,digitized
-Nd,Nd,-0.898,284.1,202.9,digitized
-Nd,Nd,-0.145,284.1,185.1,digitized
-Nd,Nd,-0.828,284.1,201.2,digitized
-Nd,Nd,-0.149,284.1,185.3,digitized
-Nd,Nd,1.286,354.9,151.4,digitized
-Nd,Nd,1.262,354.9,152.0,digitized
-Nd,Nd,0.455,354.9,171.0,digitized
-Nd,Nd,1.654,354.9,142.8,digitized
-Nd,Nd,0.449,354.9,171.1,digitized
-Nd,Nd,2.381,385.4,125.6,digitized
-Nd,Nd,1.335,385.4,150.3,digitized
-Nd,Nd,2.209,385.4,129.7,digitized
-Nd,Nd,1.257,385.4,152.1,digitized
-Nd,Nd,2.634,385.5,119.7,digitized
-Nd,Nd,2.654,415.9,119.2,digitized
-Nd,Nd,2.36,415.9,126.1,digitized
-Nd,Nd,2.857,415.9,114.4,digitized
-Nd,Nd,3.007,415.9,110.9,digitized
-Nd,Nd,2.016,415.9,134.2,digitized
-Nd,Nd,2.696,445.9,118.2,digitized
-Nd,Nd,2.828,446.4,115.1,digitized
-Nd,Nd,2.016,446.4,134.2,digitized
-Nd,Nd,3.002,446.4,111.0,digitized
-Nd,Nd,2.865,446.4,114.2,digitized
-Nd,Nd,4.096,490.3,85.2,digitized
-Nd,Nd,4.873,491.4,66.9,digitized
-Nd,Nd,2.669,491.4,118.9,digitized
-Nd,Nd,3.404,491.4,101.5,digitized
-Nd,Nd,1.934,491.4,136.2,digitized
-Pr,Pr,-0.968,285.7,425.6,digitized
-Pr,Pr,-1.357,286.1,436.9,digitized
-Pr,Pr,-1.3,286.1,435.2,digitized
-Pr,Pr,-0.589,286.1,414.6,digitized
-Pr,Pr,-0.692,286.1,417.5,digitized
-Pr,Pr,0.83,357.2,373.4,digitized
-Pr,Pr,0.037,357.3,396.4,digitized
-Pr,Pr,1.373,357.3,357.6,digitized
-Pr,Pr,1.238,357.3,361.5,digitized
-Pr,Pr,0.036,357.3,396.4,digitized
-Pr,Pr,2.244,387.9,332.3,digitized
-Pr,Pr,1.019,388.0,367.9,digitized
-Pr,Pr,2.467,388.0,325.8,digitized
-Pr,Pr,1.019,388.0,367.9,digitized
-Pr,Pr,2.466,388.0,325.9,digitized
-Pr,Pr,2.395,418.6,327.9,digitized
-Pr,Pr,2.205,418.7,333.4,digitized
-Pr,Pr,2.94,418.7,312.1,digitized
-Pr,Pr,1.818,418.7,344.7,digitized
-Pr,Pr,2.909,449.4,313.0,digitized
-Pr,Pr,2.591,449.4,322.2,digitized
-Pr,Pr,2.724,449.4,318.4,digitized
-Pr,Pr,1.866,449.4,343.3,digitized
-Pr,Pr,3.534,489.3,294.8,digitized
-Pr,Pr,2.378,489.6,328.4,digitized
-Pr,Pr,4.091,489.6,278.7,digitized
-Pr,Pr,1.805,489.7,345.1,digitized
-Pr,Pr,2.948,489.7,311.9,digitized
-Dy,Dy,0.444,283.4,624.9,digitized
-Dy,Dy,0.626,283.4,618.4,digitized
-Dy,Dy,0.209,283.4,633.3,digitized
-Dy,Dy,-0.178,283.4,647.2,digitized
-Dy,Dy,-0.323,283.4,652.4,digitized
-Dy,Dy,1.816,351.2,575.6,digitized
-Dy,Dy,2.069,351.2,566.5,digitized
-Dy,Dy,0.918,351.2,607.9,digitized
-Dy,Dy,1.162,351.2,599.1,digitized
-Dy,Dy,2.437,351.2,553.4,digitized
-Dy,Dy,3.082,380.3,530.2,digitized
-Dy,Dy,2.239,380.3,560.4,digitized
-Dy,Dy,1.448,380.4,588.9,digitized
-Dy,Dy,3.36,380.4,520.2,digitized
-Dy,Dy,3.262,380.4,523.7,digitized
-Dy,Dy,3.26,409.6,523.8,digitized
-Dy,Dy,3.288,409.6,522.8,digitized
-Dy,Dy,3.261,409.6,523.8,digitized
-Dy,Dy,3.319,409.6,521.7,digitized
-Dy,Dy,2.207,409.6,561.6,digitized
-Dy,Dy,3.312,438.6,521.9,digitized
-Dy,Dy,3.25,438.7,524.2,digitized
-Dy,Dy,3.274,438.8,523.3,digitized
-Dy,Dy,2.207,438.8,561.6,digitized
-Dy,Dy,3.197,438.8,526.0,digitized
-Dy,Dy,3.503,468.8,515.1,digitized
-Dy,Dy,1.979,469.1,569.8,digitized
-Dy,Dy,2.49,469.1,551.4,digitized
-Dy,Dy,4.024,469.1,496.4,digitized
-Dy,Dy,2.986,470.2,533.6,digitized
+record_id,source_id,experiment_id,metal,ligand_M,diluent,temperature_K,phase_ratio_org_aq,D_value,D_type,uncertainty_type,uncertainty_value,lower,upper,data_status,figure_table,page,extractor,reviewer,raw_file_sha256,notes
+G3_B_001,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Nd,0.01118922481955243,UNASSIGNED,298,1.0,0.1191,D,digitization,0.7638,-0.6447,0.8829,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_002,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Nd,0.01118922481955243,UNASSIGNED,298,1.0,0.0325,D,digitization,0.7638,-0.7313,0.7963,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_003,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Nd,0.01118922481955243,UNASSIGNED,298,1.0,0.2098,D,digitization,0.7638,-0.554,0.9736,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_004,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Nd,0.01118922481955243,UNASSIGNED,298,1.0,0.0388,D,digitization,0.7638,-0.725,0.8026,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_005,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Nd,0.01118922481955243,UNASSIGNED,298,1.0,0.2054,D,digitization,0.7638,-0.5584,0.9692,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_006,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Nd,0.05269871189967232,UNASSIGNED,298,1.0,7.1732,D,digitization,1.1378,6.0354,8.311,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_007,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Nd,0.05269871189967232,UNASSIGNED,298,1.0,6.736,D,digitization,1.1378,5.5982,7.8738,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_008,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Nd,0.05269871189967232,UNASSIGNED,298,1.0,0.9196,D,digitization,1.1378,-0.2182,2.0574,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_009,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Nd,0.05269871189967232,UNASSIGNED,298,1.0,17.6667,D,digitization,1.1378,16.5289,18.8045,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_010,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Nd,0.05269871189967232,UNASSIGNED,298,1.0,0.91,D,digitization,1.1378,-0.2278,2.0478,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_011,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Nd,0.10275429881178112,UNASSIGNED,298,1.0,107.162,D,digitization,1.2238,105.9382,108.3858,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_012,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Nd,0.10275429881178112,UNASSIGNED,298,1.0,8.0497,D,digitization,1.2238,6.8259,9.2735,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_013,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Nd,0.10275429881178112,UNASSIGNED,298,1.0,69.7305,D,digitization,1.2238,68.5067,70.9543,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_014,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Nd,0.10275429881178112,UNASSIGNED,298,1.0,6.6658,D,digitization,1.2238,5.442,7.8896,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_015,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Nd,0.10296746007038335,UNASSIGNED,298,1.0,198.879,D,digitization,,,,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_016,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Nd,0.20030878652699918,UNASSIGNED,298,1.0,209.5788,D,digitization,0.8333,208.7455,210.4121,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_017,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Nd,0.20030878652699918,UNASSIGNED,298,1.0,101.691,D,digitization,0.8333,100.8577,102.5243,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_018,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Nd,0.20030878652699918,UNASSIGNED,298,1.0,346.5988,D,digitization,0.8333,345.7655,347.4321,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_019,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Nd,0.20030878652699918,UNASSIGNED,298,1.0,500.1902,D,digitization,0.8333,499.3569,501.0235,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_020,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Nd,0.20030878652699918,UNASSIGNED,298,1.0,43.5109,D,digitization,0.8333,42.6776,44.3442,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_021,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Nd,0.38627802301149583,UNASSIGNED,298,1.0,232.7362,D,digitization,,,,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_022,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Nd,0.39057100569375647,UNASSIGNED,298,1.0,322.0812,D,digitization,0.9395,321.1417,323.0207,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_023,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Nd,0.39057100569375647,UNASSIGNED,298,1.0,43.5109,D,digitization,0.9395,42.5714,44.4504,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_024,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Nd,0.39057100569375647,UNASSIGNED,298,1.0,494.9753,D,digitization,0.9395,494.0358,495.9148,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_025,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Nd,0.39057100569375647,UNASSIGNED,298,1.0,353.9406,D,digitization,0.9395,353.0011,354.8801,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_026,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Nd,1.02093948370768,UNASSIGNED,298,1.0,7394.5569,D,digitization,,,,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_027,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Nd,1.0459236904631684,UNASSIGNED,298,1.0,50334.5489,D,digitization,2.6402,50331.9087,50337.1891,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_028,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Nd,1.0459236904631684,UNASSIGNED,298,1.0,216.273,D,digitization,2.6402,213.6328,218.9132,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_029,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Nd,1.0459236904631684,UNASSIGNED,298,1.0,1339.65,D,digitization,2.6402,1337.0098,1342.2902,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_030,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Nd,1.0459236904631684,UNASSIGNED,298,1.0,35.2829,D,digitization,2.6402,32.6427,37.9231,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_031,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Pr,0.009919733392390818,UNASSIGNED,298,1.0,0.1084,D,digitization,,,,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_032,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Pr,0.010009214583192958,UNASSIGNED,298,1.0,0.0462,D,digitization,0.748,-0.7018,0.7942,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_033,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Pr,0.010009214583192958,UNASSIGNED,298,1.0,0.0525,D,digitization,0.748,-0.6955,0.8005,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_034,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Pr,0.010009214583192958,UNASSIGNED,298,1.0,0.249,D,digitization,0.748,-0.499,0.997,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_035,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Pr,0.010009214583192958,UNASSIGNED,298,1.0,0.2,D,digitization,0.748,-0.548,0.948,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_036,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Pr,0.049888448746001214,UNASSIGNED,298,1.0,5.6011,D,digitization,,,,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_037,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Pr,0.05000345349769786,UNASSIGNED,298,1.0,0.985,D,digitization,1.3724,-0.3874,2.3574,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_038,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Pr,0.05000345349769786,UNASSIGNED,298,1.0,18.485,D,digitization,1.3724,17.1126,19.8574,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_039,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Pr,0.05000345349769786,UNASSIGNED,298,1.0,13.7665,D,digitization,1.3724,12.3941,15.1389,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_040,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Pr,0.05000345349769786,UNASSIGNED,298,1.0,0.985,D,digitization,1.3724,-0.3874,2.3574,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_041,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Pr,0.09981596274917244,UNASSIGNED,298,1.0,125.0676,D,digitization,,,,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_042,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Pr,0.10004606230728402,UNASSIGNED,298,1.0,8.4876,D,digitization,1.5617,6.9259,10.0493,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_043,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Pr,0.10004606230728402,UNASSIGNED,298,1.0,204.3946,D,digitization,1.5617,202.8329,205.9563,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_044,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Pr,0.10004606230728402,UNASSIGNED,298,1.0,8.4876,D,digitization,1.5617,6.9259,10.0493,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_045,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Pr,0.10004606230728402,UNASSIGNED,298,1.0,202.8558,D,digitization,1.5617,201.2941,204.4175,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_046,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Pr,0.19971008660281853,UNASSIGNED,298,1.0,174.401,D,digitization,,,,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_047,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Pr,0.20017046589899598,UNASSIGNED,298,1.0,115.0916,D,digitization,1.0648,114.0268,116.1564,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_048,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Pr,0.20017046589899598,UNASSIGNED,298,1.0,575.5617,D,digitization,1.0648,574.4969,576.6265,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_049,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Pr,0.20017046589899598,UNASSIGNED,298,1.0,48.999,D,digitization,1.0648,47.9342,50.0638,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_050,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Pr,0.4004976757121592,UNASSIGNED,298,1.0,537.7181,D,digitization,0.8533,536.8648,538.5714,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_051,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Pr,0.4004976757121592,UNASSIGNED,298,1.0,268.2985,D,digitization,0.8533,267.4452,269.1518,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_052,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Pr,0.4004976757121592,UNASSIGNED,298,1.0,357.5454,D,digitization,0.8533,356.6921,358.3987,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_053,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Pr,0.4004976757121592,UNASSIGNED,298,1.0,54.4671,D,digitization,0.8533,53.6138,55.3204,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_054,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Pr,0.9865066110230981,UNASSIGNED,298,1.0,2127.4701,D,digitization,,,,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_055,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Pr,0.9933447481708257,UNASSIGNED,298,1.0,167.9343,D,digitization,2.2607,165.6736,170.195,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_056,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Pr,0.9933447481708257,UNASSIGNED,298,1.0,7182.11,D,digitization,2.2607,7179.8493,7184.3707,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_057,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Pr,0.995405417351527,UNASSIGNED,298,1.0,47.54,D,digitization,1.5101,46.0299,49.0501,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_058,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Pr,0.995405417351527,UNASSIGNED,298,1.0,584.3267,D,digitization,1.5101,582.8166,585.8368,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_059,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Dy,0.009990793899844619,UNASSIGNED,298,1.0,6.2538,D,digitization,0.6123,5.6415,6.8661,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_060,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Dy,0.009990793899844619,UNASSIGNED,298,1.0,8.6489,D,digitization,0.6123,8.0366,9.2612,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_061,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Dy,0.009990793899844619,UNASSIGNED,298,1.0,4.1131,D,digitization,0.6123,3.5008,4.7254,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_062,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Dy,0.009990793899844619,UNASSIGNED,298,1.0,2.0561,D,digitization,0.6123,1.4438,2.6684,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_063,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Dy,0.009990793899844619,UNASSIGNED,298,1.0,1.5863,D,digitization,0.6123,0.974,2.1986,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_064,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Dy,0.049934418872134984,UNASSIGNED,298,1.0,73.1422,D,digitization,0.9615,72.1807,74.1037,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_065,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Dy,0.049934418872134984,UNASSIGNED,298,1.0,115.1618,D,digitization,0.9615,114.2003,116.1233,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_066,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Dy,0.049934418872134984,UNASSIGNED,298,1.0,14.6025,D,digitization,0.9615,13.641,15.564,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_067,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Dy,0.049934418872134984,UNASSIGNED,298,1.0,22.6501,D,digitization,0.9615,21.6886,23.6116,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_068,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Dy,0.049934418872134984,UNASSIGNED,298,1.0,221.3625,D,digitization,0.9615,220.401,222.324,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_069,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Dy,0.09963226419544176,UNASSIGNED,298,1.0,704.2124,D,digitization,0.9067,703.3057,705.1191,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_070,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Dy,0.09963226419544176,UNASSIGNED,298,1.0,156.1196,D,digitization,0.9067,155.2129,157.0263,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_071,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Dy,0.09986194028465248,UNASSIGNED,298,1.0,37.6738,D,digitization,1.643,36.0308,39.3168,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_072,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Dy,0.09986194028465248,UNASSIGNED,298,1.0,1159.6887,D,digitization,1.643,1158.0457,1161.3317,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_073,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Dy,0.09986194028465248,UNASSIGNED,298,1.0,973.9086,D,digitization,1.643,972.2656,975.5516,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_074,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Dy,0.19971008660281853,UNASSIGNED,298,1.0,969.0626,D,digitization,0.7334,968.3292,969.796,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_075,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Dy,0.19971008660281853,UNASSIGNED,298,1.0,1018.628,D,digitization,0.7334,1017.8946,1019.3614,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_076,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Dy,0.19971008660281853,UNASSIGNED,298,1.0,969.0626,D,digitization,0.7334,968.3292,969.796,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_077,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Dy,0.19971008660281853,UNASSIGNED,298,1.0,1076.083,D,digitization,0.7334,1075.3496,1076.8164,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_078,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Dy,0.19971008660281853,UNASSIGNED,298,1.0,147.0486,D,digitization,0.7334,146.3152,147.782,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_079,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Dy,0.39746601445763646,UNASSIGNED,298,1.0,1065.4008,D,digitization,,,,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_080,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Dy,0.3983822682488352,UNASSIGNED,298,1.0,949.9184,D,digitization,,,,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_081,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Dy,0.3993006342231625,UNASSIGNED,298,1.0,993.5362,D,digitization,0.9076,992.6286,994.4438,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_082,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Dy,0.3993006342231625,UNASSIGNED,298,1.0,147.0486,D,digitization,0.9076,146.141,147.9562,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_083,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Dy,0.3993006342231625,UNASSIGNED,298,1.0,868.3434,D,digitization,0.9076,867.4358,869.251,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_084,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Dy,0.8137668607787871,UNASSIGNED,298,1.0,1495.6387,D,digitization,,,,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_085,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Dy,0.8195963204818459,UNASSIGNED,298,1.0,97.6828,D,digitization,1.6216,96.0612,99.3044,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_086,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Dy,0.8195963204818459,UNASSIGNED,298,1.0,244.586,D,digitization,1.6216,242.9644,246.2076,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_087,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Dy,0.8195963204818459,UNASSIGNED,298,1.0,3801.363,D,digitization,1.6216,3799.7414,3802.9846,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
+G3_B_088,chalmers520335_TODGA_SF,Gergoric2017_Fig3,Dy,0.8413951416451951,UNASSIGNED,298,1.0,594.3562,D,digitization,,,,extracted,Fig.3,7,t28_auditor,t28_independent,N/A,Independent digitization by t28 (auditor). Calibration verified from text-layer ticks. Y-axis scale differs per panel.
