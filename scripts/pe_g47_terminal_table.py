@@ -168,11 +168,15 @@ ROWS = [
      "Swami 2018「organic phases and metal ions do not aggregate」；"
      "Mowafy 2014「neglecting the aggregation of the TDDGA, the slopes … can be taken as "
      "stoichiometric numbers」（附「活度系数近 1」仅在稀酸成立）"
-     "⑦ **★★ n 不是结构常数（PE-G110，DEC-1115/1116）**：Kajan 2021 —— "
+     "⑦ **★★★ 逐元素的 n 改变（PE-G132，DEC-1147）**：d1ra07020g 明述"
+     "「slopes of **La, Ce, and Pr are all around 2 ⇒ 1:2**；**other lanthanides around 3 ⇒ 1:3**」"
+     "⇒ **同一配体（Lᴵᴵ）、同一介质、同一酸度、同一 [L]，仅因金属不同，化学计量从 1:2 变 1:3** "
+     "（限定：只对 Lᴵᴵ 明说；Lᴵ 侧为引自 ref 16 的转引）"
+     "⑧ **★★ n 不是结构常数（PE-G110，DEC-1115/1116）**：Kajan 2021 —— "
      "同一 TODGA / 同一 4 M HNO₃ / 同一 298 K，**只换稀释剂，n 从 2.43 变到 3.70（1.52×）**；"
      "且 **n 的金属依赖性随稀释剂出现/消失**（n(Eu)−n(Am)：烷烃 +0.02 在噪声内、"
      "仲醇 +0.35 远超不确定度）"
-     "⑧ **★ 最终立场（DEC-1117）**：**n 既不是配位数（依赖不聚集前提），也不是结构常数"
+     "⑨ **★ 最终立场（DEC-1117）**：**n 既不是配位数（依赖不聚集前提），也不是结构常数"
      "（依赖稀释剂，1.52×）⇒ n 只能作为「该介质下的表观化学计量」使用，不可跨介质迁移**；"
      "**但 H08 的核心不受损** —— 其断言是「物种分布随条件改变」，而 n 从 2.43 到 3.70 正是该点的标志",
      "C437,C559,C590,C591,C592",
