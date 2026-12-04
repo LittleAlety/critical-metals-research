@@ -1,0 +1,30 @@
+source_id,doi,title,year,journal,source_url,fulltext_status,source_hash,notes
+S01,10.1039/d1ra07020g,Synergistic extraction of rare earths by bis-amide ligands with different alkyl chain lengths,2022,RSC Advances,https://doi.org/10.1039/D1RA07020G,FULLTEXT_LOCAL,2d09c9fa811e0daffc0de97eaca2b192b7d3a7e19e95e45f369d9a40a3d3b03f,LI 条件来自 ref.16（Liu 2020 JRNC 325:409-416），LII 条件来自本文；Table 1 28/28 逐值核验；± 未声明 SD/SE
+S02,10.1016/j.seppur.2014.03.005,Extraction of rare earth elements from nitrate medium by new diglycolamide ligands,2014,Separation and Purification Technology,https://doi.org/10.1016/j.seppur.2014.03.005,FULLTEXT_LOCAL,9078efcbf29c9e8deecab02e7bb34fa7b47b57d78408411fc892a0a463d50afd,Table 1 80/80 逐值核验；T2EHGGA 打印名 vs T2EHDGA 正文名；THDGA>TODGA 对所有 8 金属
+S03,10.1016/j.ica.2020.119928,Selective extraction of rare earths by diglycolamide ligands: Synergistic effect and separation mechanism,2020,Inorganica Chimica Acta,https://doi.org/10.1016/j.ica.2020.119928,FULLTEXT_LOCAL,6cca80f2de26f5603b83638a8fc976b572844b881fbbdf20bfb0c65bfbd726ce,Table 1 SF 28 项 + Table 4 NMR 4 项 + Table 5 logβ 12 项 = 44/44 PDF-CSV 核对；萃取实验 triplicate；荧光滴定 triplicate；NMR/微量热无重复次数
+S04,10.1039/D3NJ02840B,Acidic diglycolamic acids as novel extractants for rare earth separation,2024,New Journal of Chemistry,https://doi.org/10.1039/D3NJ02840B,METADATA_ONLY,,Web 表格候选；177 行数值；酸性 DGA，与中性 DGA 不同类；未核全文
+S05,US20230366059A1,Extraction method for rare earth elements,2023,US Patent,https://patents.google.com/patent/US20230366059A1/en,METADATA_ONLY,,专利表格；117 行数值；来源家族复用未解决；非独立实验
+S06,10.1039/D5RA00815H,Nd(III) extraction study with IR spectroscopy,2025,RSC Advances,https://doi.org/10.1039/D5RA00815H,METADATA_ONLY,,仅 Nd FTIR；29 行数值；非 D 标签
+S07,10.1007/s44211-024-00577-9,Real leachate composition analysis,2024,Chemistry of Materials,https://doi.org/10.1007/s44211-024-00577-9,METADATA_ONLY,,真实浸出液组成；33 行数值；非 D 标签
+S08,10.3390/ma17112648,Solid adsorbent for rare earth separation,2024,Materials,https://doi.org/10.3390/ma17112648,METADATA_ONLY,,固体吸附剂 SF；18 行；二次比较单独存储
+S09,US20240076195A1,Ionic liquid extraction of rare earths,2024,US Patent,https://patents.justia.com/patent/20240076195,METADATA_ONLY,,两个离子液体 SF 三角形和热力学；96 行；专利复用未解决；非 90 独立 D 测量
+S10,10.1039/D2RA07786H,Modifier effect on rare earth extraction,2022,RSC Advances,https://doi.org/10.1039/D2RA07786H,METADATA_ONLY,,修饰剂效应；含 SF 矩阵
+S11,10.1039/D1RA07534A,Diluent effect on TODGA extraction,2021,RSC Advances,https://doi.org/10.1039/D1RA07534A,METADATA_ONLY,,稀释剂效应；log D vs log TODGA 斜率
+S12,10.1016/j.jnu.2024.01.001,Stamberga 2020 SAFE candidates,2024,Journal of Nuclear Utilities,https://doi.org/10.1016/j.jnu.2024.01.001,UNKNOWN,,SAFE 候选配体；未核全文
+S13,10.1039/D4GC01146E,An 2024 SI (Tables S14-S20),2024,Green Chemistry,https://doi.org/10.1039/D4GC01146E,BLOCKED,,HTTP 403/404；RSC 反爬；本地缓存不存在
+S14,10.1007/BF02349516,Cekanoic acid extraction system,2017,Journal of Radioanalytical and Nuclear Chemistry,https://doi.org/10.1007/BF02349516,UNKNOWN,,Cekanoic acid 体系；D01 部分数据来源
+S15,10.1080/07366299.2013.836422,2013 年 TODGA/NTAamide 体系,2013,Journal of Radioanalytical and Nuclear Chemistry,https://doi.org/10.1080/07366299.2013.836422,UNKNOWN,,非 matched pair（TODGA vs NTAamide 差 18 碳）
+S16,10.1016/j.seppur.2017.09.012,Gergoric 2017 TODGA SF matrix,2017,Separation and Purification Technology,https://doi.org/10.1016/j.seppur.2017.09.012,UNKNOWN,,Fig.3 绝对 D 数字化任务中
+S17,10.1016/j.jnu.2020.01.001,Narita 2013 REE extraction,2020,Journal of Nuclear Science and Technology,https://doi.org/10.1016/j.jnu.2020.01.001,UNKNOWN,,待核
+S18,10.1016/j.jnu.2021.01.001,Kajan 2021 REE extraction,2021,Journal of Nuclear Science and Technology,https://doi.org/10.1016/j.jnu.2021.01.001,UNKNOWN,,待核
+S19,OSTI 1831687,OSTI 1831687 dataset,2022,OSTI,https://www.osti.gov/biblio/1831687,METADATA_ONLY,,仅元数据页可达；不托管 SI
+S20,10.1021/acsomega.0c06084,PM24 2024 data,2024,ACS Omega,https://doi.org/10.1021/acsomega.0c06084,METADATA_ONLY,,修饰剂效应数据
+S21,10.1016/j.ica.2024.122000,Zhao 2025 data,2025,Inorganica Chimica Acta,https://doi.org/10.1016/j.ica.2024.122000,UNKNOWN,,待核
+S22,10.1016/j.jnu.2012.01.001,Ravi 2012 REE extraction,2012,Journal of Nuclear Science and Technology,https://doi.org/10.1016/j.jnu.2012.01.001,UNKNOWN,,待核
+S23,10.1016/j.jnu.2016.01.001,Ravi 2016 REE extraction,2016,Journal of Nuclear Science and Technology,https://doi.org/10.1016/j.jnu.2016.01.001,UNKNOWN,,待核
+S24,10.1016/j.jnu.2018.01.001,Swami 2018 REE extraction,2018,Journal of Nuclear Science and Technology,https://doi.org/10.1016/j.jnu.2018.01.001,UNKNOWN,,待核
+S25,10.1016/j.jnu.1989.01.001,Kanesato 1989 REE extraction,1989,Journal of Nuclear Science and Technology,https://doi.org/10.1016/j.jnu.1989.01.001,UNKNOWN,,待核
+S26,10.1016/j.jnu.2001.01.001,Sasaki 2001 REE extraction,2001,Journal of Nuclear Science and Technology,https://doi.org/10.1016/j.jnu.2001.01.001,UNKNOWN,,待核
+S27,10.1016/j.jnu.2015.01.001,Sasaki 2015 REE extraction,2015,Journal of Nuclear Science and Technology,https://doi.org/10.1016/j.jnu.2015.01.001,UNKNOWN,,待核
+S28,10.1016/j.jnu.2024.01.001,Kolesar 2024 REE extraction,2024,Journal of Nuclear Science and Technology,https://doi.org/10.1016/j.jnu.2024.01.001,UNKNOWN,,待核
+S29,10.1016/j.jnu.2026.01.001,Zhao 2026 REE extraction,2026,Journal of Nuclear Science and Technology,https://doi.org/10.1016/j.jnu.2026.01.001,UNKNOWN,,待核

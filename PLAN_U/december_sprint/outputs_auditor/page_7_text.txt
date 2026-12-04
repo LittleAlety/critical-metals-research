@@ -1,0 +1,87 @@
+-2.5
+-1.5
+-0.5
+0.5
+1.5
+2.5
+3.5
+4.5
+-2.5
+-2.0
+-1.5
+-1.0
+-0.5
+0.0
+log D
+log [TODGA] / mol/L
+Nd
+Hexane
+Solvent 70
+Cyclohexanone
+1-Octanol
+Toluene
+-1.5
+-1.0
+-0.5
+0.0
+0.5
+1.0
+1.5
+2.0
+2.5
+3.0
+3.5
+-2.5
+-2.0
+-1.5
+-1.0
+-0.5
+0.0
+log D
+log [TODGA] / mol/L
+Pr
+Hexane
+Solvent 70
+Cyclohexanone
+1-Octanol
+Toluene
+0.0
+0.5
+1.0
+1.5
+2.0
+2.5
+3.0
+3.5
+-2.5
+-2.0
+-1.5
+-1.0
+-0.5
+0.0
+log D
+log [TODGA] / mol/L
+Dy
+Hexane
+Solvent 70
+Cyclohexanone
+1-Octanol
+Toluene
+(a)
+(b)
+(c)
+Fig. 3 The dependence of the
+distribution ratios of Dy, Nd,
+and Pr after extraction on
+TODGA concentration Solvent
+70, hexane, 1-octanol,
+cyclohexanone, and toluene.
+The organic-to-aqueous phase
+ratio was kept at 1:1 and the
+temperature at 25 ± 1 C. The
+aqueous phase used was
+4000 mgL-1 of the magnet
+leached in 3 M HNO3
+J. Sustain. Metall. (2017) 3:638–645
+643
+123
