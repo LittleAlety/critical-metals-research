@@ -427,6 +427,13 @@ PM24 的「相改性剂使 Lu/La 变 8× 且内球配位不变」正是「多维
 | **H06 收缩增益 vs 应变** | **SUPPORTED_WEAK（★ 表述须补两条限定）** | **★ 限定①**：Ellis 原文「**the magnitude of predicted selectivity pertaining to aqueous-phase systems is consistently larger than in the extraction studies**」⇒ **ΔΔG_aq 的 8.8 kcal/mol 是上界性质**，不可当作实测；**★ 限定②**：Zhao 2026 的「n」有两个含义（**n_struct = 3**（溶液，[Ln·L3]³⁺）／**n_slope = 2:1**（萃取体系，只对 La 陈述））⇒ PE-G62 的反算用 n_struct=3 **不受影响 ✓**（反算自校验仍通过），但该量宜改称「**配合物相对于 3 个自由配体的构象重排能（含配位数假设）**」 |
 | **Ravi 2016 的引用** | — | **★ 限定**：原文「the distribution ratios are compared **only in the acidity range 0.1 M to 3 M**」⇒ 本项目引用其 3 M 数据在区间内 ✓ |
 
+#### 判定更新（PE-G88/G89，2026-12-04，DEC-1085~1087）
+
+| 假说 | 判定 | 依据更新 |
+|---|---|---|
+| **H04 正构链长的最优区间** | **PENDING（★ 性质再变：★ 原文依据被找到）** | **★★ Mowafy 2014 的【原文依据】被找到**（本项目此前只有转录表、无原文）：**Table 1 表注**「Except for La(III) and Sm(III), the extracting power of the first group (TBDGA, THDGA, TODGA, TDDGA) … **increase slightly** when increasing the carbon chain length from **C4H9 to C6H13** … **suffer a notable decrease** from C4H9 to **C8H17 or C12H25** … **less sensitive** from **C8H17 to C12H25** compared to C4H9」；**正文**「the sequence … is **TBDGA > THDGA > TDDGA ≈ TODGA**」⇒ **★ 原文本身即给出「C8 与 C12 持平」⇒ 支持 H04 的「最优区间」**。**★ 口径**：本项目用 Table 1（**甲苯** / 1.5 M HNO₃ / 0.1 M DGA），Figure 4 是不同实验（**正十二烷** / 0.12 M TODGA）⇒ **口径正确 ✓**；转录 **10 配体 × 8 金属 = 80 行完整**。**★ 并列陈述义务**：本项目现算的 SF(Nd/Dy) 序列为**严格单调**，而原文的 D 序列给出 **TDDGA ≈ TODGA** ⇒ **差异源于指标（D vs SF）与元素集（8 vs 14）不同，不得互相替代** |
+| **H08 的「不聚集」前提** | **SUPPORTED_WEAK（★ 第三处外部印证）** | **★ Mowafy 2014 原文**：「**neglecting the aggregation of the TDDGA**, the slopes obtained in Table 2 can be taken as **stoichiometric numbers**」⇒ **三处外部文献（Stamberga 2020 / Swami 2018 / Mowafy 2014）都自述该假设** ⇒ **「n = 配位数」依赖「不聚集」是 DGA 文献的普遍做法**，本项目 DEC-969/973 的「凡引用须附带该声明」与外部惯例一致 ✓；**★ 附加限定：该假设附带「活度系数近 1」（1 M HNO₃）⇒ 在 3 M HNO₃ 下引用斜率时这一附加限定同样需要声明** |
+
 #### 新增可引用事实（不改变判定，但可供后续引用）
 
 | 事实 | 数值 | 来源 |

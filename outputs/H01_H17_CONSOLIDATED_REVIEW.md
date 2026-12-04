@@ -553,6 +553,36 @@ H03 原命题：「**亲脂性偏向整体强度，局部位阻偏向选择性�
 「**已有数据给出单调趋势，而可能的非单调信号出现在 C8→C12 的降幅反弹上**」
 **★ 缺口精确化**：同一介质/同一配体浓度/同一金属对下的 **正构 C10、C14、C16** 的 D 值或 SF。
 
+**★★★★★ 2026-12-04 PE-G88/G89：★★ 原文依据被找到（此前完全未用）**
+
+**★ Mowafy 2014 的 Table 1 表注（印刷，逐字）**：
+> 「**Except for La(III) and Sm(III)**, the extracting power of the **first group
+> (TBDGA, THDGA, TODGA, TDDGA)** … was found to **increase slightly** when increasing the
+> carbon chain length … from **C4H9 to C6H13** (R = R0). On the other hand, the extraction …
+> was found to **suffer a notable decrease** when increasing in the alkyl chain length from
+> **C4H9 to C8H17 or C12H25**. It was also found that, the extraction … appears to be
+> **less sensitive** to the changes … **from C8H17 to C12H25 compared to C4H9**」
+
+**★ Mowafy 2014 正文（印刷，逐字）**：
+> 「the sequence for Ln(III) extraction with **symmetrical linear chain alkyl group**
+> diglycolamides in toluene at 1.5 M HNO3 is **TBDGA > THDGA > TDDGA ≈ TODGA**」
+
+**★ ⇒ 原文本身即给出「C8 与 C12 持平」⇒ 支持 H04 的「最优区间」**
+
+**★★ 但必须并列陈述（不得互相替代）**：
+
+| 依据 | 指标 | 元素集 | 结论 |
+|---|---|---|---|
+| **本项目现算** | **SF(Nd/Dy)** | Nd, Dy | **严格单调下降**（0.5098 → 0.2950）|
+| **原文 Table 1** | **D（8 元素）** | 8 个镧系 | **TBDGA > THDGA > TDDGA ≈ TODGA**（C8 与 C12 持平）|
+
+**★ ⇒ 二者的差异源于【指标不同（D vs SF）】与【元素集不同（8 vs 14）】**
+**★ ⇒ 而「C8→C12 段变平」恰是本项目「降幅反弹」观察的独立印证** —— 两条独立证据指向同一现象。
+
+**★ 口径核对**：本项目用 **Table 1**（**甲苯** / 1.5 M HNO₃ / 0.1 M DGA / 25±0.5 °C /
+O:A=1:1 / 15 min / 进料 5 mM）；**Figure 4 是不同实验**（**正十二烷** / 0.12 M TODGA）
+⇒ **口径正确 ✓**；转录 **10 配体 × 8 金属 = 80 行完整 ✓**（**金属集非全镧系**）。
+
 ### H05 构象预组织 —— PARTIAL_DESCRIPTIVE
 
 **解决了什么**
@@ -841,6 +871,20 @@ analysis**」—— 本项目三条独立发现（n 对酸度不敏感、Tokheim
 **★ ⇒ 这正是本项目 H08 的关键前提**（「n = 配位数」的解读依赖「萃取剂不聚集」，
 DEC-969/973 要求：凡引用「n = 配位数」必须附带该声明）
 ⇒ **外部文献自己明说了这条假设 ⇒ 本项目的执行方式得到印证 ✓**
+
+**★★★★★ 2026-12-04 PE-G88：★ 第三处外部印证「不聚集」假设**
+
+**Mowafy 2014 印刷正文逐字**：
+> 「From dilute nitric acid solution, 1 M HNO3, where the activity coefficient is almost unity
+> and **neglecting the aggregation of the TDDGA**, the slopes obtained in Table 2 can be taken
+> as **stoichiometric numbers** of the extracted species.」
+
+**★ ⇒ 三处外部文献都自述该假设**（Stamberga 2020 / Swami 2018 / Mowafy 2014）
+⇒ **「n = 配位数」依赖「不聚集」是 DGA 文献的普遍做法**，且**文献自身会明说**
+⇒ 本项目 DEC-969/973 的「凡引用须附带该声明」**与外部惯例一致 ✓**
+
+**★ 附加限定**：该假设附带「**activity coefficient is almost unity**」（1 M HNO₃）
+⇒ **只在稀酸下成立** ⇒ **在 3 M HNO₃ 下引用斜率时，这一附加限定同样需要声明**。
 
 ### H09 Eu/Gd 反转机制 —— NOT_IDENTIFIABLE
 

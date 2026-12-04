@@ -70,7 +70,7 @@
 | 项 | 内容 |
 |---|---|
 | **终态** | **PENDING** |
-| **判定依据** | ① 本项目正构 C4/C6/C8/C12 的 SF(Nd/Dy) **严格单调** 1.73×（⇒ 在该范围内未见「最优区间」）② Ravi 2012：LOC/CAC 随链长单调 2.91×；Swami 2020：聚集尺寸随链长单调 2.89× |
+| **判定依据** | ① 本项目正构 C4/C6/C8/C12 的 SF(Nd/Dy) **严格单调** 1.73×（⇒ 在该范围内未见「最优区间」）② Ravi 2012：LOC/CAC 随链长单调 2.91×；Swami 2020：聚集尺寸随链长单调 2.89× ③ **★ 原文依据（PE-G88，此前完全未用）**：Mowafy 2014 的 Table 1 表注 —— 「Except for La(III) and Sm(III) … **increase slightly** from **C4H9 to C6H13** … **suffer a notable decrease** from C4H9 to **C8H17 or C12H25** … **less sensitive** from **C8H17 to C12H25** compared to C4H9」；正文排序「**TBDGA > THDGA > TDDGA ≈ TODGA**」⇒ **★ 原文本身即给出「C8 与 C12 持平」⇒ 支持 H04 的「最优区间」** ④ **★ 口径**：本项目用 Table 1（**甲苯** / 1.5 M HNO₃ / 0.1 M DGA），Figure 4 是不同实验（**正十二烷** / 0.12 M TODGA）⇒ 口径正确 ✓；转录 10 配体 × 8 金属 = 80 行完整（**金属集非全镧系**） ⑤ **★ 并列陈述义务**：本项目的 SF(Nd/Dy) 序列严格单调，原文的 D 序列给出 TDDGA ≈ TODGA ⇒ 差异源于**指标（D vs SF）**与**元素集（8 vs 14）**不同 ⇒ **「C8→C12 段变平」恰是本项目「降幅反弹」观察的独立印证** |
 | **证据出处** | `C437` |
 | **还缺什么** | 更密的链长点（C10/C14/C16）；多金属对（现仅 Nd/Dy 一对单调） |
 | **谁能补上** | 文献可得 |
@@ -114,7 +114,7 @@
 | 项 | 内容 |
 |---|---|
 | **终态** | **SUPPORTED_WEAK** |
-| **判定依据** | ① 本项目 28 条印刷方程（斜率=配位数）② Nd 纸 ESI-MS ③ Tokheim 浓度扫描斜率 2.93–3.36 ④ Zhao 2026 ESI-MS m/z 668/672/685 = 1:3；⑤ n 对酸度不敏感、**但对链长/取代基尺寸/立体位阻敏感**（三个维度） ⑥ **★ 前提获外部印证（PE-G86）**：Stamberga 2020 印刷原文自述其斜率解释的前提 —— 「Here we are **assuming that aggregation and organic-phase nonideality can be neglected in interpretation of the slopes**」⇒ **★ 这正是本项目 H08 的关键前提**（DEC-969/973 要求凡引用「n = 配位数」须附带该声明）⇒ **外部文献自己明说了这条假设 ⇒ 本项目的执行方式得到印证 ✓** |
+| **判定依据** | ① 本项目 28 条印刷方程（斜率=配位数）② Nd 纸 ESI-MS ③ Tokheim 浓度扫描斜率 2.93–3.36 ④ Zhao 2026 ESI-MS m/z 668/672/685 = 1:3；⑤ n 对酸度不敏感、**但对链长/取代基尺寸/立体位阻敏感**（三个维度） ⑥ **★ 前提获外部印证（PE-G86）**：Stamberga 2020 印刷原文自述其斜率解释的前提 —— 「Here we are **assuming that aggregation and organic-phase nonideality can be neglected in interpretation of the slopes**」⇒ **★ 这正是本项目 H08 的关键前提**（DEC-969/973 要求凡引用「n = 配位数」须附带该声明）⇒ **外部文献自己明说了这条假设 ⇒ 本项目的执行方式得到印证 ✓** ⑦ **★ 第三处印证（PE-G88）**：Mowafy 2014「**neglecting the aggregation of the TDDGA**, the slopes … can be taken as stoichiometric numbers」⇒ **三处外部文献（Stamberga 2020 / Swami 2018 / Mowafy 2014）都自述该假设** ⇒ **★ 附加限定**：该假设附带「activity coefficient is almost unity」（1 M HNO₃）⇒ **在 3 M HNO₃ 下引用斜率时这一附加限定同样需要声明** |
 | **证据出处** | `C437,C437,C437,C437,C559` |
 | **还缺什么** | 「不聚集」前提的直接检验（同体系 DLS + 斜率）；n 与选择性的定量映射（现知只解释 31%） |
 | **谁能补上** | 文献可得 / 新实验 |
