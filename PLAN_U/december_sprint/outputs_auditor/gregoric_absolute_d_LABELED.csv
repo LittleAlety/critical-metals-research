@@ -1,0 +1,74 @@
+﻿record_id,source_id,metal,diluent,ligand_M,logD,D_value,data_status,label_method,label_crosscheck_sd,figure_table,page
+G3_B_001,chalmers520335_TODGA_SF,Nd,Solvent 70,0.0111892248195524,-0.9241,0.1191,extracted,efficiency_order_nd + sf_pair_dy,0.238,Fig.3,7
+G3_B_002,chalmers520335_TODGA_SF,Nd,1-Octanol,0.0111892248195524,-1.4881,0.0325,extracted,efficiency_order_nd + sf_pair_dy,0.238,Fig.3,7
+G3_B_003,chalmers520335_TODGA_SF,Nd,Hexane,0.0111892248195524,-0.6782,0.2098,extracted,efficiency_order_nd + sf_pair_dy,0.238,Fig.3,7
+G3_B_004,chalmers520335_TODGA_SF,Nd,Toluene,0.0111892248195524,-1.4112,0.0388,extracted,efficiency_order_nd + sf_pair_dy,0.238,Fig.3,7
+G3_B_005,chalmers520335_TODGA_SF,Nd,Cyclohexanone,0.0111892248195524,-0.6874,0.2054,extracted,efficiency_order_nd + sf_pair_dy,0.238,Fig.3,7
+G3_B_006,chalmers520335_TODGA_SF,Nd,Cyclohexanone,0.0526987118996723,0.8557,7.1732,extracted,efficiency_order_nd + sf_pair_dy,0.155,Fig.3,7
+G3_B_007,chalmers520335_TODGA_SF,Nd,Solvent 70,0.0526987118996723,0.8284,6.736,extracted,efficiency_order_nd + sf_pair_dy,0.155,Fig.3,7
+G3_B_008,chalmers520335_TODGA_SF,Nd,Toluene,0.0526987118996723,-0.0364,0.9196,extracted,efficiency_order_nd + sf_pair_dy,0.155,Fig.3,7
+G3_B_009,chalmers520335_TODGA_SF,Nd,Hexane,0.0526987118996723,1.2472,17.6667,extracted,efficiency_order_nd + sf_pair_dy,0.155,Fig.3,7
+G3_B_010,chalmers520335_TODGA_SF,Nd,1-Octanol,0.0526987118996723,-0.0410,0.91,extracted,efficiency_order_nd + sf_pair_dy,0.155,Fig.3,7
+G3_B_011,chalmers520335_TODGA_SF,Nd,Cyclohexanone,0.1027542988117811,2.0300,107.162,extracted,efficiency_order_nd + sf_pair_dy,0.154,Fig.3,7
+G3_B_012,chalmers520335_TODGA_SF,Nd,Toluene,0.1027542988117811,0.9058,8.0497,extracted,efficiency_order_nd + sf_pair_dy,0.154,Fig.3,7
+G3_B_013,chalmers520335_TODGA_SF,Nd,Solvent 70,0.1027542988117811,1.8434,69.7305,extracted,efficiency_order_nd + sf_pair_dy,0.154,Fig.3,7
+G3_B_014,chalmers520335_TODGA_SF,Nd,1-Octanol,0.1027542988117811,0.8239,6.6658,extracted,efficiency_order_nd + sf_pair_dy,0.154,Fig.3,7
+G3_B_015,chalmers520335_TODGA_SF,Nd,Hexane,0.1029674600703833,2.2986,198.879,extracted,efficiency_order_nd + sf_pair_dy,0.154,Fig.3,7
+G3_B_016,chalmers520335_TODGA_SF,Nd,Solvent 70,0.2003087865269991,2.3213,209.5788,extracted,efficiency_order_nd + sf_pair_dy,0.103,Fig.3,7
+G3_B_017,chalmers520335_TODGA_SF,Nd,Toluene,0.2003087865269991,2.0073,101.691,extracted,efficiency_order_nd + sf_pair_dy,0.103,Fig.3,7
+G3_B_018,chalmers520335_TODGA_SF,Nd,Cyclohexanone,0.2003087865269991,2.5398,346.5988,extracted,efficiency_order_nd + sf_pair_dy,0.103,Fig.3,7
+G3_B_019,chalmers520335_TODGA_SF,Nd,Hexane,0.2003087865269991,2.6991,500.1902,extracted,efficiency_order_nd + sf_pair_dy,0.103,Fig.3,7
+G3_B_020,chalmers520335_TODGA_SF,Nd,1-Octanol,0.2003087865269991,1.6386,43.5109,extracted,efficiency_order_nd + sf_pair_dy,0.103,Fig.3,7
+G3_B_021,chalmers520335_TODGA_SF,Nd,Toluene,0.3862780230114958,2.3669,232.7362,extracted,efficiency_order_nd + sf_pair_dy,0.156,Fig.3,7
+G3_B_022,chalmers520335_TODGA_SF,Nd,Solvent 70,0.3905710056937564,2.5080,322.0812,extracted,efficiency_order_nd + sf_pair_dy,0.156,Fig.3,7
+G3_B_023,chalmers520335_TODGA_SF,Nd,1-Octanol,0.3905710056937564,1.6386,43.5109,extracted,efficiency_order_nd + sf_pair_dy,0.156,Fig.3,7
+G3_B_024,chalmers520335_TODGA_SF,Nd,Hexane,0.3905710056937564,2.6946,494.9753,extracted,efficiency_order_nd + sf_pair_dy,0.156,Fig.3,7
+G3_B_025,chalmers520335_TODGA_SF,Nd,Cyclohexanone,0.3905710056937564,2.5489,353.9406,extracted,efficiency_order_nd + sf_pair_dy,0.156,Fig.3,7
+G3_B_026,chalmers520335_TODGA_SF,Pr,Solvent 70,0.0099197333923908,-0.9650,0.1084,extracted,efficiency_order_nd + sf_pair_dy,0.238,Fig.3,7
+G3_B_027,chalmers520335_TODGA_SF,Pr,1-Octanol,0.0100092145831929,-1.3354,0.0462,extracted,efficiency_order_nd + sf_pair_dy,0.238,Fig.3,7
+G3_B_028,chalmers520335_TODGA_SF,Pr,Toluene,0.0100092145831929,-1.2798,0.0525,extracted,efficiency_order_nd + sf_pair_dy,0.238,Fig.3,7
+G3_B_029,chalmers520335_TODGA_SF,Pr,Hexane,0.0100092145831929,-0.6038,0.249,extracted,efficiency_order_nd + sf_pair_dy,0.238,Fig.3,7
+G3_B_030,chalmers520335_TODGA_SF,Pr,Cyclohexanone,0.0100092145831929,-0.6990,0.2,extracted,efficiency_order_nd + sf_pair_dy,0.238,Fig.3,7
+G3_B_031,chalmers520335_TODGA_SF,Pr,Solvent 70,0.0498884487460012,0.7483,5.6011,extracted,efficiency_order_nd + sf_pair_dy,0.155,Fig.3,7
+G3_B_032,chalmers520335_TODGA_SF,Pr,Toluene,0.0500034534976978,-0.0066,0.985,extracted,efficiency_order_nd + sf_pair_dy,0.155,Fig.3,7
+G3_B_033,chalmers520335_TODGA_SF,Pr,Hexane,0.0500034534976978,1.2668,18.485,extracted,efficiency_order_nd + sf_pair_dy,0.155,Fig.3,7
+G3_B_034,chalmers520335_TODGA_SF,Pr,Cyclohexanone,0.0500034534976978,1.1388,13.7665,extracted,efficiency_order_nd + sf_pair_dy,0.155,Fig.3,7
+G3_B_035,chalmers520335_TODGA_SF,Pr,1-Octanol,0.0500034534976978,-0.0066,0.985,extracted,efficiency_order_nd + sf_pair_dy,0.155,Fig.3,7
+G3_B_036,chalmers520335_TODGA_SF,Pr,Solvent 70,0.0998159627491724,2.0971,125.0676,extracted,efficiency_order_nd + sf_pair_dy,0.154,Fig.3,7
+G3_B_037,chalmers520335_TODGA_SF,Pr,Toluene,0.100046062307284,0.9288,8.4876,extracted,efficiency_order_nd + sf_pair_dy,0.154,Fig.3,7
+G3_B_038,chalmers520335_TODGA_SF,Pr,Hexane,0.100046062307284,2.3105,204.3946,extracted,efficiency_order_nd + sf_pair_dy,0.154,Fig.3,7
+G3_B_039,chalmers520335_TODGA_SF,Pr,1-Octanol,0.100046062307284,0.9288,8.4876,extracted,efficiency_order_nd + sf_pair_dy,0.154,Fig.3,7
+G3_B_040,chalmers520335_TODGA_SF,Pr,Cyclohexanone,0.100046062307284,2.3072,202.8558,extracted,efficiency_order_nd + sf_pair_dy,0.154,Fig.3,7
+G3_B_041,chalmers520335_TODGA_SF,Pr,UNASSIGNED,0.1997100866028185,2.2415,174.401,extracted,,0.103,Fig.3,7
+G3_B_042,chalmers520335_TODGA_SF,Pr,UNASSIGNED,0.2001704658989959,2.0610,115.0916,extracted,,0.103,Fig.3,7
+G3_B_043,chalmers520335_TODGA_SF,Pr,UNASSIGNED,0.2001704658989959,2.7601,575.5617,extracted,,0.103,Fig.3,7
+G3_B_044,chalmers520335_TODGA_SF,Pr,UNASSIGNED,0.2001704658989959,1.6902,48.999,extracted,,0.103,Fig.3,7
+G3_B_045,chalmers520335_TODGA_SF,Pr,UNASSIGNED,0.4004976757121592,2.7306,537.7181,extracted,,0.156,Fig.3,7
+G3_B_046,chalmers520335_TODGA_SF,Pr,UNASSIGNED,0.4004976757121592,2.4286,268.2985,extracted,,0.156,Fig.3,7
+G3_B_047,chalmers520335_TODGA_SF,Pr,UNASSIGNED,0.4004976757121592,2.5533,357.5454,extracted,,0.156,Fig.3,7
+G3_B_048,chalmers520335_TODGA_SF,Pr,UNASSIGNED,0.4004976757121592,1.7361,54.4671,extracted,,0.156,Fig.3,7
+G3_B_049,chalmers520335_TODGA_SF,Dy,Solvent 70,0.0099907938998446,0.7961,6.2538,extracted,efficiency_order_nd + sf_pair_dy,0.238,Fig.3,7
+G3_B_050,chalmers520335_TODGA_SF,Dy,Hexane,0.0099907938998446,0.9370,8.6489,extracted,efficiency_order_nd + sf_pair_dy,0.238,Fig.3,7
+G3_B_051,chalmers520335_TODGA_SF,Dy,Cyclohexanone,0.0099907938998446,0.6142,4.1131,extracted,efficiency_order_nd + sf_pair_dy,0.238,Fig.3,7
+G3_B_052,chalmers520335_TODGA_SF,Dy,Toluene,0.0099907938998446,0.3130,2.0561,extracted,efficiency_order_nd + sf_pair_dy,0.238,Fig.3,7
+G3_B_053,chalmers520335_TODGA_SF,Dy,1-Octanol,0.0099907938998446,0.2004,1.5863,extracted,efficiency_order_nd + sf_pair_dy,0.238,Fig.3,7
+G3_B_054,chalmers520335_TODGA_SF,Dy,Solvent 70,0.0499344188721349,1.8642,73.1422,extracted,efficiency_order_nd + sf_pair_dy,0.155,Fig.3,7
+G3_B_055,chalmers520335_TODGA_SF,Dy,Cyclohexanone,0.0499344188721349,2.0613,115.1618,extracted,efficiency_order_nd + sf_pair_dy,0.155,Fig.3,7
+G3_B_056,chalmers520335_TODGA_SF,Dy,1-Octanol,0.0499344188721349,1.1644,14.6025,extracted,efficiency_order_nd + sf_pair_dy,0.155,Fig.3,7
+G3_B_057,chalmers520335_TODGA_SF,Dy,Toluene,0.0499344188721349,1.3551,22.6501,extracted,efficiency_order_nd + sf_pair_dy,0.155,Fig.3,7
+G3_B_058,chalmers520335_TODGA_SF,Dy,Hexane,0.0499344188721349,2.3451,221.3625,extracted,efficiency_order_nd + sf_pair_dy,0.155,Fig.3,7
+G3_B_059,chalmers520335_TODGA_SF,Dy,Solvent 70,0.0996322641954417,2.8477,704.2124,extracted,efficiency_order_nd + sf_pair_dy,0.154,Fig.3,7
+G3_B_060,chalmers520335_TODGA_SF,Dy,Toluene,0.0996322641954417,2.1935,156.1196,extracted,efficiency_order_nd + sf_pair_dy,0.154,Fig.3,7
+G3_B_061,chalmers520335_TODGA_SF,Dy,1-Octanol,0.0998619402846524,1.5760,37.6738,extracted,efficiency_order_nd + sf_pair_dy,0.154,Fig.3,7
+G3_B_062,chalmers520335_TODGA_SF,Dy,Cyclohexanone,0.0998619402846524,3.0643,1159.6887,extracted,efficiency_order_nd + sf_pair_dy,0.154,Fig.3,7
+G3_B_063,chalmers520335_TODGA_SF,Dy,Hexane,0.0998619402846524,2.9885,973.9086,extracted,efficiency_order_nd + sf_pair_dy,0.154,Fig.3,7
+G3_B_064,chalmers520335_TODGA_SF,Dy,Solvent 70,0.1997100866028185,2.9864,969.0626,extracted,efficiency_order_nd + sf_pair_dy,0.103,Fig.3,7
+G3_B_065,chalmers520335_TODGA_SF,Dy,Hexane,0.1997100866028185,3.0080,1018.628,extracted,efficiency_order_nd + sf_pair_dy,0.103,Fig.3,7
+G3_B_066,chalmers520335_TODGA_SF,Dy,Toluene,0.1997100866028185,2.9864,969.0626,extracted,efficiency_order_nd + sf_pair_dy,0.103,Fig.3,7
+G3_B_067,chalmers520335_TODGA_SF,Dy,Cyclohexanone,0.1997100866028185,3.0318,1076.083,extracted,efficiency_order_nd + sf_pair_dy,0.103,Fig.3,7
+G3_B_068,chalmers520335_TODGA_SF,Dy,1-Octanol,0.1997100866028185,2.1675,147.0486,extracted,efficiency_order_nd + sf_pair_dy,0.103,Fig.3,7
+G3_B_069,chalmers520335_TODGA_SF,Dy,Hexane,0.3974660144576364,3.0275,1065.4008,extracted,efficiency_order_nd + sf_pair_dy,0.156,Fig.3,7
+G3_B_070,chalmers520335_TODGA_SF,Dy,Solvent 70,0.3983822682488352,2.9777,949.9184,extracted,efficiency_order_nd + sf_pair_dy,0.156,Fig.3,7
+G3_B_071,chalmers520335_TODGA_SF,Dy,Cyclohexanone,0.3993006342231625,2.9972,993.5362,extracted,efficiency_order_nd + sf_pair_dy,0.156,Fig.3,7
+G3_B_072,chalmers520335_TODGA_SF,Dy,1-Octanol,0.3993006342231625,2.1675,147.0486,extracted,efficiency_order_nd + sf_pair_dy,0.156,Fig.3,7
+G3_B_073,chalmers520335_TODGA_SF,Dy,Toluene,0.3993006342231625,2.9387,868.3434,extracted,efficiency_order_nd + sf_pair_dy,0.156,Fig.3,7
