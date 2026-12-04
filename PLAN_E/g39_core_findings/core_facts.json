@@ -1,0 +1,107 @@
+{
+  "project": {
+    "sf_LI": 4825.571428571428,
+    "sf_LII": 509.36842105263156,
+    "ratio": 9.473636819886044,
+    "cross": [
+      "Ce",
+      "Pr"
+    ],
+    "n_li_better": 12,
+    "n_total": 14
+  },
+  "stamberga_pair": {
+    "lig3_sf": 63.0,
+    "lig9_sf": 22.0,
+    "sf_ratio": 2.8636363636363638,
+    "lig3_dnd": 482.0,
+    "lig9_dnd": 0.2,
+    "d_ratio": 2410.0,
+    "d3": "0.0000",
+    "d9": "0.7778",
+    "same_comp": true
+  },
+  "ravi_series": [
+    [
+      "TODGA",
+      0.0,
+      0
+    ],
+    [
+      "TEHDGA",
+      0.0,
+      0
+    ],
+    [
+      "DEHDODGA",
+      0.0,
+      1
+    ],
+    [
+      "D²DHDGA",
+      0.25,
+      1
+    ],
+    [
+      "DBD³DGA",
+      0.5,
+      1
+    ]
+  ],
+  "unified": [
+    [
+      "符号随金属对翻转",
+      "Mowafy 2014 + 本项目",
+      "DEC-956 / DEC-999"
+    ],
+    [
+      "配体排序随配体浓度反转",
+      "Ravi 2012",
+      "DEC-991"
+    ],
+    [
+      "同配体对在不同金属对方向相反",
+      "Stamberga 2020 + 本项目",
+      "DEC-999"
+    ],
+    [
+      "交叉位置由具体配体对决定",
+      "Stamberga 2020 Fig.4d",
+      "DEC-1001 / DEC-1021"
+    ]
+  ],
+  "status_dist": {
+    "SUPPORTED_WEAK": 3,
+    "NOT_IDENTIFIABLE": 6,
+    "PENDING": 7,
+    "PARTIAL_DESCRIPTIVE": 1
+  },
+  "status_by_h": {
+    "H01": "SUPPORTED_WEAK",
+    "H02": "NOT_IDENTIFIABLE",
+    "H03": "PENDING",
+    "H04": "PENDING",
+    "H05": "PARTIAL_DESCRIPTIVE",
+    "H06": "PENDING",
+    "H07": "NOT_IDENTIFIABLE",
+    "H08": "SUPPORTED_WEAK",
+    "H09": "NOT_IDENTIFIABLE",
+    "H10": "PENDING",
+    "H11": "NOT_IDENTIFIABLE",
+    "H12": "NOT_IDENTIFIABLE",
+    "H13": "PENDING",
+    "H14": "PENDING",
+    "H15": "SUPPORTED_WEAK",
+    "H16": "PENDING",
+    "H17": "NOT_IDENTIFIABLE"
+  },
+  "n_hyp": 17,
+  "withdrawn_rows": 2,
+  "correction_decs": [
+    1015,
+    1018,
+    1023,
+    1025,
+    1033
+  ]
+}
