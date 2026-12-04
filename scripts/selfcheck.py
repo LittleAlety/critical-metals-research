@@ -89,7 +89,7 @@ def main():
     # ---------- 3) 撤��标记的台账行数 ----------
     withdrawn = len(re.findall(r"WITHDRAWN", t_led))
     COUNTS["C_withdrawn"] = withdrawn
-    add("PASS" if withdrawn <= 6 else "WARN", "台账撤销标记",
+    add("PASS" if withdrawn <= 6 else "WARN", "台账撤销标记（非门禁·信息项）",
         "%d 条标记 WITHDRAWN（≤6 为正常）" % withdrawn)
 
     # ---------- 4) PROJECT_STATE 的版本号与 DEC 最大值一致 ----------
@@ -178,9 +178,9 @@ def main():
     last_block = dec_blocks[-1] if dec_blocks else ""
     m2 = re.search(r"PE-G(\d+)", last_block)
     if m2:
-        add("PASS", "判定表最新更新块", last_block[:60])
+        add("PASS", "判定表最新更新块（非门禁·信息项）", last_block[:60])
     else:
-        add("WARN", "判定表最新更新块", "未识别 PE-G 编号")
+        add("WARN", "判定表最新更新块（非门禁·信息项）", "未识别 PE-G 编号")
 
     # ---------- 8) DEC 引用的路径是否存在 ----------
     # ★ 只取**带目录前缀**的引用（裸文件名如 `DOE_PROPOSAL.md` 是同目录引用，
@@ -242,7 +242,9 @@ def main():
     # ---------- 9) 汇总报告与判定表都提到 H01..H17 ----------
     miss_h = [r["id"] for r in reg if r["id"] not in t_pcr]
     if miss_h:
-        add("WARN", "判定表覆盖全部假说", "未提及 %s" % miss_h)
+        # ★ 负向测试（PE-G98）确认该项能检出缺陷，但只 WARN ⇒ 不阻断提交
+        #   ⇒ 升级为 FAIL（缺假说条目是实质缺陷，必须阻断）
+        add("FAIL", "判定表覆盖全部假说", "未提及 %s" % miss_h)
     else:
         add("PASS", "判定表覆盖全部假说", "%d/%d ✓" % (len(reg), len(reg)))
 
