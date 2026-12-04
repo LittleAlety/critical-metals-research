@@ -434,6 +434,16 @@ PM24 的「相改性剂使 Lu/La 变 8× 且内球配位不变」正是「多维
 | **H04 正构链长的最优区间** | **PENDING（★ 性质再变：★ 原文依据被找到）** | **★★ Mowafy 2014 的【原文依据】被找到**（本项目此前只有转录表、无原文）：**Table 1 表注**「Except for La(III) and Sm(III), the extracting power of the first group (TBDGA, THDGA, TODGA, TDDGA) … **increase slightly** when increasing the carbon chain length from **C4H9 to C6H13** … **suffer a notable decrease** from C4H9 to **C8H17 or C12H25** … **less sensitive** from **C8H17 to C12H25** compared to C4H9」；**正文**「the sequence … is **TBDGA > THDGA > TDDGA ≈ TODGA**」⇒ **★ 原文本身即给出「C8 与 C12 持平」⇒ 支持 H04 的「最优区间」**。**★ 口径**：本项目用 Table 1（**甲苯** / 1.5 M HNO₃ / 0.1 M DGA），Figure 4 是不同实验（**正十二烷** / 0.12 M TODGA）⇒ **口径正确 ✓**；转录 **10 配体 × 8 金属 = 80 行完整**。**★ 并列陈述义务**：本项目现算的 SF(Nd/Dy) 序列为**严格单调**，而原文的 D 序列给出 **TDDGA ≈ TODGA** ⇒ **差异源于指标（D vs SF）与元素集（8 vs 14）不同，不得互相替代** |
 | **H08 的「不聚集」前提** | **SUPPORTED_WEAK（★ 第三处外部印证）** | **★ Mowafy 2014 原文**：「**neglecting the aggregation of the TDDGA**, the slopes obtained in Table 2 can be taken as **stoichiometric numbers**」⇒ **三处外部文献（Stamberga 2020 / Swami 2018 / Mowafy 2014）都自述该假设** ⇒ **「n = 配位数」依赖「不聚集」是 DGA 文献的普遍做法**，本项目 DEC-969/973 的「凡引用须附带该声明」与外部惯例一致 ✓；**★ 附加限定：该假设附带「活度系数近 1」（1 M HNO₃）⇒ 在 3 M HNO₃ 下引用斜率时这一附加限定同样需要声明** |
 
+#### 判定更新（PE-G90，2026-12-04，DEC-1088~1090）
+
+**★ 限定语审计完成 11 篇关键文献全覆盖（图注 + 正文两条路径）。**
+
+| 假说 | 判定 | 依据更新 |
+|---|---|---|
+| **H08 物种竞争** | **SUPPORTED_WEAK（★ 第四处「1:3」印证）** | **Ravi 2012 原文**：「the neodymium(III) concentration in organic phase is ~31 mM, which corresponds to the **Nd:DGA stoichiometry is 1:3**」⇒ 与 Zhao 2026 ESI-MS、本项目印刷方程、Stamberga 斜率相互印证 |
+| **（统一结论的新维度例证）** | — | **★ Ravi 2012**：四个配体的**三相边界各不相同**（DHDODGA 3.6 M / TODGA 6 M / D2DODGA 7 M / D3DODGA 12 M）⇒ **「哪个配体在什么酸度出现三相」本身是配体依赖的** |
+| **（新数据源登记）** | — | **★ 缓存元数据澄清**：scihub 缓存的「Kolesar2024」PDF 实为 **Liu et al. 2021, RSC Adv. 11, 27969–27977**（Harbin 组）；台账引用的 Kolesar 2024（ACS Omega，Europe PMC）来源正确 ✓。**★ 意外收获**：该 2021 论文研究**本项目 Lᴵᴵ**，Table 1 含 LI/LII 的 D_Nd 对照 ⇒ **待评估为独立体系复现源** |
+
 #### 新增可引用事实（不改变判定，但可供后续引用）
 
 | 事实 | 数值 | 来源 |

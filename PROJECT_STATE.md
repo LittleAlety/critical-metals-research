@@ -16,7 +16,9 @@
 > ### 本文件的正确读法
 > - **本节** = 2026-12-01 19:10 的真实状态
 > - **以下各节** = 2026-11-30 的历史记录（保留供追溯，**其中的"当前"字样已过时**）
-> - 最新进展请读 `DECISIONS.md`（已到 **DEC-1087**）与 `outputs/R41_R67_SYNTHESIS.md`
+> - 最新进展请读 `DECISIONS.md`（已到 **DEC-1090**）与 `outputs/R41_R67_SYNTHESIS.md`
+>   - **DEC-1088~1090**：**★ 限定语审计完成 11 篇关键文献全覆盖（图注 + 正文两条路径）** —— Ravi 2012 的**三相边界因配体而异**（DHDODGA 3.6 M / TODGA 6 M / D2DODGA 7 M / D3DODGA 12 M）⇒ 统一结论的又一维度例证；「Nd:DGA = 1:3」第四处印证 H08；
+>     **★ 元数据冲突澄清**：scihub 缓存的「Kolesar2024」PDF 实为 **Liu et al. 2021, RSC Adv. 11, 27969–27977**（Harbin 组，研究对象 = **本项目 Lᴵᴵ**）；台账引用的 Kolesar 2024（ACS Omega，Europe PMC）来源正确 ✓；**★ 意外收获**：该 2021 论文 Table 1 含 LI/LII 的 D_Nd 对照 ⇒ **待评估为独立体系复现源**。
 >   - **DEC-1085~1087**：**★ H04 的【原文依据】被找到（Mowafy 2014，此前本项目只有转录表、无原文，本轮用 scihub 取得原文）** —— Table 1 表注给出「**C4→C6 上升、C6→C8 下降、C8→C12 持平**（less sensitive）」、正文给出排序「**TBDGA > THDGA > TDDGA ≈ TODGA**」⇒ **★ 原文本身即支持 H04 的「最优区间」**；**★ 口径核对**：Table 1（**甲苯** / 1.5 M HNO₃ / 0.1 M）与 Figure 4（**正十二烷** / 0.12 M TODGA）**是两个实验** ⇒ 本项目口径正确 ✓；转录 10 配体 × 8 金属 = 80 行完整；
 >     **★ 并列陈述义务**：本项目现算的 SF(Nd/Dy) **严格单调**，原文的 D 序列给出 **TDDGA ≈ TODGA** ⇒ 差异源于**指标（D vs SF）**与**元素集（8 vs 14）**不同，**不得互相替代**；**★ 「C8→C12 段变平」恰是本项目「降幅反弹」观察的独立印证**；
 >     **★ H08 第三处外部印证**：Mowafy 2014「neglecting the aggregation of the TDDGA, the slopes … can be taken as stoichiometric numbers」⇒ 三处外部文献都自述该假设；**★ 附加限定**：该假设附带「活度系数近 1」（1 M HNO₃）⇒ **3 M 下引用斜率时需另行声明**。
