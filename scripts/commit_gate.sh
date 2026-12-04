@@ -36,6 +36,9 @@ run() {
 run "链接检查" scripts/check_doc_links.py
 # 2) 交叉引用一致性自检
 run "一致性自检" scripts/selfcheck.py
+# 3) 汇总表类别完整性与数量守恒（纪律第二十一条，DEC-1250/1252）
+#    ★ 负向测试已覆盖三类错误：删掉类别行 / 改错数量 / 成员重复
+run "汇总表守恒" scripts/check_summary_tables.py
 
 echo ""
 echo "=============================================================="
