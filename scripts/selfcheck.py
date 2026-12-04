@@ -109,11 +109,15 @@ def main():
     # ---------- 5) 最近的 N 条 DEC 是否在 PROJECT_STATE 中被提及 ----------
     recent = dec_ids[-12:]
     # 允许区间表述（如 "DEC-1033~1035"）与 "DEC-1033~1035" 形式覆盖
-    ranges = re.findall(r"DEC-(\d+)\s*[~～-]\s*(\d+)", t_ps)
+    ranges = re.findall(r"DEC-(\d+)\s*[~～/]\s*(\d+)", t_ps)
     covered = set()
     for a, b in ranges:
         for d in range(int(a), int(b) + 1):
             covered.add(d)
+    # 形如「DEC-1048/1049」或「DEC-1048~1049」的并列表述也算覆盖
+    for grp in re.findall(r"DEC-(\d+(?:\s*[~～/]\s*\d+)+)", t_ps):
+        for num in re.findall(r"\d+", grp):
+            covered.add(int(num))
     miss = [d for d in recent
             if ("DEC-%d" % d) not in t_ps and d not in covered]
     COUNTS["PS_missing_recent"] = len(miss)
