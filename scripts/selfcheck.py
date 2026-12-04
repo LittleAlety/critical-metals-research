@@ -158,7 +158,8 @@ def main():
                 rows_ok = False
                 detail.append("%s 未出现在计数小节" % st)
         # 逐行核对：表里的数字应等于实际条目数
-        for m in re.finditer(r"\|\s*([A-Z_]+)\s*\|[^|]*?\|\s*(\d+)\s*\|", body):
+        # ★ 支持表格里加粗的数字（`| **2** |`）—— 旧正则匹配不了，导致假 PASS
+        for m in re.finditer(r"\|\s*\**([A-Z_]+)\**\s*\|[^|]*?\*\*?(\d+)\*\*?\s*\|", body):
             st, n_txt = m.group(1), int(m.group(2))
             if st in cnt and cnt[st] != n_txt:
                 rows_ok = False
@@ -167,9 +168,9 @@ def main():
             add("PASS", "汇总报告判定计数行",
                 "与实际条目分布一致 %s" % dict(cnt))
         else:
-            add("WARN", "汇总报告判定计数行", "；".join(detail) or "计数小节格式未识别")
+            add("FAIL", "汇总报告判定计数行", "；".join(detail) or "计数小节格式未识别")
     else:
-        add("WARN", "汇总报告判定计数行", "未定位到「## 一、判定计数」小节")
+        add("FAIL", "汇总报告判定计数行", "未定位到「## 一、判定计数」小节")
 
     # ---------- 7) 判定表（PLAN_C 报告）的最新更新块是否与最近 DEC 对应 ----------
     dec_blocks = re.findall(r"#### 判定更新（PE-G\d+[^）]*）", t_pcr)
