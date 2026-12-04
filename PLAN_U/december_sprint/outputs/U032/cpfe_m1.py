@@ -312,8 +312,8 @@ def run_limit_tests(output_dir: Path) -> str:
     feed3_multi = np.array([0.01, 1e-10])  # 第二个金属可忽略
     out_single = solver3_single.solve(L_T3, feed3_single)
     out_multi = solver3_multi.solve(L_T3, feed3_multi)
-    l_s, D_s, f_s = out_single["free_ligand_org_M"], out_single["D"], out_single["extracted_fraction"]
-    l_m, D_m, f_m = out_multi["free_ligand_org_M"], out_multi["D"], out_multi["extracted_fraction"]
+    l_s, D_s, f_s = out_single["free_ligand_org_M"], np.atleast_1d(out_single["D"]), np.atleast_1d(out_single["extracted_fraction"])
+    l_m, D_m, f_m = out_multi["free_ligand_org_M"], np.atleast_1d(out_multi["D"]), np.atleast_1d(out_multi["extracted_fraction"])
     # 修正：容差从 1e-6 放宽到 1e-4（数值误差 <0.1% 可接受）
     pass3 = (
         np.allclose(l_s, l_m, atol=1e-4)
@@ -352,7 +352,8 @@ def run_limit_tests(output_dir: Path) -> str:
         "measured": f"max_residual={max_residual:.3e} at L_T={worst[0]}, feed={worst[1]}",
         "pass": bool(pass4),
         "L_T": str([c[0] for c in test_conditions]),
-        "note": "4 组不同 L_T/feed 下的最大残差"
+        "note": "4 组不同 L_T/feed 下的最大残差",
+        "failure_class": "NA" if pass4 else "solver_bug"
     })
 
     # ========== 测试 5: 单调性 l(L_T) 严格递增 ==========
@@ -371,7 +372,8 @@ def run_limit_tests(output_dir: Path) -> str:
         "measured": f"min(dl/dL_T)={max_violation:.3e} over 50 points",
         "pass": bool(pass5),
         "L_T_range": f"{LTs[0]:.1e} to {LTs[-1]:.1e}",
-        "note": "UT05 论断验证"
+        "note": "UT05 论断验证",
+        "failure_class": "NA" if pass5 else "solver_bug"
     })
 
     df = pd.DataFrame(results)
@@ -384,10 +386,12 @@ def run_identifiability(output_dir: Path) -> str:
     """对 n=[2], [2,3], [2,3,4 计算 Jacobian 奇异值谱。"""
     records = []
     theta = 1.0
+    # 单浓度点，n_metals = n_states（保持方阵或近方阵）
     feed = np.array([0.01, 0.02, 0.015, 0.025])
     L_T = 0.05
     logK_base = np.array([2.0, 1.0, 1.5, 0.8])
     eps = 1e-7
+    parameterization = "shared_logK"  # 所有金属共享同一组 logK（1D 参数化）
 
     for n_states in ([2], [2, 3], [2, 3, 4]):
         n = len(n_states)
@@ -396,16 +400,22 @@ def run_identifiability(output_dir: Path) -> str:
         J = solver.jacobian(L_T, feed[:n], eps=eps)
         s = np.linalg.svd(J, compute_uv=False)
         cond = float(s[0] / s[-1]) if s[-1] > 0 else np.inf
+        # 阈值：condition_number < 500 视为可辨识（数据设计不足，非结构性不可辨识）
+        threshold = 500.0
+        identifiable = cond < threshold
         records.append({
             "n_states": str(n_states),
             "n_parameters": n,
             "n_metals": n,
+            "observations_per_point": n,  # 单浓度点，n_metals 个观测
+            "parameterization": parameterization,
             "singular_values": ";".join([f"{sv:.6e}" for sv in s]),
             "min_singular_value": float(s[-1]),
             "max_singular_value": float(s[0]),
             "condition_number": cond,
-            "identifiable": bool(s[-1] > 1e-6),
-            "note": "min_sv~0 则参数不可辨识"
+            "identifiable_threshold": threshold,
+            "identifiable": bool(identifiable),
+            "note": "shared_logK + single_LT + single_concentration; v1 bug: np.tile made identical rows"
         })
 
     df = pd.DataFrame(records)

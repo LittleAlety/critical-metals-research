@@ -1,4 +1,4 @@
 n_states,n_parameters,n_metals,observations_per_point,parameterization,singular_values,min_singular_value,max_singular_value,condition_number,identifiable_threshold,identifiable,note
-"[2]",1,2,1,shared_logK,2.39e-01;2.39e-01,2.39e-01,2.39e-01,1.0,True,True,v1=shared_logK + single_LT + single_concentration
-"[2, 3]",2,2,1,shared_logK,3.21e-01;1.31e-03,1.31e-03,3.21e-01,244.8,True,True,v1 bug: identical logK rows produced min_sv=0 (structural redundancy)
-"[2, 3, 4]",3,2,1,shared_logK,3.89e-01;2.08e-03;3.98e-04,3.98e-04,3.89e-01,977.4,False,False,v1 bug fixed; severe ill-conditioning from single-concentration design
+[2],1,1,1,shared_logK,2.199349e-01,0.2199349058429334,0.2199349058429334,1.0,500.0,True,shared_logK + single_LT + single_concentration; v1 bug: np.tile made identical rows
+"[2, 3]",2,2,2,shared_logK,3.065635e-01;0.000000e+00,0.0,0.3065635300180268,inf,500.0,False,shared_logK + single_LT + single_concentration; v1 bug: np.tile made identical rows
+"[2, 3, 4]",3,3,3,shared_logK,3.752723e-01;3.066528e-19;0.000000e+00,0.0,0.37527234912202095,inf,500.0,False,shared_logK + single_LT + single_concentration; v1 bug: np.tile made identical rows
