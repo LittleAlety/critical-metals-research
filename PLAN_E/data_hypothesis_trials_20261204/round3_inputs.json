@@ -1,0 +1,640 @@
+{
+  "base": "c1be97e61559f042ee10fc7cb27d24f200f06c6c",
+  "provenance": [
+    {
+      "path": "chemistry/notes/shannon_radii.md",
+      "sha": "fb994f263b0744236cf24e663aee968bdf0a7b3b"
+    },
+    {
+      "path": "scripts/pe_g62_zhao_anchor.py",
+      "sha": "c66c4f12d9ab12c8bd47da536093988f75d55a3d"
+    },
+    {
+      "path": "PLAN_D/normalized/li_lii_table1.csv",
+      "sha": "3dabc4d5a7dbcdfb07f89fa7ec8bf834e27fadb4"
+    }
+  ],
+  "old": {
+    "La": 1.216,
+    "Ce": 1.114,
+    "Pr": 1.028,
+    "Nd": 1,
+    "Pm": 0.97,
+    "Sm": 0.958,
+    "Eu": 0.947,
+    "Gd": 0.938,
+    "Tb": 0.923,
+    "Dy": 0.912,
+    "Ho": 0.901,
+    "Er": 0.89,
+    "Tm": 0.88,
+    "Yb": 0.868,
+    "Lu": 0.861
+  },
+  "radii": {
+    "La": {
+      "cn6": 1.032,
+      "cn8": 1.16,
+      "cn9": 1.216
+    },
+    "Ce": {
+      "cn6": 1.01,
+      "cn8": 1.143,
+      "cn9": 1.196
+    },
+    "Pr": {
+      "cn6": 0.99,
+      "cn8": 1.126,
+      "cn9": 1.179
+    },
+    "Nd": {
+      "cn6": 0.983,
+      "cn8": 1.109,
+      "cn9": 1.163
+    },
+    "Pm": {
+      "cn6": 0.97,
+      "cn8": 1.093,
+      "cn9": 1.144
+    },
+    "Sm": {
+      "cn6": 0.958,
+      "cn8": 1.079,
+      "cn9": 1.132
+    },
+    "Eu": {
+      "cn6": 0.947,
+      "cn8": 1.066,
+      "cn9": 1.12
+    },
+    "Gd": {
+      "cn6": 0.938,
+      "cn8": 1.053,
+      "cn9": 1.107
+    },
+    "Tb": {
+      "cn6": 0.923,
+      "cn8": 1.04,
+      "cn9": 1.095
+    },
+    "Dy": {
+      "cn6": 0.912,
+      "cn8": 1.027,
+      "cn9": 1.083
+    },
+    "Ho": {
+      "cn6": 0.901,
+      "cn8": 1.015,
+      "cn9": 1.072
+    },
+    "Er": {
+      "cn6": 0.89,
+      "cn8": 1.004,
+      "cn9": 1.062
+    },
+    "Tm": {
+      "cn6": 0.88,
+      "cn8": 0.994,
+      "cn9": 1.052
+    },
+    "Yb": {
+      "cn6": 0.868,
+      "cn8": 0.985,
+      "cn9": 1.042
+    },
+    "Lu": {
+      "cn6": 0.861,
+      "cn8": 0.977,
+      "cn9": 1.032
+    }
+  },
+  "liu": [
+    {
+      "metal": "La",
+      "atomic_number": "57",
+      "D_LI": "0.28",
+      "unc_LI": "0.010",
+      "D_LII": "0.38",
+      "unc_LII": "0.010",
+      "logD_LI": "-0.5528",
+      "logD_LII": "-0.4202",
+      "logD_diff_LI_minus_LII": "-0.1326",
+      "ratio_LI_over_LII": "0.7368",
+      "which_larger": "LII",
+      "condition": "3 M HNO3; 40/60 n-octanol/kerosene; O:A=1:1; [Ln]=3 mM; [L]=0.024 M",
+      "evidence_grade": "L2",
+      "grade_note": "Liu2022 Table 1 逐值转录；LI 列来自 ref.16(Liu2020) 转抄"
+    },
+    {
+      "metal": "Ce",
+      "atomic_number": "58",
+      "D_LI": "1.51",
+      "unc_LI": "0.010",
+      "D_LII": "2.32",
+      "unc_LII": "0.020",
+      "logD_LI": "0.1790",
+      "logD_LII": "0.3655",
+      "logD_diff_LI_minus_LII": "-0.1865",
+      "ratio_LI_over_LII": "0.6509",
+      "which_larger": "LII",
+      "condition": "3 M HNO3; 40/60 n-octanol/kerosene; O:A=1:1; [Ln]=3 mM; [L]=0.024 M",
+      "evidence_grade": "L2",
+      "grade_note": "Liu2022 Table 1 逐值转录；LI 列来自 ref.16(Liu2020) 转抄"
+    },
+    {
+      "metal": "Pr",
+      "atomic_number": "59",
+      "D_LI": "2.93",
+      "unc_LI": "0.020",
+      "D_LII": "2.01",
+      "unc_LII": "0.030",
+      "logD_LI": "0.4669",
+      "logD_LII": "0.3032",
+      "logD_diff_LI_minus_LII": "0.1637",
+      "ratio_LI_over_LII": "1.4577",
+      "which_larger": "LI",
+      "condition": "3 M HNO3; 40/60 n-octanol/kerosene; O:A=1:1; [Ln]=3 mM; [L]=0.024 M",
+      "evidence_grade": "L2",
+      "grade_note": "Liu2022 Table 1 逐值转录；LI 列来自 ref.16(Liu2020) 转抄"
+    },
+    {
+      "metal": "Nd",
+      "atomic_number": "60",
+      "D_LI": "4.81",
+      "unc_LI": "0.030",
+      "D_LII": "3.93",
+      "unc_LII": "0.030",
+      "logD_LI": "0.6821",
+      "logD_LII": "0.5944",
+      "logD_diff_LI_minus_LII": "0.0878",
+      "ratio_LI_over_LII": "1.2239",
+      "which_larger": "LI",
+      "condition": "3 M HNO3; 40/60 n-octanol/kerosene; O:A=1:1; [Ln]=3 mM; [L]=0.024 M",
+      "evidence_grade": "L2",
+      "grade_note": "Liu2022 Table 1 逐值转录；LI 列来自 ref.16(Liu2020) 转抄"
+    },
+    {
+      "metal": "Sm",
+      "atomic_number": "62",
+      "D_LI": "32.49",
+      "unc_LI": "0.030",
+      "D_LII": "7.91",
+      "unc_LII": "0.090",
+      "logD_LI": "1.5117",
+      "logD_LII": "0.8982",
+      "logD_diff_LI_minus_LII": "0.6136",
+      "ratio_LI_over_LII": "4.1075",
+      "which_larger": "LI",
+      "condition": "3 M HNO3; 40/60 n-octanol/kerosene; O:A=1:1; [Ln]=3 mM; [L]=0.024 M",
+      "evidence_grade": "L2",
+      "grade_note": "Liu2022 Table 1 逐值转录；LI 列来自 ref.16(Liu2020) 转抄"
+    },
+    {
+      "metal": "Eu",
+      "atomic_number": "63",
+      "D_LI": "49.21",
+      "unc_LI": "0.090",
+      "D_LII": "8.08",
+      "unc_LII": "0.230",
+      "logD_LI": "1.6921",
+      "logD_LII": "0.9074",
+      "logD_diff_LI_minus_LII": "0.7846",
+      "ratio_LI_over_LII": "6.0903",
+      "which_larger": "LI",
+      "condition": "3 M HNO3; 40/60 n-octanol/kerosene; O:A=1:1; [Ln]=3 mM; [L]=0.024 M",
+      "evidence_grade": "L2",
+      "grade_note": "Liu2022 Table 1 逐值转录；LI 列来自 ref.16(Liu2020) 转抄"
+    },
+    {
+      "metal": "Gd",
+      "atomic_number": "64",
+      "D_LI": "78.04",
+      "unc_LI": "0.230",
+      "D_LII": "6.41",
+      "unc_LII": "0.132",
+      "logD_LI": "1.8923",
+      "logD_LII": "0.8069",
+      "logD_diff_LI_minus_LII": "1.0855",
+      "ratio_LI_over_LII": "12.1747",
+      "which_larger": "LI",
+      "condition": "3 M HNO3; 40/60 n-octanol/kerosene; O:A=1:1; [Ln]=3 mM; [L]=0.024 M",
+      "evidence_grade": "L2",
+      "grade_note": "Liu2022 Table 1 逐值转录；LI 列来自 ref.16(Liu2020) 转抄"
+    },
+    {
+      "metal": "Tb",
+      "atomic_number": "65",
+      "D_LI": "162.82",
+      "unc_LI": "1.130",
+      "D_LII": "32.78",
+      "unc_LII": "1.280",
+      "logD_LI": "2.2117",
+      "logD_LII": "1.5156",
+      "logD_diff_LI_minus_LII": "0.6961",
+      "ratio_LI_over_LII": "4.9671",
+      "which_larger": "LI",
+      "condition": "3 M HNO3; 40/60 n-octanol/kerosene; O:A=1:1; [Ln]=3 mM; [L]=0.024 M",
+      "evidence_grade": "L2",
+      "grade_note": "Liu2022 Table 1 逐值转录；LI 列来自 ref.16(Liu2020) 转抄"
+    },
+    {
+      "metal": "Dy",
+      "atomic_number": "66",
+      "D_LI": "222.64",
+      "unc_LI": "1.270",
+      "D_LII": "33.59",
+      "unc_LII": "1.340",
+      "logD_LI": "2.3476",
+      "logD_LII": "1.5262",
+      "logD_diff_LI_minus_LII": "0.8214",
+      "ratio_LI_over_LII": "6.6282",
+      "which_larger": "LI",
+      "condition": "3 M HNO3; 40/60 n-octanol/kerosene; O:A=1:1; [Ln]=3 mM; [L]=0.024 M",
+      "evidence_grade": "L2",
+      "grade_note": "Liu2022 Table 1 逐值转录；LI 列来自 ref.16(Liu2020) 转抄"
+    },
+    {
+      "metal": "Ho",
+      "atomic_number": "67",
+      "D_LI": "576.38",
+      "unc_LI": "3.330",
+      "D_LII": "89.32",
+      "unc_LII": "1.890",
+      "logD_LI": "2.7607",
+      "logD_LII": "1.9509",
+      "logD_diff_LI_minus_LII": "0.8098",
+      "ratio_LI_over_LII": "6.4530",
+      "which_larger": "LI",
+      "condition": "3 M HNO3; 40/60 n-octanol/kerosene; O:A=1:1; [Ln]=3 mM; [L]=0.024 M",
+      "evidence_grade": "L2",
+      "grade_note": "Liu2022 Table 1 逐值转录；LI 列来自 ref.16(Liu2020) 转抄"
+    },
+    {
+      "metal": "Er",
+      "atomic_number": "68",
+      "D_LI": "945.35",
+      "unc_LI": "3.890",
+      "D_LII": "103.91",
+      "unc_LII": "1.230",
+      "logD_LI": "2.9756",
+      "logD_LII": "2.0167",
+      "logD_diff_LI_minus_LII": "0.9589",
+      "ratio_LI_over_LII": "9.0978",
+      "which_larger": "LI",
+      "condition": "3 M HNO3; 40/60 n-octanol/kerosene; O:A=1:1; [Ln]=3 mM; [L]=0.024 M",
+      "evidence_grade": "L2",
+      "grade_note": "Liu2022 Table 1 逐值转录；LI 列来自 ref.16(Liu2020) 转抄"
+    },
+    {
+      "metal": "Tm",
+      "atomic_number": "69",
+      "D_LI": "975.70",
+      "unc_LI": "9.230",
+      "D_LII": "102.13",
+      "unc_LII": "2.020",
+      "logD_LI": "2.9893",
+      "logD_LII": "2.0092",
+      "logD_diff_LI_minus_LII": "0.9802",
+      "ratio_LI_over_LII": "9.5535",
+      "which_larger": "LI",
+      "condition": "3 M HNO3; 40/60 n-octanol/kerosene; O:A=1:1; [Ln]=3 mM; [L]=0.024 M",
+      "evidence_grade": "L2",
+      "grade_note": "Liu2022 Table 1 逐值转录；LI 列来自 ref.16(Liu2020) 转抄"
+    },
+    {
+      "metal": "Yb",
+      "atomic_number": "70",
+      "D_LI": "1035.87",
+      "unc_LI": "10.880",
+      "D_LII": "180.50",
+      "unc_LII": "1.800",
+      "logD_LI": "3.0153",
+      "logD_LII": "2.2565",
+      "logD_diff_LI_minus_LII": "0.7588",
+      "ratio_LI_over_LII": "5.7389",
+      "which_larger": "LI",
+      "condition": "3 M HNO3; 40/60 n-octanol/kerosene; O:A=1:1; [Ln]=3 mM; [L]=0.024 M",
+      "evidence_grade": "L2",
+      "grade_note": "Liu2022 Table 1 逐值转录；LI 列来自 ref.16(Liu2020) 转抄"
+    },
+    {
+      "metal": "Lu",
+      "atomic_number": "71",
+      "D_LI": "1351.16",
+      "unc_LI": "10.270",
+      "D_LII": "193.56",
+      "unc_LII": "2.240",
+      "logD_LI": "3.1307",
+      "logD_LII": "2.2868",
+      "logD_diff_LI_minus_LII": "0.8439",
+      "ratio_LI_over_LII": "6.9806",
+      "which_larger": "LI",
+      "condition": "3 M HNO3; 40/60 n-octanol/kerosene; O:A=1:1; [Ln]=3 mM; [L]=0.024 M",
+      "evidence_grade": "L2",
+      "grade_note": "Liu2022 Table 1 逐值转录；LI 列来自 ref.16(Liu2020) 转抄"
+    }
+  ],
+  "chen": {
+    "doi": "10.1016/j.ica.2020.119928",
+    "locator": "Table 1, PDF p5; methods PDF p2",
+    "metals": [
+      "La",
+      "Pr",
+      "Nd",
+      "Eu",
+      "Gd",
+      "Y",
+      "Er",
+      "Yb"
+    ],
+    "rows": [
+      [
+        [
+          3.16,
+          0.2
+        ],
+        [
+          5.19,
+          0.34
+        ],
+        [
+          15.5,
+          0.62
+        ],
+        [
+          18.7,
+          0.74
+        ],
+        [
+          30.3,
+          0.88
+        ],
+        [
+          64.1,
+          1.03
+        ],
+        [
+          83.4,
+          1.11
+        ]
+      ],
+      [
+        [
+          1.64,
+          0.14
+        ],
+        [
+          4.91,
+          0.42
+        ],
+        [
+          5.93,
+          0.54
+        ],
+        [
+          9.58,
+          0.68
+        ],
+        [
+          20.2,
+          0.83
+        ],
+        [
+          26.3,
+          0.91
+        ]
+      ],
+      [
+        [
+          2.99,
+          0.28
+        ],
+        [
+          3.61,
+          0.4
+        ],
+        [
+          5.84,
+          0.54
+        ],
+        [
+          12.3,
+          0.69
+        ],
+        [
+          16.1,
+          0.77
+        ]
+      ],
+      [
+        [
+          1.2,
+          0.12
+        ],
+        [
+          1.95,
+          0.26
+        ],
+        [
+          4.12,
+          0.41
+        ],
+        [
+          5.36,
+          0.49
+        ]
+      ],
+      [
+        [
+          1.62,
+          0.14
+        ],
+        [
+          3.41,
+          0.29
+        ],
+        [
+          4.45,
+          0.37
+        ]
+      ],
+      [
+        [
+          2.11,
+          0.15
+        ],
+        [
+          2.75,
+          0.23
+        ]
+      ],
+      [
+        [
+          1.3,
+          0.08
+        ]
+      ]
+    ]
+  },
+  "shimojo": {
+    "doi": "10.1007/s44211-024-00577-9",
+    "locator": "Table 1 p1435; p1431–1432 methods and slopes",
+    "metals": [
+      "La",
+      "Ce",
+      "Pr",
+      "Nd",
+      "Sm",
+      "Eu",
+      "Gd",
+      "Tb",
+      "Dy",
+      "Ho",
+      "Er",
+      "Tm",
+      "Yb",
+      "Lu"
+    ],
+    "pH50": [
+      3.42,
+      3.38,
+      3.36,
+      3.38,
+      3.38,
+      3.4,
+      3.47,
+      3.49,
+      3.53,
+      3.57,
+      3.61,
+      3.61,
+      3.62,
+      3.64
+    ],
+    "pKa_short_chain": {
+      "S": [
+        3.71,
+        0.06
+      ],
+      "O": [
+        3.54,
+        0.03
+      ]
+    },
+    "note": "2022 DOI 10.1007/s44211-022-00123-5 Fig3 compares S at pHeq 3.5 and O at 1.9, O data cited ref6; 2024 O diluent contains 5 vol% 1-octanol, S does not. pKa on soluble diethyl analogues, not dioctyl extractants."
+  },
+  "an": {
+    "doi": "10.1039/d4gc01146e",
+    "locator": "p7194 Fig3f discussion",
+    "ligand": "TEHDGA",
+    "E_pct": {
+      "La": [
+        5,
+        52
+      ],
+      "Nd": [
+        9,
+        74
+      ],
+      "Dy": [
+        27,
+        97
+      ]
+    },
+    "note": "3 M acid; both salt counterion and acid changed Cl→NO3. Whole-number percentages, no uncertainty. E odds proportional to D with common phase volume factor."
+  },
+  "nomizu": {
+    "title": "Complex formation of light and heavy lanthanides with DGA and DOODA, and its application to mutual separation in DGA-DOODA extraction system",
+    "locator": "supplied manuscript PDF pp9–12, printed lines 219–228 and 279–300",
+    "metals": [
+      "La",
+      "Pr",
+      "Nd",
+      "Sm",
+      "Eu",
+      "Gd",
+      "Tb",
+      "Dy",
+      "Ho",
+      "Er",
+      "Tm",
+      "Yb",
+      "Lu"
+    ],
+    "D": [
+      0.06,
+      0.249,
+      0.374,
+      2.175,
+      7.017,
+      12.32,
+      8.74,
+      21.2,
+      25.7,
+      33.5,
+      46.6,
+      46.8,
+      40.7
+    ],
+    "baseline_Gd_La": 14.2,
+    "baseline_Gd_Lu": 0.834,
+    "TMDGA_Gd_Lu": [
+      5.5,
+      9
+    ],
+    "TEDGA_Gd_Lu": [
+      18,
+      23
+    ],
+    "shaking": {
+      "La": [
+        [
+          0.21,
+          0.45
+        ],
+        [
+          0.16,
+          0.013
+        ]
+      ],
+      "Eu": [
+        [
+          8.08,
+          3.26
+        ],
+        [
+          5.14,
+          0.33
+        ]
+      ]
+    },
+    "note": "30 mM DOODA(C2) in aqueous 1 M HNO3, 0.1 M TODGA/n-dodecane; batch D not multistage yields. Table3/4 constants referenced but not present in supplied manuscript."
+  },
+  "mowafy": {
+    "doi": "10.1016/j.seppur.2014.03.005",
+    "locator": "Table 2, p22",
+    "acid": [
+      1,
+      3,
+      5
+    ],
+    "n": {
+      "La": [
+        3.75,
+        3.56,
+        3.34
+      ],
+      "Nd": [
+        3.9,
+        3.63,
+        3.2
+      ],
+      "Eu": [
+        3.8,
+        3.6,
+        3.3
+      ]
+    },
+    "note": "TDDGA/toluene, apparent ligand slopes; no uncertainties printed."
+  }
+}
