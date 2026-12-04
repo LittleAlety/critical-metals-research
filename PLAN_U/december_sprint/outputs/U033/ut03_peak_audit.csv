@@ -1,0 +1,11 @@
+diluent,sf_pair,c_TODGA_M,sf_peak,err_peak,sf_left,err_left,sf_right,err_right,P_pointwise,P_conservative,peak_position,verdict,notes
+Solvent 70,SF_Dy_Nd,0.01,39.0,1.1,6.2,0.6,4.8,0.4,0.799,0.748,leftmost,SIGNIFICANT,"Peak at lowest concentration; P>0 even with conservative error bars"
+Solvent 70,SF_Dy_Pr,0.01,51.7,2.1,9.0,0.7,5.0,0.3,0.759,0.708,leftmost,SIGNIFICANT,"Peak at lowest concentration; P>0 even with conservative error bars"
+Hexane,SF_Dy_Nd,0.01,30.8,0.5,9.2,0.2,3.6,0.5,0.525,0.484,leftmost,SIGNIFICANT,"Peak at lowest concentration; P>0 even with conservative error bars"
+Hexane,SF_Dy_Pr,0.01,37.7,0.3,10.4,0.7,4.2,0.6,0.559,0.519,leftmost,SIGNIFICANT,"Peak at lowest concentration; P>0 even with conservative error bars"
+Cyclohexanone,SF_Dy_Nd,0.1,12.1,0.6,11.8,0.3,3.8,0.5,0.011,-0.124,middle,NOT_SIGNIFICANT,"Internal peak at 0.1 M; P>0 pointwise but P<0 conservative at right side; left side significant"
+Cyclohexanone,SF_Dy_Pr,0.05,7.3,0.9,14.2,0.7,4.9,0.5,-0.288,-0.388,none,NOT_SIGNIFICANT,"No clear peak; sequence is monotonic decreasing within errors"
+1-Octanol,SF_Dy_Nd,0.01,30.0,1.5,11.7,0.3,4.2,0.5,0.409,0.358,leftmost,SIGNIFICANT,"Peak at lowest concentration; P>0 even with conservative error bars"
+1-Octanol,SF_Dy_Pr,0.01,26.3,0.9,12.9,0.6,3.9,0.1,0.309,0.269,leftmost,SIGNIFICANT,"Peak at lowest concentration; P>0 even with conservative error bars"
+Toluene,SF_Dy_Nd,0.05,18.4,0.3,14.0,0.7,14.2,0.2,0.118,0.068,middle,BORDERLINE,"Internal peak at 0.05 M; P>0 but small; left side P<0 conservative"
+Toluene,SF_Dy_Pr,0.05,20.0,0.8,13.2,0.4,15.8,0.6,0.180,0.130,middle,SIGNIFICANT,"Internal peak at 0.05 M; P>0 even with conservative error bars"

@@ -209,6 +209,8 @@ for held_out_src, held_indices in sources_dict.items():
 # ========================================
 # Save holdout results
 # ========================================
+output_dir = r'F:\偷偷做点东西\Critical-Metals-Research-v0.2\PLAN_U\december_sprint\outputs\U034'
+
 with open(os.path.join(output_dir, 'ut02_holdout.csv'), 'w', newline='') as f:
     writer = csv.DictWriter(f, fieldnames=['held_out_source', 'held_out_curve', 'k', 'rmse'])
     writer.writeheader()

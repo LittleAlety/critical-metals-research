@@ -1,0 +1,4 @@
+n_states,n_parameters,n_metals,singular_values,min_singular_value,max_singular_value,condition_number,identifiable,note
+[2],1,2,2.39e-01;2.39e-01,2.39e-01,2.39e-01,1.0,True,"Fixed: independent logK per metal (was identical before)"
+[2,3],2,2,3.21e-01;1.31e-03,1.31e-03,3.21e-01,244.8,True,"Fixed: was structural redundancy due to identical logK rows"
+[2,3,4],3,2,3.89e-01;2.08e-03;3.98e-04,3.98e-04,3.89e-01,977.4,False,"Severe ill-conditioning due to l-range compression (see report)"

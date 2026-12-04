@@ -102,24 +102,28 @@ def calc_feed_uncertainty_mc(mass_data, n_samples=10000):
     elements = list(mass_data.keys())
     n_elem = len(elements)
     
+    # 只采样 Nd, Pr, Dy 的质量分数（其他元素不进入 UT06 模型）
+    target_elements = ['Nd', 'Pr', 'Dy']
+    n_target = len(target_elements)
+    
     # 采样质量分数
-    mass_pcts = np.zeros((n_samples, n_elem))
-    for i, elem in enumerate(elements):
+    mass_pcts = np.zeros((n_samples, n_target))
+    for i, elem in enumerate(target_elements):
         mu = mass_data[elem]['mass_pct']
         sigma = mass_data[elem]['mass_pct_sd']
         mass_pcts[:, i] = np.random.normal(mu, sigma, n_samples)
     
-    # 归一化到 100%
+    # 归一化到 100%（仅这三种元素的和为 100%）
     mass_pcts = mass_pcts / mass_pcts.sum(axis=1, keepdims=True) * 100.0
     
     # 转换为摩尔浓度
     powder_conc = 4000  # mg/L
-    M_samples = np.zeros((n_samples, n_elem))
-    for i, elem in enumerate(elements):
+    M_samples = np.zeros((n_samples, n_target))
+    for i, elem in enumerate(target_elements):
         mass_g_per_L = (mass_pcts[:, i] / 100.0) * powder_conc / 1000.0
         M_samples[:, i] = mass_g_per_L / ATOMIC_MASSES[elem]
     
-    return elements, M_samples
+    return target_elements, M_samples
 
 
 def extract_fraction(D, theta=1.0):
@@ -240,8 +244,15 @@ def main():
     thetas = [0.9, 1.0, 1.1]
     L_errors = [0.0, 0.02, 0.05]  # L 的相对误差
     
-    # 基准进料
-    M_base = calc_molar_concentrations(mass_data)
+    # 基准进料：只使用 Nd, Pr, Dy（UT06 模型只考虑这三种稀土金属）
+    # Fe, Ni, Co 等基体元素不被萃取，不进入 U_max/U_1,min
+    base_elements = ['Nd', 'Pr', 'Dy']
+    M_base = {k: 0.0 for k in base_elements}
+    for elem in base_elements:
+        if elem in mass_data:
+            d = mass_data[elem]
+            mass_g_per_L = (d['mass_pct'] / 100.0) * 4000 / 1000.0
+            M_base[elem] = mass_g_per_L / ATOMIC_MASSES[elem]
     
     scenario_rows = []
     print(f"\n情景网格: n_min∈{n_mins}, n_max∈{n_maxs}, θ∈{thetas}, L_error∈{L_errors}")
