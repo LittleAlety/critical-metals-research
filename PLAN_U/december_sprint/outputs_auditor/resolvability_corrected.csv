@@ -1,0 +1,16 @@
+﻿panel,c_TODGA_M,n_resolvable,n_overlap,complete
+Nd,0.01,4,1,no
+Nd,0.05,3,1,no
+Nd,0.10,5,1,no
+Nd,0.20,5,1,no
+Nd,0.40,4,1,no
+Pr,0.01,5,1,no
+Pr,0.05,4,1,no
+Pr,0.10,3,1,no
+Pr,0.20,4,1,no
+Pr,0.40,4,1,no
+Dy,0.01,5,1,no
+Dy,0.05,5,1,no
+Dy,0.10,5,1,no
+Dy,0.20,2,1,no
+Dy,0.40,3,1,no
