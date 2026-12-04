@@ -1,0 +1,1226 @@
+{
+  "T07": {
+    "old_radius_mismatch": [
+      {
+        "metal": "La",
+        "old_r": 1.215953307392996,
+        "CN8": 1.16
+      },
+      {
+        "metal": "Ce",
+        "old_r": 1.1139578923916675,
+        "CN8": 1.143
+      },
+      {
+        "metal": "Pr",
+        "old_r": 1.0279605263157894,
+        "CN8": 1.126
+      },
+      {
+        "metal": "Nd",
+        "old_r": 1,
+        "CN8": 1.109
+      },
+      {
+        "metal": "Sm",
+        "old_r": 0.9580379383023567,
+        "CN8": 1.079
+      },
+      {
+        "metal": "Eu",
+        "old_r": 0.9469696969696969,
+        "CN8": 1.066
+      },
+      {
+        "metal": "Gd",
+        "old_r": 0.937998311603039,
+        "CN8": 1.053
+      },
+      {
+        "metal": "Tb",
+        "old_r": 0.9230201218386561,
+        "CN8": 1.04
+      },
+      {
+        "metal": "Dy",
+        "old_r": 0.9119927040583675,
+        "CN8": 1.027
+      },
+      {
+        "metal": "Ho",
+        "old_r": 0.9009820704567978,
+        "CN8": 1.015
+      },
+      {
+        "metal": "Er",
+        "old_r": 0.8899964400142399,
+        "CN8": 1.004
+      },
+      {
+        "metal": "Tm",
+        "old_r": 0.8799718409010912,
+        "CN8": 0.994
+      },
+      {
+        "metal": "Yb",
+        "old_r": 0.867980210051211,
+        "CN8": 0.985
+      },
+      {
+        "metal": "Lu",
+        "old_r": 0.8610297916307904,
+        "CN8": 0.977
+      }
+    ],
+    "models": [
+      {
+        "name": "old_radius_quad",
+        "rmse": 0.22917757234254355,
+        "predictions": [
+          {
+            "metal": "Ce",
+            "observed": 0.17897694729316943,
+            "pred": 0.02040683978701141
+          },
+          {
+            "metal": "Pr",
+            "observed": 0.46686762035410945,
+            "pred": 0.7346326101034646
+          },
+          {
+            "metal": "Nd",
+            "observed": 0.6821450763738317,
+            "pred": 1.028418681296764
+          },
+          {
+            "metal": "Sm",
+            "observed": 1.511749711344983,
+            "pred": 1.5407342611787818
+          },
+          {
+            "metal": "Gd",
+            "observed": 1.8923172607224805,
+            "pred": 1.82016726570863
+          },
+          {
+            "metal": "Tb",
+            "observed": 2.211707750406686,
+            "pred": 2.045590178970981
+          },
+          {
+            "metal": "Dy",
+            "observed": 2.3476031933259867,
+            "pred": 2.221310384235777
+          },
+          {
+            "metal": "Ho",
+            "observed": 2.760708902675724,
+            "pred": 2.4055346991366924
+          },
+          {
+            "metal": "Er",
+            "observed": 2.9755926285377265,
+            "pred": 2.5985674243920784
+          },
+          {
+            "metal": "Tm",
+            "observed": 2.9893163049899516,
+            "pred": 2.7831985542496946
+          },
+          {
+            "metal": "Lu",
+            "observed": 3.1307067798160513,
+            "pred": 3.1557284593898642
+          }
+        ]
+      },
+      {
+        "name": "CN8_linear",
+        "rmse": 0.2502293318975031,
+        "predictions": [
+          {
+            "metal": "Ce",
+            "observed": 0.17897694729316943,
+            "pred": -0.09519855551484468
+          },
+          {
+            "metal": "Pr",
+            "observed": 0.46686762035410945,
+            "pred": 0.21232666422594448
+          },
+          {
+            "metal": "Nd",
+            "observed": 0.6821450763738317,
+            "pred": 0.529280069242823
+          },
+          {
+            "metal": "Sm",
+            "observed": 1.511749711344983,
+            "pred": 1.1129733594063822
+          },
+          {
+            "metal": "Gd",
+            "observed": 1.8923172607224805,
+            "pred": 1.6457436135556733
+          },
+          {
+            "metal": "Tb",
+            "observed": 2.211707750406686,
+            "pred": 1.9221181828956126
+          },
+          {
+            "metal": "Dy",
+            "observed": 2.3476031933259867,
+            "pred": 2.2054895767758147
+          },
+          {
+            "metal": "Ho",
+            "observed": 2.760708902675724,
+            "pred": 2.473505870495014
+          },
+          {
+            "metal": "Er",
+            "observed": 2.9755926285377265,
+            "pred": 2.724815637273384
+          },
+          {
+            "metal": "Tm",
+            "observed": 2.9893163049899516,
+            "pred": 2.9581057536809574
+          },
+          {
+            "metal": "Lu",
+            "observed": 3.1307067798160513,
+            "pred": 3.3656590501850054
+          }
+        ]
+      },
+      {
+        "name": "CN8_quad",
+        "rmse": 0.1327509118486905,
+        "predictions": [
+          {
+            "metal": "Ce",
+            "observed": 0.17897694729316943,
+            "pred": -0.10871637980602525
+          },
+          {
+            "metal": "Pr",
+            "observed": 0.46686762035410945,
+            "pred": 0.3210321497485322
+          },
+          {
+            "metal": "Nd",
+            "observed": 0.6821450763738317,
+            "pred": 0.7344449891504887
+          },
+          {
+            "metal": "Sm",
+            "observed": 1.511749711344983,
+            "pred": 1.4173945618444992
+          },
+          {
+            "metal": "Gd",
+            "observed": 1.8923172607224805,
+            "pred": 1.9520755409994748
+          },
+          {
+            "metal": "Tb",
+            "observed": 2.211707750406686,
+            "pred": 2.1960989891518503
+          },
+          {
+            "metal": "Dy",
+            "observed": 2.3476031933259867,
+            "pred": 2.4226509445140403
+          },
+          {
+            "metal": "Ho",
+            "observed": 2.760708902675724,
+            "pred": 2.6148928753157055
+          },
+          {
+            "metal": "Er",
+            "observed": 2.9755926285377265,
+            "pred": 2.775692584268094
+          },
+          {
+            "metal": "Tm",
+            "observed": 2.9893163049899516,
+            "pred": 2.9081066177189614
+          },
+          {
+            "metal": "Lu",
+            "observed": 3.1307067798160513,
+            "pred": 3.100490307210553
+          }
+        ]
+      },
+      {
+        "name": "Z_linear",
+        "rmse": 0.3130021726750551,
+        "predictions": [
+          {
+            "metal": "Ce",
+            "observed": 0.17897694729316943,
+            "pred": -0.06645873598423258
+          },
+          {
+            "metal": "Pr",
+            "observed": 0.46686762035410945,
+            "pred": 0.20565956775994998
+          },
+          {
+            "metal": "Nd",
+            "observed": 0.6821450763738317,
+            "pred": 0.47777787150413253
+          },
+          {
+            "metal": "Sm",
+            "observed": 1.511749711344983,
+            "pred": 1.0220144789924976
+          },
+          {
+            "metal": "Gd",
+            "observed": 1.8923172607224805,
+            "pred": 1.5662510864808628
+          },
+          {
+            "metal": "Tb",
+            "observed": 2.211707750406686,
+            "pred": 1.8383693902250453
+          },
+          {
+            "metal": "Dy",
+            "observed": 2.3476031933259867,
+            "pred": 2.110487693969228
+          },
+          {
+            "metal": "Ho",
+            "observed": 2.760708902675724,
+            "pred": 2.3826059977134104
+          },
+          {
+            "metal": "Er",
+            "observed": 2.9755926285377265,
+            "pred": 2.654724301457593
+          },
+          {
+            "metal": "Tm",
+            "observed": 2.9893163049899516,
+            "pred": 2.9268426052017755
+          },
+          {
+            "metal": "Lu",
+            "observed": 3.1307067798160513,
+            "pred": 3.4710792126901406
+          }
+        ]
+      },
+      {
+        "name": "Z_quad",
+        "rmse": 0.1350318245874138,
+        "predictions": [
+          {
+            "metal": "Ce",
+            "observed": 0.17897694729316943,
+            "pred": -0.10749534717635395
+          },
+          {
+            "metal": "Pr",
+            "observed": 0.46686762035410945,
+            "pred": 0.30937231462529297
+          },
+          {
+            "metal": "Nd",
+            "observed": 0.6821450763738317,
+            "pred": 0.69776101674716
+          },
+          {
+            "metal": "Sm",
+            "observed": 1.511749711344983,
+            "pred": 1.389101541951554
+          },
+          {
+            "metal": "Gd",
+            "observed": 1.8923172607224805,
+            "pred": 1.9665262284368277
+          },
+          {
+            "metal": "Tb",
+            "observed": 2.211707750406686,
+            "pred": 2.2125201321597947
+          },
+          {
+            "metal": "Dy",
+            "observed": 2.3476031933259867,
+            "pred": 2.4300350762029814
+          },
+          {
+            "metal": "Ho",
+            "observed": 2.760708902675724,
+            "pred": 2.619071060566389
+          },
+          {
+            "metal": "Er",
+            "observed": 2.9755926285377265,
+            "pred": 2.7796280852500157
+          },
+          {
+            "metal": "Tm",
+            "observed": 2.9893163049899516,
+            "pred": 2.911706150253863
+          },
+          {
+            "metal": "Lu",
+            "observed": 3.1307067798160513,
+            "pred": 3.090425401222217
+          }
+        ]
+      }
+    ],
+    "energy_points": [
+      {
+        "metal": "La",
+        "E": 381.784,
+        "radius": 1.16,
+        "logD": -0.5528419686577808
+      },
+      {
+        "metal": "Eu",
+        "E": 378.659,
+        "radius": 1.066,
+        "logD": 1.6920533650340808
+      },
+      {
+        "metal": "Yb",
+        "E": 364.189,
+        "radius": 0.985,
+        "logD": 3.01530525557793
+      }
+    ],
+    "energy_radius_linear_RMSE_kJmol": 2.6435619984705423,
+    "incremental_status": "NOT_IDENTIFIABLE: n=3 complete; intercept+radius+energy has 3 coefficients and zero residual df; energy missing for all 11 holdouts; radius-only comparison is not evidence of DFT increment"
+  },
+  "T08": {
+    "liu": [
+      {
+        "ligand": "LI",
+        "SF": 1.5858565332249543,
+        "range": [
+          1.5782961460446248,
+          1.5934446254071664
+        ],
+        "equal_relative_error_for_direction_loss": 0.2265618860510806
+      },
+      {
+        "ligand": "LII",
+        "SF": 0.7933168316831684,
+        "range": [
+          0.7554753309265945,
+          0.833375796178344
+        ],
+        "equal_relative_error_for_direction_loss": 0.1152518978605935
+      }
+    ],
+    "TODGA_mowafy": {
+      "SF": 0.8537549407114625,
+      "relative_error_threshold": 0.07889125799573554
+    },
+    "TODGA_chen": {
+      "SF": 1.2,
+      "relative_error_threshold": 0.09090909090909091,
+      "note": "hypothetical equal fractional D error; original SF uncertainty not available here"
+    },
+    "note": "range is printed ± endpoint sensitivity, not CI. threshold applies to equal opposing relative perturbations in both D; no formal significance or source-independence proof."
+  },
+  "T09": {
+    "common_loading_M": [
+      0.007,
+      0.016
+    ],
+    "water": [
+      {
+        "metal": "La",
+        "n": 6,
+        "slope": 1.6230143839899933,
+        "intercept": 0.06075997498436524,
+        "water_at_0p01M": 0.07600000000000001,
+        "observed_at_target": false,
+        "bracket": [
+          "1121La005",
+          "1121La015"
+        ],
+        "monotone": true
+      },
+      {
+        "metal": "Pr",
+        "n": 6,
+        "slope": 2.3935991871983746,
+        "intercept": 0.05662296164592327,
+        "water_at_0p01M": 0.07766666666666666,
+        "observed_at_target": false,
+        "bracket": [
+          "1121Pr005",
+          "1121Pr015"
+        ],
+        "monotone": true
+      },
+      {
+        "metal": "Sm",
+        "n": 4,
+        "slope": 4.914364640883978,
+        "intercept": 0.03416298342541435,
+        "water_at_0p01M": 0.08385714285714285,
+        "observed_at_target": false,
+        "bracket": [
+          "1107Sm007",
+          "1107Sm014"
+        ],
+        "monotone": true
+      },
+      {
+        "metal": "Gd",
+        "n": 4,
+        "slope": 5.275510204081633,
+        "intercept": 0.03844387755102041,
+        "water_at_0p01M": 0.089,
+        "observed_at_target": true,
+        "bracket": [
+          "1109Gd01",
+          "1109Gd01"
+        ],
+        "monotone": true
+      },
+      {
+        "metal": "Dy",
+        "n": 4,
+        "slope": 4.788659793814433,
+        "intercept": 0.04218041237113403,
+        "water_at_0p01M": 0.08940000000000001,
+        "observed_at_target": false,
+        "bracket": [
+          "1114Dy009",
+          "1114Dy014"
+        ],
+        "monotone": true
+      },
+      {
+        "metal": "Tm",
+        "n": 5,
+        "slope": 4.639037433155079,
+        "intercept": 0.04404278074866312,
+        "water_at_0p01M": 0.08966666666666667,
+        "observed_at_target": false,
+        "bracket": [
+          "1216Tm009",
+          "1216Tm012"
+        ],
+        "monotone": true
+      }
+    ],
+    "matched_D_or_SF_rows": 0,
+    "status": "PARTIAL: loading-controlled water association, no selectivity join; interpolation not measurement, no uncertainty or causal interpretation"
+  },
+  "T10": {
+    "rows": [
+      {
+        "ligand": "HDODGA",
+        "acid": 0.001,
+        "unloaded": 7.43,
+        "loading": 39.92,
+        "qual": "=",
+        "peaks": [
+          12.25
+        ],
+        "unloaded_id": "V5-0049",
+        "loading_id": "V5-0085",
+        "peak_ids": [
+          "V5-0086"
+        ],
+        "all_peaks_larger": true,
+        "all_peaks_smaller": false,
+        "peak_range_straddles": false
+      },
+      {
+        "ligand": "HDODGA",
+        "acid": 0.005,
+        "unloaded": 7.8,
+        "loading": 36.82,
+        "qual": "=",
+        "peaks": [
+          10.96
+        ],
+        "unloaded_id": "V5-0053",
+        "loading_id": "V5-0088",
+        "peak_ids": [
+          "V5-0089"
+        ],
+        "all_peaks_larger": true,
+        "all_peaks_smaller": false,
+        "peak_range_straddles": false
+      },
+      {
+        "ligand": "HDODGA",
+        "acid": 0.01,
+        "unloaded": 7.15,
+        "loading": 35.77,
+        "qual": "=",
+        "peaks": [
+          15.55
+        ],
+        "unloaded_id": "V5-0057",
+        "loading_id": "V5-0091",
+        "peak_ids": [
+          "V5-0092"
+        ],
+        "all_peaks_larger": true,
+        "all_peaks_smaller": false,
+        "peak_range_straddles": false
+      },
+      {
+        "ligand": "HDODGA",
+        "acid": 0.05,
+        "unloaded": 6.89,
+        "loading": 25.6,
+        "qual": "=",
+        "peaks": [
+          3.35,
+          22.75
+        ],
+        "unloaded_id": "V5-0061",
+        "loading_id": "V5-0094",
+        "peak_ids": [
+          "V5-0095",
+          "V5-0097"
+        ],
+        "all_peaks_larger": false,
+        "all_peaks_smaller": false,
+        "peak_range_straddles": true
+      },
+      {
+        "ligand": "HDODGA",
+        "acid": 0.1,
+        "unloaded": 5.93,
+        "loading": 7.31,
+        "qual": "=",
+        "peaks": [
+          2.83,
+          19.34
+        ],
+        "unloaded_id": "V5-0065",
+        "loading_id": "V5-0099",
+        "peak_ids": [
+          "V5-0100",
+          "V5-0102"
+        ],
+        "all_peaks_larger": false,
+        "all_peaks_smaller": false,
+        "peak_range_straddles": true
+      },
+      {
+        "ligand": "HDODGA",
+        "acid": 0.5,
+        "unloaded": 5.33,
+        "loading": 1.12,
+        "qual": "=",
+        "peaks": [
+          5.55
+        ],
+        "unloaded_id": "V5-0069",
+        "loading_id": "V5-0104",
+        "peak_ids": [
+          "V5-0105"
+        ],
+        "all_peaks_larger": true,
+        "all_peaks_smaller": false,
+        "peak_range_straddles": false
+      },
+      {
+        "ligand": "HDODGA",
+        "acid": 1.01,
+        "unloaded": 4.49,
+        "loading": 0.5,
+        "qual": "<",
+        "peaks": [
+          4.81
+        ],
+        "unloaded_id": "V5-0073",
+        "loading_id": "V5-0107",
+        "peak_ids": [
+          "V5-0108"
+        ],
+        "all_peaks_larger": true,
+        "all_peaks_smaller": false,
+        "peak_range_straddles": false
+      },
+      {
+        "ligand": "HDODGA",
+        "acid": 1.99,
+        "unloaded": 4.96,
+        "loading": 0.5,
+        "qual": "<",
+        "peaks": [
+          5.71
+        ],
+        "unloaded_id": "V5-0077",
+        "loading_id": "V5-0110",
+        "peak_ids": [
+          "V5-0111"
+        ],
+        "all_peaks_larger": true,
+        "all_peaks_smaller": false,
+        "peak_range_straddles": false
+      },
+      {
+        "ligand": "HDODGA",
+        "acid": 2.98,
+        "unloaded": 4.87,
+        "loading": 0.5,
+        "qual": "<",
+        "peaks": [
+          5.35
+        ],
+        "unloaded_id": "V5-0081",
+        "loading_id": "V5-0113",
+        "peak_ids": [
+          "V5-0114"
+        ],
+        "all_peaks_larger": true,
+        "all_peaks_smaller": false,
+        "peak_range_straddles": false
+      },
+      {
+        "ligand": "HD2DGA",
+        "acid": 0.001,
+        "unloaded": 9.02,
+        "loading": 36.43,
+        "qual": "=",
+        "peaks": [
+          12.81
+        ],
+        "unloaded_id": "V5-0051",
+        "loading_id": "V5-0116",
+        "peak_ids": [
+          "V5-0117"
+        ],
+        "all_peaks_larger": true,
+        "all_peaks_smaller": false,
+        "peak_range_straddles": false
+      },
+      {
+        "ligand": "HD2DGA",
+        "acid": 0.005,
+        "unloaded": 8.3,
+        "loading": 33.88,
+        "qual": "=",
+        "peaks": [
+          11.45
+        ],
+        "unloaded_id": "V5-0055",
+        "loading_id": "V5-0119",
+        "peak_ids": [
+          "V5-0120"
+        ],
+        "all_peaks_larger": true,
+        "all_peaks_smaller": false,
+        "peak_range_straddles": false
+      },
+      {
+        "ligand": "HD2DGA",
+        "acid": 0.01,
+        "unloaded": 8.25,
+        "loading": 26.84,
+        "qual": "=",
+        "peaks": [
+          2.3,
+          22.11
+        ],
+        "unloaded_id": "V5-0059",
+        "loading_id": "V5-0122",
+        "peak_ids": [
+          "V5-0123",
+          "V5-0125"
+        ],
+        "all_peaks_larger": false,
+        "all_peaks_smaller": false,
+        "peak_range_straddles": true
+      },
+      {
+        "ligand": "HD2DGA",
+        "acid": 0.05,
+        "unloaded": 7.63,
+        "loading": 15.66,
+        "qual": "=",
+        "peaks": [
+          3.05,
+          22.12
+        ],
+        "unloaded_id": "V5-0063",
+        "loading_id": "V5-0127",
+        "peak_ids": [
+          "V5-0128",
+          "V5-0130"
+        ],
+        "all_peaks_larger": false,
+        "all_peaks_smaller": false,
+        "peak_range_straddles": true
+      },
+      {
+        "ligand": "HD2DGA",
+        "acid": 0.1,
+        "unloaded": 7.23,
+        "loading": 4.73,
+        "qual": "=",
+        "peaks": [
+          2.7,
+          14.44
+        ],
+        "unloaded_id": "V5-0067",
+        "loading_id": "V5-0132",
+        "peak_ids": [
+          "V5-0133",
+          "V5-0135"
+        ],
+        "all_peaks_larger": false,
+        "all_peaks_smaller": false,
+        "peak_range_straddles": true
+      },
+      {
+        "ligand": "HD2DGA",
+        "acid": 0.5,
+        "unloaded": 5.96,
+        "loading": 0.71,
+        "qual": "=",
+        "peaks": [
+          3.71
+        ],
+        "unloaded_id": "V5-0071",
+        "loading_id": "V5-0137",
+        "peak_ids": [
+          "V5-0138"
+        ],
+        "all_peaks_larger": false,
+        "all_peaks_smaller": true,
+        "peak_range_straddles": false
+      },
+      {
+        "ligand": "HD2DGA",
+        "acid": 1.01,
+        "unloaded": 5.74,
+        "loading": 0.5,
+        "qual": "<",
+        "peaks": [
+          5.56
+        ],
+        "unloaded_id": "V5-0075",
+        "loading_id": "V5-0140",
+        "peak_ids": [
+          "V5-0141"
+        ],
+        "all_peaks_larger": false,
+        "all_peaks_smaller": true,
+        "peak_range_straddles": false
+      },
+      {
+        "ligand": "HD2DGA",
+        "acid": 1.99,
+        "unloaded": 5.77,
+        "loading": 0.5,
+        "qual": "<",
+        "peaks": [
+          5.43
+        ],
+        "unloaded_id": "V5-0079",
+        "loading_id": "V5-0143",
+        "peak_ids": [
+          "V5-0144"
+        ],
+        "all_peaks_larger": false,
+        "all_peaks_smaller": true,
+        "peak_range_straddles": false
+      },
+      {
+        "ligand": "HD2DGA",
+        "acid": 2.98,
+        "unloaded": 5.5,
+        "loading": 0.5,
+        "qual": "<",
+        "peaks": [
+          6.11
+        ],
+        "unloaded_id": "V5-0083",
+        "loading_id": "V5-0146",
+        "peak_ids": [
+          "V5-0147"
+        ],
+        "all_peaks_larger": true,
+        "all_peaks_smaller": false,
+        "peak_range_straddles": false
+      }
+    ],
+    "loaded_conditions": 18,
+    "bimodal": 5,
+    "censored": 6,
+    "all_larger": 10,
+    "all_smaller": 3,
+    "straddle": 5,
+    "organic_acid_load_matches": 0,
+    "SF_matches": 0,
+    "status": "PARTIAL: paired DLS and Nd organic loading at nominally matched acid conditions; no organic acid loading/SF, acidic ligands cannot merge with neutral TODGA Woodhead; peak range not a population-weighted mean"
+  },
+  "T11": {
+    "shape": [
+      {
+        "A": "DEHPDGA",
+        "B": "TODGA",
+        "n": 14,
+        "mean_logD_offset": 1.0372142857142859,
+        "shape_RMS": 0.4408500196165567,
+        "overall_RMS": 1.1270147356116131,
+        "shape_squared_fraction": 0.1530109600254578,
+        "rows": [
+          {
+            "metal": "La",
+            "delta": 2.0090000000000003
+          },
+          {
+            "metal": "Ce",
+            "delta": 1.5759999999999998
+          },
+          {
+            "metal": "Pr",
+            "delta": 1.7129999999999999
+          },
+          {
+            "metal": "Nd",
+            "delta": 1.376
+          },
+          {
+            "metal": "Sm",
+            "delta": 1.105
+          },
+          {
+            "metal": "Eu",
+            "delta": 1.021
+          },
+          {
+            "metal": "Gd",
+            "delta": 0.9340000000000002
+          },
+          {
+            "metal": "Tb",
+            "delta": 0.7479999999999998
+          },
+          {
+            "metal": "Dy",
+            "delta": 0.714
+          },
+          {
+            "metal": "Ho",
+            "delta": 0.5729999999999997
+          },
+          {
+            "metal": "Er",
+            "delta": 0.7090000000000001
+          },
+          {
+            "metal": "Tm",
+            "delta": 0.6120000000000001
+          },
+          {
+            "metal": "Yb",
+            "delta": 0.7080000000000002
+          },
+          {
+            "metal": "Lu",
+            "delta": 0.7229999999999999
+          }
+        ]
+      },
+      {
+        "A": "DMDODGA",
+        "B": "TODGA",
+        "n": 13,
+        "mean_logD_offset": 1.121692307692308,
+        "shape_RMS": 0.45340886364641797,
+        "overall_RMS": 1.2098649638572194,
+        "shape_squared_fraction": 0.14044497693478206,
+        "rows": [
+          {
+            "metal": "La",
+            "delta": 1.7240000000000002
+          },
+          {
+            "metal": "Ce",
+            "delta": 1.513
+          },
+          {
+            "metal": "Pr",
+            "delta": 1.716
+          },
+          {
+            "metal": "Nd",
+            "delta": 1.752
+          },
+          {
+            "metal": "Sm",
+            "delta": 1.6360000000000001
+          },
+          {
+            "metal": "Gd",
+            "delta": 1.085
+          },
+          {
+            "metal": "Tb",
+            "delta": 0.9699999999999998
+          },
+          {
+            "metal": "Dy",
+            "delta": 0.7999999999999998
+          },
+          {
+            "metal": "Ho",
+            "delta": 0.6380000000000001
+          },
+          {
+            "metal": "Er",
+            "delta": 0.7760000000000002
+          },
+          {
+            "metal": "Tm",
+            "delta": 0.6110000000000002
+          },
+          {
+            "metal": "Yb",
+            "delta": 0.6090000000000004
+          },
+          {
+            "metal": "Lu",
+            "delta": 0.7520000000000002
+          }
+        ]
+      },
+      {
+        "A": "DMDODGA",
+        "B": "DEHPDGA",
+        "n": 13,
+        "mean_logD_offset": 0.08323076923076932,
+        "shape_RMS": 0.19948439454914524,
+        "overall_RMS": 0.21615130028612975,
+        "shape_squared_fraction": 0.85173040131896,
+        "rows": [
+          {
+            "metal": "La",
+            "delta": -0.28500000000000003
+          },
+          {
+            "metal": "Ce",
+            "delta": -0.06299999999999994
+          },
+          {
+            "metal": "Pr",
+            "delta": 0.0030000000000001137
+          },
+          {
+            "metal": "Nd",
+            "delta": 0.3760000000000001
+          },
+          {
+            "metal": "Sm",
+            "delta": 0.5310000000000001
+          },
+          {
+            "metal": "Gd",
+            "delta": 0.1509999999999998
+          },
+          {
+            "metal": "Tb",
+            "delta": 0.22199999999999998
+          },
+          {
+            "metal": "Dy",
+            "delta": 0.08599999999999985
+          },
+          {
+            "metal": "Ho",
+            "delta": 0.06500000000000039
+          },
+          {
+            "metal": "Er",
+            "delta": 0.06700000000000017
+          },
+          {
+            "metal": "Tm",
+            "delta": -0.0009999999999998899
+          },
+          {
+            "metal": "Yb",
+            "delta": -0.09899999999999975
+          },
+          {
+            "metal": "Lu",
+            "delta": 0.02900000000000036
+          }
+        ]
+      }
+    ],
+    "note": "equal metal weighting on pairwise common elements, identity-specific contrasts only. Squared decomposition is descriptive, not mechanistic explained variance. Figure values L1."
+  },
+  "T12": {
+    "cross": [
+      {
+        "metal": "La",
+        "Z": 57,
+        "log_ratio": -0.13262556527459088,
+        "bounds": [
+          -0.1597008428675119,
+          -0.10580372616803885
+        ],
+        "sign": -1
+      },
+      {
+        "metal": "Ce",
+        "Z": 58,
+        "log_ratio": -0.18651103759773024,
+        "bounds": [
+          -0.19312459835446155,
+          -0.1798842480728203
+        ],
+        "sign": -1
+      },
+      {
+        "metal": "Pr",
+        "Z": 59,
+        "log_ratio": 0.16367156293362062,
+        "bounds": [
+          0.15426282156000862,
+          0.173156825716632
+        ],
+        "sign": 1
+      },
+      {
+        "metal": "Nd",
+        "Z": 60,
+        "log_ratio": 0.08775252599840498,
+        "bounds": [
+          0.08173271068660654,
+          0.09378075461791319
+        ],
+        "sign": 1
+      },
+      {
+        "metal": "Sm",
+        "Z": 62,
+        "log_ratio": 0.6135732278473063,
+        "bounds": [
+          0.6082585284982694,
+          0.6189437838621826
+        ],
+        "sign": 1
+      },
+      {
+        "metal": "Eu",
+        "Z": 63,
+        "log_ratio": 0.7846420042594946,
+        "bounds": [
+          0.7716573343490002,
+          0.7979772625319775
+        ],
+        "sign": 1
+      },
+      {
+        "metal": "Gd",
+        "Z": 64,
+        "log_ratio": 1.085459231203663,
+        "bounds": [
+          1.075324875526348,
+          1.0957740224558596
+        ],
+        "sign": 1
+      },
+      {
+        "metal": "Tb",
+        "Z": 65,
+        "log_ratio": 0.6960988011722061,
+        "bounds": [
+          0.6764385174108346,
+          0.7164008672157834
+        ],
+        "sign": 1
+      },
+      {
+        "metal": "Dy",
+        "Z": 66,
+        "log_ratio": 0.8213931894843222,
+        "bounds": [
+          0.8019201794269668,
+          0.8415437709804007
+        ],
+        "sign": 1
+      },
+      {
+        "metal": "Ho",
+        "Z": 67,
+        "log_ratio": 0.8097601882763238,
+        "bounds": [
+          0.7981500611388669,
+          0.8215503136286808
+        ],
+        "sign": 1
+      },
+      {
+        "metal": "Er",
+        "Z": 68,
+        "log_ratio": 0.9589352837155245,
+        "bounds": [
+          0.9520339001054232,
+          0.9658901706555212
+        ],
+        "sign": 1
+      },
+      {
+        "metal": "Tm",
+        "Z": 69,
+        "log_ratio": 0.980162973082243,
+        "bounds": [
+          0.967529103442765,
+          0.9929279044591878
+        ],
+        "sign": 1
+      },
+      {
+        "metal": "Yb",
+        "Z": 70,
+        "log_ratio": 0.7588280493362531,
+        "bounds": [
+          0.7499329596967925,
+          0.7677184170576239
+        ],
+        "sign": 1
+      },
+      {
+        "metal": "Lu",
+        "Z": 71,
+        "log_ratio": 0.8438911663794652,
+        "bounds": [
+          0.8355804644691469,
+          0.8522349441368966
+        ],
+        "sign": 1
+      }
+    ],
+    "brackets": [
+      {
+        "left": "Ce",
+        "right": "Pr",
+        "Z": [
+          58,
+          59
+        ]
+      }
+    ],
+    "unresolved": 0,
+    "note": "only discrete sign bracket; no continuous Z*, no probabilistic confidence, no second condition for same isomer pair with full metal series"
+  }
+}
