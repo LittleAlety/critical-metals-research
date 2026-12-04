@@ -1,4 +1,4 @@
-DOI,source,ligand_as_printed,normalized_ligand,identity_status,metal,D,acid,acid_M,ligand_M,diluent,temperature_C,O_A,contact_min,feed_mM,evidence_level,notes
+﻿DOI,source,ligand_as_printed,normalized_ligand,identity_status,metal,D,acid,acid_M,ligand_M,diluent,temperature_C,O_A,contact_min,feed_mM,evidence_level,notes
 10.1016/j.seppur.2014.03.005,"Table 1, printed p.20 / PDF p.3",TBDGA,TBDGA,name matches,La,0.95,HNO3,1.5,0.1,toluene,25 ± 0.5,1:1,15,5,L2,Transcribed from source Table 1; table image retained in sources/figures.
 10.1016/j.seppur.2014.03.005,"Table 1, printed p.20 / PDF p.3",TBDGA,TBDGA,name matches,Nd,2.61,HNO3,1.5,0.1,toluene,25 ± 0.5,1:1,15,5,L2,Transcribed from source Table 1; table image retained in sources/figures.
 10.1016/j.seppur.2014.03.005,"Table 1, printed p.20 / PDF p.3",TBDGA,TBDGA,name matches,Sm,3.11,HNO3,1.5,0.1,toluene,25 ± 0.5,1:1,15,5,L2,Transcribed from source Table 1; table image retained in sources/figures.
@@ -16,7 +16,7 @@ DOI,source,ligand_as_printed,normalized_ligand,identity_status,metal,D,acid,acid
 10.1016/j.seppur.2014.03.005,"Table 1, printed p.20 / PDF p.3",THDGA,THDGA,name matches,Er,6.12,HNO3,1.5,0.1,toluene,25 ± 0.5,1:1,15,5,L2,Transcribed from source Table 1; table image retained in sources/figures.
 10.1016/j.seppur.2014.03.005,"Table 1, printed p.20 / PDF p.3",THDGA,THDGA,name matches,Lu,6.95,HNO3,1.5,0.1,toluene,25 ± 0.5,1:1,15,5,L2,Transcribed from source Table 1; table image retained in sources/figures.
 10.1016/j.seppur.2014.03.005,"Table 1, printed p.20 / PDF p.3",TODGA,TODGA,name matches,La,0.75,HNO3,1.5,0.1,toluene,25 ± 0.5,1:1,15,5,L2,Transcribed from source Table 1; table image retained in sources/figures.
-10.1016/j.seppur.2014.03.005,"Table 1, printed p.20 / PDF p.3",TODGA,TODGA,name matches,Nd,1.56,HNO3,1.5,0.1,toluene,25 ± 0.5,1:1,15,5,L2,Transcribed from source Table 1; table image retained in sources/figures.
+10.1016/j.seppur.2014.03.005,"Table 1, printed p.20 / PDF p.3",TODGA,TODGA,name matches,Nd,1.57,HNO3,1.5,0.1,toluene,25 ± 0.5,1:1,15,5,L2,Transcribed from source Table 1; table image retained in sources/figures. [2026-12-04 修正：原文印刷为 1.57，此前误录 1.56；DEC-1101]
 10.1016/j.seppur.2014.03.005,"Table 1, printed p.20 / PDF p.3",TODGA,TODGA,name matches,Sm,2.32,HNO3,1.5,0.1,toluene,25 ± 0.5,1:1,15,5,L2,Transcribed from source Table 1; table image retained in sources/figures.
 10.1016/j.seppur.2014.03.005,"Table 1, printed p.20 / PDF p.3",TODGA,TODGA,name matches,Eu,2.53,HNO3,1.5,0.1,toluene,25 ± 0.5,1:1,15,5,L2,Transcribed from source Table 1; table image retained in sources/figures.
 10.1016/j.seppur.2014.03.005,"Table 1, printed p.20 / PDF p.3",TODGA,TODGA,name matches,Gd,2.16,HNO3,1.5,0.1,toluene,25 ± 0.5,1:1,15,5,L2,Transcribed from source Table 1; table image retained in sources/figures.

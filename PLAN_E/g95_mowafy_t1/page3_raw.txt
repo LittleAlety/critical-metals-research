@@ -1,0 +1,235 @@
+length from C4H9 to C8H17 or C12H25. It was also found that, the
+extraction of trivalent lanthanides appears to be less sensitive to
+the changes in R and R0 from C8H17 to C12H25 compared to C4H9.
+Similar behavior has been reported for other diamides [15,29].
+Sasaki et al. [13], studied the DAm and DEu in the system 1 M
+HNO3/diglycolamides/diluent as a function of the length of the
+amidic alkyl chain. They have also reported that the longer alkyl
+chain suppresses the extraction power, which is in agreement with
+our ﬁndings.
+From Table 1, the sequences for the extraction of trivalent lan-
+thanides ions are the following:
+TBDGA:Lu(III)6.71 > Er(III)5.81 > Dy(III)5.12 > Gd(III)3.20 >
+Sm(III)3.11 > Eu(III)3.01 > Nd(III)2.61 > La(III)0.95.
+THDGA:Lu(III)6.95 > Er(III)6.12 > Dy(III)5.62 > Gd(III)4.11 >
+Sm(III)3.72 > Eu(III)3.41 > Nd(III)2.31 > La(III)0.88.
+TODGA:Lu(III)5.31 > Er(III)5.12 > Dy(III)4.32 > Eu(III)2.53 >
+Sm(III)2.32 > Gd(III)2.16 > Nd(II)1.57 > La(III)0.75.
+TDDGA:Lu(III)6.21 > Er(III)5.33 > Dy(III)4.78 > Eu(III)2.26 >
+Nd(III)1.41 > Gd(III)1.21 > Sm(III)1.12 > La(III)0.81.
+TIBDGA:Er(III)6.73 > Lu(III)6.62 > Dy(III)4.63 >
+Eu(III)3.82 > Gd(III)3.43 > Sm(III)2.86 > Nd(III)1.35 > La(II)0.81.
+T2EHDGA:Lu(III)6.35 > Er(III)6.22 > Dy(III)4.93 > Gd(III)2.71 >
+Eu(III)2.51 > Sm(III)1.93 > Nd(III)1.61 > La(III)0.72.
+DMDPhDGA:Lu(III)4.88 > Er(III)2.96 > Gd(III)2.93 >
+Dy(III)2.80 > Eu(III)2.13 > Sm(III)1.2 > Nd(III)0.80 > La(III)0.65.
+DMDODGA:Lu(III)3.95 > Er(III)2.78 > Gy(III)2.53 >
+Gd(III)2.18 > Eu(III)1.92 >
+Sm(III)1.11 > Nd(III)0.57 P La(III)0.55.
+DIBDODGA:Lu(III)3.95 > Er(III)2.78 >
+Dy(III)2.53 > Eu(III)1.92 > Gd(III)2.18 > Sm(III)1,11 >
+Nd(III)0.63 > La(III)0.55.
+D2EHDODGA:Lu(III)3.40 P Er(III)3.35 > Sm(III)1.43 >
+Gd(III)2.34 > Eu(III)1.22 > Nd(III)0.91 > La(III)0.52.
+It is clear that, for the second group (TIBDGA and TEHDGA), the
+extraction of the investigated metal ions is affected by the branch-
+ing of the alkyl group (isobutyl or 2-ethylhexyl). This is illustrated
+in the signiﬁcant change in the distribution ratio values of the
+studied trivalent lanthanides with symmetrical branched alkyl
+chain diglycolamides compared with the corresponding linear
+symmetrical alkyl chain diglycolamides. These changes are re-
+ﬂected by the decreases in the distribution ratio values for the
+investigated trivalent lanthanides TIBDGA and TEHDGA compared
+to TBDGA and THDGA, respectively. Therefore, as suggested before
+the higher extractability of trivalent lanthanides with TBDGA, is
+attributed to their lower degree of steric hindrance to the coordi-
+nation of the trivalent lanthanides, compared to the diglycola-
+mides compounds with a long chain or branched chain attached
+to the nitrogen atom. This agree with previously reported for other
+diamides [29,32]. It also agree with the work of Alyapyshev et al.
+[4], in which they reported the weak complexing ability of 2,6-
+dicarboxypyridine diamides (DPA) with long alkyl chains for the
+extraction of Am(III) and Eu(III) from nitric acid medium. As shown
+in Table 1, the sequence for Ln(III) extraction with symmetrical lin-
+ear chain alkyl group diglycolamides in toluene at 1.5 M HNO3 is
+TBDGA > THDGA > TDDGA P TODGA. In general, the decrease in
+complexing ability of diglycolamides with long alkyl chains can
+be explained by steric hindrance caused by bulky substituents.
+Though in principle [36] the favorable electronic effect increases
+in the order of substitutents H < Me (methyl) < Et (ethyl). The fur-
+ther lengthening of the alkyl chain (for instance Pr (propyl)) has no
+inﬂuence on the electronic density of the reaction centers because
+substituents longer than ethyl have practically the same electronic
+properties as ethyl. It is reasonable to state that bulk substituent
+create some problem in complexation. Of course, direct evidence
+of such an effect can be achieved in the structural study of solid
+complexes [4].
+The diglycolamides from the third group possessed the same R
+(methyl) chain and differed in the R0 (n-octyl or phenyl) substitu-
+ents: DMDODGA and DMDPhDGA. It was observed that the distri-
+bution ratio of the investigated trivalent lanthanides increases
+slightly when substituting R0 change from alkyl chain (octyl) to aryl
+group (phenyl). The aryl (phenyl) substituent in DMDPhDGA was
+found to cause a noticeable increase in the extraction ability for
+Ln(III) compared with the alkyl chain (C8H13) in DMDODGA. These
+results have demonstrated that the structural variations of diglyco-
+lamides, such as the substituents and the length of carbon chain,
+have a noticeable effect on the Ln(III) extraction. In addition, the
+extraction of the investigated trivalent lanthanides was affected
+by the branching of the alkyl group (isobutyl and 2-ethylhexyl)
+as shown in Table 1. This is illustrated by a signiﬁcant change in
+the distribution ratio values of the studied Ln(III) with DIBDODGA
+and DEHDODGA relative to the extraction with corresponding
+symmetrical diglycolamides. The weak extraction ability of DGA
+with long alkyl and branched chains can be explained by steric hin-
+drance effect. Such an effect was anticipated in our work. So far, no
+available work was reported on the effect of the introduction of
+branched radicals on the N atoms of the diglycolamides. Within
+these merits, diglycolamides with three oxygen donors and 2 N
+atoms might have different extraction properties for lanthanides.
+The extraction efﬁciency of the diglycolamides thought to be re-
+lated to both the electroinductive effects as well as the steric hin-
+drance around the binding site. Therefore, the nature of N-
+substituent’s in the diglycolamides as well as the malonamides
+could have plays an important role for metal ions extraction.
+3.2. Acid extraction
+Studies regarding the extraction of nitric acid by diglycolamides
+could have an important contribution to a better knowledge on the
+behavior of these new extractants towards metal ions. Based on
+Table 1
+Inﬂuence of substituents (chain length or substitution) on the distribution ratio of selected lanthanides in 1.5 M HNO3 with 0.1 M of different diglycolamides
+(R0RNCOCH2OCH2CONRR0) in toluene at 25 ± 0.5 C.
+DGA
+R
+R0
+mC@Ocm1
+DLa(III)
+DNd(III)
+DSm(III)
+DEu(III)
+DGd(III)
+DDy(III)
+DEr(III)
+DLu(III)
+TBDGA
+C4H9
+C4H9
+1648
+0.95
+2.61
+3.11
+3.01
+3.2o
+5.12
+5.81
+6.71
+THDGA
+C6H13
+C6H13
+1647
+0.88
+2.31
+3.72
+3.41
+4.11
+5.62
+6.12
+6.95
+TODGA
+C8H17
+C8H17
+1649
+0.75
+1.56
+2.32
+2.53
+2.16
+4.32
+5.12
+5.31
+TDDGA
+C12H25
+C12H25
+1649
+0.81
+1.41
+1.12
+2.26
+1.21
+4.78
+5.33
+6.21
+TIBDGA
+CH3C3H6
+CH3C3H6
+1647
+0.81
+1.35
+2.86
+3.82
+3.43
+4.63
+6.73
+6.62
+T2EHGGA
+C2H5C6H12
+C2H5C6H12
+1649
+0.72
+1.61
+1.93
+2.51
+2.71
+4.93
+6.22
+6.35
+DMDPhDGA
+CH3
+Ph
+1650
+0.65
+0.80
+1.2
+2.13
+2.93
+2.80
+2.96
+4.88
+DMDODGA
+CH3
+C8H17
+1649
+0.55
+0.57
+1.11
+1.92
+2.18
+2.53
+2.78
+3.95
+DIBDODGA
+C8H17
+CH3C3H6
+1647
+0.88
+1.2
+2.2
+1.75
+2.93
+3.84
+4.75
+4.23
+D2EHDODGA
+C8H17
+C2H5C6H12
+1651
+0.52
+0.91
+1.43
+1.22
+2.34
+2.95
+3.35
+3.40
+20
+E.A. Mowafy, D. Mohamed / Separation and Puriﬁcation Technology 128 (2014) 18–24
