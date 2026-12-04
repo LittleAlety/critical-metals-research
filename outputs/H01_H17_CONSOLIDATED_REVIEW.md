@@ -953,6 +953,25 @@ processes**」（0.5–6 M HNO₃）⇒ **本项目的 9.47× 不可能是三相
 **★ 剩下的真实缺口**：本项目自身的**检测限数值未记录**（需原始实验记录），
 以及「改变辛醇含量时三相边界如何移动」的实测（新实验）。
 
+**★★★★★ 2026-12-04 PE-G77~G82：★ 获得外部体系的正面证据 ⇒ 核心结论被加固**
+
+**★ 外部实例**：在 Stamberga 2020 的体系中，**配体 9 是唯一形成三相的配体**，
+且其 Dy–Lu 的 log D **确实缺失** ⇒ **H14 所担心的现象在该体系真实发生过。**
+
+**★ 但关键在表现形式**：
+| 形式 | 方向 | 对「表观高选择性」的影响 |
+|---|---|---|
+| **三相/检测限 ⇒ D 被低估或缺失** | **向下** | **不会造成 D 虚高** |
+| （假想的）D 被虚高 | 向上 | 会造成表观高选择性 |
+
+⇒ **再次确认 DEC-1051 的方向性结论：DL/三相伪影使 D 低估或缺失，不会造成 D 虚高。**
+
+**★ 对本项目的核查**：被三相影响的正是**重端**（D 极大 ⇒ 缺失），
+而本项目的 SF_Lu/La **恰恰依赖重端的 D** ⇒ 必须核查本项目体系：
+**Liu 2022 印刷原文「Third phase formation was not observed」（0.5–6 M HNO₃ 全程）**
+⇒ **本项目体系无三相 ⇒ 该风险不适用 ✓**
+⇒ **★ 本项目的核心结论（SF_Lu/La 差 9.47×）因本轮外部核查而被加固。**
+
 ### H15 三种改变类型 —— SUPPORTED_WEAK
 
 **解决了什么（本项目最扎实的一个）**
@@ -1023,6 +1042,32 @@ SF_Sm/La **32 → 211 → 97** ⇒ 「效应可能非单调」仍成立，但**�
 - 交叉点本身**未实测**（是从两端趋势推出的），且我们只做了端点量级对比
 
 ---
+
+**★★★★★ 2026-12-04 PE-G76~G82：★ 旧资产审计 —— 核心证据的表述须限定**
+
+**★ 新发现的印刷证据**（Stamberga 2020 Figure 4 图注，此前未被本项目读取）：
+> 「The log D value for **europium(III) using 3** is missing due to **analytically complete
+> extraction** (i.e., the aqueous-phase Eu³⁺ concentration is **below the detection limit** by
+> ICP-OES). The same is true for **dysprosium(III) and erbium(III)−lutetium(III) using 9**」
+
+**★ 正文**：「Among all compounds, **only 9 formed a third phase**……」
+「the **absence of heavier elements (dysprosium and erbium−lutetium) assumed to reside as a
+white precipitate at the oil and water interface**」
+
+**★ ⇒ 配体 9 的 Dy–Lu 段是「三相/界面沉积」区**
+
+| 配体对 | 区间 | log D 差 | 结论 |
+|---|---|---|---|
+| **9 vs 10**（同总组成）| **La–Sm**（唯一可比区）| **+0.965 … +2.118（全为正）** | **在该区间不交叉** |
+| 1 vs 9（非同总组成）| La–Sm | −1.589 … −2.635（全为负）| 配体 9 在 La 处已远高于配体 1 |
+
+**★ 修正**：
+- 「差值**全程**为正」⇒ **只能限定为「在可观测区间（La–Sm）内」**
+- 「缺失 = D 极大 ⇒ 可推断差值符号」的推断**撤回**（该段真值是「未测得」）
+- **总体结论方向不变**（同总组成对不交叉 ⇒ 对称性不是唯一决定因素），**但证据强度削弱一档**
+
+**★ 附带**：**「配体 3 vs 9 是同分异构体对」经原文确证**（「The structural isomer of 3,
+compound 9」）⇒ **H01/H15 的同分异构体对清单可加入该对**（总组成 Me×2+Oct×2，仅分配不同）。
 
 ### H17 溶解度/聚集 —— NOT_IDENTIFIABLE
 
