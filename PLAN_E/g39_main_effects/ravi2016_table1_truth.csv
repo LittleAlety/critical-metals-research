@@ -1,0 +1,8 @@
+﻿abbrev,R1_table1,R2_table1,total_multiset,arm1_C,arm2_C,total_C,delta,gamma,D_Am_3M_HCl,system
+TEHDGA,2-ethylhexyl,2-ethylhexyl,2-ethylhexyl×4,16,16,32,0.0000,0,0.110,Ravi2016
+DEHDODGA,2-ethylhexyl,octyl,2-ethylhexyl×2;octyl×2,16,16,32,0.0000,1,1.050,Ravi2016
+TODGA,octyl,octyl,octyl×4,16,16,32,0.0000,0,5.990,Ravi2016
+D²DHDGA,decyl,hexyl,decyl×2;hexyl×2,20,12,32,0.2500,1,0.700,Ravi2016
+DBD³DGA,dodecyl,butyl,butyl×2;dodecyl×2,24,8,32,0.5000,1,,Ravi2016
+THDGA,hexyl,hexyl,hexyl×4,12,12,24,0.0000,0,,Ravi2016
+TDDGA,decyl,decyl,decyl×4,20,20,40,0.0000,0,,Ravi2016
