@@ -1,0 +1,229 @@
+{
+  "source_commit": "69aad2a34bfc766f83930e4060032df28576cbf7",
+  "source_blob": "47aa793a50cc094954e82780d9b7aad73b5ac78a",
+  "source_doi": "10.1007/s40831-017-0122-8",
+  "source_table": "Table 2, printed p644; original PDF visually checked; 25 rows, 50 SF, 50 printed uncertainties",
+  "exponent_models": [
+    [
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      0,
+      1,
+      2,
+      3
+    ],
+    [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    [
+      0,
+      1,
+      3
+    ],
+    [
+      0,
+      2,
+      4
+    ],
+    [
+      0,
+      1,
+      4
+    ]
+  ],
+  "fit_min_extra_log_relaxation_rounded_6dp": {
+    "Solvent 70": [
+      1.402689,
+      0.155202,
+      0.122336,
+      0.074011,
+      0.022967,
+      0.144317,
+      0.052756,
+      0.147627
+    ],
+    "Hexane": [
+      1.516942,
+      0.235002,
+      0.075982,
+      0,
+      0,
+      0.006435,
+      0,
+      0
+    ],
+    "Cyclohexanone": [
+      1.007452,
+      0.325294,
+      0.129338,
+      0.070686,
+      0.040986,
+      0.070686,
+      0.052347,
+      0.047596
+    ],
+    "1-Octanol": [
+      1.160142,
+      0.254318,
+      0.129724,
+      0.009315,
+      0,
+      0.009315,
+      0,
+      0
+    ],
+    "Toluene": [
+      1.010222,
+      0.365884,
+      0.162851,
+      0,
+      0,
+      0,
+      0,
+      0.029105
+    ]
+  },
+  "holdout_exponents": [
+    0,
+    2,
+    4
+  ],
+  "holdout_conc_M": 0.1,
+  "holdout_marginal_ranges_rounded_4dp": {
+    "Solvent 70": [
+      [
+        4.3746,
+        5.6012
+      ],
+      [
+        6.0699,
+        7.554
+      ]
+    ],
+    "Hexane": [
+      [
+        1.9305,
+        3.4136
+      ],
+      [
+        1.965,
+        4.0461
+      ]
+    ],
+    "Cyclohexanone": [
+      [
+        6.7302,
+        8.78
+      ],
+      [
+        2.4865,
+        5.3092
+      ]
+    ],
+    "1-Octanol": [
+      [
+        2.9829,
+        5.2808
+      ],
+      [
+        3.3315,
+        6.1012
+      ]
+    ],
+    "Toluene": [
+      [
+        13.8035,
+        20.7744
+      ],
+      [
+        14.8079,
+        22.6625
+      ]
+    ]
+  },
+  "holdout_marginal_overlap": 8,
+  "holdout_both_joint_full_matrix_feasible": [
+    "Hexane",
+    "1-Octanol",
+    "Toluene"
+  ],
+  "min_effective_exponent_span_rounded_4dp": {
+    "Solvent 70": 1.0675,
+    "Hexane": 1.1343,
+    "Cyclohexanone": 1.4192,
+    "1-Octanol": 1.6206,
+    "Toluene": 1.5443
+  },
+  "interaction_energy_kJmol_298p15K": {
+    "Dy/Nd": [
+      5.236315,
+      4.774702,
+      5.724827
+    ],
+    "Dy/Pr": [
+      5.36384,
+      4.900168,
+      5.836768
+    ]
+  },
+  "zhao_reading_sensitivity": {
+    "source_blob": "4b11e4653f50f43bd701245ef5afd9b001fbe875",
+    "source": "T05 extension_results.json alpha, figure-extracted data L1, selected retrospective examples",
+    "rows": [
+      {
+        "pair": "Er/Eu",
+        "acid1": 3,
+        "acid2": 6,
+        "log10_coupling": 0.6641049518506228,
+        "range": [
+          0.5351471972602106,
+          0.9837025077865421
+        ],
+        "energy_kJmol": 3.790717375774211
+      },
+      {
+        "pair": "Yb/Eu",
+        "acid1": 3,
+        "acid2": 6,
+        "log10_coupling": 0.8439413430413267,
+        "range": [
+          0.7238269649160647,
+          1.1741946039767082
+        ],
+        "energy_kJmol": 4.817225205573479
+      },
+      {
+        "pair": "Yb/Er",
+        "acid1": 3,
+        "acid2": 6,
+        "log10_coupling": 0.17983639119070394,
+        "range": [
+          0.16642490392540332,
+          0.21274695992061687
+        ],
+        "energy_kJmol": 1.0265078297992674
+      }
+    ]
+  },
+  "limitations": [
+    "not independent sample replicates; shared Dy",
+    "printed intervals are not CIs",
+    "nominal ligand concentration used as activity proxy, fixed aqueous factor and fixed coefficients assumed",
+    "chosen model structures are retrospective; held-out concentration not a blinded prospective test",
+    "no microscopic channel count or stoichiometric identification"
+  ]
+}
