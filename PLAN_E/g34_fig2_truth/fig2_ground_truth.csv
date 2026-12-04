@@ -1,0 +1,15 @@
+﻿no,abbrev,arm1_fig2,arm2_fig2,total_multiset,arm1_C,arm2_C,total_C,delta,gamma,SF_Sm_La,D_Nd,figure2_evidence
+1,TODGA,"octyl,octyl","octyl,octyl",octyl×4,16,16,32,0.0000,0,90,0.850,TODGA：四正辛基
+2,TEHDGA,"2-ethylhexyl,2-ethylhexyl","2-ethylhexyl,2-ethylhexyl",2-ethylhexyl×4,16,16,32,0.0000,0,2,0.080,TEHDGA：四 2-乙基己基
+3,DMDODGA,"methyl,octyl","methyl,octyl",methyl×2;octyl×2,9,9,18,0.0000,0,63,482.000,DMDODGA：每臂 1×甲基 + 1×正辛基
+4,,"methyl,methyl","2-ethylhexyl,2-ethylhexyl",2-ethylhexyl×2;methyl×2,2,16,18,0.7778,1,56,11.700,一端 2×甲基、另一端 2×2-乙基己基
+5,,"methyl,methyl","4-butyldecyl,4-butyldecyl",4-butyldecyl×2;methyl×2,2,28,30,0.8667,1,20,0.600,一端 2×甲基、另一端 2×4-丁基癸基
+6,,"methyl,methyl","5,9-dimethyldecyl,5,9-dimethyldecyl","5,9-dimethyldecyl×2;methyl×2",2,24,26,0.8462,1,13,2.660,"一端 2×甲基、另一端 2×5,9-二甲基癸基"
+7,,"ethyl,ethyl","octyl,octyl",ethyl×2;octyl×2,4,16,20,0.6000,1,85,10.400,一端 2×乙基、另一端 2×正辛基
+8,,"propyl,propyl","octyl,octyl",octyl×2;propyl×2,6,16,22,0.4545,1,114,5.860,一端 2×丙基、另一端 2×正辛基
+9,,"octyl,octyl","methyl,methyl",methyl×2;octyl×2,16,2,18,0.7778,1,22,0.200,★ 结构图：左 N 两条正辛基链、右 N 两条短甲基链
+10,,"octyl,methyl","octyl,octyl",methyl×1;octyl×3,9,16,25,0.2800,1,69,3.610,★ 结构图：左 N 一辛一甲、右 N 两条辛基链
+11,,"2-methyldec-2a-nyl,2-methyldec-2a-nyl",,2-methyldec-2a-nyl×2,22,0,22,1.0000,1,11,5.560,二取代基：单一臂
+13,,"octyl,octyl","3,5-trimethylhexyl,3,5-trimethylhexyl","3,5-trimethylhexyl×2;octyl×2",16,18,34,0.0588,1,32,0.280,"一端 2×辛基、另一端 2×3,5-三甲基己基"
+14,,"octyl,octyl","4-butyldecyl,4-butyldecyl",4-butyldecyl×2;octyl×2,16,28,44,0.2727,1,211,0.100,一端 2×辛基、另一端 2×4-丁基癸基
+15,,"octyl,octyl","5,9-dimethyldecyl,5,9-dimethyldecyl","5,9-dimethyldecyl×2;octyl×2",16,24,40,0.2000,1,97,0.580,"一端 2×辛基、另一端 2×5,9-二甲基癸基"

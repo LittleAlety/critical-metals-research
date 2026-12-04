@@ -1,0 +1,3 @@
+﻿system,metal_pair,balanced_ligand,unbalanced_ligand,SF_balanced,SF_unbalanced,SF_ratio,D_balanced,D_unbalanced,D_metric,delta_balanced,delta_unbalanced
+Stamberga2020,Sm/La,lig3=DMDODGA,lig9,63.0,22.0,2.8636,482.0,0.2,D_Nd,0.0,0.7778
+Liu2020/22,Lu/La,LI=DMDODGA,LII,4825.5714,509.3684,9.4736,1351.1600,193.5600,D_Lu,0.0,0.7778
