@@ -1,0 +1,1064 @@
+{
+  "matrix": [
+    {
+      "L": 0.024,
+      "acid": 1,
+      "D_LI": 0.8,
+      "D_LII": 0.21,
+      "ratio": 3.8095238095238098,
+      "log_ratio": 0.5808706922580243
+    },
+    {
+      "L": 0.024,
+      "acid": 2,
+      "D_LI": 2.72,
+      "D_LII": 0.85,
+      "ratio": 3.2,
+      "log_ratio": 0.505149978319906
+    },
+    {
+      "L": 0.024,
+      "acid": 3,
+      "D_LI": 4.81,
+      "D_LII": 3.92,
+      "ratio": 1.2270408163265305,
+      "log_ratio": 0.08885900935337447
+    },
+    {
+      "L": 0.024,
+      "acid": 4,
+      "D_LI": 4.4,
+      "D_LII": 1.62,
+      "ratio": 2.7160493827160495,
+      "log_ratio": 0.43393766194355654
+    },
+    {
+      "L": 0.024,
+      "acid": 6,
+      "D_LI": 3.99,
+      "D_LII": 1.27,
+      "ratio": 3.141732283464567,
+      "log_ratio": 0.49716917473079136
+    },
+    {
+      "L": 0.072,
+      "acid": 1,
+      "D_LI": 30.62,
+      "D_LII": 4.16,
+      "ratio": 7.360576923076923,
+      "log_ratio": 0.8669118557354996
+    },
+    {
+      "L": 0.072,
+      "acid": 2,
+      "D_LI": 115.85,
+      "D_LII": 25.02,
+      "ratio": 4.630295763389288,
+      "log_ratio": 0.6656087327685931
+    },
+    {
+      "L": 0.072,
+      "acid": 3,
+      "D_LI": 155.84,
+      "D_LII": 122.22,
+      "ratio": 1.2750777286859762,
+      "log_ratio": 0.1055366601507326
+    },
+    {
+      "L": 0.072,
+      "acid": 4,
+      "D_LI": 160.4,
+      "D_LII": 86.89,
+      "ratio": 1.8460121993324894,
+      "log_ratio": 0.2662345667252545
+    },
+    {
+      "L": 0.072,
+      "acid": 6,
+      "D_LI": 151.11,
+      "D_LII": 55.51,
+      "ratio": 2.722212214015493,
+      "log_ratio": 0.4349219782455131
+    },
+    {
+      "L": 0.12,
+      "acid": 1,
+      "D_LI": 117.94,
+      "D_LII": 21.23,
+      "ratio": 5.555346208195949,
+      "log_ratio": 0.744711129275789
+    },
+    {
+      "L": 0.12,
+      "acid": 2,
+      "D_LI": 306.42,
+      "D_LII": 125.61,
+      "ratio": 2.439455457368044,
+      "log_ratio": 0.3872928926282908
+    },
+    {
+      "L": 0.12,
+      "acid": 3,
+      "D_LI": 490.55,
+      "D_LII": 446.37,
+      "ratio": 1.0989761856755607,
+      "log_ratio": 0.04098828155747476
+    },
+    {
+      "L": 0.12,
+      "acid": 4,
+      "D_LI": 466.24,
+      "D_LII": 382.76,
+      "ratio": 1.2181001149545407,
+      "log_ratio": 0.08568298417985462
+    },
+    {
+      "L": 0.12,
+      "acid": 6,
+      "D_LI": 347.2,
+      "D_LII": 379.01,
+      "ratio": 0.9160708160734545,
+      "log_ratio": -0.03807095226975328
+    }
+  ],
+  "peaks": [
+    {
+      "ligand": "LI",
+      "L": 0.024,
+      "peak_acid": 3,
+      "D": 4.81
+    },
+    {
+      "ligand": "LI",
+      "L": 0.072,
+      "peak_acid": 4,
+      "D": 160.4
+    },
+    {
+      "ligand": "LI",
+      "L": 0.12,
+      "peak_acid": 3,
+      "D": 490.55
+    },
+    {
+      "ligand": "LII",
+      "L": 0.024,
+      "peak_acid": 3,
+      "D": 3.92
+    },
+    {
+      "ligand": "LII",
+      "L": 0.072,
+      "peak_acid": 3,
+      "D": 122.22
+    },
+    {
+      "ligand": "LII",
+      "L": 0.12,
+      "peak_acid": 3,
+      "D": 446.37
+    }
+  ],
+  "interaction": [
+    {
+      "acid": 1,
+      "I": 0.16384043701776463
+    },
+    {
+      "acid": 2,
+      "I": -0.11785708569161524
+    },
+    {
+      "acid": 3,
+      "I": -0.04787072779589971
+    },
+    {
+      "acid": 4,
+      "I": -0.3482546777637019
+    },
+    {
+      "acid": 6,
+      "I": -0.5352401270005447
+    }
+  ],
+  "mod": [
+    {
+      "pair": "Nd/La",
+      "id": "RES3-0061",
+      "modifier": "chlorooctane",
+      "pct": 5,
+      "SF": 8,
+      "u": 2,
+      "base": 3.6,
+      "base_u": 0.8,
+      "ratio": 2.2222222222222223,
+      "lower": 1.3636363636363635,
+      "upper": 3.5714285714285716,
+      "disjoint": true
+    },
+    {
+      "pair": "Nd/La",
+      "id": "RES3-0066",
+      "modifier": "chlorooctane",
+      "pct": 10,
+      "SF": 3.6,
+      "u": 0.9,
+      "base": 3.6,
+      "base_u": 0.8,
+      "ratio": 1,
+      "lower": 0.6136363636363636,
+      "upper": 1.6071428571428572,
+      "disjoint": false
+    },
+    {
+      "pair": "Nd/La",
+      "id": "RES3-0071",
+      "modifier": "chlorooctane",
+      "pct": 30,
+      "SF": 4,
+      "u": 1,
+      "base": 3.6,
+      "base_u": 0.8,
+      "ratio": 1.1111111111111112,
+      "lower": 0.6818181818181818,
+      "upper": 1.7857142857142858,
+      "disjoint": false
+    },
+    {
+      "pair": "Nd/La",
+      "id": "RES3-0076",
+      "modifier": "octane nitrile",
+      "pct": 5,
+      "SF": 4.5,
+      "u": 0.9,
+      "base": 3.6,
+      "base_u": 0.8,
+      "ratio": 1.25,
+      "lower": 0.8181818181818181,
+      "upper": 1.9285714285714288,
+      "disjoint": false
+    },
+    {
+      "pair": "Nd/La",
+      "id": "RES3-0081",
+      "modifier": "octane nitrile",
+      "pct": 10,
+      "SF": 3,
+      "u": 1,
+      "base": 3.6,
+      "base_u": 0.8,
+      "ratio": 0.8333333333333333,
+      "lower": 0.45454545454545453,
+      "upper": 1.4285714285714286,
+      "disjoint": false
+    },
+    {
+      "pair": "Nd/La",
+      "id": "RES3-0086",
+      "modifier": "octane nitrile",
+      "pct": 30,
+      "SF": 4,
+      "u": 1,
+      "base": 3.6,
+      "base_u": 0.8,
+      "ratio": 1.1111111111111112,
+      "lower": 0.6818181818181818,
+      "upper": 1.7857142857142858,
+      "disjoint": false
+    },
+    {
+      "pair": "Eu/Nd",
+      "id": "RES3-0062",
+      "modifier": "chlorooctane",
+      "pct": 5,
+      "SF": 2.6,
+      "u": 0.30000000000000004,
+      "base": 3.9,
+      "base_u": 0.8,
+      "ratio": 0.6666666666666667,
+      "lower": 0.4893617021276595,
+      "upper": 0.9354838709677421,
+      "disjoint": true
+    },
+    {
+      "pair": "Eu/Nd",
+      "id": "RES3-0067",
+      "modifier": "chlorooctane",
+      "pct": 10,
+      "SF": 1.3,
+      "u": 0.1,
+      "base": 3.9,
+      "base_u": 0.8,
+      "ratio": 0.33333333333333337,
+      "lower": 0.2553191489361702,
+      "upper": 0.45161290322580655,
+      "disjoint": true
+    },
+    {
+      "pair": "Eu/Nd",
+      "id": "RES3-0072",
+      "modifier": "chlorooctane",
+      "pct": 30,
+      "SF": 1.3,
+      "u": 0.2,
+      "base": 3.9,
+      "base_u": 0.8,
+      "ratio": 0.33333333333333337,
+      "lower": 0.23404255319148937,
+      "upper": 0.48387096774193555,
+      "disjoint": true
+    },
+    {
+      "pair": "Eu/Nd",
+      "id": "RES3-0077",
+      "modifier": "octane nitrile",
+      "pct": 5,
+      "SF": 1.4,
+      "u": 0.2,
+      "base": 3.9,
+      "base_u": 0.8,
+      "ratio": 0.358974358974359,
+      "lower": 0.2553191489361702,
+      "upper": 0.5161290322580645,
+      "disjoint": true
+    },
+    {
+      "pair": "Eu/Nd",
+      "id": "RES3-0082",
+      "modifier": "octane nitrile",
+      "pct": 10,
+      "SF": 1.5,
+      "u": 0.5,
+      "base": 3.9,
+      "base_u": 0.8,
+      "ratio": 0.38461538461538464,
+      "lower": 0.2127659574468085,
+      "upper": 0.6451612903225807,
+      "disjoint": true
+    },
+    {
+      "pair": "Eu/Nd",
+      "id": "RES3-0087",
+      "modifier": "octane nitrile",
+      "pct": 30,
+      "SF": 1.4,
+      "u": 0.2,
+      "base": 3.9,
+      "base_u": 0.8,
+      "ratio": 0.358974358974359,
+      "lower": 0.2553191489361702,
+      "upper": 0.5161290322580645,
+      "disjoint": true
+    },
+    {
+      "pair": "Ho/Eu",
+      "id": "RES3-0063",
+      "modifier": "chlorooctane",
+      "pct": 5,
+      "SF": 3.5,
+      "u": 0.1,
+      "base": 5.6,
+      "base_u": 0.9,
+      "ratio": 0.625,
+      "lower": 0.5230769230769231,
+      "upper": 0.7659574468085107,
+      "disjoint": true
+    },
+    {
+      "pair": "Ho/Eu",
+      "id": "RES3-0068",
+      "modifier": "chlorooctane",
+      "pct": 10,
+      "SF": 2.4,
+      "u": 0.1,
+      "base": 5.6,
+      "base_u": 0.9,
+      "ratio": 0.4285714285714286,
+      "lower": 0.3538461538461538,
+      "upper": 0.5319148936170214,
+      "disjoint": true
+    },
+    {
+      "pair": "Ho/Eu",
+      "id": "RES3-0073",
+      "modifier": "chlorooctane",
+      "pct": 30,
+      "SF": 1.8,
+      "u": 0.30000000000000004,
+      "base": 5.6,
+      "base_u": 0.9,
+      "ratio": 0.32142857142857145,
+      "lower": 0.23076923076923078,
+      "upper": 0.44680851063829796,
+      "disjoint": true
+    },
+    {
+      "pair": "Ho/Eu",
+      "id": "RES3-0078",
+      "modifier": "octane nitrile",
+      "pct": 5,
+      "SF": 1.7,
+      "u": 0.1,
+      "base": 5.6,
+      "base_u": 0.9,
+      "ratio": 0.3035714285714286,
+      "lower": 0.24615384615384614,
+      "upper": 0.3829787234042554,
+      "disjoint": true
+    },
+    {
+      "pair": "Ho/Eu",
+      "id": "RES3-0083",
+      "modifier": "octane nitrile",
+      "pct": 10,
+      "SF": 2.4,
+      "u": 0.8,
+      "base": 5.6,
+      "base_u": 0.9,
+      "ratio": 0.4285714285714286,
+      "lower": 0.24615384615384614,
+      "upper": 0.6808510638297873,
+      "disjoint": true
+    },
+    {
+      "pair": "Ho/Eu",
+      "id": "RES3-0088",
+      "modifier": "octane nitrile",
+      "pct": 30,
+      "SF": 2.4,
+      "u": 0.4,
+      "base": 5.6,
+      "base_u": 0.9,
+      "ratio": 0.4285714285714286,
+      "lower": 0.3076923076923077,
+      "upper": 0.5957446808510639,
+      "disjoint": true
+    },
+    {
+      "pair": "Lu/Ho",
+      "id": "RES3-0064",
+      "modifier": "chlorooctane",
+      "pct": 5,
+      "SF": 1.5,
+      "u": 0.1,
+      "base": 1.6,
+      "base_u": 0.1,
+      "ratio": 0.9375,
+      "lower": 0.8235294117647057,
+      "upper": 1.0666666666666667,
+      "disjoint": false
+    },
+    {
+      "pair": "Lu/Ho",
+      "id": "RES3-0069",
+      "modifier": "chlorooctane",
+      "pct": 10,
+      "SF": 1.6,
+      "u": 0.1,
+      "base": 1.6,
+      "base_u": 0.1,
+      "ratio": 1,
+      "lower": 0.8823529411764705,
+      "upper": 1.1333333333333335,
+      "disjoint": false
+    },
+    {
+      "pair": "Lu/Ho",
+      "id": "RES3-0074",
+      "modifier": "chlorooctane",
+      "pct": 30,
+      "SF": 1.5,
+      "u": 0.30000000000000004,
+      "base": 1.6,
+      "base_u": 0.1,
+      "ratio": 0.9375,
+      "lower": 0.7058823529411764,
+      "upper": 1.2,
+      "disjoint": false
+    },
+    {
+      "pair": "Lu/Ho",
+      "id": "RES3-0079",
+      "modifier": "octane nitrile",
+      "pct": 5,
+      "SF": 1.8,
+      "u": 0.2,
+      "base": 1.6,
+      "base_u": 0.1,
+      "ratio": 1.125,
+      "lower": 0.9411764705882353,
+      "upper": 1.3333333333333333,
+      "disjoint": false
+    },
+    {
+      "pair": "Lu/Ho",
+      "id": "RES3-0084",
+      "modifier": "octane nitrile",
+      "pct": 10,
+      "SF": 1.6,
+      "u": 0.4,
+      "base": 1.6,
+      "base_u": 0.1,
+      "ratio": 1,
+      "lower": 0.7058823529411765,
+      "upper": 1.3333333333333333,
+      "disjoint": false
+    },
+    {
+      "pair": "Lu/Ho",
+      "id": "RES3-0089",
+      "modifier": "octane nitrile",
+      "pct": 30,
+      "SF": 1.6,
+      "u": 0.30000000000000004,
+      "base": 1.6,
+      "base_u": 0.1,
+      "ratio": 1,
+      "lower": 0.7647058823529411,
+      "upper": 1.2666666666666668,
+      "disjoint": false
+    },
+    {
+      "pair": "Lu/La",
+      "id": "RES3-0065",
+      "modifier": "chlorooctane",
+      "pct": 5,
+      "SF": 110,
+      "u": 30,
+      "base": 120,
+      "base_u": 20,
+      "ratio": 0.9166666666666666,
+      "lower": 0.5714285714285714,
+      "upper": 1.4,
+      "disjoint": false
+    },
+    {
+      "pair": "Lu/La",
+      "id": "RES3-0070",
+      "modifier": "chlorooctane",
+      "pct": 10,
+      "SF": 17,
+      "u": 6,
+      "base": 120,
+      "base_u": 20,
+      "ratio": 0.14166666666666666,
+      "lower": 0.07857142857142857,
+      "upper": 0.23,
+      "disjoint": true
+    },
+    {
+      "pair": "Lu/La",
+      "id": "RES3-0075",
+      "modifier": "chlorooctane",
+      "pct": 30,
+      "SF": 15,
+      "u": 4,
+      "base": 120,
+      "base_u": 20,
+      "ratio": 0.125,
+      "lower": 0.07857142857142857,
+      "upper": 0.19,
+      "disjoint": true
+    },
+    {
+      "pair": "Lu/La",
+      "id": "RES3-0080",
+      "modifier": "octane nitrile",
+      "pct": 5,
+      "SF": 19,
+      "u": 4,
+      "base": 120,
+      "base_u": 20,
+      "ratio": 0.15833333333333333,
+      "lower": 0.10714285714285714,
+      "upper": 0.23,
+      "disjoint": true
+    },
+    {
+      "pair": "Lu/La",
+      "id": "RES3-0085",
+      "modifier": "octane nitrile",
+      "pct": 10,
+      "SF": 20,
+      "u": 8,
+      "base": 120,
+      "base_u": 20,
+      "ratio": 0.16666666666666666,
+      "lower": 0.08571428571428572,
+      "upper": 0.28,
+      "disjoint": true
+    },
+    {
+      "pair": "Lu/La",
+      "id": "RES3-0090",
+      "modifier": "octane nitrile",
+      "pct": 30,
+      "SF": 21,
+      "u": 5,
+      "base": 120,
+      "base_u": 20,
+      "ratio": 0.175,
+      "lower": 0.11428571428571428,
+      "upper": 0.26,
+      "disjoint": true
+    }
+  ],
+  "pe": [
+    {
+      "ligand": "LI",
+      "metal": "La",
+      "n": 2.0339,
+      "b": 3.2965,
+      "D": 0.28,
+      "u": 0.01,
+      "required_over_total": 0.5335771227901926,
+      "lower_over_total": 0.524121158899169,
+      "impossible": false,
+      "impossible_lower": false
+    },
+    {
+      "ligand": "LI",
+      "metal": "Ce",
+      "n": 2.159,
+      "b": 3.6938,
+      "D": 1.51,
+      "u": 0.01,
+      "required_over_total": 0.981300829643551,
+      "lower_over_total": 0.9782854187447136,
+      "impossible": false,
+      "impossible_lower": false
+    },
+    {
+      "ligand": "LI",
+      "metal": "Pr",
+      "n": 2.1132,
+      "b": 3.8445,
+      "D": 2.93,
+      "u": 0.02,
+      "required_over_total": 1.050604256384376,
+      "lower_over_total": 1.0472045315745422,
+      "impossible": true,
+      "impossible_lower": true
+    },
+    {
+      "ligand": "LI",
+      "metal": "Nd",
+      "n": 3.095,
+      "b": 5.7359,
+      "D": 4.81,
+      "u": 0.03,
+      "required_over_total": 0.9703123557750762,
+      "lower_over_total": 0.968352852113654,
+      "impossible": false,
+      "impossible_lower": false
+    },
+    {
+      "ligand": "LI",
+      "metal": "Sm",
+      "n": 2.8473,
+      "b": 6.2325,
+      "D": 32.49,
+      "u": 0.03,
+      "required_over_total": 0.9158290932994004,
+      "lower_over_total": 0.9155320068226294,
+      "impossible": false,
+      "impossible_lower": false
+    },
+    {
+      "ligand": "LI",
+      "metal": "Eu",
+      "n": 2.94,
+      "b": 6.37,
+      "D": 49.21,
+      "u": 0.09,
+      "required_over_total": 1.0681947694861773,
+      "lower_over_total": 1.0675298722837634,
+      "impossible": true,
+      "impossible_lower": true
+    },
+    {
+      "ligand": "LI",
+      "metal": "Gd",
+      "n": 3.027,
+      "b": 6.2837,
+      "D": 78.04,
+      "u": 0.23,
+      "required_over_total": 1.475880349271042,
+      "lower_over_total": 1.4744419536519846,
+      "impossible": true,
+      "impossible_lower": true
+    },
+    {
+      "ligand": "LI",
+      "metal": "Tb",
+      "n": 2.856,
+      "b": 6.2711,
+      "D": 162.82,
+      "u": 1.13,
+      "required_over_total": 1.5791847033961697,
+      "lower_over_total": 1.5753385426758937,
+      "impossible": true,
+      "impossible_lower": true
+    },
+    {
+      "ligand": "LI",
+      "metal": "Dy",
+      "n": 2.9494,
+      "b": 6.7932,
+      "D": 222.64,
+      "u": 1.27,
+      "required_over_total": 1.2956873621193927,
+      "lower_over_total": 1.293176703935328,
+      "impossible": true,
+      "impossible_lower": true
+    },
+    {
+      "ligand": "LI",
+      "metal": "Ho",
+      "n": 3.0372,
+      "b": 7.2277,
+      "D": 576.38,
+      "u": 3.33,
+      "required_over_total": 1.4093833775013078,
+      "lower_over_total": 1.4066972014357515,
+      "impossible": true,
+      "impossible_lower": true
+    },
+    {
+      "ligand": "LI",
+      "metal": "Er",
+      "n": 2.9722,
+      "b": 7.011,
+      "D": 945.35,
+      "u": 3.89,
+      "required_over_total": 1.8284010167195526,
+      "lower_over_total": 1.8258662134933095,
+      "impossible": true,
+      "impossible_lower": true
+    },
+    {
+      "ligand": "LI",
+      "metal": "Tm",
+      "n": 3.0353,
+      "b": 7.2181,
+      "D": 975.7,
+      "u": 9.23,
+      "required_over_total": 1.6849519779887336,
+      "lower_over_total": 1.6796838802784697,
+      "impossible": true,
+      "impossible_lower": true
+    },
+    {
+      "ligand": "LI",
+      "metal": "Yb",
+      "n": 2.9071,
+      "b": 6.841,
+      "D": 1035.87,
+      "u": 10.88,
+      "required_over_total": 2.0128228958680436,
+      "lower_over_total": 2.0055254383909316,
+      "impossible": true,
+      "impossible_lower": true
+    },
+    {
+      "ligand": "LI",
+      "metal": "Lu",
+      "n": 3.0621,
+      "b": 7.0424,
+      "D": 1351.16,
+      "u": 10.27,
+      "required_over_total": 2.1995524625494562,
+      "lower_over_total": 2.194078605885299,
+      "impossible": true,
+      "impossible_lower": true
+    },
+    {
+      "ligand": "LII",
+      "metal": "La",
+      "n": 1.8423,
+      "b": 2.1234,
+      "D": 0.38,
+      "u": 0.01,
+      "required_over_total": 1.7342606974012833,
+      "lower_over_total": 1.7093372006746237,
+      "impossible": true,
+      "impossible_lower": true
+    },
+    {
+      "ligand": "LII",
+      "metal": "Ce",
+      "n": 1.8623,
+      "b": 2.7127,
+      "D": 2.32,
+      "u": 0.02,
+      "required_over_total": 2.2877330868147547,
+      "lower_over_total": 2.277121818759788,
+      "impossible": true,
+      "impossible_lower": true
+    },
+    {
+      "ligand": "LII",
+      "metal": "Pr",
+      "n": 1.9578,
+      "b": 3.2429,
+      "D": 2.01,
+      "u": 0.03,
+      "required_over_total": 1.3129688187447595,
+      "lower_over_total": 1.3029225270255864,
+      "impossible": true,
+      "impossible_lower": true
+    },
+    {
+      "ligand": "LII",
+      "metal": "Nd",
+      "n": 2.8625,
+      "b": 5.3611,
+      "D": 3.93,
+      "u": 0.03,
+      "required_over_total": 0.9006653360977848,
+      "lower_over_total": 0.8982574918222788,
+      "impossible": false,
+      "impossible_lower": false
+    },
+    {
+      "ligand": "LII",
+      "metal": "Sm",
+      "n": 2.996,
+      "b": 5.7446,
+      "D": 7.91,
+      "u": 0.09,
+      "required_over_total": 1.0049799814805738,
+      "lower_over_total": 1.0011487799875654,
+      "impossible": true,
+      "impossible_lower": true
+    },
+    {
+      "ligand": "LII",
+      "metal": "Eu",
+      "n": 3.1106,
+      "b": 5.924,
+      "D": 8.08,
+      "u": 0.23,
+      "required_over_total": 1.0163630981586003,
+      "lower_over_total": 1.0069710014755682,
+      "impossible": true,
+      "impossible_lower": true
+    },
+    {
+      "ligand": "LII",
+      "metal": "Gd",
+      "n": 3.1611,
+      "b": 5.9267,
+      "D": 6.41,
+      "u": 0.132,
+      "required_over_total": 1.000344069036236,
+      "lower_over_total": 0.9937809691499764,
+      "impossible": true,
+      "impossible_lower": false
+    },
+    {
+      "ligand": "LII",
+      "metal": "Tb",
+      "n": 3.0472,
+      "b": 6.4171,
+      "D": 32.78,
+      "u": 1.28,
+      "required_over_total": 1.026279928720769,
+      "lower_over_total": 1.0129523557549793,
+      "impossible": true,
+      "impossible_lower": true
+    },
+    {
+      "ligand": "LII",
+      "metal": "Dy",
+      "n": 2.9093,
+      "b": 6.0572,
+      "D": 33.59,
+      "u": 1.34,
+      "required_over_total": 1.1544440410800296,
+      "lower_over_total": 1.1384021970667948,
+      "impossible": true,
+      "impossible_lower": true
+    },
+    {
+      "ligand": "LII",
+      "metal": "Ho",
+      "n": 2.9756,
+      "b": 6.2011,
+      "D": 89.32,
+      "u": 1.89,
+      "required_over_total": 1.5540126324239572,
+      "lower_over_total": 1.5428832996792785,
+      "impossible": true,
+      "impossible_lower": true
+    },
+    {
+      "ligand": "LII",
+      "metal": "Er",
+      "n": 3.1151,
+      "b": 6.7048,
+      "D": 103.91,
+      "u": 1.23,
+      "required_over_total": 1.3026128344058097,
+      "lower_over_total": 1.2976429704519177,
+      "impossible": true,
+      "impossible_lower": true
+    },
+    {
+      "ligand": "LII",
+      "metal": "Tm",
+      "n": 3.0718,
+      "b": 6.7964,
+      "D": 102.13,
+      "u": 2.02,
+      "required_over_total": 1.1516984223775673,
+      "lower_over_total": 1.144232848934342,
+      "impossible": true,
+      "impossible_lower": true
+    },
+    {
+      "ligand": "LII",
+      "metal": "Yb",
+      "n": 3.0676,
+      "b": 6.8517,
+      "D": 180.5,
+      "u": 1.8,
+      "required_over_total": 1.3237392669334933,
+      "lower_over_total": 1.3194214495739134,
+      "impossible": true,
+      "impossible_lower": true
+    },
+    {
+      "ligand": "LII",
+      "metal": "Lu",
+      "n": 3.1698,
+      "b": 7.147,
+      "D": 193.56,
+      "u": 2.24,
+      "required_over_total": 1.2204242456805068,
+      "lower_over_total": 1.2159508287540914,
+      "impossible": true,
+      "impossible_lower": true
+    }
+  ],
+  "temp": [
+    {
+      "L": 0.1,
+      "initial": 1.02,
+      "start": 0.0252,
+      "end": 0.0144,
+      "decline_pct": 42.85714285714286,
+      "monotone": true
+    },
+    {
+      "L": 0.1,
+      "initial": 3.05,
+      "start": 0.132,
+      "end": 0.105,
+      "decline_pct": 20.45454545454546,
+      "monotone": true
+    },
+    {
+      "L": 0.2,
+      "initial": 1.02,
+      "start": 0.0574,
+      "end": 0.0294,
+      "decline_pct": 48.78048780487805,
+      "monotone": true
+    },
+    {
+      "L": 0.2,
+      "initial": 3.05,
+      "start": 0.247,
+      "end": 0.192,
+      "decline_pct": 22.267206477732792,
+      "monotone": true
+    }
+  ],
+  "spec": [
+    {
+      "id": "WOOD19-SI7-01",
+      "L": 0.1,
+      "octanol": 0.316,
+      "acid": 2.5,
+      "free_pct": 11.399,
+      "free_M": 0.011399
+    },
+    {
+      "id": "WOOD19-SI7-02",
+      "L": 0.2,
+      "octanol": 0.316,
+      "acid": 2.5,
+      "free_pct": 12.725,
+      "free_M": 0.02545
+    },
+    {
+      "id": "WOOD19-SI7-03",
+      "L": 0.3,
+      "octanol": 0.316,
+      "acid": 2.5,
+      "free_pct": 13.287,
+      "free_M": 0.039861
+    },
+    {
+      "id": "WOOD19-SI7-04",
+      "L": 0.2,
+      "octanol": 0.316,
+      "acid": 0.1,
+      "free_pct": 59.764,
+      "free_M": 0.11952800000000002
+    },
+    {
+      "id": "WOOD19-SI7-05",
+      "L": 0.2,
+      "octanol": 0.316,
+      "acid": 2,
+      "free_pct": 19.989,
+      "free_M": 0.039978
+    },
+    {
+      "id": "WOOD19-SI7-06",
+      "L": 0.2,
+      "octanol": 0.316,
+      "acid": 5,
+      "free_pct": 1.258,
+      "free_M": 0.002516
+    },
+    {
+      "id": "WOOD19-SI7-07",
+      "L": 0.2,
+      "octanol": 0.63,
+      "acid": 2.5,
+      "free_pct": 6.884,
+      "free_M": 0.013768000000000002
+    },
+    {
+      "id": "WOOD19-SI7-08",
+      "L": 0.2,
+      "octanol": 2.497,
+      "acid": 2.5,
+      "free_pct": 0.371,
+      "free_M": 0.000742
+    }
+  ],
+  "summary": {
+    "ratio_range": [
+      0.9160708160734545,
+      7.360576923076923
+    ],
+    "LI_wins": 14,
+    "disjoint": {
+      "Nd/La": 1,
+      "Eu/Nd": 6,
+      "Ho/Eu": 6,
+      "Lu/Ho": 0,
+      "Lu/La": 5
+    },
+    "PE00_impossible": 23,
+    "PE00_lower": 22,
+    "PE00_LI": 10,
+    "PE00_LII": 13,
+    "acid_free_fold": 47.50715421303658,
+    "octanol_free_fold": 34.299191374663074
+  }
+}
