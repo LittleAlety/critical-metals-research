@@ -1,0 +1,173 @@
+{
+  "Stamberga2020": {
+    "pdf": "stamberga2020_sar.pdf",
+    "n_captions": 11,
+    "n_flagged": 3,
+    "flagged": [
+      {
+        "page": 3,
+        "caption": "Figure 3. Variation of log D in the extraction of lanthanides(III), 0.5 mM each, with 0.1 M DGAs 1 (TODGA), 2 (TEHDGA), and 3 (DMDODGA) from 3 M HCl media into Isopar L with 30 vol % Exxal 13 at 25 °C after 1 h. Data points above the red dotted line represent greater than 97% extraction.",
+        "keywords": [
+          "\\brepresent"
+        ]
+      },
+      {
+        "page": 4,
+        "caption": "Figure 4. Variation of log D in the extraction of 14 lanthanides(III), 0.5 mM each, with 0.1 M DGA from 3 M HCl media into Isopar L with 30 vol % Exxal 13 at 25 °C after 1 h. The log D value for europium(III) using 3 is missing due to analytically complete extraction (i.e., the aqueous-phase Eu3+ concentration is below the detection limit by inductively coupled plasma optical emission spectrometry). The same is true for dysprosium(III) and erbium(III)−lutetium(III) using 9.",
+        "keywords": [
+          "missing",
+          "below the detection limit",
+          "detection limit",
+          "analytically complete"
+        ]
+      },
+      {
+        "page": 7,
+        "caption": "Figure 6 was used to determine the stoichiometry of extracted species for new lipophilic extractants 11 and 13. The results suggest that 13, similar to 1, forms 3:1 DGA to europium(III) complexes in the organic phase, whereas 2:1 species are formed with 2 and 11. The result for 11 is unexpected because it is a substrate with reduced steric hindrance around the three oxygen-donor binding sites. Similar to 3,40 we were anticipating a stoichiometry closer to 3:1 of 11 to EuCl3. Here we are assuming that aggregation and organic-phase nonideality can be neglected in interpretation of the slopes, as discussed previously.24 EXAFS Spectroscopy. To investigate the coordination structure of the extracted complexes directly in organic solutions, Eu L3-edge EXAFS was applied for europium(III)",
+        "keywords": [
+          "\\bassum",
+          "\\bneglect"
+        ]
+      }
+    ]
+  },
+  "Ellis2020": {
+    "pdf": "strain2020_lanthanide_contraction.pdf",
+    "n_captions": 11,
+    "n_flagged": 1,
+    "flagged": [
+      {
+        "page": 3,
+        "caption": "Figure 2. (a) The distribution coeﬃcient (D) of lanthanides across the series by atomic number. D is the concentration ratio of lanthanide in the organic phase over the aqueous phase. The markers correspond to a 0.1 M TODGA organic phase at various aqueous phase HCl concentrations. (b) The extraction of lanthanides by 0.1 M TODGA organic phase from 3 M HCl as a function of ionic radii assuming coordination numbers of nine (taken from Shannon).30 The average adjacent lanthanide separation factors (SF = DLn1/DLn2) for the ﬁrst and last four adjacent lanthanides are shown.",
+        "keywords": [
+          "\\bassum"
+        ]
+      }
+    ]
+  },
+  "Ravi2016": {
+    "pdf": "Solvent extraction behavior of trivalent metal ions in diglycolamides having same carbon to oxygen ratio.pdf",
+    "n_captions": 10,
+    "n_flagged": 1,
+    "flagged": [
+      {
+        "page": 4,
+        "caption": "Fig. 2 that DAm(III) and DEu(III) increases with increase in the equilibrium concentration of nitric acid for all DGAs, as expected for DGA systems (5, 6). The reasons for such increase in the distribution ratio of trivalent metal ions are well documented in literature (23). However, the distribution ratio of Am(III) decreased in the order TODGA > D2DHDGA > DEHDODGA > DBD3DGA >TEHDGA. It is worth mentioning that these DGAs are structural isomers, having the same carbon to oxygen ratio, but differing only in the nature of alkyl group attached to amidic nitrogen atom. In case of DGAs having the n-alkyl group (no branching) substituents, the present study shows that the distribution ratio of Am(III) decreases in the order",
+        "keywords": [
+          "\\bhowever\\b"
+        ]
+      }
+    ]
+  },
+  "Zhao2025": {
+    "pdf": "zhao2025_net_branched.pdf",
+    "n_captions": 17,
+    "n_flagged": 2,
+    "flagged": [
+      {
+        "page": 3,
+        "caption": "Fig. 4 shows that ligand LI (branched chain in the α-position) out­ performs ligand LII (branched chain in the β-position) in extraction performance. The distribution ratio of Ln(III) for both ligands increase and then decrease with rising acidity, with optimal extraction at 3–4 mol/L. The results indicate that the LI (branched chain in the α-position) were more efficient than ligand LII (branched chain at the β position). At lower nitric acid concentrations, the extraction process in Eq. (2) moves positively with increasing nitric acid concentration due to the combined effects of mass action and NO3 − salting-out, leading to an increased partition ratio. However, under high acidity, the concentration of nitric acid is much greater than that of Ln(III), and the extent to which Eq. (3) reaction proceeds is greater. This makes H+ competitive effect stronger",
+        "keywords": [
+          "\\bhowever\\b"
+        ]
+      },
+      {
+        "page": 4,
+        "caption": "Fig. 6 illustrates the impact of free ligand L concentration on DLn in 3 mol/L HNO3. The results indicate that lgDLn increases linearly with the logarithm of free ligand L concentration. Slope analysis reveals n is approximately equal to 2, indicating a 2:1 complex formation with Ln (III). 3.3. Thermodynamics of extraction The trend of the extraction equilibrium constant K with temperature was studied in the range of 298 K–313 K. According to the Van’t Hoff equation, the relationship between ΔG, ΔH, ΔS, K, and T is shown in equation (7): ΔG = ΔH −TΔS = −2.303RT lg K (7) Combined with equation (6), the following thermodynamic equa­ tions can be obtained:",
+        "keywords": [
+          "\\bapproximat"
+        ]
+      }
+    ]
+  },
+  "Zhao2026": {
+    "pdf": "zhao2026_net_dmdodga.pdf",
+    "n_captions": 10,
+    "n_flagged": 1,
+    "flagged": [
+      {
+        "page": 2,
+        "caption": "Fig. 2 shows the synthetic scheme of DMDODGA. Based on the method by Sun26 et al., diglycolyl chloride was first synthesized from diglycolic acid and thionyl chloride under the addition of an acid- binding agent. Under the given conditions, DMDODGA was synthe­ sized by the overnight reaction of N-methyloctylamine with diglycolyl chloride, followed by purification through acid washing, alkali washing, and water washing, and finally overnight vacuum drying to obtain the product. The purity was determined to be greater than 95 % by HPLC, with a yield of approximately 60 %. The NMR results of DMDODGA are shown in Fig. S1. 2.3. NMR analysis",
+        "keywords": [
+          "\\bapproximat"
+        ]
+      }
+    ]
+  },
+  "Liu2022": {
+    "pdf": "d1ra07020g.pdf",
+    "n_captions": 14,
+    "n_flagged": 0,
+    "flagged": []
+  },
+  "Liu2020": {
+    "pdf": "s10967-020-07242-1.pdf",
+    "n_captions": 11,
+    "n_flagged": 0,
+    "flagged": []
+  },
+  "Swami2018": {
+    "pdf": "swami2018_nd.pdf",
+    "n_captions": 15,
+    "n_flagged": 2,
+    "flagged": [
+      {
+        "page": 10,
+        "caption": "Figure 6 shows that the aggregation behavior of 0.2 M alkyl DGAs/n-DD obtained after contacting the organic phase with 3 M nitric acid. Since THDGA forms the third phase with 2 M nitric acid, its aggregation behavior is not shown in the plot. It was noted from figure 2 that the amount of nitric acid extracted into organic phase at 3 M nitric acid was quite similar for all these diglycolamides. However, the aggregation behavior is significantly different, as shown in figure 6. It can be seen that the intensity and FWHM decrease with increase in the chain length of alkyl group attached to the diglycolamides, as shown in the table 1. This indicates that DGAs with longer alkyl chain length have less tendency to undergo aggregation in n-DD, and dispersed in n-DD to a greater extent. The aggregation behavior of  DGAs with longer alkyl chain length in n-DD was studied by recording the aggregate distribution of TDDGA or TDdDGA in n-DD at higher nitric acid concentration, wherein the DGA molecules are protonated beyond 1:1 (DGA:HNO3) mole ratios (figure 2). Figure 7 shows the aggregation behavior of 0.2 M TDDGA/n-DD obtained after equilibrating the organic phase with nitric acid. The concentration of nitric acid in the aqueous phase was varied from 1 M to ~16 M Page 9 of 28",
+        "keywords": [
+          "\\bhowever\\b"
+        ]
+      },
+      {
+        "page": 12,
+        "caption": "Figure 10 shows the variation in the average aggregate size of the organic phase obtained after equilibrating the organic phase with the solution of Nd(III) in nitric acid. The concentration Nd(III) in nitric acid was varied from 1 g/L to 7 g/L. The nitric acid concentration  was varied from 1 M to 10 M. The results indicate that the average aggregate size increases with increase in the initial amount of Nd(III) in the aqueous phase. The splitting of the organic phase was observed in case of 0.2 M TDDGA/n-DD when the initial amount of Nd(III) in aqueous phase was 7 g/L at 8 M nitric acid. However, third phase formation was not observed in case of 0.2 M TDdDGA/n-DD, even at initial Nd(III) concentration of 7 g/L in 10 M HNO3. All these observations indicate that DGAs with longer alkyl chain length have less tendency to undergo aggregation and more tendency to get dispersed in n-DD medium. 4. CONCLUSIONS",
+        "keywords": [
+          "not observed",
+          "\\bhowever\\b"
+        ]
+      }
+    ]
+  },
+  "Sasaki2015": {
+    "pdf": "sasaki2015_alkyl.pdf",
+    "n_captions": 15,
+    "n_flagged": 1,
+    "flagged": [
+      {
+        "page": 16,
+        "caption": "Figure 8 shows the relationships between D(Ln) and their atomic numbers. Studies of the trans-lanthanide pattern of extraction by TPDGA, TODGA, TDdDGA, TEHDGA, and DMDPDGA were completed in six solvents using 0.04–0.1 M DGA and 1 M HNO3. With the exception of the extractions of TPDGA into TL, DMDPDGA into CL and TL, and TEHDGA into 6 diluents, a gradual increase of D(Ln) with their atomic numbers is seen from La to approximately Ho, then a leveling off of extraction for Er–Lu. Greater difference of D values between light and heavy Ln can be observed for the conditions, TPDGA in NB, DCE, OC, or CL and TODGA and TDdDGA in NB, DCE, OC, and DD, in Figs. 8(a), (b) and (c). Using these data, the mutual separation factors (SF), defined as D(Ln)/D(La), are summarized in",
+        "keywords": [
+          "\\bapproximat"
+        ]
+      }
+    ]
+  },
+  "Kolesar2024": {
+    "pdf": "A comparative study on the coordination of diglycolamide isomers with Nd( scp iii scp ) extraction, third phase formation, structure, and computational studies.pdf",
+    "n_captions": 19,
+    "n_flagged": 1,
+    "flagged": [
+      {
+        "page": 7,
+        "caption": "Fig. 11 Optimized structures of [Nd(LI)3]3+ and [Nd(LII)3]3+ at the B3LYP/6-3111G(d)/RECP level of theory in the gas phase. The H, C, N, O, and Nd atoms are represented by white, cyan, blue, red and pink, respectively.",
+        "keywords": [
+          "\\brepresent"
+        ]
+      }
+    ]
+  },
+  "Ravi2012": {
+    "pdf": "ravi2012_tuning.pdf",
+    "n_captions": 16,
+    "n_flagged": 1,
+    "flagged": [
+      {
+        "page": 8,
+        "caption": "Table 4 shows the third-phase formation of neodym- ium(III) at various nitric acid concentrations. In DHDODGA/ n-dodecane, the third-phase is formed even with small concentrationsofneodymium(III)(\\1 mM)in3 Mnitricacid at 298 K. The LOC of neodymium(III) in other systems decrease with increase in the concentration of nitric acid. Moreover, the LOC increaseswithincrease in the chain length of alkyl group attached to amidic nitrogen. The CAC of neodymium(III)in0.1 M DHDODGA/n-dodecane,TODGA/ n-dodecane, and D2DODGA/n-dodecane was negligible (below the detection level by complexometric titrations) for its loading from 3 to 5 M HNO3 medium. However, it is interesting to observe from Table 4 that the third-phase in 0.1 M D3DODGA/n-dodecane occurs only when the initial",
+        "keywords": [
+          "\\bhowever\\b"
+        ]
+      }
+    ]
+  }
+}

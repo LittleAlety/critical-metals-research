@@ -407,6 +407,16 @@ PM24 的「相改性剂使 Lu/La 变 8× 且内球配位不变」正是「多维
 | **H16 交叉位置** | **PENDING（★ 证据强度削弱一档：表述须限定）** | **★ 旧资产审计发现**：Stamberga 2020 Figure 4 图注（印刷，此前未被读取）记载**配体 9 的 Dy–Lu 的 log D 缺失**（图注：萃取完全 ⇒ 水相浓度低于 ICP-OES 检测限；正文：**配体 9 是该体系唯一形成三相的配体**，Dy–Lu「assumed to reside as a white precipitate at the oil and water interface」）⇒ **「配体 9 vs 10 差值全程为正」不准确，只能限定为「在可观测区间（La–Sm）内为正（+0.965…+2.118）⇒ 不交叉」**；该段既不能用于交叉判定也不能用于 D 的定量比较 ⇒ **H16 的总体结论方向不变，但证据强度削弱一档** |
 | **H14 检测限与三相** | **PENDING（★ 获得外部正面证据 ⇒ 核心结论被加固）** | **★ 在 Stamberga 体系中，第三相确实发生（配体 9 是唯一形成三相者）且确实导致 Dy–Lu 的 D 缺失** ⇒ 但表现形式是**「数据缺失」而非「D 虚高」** ⇒ **再次确认 DEC-1051 的方向性结论（DL/三相伪影使 D 低估或缺失，不会造成 D 虚高）**；**核查本项目**：Liu 2022 原文「Third phase formation was not observed」（0.5–6 M 全程）⇒ **本项目体系无三相 ⇒ 风险不适用 ✓ ⇒ 本项目的 9.47× 被加固** |
 
+#### 判定更新（PE-G83~G85，2026-12-04，DEC-1079~1081）
+
+**★ 「图注/脚注审计」成为独立于新数据的审计路径，并已系统化。**
+11 篇关键文献 × 约 130 条图注 ⇒ 32 条限定语关键词筛查 ⇒ 13 条命中（3 条有实质影响）。
+
+| 假说 | 判定 | 依据更新 |
+|---|---|---|
+| **H12 聚集与性能非单调** | **NOT_IDENTIFIABLE（维持；★ 子命题获原文级自证）** | **★ 原文逐字**：「The tendency of self-aggregation increased in the order **THDGA < TODGA < TDDGA < TDdDGA**. **In contrast to this**, the aggregation tendency of acid or Nd(III) extracted organic phase increased in order **TDdDGA < TDDGA < TODGA < THDGA**」⇒ **★ 原文本身用「In contrast to this」指出两方向相反** ⇒ 子命题「结构/条件 → 聚集量与性能量均非单调」由「本项目解读」升级为**原文级自证**；本项目五条排序转录与原文逐条对应无误 |
+| **（全局）** | — | **★ 三条高价值图注限定的核实**：①Stamberga Fig.3 的「>97% 萃取」红线 —— **影响为零**（本项目未转录该图，但风险已登记）；②Ellis Fig.2 的「**CN=9 假设**」—— **影响有限**（本项目用 Zhao 2026 DFT + 自有实验 logD，不依赖其曲线；Shannon 的 CN 约定已在 PE-G62 标注为外部常数）；③Swami Fig.6 的「**THDGA 在 2 M HNO₃ 形成三相**」—— **影响为零**（Figure 6 本身用 3 M；两条排序已分别标注）⇒ **★ 保留长期限定：酸度 ≤ 2 M 的 THDGA 聚集数据不可用** |
+
 #### 新增可引用事实（不改变判定，但可供后续引用）
 
 | 事实 | 数值 | 来源 |

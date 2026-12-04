@@ -901,6 +901,18 @@ analysis**」—— 本项目三条独立发现（n 对酸度不敏感、Tokheim
 （`new_data_required` 明写「DLS/SAXS with same-condition extraction data」），
 而本项目的聚集数据来自**不同文献、不同条件**。
 
+**★★★★★ 2026-12-04 PE-G85：★ 子命题获原文级自证**
+
+**Swami 2018 印刷结论段逐字**：
+> 「The tendency of self-aggregation increased in the order **THDGA < TODGA < TDDGA < TDdDGA**.
+> **In contrast to this**, the aggregation tendency of acid or Nd(III) extracted organic phase
+> increased in order **TDdDGA < TDDGA < TODGA < THDGA**」
+
+**★ ⇒ 原文本身就用「In contrast to this」指出两个方向相反**
+⇒ 子命题「结构/条件 → 聚集量与性能量均非单调」由「本项目解读」升级为**原文级自证**。
+
+**★ 附带核实**：本项目的五条 Swami 排序转录与原文**逐条对应，无误**。
+
 ### H13 水相竞争/进料 —— PENDING
 
 **解决了什么**
