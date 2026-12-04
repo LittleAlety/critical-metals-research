@@ -1,0 +1,1 @@
+record_id,source_id,experiment_id,metal_numerator,metal_denominator,ligand_M,diluent,temperature_K,SF_value,uncertainty_type,uncertainty_value,lower,upper,data_status,figure_table,page,shared_D_group,extractor,reviewer,notes

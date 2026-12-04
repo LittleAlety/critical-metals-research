@@ -1,0 +1,21 @@
+﻿diluent,ligand_M,quantity,value,grade,reason
+Toluene,0.01,SF_Dy/Nd,14.0,B,原文 Table 2 印刷值含 ±1σ；但 LOD/LOQ 未报告、基体 Fe≈2440 ppm
+Toluene,0.01,SF_Dy/Pr,13.2,B,同上
+Toluene,0.05,SF_Dy/Nd,18.4,B,原文 Table 2 印刷值含 ±1σ；但 LOD/LOQ 未报告、基体 Fe≈2440 ppm
+Toluene,0.05,SF_Dy/Pr,20.0,B,同上
+Toluene,0.1,SF_Dy/Nd,14.2,B,原文 Table 2 印刷值含 ±1σ；但 LOD/LOQ 未报告、基体 Fe≈2440 ppm
+Toluene,0.1,SF_Dy/Pr,15.8,B,同上
+Toluene,0.2,SF_Dy/Nd,7.4,B,原文 Table 2 印刷值含 ±1σ；但 LOD/LOQ 未报告、基体 Fe≈2440 ppm
+Toluene,0.2,SF_Dy/Pr,7.7,B,同上
+Toluene,0.4,SF_Dy/Nd,2.2,B,原文 Table 2 印刷值含 ±1σ；但 LOD/LOQ 未报告、基体 Fe≈2440 ppm
+Toluene,0.4,SF_Dy/Pr,2.3,B,同上
+Toluene,0.01,D_Nd(图读),0.059566214352901034,C,Fig.3a 图读（报告自注 visual estimate）；非原始数值
+Toluene,0.05,D_Nd(图读),1.6788040181225603,C,Fig.3a 图读（报告自注 visual estimate）；非原始数值
+Toluene,0.1,D_Nd(图读),14.12537544622754,C,Fig.3a 图读（报告自注 visual estimate）；非原始数值
+Toluene,0.2,D_Nd(图读),167.88040181225605,C,Fig.3a 图读（报告自注 visual estimate）；非原始数值
+Toluene,0.4,D_Nd(图读),562.341325190349,C,Fig.3a 图读（报告自注 visual estimate）；非原始数值
+Toluene,0.01,C_aq(Dy)反算,0.00014496005223206939,C,derived：由图读 D_Nd × 印刷 SF 反推；不可当原始读数
+Toluene,0.05,C_aq(Dy)反算,8.336350091533269e-06,C,derived：由图读 D_Nd × 印刷 SF 反推；不可当原始读数
+Toluene,0.1,C_aq(Dy)反算,1.3188099854963786e-06,C,derived：由图读 D_Nd × 印刷 SF 反推；不可当原始读数
+Toluene,0.2,C_aq(Dy)反算,2.1382043933475485e-07,C,derived：由图读 D_Nd × 印刷 SF 反推；不可当原始读数
+Toluene,0.4,C_aq(Dy)反算,2.147122378504556e-07,C,derived：由图读 D_Nd × 印刷 SF 反推；不可当原始读数

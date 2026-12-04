@@ -1,0 +1,19 @@
+{
+  "project": "PLAN U December Sprint",
+  "theory": "CPFE",
+  "start_date": "2026-12-04",
+  "end_date": "2027-01-04",
+  "timezone": "Asia/Shanghai",
+  "raw_data_read_only": true,
+  "external_validation_lockbox": true,
+  "hpc": {
+    "authorized": true,
+    "default": "CPU-first",
+    "requires_scientific_justification": true
+  },
+  "agent_model": {
+    "lead": "Lead-selected",
+    "members": "aiclub DeepSeek V4.1 Flash"
+  },
+  "do_not_upgrade_hypotheses_automatically": true
+}
