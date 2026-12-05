@@ -1,0 +1,6 @@
+﻿target,doi,channel,url,result,size_or_error,value_for_project
+Baldwin 2018 正文（HTML）,10.1021/acscentsci.8b00223,PMC6026780,https://pmc.ncbi.nlm.nih.gov/articles/PMC6026780/,✅ 成功,"176,760 字符",高 —— 提取 10 项定量事实（1:3 计量、LOC La 0.077/Pr 0.070 M、理论饱和 0.083 M、LOC 与 D 趋平同点、水共萃取跟随 D 趋势、外球距离 La→Gd 增大后恒定）
+Baldwin 2018 SI PDF（Table S4）,10.1021/acscentsci.8b00223,PMC instance / ACS / EuropePMC / OA 接口（4 条路径）,.../bin/oc8b00223_si_001.pdf,❌ 失败,"PMC 返回 1,816 字节 PoW 挑战页",未获取 —— Table S4 的完整数值表缺失
+Belfqueh 2024 元数据,10.1016/j.seppur.2024.126701,OpenAlex / Semantic Scholar / Unpaywall / HAL API,api.openalex.org / api.unpaywall.org / api.archives-ouvertes.fr,✅ 成功,JSON,确认 OA：`is_oa=true`、`oa_status=hybrid`、`license=CC-BY-NC-ND`；仓库副本在 HAL `hal-04610359`
+Belfqueh 2024 摘要,10.1016/j.seppur.2024.126701,OpenAlex abstract_inverted_index,api.openalex.org/works/doi:...,✅ 成功,"约 1,200 字符",中高 —— 给出系统条件：0.25 mol/L TODGA、1.6 mol/L 乙酸、加 NaNO₃、9 次循环、Nd/Pr/Dy 回收率 92%/88%/99%；但摘要不含 LOQ
+Belfqueh 2024 全 PDF,10.1016/j.seppur.2024.126701,HAL /document / HAL /file/...pdf / Elsevier pdfft / Elsevier API（4 条路径）,hal.umontpellier.fr/hal-04610359/...,❌ 失败,"HAL 返回 12,554 字节 Anubis 反机器人页；Elsevier 403/429",未获取 —— LOQ 具体数值缺失（这是 G3 的关键缺口）

@@ -16,7 +16,10 @@
 > ### 本文件的正确读法
 > - **本节** = 2026-12-01 19:10 的真实状态
 > - **以下各节** = 2026-11-30 的历史记录（保留供追溯，**其中的"当前"字样已过时**）
-> - 最新进展请读 `DECISIONS.md`（已到 **DEC-1284**）与 `outputs/R41_R67_SYNTHESIS.md`
+> - 最新进展请读 `DECISIONS.md`（已到 **DEC-1288**）与 `outputs/R41_R67_SYNTHESIS.md`
+>   - **DEC-1285~1288**：**★★★★★ PLAN U 2.0 Week 1 执行完毕：4 成功 / 3 失败，失败因反机器人+付费墙** —— **成功**：Baldwin 正文 HTML（176,760 字符）、Belfqueh 元数据（确认 OA/hybrid/CC-BY-NC-ND）、Belfqueh 摘要（0.25 M TODGA / 1.6 M 乙酸 / NaNO₃ / 9 循环 / 92%·88%·99%）、**Salehi 2025 PDF（1.48 MB、14 页）**；**失败**：Baldwin SI（PMC PoW / ACS 403 / EuropePMC 403 / OA 404）、Belfqueh 全 PDF（HAL Anubis / Elsevier 403·429）、Turgeon PDF（MDPI 403）；
+>     **★★★ Baldwin 正文带来机制突破（DEC-1286/1287）**：**1:3 化学计量 + 理论饱和 0.083 M（=0.25/3）**；**LOC：La 0.077 M、Pr 0.070 M**；**LOC 曲线 S 形**；**★ 关键原文「The leveling-off of the LOC takes place at the same point in the series at which metal extraction is also observed to level off」**；**水共萃取「closely follow the trend in lanthanide extraction by 0.1 M TODGA」**；**DFT：外球距离 La→Gd 增大后中重稀土恒定** => **UT04 从「机制未辨」升级为「有具体候选」：①LOC 独立验证 n=3 ②LOC 趋平与 D 趋平同点 ③候选机制=外球硝酸根-水团簇** => **但必须守住 DEC-1243：Baldwin 的 plateau 是【序列平台】，P2 是【浓度平台】，只能经 LOC 中介提供线索**；
+>     **★★ Salehi 2025 提取 12 个 SF（DEC-1288）**：βCe/La=12.0、βNd/La=87.0、βPr/La=127.0、**βSm/La=3191.0**、βSm/Ce=54.0、βSm/Nd=20.0、βSm/Pr=14.0、βNd/Pr=7.0 等；**但金属只有 La/Ce/Pr/Nd/Sm 五个轻稀土 ⇒ 非全序列 ⇒ 不能进 G5 锁箱**；**PDF 正文 ✅ / 两个 DOCX ❌ 未获取**。
 >   - **DEC-1281~1284**：**★★★★★ PLAN U 2.0 Evidence Discovery Package 已接入并评估** —— **包核验**：33 文件、自带 `validate_package.py` **PASS**（退出码 0）、解压至 `PLAN_U_2_0/`；**带来 6 个新来源**（Turgeon2023 / Petraglia2026 / Belfqueh2024 / Allahkarami2022 / Baldwin2018 / Salehi2025）；**包自我声明「not a merged model-ready dataset」「ND is not zero」⇒ 与本项目纪律一致**；
 >     **★★★ UT07 得到【独立确认】（DEC-1282）**：**2.0 包自己的 7 条审计中，确认满足「独立单金属进料扰动」的为 0** —— Petraglia（变配体/变A/O，feed fixed）No、Belfqueh（proportions not perturbed）No、**Baldwin（单金属逐一，但明确「not cross-metal Jacobian because other metals are absent」）**、ORNL（树脂体系）、Thakur（需查全文）=> **与 1.0 判定（DEC-1259/1277）完全一致**；**且 2.0 给出 7 条「Not sufficient」清单（总REE一起缩放/变配体/变A/O/变pH/单金属饱和/模拟Jacobian/无平衡数据工艺表），把此前所有候选都排除了**；
 >     **★★★ Turgeon 的诱惑必须拒绝（DEC-1283）**：看似 5 配体族×14 金属能解 G5，但 **①同一篇论文同一模型=1 个来源 ②`reported_estimated_parameter`是拟合常数非实测 D ③D2EHPA/Cyanex572/272/P507/P507dimer 全部酸性磷系=同一族** => **G5 严格锁箱仍不可行**；**与 2.0 包自己的 Stop rule 一致（无独立来源族就报告证据天花板，不得降低标准）**；
