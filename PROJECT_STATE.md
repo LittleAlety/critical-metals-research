@@ -16,7 +16,10 @@
 > ### 本文件的正确读法
 > - **本节** = 2026-12-01 19:10 的真实状态
 > - **以下各节** = 2026-11-30 的历史记录（保留供追溯，**其中的"当前"字样已过时**）
-> - 最新进展请读 `DECISIONS.md`（已到 **DEC-1309**）与 `outputs/R41_R67_SYNTHESIS.md`
+> - 最新进展请读 `DECISIONS.md`（已到 **DEC-1312**）与 `outputs/R41_R67_SYNTHESIS.md`
+>   - **DEC-1310~1312**：**★★★★★ U040 定向检索：D2NJ05663A —— 论文存在、含 Ln(III) D 数据，但 8 渠道访问受限** —— **四事核实**：①全文/SI 都不能（SI 在 JuSER 标 Restricted）②**JuSER 官方摘要明写「distribution ratios for An(III) and Ln(III)」⇒ 含实验 D**（但「14 镧系」未验证）③作者为 FZ Jülich IEK-6 + U Twente Verboom 组，**与 Liu2022/Flores2022/Baldwin2018 无共同作者 ⇒ 作者层面独立** ④条件/误差不能恢复；**8 渠道：RSC 403、RSC suppdata 404、U Twente 403、JuSER 返回 248 字节 fast-challenge 页、CORE 403、Sci-Hub captcha、jina/fatcat 不可达** ⇒ **★ 关键：JuSER 主文档标 OpenAccess（924.32/916.3 KB）但被反爬拦 ⇒ 非「无开放版本」而是「开放版本被拦」**；
+>     **★★★ CEIL-2 状态改变但未解除（DEC-1311）**：**三分类 —— ①论文不存在=否（四源确认）②不含所需数据=不确定倾向含 ③存在但访问受限=是**；**从「检索不到」→「已知存在、有 Ln D、访问受限」是实质改进，但无数据则进不了验证集**；**★ 我比用户更保守：不能同意「第三个完整序列来源成立」—— 14 镧系与 Figure 4 四条曲线我均无法核实，只能确认摘要级 Ln(III) D**；**并指出用户消息三处引用问题（PMC2747508 是 2008 年文章、openai 图片链接是 reCAPTCHA 占位、9 页页数一致但内容未核）**；
+>     **★★★ 纪律第二十五条（DEC-1312）接受用户方法论批评**：**判定「没有某类数据」前必须查【四类载体】：①正文表格 ②正文图 ③补充材料 ④正文数值陈述** —— **「只查表格就判无数据」不成立，图里的曲线同样是数据、只是尚未数字化**；**自查：DEC-1306 把 d2nj05663a 归为「403 未获取⇒无法判定」是正确的，但更早对 RSC Adv 2025 只查表格就判「无 D 值表」确实犯了此错** ⇒ **与 DEC-1224 同族：判定的前提未被检验**。
 >   - **DEC-1306~1309**：**★★★★★ 继续推进：CRR 2023 综述从【领域层面】独立确认了 CEIL-1 与 CEIL-3** —— **★ 攻击路径改为【施引文献网络】**（关键词检索信噪比太低：18,478 条）；**获取 RSC Adv 2025（1.16 MB，排除：Am/Cm 专题、9 镧系、无 D 值表）与 CCR 2023（1.98 MB、52 页、205,320 字符、15 镧系、30 处 EXAFS、29 处 1:3）**；**`d2nj05663a` 双 403 未获取 ⇒ 已知的未知**；**CEIL-2 未解除（仍只有 2 个独立全序列来源）**；
 >     **★★★ CCR 2023 的五条权威陈述（DEC-1307）**：**①「insufficient evidence to support a structural change across the Ln series」②「EXAFS across entire series has not been done in a systematic manner; lack of data on light Ln」③「limited number of investigations with multiple Ln」④「values merely describe average number, do not account for inner/outer-sphere」⑤ Table 5 六组文献矛盾** => **CEIL-1/CEIL-3 从「本项目结论」升为「与领域权威独立判断一致」；CEIL-2 未获支持**；
 >     **★★★ 独立佐证但带限定（DEC-1308）**：**本方 n 跨度 0.915（3.081→2.166）vs 文献 0.90（3.7→2.8），排序均为烷烃>酮>醇**；**但文献烷烃内部跨 1.0（Eu 3.7、La 2.95、Lu 2.79、Ce 2.7）⇒ 金属效应本身约 1.0 ⇒ 「跨度吻合」可能部分是巧合**；

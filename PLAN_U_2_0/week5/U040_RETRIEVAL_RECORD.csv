@@ -1,0 +1,10 @@
+﻿channel,url,result,note
+RSC articlehtml,https://pubs.rsc.org/en/content/articlehtml/2023/nj/d2nj05663a,403,Cloudflare「Just a moment...」（urllib + curl + web_fetch 三次均 403）
+RSC articlepdf,https://pubs.rsc.org/en/content/articlepdf/2023/nj/d2nj05663a,403,同上
+RSC suppdata,https://www.rsc.org/suppdata/d2/nj/d2nj05663a/d2nj05663a1.pdf,404,该路径不存在
+U Twente research,https://research.utwente.nl/files/349808629/d2nj05663a.pdf,403,Cloudflare（Unpaywall 给的 pdf 直链也 403）
+JuSER record,https://juser.fz-juelich.de/record/917292,200 但 248 字节,`fast-challenge` 反机器人中间页（非 PDF）
+JuSER files,.../files/D2NJ05663A%20Advance%20Article.pdf（924.32 KB）,200 但 248 字节,同一 fast-challenge 页
+CORE,https://core.ac.uk/download/596817244.pdf,403,CORE API 能查到 record（id 147711213），但下载 403
+Sci-Hub,doi 10.1039/d2nj05663a,captcha,两个镜像均 Cloudflare Turnstile；`refresh_mirrors` 后仍是同样两个
+r.jina.ai / fatcat / scholar.archive,文本代理与镜像,网络不可达,WinError 10060 连接超时
