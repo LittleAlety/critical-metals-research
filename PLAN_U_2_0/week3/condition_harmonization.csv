@@ -1,0 +1,14 @@
+﻿source_id,ligand,acid,diluent,phase_ratio,ionic_strength,pH,feed,feed_basis,data_status
+Gergoric2017,TODGA,3 M HNO3,5 种（hexane/cyclohexanone/Solvent70/toluene/1-octanol）,1:1,未报告,—（3 M HNO3）,4000 mg/L NdFeB 浸出液,质量分数 × 4000 mg/L,本项目数字化（73 点）
+Liu2022 (d1ra07020g),"LI, LII",HCl 多浓度（见表）,未明示/kerosene 类,未明示,未报告,未明示,单一金属 + 混合,mol/L,已用（14 金属全序列）
+Flores2022 (OSTI 1831687),TODGA/DEHPDGA/DMDODGA,HCl 与 HNO3（3 M）,萃取色谱树脂（固相）,固相（无 A/O）,未报告,—,单一金属 + 混合,mol/L,已用（14 金属 × 3 配体）
+Turgeon2023,D2EHPA/Cyanex572/272/P507/P507dimer,未在估计模型中单列,kerosene,未明示,未报告,模型内,模型拟合输入,模型定义,估计参数（非实测 D）
+Petraglia2026,D2EHPA,未明示（酸系）,未明示,**变化（A/O 序列）**,未明示,未明示,Nd 0.034 / Pr 0.012 / Dy 0.00044 / Fe 0.26 M（成分不均衡）,mol/L,D/SF 报告值（13 行）
+Belfqueh2024,TODGA,**1.6 mol/L 乙酸** + NaNO3,脂肪族稀释剂,**变化（A/O 负载序列）**,**NaNO3 盐析**,酸性,真实 NdFeB 乙酸浸出液,mol/L,仅有摘要级信息（全文被挡）
+Allahkarami2022,Cyanex 572,HCl,未明示,未明示,未明示,**变化（pH 序列）**,La/Ce/Nd/Pr/Y,未明示,D 与 SF vs pH（6 行）
+Baldwin2018,TODGA 0.25 M,0.001 M HNO3 + 0.5 M NaNO3,n-dodecane,1:1（推定）,**0.5 M NaNO3**,酸性（0.001 M）,单金属 + 混合（LOC 实验）,mol/L,正交（水共萃取 + LOC + EXAFS 关联）
+ORNL-DGA-2021,TODGA/DMDODGA/DEHPDGA,HCl 与 HNO3 各 3 M,**萃取色谱树脂（固相）**,固相,未报告（3 M 酸主导）,—,Dy 负载扫描,mol/L,"EXAFS（CN=6,3,6,6）+ 正文 LOC"
+Thakur1993,**20% 皂化 PC 88A（1.0 M）**,**HCl（Hi 校正，可为负）**,kerosene + 5% isodecanol,1:1,未报告,由 Hi 表达,Nd 0.05–0.30 M（单金属）,mol/L,Table 1 实测（20 点）；Table 2 是理论推算
+Salehi2025,Cyanex272/572/923/PC88A + TBP,**1 M HCl**,未明示（含 TBP 相改性剂）,未明示,未明示,**≤2 与 ≥3.5 两个区间**,La/Ce/Pr/Nd/Sm 混合氧化物溶液,未明示,SF 12 个（正文）
+Kajan2021,DGA（23 稀释剂）,4 M HNO3,**23 种（系统扫描）**,未明示,未报告,—,Eu/Am 示踪,—,仅 log-log 斜率 n（非 D）
+Zhang2020 (综述),多类,多,多,多,—,多,—,—,二手综述（不可作原始数据）
