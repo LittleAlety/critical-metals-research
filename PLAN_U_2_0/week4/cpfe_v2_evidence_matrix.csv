@@ -1,0 +1,8 @@
+﻿ut,claim,v1_verdict,v2_verdict,level,new_evidence_in_2_0,verdict_changed
+UT01,金属特异性与条件效应可分离,NOT_TESTED,NOT_TESTED,—,2.0 无新增条件维度数据,否
+UT02,可迁移的低维曲线形状,SUPPORTED_WEAK (E1),SUPPORTED_WEAK (E1),E1,2.0 无新增独立全序列来源（Salehi 仅 5 轻稀土；Turgeon 同源估计参数）,否
+UT03,非单调峰否定受限两状态,PENDING (E1),PENDING (E1),E1,G3 给出定量根因：差减法放大在 0.01 M 达 37–44×（理由更硬，判定不变）,否（理由强化）
+UT04,平台来自金属-配体-环境耦合,PARTIAL (E2),PARTIAL (E2),E2,★ 机制候选从「未知」变为两个具体候选（C1/C2），但两者不可分离,否（候选具体化）
+UT05,共享配体唯一解与单调性,SUPPORTED (E0),SUPPORTED (E0),E0,数学性质，2.0 不改变,否
+UT06,绝对 D 增长下界,E1（降级）,E1（降级）,E1,"G3 强化「天花板非主因」（高 D 端 A→1），但未解决（2,4）退化问题",否
+UT07,响应矩阵 rank ≤ 1,NOT_TESTED,NOT_TESTED,—,★★ 全部 8 个候选已排除（2.0 审计 7 条 + Thakur 全文核对）⇒ 确认不可检验，不是「没找到」,否（确定性提高）
