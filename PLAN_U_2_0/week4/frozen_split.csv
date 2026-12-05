@@ -1,0 +1,13 @@
+﻿source_id,role,file,sha256,n_rows,full_series,note
+Gergoric2017,训练（唯一有浓度序列的来源）,PLAN_U/december_sprint/outputs_auditor/gregoric_absolute_d_B.csv,cedf7b4532b21d39e73fb6e45ae3e42f0118a6026378999b9a1650d0caf46cb6,73,False,单配体 TODGA、5 稀释剂 × 5 浓度 × 3 金属
+Liu2022,训练（全序列来源 A）,PLAN_D/normalized/li_lii_table1.csv,d329d9f8d53637cfa4d93ce19730594f600639ef42d447526ba5e5c71eab4f94,14,True,LI + LII，14 金属
+Flores2022,测试候选（全序列来源 B）,PLAN_E/g99_osti_dga/fig2_logD.csv,1eff3e84b0f1f35029156dac33a9f4a555cd27caf22cd579b23794546f0ec1e4,,True,TODGA/DEHPDGA/DMDODGA，14 金属（同源 3 配体）
+Zhao2025,排除（与 Liu2022 同组同源）,PLAN_U_2_0/PLAN_U_2_0_Evidence_Discovery_Package/data/source_registry.csv,a4a629958c5e45cc6e99cf0544062fc069175c16d0864e1f876ac600ff8cf8ac,16,True,6 位共同作者 + 同机构 + 同通讯作者（DEC-1266）
+Turgeon2023,排除（同篇论文的估计参数，非实测 D）,PLAN_U_2_0/PLAN_U_2_0_Evidence_Discovery_Package/data/curated/turgeon_2023_table1_equilibrium_constants.csv,d65b43231942e51e48f164052310825a7c4d44582dff94f95280ee9e8aa1b93b,70,True,`data_status = reported_estimated_parameter`；5 个萃取剂全为酸性磷系
+Belfqueh2024,排除（全文未获取 + 1.6 M 乙酸不同体系）,PLAN_U_2_0/PLAN_U_2_0_Evidence_Discovery_Package/data/curated/belfqueh_2024_table1_feed_composition.csv,10fb3652e264794166c55db79bea3bb9a17c15ded73ab768cfd88ae247526d3b,7,False,只有元数据+摘要；LOQ 表存在但未获取
+Petraglia2026,排除（变配体/变 A/O，非金属进料扰动）,PLAN_U_2_0/PLAN_U_2_0_Evidence_Discovery_Package/data/curated/petraglia_2026_table12_D_SF.csv,56a10813c00a9a5ff15695219cb947051003fba4acb42dea56d78cb41f74b954,13,False,成分不均衡的多元进料
+Salehi2025,排除（仅 5 个轻稀土，非全序列）,PLAN_U_2_0/week1/salehi_2025_extracted.csv,1da68a1c9b480b050c4447b827e3dff7fe2091ec5648585fdba120fdca0c2edd,12,False,La/Ce/Pr/Nd/Sm；12 个 SF
+Thakur1993,排除（单金属饱和 + Table 2 是理论推算）,PLAN_U_2_0/week3/m4_acid_constraint.csv,bb1c31437b9e2d0dd95b85c463dea0bb79623dcf18f5ba022e15178d7e299980,20,False,Table 1 单金属 Nd；Table 2 computed theoretically
+Baldwin2018,正交约束（非 D 数据，不进切分）,PLAN_U_2_0/week1/orthogonal_evidence.csv,ab2bd67b1b67cf1f5aae550ba1bfe837dfaec01b5d8dd54b799e6a2f12959331,10,False,LOC + 水共萃取 + DFT 外球
+ORNL-DGA-2021,正交约束（EXAFS，不进切分）,PLAN_U_2_0/week2/ornl_exafs_constraints.csv,4f46e67eb2b375931a6044a4484a48334c89ba30e34841353bc5bec5fac87a91,4,False,"CN(6,3,6,6)"
+Kajan2021,排除（仅 log-log 斜率）,PLAN_U/december_sprint/outputs_auditor/n3_vs_kajan.csv,e4d373d487f97d99a70b37e0f20f03f356d80929d0f0c0dc6c7aa2de39358a51,,False,Eu/Am 斜率
