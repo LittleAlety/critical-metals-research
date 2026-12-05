@@ -16,7 +16,11 @@
 > ### 本文件的正确读法
 > - **本节** = 2026-12-01 19:10 的真实状态
 > - **以下各节** = 2026-11-30 的历史记录（保留供追溯，**其中的"当前"字样已过时**）
-> - 最新进展请读 `DECISIONS.md`（已到 **DEC-1305**）与 `outputs/R41_R67_SYNTHESIS.md`
+> - 最新进展请读 `DECISIONS.md`（已到 **DEC-1309**）与 `outputs/R41_R67_SYNTHESIS.md`
+>   - **DEC-1306~1309**：**★★★★★ 继续推进：CRR 2023 综述从【领域层面】独立确认了 CEIL-1 与 CEIL-3** —— **★ 攻击路径改为【施引文献网络】**（关键词检索信噪比太低：18,478 条）；**获取 RSC Adv 2025（1.16 MB，排除：Am/Cm 专题、9 镧系、无 D 值表）与 CCR 2023（1.98 MB、52 页、205,320 字符、15 镧系、30 处 EXAFS、29 处 1:3）**；**`d2nj05663a` 双 403 未获取 ⇒ 已知的未知**；**CEIL-2 未解除（仍只有 2 个独立全序列来源）**；
+>     **★★★ CCR 2023 的五条权威陈述（DEC-1307）**：**①「insufficient evidence to support a structural change across the Ln series」②「EXAFS across entire series has not been done in a systematic manner; lack of data on light Ln」③「limited number of investigations with multiple Ln」④「values merely describe average number, do not account for inner/outer-sphere」⑤ Table 5 六组文献矛盾** => **CEIL-1/CEIL-3 从「本项目结论」升为「与领域权威独立判断一致」；CEIL-2 未获支持**；
+>     **★★★ 独立佐证但带限定（DEC-1308）**：**本方 n 跨度 0.915（3.081→2.166）vs 文献 0.90（3.7→2.8），排序均为烷烃>酮>醇**；**但文献烷烃内部跨 1.0（Eu 3.7、La 2.95、Lu 2.79、Ce 2.7）⇒ 金属效应本身约 1.0 ⇒ 「跨度吻合」可能部分是巧合**；
+>     **★★★ UT04 表述再精确化（DEC-1309）**：**1:3 现有三条独立证据（LOC/EXAFS/log-log 斜率），但综述 Q1 警告 + Table 2 自身跨度 1.0 ⇒ 【不能声称「所有镧系都是 1:3」】** ⇒ **正确表述：「1:3 是平均化学计量、金属间约 1.0 散布、领域综述称证据不足以支持跨镧系结构变化」** ⇒ **UT04 维持 PARTIAL (E2)**。
 >   - **DEC-1303~1305**：**★★★★★ PLAN U 2.0 四周工作全部完成：CPFE v2.0 + 三个证据天花板** —— **★ 独立复算（DEC-1303）**：**5 项事实全部一致、数字精确**（ORNL CN 6,3,6,6 / Thakur Table1 仅 Nd · Table2 理论推算 / 斜率 −7.28~−3.25 R²>0.98 / Baldwin LOC 0.077·0.070·0.083 / Turgeon 70 常数全估计参数）；**3 条建议（ORNL 复核层级 / Thakur「2/7」易误读 / Baldwin「同构」是跨体系类比）全部接受并落地** ⇒ **性质都是「边界没标清」而非「数字错了」**；
 >     **★★★ CPFE v2.0 交付（DEC-1304）**：**四项精化** —— ①n=3 有结构支持（LOC+EXAFS 双独立）②机制候选具体化（C1 1:3 配位饱和 / C2 外球水团簇）③M4 得半定量约束（Thakur 20 点）④UT07 确认不可检验（8 候选全排除）；**但判定改变 0/7**；**三个 CEIL：CEIL-1 UT07 rank 检验、CEIL-2 严格外部预测、CEIL-3 机制分离 —— 全部「本数据下不可能」** ⇒ **按 Stop rule 报告证据天花板，未降低验收标准**；
 >     **★★★ 四周账目（DEC-1305）**：**W1 检索成功 5/失败 4（+Thakur 经 Sci-Hub、TMDGA 确认不可获取）；W2 正交 7 项获取 5 项、六机制均有强约束；W3 协调 12 来源 0 个同口径、M0–M3 held-out 不可行、否证报告 8 条；W4 冻结 12 来源 SHA256、UT 判定改变 0/7、独立复算 5 项一致、CPFE v2 + 三 CEIL**。

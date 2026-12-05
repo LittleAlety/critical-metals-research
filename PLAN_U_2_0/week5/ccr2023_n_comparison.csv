@@ -1,0 +1,17 @@
+﻿dataset,diluent,family,n_value,metal,method,source
+PLAN_U_1.0,Hexane,alkane,3.081,Nd,Langmuir full-curve fit,pe_g175 (this project)
+PLAN_U_1.0,Cyclohexanone,ketone,2.724,Nd,Langmuir full-curve fit,pe_g175 (this project)
+PLAN_U_1.0,Solvent 70,aromatic,2.715,Nd,Langmuir full-curve fit,pe_g175 (this project)
+PLAN_U_1.0,Toluene,aromatic,2.625,Nd,Langmuir full-curve fit,pe_g175 (this project)
+PLAN_U_1.0,1-Octanol,alcohol,2.166,Nd,Langmuir full-curve fit,pe_g175 (this project)
+CCR2023_Table2,Dodecane,alkane,3.7,Eu,log-log slope (literature),Ref 2
+CCR2023_Table2,Dodecane,alkane,3.5,Eu,log-log slope (literature),Ref 81
+CCR2023_Table2,Dodecane,alkane,2.95,La,log-log slope (literature),Ref 73
+CCR2023_Table2,Dodecane,alkane,2.79,Lu,log-log slope (literature),Ref 73
+CCR2023_Table2,Dodecane,alkane,2.7,Ce,log-log slope (literature),Ref 43
+CCR2023_Table2,2-ketone,ketone,2.9,Eu,log-log slope (literature),Ref 2
+CCR2023_Table2,1-alcohol,alcohol,2.8,Eu,log-log slope (literature),Ref 2
+CCR2023_Table2,2-alcohol,alcohol,2.8,Eu,log-log slope (literature),Ref 2
+CCR2023_Table2,1-alcohol,alcohol,2.48,Eu,log-log slope (literature),Ref 81
+CCR2023_Table2,Chloroform,chlorinated,2.6,Eu,log-log slope (literature),Ref 81
+CCR2023_Table2,Dichloroethane,chlorinated,2.2,Eu,log-log slope (literature),Ref 81
