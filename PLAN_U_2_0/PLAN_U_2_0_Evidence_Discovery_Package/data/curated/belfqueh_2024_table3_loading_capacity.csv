@@ -1,0 +1,10 @@
+﻿source_id,diluent,metal,loading_mmol_L,loading_g_L,TODGA_M,NaNO3_M,acetic_acid_M,O_over_A,temperature_C,contact_time_min,data_status,notes
+SRC-BELFQUEH-2024,Dodecane + 5% v/v n-octanol,Dy,61,9.9,0.25,0.6,1.6,1.0,20,5,reported_table_value,Table 3 maximum loading capacities; dodecane includes 5% v/v n-octanol.
+SRC-BELFQUEH-2024,Dodecane + 5% v/v n-octanol,Nd,50,7.2,0.25,0.6,1.6,1.0,20,5,reported_table_value,Table 3 maximum loading capacities; dodecane includes 5% v/v n-octanol.
+SRC-BELFQUEH-2024,Dodecane + 5% v/v n-octanol,Pr,40,5.6,0.25,0.6,1.6,1.0,20,5,reported_table_value,Table 3 maximum loading capacities; dodecane includes 5% v/v n-octanol.
+SRC-BELFQUEH-2024,Isooctane,Dy,39,6.3,0.25,0.6,1.6,1.0,20,5,reported_table_value,Table 3 maximum loading capacities; dodecane includes 5% v/v n-octanol.
+SRC-BELFQUEH-2024,Isooctane,Nd,30,4.3,0.25,0.6,1.6,1.0,20,5,reported_table_value,Table 3 maximum loading capacities; dodecane includes 5% v/v n-octanol.
+SRC-BELFQUEH-2024,Isooctane,Pr,28,3.9,0.25,0.6,1.6,1.0,20,5,reported_table_value,Table 3 maximum loading capacities; dodecane includes 5% v/v n-octanol.
+SRC-BELFQUEH-2024,TPH,Dy,48,7.8,0.25,0.6,1.6,1.0,20,5,reported_table_value,Table 3 maximum loading capacities; dodecane includes 5% v/v n-octanol.
+SRC-BELFQUEH-2024,TPH,Nd,31,4.5,0.25,0.6,1.6,1.0,20,5,reported_table_value,Table 3 maximum loading capacities; dodecane includes 5% v/v n-octanol.
+SRC-BELFQUEH-2024,TPH,Pr,26,3.7,0.25,0.6,1.6,1.0,20,5,reported_table_value,Table 3 maximum loading capacities; dodecane includes 5% v/v n-octanol.

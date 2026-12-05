@@ -1,0 +1,13 @@
+﻿source_id,PLS_id,La_g_L,Pr_g_L,Nd_g_L,Sm_g_L,initial_pH,test_id,organic_to_aqueous_ratio,data_status,notes
+SRC-TURGEON-2023,1,4.86,0.55,1.67,0.088,1.7,1,0.7,reported_validation_design_condition,Table 4 validation input conditions. Outcomes are not included in this table; see paper figures/data-on-request.
+SRC-TURGEON-2023,1,4.86,0.55,1.67,0.088,1.7,2,1.5,reported_validation_design_condition,Table 4 validation input conditions. Outcomes are not included in this table; see paper figures/data-on-request.
+SRC-TURGEON-2023,1,4.86,0.55,1.67,0.088,1.7,3,3.0,reported_validation_design_condition,Table 4 validation input conditions. Outcomes are not included in this table; see paper figures/data-on-request.
+SRC-TURGEON-2023,1,4.86,0.55,1.67,0.088,1.7,4,6.0,reported_validation_design_condition,Table 4 validation input conditions. Outcomes are not included in this table; see paper figures/data-on-request.
+SRC-TURGEON-2023,2,17.7,1.97,6.12,0.327,2.3,1,0.5,reported_validation_design_condition,Table 4 validation input conditions. Outcomes are not included in this table; see paper figures/data-on-request.
+SRC-TURGEON-2023,2,17.7,1.97,6.12,0.327,2.3,2,1.0,reported_validation_design_condition,Table 4 validation input conditions. Outcomes are not included in this table; see paper figures/data-on-request.
+SRC-TURGEON-2023,2,17.7,1.97,6.12,0.327,2.3,3,2.0,reported_validation_design_condition,Table 4 validation input conditions. Outcomes are not included in this table; see paper figures/data-on-request.
+SRC-TURGEON-2023,2,17.7,1.97,6.12,0.327,2.3,4,5.0,reported_validation_design_condition,Table 4 validation input conditions. Outcomes are not included in this table; see paper figures/data-on-request.
+SRC-TURGEON-2023,3,8.82,0.98,3.08,0.164,1.4,1,0.5,reported_validation_design_condition,Table 4 validation input conditions. Outcomes are not included in this table; see paper figures/data-on-request.
+SRC-TURGEON-2023,3,8.82,0.98,3.08,0.164,1.4,2,1.0,reported_validation_design_condition,Table 4 validation input conditions. Outcomes are not included in this table; see paper figures/data-on-request.
+SRC-TURGEON-2023,3,8.82,0.98,3.08,0.164,1.4,3,2.0,reported_validation_design_condition,Table 4 validation input conditions. Outcomes are not included in this table; see paper figures/data-on-request.
+SRC-TURGEON-2023,3,8.82,0.98,3.08,0.164,1.4,4,5.0,reported_validation_design_condition,Table 4 validation input conditions. Outcomes are not included in this table; see paper figures/data-on-request.

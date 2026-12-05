@@ -1,0 +1,5 @@
+﻿source_id,metal,synthetic_n,synthetic_mean_K,synthetic_sd_K,actual_PLS_n,actual_PLS_mean_K,actual_PLS_sd_K,reported_t_test_value,data_status,notes
+SRC-TURGEON-2023,La,18,4.6e-05,5.7e-05,3,4.3e-05,1e-05,0.13,reported_estimated_parameter,Table 3; constants estimated from replicated batch extraction tests; do not treat replicates as independent literature sources.
+SRC-TURGEON-2023,Pr,18,0.000169,8.8e-05,3,0.000168,0.000101,0.01,reported_estimated_parameter,Table 3; constants estimated from replicated batch extraction tests; do not treat replicates as independent literature sources.
+SRC-TURGEON-2023,Nd,18,0.00028,0.00014,3,0.00025,0.00014,0.24,reported_estimated_parameter,Table 3; constants estimated from replicated batch extraction tests; do not treat replicates as independent literature sources.
+SRC-TURGEON-2023,Sm,18,0.00255,0.0018,3,0.00247,0.00129,0.07,reported_estimated_parameter,Table 3; constants estimated from replicated batch extraction tests; do not treat replicates as independent literature sources.

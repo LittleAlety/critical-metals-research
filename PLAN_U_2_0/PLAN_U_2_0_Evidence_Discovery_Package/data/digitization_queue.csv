@@ -1,0 +1,9 @@
+﻿digitization_id,source_id,target,format,priority,scientific_value,required_action
+DIG-001,SRC-BALDWIN-2018,Supporting Information Table S4,tabular SI,high,water co-extraction across Ln / concentration,retrieve SI PDF; transcribe values; verify units and uncertainty; compare figure 3
+DIG-002,SRC-BALDWIN-2018,Figure 2b / Figure 3a-b,figure,medium,D vs metal concentration; water uptake vs metal loading,digitize with two independent extractors; flag Dy/Tm aqueous values below quantification
+DIG-003,SRC-BELFQUEH-2024,Figures 1-4; Fig S1-S6,figure + SI,high,"TODGA concentration, NaNO3 salting-out, temperature, diluent and A/O loading","retrieve publisher SI; capture all axes, feed and phase ratios"
+DIG-004,SRC-SALEHI-2025,Supplementary file1 and file2,DOCX tables/figures,high,multi-ligand LREE separation and extraction results,download both DOCX files; parse tables and embedded figures
+DIG-005,SRC-THAKUR-1993,D vs initial aqueous acidity and metal concentration,article tables/figures,high,PC88A La-Ce-Pr-Nd-Sm multi-metal acidity series,obtain full text through library/institution; record 20% saponification
+DIG-006,SRC-MOHAMMADI-2015,Tables 1-5 and Figures 2-7,article tables/figures,medium,Nd/Dy/Y extraction with D2EHPA/EHEHPA and mixtures,recover full text; extract pH and ligand-concentration sweeps
+DIG-007,SRC-TURGEON-2023,underlying batch-test data behind Table 1,author-request dataset,high,14-Ln constants and replicate uncertainty,request raw batch extraction tests and parameter estimation workbook
+DIG-008,SRC-ORNL-DGA-2021,EXAFS/DFT supporting datasets,article/SI,medium,forced-loading coordination states and loading-dependent speciation,recover full paper and SI; extract only structural constraints

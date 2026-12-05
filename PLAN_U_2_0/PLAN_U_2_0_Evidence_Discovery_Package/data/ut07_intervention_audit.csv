@@ -1,0 +1,8 @@
+﻿source_or_target,reported_design,independent_single_metal_feed_perturbation_confirmed,interpretation
+SRC-PETRAGLIA-2026,D2EHPA concentration varied; feed composition fixed,No,"Can test total ligand inventory / competition, not derivative wrt each metal feed"
+SRC-PETRAGLIA-2026,A/O varied; feed composition fixed,No,"Can test phase-volume loading response, not independent metal-feed perturbation"
+SRC-BELFQUEH-2024,A/O and diluent varied; real mixed leachate feed,No,Loading data for Nd/Pr/Dy but feed metal proportions not independently perturbed
+SRC-BALDWIN-2018,Initial metal concentration varied one metal at a time in single-metal tests,Potentially partial,"May provide single-metal saturation/LOC response, not cross-metal Jacobian because other metals are absent"
+SRC-ORNL-DGA-2021,Ln feed concentration varied in extraction chromatography resin,Potentially partial,Different phase architecture; may constrain coordination under loading but not liquid-liquid cross-metal J
+SRC-THAKUR-1993,Initial metal concentrations varied in LREE mixture / D vs acidity,Needs full-text check,"Potentially useful for multi-metal feed dependence, but need exact design and which metal concentration changed independently"
+UT07 target,"One metal feed changed while all other metal feeds, acidity, ionic strength, ligand activity, phase ratio and temperature held fixed",Required,Need multiple independent perturbation directions and measured D_i for all metals; only then estimate J and test rank

@@ -1,0 +1,5 @@
+﻿source_id,HCl_M,stripping_Nd_percent,stripping_Pr_percent,stripping_Dy_percent,stripping_Fe_percent,stripping_Cu_percent,stripping_Co_percent,stripping_B_percent,data_status,RSD_percent_upper_bound,notes
+SRC-PETRAGLIA-2026,0.1,31.6,36.3,4.4,0.1,62.7,36.2,35.6,reported_mean_triplicate,0.3,"Table 6; separate stripping stage, not extraction equilibrium D."
+SRC-PETRAGLIA-2026,0.3,83.4,84.7,16.0,0.1,99.9,35.3,43.4,reported_mean_triplicate,0.3,"Table 6; separate stripping stage, not extraction equilibrium D."
+SRC-PETRAGLIA-2026,0.5,96.0,97.3,46.0,0.2,100.0,36.3,40.4,reported_mean_triplicate,0.3,"Table 6; separate stripping stage, not extraction equilibrium D."
+SRC-PETRAGLIA-2026,0.7,98.9,97.8,75.2,0.5,100.0,39.3,42.4,reported_mean_triplicate,0.3,"Table 6; separate stripping stage, not extraction equilibrium D."
