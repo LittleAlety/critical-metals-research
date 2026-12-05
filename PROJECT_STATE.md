@@ -16,7 +16,11 @@
 > ### 本文件的正确读法
 > - **本节** = 2026-12-01 19:10 的真实状态
 > - **以下各节** = 2026-11-30 的历史记录（保留供追溯，**其中的"当前"字样已过时**）
-> - 最新进展请读 `DECISIONS.md`（已到 **DEC-1288**）与 `outputs/R41_R67_SYNTHESIS.md`
+> - 最新进展请读 `DECISIONS.md`（已到 **DEC-1292**）与 `outputs/R41_R67_SYNTHESIS.md`
+>   - **DEC-1289~1292**：**★★★★★ Week 2 完成：ORNL SI 获取 + EXAFS 独立确认 1:3 + M1/M2/M3 约束图** —— **★ ORNL SI 获取（DEC-1289）**：包内 `SRC-ORNL-DGA-2021` 只有 URL 无 DOI ⇒ **我从 ORNL 页面提取出 DOI `10.1080/07366299.2021.1956121`** ⇒ Unpaywall green OA ⇒ **figshare 补充材料 `lsei_a_1956121_sm0289.pdf`（297,674 字节）✅** ⇒ **教训：拿不到 PDF 时第一件事是回落地页找 DOI，而不是换渠道硬试**；
+>     **★★★ EXAFS 独立确认 1:3（DEC-1290）**：**Table S2 的 CN(6,3,6,6) 在 4 个条件（3M HCl/3M HNO₃ × kmax 12/9.5）完全一致**；**r(Dy–Oa)=2.369–2.375 Å、r(Dy–Oe)=2.51–2.54 Å**；**两种解读（6Oa+3Oe / 3×2+3×1）都给「3 个三齿 DGA」** => **M1 的第二个正交强约束（E1 液-液 LOC vs E3 固相 EXAFS，两条独立技术同一结论）**；
+>     **★★★ Week 2 核心交付（DEC-1291）**：**M1/M2/M3 约束图（7 证据 × 6 机制）** —— **已获取 5/7**（LOC/水共萃取/EXAFS/DFT外球/差减法）、**缺失 2/7**（TMDGA closed 无 OA、Belfqueh LOQ 被挡）；**强约束：M1×2、M2×1、M3×1、M5×1、M6×2**；**★ M4（水相活度/酸竞争）是唯一无强约束的机制**；
+>     **★★★ 必须守住（DEC-1292）：「1:3 被确认」≠「平台机制被识别」** —— **1:3 解释【低负载物种组成】，平台 P2 是【高负载饱和行为】**；**LOC 由 1:3 决定上限（0.083=0.25/3），但「为何实际只到 0.077」「为何不同金属 LOC 不同」「为何 D 在 0.2M 以上趋平」都不是 1:3 能回答的** => **UT04 仍 PARTIAL，机制候选从『外球水团簇』扩展为『1:3 配位饱和 + 外球水团簇』，两者仍不能分离**。
 >   - **DEC-1285~1288**：**★★★★★ PLAN U 2.0 Week 1 执行完毕：4 成功 / 3 失败，失败因反机器人+付费墙** —— **成功**：Baldwin 正文 HTML（176,760 字符）、Belfqueh 元数据（确认 OA/hybrid/CC-BY-NC-ND）、Belfqueh 摘要（0.25 M TODGA / 1.6 M 乙酸 / NaNO₃ / 9 循环 / 92%·88%·99%）、**Salehi 2025 PDF（1.48 MB、14 页）**；**失败**：Baldwin SI（PMC PoW / ACS 403 / EuropePMC 403 / OA 404）、Belfqueh 全 PDF（HAL Anubis / Elsevier 403·429）、Turgeon PDF（MDPI 403）；
 >     **★★★ Baldwin 正文带来机制突破（DEC-1286/1287）**：**1:3 化学计量 + 理论饱和 0.083 M（=0.25/3）**；**LOC：La 0.077 M、Pr 0.070 M**；**LOC 曲线 S 形**；**★ 关键原文「The leveling-off of the LOC takes place at the same point in the series at which metal extraction is also observed to level off」**；**水共萃取「closely follow the trend in lanthanide extraction by 0.1 M TODGA」**；**DFT：外球距离 La→Gd 增大后中重稀土恒定** => **UT04 从「机制未辨」升级为「有具体候选」：①LOC 独立验证 n=3 ②LOC 趋平与 D 趋平同点 ③候选机制=外球硝酸根-水团簇** => **但必须守住 DEC-1243：Baldwin 的 plateau 是【序列平台】，P2 是【浓度平台】，只能经 LOC 中介提供线索**；
 >     **★★ Salehi 2025 提取 12 个 SF（DEC-1288）**：βCe/La=12.0、βNd/La=87.0、βPr/La=127.0、**βSm/La=3191.0**、βSm/Ce=54.0、βSm/Nd=20.0、βSm/Pr=14.0、βNd/Pr=7.0 等；**但金属只有 La/Ce/Pr/Nd/Sm 五个轻稀土 ⇒ 非全序列 ⇒ 不能进 G5 锁箱**；**PDF 正文 ✅ / 两个 DOCX ❌ 未获取**。

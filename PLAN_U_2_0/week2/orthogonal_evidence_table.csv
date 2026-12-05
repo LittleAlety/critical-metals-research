@@ -1,0 +1,8 @@
+﻿evidence_id,name,status,what_it_measures,values,source
+E1,LOC（限制有机浓度，Baldwin 2018）,✅ 已获取,第三相形成前的最大金属浓度；1:3 化学计量下理论饱和 0.083 M,La LOC=0.077 M（0.928×理论）、Pr LOC=0.070 M（0.843×理论）；LOC 曲线 S 形,
+E2,水共萃取（Baldwin 2018）,✅ 已获取,有机相中共萃的水量随金属与负载的变化,「closely follow the trend in lanthanide extraction by 0.1 M TODGA」；在恒定金属浓度 0.014 M 下比较,
+E3,Dy L3-edge EXAFS（ORNL 2021 SI）,✅ 已获取（本轮）,"第一配位层的配位数与键长（四壳层 Oa,Oe,Ca,Ce 拟合）","CN(6,3,6,6) 在 4 个条件下完全一致；r(Dy–Oa)=2.369–2.375 Å、r(Dy–Oe)=2.51–2.54 Å",
+E4,DFT 外球距离（Baldwin 2018）,✅ 已获取（正文）,外球距离沿镧系的变化,La→Gd 增大，中重稀土保持恒定；与 D 和水共萃取趋势高度相关,
+E5,差减法误差放大（本项目 G3）,✅ 已完成（1.0）,D 的相对误差放大因子 A(D),σ_D/D = ε·A(D)；A 范围 1.00–44.2、中位 1.01,
+E6,TMDGA 1:1/1:2/1:3 物种（TMDGA 2024）,❌ 未获取,三个化学计量族（1:1/1:2/1:3）的直接证据,closed，无 OA 版本 ⇒ 只有包内的摘要描述,
+E7,分析 LOQ 映射（Belfqueh 2024）,❌ 未获取,ICP-OES/ICP-MS 的分析物特定 LOQ,全文被 HAL/Elsevier 挡住 ⇒ 只知道「存在 LOQ 表」,
