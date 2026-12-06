@@ -1,0 +1,15 @@
+﻿metal,px_x,px_y,n_marks_at_x,inverse_radius_A_inv,D,log10_D,D_duplicate_alt,log10_D_duplicate_alt,digitization_unc_log10D,author_rel_unc_applicable,identity_basis,calibration_id,source_page,figure_id,label_series,note
+La,195.3,306.3,1,0.79987,0.1056,-0.97618,,,0.01023,TRUE,figure label position (visual),y4anchor-xboundary-v4,4622 (PDF p.5),Figure 4,Et-Me-TDDGA syn (5A) yellow open diamond,
+Ce,263.1,215.7,1,0.81959,0.4381,-0.35843,,,0.01023,TRUE,figure label position (visual),y4anchor-xboundary-v4,4622 (PDF p.5),Figure 4,Et-Me-TDDGA syn (5A) yellow open diamond,
+Pr,310.0,187.5,1,0.83324,0.6821,-0.16615,,,0.01023,TRUE,figure label position (visual),y4anchor-xboundary-v4,4622 (PDF p.5),Figure 4,Et-Me-TDDGA syn (5A) yellow open diamond,
+Nd,370.8,172.3,1,0.85092,0.8659,-0.06251,,,0.01023,TRUE,figure label position (visual),y4anchor-xboundary-v4,4622 (PDF p.5),Figure 4,Et-Me-TDDGA syn (5A) yellow open diamond,
+Sm,461.0,155.0,1,0.87716,1.1362,0.05544,,,0.01023,TRUE,figure label position (visual),y4anchor-xboundary-v4,4622 (PDF p.5),Figure 4,Et-Me-TDDGA syn (5A) yellow open diamond,
+Eu,514.6,151.0,2,0.89276,1.2098,0.08272,1.0839,0.03499,0.01023,TRUE,figure label position (visual),y4anchor-xboundary-v4,4622 (PDF p.5),Figure 4,Et-Me-TDDGA syn (5A) yellow open diamond,"Eu drawn twice: octad segments repeat this element; source text says ""Gd in both"" -- CONFLICT, figure wins"
+Gd,549.3,165.0,1,0.90285,0.9711,-0.01274,,,0.01023,TRUE,figure label position (visual),y4anchor-xboundary-v4,4622 (PDF p.5),Figure 4,Et-Me-TDDGA syn (5A) yellow open diamond,
+Tb,599.5,158.5,1,0.91745,1.0754,0.03158,,,0.01023,TRUE,figure label position (visual),y4anchor-xboundary-v4,4622 (PDF p.5),Figure 4,Et-Me-TDDGA syn (5A) yellow open diamond,
+Dy,644.0,154.0,1,0.9304,1.1541,0.06226,,,0.01023,TRUE,figure label position (visual),y4anchor-xboundary-v4,4622 (PDF p.5),Figure 4,Et-Me-TDDGA syn (5A) yellow open diamond,
+Ho,704.4,155.1,1,0.94797,1.1344,0.05476,,,0.01023,TRUE,figure label position (visual),y4anchor-xboundary-v4,4622 (PDF p.5),Figure 4,Et-Me-TDDGA syn (5A) yellow open diamond,
+Er,751.1,160.0,1,0.96156,1.0504,0.02135,,,0.01023,TRUE,figure label position (visual),y4anchor-xboundary-v4,4622 (PDF p.5),Figure 4,Et-Me-TDDGA syn (5A) yellow open diamond,
+Tm,799.9,171.9,1,0.97575,0.8714,-0.05979,,,0.01023,TRUE,figure label position (visual),y4anchor-xboundary-v4,4622 (PDF p.5),Figure 4,Et-Me-TDDGA syn (5A) yellow open diamond,
+Yb,849.6,183.7,1,0.99021,0.7240,-0.14024,,,0.01023,TRUE,figure label position (visual),y4anchor-xboundary-v4,4622 (PDF p.5),Figure 4,Et-Me-TDDGA syn (5A) yellow open diamond,
+Lu,900.8,196.3,1,1.00511,0.5941,-0.22616,,,0.01023,TRUE,figure label position (visual),y4anchor-xboundary-v4,4622 (PDF p.5),Figure 4,Et-Me-TDDGA syn (5A) yellow open diamond,
