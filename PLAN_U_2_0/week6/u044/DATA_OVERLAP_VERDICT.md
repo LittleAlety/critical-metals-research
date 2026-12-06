@@ -9,7 +9,7 @@
 
 ## 1. Executive Summary
 
-U040 (Diaz Gomez 2023) passes all five independence layers and is assessed as **PROBABLY_INDEPENDENT** for lanthanide distribution-ratio data. The main residual risk is the unavailability of the SI (Electronic Supplementary Information), which is marked "Restricted" on JuSER, preventing definitive confirmation of tabular data and the absence of data-sharing acknowledgements. However, no data overlap is detectable from the accessible PDF pages, and all five audit layers support independence.
+U040 (Diaz Gomez 2023) passes **four of five** independence layers and is assessed as **PROBABLY_INDEPENDENT** for lanthanide distribution-ratio data. **The independence verdict rests on P1–P4 only**; **P5 (numerical fingerprint) is explicitly NOT an independent evidence layer** — see §6, where it is derived from Lead's U043 digitization and would be circular if used to prove independence. The main residual risk is the unavailability of the SI (Electronic Supplementary Information), which is marked "Restricted" on JuSER, preventing definitive confirmation of tabular data and the absence of data-sharing acknowledgements. However, no data overlap is detectable from the accessible PDF pages, and **P1–P4 all support independence**.
 
 ---
 
@@ -145,7 +145,7 @@ Digitized from PDF page 5 (14 lanthanide points) — **Source: Lead U043, NOT in
 **PROBABLY_INDEPENDENT**
 
 ### Rationale
-U040 passes all five independence layers. The structural difference (backbone-substituted diastereomer with n-decyl chains) and experimental conditions (7.4 M HNO₃, n-dodecane, 22 °C, 0.1 M ligand) are sufficiently distinct from Liu2022 and Flores2022 that data reuse is highly unlikely. The numerical fingerprint shows no overlap. Reference 18 (Liu2022) is cited only in the general DGA background list, not in the experimental or results sections.
+U040 passes **P1–P4** (the four independent evidence layers). The structural difference (backbone-substituted diastereomer with n-decyl chains) and experimental conditions (7.4 M HNO₃, n-dodecane, 22 °C, 0.1 M ligand) are sufficiently distinct from Liu2022 and Flores2022 that data reuse is highly unlikely. **P5 is excluded from this rationale** (see §6: circular if used as evidence). Reference 18 (Liu2022) is cited only in the general DGA background list, not in the experimental or results sections.
 
 ### Residual Risk
 The **SI (Electronic Supplementary Information) remains restricted** on JuSER. In principle, the SI or an unexamined methods paragraph could contain a data-sharing acknowledgement. However:
