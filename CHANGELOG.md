@@ -1,5 +1,12 @@
 # Changelog
 
+## U040 source recovery and U041 gate audit — 2026-12-06
+- Recovered and reviewed the U040 main PDF and 8-page ESI through readable PDF text/page rendering.
+- Verified Figure 4 target identity, 14 Ln sequence, experimental conditions, D definition, single-measurement note and uncertainty range; confirmed ESI has no Ln numerical table.
+- Added U040_SOURCE_AUDIT.md and updated U041 preflight/DECISIONS/EVIDENCE_LEDGER/PROJECT_STATE.
+- Confirmed no frozen ligand-specific CPFE inference package for Et-Me-TDDGA 5A; static audit also found the current M1 implementation does not use `feed_aq` in its balance and returns scalar D rather than a metal-wise vector. No runtime retest/fix or U041 prediction was run.
+
+
 ## U041 preflight — 2026-12-06
 - 新增 U041 外部预测预检记录；依据仓库已提交的 U040 记录，将完整序列、图线身份、条件与误差标为未核实。
 - 定位 CPFE v1/v2 报告及 M1 求解器；本轮未执行预测、拟合、调参或校准。

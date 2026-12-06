@@ -1946,4 +1946,8 @@
 
 | DEC-1313 | **U041 预检暂缓：U040 当前不能作为已核验的 14 点锁箱测试集** —— 仓库 U040 记录只确认摘要层面的 Ln(III) distribution ratios；全文/SI 获取受限，14 个镧系、Figure 4 曲线身份、实验条件和误差尚未核实。CPFE v1/v2 报告及 M1 求解器存在，但 U040 与冻结训练集的数据重叠、以及执行级模型参数/输入映射仍待审计。**因此本轮不运行预测、不拟合、不调参、不校准。** | `PLAN_U_2_0/week5/U041_PREFLIGHT.md` | ★★★★★★ 已记录（2026-12-06） |
 
+| DEC-1314 | **U040 原文恢复，Figure 4 已确认，但 U041 仍不可执行** —— Figure 4 是 7.4 M HNO3 下黄色空心菱形 syn-Et-Me-TDDGA 5A 的 La–Lu（不含 Pm）14 点 D–inverse ionic radius 序列；正文条件、D 定义、单次测量与 ±5% 适用区间已核实，ESI 无 Ln 数值表。PDF 二进制未本地保存/哈希、14 点尚未双重数字化。M1 是通用求解器且无 5A 冻结参数；v2 脚本为报告生成器；现有双来源 LOSO 不是第三来源锁箱推理。因此禁止估读拟合或 U041 预测。 | `PLAN_U_2_0/week5/U040_SOURCE_AUDIT.md`; `PLAN_U_2_0/week5/U041_PREFLIGHT.md` | ★★★★★★ 已记录（2026-12-06） |
+
+| DEC-1315 | **CPFE M1 实现存在逐金属预测结构阻断** —— 静态检查 `cpfe_m1.py` 发现 `feed_aq` 在 `solve()` 中赋值后未进入状态或物料衡算；`state()`/`predict_logD()` 返回标量 D；`jacobian()` 将标量差广播到各 feed 行。因此当前实现不能作为 14 个 Ln 的金属特异预测器。该发现为静态审计，尚未运行时复测或修复；U041 继续 NOT RUN。 | `PLAN_U_2_0/week5/U040_SOURCE_AUDIT.md` §7A; `PLAN_U_2_0/week5/U041_PREFLIGHT.md` | ★★★★★★ 已记录（2026-12-06） |
+
 模板：日期 / 决策 / 候选方案 / 证据 / 反证 / 风险 / 谁批准 / 复查条件。

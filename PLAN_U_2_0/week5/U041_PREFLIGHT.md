@@ -1,72 +1,66 @@
-# U041 预检记录：外部预测暂缓
+# U041 预检更新：U040 原文已恢复，但数字化与模型门槛仍未通过
 
-**状态：BLOCKED — 仅完成预检记录；未运行外部预测。**  
-**日期：2026-12-06**  
-**基线提交：** `8e50ba31bfaf1bc3072fc67faf25061ef7f47ce0`（`main`）
+**状态：SOURCE VERIFIED / DIGITIZATION PENDING / INFERENCE BLOCKED**  
+**日期：2026-12-06**
 
-## 1. 任务范围
+## 1. U040 来源恢复结果
 
-U041 原拟将 DOI `10.1039/d2nj05663a` 中被工作对话指认为 Figure 4 的 `Et-Me-TDDGA-Syn` 镧系曲线，作为 CPFE 的锁定外部测试候选。这里的“Figure 4 / 14 个镧系 / 具体曲线身份”仍须以论文原文和图像核验；本记录不把它们当作已验证事实。
+正文 PDF 与 ESI 已通过可读取的网页 PDF 文本及页面渲染检查。Figure 4 已核实为：
 
-## 2. U040 来源状态：不能据现有仓库记录建立 14 点测试集
+- 印刷页 4622（PDF 第 5 页，0-based index 4）
+- 黄色空心菱形 = syn-Et-Me-TDDGA 5A
+- La–Lu（不含 Pm）14 个 Ln
+- D vs inverse ionic radius，固定 7.4 M HNO3
+- 实验条件、D 定义、单次测量与 ±5% 适用区间已从正文核实
 
-本次直接核对了以下已提交文件：
+完整来源审计见 `PLAN_U_2_0/week5/U040_SOURCE_AUDIT.md`（SHA256 `921544983fdd53cd232de9cb3a75bcdaeb0952d81ad0bd35964aa9d34e051602`）。
 
-- `PLAN_U_2_0/week5/U040_D2NJ05663A.md`（Git blob `41db8e4931d9c4ff3f1ec13e1d86de47fdb53b37`）
-- `PLAN_U_2_0/week5/U040_RETRIEVAL_RECORD.csv`（Git blob `fc1984629064578da72e86e18cde3a9cda7b4b17`）
+**重要纠正：Figure 4 是固定酸度下的 14 点镧系序列，不是 D–HNO3 曲线。**
 
-仓库的 U040 记录支持的结论是：
+## 2. 当前尚未完成的数据工作
 
-1. DOI 对应论文存在；JuSER 元数据将主文档列为 OpenAccess。
-2. U040 当时记录的多个下载渠道受到 403、反爬挑战、验证码或网络不可达阻断；SI 标为 Restricted。
-3. JuSER 摘要文字确认论文讨论 An(III) 与 Ln(III) 的 distribution ratios。
-4. 但 U040 记录明确写明：**14 个镧系、Figure 4 的四条曲线、目标曲线身份、完整实验条件及误差声明均未能从全文/SI 独立核实。**
+- ESI 的 Table S1 只有 Am/Cm 数据，没有 Ln 的数值表。
+- 14 个 Ln 的 D 值只能从正文 Figure 4 数字化。
+- 正文/ESI PDF 二进制未成功保存到本地，未计算原件 SHA256；网页读取和页面渲染不等于完成可复现图像提取。
+- 尚无可审计的逐点 pixel x/y、轴标定、标定残差、双重数字化差异或数字化不确定度。
+- 因此本轮不创建带有推测数值的目标 CSV，也不使用视觉估读值进行模型拟合。
 
-因此，当前仓库没有足以锁定 U040 14 点序列的已核验原始数值表、图像数字化文件或逐点来源页记录。作者无共同作者只能支持作者层面的独立性，不能替代数据继承/重复测量审计。
+## 3. 来源独立性
 
-## 3. CPFE 资产审计：模型材料存在，但不等于 U041 已可执行
+U040 作者列表与 Liu2022 作者列表没有共同作者；U040 引用 Liu2022 的背景文献，不等于数据继承。U040 的配体与条件与 Liu2022 表格条件不同。但 Flores2022 的作者/数据谱系比较、14 点数值指纹、MolGen 重叠审计仍未完成。
 
-已确认仓库中存在下列历史模型资产：
+U040 属于 DGA 家族。即使最终确认其为第三个独立全序列来源，也不能直接宣称跨 ligand-family 泛化。
 
-- `PLAN_U/december_sprint/outputs/U039/CPFE_V1_CANDIDATE.md`（Git blob `9d7ba8513ea7886d318742a13b0ab648059a285c`）
-- `PLAN_U_2_0/week4/CPFE_V2_CANDIDATE.md`（Git blob `12bbee0c407e27655a0b575ad510148d3a8f9fa3`）
-- `PLAN_U_2_0/week4/FROZEN_SPLIT_DECLARED.md`（Git blob `cfe25acee17d652901aca0520eda26757c0af46a`）
-- `PLAN_U/december_sprint/outputs/U038/LOSO_ROUND_DONE.md`（Git blob `88eccc9d3fe0c5fa227997e031695101df3ee66b`）
-- `PLAN_U/december_sprint/outputs/U032/cpfe_m1.py`（Git blob `427a47430d0323bbc9886b9ac2710b0da710a2ac`）
+## 4. CPFE 推理门槛审计
 
-历史报告给出的来源留一结果为 RMSE 0.1600–0.1794，但同时明确限定：只有两个独立全序列来源，不能据此作统计推断；CPFE v2 的 CEIL-2 也将严格外部预测列为当前数据下不可行，要求至少三个独立全序列来源。上述资产需要在 U041 执行前进一步核对模型版本、输入映射、冻结参数、训练数据哈希和排除清单；本次没有改动这些文件，也没有把历史 LOSO 当成 U041 外部预测。
+1. `cpfe_m1.py` 是通用 M1 solver，需要外部提供 `stoich`、`logK`、`theta` 与库存函数；未见 Et-Me-TDDGA 5A 的冻结参数。
+2. `pe_g218_week4_cpfe_v2.py` 是候选报告生成器，不是推理管线。
+3. 现有 LOSO 的 `logD_test = a·logD_train + b` 每折都用完整留出来源的 14 个元素拟合 a/b；这是来源间事后映射，不是第三个配体的锁箱预测器。
+4. 现有 frozen split 只有两个全序列来源；U040 虽可能成为第三来源，但仍属 DGA family。
 
-## 4. 数据泄漏与家族独立性
+**新增代码阻断：** 静态检查 `cpfe_m1.py` 发现 `feed_aq` 未进入求解/物料衡算，`state()`/`predict_logD()` 返回标量 D，`jacobian()` 将同一标量差广播到所有 feed 行。因此该实现并未提供逐金属 14 维响应预测。尚未运行时复测或修复。
 
-- U040 的 DOI 与 Liu2022、Flores2022、Baldwin2018 在作者层面独立，是现有记录支持的有限结论。
-- 数据是否继承、是否复用既有样本、是否与 CPFE 训练集或 MolGen 汇编数据重叠，仍需逐行/逐实验条件/数值指纹审计。
-- 即使 U040 最终确认为独立来源，Et-Me-TDDGA-Syn 仍属于 DGA 相关体系；这不能被表述为“新配体家族留出”。
-- 先前对话中出现的 U040 精确 14 点数值及 MolGen 重叠断言，尚未在上述已提交 U040 来源记录中得到证据支持；在原文逐点复核前一律标为 **UNVERIFIED**，不得用于拟合、调参或结果汇报。
+**结论：当前不存在冻结且可用于 U040 的 ligand-specific CPFE 推理资产；现有 M1 实现本身也不能提供 14 金属预测。U041 预测不得执行。**
 
-## 5. 本轮实际完成与未完成
+## 5. 本轮状态
 
-| 项目 | 状态 |
+| 工作 | 状态 |
 |---|---|
-| 核对 GitHub 仓库及 U040 已提交来源记录 | DONE |
-| 找回 CPFE v1/v2 报告、M1 求解器和历史来源留一报告 | DONE |
-| 建立 U041 预检阻断记录 | DONE |
-| 14 点目标值独立提取及逐点来源页记录 | NOT DONE |
-| 数字化误差、删失/上限标记和作者误差规则核验 | NOT DONE |
-| U040 与训练集/MolGen 的记录级重叠审计 | NOT DONE |
-| 冻结模型参数/输入/预处理的执行级复核 | NOT DONE |
-| U041 外部预测、误差统计及图表 | **NOT RUN** |
-
-**没有进行任何 U040 目标值拟合、特征选择、模型调参、再训练或校准；没有产生或报告 U041 预测分数。** 本记录是预检状态，不是 CPFE 成功/失败的证据。
+| 原文 PDF / ESI 可读取 | DONE |
+| Figure 4 目标曲线身份与 14 Ln 序列 | VERIFIED |
+| 实验条件 / D 定义 / 单次测量 / ±5% 适用区间 | VERIFIED |
+| SI 无 Ln 数值表 | VERIFIED |
+| U040 vs Liu2022 作者层面 | DONE |
+| U040 vs Flores2022 / MolGen 数值谱系 | OPEN |
+| 本地 PDF / ESI SHA256 | NOT DONE |
+| Figure 4 双重数字化 | NOT DONE |
+| CPFE ligand-specific 冻结推理管线 | NOT AVAILABLE |
+| U041 锁箱预测 | NOT RUN |
 
 ## 6. 解锁条件
 
-1. 取得并保存可读取的论文 PDF；记录文件 SHA256、页码、图题、图例和曲线身份。若 SI 仍不可得，明确记录缺失，不推断其内容。
-2. 对候选曲线逐点数字化，保存原始像素坐标、轴标定、复核者差异、D/logD 转换、数字化不确定度和删失标记；逐点回链到页码/图号。
-3. 从论文原文核验金属序列、条件、相体积比、温度、接触时间、误差定义及 D 的定义；不得沿用未经核实的聊天摘要。
-4. 对 DOI、作者/实验室、配体结构、条件键和数值指纹，与 Liu2022、Flores2022、Baldwin2018、CPFE 冻结训练清单及 MolGen 记录执行分层重叠审计。
-5. 在查看/使用目标值进行任何模型选择前，冻结 CPFE 版本、代码、参数、特征、单位、归一化和输入映射，并保存哈希。
-6. 通过上述门禁后，才可执行一次锁定预测；报告逐点误差、排序、曲线形状、峰位/幅度及来源/家族独立性边界。
-
-## 7. 原始资产保护
-
-本次只新增 U041 预检文档并更新研究台账与 SHA256 清单。未覆盖或改写 U040 原始记录、CPFE v1/v2 报告、模型代码、历史训练/验证数据。
+1. 保存正文 PDF、ESI 与 Figure 4 原图裁剪并计算 SHA256。
+2. 两次独立数字化黄色空心菱形 14 点，保留 pixel 坐标、轴标定、残差与不确定度。
+3. 与 Liu2022、Flores2022、Gergoric2017、MolGen 做来源谱系与数值指纹审计。
+4. 建立并冻结真实的 Et-Me-TDDGA 5A CPFE 输入参数和推理入口。
+5. 通过来源独立性、family gate、推理 gate 后，才可进行一次盲预测。
