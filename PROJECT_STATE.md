@@ -16,7 +16,10 @@
 > ### 本文件的正确读法
 > - **本节** = 2026-12-01 19:10 的真实状态
 > - **以下各节** = 2026-11-30 的历史记录（保留供追溯，**其中的"当前"字样已过时**）
-> - 最新进展请读 `DECISIONS.md`（已到 **DEC-1344**）与 `outputs/R41_R67_SYNTHESIS.md`
+> - 最新进展请读 `DECISIONS.md`（已到 **DEC-1347**）与 `outputs/R41_R67_SYNTHESIS.md`
+>   - **DEC-1345~1347**：**★★★★★ U044 修订通过验收；团队超出预期交付** —— **★ 三处修正核验（DEC-1345）**：**①P5 已妥善降级（标题改「Not Independent Evidence」+ ⚠️ 声明「does NOT constitute an independent audit layer … circular reasoning … verdict rests on P1–P4」+ 表格标「Source: Lead U043, NOT independently verified」+ §7 改 NOT INDEPENDENT/N/A）②残留风险改为「SI remains restricted on JuSER」③日期改 2026-12-07** ⇒ **修订质量高于要求：把 P5 从「第五层证据」重定位为「说明性材料」，三处一致**；
+>     **★★ 最终判定 + 三条件（DEC-1346）**：**PROBABLY_INDEPENDENT**；审计方主动列三前提：**①14 序列需核验（已满足）②数字化值需对照原图（部分满足：双路亚像素 |dx| 0.12px，但无独立第二人）③无隐藏数据共享协议（无法确认，SI Restricted）** ⇒ **U040 登记为「PROBABLY_INDEPENDENT，可作验证集但不加入训练集」**；
+>     **★★ 团队行为观察（DEC-1347）**：**审计方主动加了三个我没要求的条件（§8 Consequence for Evidence Matrix）**，**恰好指出我验收标准之外的风险** ⇒ **最有价值的超出预期交付：没停在「题目」，而是问「这判定会被怎么用、在什么前提下才站得住」** ⇒ **比 DEC-1268 更进一步：从「把『我确信』变成『可被他人验证』」到「把『我的判定』变成『我的判定在什么条件下成立』」**。
 >   - **DEC-1341~1344**：**★★★★★ U049 终裁：teammate 的「未找到」被我的独立检索【部分否证】** —— **★ 四处证据（DEC-1341）**：**①「OpenAlex 429」不成立（「"all lanthanides" AND "distribution ratio"」命中 96 条）②精确词组有效（"entire lanthanide series" extraction D2EHPA→4 条、"14 lanthanides" extraction→153 条）③V2 的 19 条查询全标「未深入筛选」④5 候选与 V1 相同** ⇒ **关键差别是【加不加引号】（命中降 2–3 个数量级）**；
 >     **★★★ 我发现的 4 个新候选（DEC-1342）**：**①`10.1016/j.seppur.2011.09.015`（Cyanex 272 Competitive extraction，非 DGA）⇒ 若含「改变单一金属浓度」可能是 UT07 首个命中；②`1970 SmCl3-NdCl3-CeCl3-HCl-H2O`（三元体系）⇒ 正是 UT07 需的多金属共存；③`10.1007/s10967-020-07242-1`（DGDGA，14 镧系）⇒ 是 DGA 但为 CEIL-2 第 4 候选；④1964 mono-acidic orthophosphate**；
 >     **★★ CEIL 依据精确化（DEC-1343）**：**CEIL-1 从「8 个已排除」→「8+2 个待查」；CEIL-2 从「2 个来源」→「2 个已获取 + 1 个受限 + 1 个新发现」** ⇒ **「文献中不存在」是过强表述，正确表述是「当前检索范围内未找到，但检索未穷尽」**；
