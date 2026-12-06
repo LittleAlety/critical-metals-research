@@ -1,0 +1,15 @@
+﻿metal,pixel_x,pixel_y,inverse_radius_A_inv,D,log10_D,digitization_unc_log10D,author_rel_unc_applicable,author_uncertainty_note,calibration_id,digitizer_id,source_page,figure_id,label_series,quality_flag
+La,195.2,306.3,0.79985,0.1057,-0.97597,0.01023,TRUE,±5% (0.01<=D<=100),y4anchor-xboundary-v2,lead-algo-AB,4622 (PDF p.5),Figure 4,Et-Me-TDDGA syn (5A) yellow open diamond,OK
+Ce,262.9,215.7,0.81954,0.4381,-0.35843,0.01023,TRUE,±5% (0.01<=D<=100),y4anchor-xboundary-v2,lead-algo-AB,4622 (PDF p.5),Figure 4,Et-Me-TDDGA syn (5A) yellow open diamond,OK
+Pr,310.0,187.5,0.83323,0.6822,-0.16609,0.01023,TRUE,±5% (0.01<=D<=100),y4anchor-xboundary-v2,lead-algo-AB,4622 (PDF p.5),Figure 4,Et-Me-TDDGA syn (5A) yellow open diamond,OK
+Nd,370.8,172.4,0.85091,0.8651,-0.06292,0.01023,TRUE,±5% (0.01<=D<=100),y4anchor-xboundary-v2,lead-algo-AB,4622 (PDF p.5),Figure 4,Et-Me-TDDGA syn (5A) yellow open diamond,OK
+Sm,461.0,155.0,0.87716,1.1358,0.05531,0.01023,TRUE,±5% (0.01<=D<=100),y4anchor-xboundary-v2,lead-algo-AB,4622 (PDF p.5),Figure 4,Et-Me-TDDGA syn (5A) yellow open diamond,OK
+Eu,514.6,154.3,0.89276,1.1493,0.06042,0.01023,TRUE,±5% (0.01<=D<=100),y4anchor-xboundary-v2,lead-algo-AB,4622 (PDF p.5),Figure 4,Et-Me-TDDGA syn (5A) yellow open diamond,AREA_LARGE
+Gd,547.8,165.2,0.90242,0.9674,-0.01438,0.01023,TRUE,±5% (0.01<=D<=100),y4anchor-xboundary-v2,lead-algo-AB,4622 (PDF p.5),Figure 4,Et-Me-TDDGA syn (5A) yellow open diamond,AREA_LARGE
+Tb,599.5,158.5,0.91745,1.0754,0.03158,0.01023,TRUE,±5% (0.01<=D<=100),y4anchor-xboundary-v2,lead-algo-AB,4622 (PDF p.5),Figure 4,Et-Me-TDDGA syn (5A) yellow open diamond,OK
+Dy,644.0,154.0,0.93039,1.1538,0.06213,0.01023,TRUE,±5% (0.01<=D<=100),y4anchor-xboundary-v2,lead-algo-AB,4622 (PDF p.5),Figure 4,Et-Me-TDDGA syn (5A) yellow open diamond,OK
+Ho,704.4,155.1,0.94796,1.1351,0.05503,0.01023,TRUE,±5% (0.01<=D<=100),y4anchor-xboundary-v2,lead-algo-AB,4622 (PDF p.5),Figure 4,Et-Me-TDDGA syn (5A) yellow open diamond,OK
+Er,751.1,160.0,0.96157,1.0497,0.02108,0.01023,TRUE,±5% (0.01<=D<=100),y4anchor-xboundary-v2,lead-algo-AB,4622 (PDF p.5),Figure 4,Et-Me-TDDGA syn (5A) yellow open diamond,OK
+Tm,799.9,171.9,0.97575,0.8717,-0.05965,0.01023,TRUE,±5% (0.01<=D<=100),y4anchor-xboundary-v2,lead-algo-AB,4622 (PDF p.5),Figure 4,Et-Me-TDDGA syn (5A) yellow open diamond,OK
+Yb,849.6,183.7,0.99022,0.7246,-0.1399,0.01023,TRUE,±5% (0.01<=D<=100),y4anchor-xboundary-v2,lead-algo-AB,4622 (PDF p.5),Figure 4,Et-Me-TDDGA syn (5A) yellow open diamond,OK
+Lu,900.8,196.3,1.00511,0.5944,-0.22595,0.01023,TRUE,±5% (0.01<=D<=100),y4anchor-xboundary-v2,lead-algo-AB,4622 (PDF p.5),Figure 4,Et-Me-TDDGA syn (5A) yellow open diamond,OK
