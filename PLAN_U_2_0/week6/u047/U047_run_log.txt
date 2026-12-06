@@ -1,0 +1,47 @@
+U047 Blind Prediction Run Log
+=============================
+Timestamp: 2026-12-07T04:00:00+0800
+Prediction target: syn-Et-Me-TDDGA (5A) in DiazGomez2023
+Conditions: 0.1 M DGA / n-dodecane / 7.4 M HNO3 / O:A=1:1 / 30 min / 22C
+
+Training Data Sources:
+1. Liu2022: LI and LII isomers (14 Lanthanides, 3 M HNO3, 40/60 n-octanol/kerosene)
+2. Flores2022: TODGA, DEHPDGA, DMDODGA (14 Lanthanides, 3 M HCl/HNO3)
+
+Models Implemented:
+- B0: Constant baseline (global mean = 1.6358)
+- B1: Inverse radius linear fit (a=-13.6200, b=16.0527)
+- B2: Direct TODGA transfer
+- B3: TODGA shape + mean level alignment
+- M1: CPFE-inspired (TODGA - 0.5 log units for steric hindrance)
+
+Key Assumptions:
+1. 5A has similar extraction mechanism to other TODGA derivatives
+2. Steric hindrance from Et/Me branches reduces extraction by ~0.5 log units
+3. Training data at 3 M acid approximately transferable to 7.4 M acid
+4. Shannon radii (VIII coordination) valid for ionic radius proxy
+
+Uncertainty Sources:
+- Acid concentration mismatch (3 M training vs 7.4 M target)
+- Diluent difference (octanol/kerosene vs n-dodecane)
+- No direct 5A data in training set
+- CPFE simplified: no multi-metal coupling (U045 shows negligible coupling)
+
+Files Read (per access log):
+- PLAN_D/normalized/li_lii_table1.csv (Liu2022 training data)
+- PLAN_E/g99_osti_dga/fig2_logD.csv (Flores2022 training data)
+- PLAN_U_2_0/week6/u046/U046_PREREGISTRATION.md (task specification)
+
+Files NOT Read (per instruction):
+- Any u040_figure4_14points*.csv files
+- Any U043_*.md files
+- Any freeze/ directory images
+
+Training Data Summary:
+- Total points: 69 (Liu2022: 28, Flores2022: 42)
+- Metals: 14 Lanthanides (La-Lu, no Pm)
+- Global mean logD: 1.6358
+- Global std logD: 0.9904
+
+Predictions Generated: 5 models x 14 metals = 70 rows
+Output: U047_prediction.csv
