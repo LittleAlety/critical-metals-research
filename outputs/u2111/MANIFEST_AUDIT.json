@@ -1,0 +1,15 @@
+{
+  "total": 2590,
+  "ok": 2586,
+  "missing": 0,
+  "mismatch": 4,
+  "dup_paths": 0,
+  "missing_sample": [],
+  "mismatch_sample": [
+    "PLAN_U_2_0/week6/GOAL_ACCEPTANCE_AUDIT.md",
+    "PLAN_U_2_0/week6/PLANU21_DELIVERY_INDEX.md",
+    "PROJECT_STATE.md",
+    "README.md"
+  ],
+  "unlisted_key_files": []
+}

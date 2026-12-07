@@ -93,3 +93,39 @@ BASELINE_MANIFEST.json
 
 **未列入 manifest 的目录里有文件是正常的**（例如 `fulltext/` 下的 PDF 高达几 MB，
 不适合逐文件 hash 记录）。
+
+---
+
+## 修订记录（U2.1.1，2026-12-07）
+
+**§3.2.E 要求的处理方式**：**发现哈希不一致时，先判断原因，再决定是否修；禁止为了让校验通过而覆盖原始哈希；保留历史哈希与修订原因。**
+
+### 本次诊断结果（`outputs/u2111/MANIFEST_AUDIT.md`）
+
+| 类别 | 数量 |
+|---|---|
+| ✅ OK | **2586** |
+| ❌ MISSING（清单有、文件无）| **0** |
+| ❌ HASH_MISMATCH | **4**（**全部为本轮 §3.2 修订导致**）|
+| ❌ 路径重复 | **0** |
+| 关键文件未列入 | **0** |
+
+### 4 条哈希更新的明细
+
+| 文件 | 修订原因 |
+|---|---|
+| `PLAN_U_2_0/week6/GOAL_ACCEPTANCE_AUDIT.md` | 新增「统计口径说明」（10 一级 / 12 子要求 / 27 证据文件）|
+| `PLAN_U_2_0/week6/PLANU21_DELIVERY_INDEX.md` | 新增「16/16 vs 27/27 关系说明」+ 交付物四分类 |
+| `PROJECT_STATE.md` | 追加「当前状态入口」并标注上方 P02 内容为历史记录 |
+| `README.md` | 台账 325/236 → 1392/867，保留历史统计；标注「实际状态」段为 v0.3 历史 |
+
+**★ 旧值与新值、修订原因全部保存在 `outputs/u2111/MANIFEST_REVISION_LOG.json`。**
+
+### 未纳入清单的文件（明确声明）
+
+**`outputs/u2111/` 下的 U2.1.1 产物（BASELINE_AUDIT.md、GIT_STATE.json、
+RECONCILIATION_REPORT.md、MANIFEST_AUDIT.md 等）暂【不入 MANIFEST】。**
+
+**理由**：它们是**本轮生成的过程性证据**，且 `MANIFEST_AUDIT.md` 自身会随诊断重跑而变化 ——
+**若纳入清单会造成「清单依赖自身输出」的循环**。
+**⇒ U2.1.1 验收时以 `FINAL_U21_CLOSURE_STATE.md` 为准，其哈希在验收完成后单独记录。**

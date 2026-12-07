@@ -4,7 +4,9 @@
 > - 📋 [**MASTER_RESEARCH_PLAN.md**](MASTER_RESEARCH_PLAN.md) —— 13 阶段总方案（每阶段 9 项：目的/前置/任务/技术路线/文件结构/验收/失败预案/分工/交付物）
 > - ▶️ 第一轮执行 Prompt：[P00](prompts/P00/PROMPT.md) · [P01](prompts/P01/PROMPT.md) · [P02](prompts/P02/PROMPT.md) · [P03](prompts/P03/PROMPT.md)
 > - 📊 已有证据库：[**判定摘要**](reports/VERDICT_SUMMARY.md) · [判定书 v9](reports/decision.md) · [数据需求书](reports/W5_data_requirements.md)
-> - 📜 台账：[DECISIONS](DECISIONS.md)（325 条） · [EVIDENCE_LEDGER](EVIDENCE_LEDGER.md)（236 条）
+> - 📜 台账：[DECISIONS](DECISIONS.md)（**1392** 条） · [EVIDENCE_LEDGER](EVIDENCE_LEDGER.md)（**867** 条）
+> - 🧭 当前阶段：**PLAN U 3.0（U2.1.1 → U050/U051 → U052 审查 → U053）**
+> - 📌 历史统计：v0.3 时曾记录 DECISIONS 325 条 / EVIDENCE_LEDGER 236 条（保留以追溯版本演进）
 > - ⚖️ [DATA_NOTICE.md](DATA_NOTICE.md)：本仓库**不重分发**第三方原始数据
 
 ---
@@ -54,6 +56,6 @@ v0.3 | 2026-11-29 | 独立预研种子知识库 + Master Plan v1.0（不是已�
 - [交接与汇报](templates/HANDOFF_AND_REPORT.md)
 
 ## 实际状态与限制
-本包含原创知识整理、资源链接和执行计划。已在线查找核心来源，未下载原始实验数据，未复现研究模型或计算，未测试本机插件，未创建或修改 GitHub 仓库。文献仅完成入口级检查；逐条全文定位、数据许可及真实配对覆盖仍需 Agent 执行。不要把建议和假设当作结果。目录 literature/、chemistry/、reviews/、reports/ 等在后续实际产出时建立。
+**本句为 v0.3 时期的状态描述，现已过时。**当前实际状态：已完成 PLAN U 1.0 / 2.0 / 2.1（8 个工作包），已获取并冻结 U040 原始来源、完成 14 点数字化与独立性审计、重建 CPFE 多金属求解器（10/10 测试）、执行一次预注册盲预测（**净结果负面**）；详细状态见 [PROJECT_STATE.md](PROJECT_STATE.md)。文献仅完成入口级检查；逐条全文定位、数据许可及真实配对覆盖仍需 Agent 执行。不要把建议和假设当作结果。目录 literature/、chemistry/、reviews/、reports/ 等在后续实际产出时建立。
 
 建议先运行 G0–G1（24轮预算，逐步派活），确认插件工具、数据许可、同条件配对和独立来源后决定是否启动下一阶段。

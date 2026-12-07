@@ -1,3 +1,33 @@
+
+## 〇、★★★ 两个数字的关系（U2.1.1 补充，DEC-1393）
+
+**本索引记录「16 / 16 存在」，而 `GOAL_ACCEPTANCE_AUDIT.md` 记录「27 / 27 存在」。
+两者【都对】，但口径不同：**
+
+| 数字 | 口径 | 覆盖范围 |
+|---|---|---|
+| **16 / 16** | **工作包主交付物** | 每个 U0xx 的**核心报告/数据文件**（本索引 §二 的 FILES 列表）|
+| **27 / 27** | **验收证据文件** | **按 12 个子要求的 `check` 列表逐项列出**，含同一文件被多个要求引用、以及验收脚本本身 |
+
+**⇒ 差异的 11 个文件主要是**：
+1. **`freeze/SOURCE_FREEZE_REPORT.md`、`freeze/main.pdf`** 等 U042 细节文件；
+2. **`u049/` 下的 5 个报告**（终裁、1970 候选、Cyanex 候选、DGDGA 候选、UT07 近似检验、跨家族形状）；
+3. **`u047/U047_BIAS_ADJUDICATION.md`** 等后续补充的复核文档；
+4. **验收脚本自身**产生的 `GOAL_ACCEPTANCE_AUDIT.md`。
+
+### 交付物分类（U2.1.1 §3.2.B 要求）
+
+| 类别 | 说明 | 示例 |
+|---|---|---|
+| **原始交付物** | 工作包执行时直接产出的数据与报告 | `u040_figure4_14points_VERIFIED.csv`、`U045_TESTS_REPORT.md` |
+| **后续补充** | 因复核/裁决而新增的文档 | `U047_BIAS_ADJUDICATION.md`、`U049_CANDIDATE_SSW_CYANEX272_VERDICT.md` |
+| **汇总报告** | 跨工作包的整合文档 | `U048_FINAL_REPORT.md`、`PLANU21_DELIVERY_INDEX.md` |
+| **自动化验收证据** | 由脚本生成、可复算 | `GOAL_ACCEPTANCE_AUDIT.md`、`GIT_STATE.json` |
+
+**★ 本索引的 16/16 只统计【原始交付物 + 汇总报告】，不含后续补充与验收证据。**
+**⇒ 若需「全部证据文件」的完整计数，应以 `GOAL_ACCEPTANCE_AUDIT.md` 的 27/27 为准。**
+
+---
 # PLAN U 2.1 总交付索引
 
 **生成**：`scripts/pe_g242_planu21_delivery_index.py`

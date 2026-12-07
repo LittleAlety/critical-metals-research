@@ -1,0 +1,55 @@
+{
+  "local_head": "61ff982 docs: critical metals research evidence base (v0.3)",
+  "remote_main": "c02c99575aca docs: critical metals research evidence base (v0.3",
+  "branches": [
+    "* main",
+    "remotes/origin/HEAD -> origin/main",
+    "remotes/origin/main",
+    "remotes/origin/pe-data-hypotheses-20261204",
+    "remotes/origin/plan-u-v02-finite-loading",
+    "remotes/origin/u040-source-audit-20261206",
+    "remotes/origin/u041-preflight-20261206",
+    "remotes/origin/u041-source-reconciliation-20261206"
+  ],
+  "n_commits_recent_30": 1,
+  "n_uncommitted": 32,
+  "untracked_dirs": [
+    "PLAN_C",
+    "PLAN_D",
+    "PLAN_E",
+    "PLAN_U",
+    "PLAN_U_2_0",
+    "datasets",
+    "outputs",
+    "prompts",
+    "reports",
+    "scihub",
+    "scripts"
+  ],
+  "modified_files": [
+    "gitignore",
+    "DECISIONS.md",
+    "EVIDENCE_LEDGER.md",
+    "MANIFEST.sha256",
+    "PROJECT_STATE.md",
+    "README.md",
+    "reports/gate4.md"
+  ],
+  "remote_top_entries": 41,
+  "remote_has_untracked": [
+    "PLAN_C",
+    "PLAN_D",
+    "PLAN_E",
+    "PLAN_U",
+    "PLAN_U_2_0",
+    "datasets",
+    "outputs",
+    "prompts",
+    "reports",
+    "scihub",
+    "scripts"
+  ],
+  "remote_lacks_untracked": [],
+  "local_scihub_pdfs": 2,
+  "manifest_entries": 2590
+}
