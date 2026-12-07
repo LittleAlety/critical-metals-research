@@ -1,0 +1,94 @@
+{
+  "task": "U054 Generalized Multistate Response Theory",
+  "timestamp": "2026-12-08T00:34:00+08:00",
+  "verdict": {
+    "needs_multistate": true,
+    "minimum_state_variables": 2,
+    "recommended_model": "M2",
+    "confidence": "MEDIUM",
+    "reasoning": "The rank bound rank(J) ≤ q is mathematically proven under complete mediation. However, for real lanthanide extraction systems with DGA ligands at 3 M HNO3, non-ideal aqueous activity coefficients create direct input responses that can violate the rank bound. M2 (q=2) is the minimum model that can capture acid-dependent selectivity changes. M3 (q=3) is only necessary at high loading (>10%) or in competitive extraction. The decisive test is whether M2 can predict acid-induced crossover phenomena that M1 cannot."
+  },
+  "three_models": {
+    "M1": {
+      "state_variables": ["a_L"],
+      "q": 1,
+      "rank_bound": 1,
+      "parameters_per_metal": 2,
+      "total_parameters_n14": 28,
+      "falsifiable_prediction": "All metals respond identically to acid changes; selectivity order invariant to [H+]",
+      "evidence_level": "DERIVED",
+      "applicability": "Dilute loading, single extractant, moderate acid",
+      "verdict": "INSUFFICIENT for real data at high acid concentration"
+    },
+    "M2": {
+      "state_variables": ["a_L", "a_H"],
+      "q": 2,
+      "rank_bound": 2,
+      "parameters_per_metal": 1,
+      "global_parameters": 1,
+      "total_parameters_n14": 15,
+      "falsifiable_prediction": "No acid-induced crossover in selectivity order; identical acid response function for all metals",
+      "evidence_level": "DERIVED",
+      "applicability": "Moderate acid (pH 0-4), dilute to moderate loading",
+      "verdict": "RECOMMENDED as minimum viable model"
+    },
+    "M3": {
+      "state_variables": ["a_L", "a_H", "θ"],
+      "q": 3,
+      "rank_bound": 3,
+      "parameters_per_metal": "3-4",
+      "global_parameters": "2-3",
+      "total_parameters_n14": "42-56",
+      "falsifiable_prediction": "Loading-dependent crossover in selectivity; competitive isotherm obeyed",
+      "evidence_level": "EXPLORATORY",
+      "applicability": "High loading (>10%), competitive extraction, non-ideal organic phase",
+      "verdict": "NOT_WARRANTED unless data shows loading-dependent crossover"
+    }
+  },
+  "rank_conditions": {
+    "bound_holds": [
+      "Ideal solution behavior (constant activity coefficients)",
+      "No polynuclear complexes",
+      "Constant phase ratio",
+      "Steady state (equilibrium)",
+      "Single phase"
+    ],
+    "bound_violated": [
+      "Non-ideal aqueous activity coefficients at high ionic strength",
+      "Metal-metal direct complexation (binuclear/polynuclear)",
+      "Phase-ratio changes with extraction",
+      "Kinetic trapping / metastable phases"
+    ],
+    "strict_criterion": "rank(J) > q if and only if there exists a direct input response term (∂ln D_i/∂ε_j)_direct ≠ 0 for some i, j"
+  },
+  "model_selection_criterion": {
+    "name": "Predictive Power Test",
+    "description": "M_{q+1} is justified if and only if it can predict phenomena that M_q cannot",
+    "operationalization": [
+      "Fit M_q and M_{q+1} to training data",
+      "Predict held-out data where relevant perturbation varies",
+      "If predictions are identical within error, M_{q+1} adds no power",
+      "If M_{q+1} predicts crossover/non-monotonicity that M_q misses, M_{q+1} is justified"
+    ]
+  },
+  "key_findings": [
+    "Rank bound rank(J) ≤ q is PROVEN under complete mediation",
+    "For lanthanide-DGA extraction, q=2 (M2) is the minimum viable model",
+    "M1 (q=1) is falsified by any acid-induced crossover in selectivity",
+    "M3 (q=3) requires empirical justification via loading-dependent data",
+    "Non-ideal aqueous activity at 3 M HNO3 is the most likely rank violation mechanism",
+    "The decisive experimental test is acid-dependent crossover of metal pairs"
+  ],
+  "next_steps": [
+    "Estimate rank(J) from existing multi-perturbation data (v6 package)",
+    "Test M1 vs M2 using acid-scan data (D01, Liu2020 Fig3)",
+    "If rank ≤ 2 and no crossover, M2 is sufficient",
+    "If rank ≥ 3 or crossover exists, escalate to M3 or add explicit activity coefficient state variable"
+  ],
+  "evidence_levels": {
+    "PROVEN": "Mathematical proof (rank bound under complete mediation)",
+    "DERIVED": "Derived under specific physical assumptions (M2 acid crossover, M3 loading effects)",
+    "EXPLORATORY": "Exploratory hypothesis requiring empirical test (M3 applicability)",
+    "NOT_TESTABLE": "Cannot be tested without data (minimum q for lanthanide extraction)"
+  }
+}

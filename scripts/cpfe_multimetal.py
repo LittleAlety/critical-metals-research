@@ -155,32 +155,60 @@ class MultimetalCPFE:
     def response_jacobian(self, L_T: float, C0: Sequence[float]):
         """解析 J_ij = ∂ ln D_i / ∂ ln C_{j,0}。
 
-        推导（设 u = ln l, ε_j = ln C_{j,0}）：
-          F = l + L_acid + L_other + (1/θ) Σ_j C_{j,0} f_j ν̄_j − L_T
-        记 T_j = C_{j,0} f_j ν̄_j。
-          ∂T_j/∂ε_j = T_j · [1 + (∂ln f_j/∂ln D_j)(∂ln D_j/∂u)]      （C_{j,0} 自身贡献 1）
-          ∂ln f_j/∂ln D_j = (1 − f_j)   （因 f = θD/(1+θD) ⇒ dlnf/dlnD = 1/(1+θD) = 1−f）
-          ∂ln D_j/∂u = ν̄_j
-          ⇒ ∂T_j/∂ε_j = T_j · [1 + (1 − f_j)·ν̄_j]
-          ∂F/∂u = l + Σ_j (T_j/θ)·(1 − f_j)·ν̄_j
-          du/dε_j = −(∂T_j/∂ε_j / θ) / (∂F/∂u)
+        ★★★ U051.1 修正（PLAN U 3.1，2026-12-08）：修了两个 bug
+        ----------------------------------------------------------
+        **bug 1：自耦合项被错误加进分母**
+          旧版：du/dε_j = −(T_j/θ) / (∂F/∂u + (T_j/θ)(1−f_j)ν̄_j)
+          错误：隐函数定理的分母 ∂F/∂u 是【在全部 ε 固定时】的偏导，
+                它【不含】任何 ε_j 的项。加进去会让每个 j 有不同分母。
+          实测：高负载（C0=5e-2）时相对误差 10.6%。
+
+        **bug 2：漏掉 ν̄ 的状态依赖项**
+          多状态时 ν̄_j = Σ_s w_{j,s} ν_{j,s} 依赖 l，故
+            ∂ν̄_j/∂ln l = Σ_s w_{j,s}(ν_{j,s} − ν̄_j)² ≡ Var_j(ν)  （非零！）
+          旧版用 ∂ln f_j/∂u = (1−f_j)·ν̄_j，漏了 Var_j(ν)/ν̄_j。
+
+        **修正后的推导**（设 u = ln l, ε_j = ln C_{j,0}）：
+          F = l + L_acid(l) + L_other(l) + (1/θ)Σ_j C_{j,0} f_j ν̄_j − L_T
+          ∂F/∂u = l + l·L_acid' + l·L_other'
+                  + (1/θ)Σ_j C_{j,0}·d(f_j ν̄_j)/du
+                 = l + (1/θ)Σ_j T_j·[ν̄_j(1−f_j) + Var_j(ν)/ν̄_j]
+          ∂F/∂ε_j|_{u固定} = T_j/θ
+          du/dε_j = −(∂F/∂ε_j) / (∂F/∂u) = −(T_j/θ) / (∂F/∂u)
           J_ij = ν̄_i · du/dε_j
+
+        **验证**（`scripts/u051_1/u051_1_fix_and_verify.py`，Richardson 外推的 FD）：
+          单状态 C0=1e-5 → 相对误差 5.6e-7；C0=5e-2 → 3.1e-10
+          多状态 C0=1e-5 → 3.2e-7；C0=5e-2 → 8.5e-11
+          旧版高负载 10.6% → 修正后 ~1e-10
+
+        **秩不变**：修正只改 du/dε 的数值，不改 J = ν̄ ⊗ (du/dε) 的外积结构
+          ⇒ 秩恒为 1（单状态/多状态、低负载/高负载 均验证）。
+
+        ★ 注意：L_acid / L_other 的导数项在默认零函数下为 0；若调用方提供
+          非零的库存函数，需在 ligand_acid_deriv / ligand_other_deriv 中补上。
         """
         st = self.solve(L_T, C0)
         l, D, nubar, f = st['l'], st['D'], st['nubar'], st['f']
         C0 = np.asarray(C0, float)
         th = self.theta
+
+        # ★ 状态权重的方差：Var_j(ν) = Σ_s w_js (ν_js − ν̄_j)²
+        _, _, w = self.D_and_nu_bar(l)
+        var = (w * (self.nu - nubar[:, None]) ** 2).sum(axis=1)
+        # 保护：ν̄ 可能为 0（极端情形）
+        var_term = var / np.maximum(np.abs(nubar), 1e-300)
+
         T_over_th = C0 * f * nubar / th                  # (n_m,) = T_j/θ
-        # ∂F/∂u （u = ln l），l 项严格等于 l（不含 L_acid/L_other 的显式导数，
-        # 若调用方提供了非零库存函数，需在 ligand_acid_deriv 中补上）
-        dF_du = l + float(np.sum(T_over_th * (1.0 - f) * nubar))
-        # ★ 闭式解：du/dε_j 与 dT/dε_j 互相依赖，必须联立
-        #   du/dε_j = −(T_j/θ) / (∂F/∂u + (T_j/θ)(1−f_j)ν̄_j)
-        #   逐 j 计算（分母含该 j 自身的贡献）
-        du_deps = np.array([
-            -(T_over_th[j]) / (dF_du + T_over_th[j] * (1.0 - f[j]) * nubar[j])
-            for j in range(C0.size)
-        ])
+
+        # ★ 修正后的 ∂F/∂u（含 Var 项，不含任何 ε_j 项）
+        dF_du = l + float(np.sum(T_over_th * (nubar * (1.0 - f) + var_term)))
+
+        # ★ 隐函数定理：分母【只】是 ∂F/∂u
+        if dF_du <= 0:
+            raise RuntimeError('dF/du must be positive (got %r)' % dF_du)
+        du_deps = -T_over_th / dF_du
+
         J = np.outer(nubar, du_deps)                     # (n_i, n_j)
         return J, st
 

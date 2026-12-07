@@ -1,0 +1,109 @@
+{
+  "phase": "PLAN U 3.1 PHASE 0",
+  "frozen_at": "2026-12-08T00:35+08:00",
+  "local_head": "61ff982 docs: critical metals research evidence base (v0.3)",
+  "remote_main": {
+    "sha": "32f7467207643a503025041dd3c50ea6c4ffd434",
+    "message": "docs: critical metals research evidence base (v0.3)"
+  },
+  "branches_local": [
+    "* main",
+    "remotes/origin/HEAD -> origin/main",
+    "remotes/origin/main",
+    "remotes/origin/pe-data-hypotheses-20261204",
+    "remotes/origin/plan-u-v02-finite-loading",
+    "remotes/origin/u040-source-audit-20261206",
+    "remotes/origin/u041-preflight-20261206",
+    "remotes/origin/u041-source-reconciliation-20261206"
+  ],
+  "branches_remote": [
+    "main",
+    "pe-data-hypotheses-20261204",
+    "plan-u-v02-finite-loading",
+    "u040-source-audit-20261206",
+    "u041-preflight-20261206",
+    "u041-source-reconciliation-20261206"
+  ],
+  "n_uncommitted": 32,
+  "counts": {
+    "decisions": {
+      "count": 1445,
+      "min": 1,
+      "max": 1445,
+      "gaps": []
+    },
+    "ledger": {
+      "rows": 926,
+      "unique": 920,
+      "collisions": 6,
+      "min": "C001",
+      "max": "C920"
+    },
+    "manifest": 2683
+  },
+  "drift_from_u2111": {
+    "DECISIONS.md": {
+      "frozen": "7aedcc19e7720276ba44f8802b396def2610e2ae926715a92459d4e20c576c6c",
+      "current": "5ec05e246587601bf2c16c589ee9ae22ecac156b58fc4687fbe98a9134e53fce",
+      "unchanged": false,
+      "frozen_bytes": 1217861,
+      "current_bytes": 1239308
+    },
+    "EVIDENCE_LEDGER.md": {
+      "frozen": "8ecc30b92b293852c3644706448ab3164f26bada44068a56403279780b64495c",
+      "current": "a92ce0b74fee13aa3f46a6f1140b3701b22e37891a48a70d24ba0997c68b79e0",
+      "unchanged": false,
+      "frozen_bytes": 412583,
+      "current_bytes": 424188
+    },
+    "MANIFEST.sha256": {
+      "frozen": "38e8b0976cd952cd468861907b980c0d99cba5a57b952b99eb16387bfbe2c708",
+      "current": "0882189e958d70a8a4cd449b9ad48e9dfebe8aca9b0a26d0a48a0f4539d8fb67",
+      "unchanged": false,
+      "frozen_bytes": 279399,
+      "current_bytes": 282687
+    },
+    "PROJECT_STATE.md": {
+      "frozen": "6dfe436308dbaa7ae2ca379e93c50294023e633a1cac3fa19ce28d440efbbdfd",
+      "current": "2e4eef6dc05cb9679876f2d0443d42c131efb962ce3a44b9e5d0c9f352e2da66",
+      "unchanged": false,
+      "frozen_bytes": 275807,
+      "current_bytes": 281306
+    }
+  },
+  "guards": [
+    {
+      "item": "① 编号冲突未重编号",
+      "state": "冲突 6 处，已标记 6 处",
+      "verdict": "**✅ 遵守**"
+    },
+    {
+      "item": "② Reviewer FAIL 文件保留",
+      "state": "存在，729 字节",
+      "verdict": "**✅ 遵守**"
+    },
+    {
+      "item": "③ 原始数据存在性",
+      "state": "extraction_measurements.csv=2b9589f4b3bb; li_lii_table1.csv=d329d9f8d536; u040_figure4_14points_VERIFIED.csv=47d9898fddee",
+      "verdict": "**✅ 核查通过**"
+    },
+    {
+      "item": "④ 第三方 PDF 分发",
+      "state": "本地 2 个 PDF，未做新上传",
+      "verdict": "**✅ 未变更**"
+    },
+    {
+      "item": "⑤ Git 历史",
+      "state": "未执行任何 rewrite 操作",
+      "verdict": "**✅ 未变更**"
+    }
+  ],
+  "principles": [
+    "数学定理不等于物理发现",
+    "数值模拟不等于独立实验",
+    "文献数量不等于独立来源数量",
+    "拟合良好不等于机制正确",
+    "参数可以优化不等于参数可辨识",
+    "模型复杂不等于模型更真实"
+  ]
+}

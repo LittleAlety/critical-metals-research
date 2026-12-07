@@ -1,0 +1,4 @@
+model_id,model_name,state_variables,q,rank_bound,params_per_metal,global_params,total_params_n14,parameter_efficiency,applicability_domain,can_predict_m1_failures,can_predict_m2_failures,can_predict_m3_failures,key_falsifiable_prediction,evidence_level
+M1,Single-state (Free Extractant),a_L,1,1,2,0,28,1.00,Dilute loading (<10%),no,no,no,All metals respond identically to acid changes; selectivity order invariant to [H+],DERIVED
+M2,Two-state (Extractant + Proton),a_L + a_H,2,2,1,1,15,1.87,Moderate acid (pH 0-4),yes,no,no,No acid-induced crossover in selectivity order; same acid response function for all metals,DERIVED
+M3,Three-state (Extractant + Proton + Loading),a_L + a_H + θ,3,3,3.5,2.5,49,1.14,High loading (>10%),competitive,yes,yes,no,Loading-dependent crossover in selectivity; metal-metal competition follows competitive isotherm,EXPLORATORY
