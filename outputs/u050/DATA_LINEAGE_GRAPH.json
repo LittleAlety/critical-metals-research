@@ -1,0 +1,140 @@
+{
+  "nodes": [
+    {
+      "id": "10.1007/s10967-012-1905-9",
+      "type": "Publication",
+      "n_files": 2
+    },
+    {
+      "id": "10.1007/s10967-020-07242-1",
+      "type": "Publication",
+      "n_files": 2
+    },
+    {
+      "id": "10.1007/s10967-020-07368-2",
+      "type": "Publication",
+      "n_files": 2
+    },
+    {
+      "id": "10.1007/s12598-",
+      "type": "Publication",
+      "n_files": 1
+    },
+    {
+      "id": "10.1007/s40831-017-0122-8",
+      "type": "Publication",
+      "n_files": 1
+    },
+    {
+      "id": "10.1016/j.jece.2013.07.002",
+      "type": "Publication",
+      "n_files": 1
+    },
+    {
+      "id": "10.1016/j.molstruc.2020.128795",
+      "type": "Publication",
+      "n_files": 1
+    },
+    {
+      "id": "10.1016/j.net.2024.103379",
+      "type": "Publication",
+      "n_files": 2
+    },
+    {
+      "id": "10.1016/j.net.2025.103927",
+      "type": "Publication",
+      "n_files": 2
+    },
+    {
+      "id": "10.1016/j.seppur.2011.09.015",
+      "type": "Publication",
+      "n_files": 1
+    },
+    {
+      "id": "10.1016/j.seppur.2014.03.005",
+      "type": "Publication",
+      "n_files": 1
+    },
+    {
+      "id": "10.1016/j.seppur.2019.02.007",
+      "type": "Publication",
+      "n_files": 1
+    },
+    {
+      "id": "10.1021/acs.iecr.8b02396",
+      "type": "Publication",
+      "n_files": 2
+    },
+    {
+      "id": "10.1021/acs.inorgchem.0c02861",
+      "type": "Publication",
+      "n_files": 2
+    },
+    {
+      "id": "10.1021/acs.inorgchem.6b02156",
+      "type": "Publication",
+      "n_files": 2
+    },
+    {
+      "id": "10.1021/acs.jpcb.6c03936",
+      "type": "Publication",
+      "n_files": 1
+    },
+    {
+      "id": "10.1039/c8nj01074a",
+      "type": "Publication",
+      "n_files": 1
+    },
+    {
+      "id": "10.1039/d1ra04222j",
+      "type": "Publication",
+      "n_files": 1
+    },
+    {
+      "id": "10.1039/d1ra07020g",
+      "type": "Publication",
+      "n_files": 2
+    },
+    {
+      "id": "10.1039/d2nj05663a",
+      "type": "Publication",
+      "n_files": 2
+    },
+    {
+      "id": "10.1039/d5ra00815h",
+      "type": "Publication",
+      "n_files": 1
+    },
+    {
+      "id": "10.1080/01496395.2015.1085874",
+      "type": "Publication",
+      "n_files": 2
+    },
+    {
+      "id": "10.1080/07366299.2015.1087209",
+      "type": "Publication",
+      "n_files": 2
+    },
+    {
+      "id": "10.1081/sei-100001376",
+      "type": "Publication",
+      "n_files": 1
+    },
+    {
+      "id": "10.1515/ract-2014-2189",
+      "type": "Publication",
+      "n_files": 1
+    }
+  ],
+  "edges": [],
+  "known_lineage": [
+    {
+      "from_": "10.1007/s10967-020-07242-1",
+      "to": "10.1039/d1ra07020g",
+      "relation": "CITED_BY",
+      "evidence": "Liu2022 Table1 有一列标注 \"Literature 16 Previous study\"",
+      "data_reuse": "**NO**（两文 14 个 logD 全部不同，0/14 相同）"
+    }
+  ],
+  "note": "数据谱系用【数值比对】判定，不依据文字声明（DEC-1419）"
+}
