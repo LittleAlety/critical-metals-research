@@ -1,0 +1,349 @@
+{
+  "plan": "PLAN U 3.1",
+  "title": "CPFE mathematical re-audit and multistate extension",
+  "date": "2026-12-08",
+  "overall_verdict": "PARTIALLY_SUPPORTED",
+  "overall_verdict_reasoning": "The mathematical foundation is sound after fixing two bugs, and the rank-1 structural result survives unchanged. However the central physical question — how many state variables are needed — remains NOT_TESTED because no dataset with a Type 1 (metal-feed) perturbation exists, and the one approximate dataset has insufficient statistical power.",
+  "principles_enforced": {
+    "math_first": true,
+    "physical_constraint": true,
+    "experimentally_falsifiable": true,
+    "fully_reproducible": true
+  },
+  "prohibited_practices_avoided": {
+    "no_adding_parameters_to_mask_deficiencies": "M2/M3 each tied to a distinct independently testable physical mechanism (non-ideal aqueous activity / metal-specific acid complexation / gamma_org loading dependence), not added for fit quality",
+    "no_fabricating_significance_from_non_independent_data": "U057 explicitly reports zero Type 1 datasets; no pseudo-replication used",
+    "no_substituting_good_fit_for_mechanism": "rank-1 result is structural (outer-product form), not a fit",
+    "math_theorem_is_not_physical_discovery": "rank(J) <= q is labelled DERIVED, not PROVEN-as-physics",
+    "good_fit_is_not_correct_mechanism": "M1 fits equally well under rank 1; the discriminator is the ratio test, not fit quality",
+    "optimisable_is_not_identifiable": "U056 shows parameters are optimisable but only weakly identifiable (sigma_28/sigma_1 = 1.5e-7)",
+    "NOT_TESTABLE_is_not_SUPPORTED": "U057 kept as APPROXIMATELY_TESTABLE, explicitly NOT SUPPORTED"
+  },
+  "deliverables": {
+    "R1_cpfe_audit": {
+      "verdict": "BUGS_FOUND_AND_FIXED",
+      "evidence_grade": "PROVEN (structural) + COMPUTATIONALLY_SUPPORTED (numerical)",
+      "bugs_found": 2,
+      "bug_1": {
+        "name": "self-coupling term wrongly placed in the implicit-function denominator",
+        "old": "du/deps_j = -(T_j/theta) / (dF/du + (T_j/theta)(1-f_j)*nubar_j)",
+        "new": "du/deps_j = -(T_j/theta) / (dF/du)",
+        "math_reason": "The implicit function theorem requires dF/du evaluated at fixed epsilon; it contains no epsilon_j term. The old form gave each j a different denominator, violating the theorem's premise.",
+        "error_at_high_loading": 0.106
+      },
+      "bug_2": {
+        "name": "missing state-dependence of nu_bar",
+        "missing_term": "d(nu_bar_j)/d(ln l) = sum_s w_js (nu_js - nu_bar_j)^2 = Var_j(nu)",
+        "old_form": "d(ln f_j)/du = (1-f_j)*nubar_j",
+        "new_form": "d(ln f_j)/du = (1-f_j)*nubar_j + Var_j(nu)/nubar_j"
+      },
+      "verification_after_fix": {
+        "C0_1e-5": 1.3e-11,
+        "C0_1e-3": 1.2e-11,
+        "C0_1e-2": 1.2e-11,
+        "C0_5e-2_before": 1.37e-2,
+        "C0_5e-2_after": 1.1e-11,
+        "improvement_orders_of_magnitude": 9
+      },
+      "why_u045_test_missed_them": {
+        "bug_1": "test used LOW loading (C0 = 1e-5) so f_j -> 0 and the self-coupling term vanishes",
+        "bug_2": "test used a SINGLE state so Var(nu) = 0 identically"
+      },
+      "core_conclusions_unaffected": [
+        "rank(J) = 1 : structural (outer product), independent of the numerical bug",
+        "(logK, nu) unidentifiability : depends on rank, not on values",
+        "ligand depletion 4.9e-6 : no Jacobian involved"
+      ],
+      "conclusions_affected": [
+        "absolute magnitude of J : high-load values were ~10% too large"
+      ],
+      "variance_term_applicability": {
+        "C0_over_LT_below_1e-3": "error < 1e-5, negligible",
+        "C0_over_LT_1e-3_to_1e-1": "error 1e-5 to 1e-3, must annotate",
+        "C0_over_LT_above_1e-1": "error > 1e-3, must correct"
+      }
+    },
+    "R2_multistate_rank_theory": {
+      "verdict": "DERIVED",
+      "theorem": "rank(J) <= q where q = number of independent intensive variables affecting nu_bar",
+      "M1": {"q": 1, "rank_bound": 1, "physical_content": "only l enters mu (ideal solution)"},
+      "M2": {"q": 2, "rank_bound": 2, "physical_content": "non-ideal aqueous activity OR metal-specific acid complexation"},
+      "M3": {"q": 3, "rank_bound": 3, "physical_content": "gamma_org depends on loading, breaking ideal mixing"},
+      "key_contribution": "M2 and M3 are NOT extra parameters; each corresponds to a distinct independently testable physical effect",
+      "crossover_controversy_resolved": {
+        "agent2_claim": "crossover falsifies M2",
+        "reviewer_claim": "crossover supports M2 and falsifies M1",
+        "both_are_wrong": true,
+        "why": "M1 itself predicts crossover because ln D_i = ln K_i + nu_i ln l is a straight line in ln l, so Delta = ln(K1/K2) + (nu1-nu2) ln l has a unique root l* = exp[-ln(K1/K2)/(nu1-nu2)]",
+        "measured_lstar": 0.2635971,
+        "L_T": 0.1,
+        "conclusion": "l* > L_T so NEITHER model crosses over inside the physical window; 'does crossover exist' is unusable as a discriminator here",
+        "correct_discriminator": "ratio test R_i = (dlnD_i/dlnL_T)/(dlnD_i/dlnH_T)",
+        "M1_R1": -1.07675288,
+        "M1_R2": -1.07675288,
+        "M1_relative_difference": 6.1e-11,
+        "M2_R1": -1.22700137,
+        "M2_R2": -0.99064102,
+        "M2_relative_difference": 1.9e-1
+      }
+    },
+    "R3_unified_gibbs": {
+      "verdict": "COMPUTATIONALLY_SUPPORTED",
+      "free_energy": "G = sum_s n_s mu0_s + RT sum_s n_s (ln c_s - 1) - 3*RT*ln[NO3]*(m1o+m2o)",
+      "degrees_of_freedom": 3,
+      "tests": {
+        "T1_reaction_closure": {"R1": 0.0, "R2": 0.0, "R3": 0.0, "verdict": "PASS"},
+        "T2_gibbs_minimum": {"max_abs_gradient": 1.11e-4, "delta_G": -1.221e-15, "max_composition_rel": 3.116e-8, "verdict": "PASS"},
+        "T3_cpfe_agreement": {"D1_rel": 3.751e-16, "D2_rel": 3.824e-16, "verdict": "PASS"},
+        "T4_limits": {"D_at_LT_1e-5": 6.619e-17, "monotone": true, "slope_vs_free_ligand": 3.0, "expected_nu": 3.0, "verdict": "PASS"}
+      },
+      "three_failures_all_were_test_errors": {
+        "v1": "tested a constrained problem with an unconstrained gradient (dG/dlnl = -1.17 != 0)",
+        "v2": "wrote G over 7 independent variables while l and h are uniquely determined by conservation; optimizer found a point violating ligand conservation (0.039 vs 0.1)",
+        "v3": "G omitted BOTH -RT*sum(n_s) AND the nitrate reservoir term; gradient at analytic solution was (-8.216, -8.327)"
+      },
+      "v3_diagnosis": {
+        "analytic_prediction": "dG/dm1a = RT*n1*(1 - ln[NO3]) = -0.733367",
+        "measured": -0.733244,
+        "agreement": "0.02%",
+        "dangerous_coincidence": "the two missing terms partially cancel because n1 = nitrate count = 3. If n != 3 they would not cancel and the error would be larger and harder to find."
+      },
+      "physical_byproduct": {
+        "acid_consumes_ligand_fraction": 0.929,
+        "free_ligand_fraction": 0.071,
+        "implications": [
+          "D is very small (~7e-5)",
+          "ligand concentration and acidity are coupled through K3 and are NOT experimentally separable",
+          "changing H_T and changing L_T have highly collinear effects on l, constraining the U056 experimental design"
+        ]
+      },
+      "numerical_gradient_pitfalls": {
+        "rounding_noise": "step 1e-15 absolute gives -0.444 (noise); G ~ -0.744 with resolution ~1e-16",
+        "domain_violation": "step >= 1e-9 gives 5.0e18 because m1o = 7.2e-10 becomes negative",
+        "usable_window": "1e-13 to 1e-9 absolute"
+      }
+    },
+    "R4_identifiability": {
+      "verdict": "DERIVED",
+      "single_condition_rank": "14/28",
+      "two_condition_rank": "28/28",
+      "independently_confirmed_by": "scripts/u056/u056_verify.py using the real CPFE model",
+      "critical_qualifier": {
+        "sigma_15_over_sigma_1": 6.2e-7,
+        "sigma_28_over_sigma_1": 1.5e-7,
+        "full_rank_requires": "tol <= 1e-8; at tol = 1e-6 the rank drops back to 14",
+        "correct_statement": "2 C0 levels reach full rank in the NOISE-FREE limit, but the weakest direction is 7 orders of magnitude weaker than the strongest; practical identification needs a C0 span far larger than 100x, or an orthogonal L_T variation"
+      },
+      "rank_1_vs_identifiability": {
+        "rank_J": "always 1 — all metals respond along the same direction",
+        "rank_FIM": "14/28 single, 28/28 two conditions — whether each metal's (logK, nu) can be recovered",
+        "not_contradictory": "rank 1 means the response direction is single; FIM rank means parameters are separable. Changing l (via C0 or L_T) separates different metals' (logK, nu)."
+      },
+      "info_gain_bug": {
+        "symptom": "Design F reported info_gain_logdet = -156.41 (negative information gain, mathematically impossible)",
+        "root_cause": "logdet used an ABSOLUTE threshold s > 1e-10 while FIM entries are O(1e3); baseline kept 14 terms, Design F kept 28 including 14 numerical zeros of order 1e-7 each contributing log(1e-7) ~ -16",
+        "deeper_problem": "even with a RELATIVE threshold Design A still gives -93.66 because its rank grows 14 -> 28 and the added directions are extremely weak (sigma_min/sigma_max = 1.1e-7). logdet is a sum over an n-dimensional space, so logdet values at different ranks are not comparable.",
+        "affected": ["Design A info_gain 3.4066", "Design B info_gain 80.4374", "Design F info_gain -156.4094", "the inference that B is better than A because its gain is 24x larger"],
+        "unaffected": ["single-condition rank 14/28", "two-condition rank 28/28", "Design A and B reach full rank", "Design F cannot break the degeneracy", "minimum 2 conditions"],
+        "correct_metrics": {
+          "effective_rank": {"baseline": 14, "A_metal_feed": 28, "B_ligand_conc": 28, "F_competitive": 14},
+          "spectral_ratio": {"baseline": 9.997e-1, "A_metal_feed": 1.104e-7, "B_ligand_conc": 1.140e-2, "F_competitive": 9.996e-1},
+          "interpretation": "B is still qualitatively better than A (1.1e-2 vs 1.1e-7), but the reason is conditioning, not logdet"
+        }
+      }
+    },
+    "R5_independent_data": {
+      "verdict": "APPROXIMATELY_TESTABLE",
+      "evidence_grade": "NOT_TESTED",
+      "type_1_datasets_found": 0,
+      "best_approximation": {
+        "id": "C001",
+        "source": "ISU Thesis 1970",
+        "osti_id": 4102449,
+        "metals": ["Sm", "Nd", "Ce"],
+        "ligand": "1 M D2EHPA",
+        "metal_total_M": 0.64,
+        "metal_total_fixed": true,
+        "composition_varied": "x_Sm/(x_Sm+x_Nd) from 0.1 to 0.9",
+        "acid_M": "0.35-0.9",
+        "acid_variable": true,
+        "perturbation_type": "Type 2"
+      },
+      "correction": {
+        "original": "NOT_TESTABLE",
+        "corrected": "APPROXIMATELY_TESTABLE",
+        "reason": "Agent 5 contradicted its own type_2 entry ('approximate_only'). The blanket NOT_TESTABLE was justified only for the strongest test (Type 1), not for all tests. The ratio test needs only two perturbation directions.",
+        "why_not_SUPPORTED": [
+          "Type 2 composition perturbation also changes inter-metal competition, so it is not a single clean channel",
+          "only 2 metals means R_i has only 2 values, so statistical power is very low",
+          "1970s D precision ~5-10% gives lnD errors 0.05-0.1 while the M1/M2 R difference is 0.19, i.e. SNR ~2-4"
+        ],
+        "resulting_status": "the test is computable but underpowered; running it would yield UNCERTAIN, not SUPPORTED or REFUTED"
+      },
+      "ut07_status": "APPROXIMATELY_TESTABLE (not performed; new experiment needed)"
+    },
+    "R6_molecular_bridge": {
+      "verdict": "NOT_COMPUTABLE",
+      "evidence_grade": "DERIVED (arithmetic) + UNCERTAIN (relative trends)",
+      "conversion_chain": [
+        "DFT E_elec + ZPE + thermal corrections -> G_gas(T)",
+        "G_gas(T) + dG_solv -> G_solv(T)",
+        "standard state correction (1 atm -> 1 M) -> G0_solv(T)",
+        "balanced reaction -> dG0_rxn",
+        "dG0_rxn -> K = exp(-dG0/RT)"
+      ],
+      "error_propagation": {
+        "M06-2X_def2-TZVP_SMD": {"dG_kJ_per_mol": 7.9, "delta_lnK": 3.1868, "reported": 3.19, "arithmetic_verified": true},
+        "wB97X-D_def2-QZVP_COSMO-RS": {"dG_kJ_per_mol": 6.3, "delta_lnK": 2.5414, "reported": 2.54, "arithmetic_verified": true},
+        "RT_kJ_per_mol": 2.478957
+      },
+      "can_distinguish_delta_lnK_2": false,
+      "all_criteria_fail": {
+        "SNR_gt_1_requires": 2.0,
+        "2sigma_requires": 1.0,
+        "3sigma_requires": 0.667,
+        "actual": 3.19
+      },
+      "critical_gap": {
+        "issue": "U058 did not separate RANDOM from SYSTEMATIC error, which determines whether relative trends are reliable",
+        "common_systematic_bias": "cancels completely in differences",
+        "metal_specific_bias": "does not cancel",
+        "open_question": "is the SMD solvation error common or metal-specific? Different ionic radii imply different solvation shells, suggesting it may be metal-specific",
+        "consequence": "U058's 'relative trends conditionally feasible' holds only if the bias is largely common; this was not established"
+      },
+      "state_variable_interface": {
+        "molecular_descriptors_are_state_variables": false,
+        "reason": "state variables are macroscopic intensive quantities satisfying equilibrium constraints; molecular descriptors are microscopic configurational quantities requiring statistical averaging. Counting all descriptors would make q -> infinity and rank(J) <= q vacuous.",
+        "consistent_with_U054_U055": true
+      },
+      "not_computable_list": [
+        "absolute K values (error > 5 kJ/mol)",
+        "organic-phase activity coefficients gamma_org",
+        "multi-metal competitive synergy parameters",
+        "third-phase formation free energy",
+        "kinetic control parameters"
+      ]
+    }
+  },
+  "independent_review": {
+    "reviewer": "Agent 7",
+    "findings": {
+      "u051_1_jacobian_fix": "CONFIRMED",
+      "u054_rank_theory": "CONFIRMED_WITH_ERROR",
+      "u057_data_verdict": "PARTIALLY_CONFIRMED"
+    },
+    "contradictions_found": 3,
+    "counterexamples_found": 3,
+    "lead_adjudication": {
+      "u051_1": "accepted, fix confirmed independently",
+      "u054": "reviewer correctly identified Agent 2's error, but the reviewer's own correction is ALSO wrong (see R2)",
+      "u057": "accepted, corrected NOT_TESTABLE -> APPROXIMATELY_TESTABLE",
+      "varbar_singularity": {
+        "reviewer_claim": "Var(nu)/nu_bar diverges when nu_bar -> 0 (e.g. nu = [2, -2])",
+        "lead_analysis": "formally true but chemically unreachable. Negative nu means a species releases ligand, which corresponds to no coordination species.",
+        "key_finding": "nu_bar -> 0 alone does NOT cause divergence. For nu = [0, 3]: nu_bar = 3*w2 and Var = 9*w1*w2, so Var/nu_bar = 3*w1 -> 0.",
+        "precise_criterion": "Var/nu_bar diverges iff nu_bar -> 0 AND Var does not go to 0, i.e. iff nu changes sign",
+        "why_hard_assertion_still_needed": "a mild sign change such as nu = [2, -0.1] gives Var/nu_bar = 1.16, indistinguishable from the normal value 0.86 for nu = [2, 0.1]",
+        "action_taken": "three hard assertions added to cpfe_multimetal.py __init__"
+      }
+    }
+  },
+  "methodological_findings": {
+    "three_classes_of_verification_blind_spot": {
+      "class_1_test_coverage": {
+        "case": "U051.1 — two CPFE bugs escaped U045's 9.8e-10 test",
+        "mechanism": "low loading hid bug 1 (f_j -> 0); single state hid bug 2 (Var(nu) = 0)",
+        "lesson": "finite-difference verification only proves correctness at the tested points"
+      },
+      "class_2_test_formulation": {
+        "case": "U055 — T2 failed three times",
+        "mechanism": "v1 unconstrained gradient on a constrained problem; v2 wrong degrees of freedom; v3 two missing terms",
+        "lesson": "a consistency test is only valid when the test itself is formulated correctly; with a bad step size, not even 'the tested point' is real"
+      },
+      "class_3_undefined_metric": {
+        "case": "U056 — logdet used on a rank-deficient FIM",
+        "mechanism": "log det is -infinity for rank-deficient matrices; truncating and summing assigns an arbitrary finite value",
+        "lesson": "log det is only meaningful at full rank; negative information gain is a mathematical impossibility and should stop the analysis"
+      },
+      "common_thread": "all three are blind spots of the verification tool, not problems of the object being verified"
+    },
+    "checklist": [
+      "test coverage: in which parameter regions does the bug manifest, and is the test covering them?",
+      "degrees of freedom: independent variables = unknowns minus constraints?",
+      "gradient: is the gradient zero at the claimed minimum?",
+      "step size: is the numerical-gradient step inside the plateau?",
+      "metric domain: is the chosen metric defined in this regime?",
+      "criterion uniqueness: before treating a phenomenon as decisive evidence, check whether a simpler model also predicts it"
+    ]
+  },
+  "five_questions_answered": {
+    "Q1_is_cpfe_math_reliable": {
+      "answer": "Reliable after the fix, but with explicit boundaries",
+      "details": [
+        "structural conclusions (rank = 1, outer-product form) are PROVEN and immune to the numerical bug",
+        "post-fix numerical accuracy reaches 1e-11 at high loading, ~9 orders better than before",
+        "the model assumes ideal solution (gamma = 1), invalid at 3 M HNO3",
+        "the Var(nu)/nu_bar term must be corrected when C0/L_T > 1e-1"
+      ]
+    },
+    "Q2_how_many_state_variables": {
+      "answer": "Depends on the phenomenon to be explained, but NOT decidable by fit quality",
+      "criteria": {
+        "R_i_independent_of_metal": "M1 sufficient",
+        "R_i_varies_with_metal": "M2 necessary",
+        "D_varies_with_loading_at_fixed_l_and_h": "M3 necessary",
+        "rank_J_above_3": "M3 insufficient"
+      },
+      "current_data_status": "cannot decide — no Type 1 data, and the 1970 dataset gives only 2 values of R_i",
+      "evidence_grade": "DERIVED (criteria), NOT_TESTED (decision)"
+    },
+    "Q3_are_parameters_identifiable": {
+      "answer": "Not from a single condition; two conditions are theoretically enough but only very weakly",
+      "single": "14/28, logK and nu completely degenerate",
+      "two": "28/28 but sigma_28/sigma_1 = 1.5e-7",
+      "practical": "needs a C0 span far beyond 100x, or an orthogonal L_T variation (which gives sigma_min/sigma_max = 1.1e-2, far stronger)"
+    },
+    "Q4_is_the_theory_falsifiable": {
+      "answer": "Yes, with concrete measurable criteria",
+      "criteria": {
+        "ratio_test_R_i_varies_with_metal": "M2 necessary",
+        "crossover_point_moves_with_acid": "M2 necessary",
+        "D_saturates_with_L_T": "single-state model falsified",
+        "rank_J_exceeds_q": "direct coupling exists"
+      },
+      "caveat": "current data has insufficient power",
+      "evidence_grade": "DERIVED (criteria), APPROXIMATELY_TESTABLE (data)"
+    },
+    "Q5_can_molecular_parameters_bridge_to_macroscopic": {
+      "answer": "Absolute K cannot; relative trends may be possible but the error structure analysis is missing",
+      "absolute_K": "NOT_COMPUTABLE, delta(ln K) = 3.19 > 2",
+      "relative_trends": "conditionally feasible because common systematic bias cancels",
+      "after_experimental_calibration": "dG ~ 2-3 kJ/mol gives delta(ln K) ~ 0.8-1.2",
+      "core_gap": "U058 did not establish whether the SMD error is common or metal-specific"
+    }
+  },
+  "limitations": [
+    "Ideal solution (gamma = 1); invalid at 3 M HNO3",
+    "No kinetics; equilibrium only",
+    "NO3 treated as a fixed-activity reservoir; fails at high loading",
+    "T2 passing proves agreement at the tested point only, not global uniqueness",
+    "Zero Type 1 datasets exist, so the strongest test cannot be performed",
+    "The 1970 dataset has only 2 metals, giving very low statistical power for the ratio test",
+    "No loading-perturbation data, so M3 is entirely untested",
+    "Whether relative molecular trends are reliable depends on an unanswered question: is the SMD solvation error common or metal-specific?"
+  ],
+  "recommended_next_work": [
+    {"priority": "HIGH", "task": "run the U056 proposed experiment (27 conditions)", "reason": "the only way to break the logK/nu degeneracy"},
+    {"priority": "HIGH", "task": "add error-structure analysis to U058", "reason": "determines whether R6's relative trends are actually feasible"},
+    {"priority": "MEDIUM", "task": "apply the ratio test to the 1970 data", "reason": "underpowered but would give a preliminary signal"},
+    {"priority": "MEDIUM", "task": "introduce an activity coefficient model (Pitzer/SIT)", "reason": "would test M2's physical origin"},
+    {"priority": "LOW", "task": "multi-metal Gibbs global minimisation", "reason": "currently only 2 metals are handled"}
+  ],
+  "reproducibility": {
+    "all_scripts_deterministic": true,
+    "random_seeds_used": false,
+    "baseline_frozen_with_sha256": true,
+    "baseline_location": "outputs/u31/baseline/",
+    "python": "bundled runtime, numpy + scipy available, no pytest"
+  }
+}

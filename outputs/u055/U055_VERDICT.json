@@ -1,0 +1,24 @@
+{
+  "task": "U055 Unified Gibbs Free Energy Framework",
+  "standard_states": {
+    "aq": "1 M ideal (gamma=1)",
+    "org": "1 M ideal (gamma=1)"
+  },
+  "accounting_rules": {
+    "mu0_contains": "complexation standard free energy (dG_rxn = -RT ln K)",
+    "Gex_contains": "non-ideal mixing only (set to 0 in this version)",
+    "forbidden": "do NOT add coordination interaction in Gex (double counting)"
+  },
+  "species": [
+    "M1_aq",
+    "M2_aq",
+    "H_aq",
+    "NO3_aq",
+    "L_org",
+    "M1L_org",
+    "M2L_org",
+    "HL_org"
+  ],
+  "reactions": 3,
+  "consistency_tests": {
+    "T1": 

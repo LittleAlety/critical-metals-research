@@ -90,6 +90,32 @@ class MultimetalCPFE:
         self.ligand_acid = ligand_acid or (lambda l: 0.0)
         self.ligand_other = ligand_other or (lambda l: 0.0)
 
+        # ★★ U051.2 硬断言：配体数必须非负且至少一个为正。
+        #
+        # 为什么必须是【硬失败】而不是警告：
+        #   response_jacobian 里有 Var_j(ν)/ν̄_j 项（U051.1 修正）。当 ν 变号时
+        #   分母 ν̄_j → 0 而分子 Var_j(ν) ↛ 0 ⇒ 该项发散或爆到巨值。
+        #   但【轻微】变号（如 ν = [2, -0.1]）产生的 Var/ν̄ ≈ 1.16，与
+        #   正常值（ν = [2, 0.1] 时 0.86）【同量级，无法从数值上发现】。
+        #   见 outputs/u051_2/U051_2_VARBAR_SINGULARITY.md。
+        #
+        # 化学依据：ν_{j,s} 是物种 s 携带的配体数。中性配合物 ML_n ⇒ ν = n ≥ 1；
+        #   自由金属 M³⁺ ⇒ ν = 0。负 ν 意味着"该物种释放配体"，
+        #   不对应任何配位化学物种。
+        if not np.all(np.isfinite(self.nu)):
+            raise ValueError("nu contains non-finite values: %s" % self.nu)
+        if np.any(self.nu < 0.0):
+            raise ValueError(
+                "negative ligand number nu = %s. A species cannot release "
+                "ligand; if you are modelling apparent negative nu (proton "
+                "release / ligand hydrolysis), you must restructure the "
+                "equilibrium rather than pass a negative nu, because "
+                "Var(nu)/nu_bar becomes singular (U051.2)." % self.nu)
+        if not np.any(self.nu > 0.0):
+            raise ValueError(
+                "all nu = 0: at least one species must bind ligand, "
+                "otherwise nu_bar = 0 and Var(nu)/nu_bar is undefined.")
+
     # ---------------- 式 1–3 ----------------
     def D_and_nu_bar(self, l: float):
         """返回 (D 数组, ν̄ 数组, 权重 (n_metals,n_states))。"""

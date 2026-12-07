@@ -194,8 +194,18 @@
     "type_4_found": true,
     "type_5_found": true,
     "best_approximation": "ISU Thesis 1970 (Type 2)",
-    "can_support_multi_state_test": false,
-    "testability": "NOT_TESTABLE"
+    "can_support_multi_state_test": "approximate_only",
+    "testability": "APPROXIMATELY_TESTABLE",
+    "testability_original": "NOT_TESTABLE",
+    "testability_correction": {
+      "date": "2026-12-08",
+      "by": "Lead",
+      "reason": "Agent 7 review found this verdict contradicted the package's own type_2 entry ('approximate_only'). The blanket NOT_TESTABLE was justified only for the strongest test (Type 1 metal-feed perturbation), not for all tests. U054's ratio test R_i = (dlnD_i/dlnL_T)/(dlnD_i/dlnH_T) discriminates M1 from M2 using only two perturbation directions and does NOT require Type 1. Applied to the 1970 ternary dataset (Type 2 composition scan + acid 0.35-0.9 M variable), the criterion is computable but statistically underpowered (only 2 metals => only 2 values of R_i).",
+      "correct_grade": "APPROXIMATELY_TESTABLE",
+      "not_supported": "APPROXIMATELY_TESTABLE is NOT SUPPORTED - the test has not been performed and would yield UNCERTAIN at this power",
+      "evidence_file": "outputs/u057/U057_CORRECTION_TESTABILITY.md",
+      "supporting_analysis": "outputs/u054/U054_CROSSOVER_RESOLUTION.md"
+    }
   },
   "recommendations": [
     "Type 1 data is NOT_TESTABLE based on current search",

@@ -1,0 +1,5 @@
+﻿test,passed,detail
+T1_Gibbs_Duhem,True,Sum nu_i mu_i = 0
+T2_phase_equilibrium,False,rel diff = 6.215e-05
+T3_conservation,True,max rel dev = 2.776e-16
+T4_limits,True,monotone=True henry=True

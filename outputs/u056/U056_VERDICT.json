@@ -1,0 +1,214 @@
+{
+  "task": "U056 Identifiability & Experimental Design",
+  "agent": "Agent 4",
+  "timestamp": "2026-12-08T00:56:00+0800",
+  "single_condition_fim": {
+    "M1": {
+      "n_params": 28,
+      "n_observations": 14,
+      "rank": 14,
+      "nullity": 14,
+      "condition_number": "inf",
+      "singular_values_first": [
+        631.0134,
+        631.0134,
+        631.0134,
+        631.0134,
+        631.0134,
+        631.0134,
+        631.0134,
+        631.0134,
+        631.0134,
+        631.0134,
+        631.0134,
+        631.0134,
+        631.0134,
+        631.0134
+      ],
+      "singular_values_remaining": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "interpretation": "logK and nu perfectly correlated (rho = -1.000); cannot estimate both from single D measurement per metal",
+      "degeneracy_mechanism": "FIM rank = n, not 2n; logK and nu are anti-correlated; only combination logK + nu*ln(l) identifiable"
+    },
+    "M2": {
+      "n_params": 56,
+      "n_observations": 14,
+      "rank": 14,
+      "nullity": 42,
+      "condition_number": "inf",
+      "interpretation": "2-state model has worse identifiability; massive degeneracy",
+      "note": "M2 requires protonation state or additional constraints to be identifiable"
+    }
+  },
+  "design_comparison": {
+    "A_metal_feed": {
+      "description": "4 C0 levels: 1uM, 10uM, 100uM, 1mM",
+      "min_conditions_for_full_rank": 2,
+      "info_gain_logdet": 3.4066,
+      "rank": 28,
+      "achieves_full_rank": true,
+      "recommended": true,
+      "mechanism": "Varying C0 changes f_i (loading fractions), creating non-collinear sensitivity directions for logK vs nu"
+    },
+    "B_ligand_conc": {
+      "description": "4 L_T levels: 0.01, 0.05, 0.1, 0.2 M",
+      "min_conditions_for_full_rank": 4,
+      "info_gain_logdet": 80.4374,
+      "rank": 28,
+      "achieves_full_rank": true,
+      "recommended": true,
+      "mechanism": "Varying L_T changes free ligand l, altering nu_bar for multi-state models"
+    },
+    "C_acid": {
+      "description": "Acid variation (M2 only)",
+      "min_conditions_for_full_rank": null,
+      "info_gain_logdet": 0.0,
+      "rank": 14,
+      "achieves_full_rank": false,
+      "recommended": false,
+      "note": "For M1, acid not in model; no information gain"
+    },
+    "D_ligand_structure": {
+      "description": "Ligand structure comparison",
+      "min_conditions_for_full_rank": null,
+      "info_gain_logdet": 80.4374,
+      "rank": 28,
+      "achieves_full_rank": true,
+      "recommended": false,
+      "note": "Not single-condition design; requires multiple experiments per ligand"
+    },
+    "E_organic_phase": {
+      "description": "Organic phase composition",
+      "min_conditions_for_full_rank": null,
+      "info_gain_logdet": 0.0,
+      "rank": 28,
+      "achieves_full_rank": false,
+      "recommended": false,
+      "note": "Requires activity coefficient model; not implemented"
+    },
+    "F_competitive": {
+      "description": "14 single-metal perturbations",
+      "min_conditions_for_full_rank": 14,
+      "info_gain_logdet": -156.4094,
+      "rank": 14,
+      "achieves_full_rank": false,
+      "recommended": false,
+      "note": "Negative information gain; does NOT break degeneracy; competitive effects don't provide orthogonal information"
+    }
+  },
+  "minimum_conditions": {
+    "for_full_rank_M1": 2,
+    "method": "C0 variation (metal feed concentration)",
+    "conditions": [
+      "1 uM",
+      "100 uM"
+    ],
+    "verification": "FIM rank = 28/28 with 2 C0 levels"
+  },
+  "proposed_experiment": {
+    "status": "PROPOSED",
+    "rationale": "U057 confirms no existing dataset has metal feed perturbation; new experiment required",
+    "ligand": "TODGA",
+    "diluent": "n-dodecane",
+    "metals": [
+      "La",
+      "Gd",
+      "Lu"
+    ],
+    "metal_feed_levels_M": [
+      1e-06,
+      1e-05,
+      0.0001
+    ],
+    "ligand_levels_M": [
+      0.05,
+      0.1,
+      0.2
+    ],
+    "acid_M": 7.4,
+    "acid_type": "HNO3",
+    "theta": 1.0,
+    "n_conditions": 27,
+    "expected_identifiable": [
+      "logK_La",
+      "nu_La",
+      "logK_Gd",
+      "nu_Gd",
+      "logK_Lu",
+      "nu_Lu"
+    ],
+    "fim_expected_rank": 6,
+    "measurement": "ICP-MS for D_i",
+    "temperature_C": 22,
+    "contact_time_min": 30
+  },
+  "key_finding": "Minimum 2 conditions (varying metal feed) breaks the logK/nu degeneracy. Single condition FIM rank = n, not 2n. Design A (metal feed) achieves full rank with fewest conditions (2). Design F (competitive) fails to break degeneracy despite 14 conditions.",
+  "cpfe_script_used": "scripts/cpfe_multimetal.py",
+  "cpfe_bugs_fixed": "U051.1: Fixed dF/du denominator (removed self-coupling error) and added Var(nu) term for multi-state models",
+  "_lead_review": {
+    "date": "2026-12-08",
+    "by": "Lead",
+    "independent_verification": {
+      "script": "scripts/u056/u056_verify.py",
+      "single_condition_rank": "14/28 CONFIRMED",
+      "two_condition_rank": "28/28 CONFIRMED",
+      "critical_qualifier": "Full rank holds only for tol <= 1e-8. sigma_15/sigma_1 = 6.2e-7 and sigma_28/sigma_1 = 1.5e-7, i.e. the 14 added directions are 6-7 orders of magnitude weaker than the strongest. At tol = 1e-6 the rank drops back to 14.",
+      "implication": "The statement '2 C0 levels suffice' must be qualified: they suffice in the NOISE-FREE limit only. Practical identification needs a C0 span far larger than 100x, or an orthogonal L_T variation."
+    },
+    "info_gain_bug": {
+      "severity": "METHODOLOGICAL",
+      "script": "scripts/u056/u056_info_gain_fix.py",
+      "doc": "outputs/u056/U056_INFO_GAIN_BUG.md",
+      "symptom": "Design F reported info_gain_logdet = -156.41 (negative information gain), which is mathematically impossible",
+      "root_cause": "logdet used an ABSOLUTE singular-value threshold (s > 1e-10) while FIM entries are O(1e3). This made different designs keep DIFFERENT numbers of terms: baseline kept 14, Design F kept 28 including 14 numerical zeros of order 1e-7, each contributing log(1e-7) ~ -16.",
+      "deeper_problem": "Even with a RELATIVE threshold, Design A still gives info_gain = -93.66, because its rank grows from 14 to 28 and the added directions are extremely weak (sigma_min/sigma_max = 1.1e-7). logdet is a sum over an n-dimensional space, so logdet values from different ranks are NOT comparable.",
+      "affected_claims": [
+        "Design A info_gain = 3.4066 : NOT INTERPRETABLE",
+        "Design B info_gain = 80.4374 : NOT INTERPRETABLE",
+        "Design F info_gain = -156.4094 : NOT INTERPRETABLE",
+        "the inference 'B is better than A because its gain is 24x larger' : DOES NOT HOLD"
+      ],
+      "unaffected_claims": [
+        "single-condition rank 14/28 (confirmed independently)",
+        "two-condition rank 28/28 (confirmed independently)",
+        "Design A and B reach full rank",
+        "Design F cannot break the degeneracy (rank stays 14)",
+        "minimum 2 conditions needed"
+      ],
+      "correct_metrics": {
+        "effective_rank": "Design A: 28/28, Design B: 28/28, Design F: 14/28",
+        "spectral_ratio_sigma_min_over_max": {
+          "baseline": 0.9997,
+          "A_metal_feed": 1.104e-07,
+          "B_ligand_conc": 0.0114,
+          "F_competitive": 0.9996
+        },
+        "interpretation": "B is still qualitatively better than A (spectral ratio 1.1e-2 vs 1.1e-7), but the reason is conditioning, not logdet."
+      }
+    },
+    "experimental_design_recommendation": {
+      "original_C0_levels_M": [
+        1e-06,
+        1e-05,
+        0.0001
+      ],
+      "original_span": "100x",
+      "suggested_revision": "extend to 1e-6 .. 1e-3 (1000x) or rely on the orthogonal L_T variation (0.05, 0.1, 0.2 M) which already gives sigma_min/sigma_max = 1.1e-2",
+      "caveat": "This is a numerical-analysis recommendation on an idealised model; real noise structure, matrix effects and activity coefficients will change these numbers."
+    }
+  }
+}

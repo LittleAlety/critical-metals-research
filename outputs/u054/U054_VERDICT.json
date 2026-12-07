@@ -74,7 +74,7 @@
   "key_findings": [
     "Rank bound rank(J) ≤ q is PROVEN under complete mediation",
     "For lanthanide-DGA extraction, q=2 (M2) is the minimum viable model",
-    "M1 (q=1) is falsified by any acid-induced crossover in selectivity",
+    "M1 (q=1) is NOT falsified by acid-induced crossover — M1 predicts crossover too (l* = exp[-ln(K1/K2)/(nu1-nu2)]); the correct discriminator is whether l* MOVES with acid, and the cleanest operational form is the ratio test R_i = (dlnD_i/dlnL_T)/(dlnD_i/dlnH_T): R_i is metal-independent for M1 (rank 1) but metal-dependent for M2 (rank 2)",
     "M3 (q=3) requires empirical justification via loading-dependent data",
     "Non-ideal aqueous activity at 3 M HNO3 is the most likely rank violation mechanism",
     "The decisive experimental test is acid-dependent crossover of metal pairs"

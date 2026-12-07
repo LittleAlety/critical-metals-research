@@ -159,7 +159,42 @@ D_i = K_ex · a_L³ · (activity corrections)
 - D_i vs a_H at constant total extractant must be monotonic (no non-monotonic acid effects).
 - The "acid response function" f(a_H) = ∂ln D_i/∂ln a_H must be identical for all metals (up to scaling by K_ex).
 
-**Critical test**: If two metals show **crossover** in extraction efficiency as a function of acid concentration, M2 is falsified (direct acid effect on metal specificity exists).
+**Critical test (CORRECTED 2026-12-08)**: The original statement here was **wrong**.
+It claimed "crossover falsifies M2". In fact **M1 also predicts crossover**, because
+`ln D_i = ln K_i + ν_i ln l` is a straight line in `ln l`, so
+`Δ = ln(K1/K2) + (ν1−ν2)·ln l` has a unique root
+`l* = exp[−ln(K1/K2)/(ν1−ν2)]`.
+
+**The correct discriminator is whether `l*` can be MOVED, not whether crossover exists:**
+
+| Model | `l*` | Movable by acid? |
+|---|---|---|
+| **M1** | `exp[−ln(K1/K2)/(ν1−ν2)]` | **NO** — a fixed number |
+| **M2** | `exp{−[ln(K1/K2) + (m1−m2)ln(h/h0)]/(ν1−ν2)}` | **YES** — shifts with `h` |
+
+**Equivalent, cleaner, experimentally accessible form — the RATIO TEST:**
+
+```
+R_i = (∂lnD_i/∂lnL_T) / (∂lnD_i/∂lnH_T)
+```
+
+| Model | `R_i` | Measurable meaning |
+|---|---|---|
+| **M1 (rank 1)** | `A/B` | **independent of i** — all metals share one R |
+| **M2 (rank 2)** | `ν_i A/(ν_i B + m_i)` | **varies with i** |
+
+Verified numerically (`scripts/u054/u054_ratio_test.py`):
+M1 gives `R₁ = R₂ = −1.07675288` (relative difference **6.1e−11**);
+M2 gives `R₁ = −1.2270`, `R₂ = −0.9906` (relative difference **1.9e−1**).
+
+**Why the ratio test matters**: it requires only **two perturbation directions**
+(ligand and acid), **not** a Type ① metal-feed perturbation. This is why U057's
+blanket `NOT_TESTABLE` is too strong — see `U054_CROSSOVER_RESOLUTION.md` §5.
+
+**Caveat**: in the baseline regime used here (`L_T = 0.1 M`, `K₁/K₂ = e^0.8`,
+`ν₁−ν₂ = 0.6`), `l* = 0.264 M > L_T`, so **neither** model actually crosses over
+inside the physical window. The `l*`-mobility criterion therefore cannot be
+tested by "find the crossover point"; only the ratio test is usable there.
 
 ---
 
@@ -358,7 +393,7 @@ and the data support M_{q+1} against M_q.
 1. Fit M1 and M2 to a training set (e.g., data at fixed loading).
 2. Predict a held-out set where acid concentration varies.
 3. If M1 and M2 give **identical predictions** (within error), M2 adds no predictive power.
-4. If M2 predicts acid-induced crossover that M1 misses, M2 is justified.
+4. If M2 predicts **a movable `l*`** (or equivalently a metal-dependent `R_i`) that M1 cannot, M2 is justified. **Note: "predicts crossover" is NOT such a criterion** — M1 predicts crossover too (see §2.2 corrected test).
 
 **Mathematical condition**:
 

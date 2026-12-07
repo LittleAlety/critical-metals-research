@@ -1,0 +1,24 @@
+{
+  "u051_1_jacobian_fix": {
+    "verdict": "CONFIRMED",
+    "reason": "Independent IFT derivation confirms denominator should not contain ε_j-dependent terms. Var(ν)/ν̄ term is mathematically correct. Independent FD verification shows 10% error → 1e-10 improvement. Fix is structurally correct, not numerically coincidental."
+  },
+  "u054_rank_theory": {
+    "verdict": "CONFIRMED_WITH_ERROR",
+    "reason": "Rank bound proof is correct. However, Agent 2 has a critical typo: states crossover falsifies M2, but crossover actually supports M2 and falsifies M1. M2 has independent predictive power through protonation mechanism. Recommendation for M2 is reasonable but may be excessive for U040 (7.4 M HNO₃ saturates protonation)."
+  },
+  "u057_data_verdict": {
+    "verdict": "PARTIALLY_CONFIRMED",
+    "reason": "Taxonomy logic is sound. 1970 thesis correctly classified as Type ②. However, 'NOT_TESTABLE' is overstated; should be 'APPROXIMATELY_TESTABLE' with Type ② data as proxy. Search log methodology is shallow (many rate-limited queries). Agent 5's own data contradicts strongest claim."
+  },
+  "contradictions_found": [
+    "Agent 2 (U054): Crossover falsifies M2 — should say crossover SUPPORTS M2, falsifies M1",
+    "Agent 5 (U057): 'NOT_TESTABLE' contradicts own finding of Type ② data (1970 thesis)",
+    "Agent 5 (U057): 1970 thesis has acid variable (Type ④ element) but classified as pure Type ②"
+  ],
+  "counterexamples_found": [
+    "When ν̄ → 0 due to cancellation (e.g., ν=[2,-2]), Var(ν)/ν̄ diverges even with 1e-300 protection. Model assumes ν > 0 always, but this edge case should be guarded by assertion.",
+    "M2 protonation mechanism adds independent predictive power: M1 predicts NO acid crossover, M2 predicts crossover possible. This is falsifiable and has independent content.",
+    "At high loading (C0=0.05 M), old Jacobian error reaches 10.6%. This is not a 'numerical artifact' but a structural bug — the self-coupling term creates j-dependent denominators."
+  ]
+}
