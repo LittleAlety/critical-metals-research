@@ -1,6 +1,6 @@
 source,doi,year,response_records,response_types,ligands,metals,acid_condition,diluent,temperature,condition_status,primary_inference
 Liu-Zhao-Harbin,10.1039/D1RA07020G,2022,14,ligand_order,LII,14 Ln(III),HNO3 concentration not specified in Fig.4 caption,40/60 n-octanol/kerosene,not stated,PARTIAL,metal dependence within one ligand/source
-Mowafy-Alshammari-Mohamed,10.1080/07366299.2021.1925002,2022,4,ligand_order,DiBD2DGA,La Pr Nd Dy,HCl medium; numeric molarity not stated in Fig.8 caption,75/25 n-dodecane/n-octanol,25±0.5 C,PARTIAL,metal dependence within one ligand/source
+Mowafy-Alshammari-Mohamed,10.1080/07366299.2021.1925002,2021 (online; 2022 issue),4,ligand_order,DiBD2DGA,La Pr Nd Dy,HCl medium; numeric molarity not stated in Fig.8 caption,75/25 n-dodecane/n-octanol,25±0.5 C,PARTIAL,metal dependence within one ligand/source
 Zhao-Harbin-CIAE,10.1016/j.net.2024.103379,2025,12,ligand_order,alpha/beta branched DGA,La Pr Eu Tb Er Yb,HNO3 3M per repo record; ligand concentration field conflicts with slope scan,40/60 n-octanol/kerosene,25 C,QUARANTINED,not used in pooled inference pending original condition recheck
 Tokheim-Kelly-Nash,10.1007/s10967-020-07368-2,2020,13,ligand_order + acid_order,7 DGA ligands,Eu(III),HNO3 1.004M for Table2; acid intervals for Fig8,5/10% 1-octanol/n-dodecane,not fully stated,PARTIAL,ligand and acid response within source
 Ravi-DAE,10.1007/s10967-012-1905-9,2013,3,ligand_order,3 DGA ligands,Am(III),HNO3 fixed value for Fig.5 not recorded,n-dodecane no modifier,298 K,PARTIAL,ligand dependence in actinide comparator only
