@@ -1,0 +1,316 @@
+{
+  "status": "EXPLORATORY",
+  "source": {
+    "doi": "10.1080/07366299.2021.1925002",
+    "author": "Mowafy et al.",
+    "section": "Effect of DiBD2DGA concentration, Fig 8; Table 3",
+    "acid_concentration_for_slope": "UNKNOWN in retrieved caption/text; do not assume 2 M",
+    "ligand": "DiBD2DGA (diisobutyl-didodecyl DGA)",
+    "medium": "HCl; 75 vol% n-dodecane / 25 vol% n-octanol; 25 +/- 0.5 C",
+    "reported_slopes": [
+      {
+        "metal": "La",
+        "n": 2.1,
+        "printed_pm": 0.13,
+        "uncertainty_definition": "UNVERIFIED"
+      },
+      {
+        "metal": "Pr",
+        "n": 2.17,
+        "printed_pm": 0.11,
+        "uncertainty_definition": "UNVERIFIED"
+      },
+      {
+        "metal": "Nd",
+        "n": 2.14,
+        "printed_pm": 0.12,
+        "uncertainty_definition": "UNVERIFIED"
+      },
+      {
+        "metal": "Dy",
+        "n": 2.82,
+        "printed_pm": 0.15,
+        "uncertainty_definition": "UNVERIFIED"
+      }
+    ]
+  },
+  "pairs": [
+    {
+      "pair": "Pr/La",
+      "delta_n": 0.06999999999999984,
+      "fold_2": 1.0497166836230671,
+      "fold_5": 1.11925205464431,
+      "fold_2_printed_pm_box": [
+        0.8888426811665701,
+        1.2397076999389864
+      ],
+      "delta_printed_pm_box": [
+        -0.17000000000000015,
+        0.30999999999999983
+      ]
+    },
+    {
+      "pair": "Nd/La",
+      "delta_n": 0.040000000000000036,
+      "fold_2": 1.0281138266560665,
+      "fold_5": 1.0664949422083674,
+      "fold_2_printed_pm_box": [
+        0.8645372313078652,
+        1.2226402776920686
+      ],
+      "delta_printed_pm_box": [
+        -0.20999999999999996,
+        0.29000000000000004
+      ]
+    },
+    {
+      "pair": "Nd/Pr",
+      "delta_n": -0.029999999999999805,
+      "fold_2": 0.9794202975869271,
+      "fold_5": 0.9528639574821165,
+      "fold_2_printed_pm_box": [
+        0.8350879194283695,
+        1.148698354997035
+      ],
+      "delta_printed_pm_box": [
+        -0.2599999999999998,
+        0.20000000000000018
+      ]
+    },
+    {
+      "pair": "Dy/La",
+      "delta_n": 0.7199999999999998,
+      "fold_2": 1.647182034535146,
+      "fold_5": 3.1860926676381527,
+      "fold_2_printed_pm_box": [
+        1.3566043274476716,
+        1.9999999999999998
+      ],
+      "delta_printed_pm_box": [
+        0.4399999999999997,
+        0.9999999999999998
+      ]
+    },
+    {
+      "pair": "Dy/Pr",
+      "delta_n": 0.6499999999999999,
+      "fold_2": 1.5691681957935013,
+      "fold_5": 2.8466265971257645,
+      "fold_2_printed_pm_box": [
+        1.3103934038583631,
+        1.8790454984280234
+      ],
+      "delta_printed_pm_box": [
+        0.3899999999999999,
+        0.9099999999999999
+      ]
+    },
+    {
+      "pair": "Dy/Nd",
+      "delta_n": 0.6799999999999997,
+      "fold_2": 1.6021397551792438,
+      "fold_5": 2.98744282934974,
+      "fold_2_printed_pm_box": [
+        1.3286858140965112,
+        1.9318726578496908
+      ],
+      "delta_printed_pm_box": [
+        0.4099999999999997,
+        0.9499999999999997
+      ]
+    }
+  ],
+  "acid_table": {
+    "acid_M": 2,
+    "results": [
+      {
+        "acid": "HCl",
+        "reported_SF": {
+          "Pr/La": 10.8,
+          "Nd/La": 19.7,
+          "Dy/La": 60.5,
+          "Nd/Pr": 1.8,
+          "Dy/Pr": 5.6,
+          "Dy/Nd": 3.1
+        },
+        "log10_alpha_La": [
+          1.0334237554869496,
+          1.294466226161593,
+          1.7817553746524688
+        ],
+        "closure_log10_error": [
+          0.0057699655713371175,
+          0.00014359215931870282,
+          -0.0040725453433967315
+        ]
+      },
+      {
+        "acid": "HNO3",
+        "reported_SF": {
+          "Pr/La": 14.1,
+          "Nd/La": 23.6,
+          "Dy/La": 31.5,
+          "Nd/Pr": 1.7,
+          "Dy/Pr": 2.2,
+          "Dy/Nd": 1.3
+        },
+        "log10_alpha_La": [
+          1.14921911265538,
+          1.3729120029701067,
+          1.4983105537896004
+        ],
+        "closure_log10_error": [
+          -0.006756031063547181,
+          0.006668760312014425,
+          0.011455198512657166
+        ]
+      },
+      {
+        "acid": "H2SO4",
+        "reported_SF": {
+          "Pr/La": 7.3,
+          "Nd/La": 12.3,
+          "Dy/La": 31.6,
+          "Nd/Pr": 1.7,
+          "Dy/Pr": 4.3,
+          "Dy/Nd": 2.6
+        },
+        "log10_alpha_La": [
+          0.8633228601204559,
+          1.089905111439398,
+          1.4996870826184039
+        ],
+        "closure_log10_error": [
+          -0.003866670059331864,
+          0.0028957669183614825,
+          -0.005191376791812143
+        ]
+      }
+    ],
+    "notes": "Use current ligand entries only; omit superscript a/b literature comparison values. Table 3 and Fig 8 not assumed same conditions. No rank test across acid types."
+  },
+  "zhao": {
+    "status": "AXIS_AND_FIT_INTERVAL_UNVERIFIED",
+    "comparisons": [
+      {
+        "ligand": "Lᴵ",
+        "slopes": [
+          {
+            "metal": "La",
+            "n": 2.31
+          },
+          {
+            "metal": "Pr",
+            "n": 1.94
+          },
+          {
+            "metal": "Eu",
+            "n": 2.03
+          },
+          {
+            "metal": "Tb",
+            "n": 2.03
+          },
+          {
+            "metal": "Er",
+            "n": 2.09
+          },
+          {
+            "metal": "Yb",
+            "n": 2.11
+          }
+        ],
+        "pair_vs_La": [
+          {
+            "metal": "Pr",
+            "delta": -0.3700000000000001,
+            "fold_2": 0.7737824967711949
+          },
+          {
+            "metal": "Eu",
+            "delta": -0.28000000000000025,
+            "fold_2": 0.823591017267573
+          },
+          {
+            "metal": "Tb",
+            "delta": -0.28000000000000025,
+            "fold_2": 0.823591017267573
+          },
+          {
+            "metal": "Er",
+            "delta": -0.2200000000000002,
+            "fold_2": 0.8585654364377536
+          },
+          {
+            "metal": "Yb",
+            "delta": -0.20000000000000018,
+            "fold_2": 0.870550563296124
+          }
+        ]
+      },
+      {
+        "ligand": "Lᴵᴵ",
+        "slopes": [
+          {
+            "metal": "La",
+            "n": 1.76
+          },
+          {
+            "metal": "Pr",
+            "n": 2.01
+          },
+          {
+            "metal": "Eu",
+            "n": 2.04
+          },
+          {
+            "metal": "Tb",
+            "n": 2.01
+          },
+          {
+            "metal": "Er",
+            "n": 2.02
+          },
+          {
+            "metal": "Yb",
+            "n": 2.03
+          }
+        ],
+        "pair_vs_La": [
+          {
+            "metal": "Pr",
+            "delta": 0.24999999999999978,
+            "fold_2": 1.1892071150027208
+          },
+          {
+            "metal": "Eu",
+            "delta": 0.28,
+            "fold_2": 1.214194884395047
+          },
+          {
+            "metal": "Tb",
+            "delta": 0.24999999999999978,
+            "fold_2": 1.1892071150027208
+          },
+          {
+            "metal": "Er",
+            "delta": 0.26,
+            "fold_2": 1.1974787046189286
+          },
+          {
+            "metal": "Yb",
+            "delta": 0.2699999999999998,
+            "fold_2": 1.2058078276907602
+          }
+        ]
+      }
+    ]
+  },
+  "checks": "5 assertions passed",
+  "limitations": [
+    "Slope-based factors conditional on constant slopes over concentration change; no extrapolation asserted.",
+    "Printed +/- intervals are sensitivity boxes, not confidence intervals; covariance and statistical definition unknown.",
+    "Not direct species stoichiometry or proof of multi-state response. No local Jacobian from incompatible acid conditions.",
+    "Mowafy2014 Table 2 and Figures 5–7 full numerical data still unavailable; source abstract/captions verified."
+  ]
+}
