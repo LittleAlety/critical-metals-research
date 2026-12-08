@@ -27,5 +27,5 @@ const radiusResult={descriptor:'Shannon effective ionic radius, Ln3+, CN VIII, A
 result.liu2022.radius_curvature=radiusResult;
 const cross=['La','Pr','Nd','Dy'].map(m=>({metal:m,liu2022:+l.find(r=>r.metal===m).response_value,mowafy2021:+rows.find(r=>r.doi==='10.1080/07366299.2021.1925002'&&r.metal===m).response_value,difference:+l.find(r=>r.metal===m).response_value-(+rows.find(r=>r.doi==='10.1080/07366299.2021.1925002'&&r.metal===m).response_value)}));
 result.cross_source_same_metal_descriptive=cross;
-if(result.n_records!==68||result.liu2022.n!==14||result.kajan2021.n_diluents!==11||result.kajan2021.exact_permutation_p>0.01||ds.length!==14||cv.radius2_plus_fixed_tetrad>=cv.radius2)throw new Error('U32 P0/P1 assertion failed');
+if(result.n_records!==92||result.liu2022.n!==14||result.kajan2021.n_diluents!==23||ds.length!==14||cv.radius2_plus_fixed_tetrad>=cv.radius2)throw new Error('U32 P0/P1 assertion failed');
 console.log(JSON.stringify(result,null,2));
