@@ -6,7 +6,7 @@ Status: PARTIAL EXECUTION; exploratory statistical evidence only. Baseline branc
 
 This package separates ligand-order slopes (d log D / d log[L]) from acid-order slopes (d log D / d log[acid]); they are not pooled. A slope is an apparent response exponent and is not automatically a coordination number. Source rows with unresolved conditions remain quarantined. Cross-paper rows are not treated as independent replicates merely because they have different data rows.
 
-The 68 records cover six papers: Liu 2022 (14 Ln slopes), Mowafy 2021 (4 Ln slopes), Zhao 2025 (12 rows quarantined for a condition-field conflict), Tokheim 2020 (7 Eu ligand slopes + 6 acid-range slopes), Ravi 2013 (3 Am slopes), Kajan 2021 (46 Eu/Am slopes across all 23 diluents).
+The 92 records cover six papers: Liu 2022 (14 Ln slopes), Mowafy 2021 (4 Ln slopes), Zhao 2025 (12 rows quarantined for a condition-field conflict), Tokheim 2020 (7 Eu ligand slopes + 6 acid-range slopes), Ravi 2013 (3 Am slopes), Kajan 2021 (46 Eu/Am slopes across all 23 diluents).
 
 ## P0 — Mowafy 2014 recovery
 
@@ -24,7 +24,7 @@ From Fig.4 regression equations (public full article PDF, printed p.792), 14 slo
 
 For four common metals, Liu2022 LII minus Mowafy2021 DiBD2DGA slope differences are La −0.258, Pr −0.212, Nd +0.723, Dy +0.089. The similar La/Pr and Dy values but large Nd discrepancy show that a universal n(Z) curve is not reproduced across these two studies. This is not a matched-condition validation: ligands, acid, diluent and fixed acidity differ or are incompletely reported. It is a useful contradiction to a universal metal-only law.
 
-### Kajan 2021: clear metal × diluent interaction
+### Kajan 2021: metal × diluent-family pattern, with a concentration-window confound
 
 For the same TODGA at 4 M HNO3, the full Table 3 provides 23 diluents (46 paired Eu/Am slopes): five alkanes, six primary alcohols, six secondary alcohols and six secondary ketones. Mean n(Eu)−n(Am): alkanes 0.020; primary alcohols 0.468; secondary alcohols 0.353; secondary ketones 0.480. This is a strong reported metal×diluent-family pattern. However, concentration designs differ by family: alkanes use 1/2/5 mmol L−1 TODGA, while the polar diluents use 5/20/40 mmol L−1. The class contrast is therefore confounded with the ligand-concentration window and cannot be interpreted as a causal diluent-only effect without common-range refitting. No population p-value is claimed. The source's Table 3 reports uncertainties as two standard deviations. Full 23-diluent values are transcribed in kajan2021_table3_full.csv from https://doi.org/10.1039/D1RA07534A.
 
