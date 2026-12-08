@@ -5,7 +5,8 @@
     "PLAN_E/g04_tokheim2020/tokheim2020_acidity_slopes.csv": "94a616854c1a47db073998cdfa722f61d4cabe60",
     "PLAN_E/g05_tokheim_stoich/tokheim2020_table2_stoich.csv": "2ac785ecc1ab468de921e45b848150c007eed93f",
     "PLAN_E/g11_ravi2012/ravi2012_fig5_slopes.csv": "304c3bee45c9fb099f353251e8a5a7cb9e0199e8",
-    "PLAN_E/g108_kajan_diluent/kajan_slopes.csv": "fef521083e69532e914f5ddedef2c06cc4f01689"
+    "PLAN_E/g108_kajan_diluent/kajan_slopes.csv": "fef521083e69532e914f5ddedef2c06cc4f01689",
+    "chemistry/notes/shannon_radii.md": "fb994f263b0744236cf24e663aee968bdf0a7b3b"
   },
   "record_counts": {
     "total": 68,
@@ -37,7 +38,27 @@
       "linear_Z_RMSE": 0.2968757,
       "three_band_step_RMSE": 0.0705724,
       "step_RMSE_reduction": 0.7624,
-      "Spearman_Z": 0.7406593
+      "Spearman_Z": 0.7406593,
+      "radius_curvature": {
+        "n": 14,
+        "shannon_CN8_ionic_radius_A_range": [
+          0.977,
+          1.16
+        ],
+        "Pearson_radius_vs_n": -0.8300643,
+        "LOOCV_RMSE": {
+          "Z_linear": 0.3503254,
+          "Z_quadratic": 0.2407952,
+          "Z_cubic": 0.2736931,
+          "radius_linear": 0.3153961,
+          "radius_quadratic": 0.2230869,
+          "radius_cubic": 0.3290299,
+          "Z_quadratic_plus_fixed_tetrad": 0.2183475,
+          "radius_quadratic_plus_fixed_tetrad": 0.1898534
+        },
+        "fixed_tetrad_template_improvement_vs_radius_quadratic": 0.148965,
+        "warning": "exploratory; fixed tetrad basis not pre-registered for these slope data; CN8 solid-state descriptor not solution coordination"
+      }
     },
     "kajan2021": {
       "diluents": 11,
@@ -119,7 +140,33 @@
           "n": 3
         }
       ]
-    }
+    },
+    "cross_source_same_metal_descriptive": [
+      {
+        "metal": "La",
+        "Liu2022": 1.8423,
+        "Mowafy2021": 2.1,
+        "difference": -0.2577
+      },
+      {
+        "metal": "Pr",
+        "Liu2022": 1.9578,
+        "Mowafy2021": 2.17,
+        "difference": -0.2122
+      },
+      {
+        "metal": "Nd",
+        "Liu2022": 2.8625,
+        "Mowafy2021": 2.14,
+        "difference": 0.7225
+      },
+      {
+        "metal": "Dy",
+        "Liu2022": 2.9093,
+        "Mowafy2021": 2.82,
+        "difference": 0.0893
+      }
+    ]
   },
   "limits": [
     "Zhao 2025 rows quarantined pending condition reconciliation",
