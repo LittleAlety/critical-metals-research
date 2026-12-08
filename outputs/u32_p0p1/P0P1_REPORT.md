@@ -1,0 +1,55 @@
+# U3.2 P0/P1 immediate research package (2026-12-08)
+
+Status: PARTIAL EXECUTION; exploratory statistical evidence only. Baseline branch commit d2a5dbcffc85e8a4823334ab293635c4bea986c9. No DFT, MD, HPC, or main-branch changes.
+
+## Scope and data discipline
+
+This package separates ligand-order slopes (d log D / d log[L]) from acid-order slopes (d log D / d log[acid]); they are not pooled. A slope is an apparent response exponent and is not automatically a coordination number. Source rows with unresolved conditions remain quarantined. Cross-paper rows are not treated as independent replicates merely because they have different data rows.
+
+The 68 records cover six papers: Liu 2022 (14 Ln slopes), Mowafy 2021 (4 Ln slopes), Zhao 2025 (12 rows quarantined for a condition-field conflict), Tokheim 2020 (7 Eu ligand slopes + 6 acid-range slopes), Ravi 2013 (3 Am slopes), Kajan 2021 (22 Eu/Am slopes across 11 diluents).
+
+## P0 — Mowafy 2014 recovery
+
+The existence of concentration scans is confirmed; numeric restoration is not complete. Existing tracked files contain MOWAFY_AUDIT.md, MOWAFY_CONDITION_VERIFY.md, page2_raw.txt, page3_raw.txt, and scripts that point to a local Windows PDF path. They establish Fig.5 La, Fig.6 Nd, Fig.7 Eu scans in toluene at 25±0.5 C with HNO3=1,3,5 M, and Table 2 slope analysis for La/Nd/Eu at multiple acidities. However the original PDF and printed p.22 image (Table 2 + Figs.5–7) are absent from the tracked manifest; no numeric Table2 cells or plot coordinates are present. The extraction template and gap register were created. No plot values were invented. To finish P0, the exact 7-page PDF or high-resolution printed p.22 scan must be supplied with its SHA256.
+
+Important separation: Table 1 and Figs.5–7 use toluene; Fig.4 uses n-dodecane with 0.12 M TODGA/0.1 M TDDGA. Do not merge Fig.4 into the Table1/Fig5-7 series.
+
+## P1 — within-source interactions and curvature
+
+### Liu 2022 LII: apparent ligand-order exponent is not constant across Ln
+
+From Fig.4 regression equations (public full article PDF, printed p.792), 14 slopes span 1.8423–3.1698. Group means: La–Pr 1.8875 (3 metals); Nd 2.8625 (single metal); Sm–Lu 3.0624 (10 metals). A single linear trend against Z has RMSE 0.2969; a three-band descriptive step model (La–Pr / Nd / Sm–Lu) has RMSE 0.0706, a 76.2% reduction in within-panel residual RMSE. This is a descriptive shape diagnostic, not a pre-registered changepoint test: bands were selected after seeing the series and slope coefficient uncertainties are not supplied. Shannon CN-VIII radius is highly collinear with Z here; it cannot independently identify the cause. Do not infer a discrete physical coordination-state transition solely from this pattern.
+
+### Kajan 2021: clear metal × diluent interaction
+
+For the same TODGA and 4 M HNO3 at 298 K, compute paired n(Eu)−n(Am) across 11 diluents. Mean difference is 0.020 in five alkanes and 0.353 in six secondary alcohols; difference-in-differences 0.333. Exact permutation over the 11 observed diluents (5-vs-6 partition) gives p=0.00216. This is a strong within-study interaction signal, not a population-wide effect estimate; diluent panel is small and fixed. Crucially, n is not a universal ligand constant independent of solvent.
+
+### Mowafy 2021: metal dependence, but no universal atomic-number law
+
+DiBD2DGA slopes: La 2.10±0.13, Pr 2.17±0.11, Nd 2.14±0.12, Dy 2.82±0.15. Mean La/Pr/Nd = 2.137; Dy is 0.683 higher. The paper's Fig.8 caption does not state numeric HCl molarity; retain as HCl-medium only. This resembles a light/heavy contrast but does not match Liu2022 exactly (Liu2022 Nd already 2.8625), so the pattern is not universal across ligands/conditions.
+
+### Tokheim 2020: acid response depends on ligand
+
+For Eu, reported logD-vs-log[HNO3] slopes rise from low to high acid by 1.1 (DOpyrDGA), 2.2 (DOpipDGA), and 5.4 (DOmorDGA). These are acid-order slopes, not ligand-order n. The large DOmorDGA response is source-attributed to acid-induced structural change/aggregation; retain this as the authors' interpretation, not an independently established mechanism. Table 2 ligand-order n for Eu across seven ligands ranges 2.93–3.36 (mean 3.159).
+
+### Zhao 2025: condition-conflicted; quarantined
+
+Twelve alpha/beta branch slopes are preserved, but not used in primary pooled inference: the repository condition record lists a fixed [L]=0.02 M while the reported result is a ligand-concentration slope. The exact concentration range/condition needs source-level reconciliation. Descriptively, alpha-minus-beta slope difference is +0.55 for La and close to zero for the other five metals; this could be a metal×branch interaction, but the condition conflict blocks inference.
+
+### Ravi 2013: actinide comparator only
+
+Am slopes: DHDODGA 4; D2DODGA 3; D3DODGA 3. Useful evidence that ligand structure changes apparent slope, but Am is not Ln, and the fixed acid molarity of the Fig.5 slope fit is not recorded in current evidence. Not pooled with Ln rows.
+
+## Global model identifiability
+
+A global model such as n = mu + metal + ligand + acid + diluent + interactions is not identifiable from this assembled database: source panels are incomplete, factor combinations are not crossed, and some source conditions are unknown or quarantined. Estimable now are within-source contrasts: Kajan metal×diluent, Tokheim ligand×acid segment, and Zhao metal×branch (after condition repair). Cross-source validation is not a valid held-out test until at least one ligand/metal/acid/diluent combination is replicated across independent source groups under matching conditions.
+
+## Reproducibility
+
+- slope_response_dataset.csv: normalized 68-row table, including quarantined records and explicit missingness.
+- source_condition_matrix.csv: source-level design coverage.
+- analysis.json: results and input blob hashes.
+- screen.cjs: Node.js >=18 reproducibility script. Run from repository root: node outputs/u32_p0p1/screen.cjs.
+- mowafy2014_pending_extraction_template.csv: empty numeric slots for the missing original table/figures; deliberately no guessed values.
+
+Core checks enforced in script: 68 total rows, 14 Liu slopes, 11 Kajan diluents, Kajan exact permutation p<0.01, and separation of acid-order from ligand-order responses. Global manifest/evidence-ledger integration is deferred until reviewer verification and P0 source restoration.
