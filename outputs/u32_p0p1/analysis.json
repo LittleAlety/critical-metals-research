@@ -6,7 +6,9 @@
     "PLAN_E/g05_tokheim_stoich/tokheim2020_table2_stoich.csv": "2ac785ecc1ab468de921e45b848150c007eed93f",
     "PLAN_E/g11_ravi2012/ravi2012_fig5_slopes.csv": "304c3bee45c9fb099f353251e8a5a7cb9e0199e8",
     "PLAN_E/g108_kajan_diluent/kajan_slopes.csv": "fef521083e69532e914f5ddedef2c06cc4f01689",
-    "chemistry/notes/shannon_radii.md": "fb994f263b0744236cf24e663aee968bdf0a7b3b"
+    "chemistry/notes/shannon_radii.md": "fb994f263b0744236cf24e663aee968bdf0a7b3b",
+    "outputs/u32_p0p1/kajan2021_table3_full.csv": "e56e90c531a35c9f8dbe06e94fc6dc28dc507009",
+    "outputs/u32_p0p1/metal_descriptors.csv": "988d001a48cb9688ded1c943cea3e67b263a5f09"
   },
   "record_counts": {
     "total": 92,
@@ -69,30 +71,31 @@
           "class": "alkane",
           "n": 5,
           "mean": 0.02,
-          "ligand_concentration_mmol_L": "1,2,5"
+          "concentration_window_mmol_L": "1,2,5"
         },
         {
-          "class": "primary alcohol",
+          "class": "primary_alcohol",
           "n": 6,
           "mean": 0.4683333,
-          "ligand_concentration_mmol_L": "5,20,40"
+          "concentration_window_mmol_L": "5,20,40"
         },
         {
-          "class": "secondary alcohol",
+          "class": "secondary_alcohol",
           "n": 6,
           "mean": 0.3533333,
-          "ligand_concentration_mmol_L": "5,20,40"
+          "concentration_window_mmol_L": "5,20,40"
         },
         {
-          "class": "secondary ketone",
+          "class": "secondary_ketone",
           "n": 6,
           "mean": 0.48,
-          "ligand_concentration_mmol_L": "5,20,40"
+          "concentration_window_mmol_L": "5,20,40"
         }
       ],
-      "polar_minus_alkane_mean_difference": 0.4138889,
-      "uncertainty": "Table 3 says ± values are two standard deviations",
-      "limitation": "diluent family is confounded with TODGA concentration range (alkanes 1/2/5; polar families 5/20/40 mmol/L), so class contrast is descriptive and not a causal solvent-only effect"
+      "polar_mean": 0.4338889,
+      "polar_minus_alkane": 0.4138889,
+      "uncertainty": "Table 3 caption: ± values are two standard deviations",
+      "confound": "TODGA concentration ranges differ by diluent family; no causal diluent-only interpretation or pooled p-value"
     },
     "mowafy2021": {
       "LaPrNd_mean_n": 2.1366667,
