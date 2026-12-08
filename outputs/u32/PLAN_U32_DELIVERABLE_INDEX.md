@@ -1,6 +1,6 @@
 # PLAN U 3.2 交付物索引
 
-**生成**：2026-12-08T12:25:19+08:00
+**生成**：2026-12-08T12:38:15+08:00
 
 **基线**：`3a71d24` / tree `0bc72b2`
 
@@ -202,6 +202,7 @@
 - `u32_restore_gates.py`
 - `u32_scaffold.py`
 - `u32_update_board.py`
+- `u32_verify_remote.py`
 
 ### `scripts/u059/`
 
