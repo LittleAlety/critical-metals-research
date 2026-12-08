@@ -1,0 +1,46 @@
+.... 
+>-.. 
+>-
+1-
+a:: 
+<l 
+....J 
+0 
+~ 
+Q 
+·z 
+<l 
+(!) 
+a:: 
+0 
+....J 
+~ 
+~ 
+0.01 
+46 
+[0.4 MOLE H+ I LITER] A 
+-
+0.9 
+* 
+PURE Nd, YNd 
+TOTAL INTERACTION 
+EFFECT flYT 
+IDEAL BEHAVIOR 
+NO INTERACTION 
+0.00 .....____., _ 
+__.__.....____~___., _ 
+__.__..........__~___.-~ 
+0.0 
+0.1 
+0.2 0.3 
+0.4 0.5 
+0.6 
+0.7 
+0.8 0.9 
+1.0 
+[MOLE 
+FRACTION OF Sm, XsmiXT] A 
+Figure 5. 
+Total lanthanide concentration in the organic phase 
+for the system SmC1 3-NdC1 3-HCl-H20-l M D2EHPA-
+Amsco at ~ ~ 0.64 M 

@@ -1,0 +1,10 @@
+reaction_id,equation,status,element_mismatches,left_charge,right_charge
+R_DGA_1,M³⁺ + 3 L(org) + 3 NO₃⁻ ⇌ ML₃·3NO₃(org),ELEMENT_FAIL,M:1/0,2,0
+R_DGA_HL,H⁺ + L(org) ⇌ HL(org),CHARGE_FAIL,,1,0
+R_D2EHPA_1,M³⁺ + 3 HL(org) ⇌ ML₃(org) + 3 H⁺(aq),CHARGE_FAIL,,3,1
+R_D2EHPA_2,M³⁺ + 3/2 H₂L₂(org) ⇌ ML₃(org) + 3 H⁺(aq),ELEMENT_FAIL,H:12/3,3,1
+R_D2EHPA_HL_Dimerization,2 HL(org) ⇌ H₂L₂(org),ELEMENT_FAIL,H:2/0,0,0
+R_D2EHPA_Metal_Dependent_Stoichiometry,M³⁺ + 2 HL(org) ⇌ ML₂(org) + 2 H⁺(aq) + H₂O(org),ELEMENT_FAIL,O:0/2,3,1
+R_CYCLE_DGA_D2EHPA,M³⁺ + 3 L_DGA(org) + 3 HL_D2EHPA(org) ⇌ ML₃_DGA(org) + 3 HL_DGA(org) + 3 L_D2EHPA(org),ELEMENT_FAIL,H:6/9,3,0
+R_SAME_FAMILY_DGA,M¹³⁺ + 3 L(org) ⇌ M¹³⁺L₃(org),PASS,,3,3
+R_SAME_FAMILY_D2EHPA,M³⁺ + 3 HL(org) ⇌ ML₃(org) + 3 H⁺(aq),CHARGE_FAIL,,3,1

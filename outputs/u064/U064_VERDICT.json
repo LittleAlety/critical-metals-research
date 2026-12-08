@@ -1,0 +1,45 @@
+{
+  "agent": "Agent F – U064 First-Round Empirical Validation",
+  "work_package": "U064",
+  "date": "2026-12-08",
+  "status": "PREREGISTRATION_COMPLETE – EMPIRICAL_VALIDATION_BLOCKED",
+  "deliverables": [
+    "PREREGISTRATION_R.md",
+    "PREREGISTRATION_E.md",
+    "PREREGISTRATION_I.md",
+    "GATE_DECISION.json",
+    "U064_VERDICT.json"
+  ],
+  "branch_status": {
+    "G64-R": {
+      "status": "BLOCKED",
+      "requires": ["G59", "G60"],
+      "reason": "G59纠错 + G60响应均PENDING，无独立测试来源"
+    },
+    "G64-E": {
+      "status": "BLOCKED",
+      "requires": ["G59", "G61"],
+      "reason": "G59纠错 + G61差分均PENDING，仅回顾性分析"
+    },
+    "G64-I": {
+      "status": "BLOCKED",
+      "requires": ["G59", "G62"],
+      "reason": "G59纠错 + G62辨识均PENDING，样本量不足"
+    }
+  },
+  "key_limitations": {
+    "known_answers": "1970s数据为已知答案，仅能称回顾性/预先固定再分析，不能称盲测",
+    "no_independent_sources": "当前无真正独立未见来源，仅DEPENDENT组",
+    "sample_size": "独立批次组不足，功效分析显示统计功效不足",
+    "historical_U053": "维持原状态，不因新编号自动解锁",
+    "data_leakage_risk": "Liu2020与Liu2022为DEPENDENT，不能作为独立样本"
+  },
+  "preregistration_frozen": true,
+  "frozen_date": "2026-12-08",
+  "unlock_conditions": {
+    "G64-R": "G59 + G60 满足后提交 FROZEN_PREDICTIONS_R.csv",
+    "G64-E": "G59 + G61 满足后提交 FROZEN_PREDICTIONS_E.csv",
+    "G64-I": "G59 + G62 满足后提交 FROZEN_PREDICTIONS_I.csv"
+  },
+  "verdict": "PREREGISTRATION_COMPLETE – NO_PSEUDO_PREDICTIONS_GENERATED"
+}

@@ -1,0 +1,8 @@
+item,shareable_within_family,shareable_across_family,reason
+thermodynamic_principle,YES,YES_MANDATORY,Gibbs minimisation + mass action + conservation are laws
+acid_order_m,YES,NO,DGA ~0 (indirect) vs D2EHPA ~-3 (direct proton release)
+nitrate_order_s,YES,NO,DGA ~+3 vs D2EHPA ~0
+ligand_order_nu,APPROX,NO,neutral n~3 vs acidic ~6 monomers via dimer
+metal_specific_part_of_K,NO,NO,metal-ligand specificity
+lanthanide_contraction_trend,YES,YES,monotone trend shareable; slope/intercept not
+error_structure_rho,MAYBE,MUST_VERIFY_SEPARATELY,cannot assume one family rho applies to another

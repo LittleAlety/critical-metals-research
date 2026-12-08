@@ -1,0 +1,15 @@
+test_cpfe_against_independent_solve (test_reference.ReferenceTests.test_cpfe_against_independent_solve) ... ok
+test_difference_error (test_reference.ReferenceTests.test_difference_error) ... ok
+test_information_gain_no_increment (test_reference.ReferenceTests.test_information_gain_no_increment) ... ok
+test_information_gain_rank_change (test_reference.ReferenceTests.test_information_gain_rank_change) ... ok
+test_invalid_inputs (test_reference.ReferenceTests.test_invalid_inputs) ... ok
+test_ligand_limit (test_reference.ReferenceTests.test_ligand_limit) ... ok
+test_moment_bound_random (test_reference.ReferenceTests.test_moment_bound_random) ... ok
+test_nonzero_direct_term_no_rank_increase (test_reference.ReferenceTests.test_nonzero_direct_term_no_rank_increase) ... ok
+test_rank_two (test_reference.ReferenceTests.test_rank_two) ... ok
+test_zero_mean (test_reference.ReferenceTests.test_zero_mean) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.018s
+
+OK

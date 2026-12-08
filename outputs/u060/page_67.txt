@@ -1,0 +1,30 @@
+50 
+attraction in the binary system are the same as in the single-
+component system for both phases. 
+In other words, there are no 
+interaction or synergistic effects present in the binary system. 
+From the actual data in Figures 5 and 6, however, it is noted 
+that the experimental YT deviates from linearity. 
+The differ-
+ence between the experimental value and the corresponding value 
+on the straight line, 6YT' is a measure of the total interaction 
+effect. 
+Once 6YT is known under the conditions of the system, 
+then the total organic concentration may be calculated as 
+follows: 
+(40) 
+The data obtained at a total aqueous concentration, XT' . 
+of approximately 0.64 M represents the concentration at which 
+extraction is near a maximum for· any one acidity. ·This is 
+observed from the cec1 3 equilibrium data curves in Figure 1 and 
+also in previous work (16) for the equilibrium data of NdC1 3 
+and smc13 • 
+At the above ~' where extraction is a maximum, it 
+is expected that the interaction effects, 6YT, will also be a 
+maximum for·any x8m;~ and any acidity H+. 
+A comparison 
+between the total interaction effects in Figures 5 and 6 
+indicates that the above expectation is true. 
+From either. 
+Figure 5 or 6, it is also observed that at any constant x8m/XT' 
+the deviation from linearily becomes less as the acidity 

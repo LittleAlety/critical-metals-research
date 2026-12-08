@@ -1,0 +1,5 @@
+quantity,value,verdict
+corr_lnl_lnH,-0.999675,COLLINEAR
+design_condition_number,3.092e+03,OK
+can_test_rank_1_from_acid_scan_only,FALSE,BLOCKED_BY_DESIGN
+needs_composition_direction,TRUE,required for 2D support

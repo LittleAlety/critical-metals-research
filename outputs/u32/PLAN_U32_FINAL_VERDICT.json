@@ -1,0 +1,461 @@
+{
+  "plan": "PLAN U 3.2",
+  "title": "Differential Thermodynamics and Collective Response Theory",
+  "date": "2026-12-08",
+  "baseline": {
+    "remote_main_sha": "3a71d24fc8d0207731b60fc64c044045da0d77a5",
+    "remote_tree_sha": "0bc72b292a40450dc4e845307062fbe33b92595f",
+    "reference_commit_confirmed_latest": true,
+    "frozen_at": "2026-12-08T11:16:54+08:00"
+  },
+  "overall_verdict": "PARTIAL",
+  "five_axis_verdict": {
+    "engineering_completeness": {
+      "verdict": "PARTIAL",
+      "detail": "6 work packages delivered and adjudicated; 10 required deliverables present; 232 files checksummed; 46 scripts all executable. BUT: the independent reviewer produced only a PARTIAL review (6 calculation items, no per-package verdicts) and explicitly states it is not a complete independent review. All 7 agents ended in TIMEOUT at some point; U061 was a Lead fallback."
+    },
+    "mathematical_correctness": {
+      "verdict": "PASS_WITH_CORRECTIONS",
+      "detail": "M01-M12 all adjudicated; 12/12 regression tests pass after Lead fixed 2 implementation defects"
+    },
+    "computational_validation": {
+      "verdict": "COMPUTATIONALLY_SUPPORTED",
+      "detail": "Three new conclusions each have reproducible scripts and numbers"
+    },
+    "experimental_support": {
+      "verdict": "NONE",
+      "detail": "NO new experimental evidence this round. All conclusions are mathematical or numerical. The 1970 dataset is a KNOWN answer and can only be a retrospective re-analysis."
+    },
+    "cross_family_prediction": {
+      "verdict": "DERIVED",
+      "detail": "Structural analysis only; no empirical test"
+    }
+  },
+  "explicit_refusal": "This report must NOT be described as PARTIALLY_SUPPORTED or higher. The core physical question (are more than one state variable needed) remains NOT_TESTED, now refined to BLOCKED_BY_DESIGN.",
+  "new_findings": [
+    {
+      "id": "N1",
+      "claim": "Relative selectivity is NOT automatically more predictable than absolute K",
+      "detail": "sigma(Delta_ij) = sigma*sqrt(2(1-rho)). At rho=0 the relative error is 1.4142x LARGER than the absolute error, and direction accuracy is only 57% (Monte Carlo n=20000). Relative trends are better only when rho > 0.5.",
+      "impact": "OVERTURNS an implicit U3.1 assumption",
+      "evidence_grade": "COMPUTATIONALLY_SUPPORTED",
+      "evidence": [
+        "outputs/u061/LEAD_RELATIVE_VS_ABSOLUTE.md",
+        "outputs/u061/LEAD_RELATIVE_VS_ABSOLUTE.csv"
+      ],
+      "reproduce": "python scripts/u061/u061_lead_relative_vs_absolute.py"
+    },
+    {
+      "id": "N2",
+      "claim": "Ligand concentration gradient is 5288-3.1e8 times better than metal feed gradient",
+      "detail": "Equal-span comparison with the real CPFE model (14 metals). Mechanism: C0 can only LOWER free ligand l and has a hard upper bound; L_T is the direct control variable. To raise l by 50%, C0 would have to be negative (no solution).",
+      "impact": "CORRECTS U056's recommendation of 'C0 span >> 100x'",
+      "evidence_grade": "COMPUTATIONALLY_SUPPORTED",
+      "evidence": [
+        "outputs/u062/LEAD_FAIR_COMPARISON.csv",
+        "outputs/u062/LEAD_DESIGN_COMPARISON_SUPPLEMENT.csv"
+      ],
+      "reproduce": "python scripts/u062/u062_lead_fair_comparison.py"
+    },
+    {
+      "id": "N3",
+      "claim": "The 1970 acid scan ALONE cannot discriminate M1 from M2",
+      "detail": "Power is 0.103 even at sigma=0.01. Root cause is design, not noise: corr(ln l, ln H) = -0.999675, design matrix condition number 3.09e3. The second-minor test needs two independent directions; an acid scan provides only one.",
+      "impact": "REFINES U057's 'APPROXIMATELY_TESTABLE' to BLOCKED_BY_DESIGN",
+      "evidence_grade": "COMPUTATIONALLY_SUPPORTED (negative result)",
+      "evidence": [
+        "outputs/u060/POWER_SIMULATION.csv",
+        "outputs/u060/DESIGN_SUPPORT.csv"
+      ],
+      "reproduce": "python scripts/u060/u060_lead_power_simulation.py"
+    },
+    {
+      "id": "N4",
+      "claim": "U3.1's statement 'Var/nu_bar -> 0 for nu=[0,3]' is wrong; it is -> 3",
+      "detail": "nu_bar = 3*w2, Var = 9*w1*w2, so Var/nu_bar = 3*w1 -> 3 as w1 -> 1. General bound: Var/nu_bar <= nu_max - nu_bar.",
+      "impact": "CORRECTS an actual error in U3.1 (outputs/u051_2). Errata appended without overwriting history.",
+      "evidence_grade": "PROVEN",
+      "evidence": [
+        "outputs/u059/LEAD_CORE_COUNTEREXAMPLES.csv",
+        "outputs/u051_2/U051_2_VARBAR_SINGULARITY.md"
+      ],
+      "reproduce": "python scripts/u059/u059_lead_core_counterexamples.py"
+    },
+    {
+      "id": "N5",
+      "claim": "U059's original delivery had 3 tests that never executed (ERROR) and 1 false FAIL, not reported by the agent",
+      "detail": "3 ERROR = missing 'from scipy.optimize import brentq'. 1 FAIL = fixed FD step h=1e-5 for the multi-state case; step scan shows h=1e-2 gives rel=2.2e-5 (575x better), so it was a numerical issue, not a model error. After fixes: 12 PASS / 0 FAIL / 0 ERROR.",
+      "impact": "Acceptance finding; shows why 'files exist' is not acceptance",
+      "evidence_grade": "DESCRIPTIVE",
+      "evidence": [
+        "outputs/u059/U059_LEAD_ACCEPTANCE.md"
+      ],
+      "reproduce": "python scripts/u059/u059_math_audit.py"
+    },
+    {
+      "id": "N6",
+      "claim": "RETRACTED: D01/EHEHPA was claimed to reject rank-1. This is withdrawn. What remains is only that a 2D test would need data where the concentration levels share a common pH window, which D01 does not provide.",
+      "detail": "Second minors of the response matrix are non-zero (+3.17, -1.25, -4.05) with mixed signs. Zero-model calibrated: p<=0.001 at all sigma from 0.01 to 0.30. Window robustness 5/5. Artifact ratio vs true rank-1 synthetic data is 3.75x to 113x.",
+      "impact": "First data-driven challenge to the rank-1 assumption. G64-R moves from BLOCKED_BY_DESIGN to PARTIAL_EVIDENCE_EXPLORATORY.",
+      "evidence_grade": "RETRACTED",
+      "evidence": [
+        "outputs/u32/MAJOR_FINDING_D01_RANK_TEST.md",
+        "outputs/u060/D01_RANK_TEST.csv",
+        "outputs/u060/D01_FALSIFICATION.csv"
+      ],
+      "reproduce": "python scripts/u060/u060_lead_d01_rank_test.py",
+      "caveat": "No error column; no temperature/diluent/phase-ratio columns; only 1 ligand, 3 metals; retrospective. MUST NOT be written as \"proven that multistate is needed\".",
+      "RETRACTED": true,
+      "retraction_reason": "pH ranges of the three concentration levels do not overlap and the levels come from different source figures; strict re-test finds no group with >=2 common metals. The earlier rejection was a splicing artifact."
+    }
+  ],
+  "core_questions": {
+    "Q1_need_more_than_one_state_variable": {
+      "answer": "CANNOT_DETERMINE",
+      "refined_status": "BLOCKED_BY_DESIGN",
+      "detail": "After retracting the D01 claim: the 1970 acid scan has one direction only, and the D01 multi-concentration groups do not share an overlapping pH window (so they cannot form a 2D support either). No dataset in the repository currently supports the second-minor test.",
+      "evidence_grade": "NOT_TESTED / BLOCKED_BY_DESIGN"
+    },
+    "Q2_is_relative_free_energy_more_reliable": {
+      "answer": "NOT_AUTOMATICALLY",
+      "condition": "rho > 0.5 for precision; SNR > 2 for ordering",
+      "detail": "At rho=0 relative is 1.4142x worse and direction accuracy is 57%. rho >= 0.9508 reproduced (analytic 0.950767, numeric root 0.950767281250, diff 0.0e+00), but that is a SENSITIVITY threshold, not a measurement.",
+      "evidence_grade": "DERIVED + COMPUTATIONALLY_SUPPORTED; rho itself NOT_IDENTIFIABLE"
+    },
+    "Q3_how_do_conditions_constrain_identifiability": {
+      "answer": "LIGAND_GRADIENT_IS_THE_KEY",
+      "detail": "L_T dominates C0 at every span tested (2x to 1000x); at 2 conditions the spectral ratio improves 6.9e4x and the condition number drops from 6.5e6 to 93.9.",
+      "evidence_grade": "COMPUTATIONALLY_SUPPORTED"
+    },
+    "Q4_can_families_share_thermodynamics": {
+      "answer": "PRINCIPLE_YES_REACTIONS_AND_PARAMETERS_NO",
+      "detail": "Both obey Gibbs minimisation + mass action + conservation. But m (acid order) ~0 for DGA vs ~-3 for D2EHPA; s (nitrate) ~+3 vs 0; nu ~3 vs ~6 monomers. K's metal-dependent part is metal-ligand specific.",
+      "evidence_grade": "DERIVED"
+    },
+    "Q5_any_independent_predictive_success": {
+      "answer": "NO",
+      "detail": "All three validation branches are BLOCKED. The 1970 data is a known answer and cannot be a blind test.",
+      "evidence_grade": "NOT_TESTED"
+    }
+  },
+  "gates": {
+    "G0": {
+      "status": "PASS",
+      "detail": "Baseline frozen: commit 3a71d24, tree 0bc72b2, 16 key inputs hashed"
+    },
+    "G59": {
+      "status": "PASS_WITH_CORRECTIONS",
+      "detail": "M01-M12 adjudicated; 12/12 tests pass after Lead fixed missing brentq import and fixed FD step size"
+    },
+    "G60": {
+      "status": "PARTIAL",
+      "detail": "Source verified real (3752649 bytes, 133 pages, SHA256 3ed2426...). Table 8 located at p82 and directly gives per-metal concentrations. OCR reconstruction BLOCKED_BY_OCR. Design support insufficient."
+    },
+    "G61": {
+      "status": "PARTIAL",
+      "detail": "Lead fallback delivered (agent timed out). 7.9 quantity definition UNKNOWN; rho NOT_IDENTIFIABLE; no paired benchmark data; no HPC job submitted."
+    },
+    "G62": {
+      "status": "PARTIAL",
+      "detail": "Methods complete (FIM spectrum, profile likelihood, design comparison). No real ligand gradient data in repository. Lead supplemented the missing L_T design comparison."
+    },
+    "G63": {
+      "status": "PARTIAL",
+      "detail": "Files complete. Lead supplied REAL verifications: Gibbs-Duhem (11 tests incl. 5 counterexamples, all pass) and rank bound (13 tests incl. 6 counterexamples). But 2 of 9 reactions remain element/charge unbalanced (R_D2EHPA_Metal_Dependent_Stoichiometry, R_CYCLE_DGA_D2EHPA), the agent's own verification script was a pseudo-verification (returns q<=q), and its report numbers do not match its code output."
+    },
+    "G64-R": {
+      "status": "BLOCKED_BY_DESIGN",
+      "detail": "An earlier EXPLORATORY claim has been RETRACTED by the Lead. The D01/EHEHPA \"2D support\" was a splicing artifact: the three concentrations cover non-overlapping pH ranges (0.0236 M: +0.45..+0.91; 0.5 and 1.0 M: -0.60..0.00) and come from different source figures. Under strict criteria no D01 group qualifies (needs pH overlap AND >=2 common metals with >=3 pH points each). The original acid-scan-only limitation therefore stands."
+    },
+    "G64-E": {
+      "status": "BLOCKED",
+      "detail": "rho NOT_IDENTIFIABLE (no paired benchmark). 7.9 quantity definition UNKNOWN. Even with G61 complete, if rho cannot be shown > 0.5 the grade cannot exceed EXPLORATORY."
+    },
+    "G64-I": {
+      "status": "BLOCKED_BY_DATA",
+      "detail": "No real L_T gradient in repo. Methods complete, data missing."
+    }
+  },
+  "agent_execution": {
+    "required_model": "AICLUB DeepSeek V4.1 Flash for all non-Lead members",
+    "sidecar_roster_records": "aiclub/deepseek-v4.1-flash for every member",
+    "team_overview_shows": "workbuddy-global/deepseek-v4.1-flash-sg (display-layer alias)",
+    "list_subagent_models_aiclub": "not allowed for this Session",
+    "honest_disclosure": "The sidecar roster is the authoritative assignment record and it names aiclub/deepseek-v4.1-flash. The aiclub route cannot be independently queried from the Lead session. Both names refer to DeepSeek V4.1 Flash. Recorded rather than silently relabelled.",
+    "members_delivered": {
+      "A_u059": "delivered 6/6, but 3 tests were ERROR and 1 false FAIL (Lead fixed)",
+      "B_u060": "delivered partial",
+      "C_u061": "TIMED OUT, no delivery, Lead fell back",
+      "D_u062": "delivered 7/7 but omitted L_T design comparison",
+      "E_u063": "delivered",
+      "F_u064": "delivered 5/5, but its BLOCKED rationale (G59 incomplete) was stale",
+      "G_reviewer": "started, not yet complete"
+    }
+  },
+  "counts": {
+    "new_claims_with_evidence": 20,
+    "blockers_recorded": 8,
+    "regression_tests_executed": 12,
+    "regression_tests_failing": 0,
+    "independent_experimental_sources": 0,
+    "new_experimental_datasets": 0,
+    "hpc_jobs_submitted": 0,
+    "dft_calculations_completed": 0,
+    "conclusions_rejected_or_corrected": 8,
+    "note": "These counts are reported so that file count is NOT used as a proxy for research progress.",
+    "scan_inventory_files_scanned": 468,
+    "datasets_with_gradients": 156,
+    "type1_datasets_confirmed": 0,
+    "retracted_claims": 1
+  },
+  "blockers": [
+    {
+      "id": "B32-01",
+      "item": "G60 per-metal D from 1970 Table 8",
+      "status": "BLOCKED_BY_OCR",
+      "reason": "11 OCR noise tokens; column misalignment accumulates"
+    },
+    {
+      "id": "B32-02",
+      "item": "G64-R response dimension test",
+      "status": "BLOCKED_BY_DESIGN",
+      "reason": "acid scan gives one direction only"
+    },
+    {
+      "id": "B32-03",
+      "item": "G64-E relative free energy test",
+      "status": "BLOCKED",
+      "reason": "G61 incomplete + rho unknown"
+    },
+    {
+      "id": "B32-04",
+      "item": "G64-I condition transfer test",
+      "status": "BLOCKED",
+      "reason": "no independent unseen source"
+    },
+    {
+      "id": "B32-05",
+      "item": "7.9 kJ/mol quantity definition",
+      "status": "NOT_VERIFIED",
+      "reason": "U058 gave no reference and no error type"
+    },
+    {
+      "id": "B32-06",
+      "item": "measured error correlation rho",
+      "status": "NOT_IDENTIFIABLE",
+      "reason": "no paired benchmark data in repository"
+    },
+    {
+      "id": "B32-07",
+      "item": "Type 1 metal-feed perturbation data",
+      "status": "BLOCKED_BY_DATA",
+      "reason": "0 datasets"
+    },
+    {
+      "id": "B32-08",
+      "item": "HPC / DFT calculations",
+      "status": "NOT_STARTED",
+      "reason": "availability and authorization not verified; no production job submitted"
+    }
+  ],
+  "next_steps": [
+    {
+      "priority": "HIGH",
+      "task": "Find ligand-concentration (L_T) gradient data at the same ligand and conditions",
+      "reason": "only route with a 6.9e4x identifiability improvement"
+    },
+    {
+      "priority": "HIGH",
+      "task": "Verify the 7.9 kJ/mol quantity definition in U058",
+      "reason": "decides whether rho >= 0.557 or 0.951 is required"
+    },
+    {
+      "priority": "HIGH",
+      "task": "Find data with BOTH a composition direction AND an acid direction",
+      "reason": "the only design that can test the rank-1 hypothesis"
+    },
+    {
+      "priority": "MEDIUM",
+      "task": "High-resolution render + manual cell-by-cell check of 1970 Table 8",
+      "reason": "only worth doing if composition-direction data also exists"
+    },
+    {
+      "priority": "MEDIUM",
+      "task": "Introduce Pitzer/SIT activity model",
+      "reason": "test M2's physical origin"
+    },
+    {
+      "priority": "LOW",
+      "task": "HPC/DFT preflight",
+      "reason": "authorization and quota must be confirmed first"
+    }
+  ],
+  "reviewer": {
+    "started": true,
+    "completed": true,
+    "status": "PARTIAL",
+    "member": "u32-reviewer",
+    "actual_model": "aiclub/deepseek-v4.1-flash",
+    "baseline_for_review": "3a71d24 / 0bc72b2",
+    "script_executed": true,
+    "results": {
+      "M06": "CONFIRMED",
+      "M01": "CONFIRMED_WITH_CAVEAT",
+      "M04": "CONFIRMED",
+      "M08": "CONFIRMED",
+      "rho_star": "FAIL -> Lead adjudicates REVIEWER_ERROR (unit mismatch R=8.314 J vs 7.9 kJ)",
+      "gradient_ratio": "PARTIALLY_CONFIRMED -> Lead adjudicates VALID_CONCERN"
+    },
+    "scoreboard": {
+      "reviewer_items": 6,
+      "accepted": 4,
+      "valid_concern": 1,
+      "reviewer_error": 1
+    },
+    "not_covered": [
+      "No per-package verdicts for U059-U064",
+      "No independent verification of the D01 rank-1 retraction",
+      "No independent recomputation of the U063 reaction balance",
+      "No verification of the U063 pseudo-verification finding",
+      "No input-hash verification"
+    ],
+    "consequence": "The reviewer positively confirmed four mathematics items (M06, M01, M04, M08) and found one valid concern (gradient ratio drops to 93.8 at high loading). It did not review the six work packages individually. Therefore: the mathematical corrections have partial external corroboration; the gate decisions and the U063/U060 adjudications rest on Lead self-assessment only.",
+    "note": "Reviewer DID execute its own script (not a rubber stamp): 4 items confirmed, 1 valid concern found (sensitivity ratio drops to 93.8 at high loading, now in the Lead report), 1 reviewer unit error.",
+    "artifacts_produced": [
+      "independent_calculations.json (1086B)",
+      "independent_calculations.py (9908B)",
+      "REVIEW_VERDICT.json (1133B)",
+      "REVIEW_SUMMARY.md (426B)"
+    ],
+    "reviewer_own_statement": "Six independent calculations executed. No per-package verdicts produced. This is a partial review, not a complete independent review of the six work packages."
+  },
+  "u064_adjudication": {
+    "agent_claimed": "all three branches BLOCKED because \"G59 pending\"",
+    "lead_verified": "G59 is PASS_WITH_CORRECTIONS (12 PASS / 0 FAIL). The agent premise was stale.",
+    "corrected_blockers": {
+      "G64-R": "BLOCKED_BY_DESIGN (design dimensionality, not sample size)",
+      "G64-E": "BLOCKED (rho not identifiable)",
+      "G64-I": "BLOCKED_BY_DATA (no L_T gradient)"
+    },
+    "agent_work_kept": [
+      "three preregistrations complete",
+      "no pseudo-predictions generated",
+      "1970 labelled retrospective",
+      "Liu2020/Liu2022 labelled DEPENDENT",
+      "U053 kept locked"
+    ],
+    "lesson": "Gate decisions must be based on MEASURED state, not on assumptions made at task start.",
+    "file": "outputs/u064/U064_LEAD_ADJUDICATION.md"
+  },
+  "u062_adjudication": {
+    "status": "PARTIAL_ACCEPTED_WITH_LEAD_CORRECTION",
+    "agent_numbers_verified": {
+      "LT_2level_sigma_ratio": {
+        "agent": "1.1e-02",
+        "lead": "1.0655e-02",
+        "agree": true
+      },
+      "C0_2level_sigma_ratio": {
+        "agent": "1.5e-07",
+        "lead": "1.5396e-07",
+        "agree": true
+      },
+      "LT_3level_sigma_ratio": {
+        "agent": "2.8e-02",
+        "lead": "2.8286e-02",
+        "agree": true
+      },
+      "note": "two independent implementations agree to 1-3% at 2/3/5 levels"
+    },
+    "agent_errors_corrected": [
+      "SCAN_INVENTORY.csv had only 7 rows copied from U057 and never scanned D01; Lead rebuilt it (468 CSVs scanned, 156 datasets with gradients)",
+      "Agent conclusion 5 \"ligand gradient does not exist in the training set\" is WRONG: Lead found 12 datasets with ligand gradients (up to 23 levels)",
+      "Lead initial regex scan produced 9 false-positive Type-1 candidates; all 9 excluded on inspection (4 cross-literature aggregates, 2 missing files, 2 project numerical verification files, 1 project metadata). Conclusion \"no Type 1\" therefore STANDS."
+    ],
+    "lead_supplements": [
+      "LEAD_FIM_SPECTRUM_LT.csv: 280 rows = 10 designs x 28 singular values (agent only did C0)",
+      "condition number spans 6 orders of magnitude: C0_2level 6.495e6 vs LT_27level 6.793"
+    ],
+    "lesson": "An agent report SUMMARY can be less reliable than its DATA FILES. Acceptance must read CSV/JSON contents, not report prose. Separately: regex scanning only produces CANDIDATES, never conclusions.",
+    "type3_recount": {
+      "lead_had_claimed": 12,
+      "actual_independent_datasets": 1,
+      "breakdown": {
+        "PROJECT_METADATA": 6,
+        "DERIVED_FROM_D01": 3,
+        "DEPRECATED": 2,
+        "PRIMARY_MEASUREMENT": 1
+      },
+      "note": "Lead's earlier \"12 datasets with ligand gradients\" was inflated by the same false-positive pattern as the Type-1 scan: file/column name matches produced candidates and Lead treated candidates as conclusions. Only D01 is a real measurement; the rest are its derived tables, project metadata, or deprecated files.",
+      "agent_conclusion_actually_right": "Type 3 = BLOCKED_BY_DATA is substantively correct, but the REASON differs: not \"no ligand concentration column\" (D01 has 18 levels) but \"the levels cannot form a usable gradient (pH ranges do not overlap, most groups have only 1 metal)\".",
+      "lesson": "A right conclusion with a wrong reason is fragile: the wrong reason gets reused."
+    }
+  },
+  "u063_adjudication": {
+    "status": "PARTIAL_ACCEPTED_WITH_LEAD_REPAIR",
+    "rounds_attempted": 3,
+    "agent_never_corrected": true,
+    "reaction_audit_final": {
+      "method": "STRUCTURED species definitions (element composition + charge per species) => machine-verifiable",
+      "n_reactions": 9,
+      "n_balanced": 7,
+      "n_fail": 2,
+      "pass": [
+        "R_DGA_1",
+        "R_DGA_HL",
+        "R_D2EHPA_1",
+        "R_D2EHPA_2",
+        "R_D2EHPA_HL_Dimerization",
+        "R_SAME_FAMILY_DGA",
+        "R_SAME_FAMILY_D2EHPA"
+      ],
+      "fail": {
+        "R_D2EHPA_Metal_Dependent_Stoichiometry": "charge +3 vs +2; H 2 vs 4; O 0 vs 1 (H2O appears with no oxygen source)",
+        "R_CYCLE_DGA_D2EHPA": "charge +3 vs 0; L_DGA 3 vs 6 (missing anion)"
+      },
+      "format_issues": {
+        "R_SAME_FAMILY_DGA": "original M^13+ is a typo for M^3+; product is the CATION ML3^3+",
+        "R_SAME_FAMILY_D2EHPA": "identical to R_D2EHPA_1 (duplicate)"
+      },
+      "lead_corrected_own_error": "In LEAD_REACTION_MANUAL_AUDIT.md I wrongly marked R_DGA_1, R_D2EHPA_1 and R_D2EHPA_2 as NEEDS_CHARGE_ANNOTATION. They are in fact balanced. My text parser had failed (ML3.3NO3 swallowed the M; H2L2 double counted) and I had let the tool failure contaminate the judgement. Corrected here.",
+      "file": "outputs/u063/LEAD_REACTION_FINAL_VERDICT.md"
+    },
+    "pseudo_verification_confirmed": {
+      "agent_function": "rank_bound_verification(model,q) returns q <= bounds[model] i.e. q<=q, always True",
+      "lead_counter_test": {
+        "M1_q0_wrong": "agent True / lead False",
+        "M2_q1_wrong": "agent True / lead False",
+        "M3_q2_wrong": "agent True / lead False"
+      },
+      "lead_replacement": "scripts/u063/u063_lead_real_rank_verify.py (13 tests, 6 counterexamples, all pass)"
+    },
+    "lead_repair_artifacts": [
+      "outputs/u063/REACTION_REGISTRY_STRUCTURED.json",
+      "outputs/u063/REACTION_REGISTRY_FIXED.csv",
+      "scripts/u063/u063_lead_structured_registry.py",
+      "scripts/u063/u063_lead_real_rank_verify.py"
+    ],
+    "cross_agent_dependency_warning": "U061 REACTION_CYCLES.csv cites R_CYCLE_DGA_D2EHPA, which is charge-unbalanced (+3 vs 0). The U061 differential cycle therefore cannot use it as-is. An error in one work package propagates to another; cross-dependencies must be re-checked at integration.",
+    "lesson": "A verification function whose two sides come from the same table is not a verification. Acceptance must run it on a DELIBERATELY WRONG input and confirm it FAILS.",
+    "lead_gibbs_duhem": {
+      "script": "scripts/u063/u063_lead_gibbs_duhem.py",
+      "tests": 11,
+      "counterexamples": 5,
+      "all_pass": true,
+      "key_finding": "The defect model mu_i^ex = A*x_i cancels EXACTLY at equimolar composition (x=0.5), so a test suite using only equimolar points would MISS the violation. Counterexamples must use non-equimolar compositions.",
+      "residual_vs_analytic": -1.0,
+      "note": "residual matches the analytic |A[x_j(1-x_j) - sum x_i^2]|/RT to -1.0000 (sign from abs)"
+    }
+  },
+  "self_retraction": {
+    "date": "2026-12-08",
+    "what": "Retracted the claim that D01/EHEHPA rejects rank-1",
+    "why": "Lead failed to check (a) whether the concentration levels share a common pH window and (b) whether they come from the same source. Both failed. The condition number 6.16 looked good because the splicing removed the pH overlap that would have exposed the confound.",
+    "lesson": "Do not accept a design just because a surface metric (condition number) looks good. First verify that the underlying variables actually overlap across the levels being compared.",
+    "strict_artifacts": [
+      "outputs/u060/D01_STRICT_SUPPORT.csv",
+      "outputs/u060/D01_RANK_TEST_STRICT.csv",
+      "outputs/u061/D01_ERROR_AND_CORRECTION.md"
+    ]
+  }
+}

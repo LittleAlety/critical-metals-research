@@ -1,0 +1,77 @@
+{
+  "audit_id": "U059",
+  "agent": "Agent A: Math Corrections Audit",
+  "baseline_commit": "3a71d24",
+  "timestamp": "2026-12-08T11:18:00+08:00",
+  "gate": "G59",
+  "status": "COMPLETE",
+  "summary": {
+    "total_corrections": 12,
+    "tested": 12,
+    "passed": 12,
+    "failed": 0
+  },
+  "corrections": {
+    "M01": {
+      "status": "CORRECTED",
+      "type": "LOGICAL"
+    },
+    "M02": {
+      "status": "REFUTED",
+      "type": "INTERPRETATION"
+    },
+    "M03": {
+      "status": "CORRECTED",
+      "type": "CONDITION"
+    },
+    "M04": {
+      "status": "REFUTED_AS_SUFFICIENT",
+      "type": "LOGICAL"
+    },
+    "M05": {
+      "status": "REFUTED",
+      "type": "COMPUTABILITY"
+    },
+    "M06": {
+      "status": "REFUTED",
+      "type": "ASYMPTOTIC"
+    },
+    "M07": {
+      "status": "CORRECTED",
+      "type": "FORMULA"
+    },
+    "M08": {
+      "status": "REFUTED",
+      "type": "STATISTICAL"
+    },
+    "M09": {
+      "status": "CORRECTED",
+      "type": "INTERPRETATION"
+    },
+    "M10": {
+      "status": "CORRECTED",
+      "type": "INTERPRETATION"
+    },
+    "M11": {
+      "status": "REFUTED",
+      "type": "DEFINITION"
+    },
+    "M12": {
+      "status": "CORRECTED",
+      "type": "ATTRIBUTION"
+    }
+  },
+  "key_findings": [
+    "M01: Rank>q implies direct term exists, but converse is false",
+    "M02: Rank 1 means single direction, not isotropic response",
+    "M06: Var/mean -> 3 as w2->0, not 0; bound is nu_max - mean",
+    "M07: Full derivative verified with FD for L_T=0, theta=2, multi-state",
+    "M08: Non-nested pseudo-determinant comparison invalid; 7/20 negative gains"
+  ],
+  "counterexamples": [
+    "M01: C=AB outer product gives rank<=q despite C!=0",
+    "M02: u=[1,2,0.5], v=[3,1,2] gives rank=1 with 3.5x amplitude variation",
+    "M06: w2->0 gives Var/mean->3 analytically",
+    "M08: 20 non-nested trials with 7 negative information gains"
+  ]
+}

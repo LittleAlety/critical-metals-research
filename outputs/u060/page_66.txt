@@ -1,0 +1,26 @@
+49 
+(37) 
+( 38) 
+It would be convenient at this time to define the new 
+terms Ysm and yNd as the "partial extractabilities". of each 
+species. 
+It should be emphasized again that the. partial 
+extractabilities are obtained only when the elements are 
+extracted without interfering with each other. 
+Nevertheless, 
+there is an inherent constant interaction effect between like 
+ions in the extraction of the pure.components, as mentioned in 
+the Equilibrium of cecl3-Hcl-H20-l M D2EHPA-Arnsco section. 
+Therefore, the total organic concentration, if no interaction 
+exists between Sm and Nd, would .be the sum of the partial 
+extractabilities, 
+(39) 
+where YT is the total organic concentration if interaction is 
+absent. 
+The above equation indicates a straight line relation-
+* 
+* 
+ship between y~d and Ysm as shown in Figures 5 and 6. 
+This. 
+straight line relationship is derived by making the assumption 
+that in the extraction process, the intermolecular forces of 

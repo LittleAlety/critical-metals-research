@@ -1,0 +1,18 @@
+check_id,description,reported,recomputed,rel_diff,tol,unit,passed
+R-01,RT (kJ/mol),2.478957,2.4789570295566996,1.192e-08,1e-05,kJ/mol,True
+R-02,sigma = 7.9/RT (ln),3.186824,3.1868240981219107,3.079e-08,1e-05,,True
+R-03,ρ* for σ(ΔlnK) ≤ 1,0.950767,0.9507672812498913,2.958e-07,1e-05,,True
+R-04,σ(Δ) at ρ=ρ*,1.0,0.9999999999999994,5.551e-16,1e-06,,True
+R-05,σ(Δ)/σ at ρ=0,1.414214,1.4142135623730951,3.094e-07,1e-05,,True
+R-06,σ(Δ)/σ at ρ=0.5,1.0,1.0,0.000e+00,1e-09,,True
+R-07-0.5,"Var/ν̄ at w1=0.5 (ν=[0,3])",1.5,1.5,0.000e+00,1e-09,,True
+R-07-0.9,"Var/ν̄ at w1=0.9 (ν=[0,3])",2.7,2.7,0.000e+00,1e-09,,True
+R-07-0.99,"Var/ν̄ at w1=0.99 (ν=[0,3])",2.97,2.97,0.000e+00,1e-09,,True
+R-08,rank(ν⊗b) M1,1,1,0.000e+00,0,,True
+R-09,rank(ν⊗a + m⊗b) M2,2,2,0.000e+00,0,,True
+R-10,rank(degenerate M2),1,1,0.000e+00,0,,True
+R-11,D01 valid rows,672,672,0.000e+00,0,,True
+R-12,EHEHPA 三浓度 pH 交集非空,False,False,0.000e+00,0,,True
+R-13,reactions passing element+charge balance,7,7,0.000e+00,0,,True
+R-14,total reactions,9,9,0.000e+00,0,,True
+R-15,GD residual for defect model at x=0.2,0.19363,0.1936298186200655,9.367e-07,0.0001,,True

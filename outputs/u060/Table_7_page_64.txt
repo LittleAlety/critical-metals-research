@@ -1,0 +1,24 @@
+=== Table_7 (Page 64) ===
+
+47 
+TOTAL AQUEOUS MOLARITY,XT"'O.II 
+DATA ADJUSTED TO CONSTANT H+ 
+* 
+PURE Nd, YNd 
+* 
+PURE Sm,Ysm 
+O.OOL-----L--__._ __ 
+....L-__ 
+.....__ _ 
+___, 
+0.0 
+0.2 
+0.4 
+0.6 
+0.8 
+1.0 
+[MOLE FRACTION OF Sm,Xsm/XT]A 
+Figure 6. 
+Total lanthanide-concentration in the organic phase 
+for the system SmC13-NdC1 3-HC1-H20-l M D2EHPA-
+Amsco at ~ ~ 0.11 M 

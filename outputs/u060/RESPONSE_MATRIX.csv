@@ -1,0 +1,4 @@
+metal_i,direction_a,direction_b,J_value,status,note
+Sm,dlnD/dln a_L,dlnD/dln a_H,,BLOCKED_BY_DESIGN,"Two independent directions not available: corr(ln l, ln H) = -0.999675"
+Nd,dlnD/dln a_L,dlnD/dln a_H,,BLOCKED_BY_DESIGN,"Two independent directions not available: corr(ln l, ln H) = -0.999675"
+Ce,dlnD/dln a_L,dlnD/dln a_H,,BLOCKED_BY_DESIGN,"Two independent directions not available: corr(ln l, ln H) = -0.999675"

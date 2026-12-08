@@ -1,0 +1,10 @@
+candidate_path,verdict,reason
+PLAN_C/normalized/experimental_conditions.csv,CROSS_LITERATURE_AGGREGATE,"8 distinct sources in the ['source', 'source_file'] column(s); this is an aggregate table, not one experiment varying metal feed"
+PLAN_C/raw/tables/cross_literature_condition_matrix.csv,CROSS_LITERATURE_AGGREGATE,"6 distinct sources in the ['source', 'DOI'] column(s); this is an aggregate table, not one experiment varying metal feed"
+PLAN_U/december_sprint/outputs/U031/experiment_registry.csv,CROSS_LITERATURE_AGGREGATE,"7 distinct sources in the ['source_id'] column(s); this is an aggregate table, not one experiment varying metal feed"
+PLAN_U_2_0/PLAN_U_2_0_Evidence_Discovery_Package/data/cura.csv,FILE_MISSING,not found
+PLAN_U_2_0/week3/condition_harmonization.csv,CROSS_LITERATURE_AGGREGATE,"13 distinct sources in the ['source_id'] column(s); this is an aggregate table, not one experiment varying metal feed"
+outputs/u051/MULTIMETAL_DATA_CANDIDATES.csv,PROJECT_METADATA,"this is the project's own candidate inventory: the feed/ligand/acid columns are has_xxx boolean flags, not measured data"
+outputs/u051_1/U051_1_FIXED_VERIFICATION.csv,NOT_EXPERIMENTAL,"this is a CPFE numerical verification file produced by this project, not experimental data; C0 here is a simulation input"
+outputs/u051_1/U051_1_VARIANCE_REGIME.csv,NOT_EXPERIMENTAL,"this is a CPFE numerical verification file produced by this project, not experimental data; C0 here is a simulation input"
+PLAN_U_2_0/PLAN_U_2_0_Evidence_Discovery_Package/data/ut07.csv,FILE_MISSING,not found

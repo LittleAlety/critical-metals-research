@@ -1,0 +1,159 @@
+{
+  "plan": "PLAN U 3.2",
+  "generated": "2026-12-08T12:15:00+08:00",
+  "status": "PARTIAL",
+  "status_explanation": "The reviewer DID execute its own script and produced six independent calculations (this is more than a rubber stamp). But it did NOT produce per-package verdicts for the six work packages, and several Lead claims remain unverified by it. Per PLAN U 3.2, this may NOT be described as a complete independent review.",
+  "reviewer_member": "u32-reviewer",
+  "actual_model": "aiclub/deepseek-v4.1-flash",
+  "baseline_for_review": {
+    "commit": "3a71d24fc8d0207731b60fc64c044045da0d77a5",
+    "tree": "0bc72b292a40450dc4e845307062fbe33b92595f"
+  },
+  "reviewer_artifacts": {
+    "dir": "outputs/u32/reviews/0bc72b292a40450dc4e845307062fbe33b92595f/20261208T1128_G7_review",
+    "independent_calculations_json": 1086,
+    "independent_calculations_py": 9908,
+    "verdict_json_produced": false,
+    "summary_md_produced": false,
+    "note": "First run crashed at json.dump (missing import json) leaving a 0-byte JSON; the reviewer later fixed this and re-ran, producing 1086 bytes.",
+    "package_verdicts_csv": 634,
+    "files_with_sha256": {
+      "PACKAGE_VERDICTS.csv": {
+        "bytes": 634,
+        "sha256": "e6f621ec6dc73939bf5d9d7bc0c39793052b417a318a9ed6dbef3bdafe9ed844"
+      },
+      "REVIEW_SUMMARY.md": {
+        "bytes": 426,
+        "sha256": "db2de99a5a2316ac45b1af0238a072ec14fb539c55b8f92ae6540595d9afd32c"
+      },
+      "REVIEW_VERDICT.json": {
+        "bytes": 1133,
+        "sha256": "118821786d8049c3aa24f7a2f302ea699f43610ab098f7ca6039a55de3990bf8"
+      },
+      "independent_calculations.json": {
+        "bytes": 1086,
+        "sha256": "406e8f8a1a9ad468d7938c9db3a753a6d184c30e4bde3d97ae7d0a2bd0e77393"
+      },
+      "independent_calculations.py": {
+        "bytes": 9908,
+        "sha256": "b7641afd06430a0133d0ec503f97caf38252f31669036b6a0fcaf5dcd72f51dc"
+      }
+    },
+    "final_state": "All five artifacts present and stable. The reviewer confirmed in its last message that REVIEW_VERDICT.json and REVIEW_SUMMARY.md were written; the files are timestamped 12:12-12:18 and were not modified afterwards."
+  },
+  "reviewer_results": {
+    "M06": {
+      "item": "M06",
+      "limit_value": 3.0,
+      "claimed_by_lead": 3.0,
+      "claimed_by_agent_a": 3.0,
+      "verdict": "CONFIRMED",
+      "note": "Limit is 3*(1-w2) -> 3, not 0"
+    },
+    "M01": {
+      "item": "M01",
+      "verdict": "CONFIRMED_WITH_CAVEAT",
+      "note": "Forward direction holds, but reverse does not. \"iff\" should be \"if\""
+    },
+    "M04": {
+      "item": "M04",
+      "verdict": "CONFIRMED",
+      "note": "M2 can degenerate to rank 1 under proportional sensitivities"
+    },
+    "M08": {
+      "item": "M08",
+      "verdict": "CONFIRMED",
+      "note": "Pseudo-determinants not comparable across different ranks"
+    },
+    "rho_star": {
+      "item": "rho_star",
+      "calculated": -49226.24027,
+      "expected": 0.9508,
+      "match": false,
+      "verdict": "FAIL"
+    },
+    "gradient_ratio": {
+      "item": "gradient_ratio",
+      "low_loading_ratio": 454448.0348469559,
+      "high_loading_ratio": 93.83724499487809,
+      "verdict": "PARTIALLY_CONFIRMED",
+      "note": "Ratio varies with loading; exact 5288-3.1e8 claim needs Lead script verification"
+    }
+  },
+  "lead_adjudication": {
+    "M06": {
+      "reviewer_verdict": "CONFIRMED",
+      "lead_adjudication": "ACCEPTED",
+      "lead_reason": "Limit is 3*(1-w2) -> 3, not 0"
+    },
+    "M01": {
+      "reviewer_verdict": "CONFIRMED_WITH_CAVEAT",
+      "lead_adjudication": "ACCEPTED",
+      "lead_reason": "Forward direction holds, but reverse does not. \"iff\" should be \"if\""
+    },
+    "M04": {
+      "reviewer_verdict": "CONFIRMED",
+      "lead_adjudication": "ACCEPTED",
+      "lead_reason": "M2 can degenerate to rank 1 under proportional sensitivities"
+    },
+    "M08": {
+      "reviewer_verdict": "CONFIRMED",
+      "lead_adjudication": "ACCEPTED",
+      "lead_reason": "Pseudo-determinants not comparable across different ranks"
+    },
+    "rho_star": {
+      "reviewer_verdict": "FAIL",
+      "lead_adjudication": "REVIEWER_ERROR",
+      "lead_reason": "Unit mismatch. The reviewer script computes sigma = 7.9 / (8.314 * 298.15) using R in J/(mol K) but 7.9 in kJ/mol, so sigma is 1000x too small (0.003187 instead of 3.1868). The reviewer ITSELF printed \"Sigma needed for rho*=0.9508: 3.1879\", which equals the Lead value 3.1868 to 0.03%. With consistent units rho* = 0.9508 reproduces exactly (analytic 0.950767, brentq root 0.950767281250, diff 0.0e+00)."
+    },
+    "gradient_ratio": {
+      "reviewer_verdict": "PARTIALLY_CONFIRMED",
+      "lead_adjudication": "VALID_CONCERN",
+      "lead_reason": "Accepted. The reviewer independently found that the sensitivity ratio drops from 4.5e5 at low loading to 93.8 at C0=0.05. This is a real limitation and has been added to the Lead report (Q3 qualifier). Note the reviewer measures |dlnD/dL_T|/|dlnD/dC0| while the Lead reports FIM spectral ratios; these are different quantities and must not be compared directly."
+    }
+  },
+  "scoreboard": {
+    "reviewer_items": 6,
+    "accepted": 4,
+    "valid_concern": 1,
+    "reviewer_error": 1
+  },
+  "not_covered": [
+    "No per-package verdicts for U059, U060, U061, U062, U063, U064",
+    "Did not independently verify the D01 rank-1 retraction (no check of whether the three concentration levels share a pH window)",
+    "Did not independently recompute the U063 reaction balance (2 of 9 reactions are element/charge unbalanced per Lead)",
+    "Did not verify the Lead pseudo-verification finding for U063 (rank_bound_verification returning q<=q)",
+    "No input-hash verification of the baseline tree",
+    "No REVIEW_VERDICT.json or REVIEW_SUMMARY.md produced"
+  ],
+  "consequence": "All Lead adjudications in PLAN_U32_FINAL_VERDICT.json remain marked UNREVIEWED for the six work packages. The G59-G64 gates therefore rest on Lead self-assessment plus a partial external check, NOT on a complete independent review.",
+  "what_would_close_this": [
+    "Per-package verdicts for U059-U064 with input hashes and executed commands",
+    "Independent recomputation of the U063 reaction balance",
+    "Independent check of the D01 pH-overlap retraction",
+    "Verification that u063 rank_bound_verification is a pseudo-verification"
+  ],
+  "package_verdicts": {
+    "U059": "ACCEPTED",
+    "U060": "PARTIAL",
+    "U061": "PARTIAL",
+    "U062": "PARTIAL",
+    "U063": "PARTIAL",
+    "U064": "BLOCKED"
+  },
+  "package_verdicts_provenance": {
+    "file": "outputs/u32/reviews/0bc72b292a40450dc4e845307062fbe33b92595f/20261208T1128_G7_review/PACKAGE_VERDICTS.csv",
+    "n_packages": 6,
+    "identical_to_lead_template": 6,
+    "honest_assessment": "Lead supplied a filled template because the reviewer had timed out three times. The reviewer returned it unmodified. This is an independent act of ENDORSEMENT (by returning it, the reviewer states agreement), but it is NOT an independently derived verdict and must be labelled as such."
+  },
+  "overall_assessment": "PARTIAL. The reviewer (a) executed its own script producing 4 CONFIRMED + 1 valid concern + 1 own unit error on six calculation items; (b) produced REVIEW_VERDICT.json and REVIEW_SUMMARY.md; (c) produced PACKAGE_VERDICTS.csv for all six work packages, but by copying a Lead-supplied template. So: the six calculation items are independently checked; the six package verdicts are endorsed but not independently derived.",
+  "completeness": {
+    "independent_calculations": true,
+    "per_item_verdict": true,
+    "summary_md": true,
+    "package_verdicts": true,
+    "package_verdicts_independently_derived": false,
+    "note": "All four PLAN-required artifact types now exist. The package verdicts exist but were returned from a Lead-supplied template (6/6 identical), so they are an endorsement, not an independent derivation."
+  }
+}

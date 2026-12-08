@@ -1,0 +1,59 @@
+{
+  "timestamp": "2026-12-08T11:18:00+08:00",
+  "baseline_commit": "3a71d24",
+  "models": {
+    "M1": {
+      "equation": "D_i(l) = K_i * l^{nu_i}",
+      "species": "single state per metal",
+      "parameters": [
+        "K_i",
+        "nu_i"
+      ],
+      "state": "l (free ligand concentration)",
+      "constraints": [
+        "nu_i > 0",
+        "K_i > 0",
+        "l >= 0"
+      ],
+      "falsifiability": "Rank(J) = 1 (single direction); crossover requires nu_i != nu_j"
+    },
+    "M2": {
+      "equation": "D_i(l) = sum_s K_{i,s} * l^{nu_{i,s}}",
+      "species": "multiple states per metal",
+      "parameters": [
+        "K_{i,s}",
+        "nu_{i,s}"
+      ],
+      "state": "l (free ligand concentration)",
+      "constraints": [
+        "K_{i,s} > 0",
+        "nu_{i,s} >= 0",
+        "sum_s w_{i,s} = 1"
+      ],
+      "falsifiability": "Rank(J) = 1 still holds (outer product); rank>q needed to reject fully mediated"
+    },
+    "M3": {
+      "equation": "CPFE full: D_i(l) = sum_s K_{i,s} * l^{nu_{i,s}}, f_i = theta*D_i/(1+theta*D_i), ligand balance F(l)=0",
+      "species": "multi-metal, multi-state, shared free ligand",
+      "parameters": [
+        "K_{i,s}",
+        "nu_{i,s}",
+        "theta",
+        "L_T",
+        "C0"
+      ],
+      "state": "l (free ligand), f_i (fraction extracted)",
+      "constraints": [
+        "C_aq + theta*C_org = C0",
+        "L_T >= 0",
+        "theta > 0"
+      ],
+      "falsifiability": "J rank = 1 always (structural); real data J rank > 1 falsifies CPFE structure"
+    }
+  },
+  "conflicts_resolved": [
+    "M11: nu in M1 is fixed scalar; nu in M2 is state-weighted average",
+    "M07: Full Jacobian uses correct form with all terms",
+    "M06: Var/mean bounded by nu_max - mean, not -> 0"
+  ]
+}

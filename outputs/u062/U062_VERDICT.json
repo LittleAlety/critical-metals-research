@@ -1,0 +1,76 @@
+{
+  "task": "U062 Multi-condition Identifiability and Computational Design",
+  "agent": "Agent D",
+  "timestamp": "2026-12-08T11:18:00+0800",
+  "existing_data_assessment": {
+    "type_1_metal_feed_perturbation": {
+      "found": false,
+      "status": "BLOCKED_BY_DATA",
+      "note": "No dataset with metal feed perturbation found in repository"
+    },
+    "type_2_composition_scan": {
+      "found": true,
+      "best_candidate": "ISU_1970",
+      "supports_multi_state_test": "approximate_only",
+      "note": "Acid variable (0.35-0.9 M) but metal total fixed"
+    },
+    "type_3_ligand_gradient": {
+      "found": true,
+      "candidates": [
+        "Liu2022",
+        "Flores2022",
+        "Mowafy2014"
+      ],
+      "note": "Single condition, no concentration gradient"
+    }
+  },
+  "key_findings": {
+    "single_condition_fim": {
+      "rank": 14,
+      "full_rank": 28,
+      "nullity": 14,
+      "interpretation": "logK and nu perfectly anti-correlated"
+    },
+    "multi_condition_designs": {
+      "2_conditions_C0_variation": {
+        "rank": 28,
+        "achieves_full_rank": true,
+        "sigma_min_over_sigma_max": 1.5e-07,
+        "caveat": "Full rank only in noise-free limit; practical noise requires larger C0 span"
+      },
+      "3_conditions_C0_variation": {
+        "rank": 28,
+        "achieves_full_rank": true
+      },
+      "5_conditions_C0_variation": {
+        "rank": 28,
+        "achieves_full_rank": true
+      }
+    },
+    "logdet_bug_note": "Design comparison uses effective rank and spectral ratio, not logdet (bug in U056 corrected)"
+  },
+  "proposed_experiment": {
+    "status": "PROPOSED",
+    "rationale": "Existing data lacks metal feed perturbation; new experiment required",
+    "design_type": "Metal feed variation + Ligand variation",
+    "minimum_conditions": 2,
+    "recommended_conditions": 5,
+    "C0_levels_M": [
+      1e-06,
+      1e-05,
+      0.0001,
+      0.001
+    ],
+    "L_T_levels_M": [
+      0.05,
+      0.1,
+      0.2
+    ],
+    "metals": [
+      "La",
+      "Gd",
+      "Lu"
+    ],
+    "expected_identifiable_params": 6
+  }
+}

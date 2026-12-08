@@ -1,0 +1,25 @@
+a: 
+<t 
+71 
+TOTAL AQUEOUS MOLARITY,XT- 0.64 
+(_MOLE FRACTION OF Sm (Ce-FREE), X 
+X;~ -o.S]A 
+Sm 
+Nd 
+. 
+DATA ADJUSTED TO CONSTANT H+ 
+5 0.07 
+::::E 
+O.OO''---L-----JL....----I-___..J.---'-----L.-~:--"":""=-~--:-' 
+0.0 
+0.1 
+0.2 
+1.0 
+(MOLE FRACTION OF Ce, Xce IX T)A 
+Figure 14. 
+Total concentration in the organic phase for the 
+system SmCl~-NdC1 3 -CeC1 3 -HCl-H 2
+o-l M D2EHPA-Amsco 
+at ~ rv 0.64 M and. xSm/(xSm + ~d) rv 0.5 
+.. 
+. 

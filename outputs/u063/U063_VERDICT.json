@@ -1,0 +1,137 @@
+{
+  "task": "U063 Cross-Family Thermodynamic Unification",
+  "timestamp": "2026-12-08T11:30:00+08:00",
+  "verdict": {
+    "can_share_framework": true,
+    "cannot_share_reactions": true,
+    "cannot_share_parameters": true,
+    "recommended_approach": "Same Gibbs framework, different species/reactions, consistent standard states",
+    "confidence": "HIGH"
+  },
+  "families": {
+    "DGA": {
+      "ligand_type": "neutral",
+      "proton_role": "protonates free ligand",
+      "nitrate_role": "3 NO3- co-extracted per metal",
+      "dimerization": "none",
+      "extraction_mechanism": "neutral ligand + nitrate co-extraction",
+      "standard_state": "pure liquid",
+      "activity_basis": "molarity or mole fraction",
+      "rank_bounds": {"M1": 1, "M2": 2, "M3": 3},
+      "mineral_model": "M2 (q=2: a_L + a_H)",
+      "key_reaction": "M3+ + 3 L + 3 NO3- <=> ML3·3NO3",
+      "evidence_level": "EXPERIMENTAL"
+    },
+    "D2EHPA": {
+      "ligand_type": "acidic (pKa ~1.5-2.5)",
+      "proton_role": "released upon extraction",
+      "nitrate_role": "none",
+      "dimerization": "H2L2 dominant at >0.01 M",
+      "extraction_mechanism": "cation exchange (metal replaces proton)",
+      "standard_state": "pure liquid",
+      "activity_basis": "molarity",
+      "rank_bounds": {"M1": 1, "M2": 2, "M3": 3},
+      "mineral_model": "M2 (q=2: a_HL + a_H)",
+      "key_reaction": "M3+ + 3 HL <=> ML3 + 3 H+",
+      "evidence_level": "EXPERIMENTALLY_SUPPORTED"
+    }
+  },
+  "thermodynamic_framework": {
+    "unified_potential": "G = G° + G_ideal + G_ex + G_reservoir",
+    "G_reservoir_legendre": "G_res = G - Σ_k μ_k n_k (for fixed chemical potential reservoirs)",
+    "nitrate_treatment": "Fixed activity reservoir; subtract μ_NO3·n_NO3 from G",
+    "proton_treatment": "Fixed activity reservoir for strong acid; subtract μ_H·n_H from G",
+    "non_ideality_rule": "Enter via G_ex with Gibbs-Duhem constraint; no double counting with activity corrections",
+    "rank_bound_proven": "rank(J) <= q under complete mediation (PROVEN)",
+    "rank_bound_violated_when": "Direct input responses exist (non-ideal activity, metal-metal complexation, phase ratio changes)"
+  },
+  "accounting_rules": {
+    "rule_1": "Choose ONE accounting method (A or B), not both",
+    "rule_2": "G = G° + G_ideal + G_ex (Method A) OR G = G° + G_ideal (Method B)",
+    "rule_3": "Reservoir species must be subtracted via Legendre transform",
+    "rule_4": "Nitrate term: -3·RT·ln(a_NO3)·n_ML3 per complex",
+    "rule_5": "Gibbs-Duhem: Σ x_i d ln γ_i = 0",
+    "rule_6": "Conservation: element balance, charge balance, mass balance"
+  },
+  "model_selection": {
+    "M1_applicability": "Dilute loading (<5%), ideal solution, single acid condition",
+    "M2_applicability": "Moderate acid (pH 0-4), dilute to moderate loading (<10%)",
+    "M3_applicability": "High loading (>10%), competitive extraction, non-ideal organic phase",
+    "decision_tree": "START -> loading <5%? -> YES -> M1 -> acid varying? -> YES -> test M2 -> acid crossover? -> YES -> M2 required -> loading >10%? -> YES -> M3 required",
+    "key_test": "M2 justified if R_i (acid response ratio) varies with metal; M3 justified if D varies with loading at fixed a_L and a_H"
+  },
+  "consistency_tests": {
+    "passed": [
+      "Element balance (DGA and D2EHPA)",
+      "Charge balance (DGA and D2EHPA)",
+      "Rank bound M1/M2 (PROVEN/DERIVED)",
+      "Reservoir subtraction (PROVEN)",
+      "Nitrate co-extraction (EXPERIMENTALLY_SUPPORTED)",
+      "Dimerization equilibrium (EXPERIMENTALLY_SUPPORTED)",
+      "Proton stoichiometry (EXPERIMENTALLY_SUPPORTED)"
+    ],
+    "pending": [
+      "Non-ideal aqueous activity (requires experimental data)",
+      "Gibbs-Duhem check with real activity coefficients (requires experimental data)"
+    ]
+  },
+  "limitations": {
+    "DGA": [
+      "Assumes ideal solution (γ=1); invalid at 3 M HNO3",
+      "Fixed a_NO3 assumption breaks at high loading",
+      "Does not account for loading-dependent activity coefficients"
+    ],
+    "D2EHPA": [
+      "Dimerization model may oversimplify at high concentration",
+      "Assumes monomer extraction; alternative stoichiometries possible",
+      "Third-phase formation at high loading not captured"
+    ],
+    "general": [
+      "CPFE degeneration assumes fixed total concentrations",
+      "Rank bound only holds under complete mediation",
+      "M3 requires more parameters; may overfit if data limited"
+    ]
+  },
+  "deliverables_to_U061": {
+    "species_registry": "SPECIES_REGISTRY.csv (DGA and D2EHPA species with standard states)",
+    "reaction_registry": "REACTION_REGISTRY.csv (balanced reactions with sources)",
+    "differential_exchange_reaction": "R_CYCLE_DGA_D2EHPA (for same-standard-state comparison)",
+    "thermodynamic_spec": "THERMO_SPEC.md (unified Gibbs framework)",
+    "parameter_constraints": "Parameters NOT transferable between families"
+  },
+  "evidence_levels": {
+    "PROVEN": ["Element balance", "Charge balance", "Rank bound under complete mediation"],
+    "DERIVED": ["Rank bound M2/M3", "Gibbs-Duhem constraint", "Reservoir subtraction"],
+    "EXPERIMENTALLY_SUPPORTED": ["Nitrate co-extraction", "Dimerization", "Proton stoichiometry"],
+    "EXPLORATORY": ["Non-ideal activity", "Loading-dependent γ", "Crossover prediction"],
+    "NOT_TESTABLE": ["Minimum q for real systems", "Actual parameter values"]
+  },
+  "M09_correction_applied": {
+    "old_error": "92.9% treated as experimental constant",
+    "corrected_to": "92.9% is example parameter result from minimal model simulation",
+    "action_taken": "Removed from experimental evidence; retained as simulation example"
+  },
+  "M11_correction_applied": {
+    "old_error": "U054 M1/M2 had conflicting definitions (fixed/variable ν, direct/indirect acid response)",
+    "corrected_to": "Unique version registry established in THERMO_SPEC.md section 7",
+    "action_taken": "SUPERSEDED versions marked; CURRENT versions specified"
+  },
+  "recommendations": {
+    "for_U061": [
+      "Use differential exchange reaction R_CYCLE_DGA_D2EHPA for comparison",
+      "Ensure same standard states (1 mol/kg or 1 M) for both families",
+      "Do NOT transfer parameters between families",
+      "M2 (q=2) is minimum viable model for acid-dependent extraction"
+    ],
+    "for_experiments": [
+      "Test M2 vs M1 by measuring R_i (acid response ratio) across metals",
+      "Test M3 by loading perturbation at fixed a_L and a_H",
+      "Measure activity coefficients at 3 M HNO3 for M2 validation"
+    ],
+    "for_modeling": [
+      "Start with ideal dilute limit (CPFE degeneration)",
+      "Add non-ideal terms one at a time with Gibbs-Duhem verification",
+      "Report local minima and stability checks (do not claim global optimum)"
+    ]
+  }
+}

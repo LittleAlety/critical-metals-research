@@ -1,0 +1,48 @@
+... 
+>-
+> 
+... 
+0:: 
+<t 
+...J 
+0 
+~ 
+~ 
+z 
+<t 
+(!) 
+0:: 
+0 
+...J 
+~ 
+g 
+68 
+0 (MOLE FRACTION OF Ce"'0.104, 
+Xsm 
+"-0.5015] A 
+Xsm+XNd 
+0 [MOLE FRACTION OF Ctov0.S03, 
+Xsm 
+"'0.506]A 
+Xsm+XNd 
+6 ~OLE FRACTION OF Ct"'0.897, 
+Xsm 
+-v0.532] A 
+Xsm +XNd 
+TOTAL AQUEOUS MOLARITY, 
+xT"'0.64 
+o.oo.___..___~_...___ .......... _.......__-L.._...L..._~-----~ 
+0.2 
+0.3 
+0.4 
+0.5 
+0.6 . 0.1 
+0.8 
+0.9 
+1.0 
+[HYDROGEN ION MOLARITY, H+] A 
+I 
+Figure 11. 
+Acid dependency curves for the system SmC1 3-
+NdC13-cec13-Hc1-H2o-1 M.D2EHPA-Amsco at XT 
+~ 0.64 M·and x5m/(xSm +~d) ~ 0.5 

@@ -1,0 +1,60 @@
+{
+  "plan": "PLAN U 3.2",
+  "requirement_from_user": "AICLUB DeepSeek V4.1 Flash for all non-Lead members",
+  "actual_provider_available": "workbuddy-global",
+  "actual_model_available": "workbuddy-global/deepseek-v4.1-flash-sg",
+  "aiclub_provider_status": "NOT ALLOWED in this session (list_subagent_models(aiclub) -> \"LLM provider aiclub is not allowed for this Session\")",
+  "honest_disclosure": "The requested AICLUB provider route is not available in this session. The only available route is workbuddy-global/deepseek-v4.1-flash-sg, whose model IS DeepSeek V4.1 Flash. Members therefore run DeepSeek V4.1 Flash but under the workbuddy-global provider, not AICLUB. This is recorded rather than silently relabelled. If the user requires the literal AICLUB provider, this is a hard blocker for independent-agent execution.",
+  "lead_model": "parent session model (not constrained)",
+  "members": [
+    {
+      "role": "Agent A",
+      "workpackage": "U059",
+      "name": "agent1-cpfe-audit",
+      "provider": "workbuddy-global",
+      "model": "deepseek-v4.1-flash-sg"
+    },
+    {
+      "role": "Agent B",
+      "workpackage": "U060",
+      "name": "agent5-data",
+      "provider": "workbuddy-global",
+      "model": "deepseek-v4.1-flash-sg"
+    },
+    {
+      "role": "Agent C",
+      "workpackage": "U061",
+      "name": "agent3-gibbs",
+      "provider": "workbuddy-global",
+      "model": "deepseek-v4.1-flash-sg"
+    },
+    {
+      "role": "Agent D",
+      "workpackage": "U062",
+      "name": "agent4-identifiability",
+      "provider": "workbuddy-global",
+      "model": "deepseek-v4.1-flash-sg"
+    },
+    {
+      "role": "Agent E",
+      "workpackage": "U063",
+      "name": "agent2-multistate",
+      "provider": "workbuddy-global",
+      "model": "deepseek-v4.1-flash-sg"
+    },
+    {
+      "role": "Agent F",
+      "workpackage": "U064",
+      "name": "agent6-molecular",
+      "provider": "workbuddy-global",
+      "model": "deepseek-v4.1-flash-sg"
+    },
+    {
+      "role": "Agent G",
+      "workpackage": "Reviewer",
+      "name": "agent7-reviewer",
+      "provider": "workbuddy-global",
+      "model": "deepseek-v4.1-flash-sg"
+    }
+  ]
+}

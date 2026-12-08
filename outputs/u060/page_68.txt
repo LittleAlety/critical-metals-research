@@ -1,0 +1,34 @@
+51 
+increases. 
+From the ~ove observations, it seems that the 
+total interaction effect is a direct function of the total 
+extraction and that as the extract~on decreases, linearity is 
+approached. 
+It is n9ted from Figur.es 5 and 6 that 6YT is positive for 
+most of the x5m/XT range but becomes slightly negative at high 
+mole fractions of sm. in the aqueous phase. 
+Even though the 
+data are subject to analytical errors, possible explanations 
+for this discrepancy are as follows: 
+(1) At high mole fractions 
+of Sm ip the aqueous phase, the mole fraction of Sm in the 
+organic phase approaches 1 since Ssm,Nd "' 8.8; thus, inter-
+molecular interaction is greater in the organic (2). 
+The 
+hydration· number in the organic phase probably changes as the· 
+extl;:'action changes, thus. increasing the interaction in the 
+organic phase. 
+From Tables 2 and 3, it is seen that the separation factor, 
+Ssm,Nd' vari~iion for all conditions studied is not significant 
+enough to draw any conclusions. 
+The fact that the separation. 
+factor for the Sm-Nd system remains approximately constant for 
+all conditions studied, was observed in previous work (16). 
+Therefol;:'e, an arithmetic average of Ssm Nd should be utilized 
+, 
+for predicting equilibrium data. 
+The average Ssm,Nd for XT 
+·"' 0.64 M is 8.79 and for XT"' 0.11 is 7.99. 
+This is close to 
+the value reported by Pierce and Peck (28) when Sm and Nd were 
+extracted with D2EHPA from aqueous perchlorate solutions. 

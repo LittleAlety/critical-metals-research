@@ -1,0 +1,33 @@
+52 
+In order to understand better the total interaction 
+effect, ~YT' it is essential to study the behavior of each 
+individual component in the organic phase, Ysm and yNd" 
+The organic concentrations of the individual components 
+Ysm and yNd were calculated employing Equations 15 and 16 
+respectively. 
+The variable ~d/xsm in the aqueous phase was 
+specified while the corresponding YT for each acidity w~s read 
+from Figures 5 and 6. 
+The arithmetic average of Bsm,Nd given 
+above was utilized·for each of the two total aqueous concentra-
+tions. 
+The individual organic concentrations calculated for 
++ 
+H = 0.5 M and XT ~ 0.64 Mas well as the corresponding YT are 
+plotted in Figure 7. 
+It is noted from Figure 7 that the total 
+interaction effect 6YT is equal to the summation of the indi~ 
+vidual interaction effects 6ysm and 6yNd" 
+Each interaction 
+effect is the deviation of the concentration of each element 
+in the organic phase from the partial extractability. (ideal· 
+behavior) as defined in Equations 37 and 38. 
+Therefore, 
+6Ysm = 
+(41) 
+. (42) 
+The above interaction effects are important for predicting 
+equilibrium data and they will be correlated as a function of 
+x5m;x.r and aqueous aqidity. 
+A reliable correlation for pre-
+dicting 6ysm and 6yNd can be employed to calculate the total 

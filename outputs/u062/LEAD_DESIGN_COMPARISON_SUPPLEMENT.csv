@@ -1,0 +1,6 @@
+n_conditions,rank_C0,rank_LT,sigma_ratio_C0,sigma_ratio_LT,cond_C0,cond_LT,LT_improvement_factor,note
+2,28,28,1.539572e-07,1.065530e-02,6.495312e+06,9.384997e+01,6.920953e+04,L_T design dominates C0 design
+3,28,28,1.255700e-07,2.828642e-02,7.963684e+06,3.535265e+01,2.252641e+05,L_T design dominates C0 design
+5,28,28,7.855115e-06,3.461954e-02,1.273056e+05,2.888542e+01,4.407260e+03,L_T design dominates C0 design
+9,28,28,5.061366e-06,1.338707e-01,1.975751e+05,7.469897e+00,2.644951e+04,L_T design dominates C0 design
+27,28,28,3.100067e-06,1.472111e-01,3.225737e+05,6.792964e+00,4.748643e+04,L_T design dominates C0 design

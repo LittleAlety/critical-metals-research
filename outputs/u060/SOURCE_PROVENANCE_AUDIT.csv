@@ -1,0 +1,9 @@
+item,claimed,verified,status,note
+file_path,scihub/osti_4102449_1970_ternary.pdf,..\scihub\osti_4102449_1970_ternary.pdf,FOUND_OUTSIDE_REPO,实际在上级目录 scihub/
+file_size_bytes,3752649,3752649,MATCH,
+sha256,,3ed242642d951e8a95e3d018217104c25b722859e3141bd2b6794408a6d51a29,RECORDED,用于后续复核
+magic,PDF,%PDF-1.4,PDF,
+page_count,133,133,RECORDED,差异可能含封面/附录
+quote_total aqueous la,~0.64 M,True,FOUND,
+quote_The total aqueou,kept constant,True,FOUND,
+verdict,,VERIFIED,VERIFIED,

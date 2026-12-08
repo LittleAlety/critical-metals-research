@@ -1,0 +1,5 @@
+extractant,concentrations,ph_overlap,n_metals,metals,n_rows,T_obs,p_value,verdict
+Cyanex 272,0.1;1,"[1.75,2.70]",0,,43,,,INSUFFICIENT_METALS
+Cyanex 572,0.145;1,"[0.72,0.99]",0,,22,,,INSUFFICIENT_METALS
+D2EHPA,0.15;0.3,"[0.98,1.27]",0,,13,,,INSUFFICIENT_METALS
+EHEHPA,0.0236;1,"[0.45,1.77]",1,Sm,43,,,INSUFFICIENT_METALS

@@ -1,0 +1,34 @@
+Ysm 
+Yce 
+73 
+X 
+. 
+· * 
+Sm 
+= Ysm<:x-> 
+T 
+( 48a) 
+(48b) 
+( 48c) 
+The above straight lines are plotted in Figure 16 for the 
+conditions where H+ = 0.5 M and xsm/(xsm + ~d) = 0.5 •. These 
+lines represent the extraction of each component under the 
+assumption that the metal ions do not interact during the 
+extraction process. 
+In other words, it is assumed that ideal 
+behavior analogous to .Raoult's law occurs. 
+Under the above 
+assumptions, therefore, the total organic concentration in the 
+ternary system may be predicted by the summation of. the partial 
+extractabilities, 
+YT(Sm,Nd,Ce) 
+(49) 
+It should be noted that the right hand side of Equation 49 is 
+a function of the equilibrium aqueous phase variables only. 
+This is true since the pure component organic concentrations 
+* 
+* 
+* 
+Yce' YNd and Ysm are a function of the tota.l aqueous concentra-
+tion and aqueous acidity as shown in Equations 34, 35 and 36 
+respectively. 

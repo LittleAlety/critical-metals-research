@@ -1,0 +1,31 @@
+62 
+Equation 47 pr.edicts best in the ranges, 0.1 < N 
+< 0.9 and 
+-:-
+Sm,A 
+0.4 < H+ < 0.7 with an average error of less than 3.5%. 
+Since the individual interaction effects described by 
+Equations 44, 45, 46 and 47 are a function of the aqueous phase 
+variables only, they can be.substituted directly into Equation 
+43 in order to calculate the total org~nic concentration YT. 
+Equilibrium for the Ternary System 
+SmC1 3-NdC1 3-cecl 3-HCl-H20-l M D2EHPA-Amsco 
+Equilibrium data for the above ternary system were· 
+obtained in order to measure the interaction effect of each 
+component and study the separation factor variation, if any, 
+under different conditions of the equilibrated aqueous phase. 
+The total lanthanide concentration in the equilibrated aqueous 
+phase, ~(Sm,Nd,Ce), was kept constant at approximately 0.64 M 
+while the acidity was varied from 0.4 M ·to 0.8 M. 
+The mole 
+fraction of cerium in the equilibrated aqueous phase was also 
+varied from 0.1 to 0.9 while the mole fraction of Sm on a 
+cerium-free basis, x8m/(x5m +~d), was varied from 0.1 to 0.9. 
+The equili.brium data, and separation factors urider the 
+conditions at which x8m/(x5m + xNd) = 0.1, 0.5 and 0.9 are 
+presented in Tables 6, 7 and 8 respectively. 
+In order to 
+adjust the data to a constant acid concentration parameter, 
+the total organic concentration, YT(Sm,Nd,Ce) was plotted 
+against H+ at a constant parameter, Nce,A" 
+The data from 

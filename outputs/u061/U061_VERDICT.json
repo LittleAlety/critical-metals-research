@@ -1,0 +1,33 @@
+{
+  "package": "U061",
+  "title": "Differential free energy and error structure",
+  "delivered_by": "Lead (fallback; Agent C did not deliver in time)",
+  "date": "2026-12-08",
+  "gate": "G61",
+  "gate_status": "PARTIAL",
+  "answers": {
+    "what_is_7.9_kJ_per_mol": "UNKNOWN",
+    "what_is_7.9_detail": "U058 reports total_error_kJ_per_mol = 7.9 but does not state whether it is a standard deviation, RMSE, upper bound, empirical estimate, or a combined error. Therefore it must be treated as ASSUMPTION, not as a measured standard deviation.",
+    "can_relative_trends_be_trusted": "CONDITIONAL_ON_RHO_GT_0.5",
+    "can_relative_trends_detail": "sigma(Delta_ij) = sigma*sqrt(2(1-rho)). At rho=0 the relative error is 1.4142x LARGER than the absolute error and direction accuracy is only 57%. Relative trends are only better when rho > 0.5. Additionally, resolving the closest metal pair needs SNR > 2.",
+    "can_rho_be_estimated": "NOT_IDENTIFIABLE",
+    "can_rho_detail": "Requires paired experimental and computed lnK for the same method, same ligand, several metals. No such paired benchmark exists in the repository. Only sensitivity analysis is possible.",
+    "rho_threshold_if_1sigma": 0.9508,
+    "rho_threshold_if_3sigma_bound": 0.5569,
+    "rho_threshold_reproduced": true,
+    "rho_threshold_check": "analytic rho* = 1 - 1/(2*sigma^2) = 0.950767; brentq root = 0.950767281250; difference 0.0e+00"
+  },
+  "artifacts": {
+    "lead_rho_threshold": "outputs/u061/LEAD_RHO_THRESHOLD.md",
+    "lead_relative_vs_absolute": "outputs/u061/LEAD_RELATIVE_VS_ABSOLUTE.md",
+    "lead_fallback": "outputs/u061/U061_LEAD_FALLBACK.md"
+  },
+  "blockers": [
+    "7.9 kJ/mol quantity definition UNKNOWN (U058 gave no reference)",
+    "rho NOT_IDENTIFIABLE (no paired benchmark data)",
+    "HPC availability NOT_VERIFIED (no authorization check performed)",
+    "No HPC job submitted this round"
+  ],
+  "cannot_unlock_G64_E": true,
+  "cannot_unlock_reason": "G64-E requires G61 (error source verified + independent benchmark). Neither is satisfied: the 7.9 quantity type is unknown and rho is not identifiable. Additionally, even with G61 complete, if rho cannot be shown > 0.5 the prediction grade cannot exceed EXPLORATORY."
+}

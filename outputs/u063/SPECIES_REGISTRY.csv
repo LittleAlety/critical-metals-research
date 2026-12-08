@@ -1,0 +1,14 @@
+species_id,species_name,family,phase,charge,formula,standard_state,activity_basis,notes,source
+DGA_L_free,Free DGA,DGA,organic,0,C_nH_mN2O3,pure liquid,a_L=γ_L·[L]/c°,Standard state: pure liquid DGA; activity basis: mole fraction or molarity,U063,ASSUMPTION
+DGA_HL,Protonated DGA,DGA,organic,1,C_nH_mN2O3·H+,pure liquid,a_HL=γ_HL·[HL]/c°,Protonated form in organic phase,U063,ASSUMPTION
+DGA_ML3,Lanthanide-DGA complex,DGA,organic,0,C_nH_mN2O3·M(NO3)3,1 mol/kg solution,a_ML3=γ_ML3·[ML3]/c°,Tridentate complex with 3 nitrate counterions,Stene 2021 Table 1,EXPERIMENTAL
+M_Ln3_aq,Free lanthanide ion,DGA,aqueous,+3,M³⁺,1 mol/kg solution,a_M=a_±³·γ_M·[M]/c°,Standard state: hypothetical 1 mol/kg solution; activity coefficient from extended Debye-Hückel,Helgeson 1981,REFERENCE
+NO3_aq,Nitrate ion,DGA,aqueous,-1,NO₃⁻,1 mol/kg solution,a_NO3=γ_NO3·[NO3]/c°,Supporting electrolyte; treated as fixed activity reservoir in U055,ASSUMPTION
+H_aq,Proton,DGA,aqueous,+1,H⁺,1 mol/kg solution,a_H=10^(-pH)·γ_H/γ_H°,Standard state: hypothetical 1 molal; pH measured,ASSUMPTION
+D2EH_HL,Monomeric D2EHPA,D2EHPA,organic,0,(C8H17O)2PO2H,pure liquid,a_HL=γ_HL·[HL]/c°,Standard state: pure liquid; monomer form in dilute regime,Sekine 1967,REFERENCE
+D2EH_H2L2,Dimeric D2EHPA,D2EHPA,organic,0,2(C8H17O)2PO2H,pure liquid,a_H2L2=γ_H2L2·[H2L2]/c°,Dimer via H-bonding; dominant at >0.01 M in non-polar diluents,Sekine 1967 Table 1,EXPERIMENTAL
+D2EH_ML3,Metal-D2EHPA complex,D2EHPA,organic,0,M[(C8H17O)2PO2]3,1 mol/kg solution,a_ML3=γ_ML3·[ML3]/c°,3:1 complex; releases 3 protons to aqueous phase,Danesi 1980,EXPERIMENTAL
+D2EH_ML2,Metal-D2EHPA complex (2:1),D2EHPA,organic,0,M[(C8H17O)2PO2]2(H2O),1 mol/kg solution,a_ML2=γ_ML2·[ML2]/c°,Alternative stoichiometry at high loading; water coordinated,Danesi 1980,EXPERIMENTAL
+M_Ln3_D2EH,Free lanthanide ion,D2EHPA,aqueous,+3,M³⁺,1 mol/kg solution,a_M=a_±³·γ_M·[M]/c°,Same species as M_Ln3_aq but in D2EHPA family context,Helgeson 1981,REFERENCE
+H_D2EH_aq,Proton,D2EHPA,aqueous,+1,H⁺,1 mol/kg solution,a_H=10^(-pH)·γ_H/γ_H°,Proton released by D2EHPA proton exchange,Danesi 1980,EXPERIMENTAL
+D2EH_X,Extractant oligomer,D2EHPA,organic,0,n(C8H17O)2PO2H,pure liquid,activity undefined,Aggregated species at high concentration; exact n unknown,Markus 1987,EXPLORATORY

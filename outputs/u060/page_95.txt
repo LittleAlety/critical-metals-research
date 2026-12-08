@@ -1,0 +1,31 @@
+78 
+acidity was read from Figures 13, 14 and 15. 
+The average 
+separation factors utilized in the expressions are s8 
+C 
+m, e = 
+19.50, Ssm,Nd = 9.06, and SNd,Ce = 2.16. 
+These values are near 
+the ones published by Pierce and Peck (28). 
+The composition of 
+the organic phase .in the ternary system under the conditions 
++ 
+that H = 0.5 M and x8m/(x8m + ~d) = 0~5 for various xce/XT 
+are plotted in Figure 16. 
+The above Figure shows the individual 
+interaction effects clearly. 
+Since the interaction effects 
+defined by Equations 51a, b·and care important in predicting 
+equilibrium data, they will be correlated as a function of 
+xce/XT, x8m/(xsm +~d) and H+. 
+The calculated values are 
+tabulated as a function of H+ and xce/XT in Tables 10, 11 and 
+12 for the conditions x8m/(x8m +~d) = 0.1, 0.5 and 0.9, 
+respectively. 
+The predicted values are also shown in these 
+tables for comparison. 
+Once a correlation is available to 
+predict ~Ysm; ~YNd and ~Yce in terms of the equilibrium aqueous 
+phase variables, then the organic concentration may be cal-
+culated as follows: 
+(52) 
