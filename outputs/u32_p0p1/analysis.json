@@ -1,0 +1,138 @@
+{
+  "baseline": "d2a5dbcffc85e8a4823334ab293635c4bea986c9",
+  "source_blob_sha": {
+    "PLAN_E/g06_zhao2025/zhao2025_fig6_slopes.csv": "fa98a4202cff03db82a6da9aad7ea71532dbb4cd",
+    "PLAN_E/g04_tokheim2020/tokheim2020_acidity_slopes.csv": "94a616854c1a47db073998cdfa722f61d4cabe60",
+    "PLAN_E/g05_tokheim_stoich/tokheim2020_table2_stoich.csv": "2ac785ecc1ab468de921e45b848150c007eed93f",
+    "PLAN_E/g11_ravi2012/ravi2012_fig5_slopes.csv": "304c3bee45c9fb099f353251e8a5a7cb9e0199e8",
+    "PLAN_E/g108_kajan_diluent/kajan_slopes.csv": "fef521083e69532e914f5ddedef2c06cc4f01689"
+  },
+  "record_counts": {
+    "total": 68,
+    "liu2022": 14,
+    "mowafy2021": 4,
+    "zhao2025_quarantined": 12,
+    "tokheim_table2": 7,
+    "tokheim_acid_response": 6,
+    "ravi2013": 3,
+    "kajan2021": 22
+  },
+  "computed": {
+    "liu2022": {
+      "n": 14,
+      "group_means": [
+        {
+          "group": "La-Pr",
+          "mean_n": 1.8874667
+        },
+        {
+          "group": "Nd",
+          "mean_n": 2.8625
+        },
+        {
+          "group": "Sm-Lu",
+          "mean_n": 3.06241
+        }
+      ],
+      "linear_Z_RMSE": 0.2968757,
+      "three_band_step_RMSE": 0.0705724,
+      "step_RMSE_reduction": 0.7624,
+      "Spearman_Z": 0.7406593
+    },
+    "kajan2021": {
+      "diluents": 11,
+      "alkanes": 5,
+      "secondary_alcohols": 6,
+      "mean_Eu_minus_Am_alkanes": 0.02,
+      "mean_Eu_minus_Am_secondary_alcohols": 0.3533333,
+      "difference_in_differences": 0.3333333,
+      "exact_permutation_p": 0.0021645
+    },
+    "mowafy2021": {
+      "LaPrNd_mean_n": 2.1366667,
+      "Dy_n": 2.82,
+      "Dy_minus_light_mean": 0.6833333
+    },
+    "zhao2025_quarantined": {
+      "n": 12,
+      "alpha_minus_beta_by_metal": [
+        {
+          "metal": "La",
+          "diff": 0.55
+        },
+        {
+          "metal": "Pr",
+          "diff": -0.07
+        },
+        {
+          "metal": "Eu",
+          "diff": -0.01
+        },
+        {
+          "metal": "Tb",
+          "diff": 0.02
+        },
+        {
+          "metal": "Er",
+          "diff": 0.07
+        },
+        {
+          "metal": "Yb",
+          "diff": 0.08
+        }
+      ],
+      "La_minus_mean_other5": 0.532
+    },
+    "tokheim2020": {
+      "table2_n": 7,
+      "table2_min": 2.93,
+      "table2_max": 3.36,
+      "table2_mean": 3.1585714,
+      "acid_slope_increments": [
+        {
+          "ligand": "DOpyrDGA",
+          "increment": 1.1
+        },
+        {
+          "ligand": "DOpipDGA",
+          "increment": 2.2
+        },
+        {
+          "ligand": "DOmorDGA",
+          "increment": 5.4
+        }
+      ]
+    },
+    "ravi2013": {
+      "n": 3,
+      "Am_ligand_order": [
+        {
+          "ligand": "DHDODGA",
+          "n": 4
+        },
+        {
+          "ligand": "D2DODGA",
+          "n": 3
+        },
+        {
+          "ligand": "D3DODGA",
+          "n": 3
+        }
+      ]
+    }
+  },
+  "limits": [
+    "Zhao 2025 rows quarantined pending condition reconciliation",
+    "Liu2022 and Mowafy2021 fixed acid molarity not stated in slope figure captions",
+    "Ravi Fig5 fixed acid molarity unknown",
+    "no global meta-regression due incomplete crossing and confounding",
+    "Mowafy2014 numeric Table2/Fig5-7 not extracted because source PDF/page image absent from tracked repo"
+  ],
+  "assertions": [
+    "68 rows",
+    "14 Liu2022 Fig4 slopes",
+    "11 Kajan diluents",
+    "exact permutation p<0.01",
+    "acid_order separated from ligand_order"
+  ]
+}
