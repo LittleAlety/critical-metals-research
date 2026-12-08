@@ -9,14 +9,15 @@
     "chemistry/notes/shannon_radii.md": "fb994f263b0744236cf24e663aee968bdf0a7b3b"
   },
   "record_counts": {
-    "total": 68,
+    "total": 92,
     "liu2022": 14,
     "mowafy2021": 4,
     "zhao2025_quarantined": 12,
     "tokheim_table2": 7,
     "tokheim_acid_response": 6,
     "ravi2013": 3,
-    "kajan2021": 22
+    "kajan2021": 46,
+    "kajan2021_diluents": 23
   },
   "computed": {
     "liu2022": {
@@ -61,13 +62,37 @@
       }
     },
     "kajan2021": {
-      "diluents": 11,
-      "alkanes": 5,
-      "secondary_alcohols": 6,
-      "mean_Eu_minus_Am_alkanes": 0.02,
-      "mean_Eu_minus_Am_secondary_alcohols": 0.3533333,
-      "difference_in_differences": 0.3333333,
-      "exact_permutation_p": 0.0021645
+      "n_diluents": 23,
+      "n_paired_slopes": 46,
+      "class_mean_Eu_minus_Am": [
+        {
+          "class": "alkane",
+          "n": 5,
+          "mean": 0.02,
+          "ligand_concentration_mmol_L": "1,2,5"
+        },
+        {
+          "class": "primary alcohol",
+          "n": 6,
+          "mean": 0.4683333,
+          "ligand_concentration_mmol_L": "5,20,40"
+        },
+        {
+          "class": "secondary alcohol",
+          "n": 6,
+          "mean": 0.3533333,
+          "ligand_concentration_mmol_L": "5,20,40"
+        },
+        {
+          "class": "secondary ketone",
+          "n": 6,
+          "mean": 0.48,
+          "ligand_concentration_mmol_L": "5,20,40"
+        }
+      ],
+      "polar_minus_alkane_mean_difference": 0.4138889,
+      "uncertainty": "Table 3 says ± values are two standard deviations",
+      "limitation": "diluent family is confounded with TODGA concentration range (alkanes 1/2/5; polar families 5/20/40 mmol/L), so class contrast is descriptive and not a causal solvent-only effect"
     },
     "mowafy2021": {
       "LaPrNd_mean_n": 2.1366667,
@@ -173,7 +198,8 @@
     "Liu2022 and Mowafy2021 fixed acid molarity not stated in slope figure captions",
     "Ravi Fig5 fixed acid molarity unknown",
     "no global meta-regression due incomplete crossing and confounding",
-    "Mowafy2014 numeric Table2/Fig5-7 not extracted because source PDF/page image absent from tracked repo"
+    "Mowafy2014 numeric Table2/Fig5-7 not extracted because source PDF/page image absent from tracked repo",
+    "Kajan 2021 diluent-family contrast is confounded by different TODGA concentration windows (alkanes 1/2/5 vs polar 5/20/40 mmol/L)."
   ],
   "assertions": [
     "68 rows",
