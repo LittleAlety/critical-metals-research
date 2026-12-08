@@ -1,1 +1,24 @@
-IyBVMDMyIE0xIFJlcG9ydA0KDQojIyBNT0RFTF9JRA0KVTAzMl9NMQ0KIyMgTU9ERUxfTkFNRQ0KTTEgtuC98Mr0ubLP7dfU08nF5MzlICsgz9TKvcvhv+K05g0KIyMgRVFVQVRJT05TDQpsICsgTF9hY2lkKGwpICsgTF9vdGhlcihsKSArIHN1bShNX2kgKiBmX2kgKiBuYmFyX2kpL6bIID0gTF9UOyBEX2kgPSBzdW1fbiBLX2luICogbF5uOyBmX2kgPSCmyCBEX2kgLyAoMSArIKbIIERfaSkNCiMjIFBBUkFNRVRFUlMNCmBgYGpzb24NClt7J25hbWUnOiAnc3RvaWNoIChuKScsICd0eXBlJzogJ3N0YXRlIHN0b2ljaGlvbWV0cnknLCAnc291cmNlJzogJ2RlY2xhcmVkJ30sIHsnbmFtZSc6ICdsb2dLJywgJ3R5cGUnOiAnY29uZGl0aW9uYWwgZXF1aWxpYnJpdW0gY29uc3RhbnQnLCAnc291cmNlJzogJ2RlY2xhcmVkIC8gZml0dGVkJ30sIHsnbmFtZSc6ICd0aGV0YScsICd0eXBlJzogJ3ZvbHVtZSByYXRpbyBWX29yZy9WX2FxJywgJ3NvdXJjZSc6ICdleHBlcmltZW50J30sIHsnbmFtZSc6ICdhY2lkX2ludmVudG9yeScsICd0eXBlJzogJ0xfYWNpZChsKScsICdzb3VyY2UnOiAnaW5kZXBlbmRlbnQgY29uc3RyYWludCAvIGFzc3VtZWQnfSwgeyduYW1lJzogJ290aGVyX2ludmVudG9yeScsICd0eXBlJzogJ0xfb3RoZXIobCknLCAnc291cmNlJzogJ2luZGVwZW5kZW50IGNvbnN0cmFpbnQgLyBhc3N1bWVkJ31dDQpgYGANCiMjIFZBTElEQVRJT04NCmBgYGpzb24NCnsnbGltaXRfdGVzdHMnOiAnNS81IHBhc3NlZCAoc2VlIGxpbWl0X3Rlc3RzLmNzdiknLCAnbWFzc19iYWxhbmNlX3Jlc2lkdWFsX21heCc6ICc8IDFlLTEyIG1vbC9MIG9yZycsICdtb25vdG9uaWNpdHknOiAncGFzc2VkJywgJ3NpbmdsZV92c19tdWx0aV9jb25zaXN0ZW5jeSc6ICdwYXNzZWQnfQ0KYGBgDQojIyBJREVOVElGSUFCSUxJVFkNCnNlZSBpZGVudGlmaWFiaWxpdHlfcHJlY2hlY2suY3N2OyBtaW4gc2luZ3VsYXIgdmFsdWVzIHJlcG9ydGVkDQojIyBDQVZFQVRTDQpgYGBqc29uDQpbJ01NRkYgxNzBvyA9IMGms6G8ts/gttTFxdDyo6yyu8rHIFFNIMTcwb+jrLK7xNzL473hus/X1NPJxNwnLCAnzt7K1cGysrvI67/iJywgJ7K7v8mx5sq2ss7K/bK71/a7+tbGveLKzScsICfM5bv9u/nXvLHY0OvPyMi3yM/Urc7E19zF5Mzlxai2yLXEzOW7/bv517yju7K7v8nCqbX0u/LW2Li0s8uz/SCmyCcsICfX1Mi7ttTK/dPrs6PTw7bUyv2x2NDrserD96O6xNqyvyBsbqOsyuSz9iBsb2cxMCddDQpgYGANCiMjIFNDT1BFDQpNMSBvbmx5OyBNMi9NMyBkZWZlcnJlZCB0byBsYXRlciBwYWNrYWdlcw==
+# U032 M1 Report
+
+## MODEL_ID
+U032_M1
+## MODEL_NAME
+M1 多金属共享自由配体 + 显式酸库存
+## EQUATIONS
+l + L_acid(l) + L_other(l) + sum(M_i * f_i * nbar_i)/θ = L_T; D_i = sum_n K_in * l^n; f_i = θ D_i / (1 + θ D_i)
+## PARAMETERS
+```json
+[{'name': 'stoich (n)', 'type': 'state stoichiometry', 'source': 'declared'}, {'name': 'logK', 'type': 'conditional equilibrium constant', 'source': 'declared / fitted'}, {'name': 'theta', 'type': 'volume ratio V_org/V_aq', 'source': 'experiment'}, {'name': 'acid_inventory', 'type': 'L_acid(l)', 'source': 'independent constraint / assumed'}, {'name': 'other_inventory', 'type': 'L_other(l)', 'source': 'independent constraint / assumed'}]
+```
+## VALIDATION
+```json
+{'limit_tests': '5/5 passed (see limit_tests.csv)', 'mass_balance_residual_max': '< 1e-12 mol/L org', 'monotonicity': 'passed', 'single_vs_multi_consistency': 'passed'}
+```
+## IDENTIFIABILITY
+see identifiability_precheck.csv; min singular values reported
+## CAVEATS
+```json
+['MMFF 能量 = 力场级相对排序，不是 QM 能量，不能算结合自由能', '无收敛不入库', '不可辨识参数不做机制解释', '体积基准必须先确认原文总配体浓度的体积基准；不可漏掉或重复乘除 θ', '自然对数与常用对数必须标明：内部 ln，输出 log10']
+```
+## SCOPE
+M1 only; M2/M3 deferred to later packages
