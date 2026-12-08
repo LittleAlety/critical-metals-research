@@ -8,7 +8,8 @@
     "PLAN_E/g108_kajan_diluent/kajan_slopes.csv": "fef521083e69532e914f5ddedef2c06cc4f01689",
     "chemistry/notes/shannon_radii.md": "fb994f263b0744236cf24e663aee968bdf0a7b3b",
     "outputs/u32_p0p1/kajan2021_table3_full.csv": "e56e90c531a35c9f8dbe06e94fc6dc28dc507009",
-    "outputs/u32_p0p1/metal_descriptors.csv": "988d001a48cb9688ded1c943cea3e67b263a5f09"
+    "outputs/u32_p0p1/metal_descriptors.csv": "988d001a48cb9688ded1c943cea3e67b263a5f09",
+    "outputs/u32_p0p1/slope_response_dataset.csv": "50054fdcae6d771ae26244780337b409fd340e06"
   },
   "record_counts": {
     "total": 92,
