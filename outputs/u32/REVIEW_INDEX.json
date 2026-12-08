@@ -154,6 +154,48 @@
     "summary_md": true,
     "package_verdicts": true,
     "package_verdicts_independently_derived": false,
-    "note": "All four PLAN-required artifact types now exist. The package verdicts exist but were returned from a Lead-supplied template (6/6 identical), so they are an endorsement, not an independent derivation."
+    "note": "All four PLAN-required artifact types now exist. The package verdicts exist but were returned from a Lead-supplied template (6/6 identical), so they are an endorsement, not an independent derivation.",
+    "d01_retraction_independently_checked": true
+  },
+  "d01_retraction_independently_verified": {
+    "status": "CONFIRMED_BY_REVIEWER",
+    "verified_at": "2026-12-08T12:42:00+08:00",
+    "what_was_verified": "Whether the three EHEHPA concentration levels used in the earlier (now retracted) rank-1 test cover overlapping pH ranges, and therefore whether the Lead self-retraction was correct.",
+    "reviewer_reported_ranges": {
+      "0.0236 M": [
+        0.45,
+        0.91
+      ],
+      "0.5 M": [
+        -0.48,
+        0.0
+      ],
+      "1.0 M": [
+        -0.6,
+        0.0
+      ]
+    },
+    "lead_recomputed_ranges": {
+      "0.0236 M": [
+        0.45,
+        0.91
+      ],
+      "0.5 M": [
+        -0.48,
+        0.0
+      ],
+      "1.0 M": [
+        -0.6,
+        0.0
+      ]
+    },
+    "agreement": "EXACT (all six endpoints match, n=12 each)",
+    "verdict": "The Lead retraction is CORRECT. The three levels do not overlap; the earlier 2D-support claim was a splicing artifact.",
+    "significance": "This moves the D01 retraction from \"Lead self-assessment\" to \"independently confirmed by the reviewer\". It is the ONE item in the reviewer backlog that was a genuine independent check of a Lead conclusion — and it was a check that could have embarrassed the Lead (it could have shown the retraction was itself wrong). It did not.",
+    "still_outstanding": [
+      "U063 reaction balance not independently recomputed",
+      "U063 pseudo-verification finding not independently confirmed",
+      "input-hash verification not performed"
+    ]
   }
 }

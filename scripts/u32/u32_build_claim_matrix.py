@@ -194,13 +194,16 @@ CLAIMS = [
      'RETRACTED: D01/EHEHPA 曾被声称拒绝 rank-1（该结论已撤回）',
      'RETRACTED', 'RETRACTED',
      'outputs/u32/MAJOR_FINDING_D01_RANK_TEST.md（顶部撤回声明）; '
-     'outputs/u060/D01_RANK_TEST_STRICT.csv',
+     'outputs/u060/D01_RANK_TEST_STRICT.csv; outputs/u32/REVIEW_INDEX.json',
      'python scripts/u060/u060_lead_rank_test_strict.py',
      '需要 pH 区间重叠 + ≥2 共同金属',
      '撤回原因：三个浓度水平（0.0236/0.5/1.0 M）的 pH 区间不重叠'
      '（+0.45..+0.91 vs −0.48..0.00 vs −0.60..0.00），且来自不同来源图。'
      '严格重做后 4 个候选组全部不合格（共同金属 0 或 1）。'
-     '最早结论（拒绝 rank-1）不成立。'),
+     '最早结论（拒绝 rank-1）不成立。'
+     ' ★ 2026-12-08 独立复核确认：Reviewer 独立报告三区间'
+     '（0.45-0.91 / -0.48-0.00 / -0.60-0.00）不重叠，明确结论「Lead 撤回正确」；'
+     'Lead 重算六端点完全一致。'),
 
     ('C32-22',
      'RETRACTED: D01 曾被认为提供二维支持（条件数 6.16）',

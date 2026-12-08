@@ -327,7 +327,19 @@
       "REVIEW_VERDICT.json (1133B)",
       "REVIEW_SUMMARY.md (426B)"
     ],
-    "reviewer_own_statement": "Six independent calculations executed. No per-package verdicts produced. This is a partial review, not a complete independent review of the six work packages."
+    "reviewer_own_statement": "Six independent calculations executed. No per-package verdicts produced. This is a partial review, not a complete independent review of the six work packages.",
+    "d01_retraction_independently_verified": true,
+    "d01_retraction_detail": "The reviewer independently checked whether the three EHEHPA concentration levels share a common pH window. It reported: 0.0236 M -> [0.45, 0.91]; 0.5 M -> [-0.48, 0.00]; 1.0 M -> [-0.60, 0.00]. The Lead recomputed the same six endpoints exactly. Conclusion: the Lead self-retraction of the \"D01 rejects rank-1\" claim is CORRECT.",
+    "what_is_now_independently_checked": [
+      "Six calculation items (4 CONFIRMED, 1 valid concern on gradient ratio, 1 reviewer own unit error)",
+      "D01 retraction correctness (pH ranges do not overlap) — CONFIRMED by reviewer"
+    ],
+    "what_remains_only_lead_checked": [
+      "U063 reaction balance (2 of 9 unbalanced)",
+      "U063 pseudo-verification finding (rank_bound_verification returns q<=q)",
+      "U062 SCAN_INVENTORY rebuild",
+      "input-hash verification of the baseline tree"
+    ]
   },
   "u064_adjudication": {
     "agent_claimed": "all three branches BLOCKED because \"G59 pending\"",
@@ -456,6 +468,8 @@
       "outputs/u060/D01_STRICT_SUPPORT.csv",
       "outputs/u060/D01_RANK_TEST_STRICT.csv",
       "outputs/u061/D01_ERROR_AND_CORRECTION.md"
-    ]
+    ],
+    "independently_verified": true,
+    "verification_detail": "Reviewer independently reported the same three pH ranges (0.45-0.91 / -0.48-0.00 / -0.60-0.00) and stated the Lead retraction is correct. Lead recomputed the same values."
   }
 }
