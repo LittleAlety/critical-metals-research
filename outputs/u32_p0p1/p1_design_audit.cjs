@@ -13,7 +13,7 @@ const kaj=rows.filter(r=>r.doi==='10.1039/D1RA07534A');
 const conc=Object.entries(kaj.reduce((o,r)=>((o[r.diluent]??=[]).push(r),o),{})).map(([d,g])=>({diluent:d,window:g[0].ligand_conc_range_M}));
 const alk=conc.filter(x=>['Hexane','Heptane','Octane','Nonane','Decane'].includes(x.diluent));
 const polar=conc.filter(x=>!['Hexane','Heptane','Octane','Nonane','Decane'].includes(x.diluent));
-const overlap=[...new Set(alk.flatMap(x=>x.window.split(',').map(Number)))].filter(v=>[...new Set(polar.flatMap(x=>x.window.split(',').map(Number)))].includes(v));
+const overlap=[...new Set(alk.flatMap(x=>x.window.match(/\d+(?:\.\d+)?/g).map(Number)))].filter(v=>[...new Set(polar.flatMap(x=>x.window.split(',').map(Number)))].includes(v));
 const result={n_total:rows.length,n_ligand_order:data.length,n_acid_order:rows.length-data.length,levels,ranks,kajan:{diluents:kaj.length/2,alkane_windows:[...new Set(alk.map(x=>x.window))],polar_windows:[...new Set(polar.map(x=>x.window))],common_concentrations_mmol_L:overlap,common_interval_exists:overlap.length>=2},assertions:{rows_92:rows.length===92,ligand_order_86:data.length===86,full_main_effect_rank_51:ranks.at(-1).rank===51,full_main_effect_nullity_15:ranks.at(-1).nullity===15,common_interval_absent:overlap.length===1}};
 if(!Object.values(result.assertions).every(Boolean))throw new Error('P1 audit assertion failed');
 console.log(JSON.stringify(result,null,2));
