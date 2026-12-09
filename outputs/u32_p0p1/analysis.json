@@ -239,7 +239,8 @@
     "dataset": {
       "total_records": 92,
       "ligand_order_records": 86,
-      "acid_order_records": 6
+      "acid_order_records": 6,
+      "comparability_status": "Kajan 46 rows RANGE_CONDITIONAL_NO_COMMON_INTERVAL; all other rows NOT_APPLICABLE"
     },
     "identifiability": {
       "rows": 86,
@@ -290,6 +291,7 @@
       "Kajan family differences are range-conditional, not causal diluent-only effects.",
       "Zhao 2025 values remain quarantined.",
       "No independent external validation set yet."
-    ]
+    ],
+    "source_blob_sha_current_dataset": "81b8ab35388f7e62a927d146f54a1c8ea4ed2c70"
   }
 }
