@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-09",
+  "status": "NO_NEW_RAW_2D_ROWS",
+  "records": [
+    {
+      "doi": "10.1039/D5RA06672G",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12624388/",
+      "data": "https://safe.lanl.gov/",
+      "access": "Paper declares equilibrium D archived in SAFE; SAFE download documentation requires account and login; TODGA link redirects to login. No raw file obtained.",
+      "grid": "Fig 2 separate ligand and nitrate sweeps; full factorial not established.",
+      "priority": "P0",
+      "group": "Nobley-Klein-Jensen 2025"
+    },
+    {
+      "doi": "10.1039/D5RA06417A",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12624398/",
+      "data": "https://www.rsc.org/suppdata/d5/ra/d5ra06417a/d5ra06417a1.pdf",
+      "access": "Article declares equilibrium D in SI; attempted candidate SI URL inaccessible, PMC find presented captcha. No raw file obtained.",
+      "grid": "TODGA scan at fixed 0.50 M acid, modifier strata; no 2D grid established.",
+      "priority": "P0",
+      "group": "Overlapping research group; treat jointly pending lineage audit"
+    },
+    {
+      "doi": "10.1016/j.seppur.2014.03.005",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1383586614001476",
+      "access": "Publisher abstract accessible; missing Table 2 and Fig 5–7 not recovered in this round.",
+      "priority": "P0"
+    },
+    {
+      "url": "https://www.jstage.jst.go.jp/article/jnrs/13/1/13_1/_pdf",
+      "access": "Primary PDF page 3 screenshot inspected; Fig 5 uses different ligand and acid levels for two curves, not matched 2D factorial. No digitized values imported.",
+      "priority": "P1"
+    }
+  ],
+  "admission": [
+    "Original file plus SHA256, source locator, units, initial vs equilibrium acid and free vs total ligand, metal, diluent, temperature, phase ratio, measurement uncertainty",
+    "At least a matched crossed grid within common chemical conditions before curvature test; do not join orthogonal scans into fictitious grid.",
+    "Source independence by experiment provenance and group, not DOI count; no predictions without applicable domain."
+  ],
+  "documentation": "https://safe.lanl.gov/doc"
+}
