@@ -1,0 +1,68 @@
+35 
+ 
+ 
+1 
+Under high concentrations of HNO3 in contact with TODGA/n-dodecane solvent, SANS results suggest the 
+2 
+ability for TODGA to form spherical aggregates is incorrect; the aggregates are better represented as ellipsoids or 
+3 
+cylinders as indicated by a power-law dependence of -1.5 on I(q).[49] The power-law q-dependence is 
+4 
+informative of the aggregate morphology, where power-law of 0 indicates spherical aggregates and power-law of 
+5 
+-1 indicates rod-like aggregates.[12] Fourier transformation of the I(q) vs. q data into real space yields a pair-
+6 
+distance distribution function with supramolecular aggregate dimensions of approximately 20-40 Å long and 10-
+7 
+14 Å across. Both dimensions increase with increasing extraction of HNO3 and H2O, with a more dramatic 
+8 
+increase observed with the length at an approximately constant diameter, suggestive of rod-like reverse 
+9 
+micelles.[49]  
+10 
+ 
+11 
+Therefore, increasing the concentration of HNO3 changes the fluid architecture from 1:1 and 1:2 (DGA)⋅(HNO3) 
+12 
+adducts to 1:4 tetramers. When tetramers dominate the solvent, there is evidence of reverse micelle formation 
+13 
+resulting from the merging of TODGA aggregates. Further increasing the concentration of HNO3 elongates the 
+14 
+reverse micelles, likely through the combination of multiple reverse micelles in a worm-like fashion. These 
+15 
+results suggest that the concentration of HNO3 is directly correlated with solution architecture, which is critical to 
+16 
+understand for making conclusions regarding Ln studies. 
+17 
+ 
+18 
+Comparison of the results obtained with small-angle scattering for TODGA systems were made with the 
+19 
+T2EHDGA system in an attempt to elucidate structural differences. Similar to the behavior of both TODGA 
+20 
+systems, 0.1 M T2EHDGA/n-dodecane forms aggregates that are 30 Å long and 6 Å across.[114] Whereas the 
+21 
+length for both TODGA and T2EHDGA are similar, they exhibit different aggregate diameters, which could 
+22 
+impact their ability to incorporate a Ln. The aggregate size of TODGA aggregates is independent of TODGA 
+23 
+concentration, whereas the T2EHDGA aggregate size depends on the T2EHDGA concentration.[114] Another 
+24 
+explanation for differences observed between the TODGA and T2EHDGA systems stems from the competing 
+25 
+thermal energy – kBT – that maintains dispersion of reverse micelles in the solvent and the energy of inter-
+26 
+micellar attraction that facilitates the adhesion of reverse micelles.[34] Further, in bicontinuous microemulsions, 
+27 
+branched surfactants tend to produce micro-emulsions that are more compact resulting in smaller domains.[145] 
+28 
+Therefore, the lower distribution coefficients that are observed with T2EHDGA are likely due to the propensity 
+29 
+for smaller channels within the bicontinuous microemulsion resulting from the higher inter-surfactant spacing due 
+30 
+to the branched 2-ethylhexyl group. However, it is important to note the exact nature of the organic phase under 
+31 
+Figure 18. SANS scattering waves for the acidic case with HNO3 from (left) organic phase: TODGA/n-
+dodecane and (right) organic phase: T2EHDGA/n-dodecane. Different concentrations of HNO3 are denoted by 
+different shapes. Figure obtained from Pathak et al. [34] 
+ 

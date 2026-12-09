@@ -1,0 +1,25 @@
+References 
+193 
+ 
+20. E.P. Horwitz, D.G. Kalina, L. Kaplan, G. W. Mason, H. Diamond, Selected 
+alkyl(phenyl)-N,N-dialkylcarbomylmethylphophine oxides as extractants for Am(III) 
+from nitric acid media. Sep. Sci. Technol. 17 (1982)1261-1279. 
+21. E.P. Horwitz, D.G. Kalina, The extraction of Am (III) from nitric acid by 
+octyl(phenyl)-N,N-diisobutylcarbomylmethylphosphine oxide- tri-n-butylphosphate 
+mixtures, Solvent Extr. Ion Exch. 2 (1984) 179–200.  
+22. M.Ozawa, S. Nemoto, A. Togashi, T. Kawata, K. Onishi, Partitioning of actinides and 
+fission products in highly-active raffinate from PUREX process by mixer-settlers. 
+Solvent Extr. Ion Exch.10 (1992) 829-846. 
+23. M.P Antony, R. Kumaresan, A.S. Suneesh, S. Rajeswari, B. Robertselvan, V. 
+Sukumaran, R. Manivannan, K.V. Syamala, K.A. Venkatesan, T.G. Srinivasan, 
+P.R.Vasudeva Rao, Development of a CMPO based extraction process for partitioning 
+of minor actinides and demonstration with genuine fast reactor fuel solution (155 
+GWd/Te). Radiochim. Acta 99 (2011) 207–215. 
+24. W. Jianchen, S. Chongli,  Hot test of trialkyl phosphine oxide (TRPO) for removing 
+actinides from highly saline high-level liquid waste (HLLW). Solvent Extr. Ion Exch. 
+19 (2001) 231-242. 
+25. X.Liu, J.Liang, J.Xu, Simplified Chinese TRPO process to extract and recover 
+trasuranium elements from high-level liquid waste. Solvent Extr. Ion Exch. 22 (2004) 
+163-173. 
+26. Y. Zhu, R.Jiao, Chinese experience in the removal of actinides from highly active 
+waste by tri alkyl phosphine oxide extraction, Nucl. Technol. 108(1994) 361. 

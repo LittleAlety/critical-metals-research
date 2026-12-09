@@ -1,0 +1,29 @@
+ 
+ Chapter 1 
+ 
+29
+general, a neutral extractant is employed in the first cycle and an acidic extractant in the 
+second cycle. However, researchers in Europe have carried out extensive investigations to 
+develop the reagents for the selective An(III) extraction over the Ln(III) such as 2,6-bis(5,6-
+dialkyl- 1,2,4-triazine-3-yl)-pyridine (BTP) 6,6’-bis(5,5,8,8-tetramethyl-5,6,7,8-tetrahydro-
+benzo[1,2,4]triazin-3-yl)-[2,2’]bipyridine (CyMe4-BTBP) [78-82]. The poor hydrolytic and 
+radiolytic stability, slow extraction kinetics, low back extraction of An(III) from the loaded 
+organic phase etc., limit the usage of nitrogen based soft ligands for the selective An(III) 
+separation from HLLW. 
+Alternatively, the combination of neutral extractant and acidic extractant may 
+facilitate the direct An(III) separation in a single-cycle. That is, minor actinide partitioning 
+cum Ln(III)-An(III) separation can be achieved in a single step. This strategy reduces the 
+waste generation, the human efforts and be more economical. The concept of combining the 
+neutral and acidic extractants for the separation of Ln(III) from the transuranic elements is 
+reviewed by Lumetta et al [83]. The authors indicate the promising nature of combining 
+neutral and acidic extractants to achieve a single-cycle separation of trivalent actinides alone 
+from HLLW. Dhami et al., [84] studied the extraction and stripping behavior of Am(III) and 
+Eu(III) using a solution composed of HDEHP and CMPO dissolved in n-paraffinic diluents. 
+The distribution ratio of these metal ions was reported to decrease with increase in the 
+concentration of nitric acid. The extracted metal ion was stripped using a unique solution 
+composed of 0.4 M hydrazine hydrate, 0.4 M formic acid and 0.05 M DTPA to achieve a 
+separation factor of ~3 for americium over europium. They also reported that lowering 
+HDEHP concentration improves the extraction efficiency of trivalents from nitric acid 
+solution; however, it showed an adverse effect on the lanthanide/actinide separation factor. 
+However, these separation factors are very low to achieve the complete separation of 
+lanthanides from actinides.  

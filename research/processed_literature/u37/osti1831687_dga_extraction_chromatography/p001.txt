@@ -1,0 +1,25 @@
+1
+The Coordination Chemistry and Stoichiometry of Extracted Diglycolamide Complexes of 
+Lanthanides in Extraction Chromatography Materials 
+Ramedy Flores,*1 M. Abdul Momen,2† Mary R. Healy,2 Santa Jansone-Popova,2 Kevin L. Lyon,1 
+Benjamin Reinhart,3 Michael C. Cheshire,2‡ Bruce A. Moyer,2 and Vyacheslav S. Bryantsev*2
+1Aqueous Separations and Radiochemistry, Idaho National Laboratory, Idaho Falls, Idaho 83415, 
+United States
+2Chemical Sciences Division, Oak Ridge National Laboratory, Oak Ridge, Tennessee 37831, 
+United States
+3Advanced Photon Source, Argonne National Laboratory, Argonne, Illinois 60439, United States
+†Current Address: SHINE Medical Technologies, LLC, Janesville, Wisconsin 53545, United 
+States
+‡Current Address: Chevron, Energy Technology Company., Houston, Texas 77402, United 
+States
+*Corresponding Authors: bryantsevv@ornl.gov and ramedy.flores@inl.gov
+Abstract
+Industrial rare earth element (REE) separations predominantly utilize solvent extraction 
+processes tailored toward conventional resources such as bastnäsite, monazite, and ion 
+adsorption clays. Advances in diglycolamide (DGA) chemistry have shown effective extraction 
+characteristics for REE separations. However, limitations associated with traditional DGA 
+solvent extraction techniques, such as third-phase formation and gelling, have hindered 
+commercial viability. By supporting DGA extractants on porous resins such as polystyrene 
+divinyl benzene (PS-DVB), the desirable combination of solvent extraction selectivity and ease 
+of operation of sorbent columns can be achieved. To design a low-cost model for such solid-
+supported DGAs, extraction characteristics as influenced by the underlying coordination 

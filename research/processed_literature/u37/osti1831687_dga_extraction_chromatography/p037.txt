@@ -1,0 +1,24 @@
+37
+2.75-2.68 (m, 1H), 2.59-2.32 (m, 10H), 2.06-2.01 (m, 2H), 1.90-1.88 (m, 1H), 1.48-1.26 (m, 
+19H), 1.06-1.05 (m, 2H), 0.96-0.83 (m, 16H). 13C NMR (100.66 MHz, CDCl3) 168.0, 168.0, 
+167.7, 167.6, 69.9, 69.9, 69.7, 69.6, 69.5, 69.4, 53.1, 52.9, 52.9, 52.8, 52.8, 51.4, 51.4, 50.9, 50.9, 
+49.3, 48.9, 48.9, 46.4, 44.3, 42.3, 40.2, 39.5, 39.5, 39.4, 39.4, 39.4, 38.8, 37.4, 37.3, 37.3, 36.7, 
+35.6, 34.8, 34.6, 34.6, 33.5, 32.3, 31.7, 31.6, 31.5, 29.0, 29.0, 29.0, 25.6, 25.6, 23.1, 16.3, 14.2, 
+13.3, 13.2, 11.0, 10.9. HRMS m/z: [M+H]+, calculated for C32H61N2O3S2, 585.4123; found 
+585.4120.
+Extended X-ray absorption fine structure measurements and data interpretation The Dy L3-
+edge spectra were collected in fluorescence mode at beamline 12-BM-B at the Advanced Photon 
+Source (APS) at Argonne National Laboratory. A 13-element Ge detector (Canberra) was used to 
+detect the fluorescence signal at a sample-to-detector distance of 30 cm. The incident X-ray 
+energy was calibrated using Dy oxide foil. Three 15-minute scans were averaged for each 
+sample. The Athena and IFEFFIT 1.2.12 programs were used for XAFS data normalization, 
+background subtraction, and conventional nonlinear least-squares fitting of the experimental 
+EXAFS data. [36] Fitting of the EXAFS data was done over a range of 3.0 to 12.0Å–1 in k-space 
+and 1.0−3.4 Å in R space, except for DEHPDGA samples with high Dy loading for which due to 
+the presence of a diffraction peak in the EXAFS region the kmax value was limited to 9.5 A–1. The 
+EXAFS spectra were modeled in Athena starting from the crystallographic structure [29] of a 
+homoleptic [Tb(TMDGA)3]3+ complex (UVEJEM ref code), where TMDGA is N,N,N′,N′-
+tetramethyldiglycolamide.  EXAFS data were fitted using a four-shell Oa,Oe,Ca,Ce model with 
+distinguishable amido (Oa) and ether (Oe) oxygen atoms. Due to limited k-range and R-range 
+available for analysis and a large number of possible fitting parameters, several constraints were 
+employed: Debye-Waller factors were fixed to be the same for two oxygen types (sO) and two 

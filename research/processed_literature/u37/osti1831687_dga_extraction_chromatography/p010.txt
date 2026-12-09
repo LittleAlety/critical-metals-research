@@ -1,0 +1,27 @@
+10
+Results and Discussion
+Solvent Extraction. 
+Figure 2. Extraction of 0.5 mM LnCl3 (each) from 3 M HCl using 0.1 M DGA in Isopar-L with 
+30 vol% Exxal-13 at 25°C (O:A = 1:1, contact time = 1 h).
+As shown in Figure 2, liquid-liquid extraction results at relatively low loading indicate that 
+DMDODGA and DEHPDGA outperform TODGA in affinity for REEs. The general trend across 
+the Ln series shows a steep upward slope for light rare earths, which is indicative of promising 
+resolution and separation for individual elements. However, for mid and heavy Ln, the trend 
+starts to plateau, implying poor intra-Ln separation at this end of the series. 
+-2
+-1.5
+-1
+-0.5
+0
+0.5
+1
+1.5
+2
+2.5
+3
+3.5
+La Ce Pr Nd Pm Sm Eu Gd Tb Dy Ho Er Tm Yb Lu
+TODGA
+DMDODGA
+DEHPDGA
+logD

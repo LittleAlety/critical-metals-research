@@ -1,0 +1,111 @@
+Chapter 5 
+147 
+ 
+nitric acid, the DAm(III) are higher in combined extractants. The enhancement in the 
+distribution ratios above 0.1 M nitric acid indicates the synergistic extraction of Am(III) in 
+0.1 M D3DODGA-0.05 M HDEHDGA/n-dodecane and lowering of D below 0.1 M nitric 
+acid indicating antagonism. A similar behavior was also reported by Gannez et al. [110] for 
+the extraction of Am(III) in a solution containing the neutral (DMDOHEMA) and acidic 
+extractant (HEHP) in n-dodecane.  
+Based on the work of Gannez et al. [110], the synergism observed in the present study 
+could be attributed to the involvement of both the extractants for extraction, as shown in 
+equation 5.3. However, the stoichiometry of extraction in such case could depend on several 
+parameters such as equilibrium concentration of nitric acid and extractants. It is likely that 
+increase in the concentration of nitric acid could decrease the involvement of the acidic 
+extractant, HDEHDGA, and increases the participation of NO3
+- ion and D3DODGA in 
+extraction. In view of this, the DAm(III) obtained in combined extractants  tend to merge with 
+that observed in D3DODGA/n-dodecane alone at nitric acid concentrations more than 1 M, as 
+shown in figure 5.4.  
+ (5.3) 
+(5.4) 
+Figure 5.5 shows the extraction behavior of Eu(III) in 0.1 M D3DODGA-0.05 M 
+HDEHDGA/n-dodecane. The data are also compared with those obtained in individual 
+extractants. The extraction behavior of Eu(III), and the synergism and antagonism observed 
+in this case is similar to that observed for Am(III). However, the DEu(III) is higher in all the 
+extractants at all the acidities, which is characteristic to DGAs and diglycolamic acid 
+extractants.  
+3 
+ to
+1 
+n 
+ 
+and
+ 2 
+ to
+0
+ 
+is
+x 
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+aq
+H
+x
+org
+n
+DODGA)
+3
+(D
+x
+3
+)
+-
+3
+(NO
+x
+Am(DEHDGA)
+-
+aq
+ 3
+NO
+x)
+(3
+org
+DODGA
+3
+D
+n
+org
+HDEHDGA
+x
+aq
+Am(III)
+
+
+
+
+
+
+
+
+
+
+.
+aq
+H
+3
+org
+ 3
+(DEHDGA)
+Am
+org
+HDEHDGA
+3
+aq
+Am(III)
+
+
+
+

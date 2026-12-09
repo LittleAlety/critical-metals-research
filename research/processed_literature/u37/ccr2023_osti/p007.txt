@@ -1,0 +1,95 @@
+7 
+ 
+Figure 3. Interactions of H2O and HNO3 with polar 
+component of DGAs, (left) 1:1 (DGA)·(HNO3) 
+adduct via hydronium nitrate ion pair and (right) 
+1:2 (DGA)·(HNO3)2 adduct with an additional 
+HNO3 directly interacting with C=O.[77,78] 
+ 
+1 
+The quantities of H2O and HNO3 that are extracted by T2EHDGA/n-dodecane will exploit differences compared 
+2 
+to TODGA/n-dodecane system. In a 0.1 M T2EHDGA/n-dodecane system, the extraction of H2O increases with 
+3 
+increasing T2EHDGA concentration at a constant rate of 0.15 M H2O per 1 M T2EHDGA.[78] Compared to 
+4 
+TODGA, T2EHDGA extracts 10-fold the number of H2O molecules per 1 M DGA. The addition of HNO3 to the 
+5 
+system results in a drastic increase in the extraction of H2O after the concentration of HNO3 is increased to 1 M, 
+6 
+with a constant ratio of 3.6 HNO3 molecules per H2O molecule.[78] This increase in loading the organic phase 
+7 
+results from the presence of both the 1:1 (DGA)·(HNO3) and the 1:2 (DGA)·(HNO3)2 adducts.[29] High 
+8 
+concentrations of HNO3 are extracted by DGAs as a result of DGAs ability to act as a hydrogen bond acceptor, 
+9 
+which enables interaction with both H2O and HNO3 molecules via hydrogen bonding. 
+10 
+ 
+11 
+Evidence of both the 1:1 and 1:2 DGA:HNO3 adducts is supported by FT-IR, as shown in Figure 4. Of particular 
+12 
+interest is the DGA C=O stretch at approximately 1600 cm-1, (as seen in Figure 4b) where a redshift from the free 
+13 
+C=O band in the dry-solvent corresponds to a weaker C=O bond and therefore protonation from HNO3.[58] 
+14 
+Assigning the shift in carbonyl frequency to HNO3 presence was validated by no observed change in the C=O 
+15 
+stretch following contact with H2O. For T2EHDGA/n-dodecane contacted with 1.25 M HNO3, there are two 
+16 
+different C=O stretches present, with the stretch at 1660 cm-1 associated with the 1:1 (DGA)·(HNO3) adduct and 
+17 
+1604/1610 cm-1 is associated with the 1:2 (DGA)·(HNO3)2 adduct.[78] Increasing the concentration of HNO3 to 3 
+18 
+M increases the intensity of the vibrational stretch associated with the 1:2 (DGA)·(HNO3)2 adduct while 
+19 
+decreasing the intensity of the stretch associated with the 1:1 (DGA)·(HNO3) adduct. Under these higher 
+20 
+concentrations of HNO3 there is an in-growth of a O-N-O symmetric stretch at 1292 cm-1 and a N-OH symmetric 
+21 
+stretch at 945 cm-1, as seen in Figure 4a.[78] With increasing HNO3 concentration, the red-shifted C=O stretch 
+22 
+and the presence of both O-N-O and N-OH stretches indicate that the 1:2 (DGA)·(HNO3)2 adduct involves direct 
+23 
+protonation of T2EHDGA by HNO3. The slight redshift observed for the C=O stretch and lack thereof a O-N-O 
+24 
+symmetric stretch under low concentrations of HNO3, results in the 1:1 (DGA)·(HNO3) adduct having a 
+25 
+hydronium nitrate ion-pair interact with T2EHDGA.[17,78] These results support the 1:1 and 1:2 adducts 
+26 
+hypothesized for DGAs based on previously determined adducts for malonamide systems, as shown in Figure 
+27 
+3.[77]  
+28 
+ 
+29 
+Further investigations to understand interactions between T2EHDGA/n-dodecane and extracted HNO3 utilized 
+30 
+13C NMR. The sp2 hybridized C=O resonance remained unchanged before and after H2O contact, resulting in 
+31 
+weak hydrogen bonding interactions between H2O and T2EHDGA, too weak of an interaction to result in a 
+32 
+detectable chemical shift.[78] This is consistent with the FT-IR data which exhibited no frequency changes 
+33 
+following H2O contact. Following contact with 1.5 M HNO3, the chemical shift associated with the sp2-
+34 
+hybridized C atom of the C=O groups shifts increasingly downfield with increasing HNO3 extraction, resulting 
+35 
+from 1:1 and 1:2 DGA:HNO3 adducts.[78] After contact with 3 M HNO3, major peak broadening indicates 
+36 
+significant change in organic T2EHDGA speciation, most likely due to the formation of a 1:2 (DGA)·(HNO3)2 
+37 
+adduct.[78] This increase in (DGA)·(HNO3)2 decreases the quantity of the (DGA)·(HNO3) adduct, which is 
+38 
+consistent with observations regarding the C=O stretch in FT-IR.[78] The presence of both 1:1 and 1:2 
+39 
+(DGA)·(HNO3) adducts was supported through solvent extraction. Specifically for 0.1 M T2EHDGA/n-dodecane 
+40 
+in contact with 3 M HNO3, 0.12 M HNO3 was extracted. The concentration of HNO3 at 0.12 M is greater than the 
+41 
+initial extractant concentration of 0.1 M T2EHDGA, indicating the presence of a higher order DGA:HNO3 
+42 
+adduct. Under these conditions, the 1:1 (DGA)·(HNO3) adduct is observed, in addition to the 1:2 (DGA)·(HNO3)2 
+43 
+adduct, as hypothesized in Figure 3, and supported via FT-IR and 13C NMR.[17,33]  
+44 

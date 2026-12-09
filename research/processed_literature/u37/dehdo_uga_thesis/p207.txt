@@ -1,0 +1,47 @@
+Chapter 6 
+173 
+ 
+Figure 
+6.11. 
+Percentage 
+cumulative 
+stripping 
+of 
+Am(III) 
+from 
+0.1 M 
+DEHDODGA/n-dodecane irradiated to various doses. Stripping solution: 0.01 M 
+DTPA-0.5 M citric acid at pH 3. Aqueous to organic phase ratio= 1:1. 
+ 
+The stripping behavior of Am(III) from the loaded irradiated solvents has been 
+studied at various doses. The influence of the diluent, phase modifier, on the stripping 
+behavior of Am(III) from the loaded irradiated solvent were also evaluated. Figure 6.10 
+shows the percentage of Am(III) recovered from loaded organic phase as function of number 
+of contacts of back extraction. The organic phase was prepared by dissolving the suitable 
+amount of irradiated DEHDODGA in un irradiated n-dodecane and loaded with Am(III) from 
+3 M nitric acid medium by equilibration. Back extraction from this loaded organic phase was 
+carried out using stripping formulation employed earlier. Quantitative amount of trivalent 
+metal ion recovery in a couple of contacts was achieved using this stripping solution. The 
+Am(III) was then back extracted using a stripping solution of 0.01 M DTPA- 0.5 M CA at 
+pH 3. This stripping was developed for the recovery of trivalent metal ions from the loaded 
+0.1 M DEHDODGA–0.5 M DHOA/n-dodecane phase as described in chapter 3. This 
+1.0
+1.5
+2.0
+2.5
+3.0
+3.5
+4.0
+95
+96
+97
+98
+99
+100
+Number of stripping contacts
+% cumulative stripping of 
+241Am(III)
+ 50  kGy
+ 100 kGy
+ 300 kGy
+ 500 kGy

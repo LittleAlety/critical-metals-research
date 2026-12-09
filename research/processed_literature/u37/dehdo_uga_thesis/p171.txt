@@ -1,0 +1,29 @@
+Chapter 5 
+137 
+ 
+preferentially hold An(III), and Ln(III) extraction is carried out using  di-2-ethylhexyl 
+phosphoric acid (HDEHP), containing hard donor oxygen atoms. This facilitates the 
+preferential extraction of Ln(III) over the An(III), with multiple stages of such extractions 
+yielding better separation factors [75].  
+Recently Antony et al.[23] developed a method based on Octyl(phenyl)-N,N-
+diisobutylcarbamoylmethyl phosphine oxide (OФ-CMPO) based extraction process for 
+partitioning of minor actinides and demonstrated with genuine fast reactor fuel solution. The 
+extraction and stripping studies of trivalents lanthanides and actinides from simulated and 
+real wastes suggested the use of 0.1 M citric acid (CA) -0.1 M nitric acid for stripping. The 
+product stream thus obtained in a demonstration run with actual fuel solution was a mixture 
+of trivalent actinides and lanthanides in CA-HNO3 medium. Since this solution serves as the 
+feed for Ln-An group separation, the inherent complexity of the feed calls for the 
+development of a method or modify the exitsing method for separating lanthanides from 
+actinides. Therefore, part of the present chapter describes studies on mutual separation of 
+241Am(III) and (152+154)Eu(III) from 0.1M CA-HNO3 medium by a solution of bis-2-
+ethylhexylphosphoric acid (HDEHP) in n-dodecane. The present study aimed for the mutual 
+separation of Ln(III) and An(III) from TRUEX product present in 0.1 M citric acid (CA)-
+0.1 M nitric acid using HDEHP as an extractant. The structures of HDEHP and DTPA are 
+shown in figure 5.1. 
+  
+ 
+ 
+ 
+ 
+ 
+ 

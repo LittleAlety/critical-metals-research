@@ -1,0 +1,142 @@
+4 
+ 
+ 
+1 
+1.2 
+Lanthanide-DGA Organic Phase Complexities 
+2 
+ 
+3 
+Understanding the speciation of the organic phase is particularly difficult with DGAs due to the ability for DGAs 
+4 
+to self-aggregate in non-polar diluents (e.g., n-dodecane). DGAs have aggregate numbers exceeding that for 
+5 
+dimers, corresponding to supramolecular aggregates.[51–54] Formation of supramolecular aggregates depends on 
+6 
+the nature of the ligand, number of polar moieties present, basicity of polar moieties, aliphatic chain length, 
+7 
+branching of aliphatic chain length, in addition to solvent properties.[52,55] Upon their extraction, polar 
+8 
+molecules interact with the polar heads of extractants, acting as nucleates for supramolecular aggregate 
+9 
+formation.[14,56] Supramolecular aggregates refer to the ability of DGA extractant molecules to arrange in a 
+10 
+typically globular manner around a polar, hydrophilic core surrounded by an oleophilic corona of the non-polar 
+11 
+tails of extractants oriented away from the core, stabilizing the aggregate.[15,57] In these systems, the weak van 
+12 
+der Waals (VDW) forces beyond the inner coordination sphere of Ln ions control the solution 
+13 
+microstructure.[16,58] Diluents with low dielectric constants, cause strong electrostatic forces to drive the outer-
+14 
+sphere coordination of nitrates and chlorides to the extracted Ln3+ complex.[59] These varying interactions that 
+15 
+are strongly favored in aliphatic hydrocarbon oils with large Bjerrum length – the separation (in Å) between two 
+16 
+elementary charges for which the electrostatic energy is comparable to kBT – can result in several different 
+17 
+aggregate shapes, spheres and cylinders are common structural motifs.[15,50,60,61] Specifically in industrial 
+18 
+solvent extraction cases, the oil phase systems are described as tubular domains, arising from inter-globular 
+19 
+interactions consistent with reverse micellar-like aggregates or bicontinuous microemulsions, thus explaining the 
+20 
+high conductivity that is observed in the organic phase.[62,63] Understanding the physiochemical properties and 
+21 
+modeling the distribution of various chemical species in the system, requires an understanding of aggregate size, 
+22 
+aggregation 
+number, 
+and 
+free 
+extractant 
+concentration.[64]
+23 
+Figure 2. DGA derivatives discussed herein.
+ 
+1 
+1.3 
+Mitigating Third Phase Formation and Phase Modifiers 
+1 
+ 
+1 
+An unwanted property of interest in these DGA systems is third phase formation (TPF) typically caused by high 
+1 
+loading of acid or Ln in the organic phase, resulting in splitting of the organic phase into extractant rich and 
+2 
+diluent rich phases.[49,50] This phenomenon occurs through liquid-liquid demixing from aggregates in the 
+3 
+organic phase.[51] Consideration of TPF is particularly relevant as the impacts of TPF on industrial processes are 
+4 
+always deleterious. For example, commercial scale mixer-settlers and centrifugal contactors are designed for two 
+5 
+liquid phases—not three—and the increased viscosity of a third phase adversely affects flow rate.[4] Prevention 
+6 
+of TPF involves reducing the dispersive forces inside the polar core of aggregates. Under high loading of either 
+7 
+acid or metal, TPF is prevented by introducing phase modifiers into the organic phase.[52,53] Modifiers have 
+8 
+been defined by the IUPAC as, “A substance added to a solvent to improve its properties e.g., by increasing the 
+9 
+solubility of an extractant, changing interfacial parameters or reducing adsorption losses.” [54] Adding phase 
+10 
+TMDGA
+R = methyl
+TODGA
+R = octyl
+TEDGA
+R = ethyl
+TDDGA
+R = decyl
+TBDGA
+R = butyl
+TDdDGA
+R = dodecyl
+TPDGA
+R = pentyl
+TiBDGA
+R = isobutyl
+THDGA
+R = hexyl
+T2EHDGA
+R = 2-ethylhexyl
+DMDODGA
+R1 = methyl, R2 = octyl
+asym. DMDODGA
+R3 = methyl, R4 = octyl
+DMDPhDGA
+R1 = methyl, R2 = phenyl
+DiPrDODGA
+R1 = isopropyl, R2 = octyl
+DPrDODGA
+R1 = propyl, R2 = octyl
+O
+N
+O
+N
+O
+R2
+R1
+R2
+R1
+O
+N
+O
+N
+O
+R4
+R4
+R3
+R3
+O
+N
+O
+N
+O
+R
+R
+R
+R
+symmetric DGA
+asymmetric DGA
+asymmetric DGA

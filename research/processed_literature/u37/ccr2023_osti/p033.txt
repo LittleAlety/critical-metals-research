@@ -1,0 +1,111 @@
+33 
+ 
+In non-polar, alkane diluents, DGAs self-aggregate, and the degree to which self-aggregation occurs is dependent 
+1 
+upon the DGA alkyl chain length. Increasing this alkyl chain length, increases the self-aggregation tendency of 
+2 
+DGAs according to THDGA < TODGA < TDDGA < TDdDGA. This is the same trend observed for the basicity 
+3 
+of DGAs, where DGAs with the highest basicity will have a greater tendency to interact with each other via the 
+4 
+polar moieties. For these self-assembled DGA aggregates in n-alkanes, the average size was obtained from DLS, 
+5 
+and is 2 nm, which exceeds the critical size, as described by the critical aggregate concentration (CAC) for 
+6 
+supramolecular aggregates.[51] 
+7 
+ 
+8 
+Extraction of H2O molecules is critical for the swelling of self-assembled TODGA aggregates, where water 
+9 
+networks form inside the polar core of aggregates because of hydrogen bonding.[86] The addition of phase 
+10 
+modifiers into the system disrupts the extended water network, especially if they exhibit co-extractant behavior. A 
+11 
+decrease in aggregate size was observed for a TODGA/n-dodecane system with 0.4 M DHOA, when compared to 
+12 
+5 vol% 1-octanol. Smaller aggregates have increased polarizability and stronger polar-polar interactions within 
+13 
+the aggregate core.[52] In the case of 1-octanol, the larger aggregates arise from the hydrogen donating ability of 
+14 
+1-octanol allowing it to interact in different ways with extracted H2O molecules than the hydrogen bond acceptor 
+15 
+DHOA. This is comparable to solvent extraction results where an increase in H2O extraction by TODGA/n-
+16 
+dodecane occurs with use of phase modifiers of large polarities.  
+17 
+ 
+18 
+Differences in aggregation following H2O contact with TODGA/n-heptane in either 5 vol% 1-octanol or 0.5 M 
+19 
+DMDOHEMA was compared by small and wide-angle X-ray scattering (SWAXS). SWAXS data measures the 
+20 
+presence of aggregation through scattering intensity increasing at q values less than those for the plateau-like 
+21 
+response typical of a dilute, monodisperse entity.[44] As the gas phase speciation is dependent on and closely 
+22 
+related to the solution speciation of the organic phase, ESI-MS (electrospray ionization mass spectrometry) has 
+23 
+been used to determine the overall number of molecules involved in the complex aggregate.[44,129] Without the 
+24 
+presence of phase modifiers, it is likely that one to five TODGA molecules participate in extraction. Introduction 
+25 
+of 5 vol% of 1-octanol into the solvent affects extraction (as previously discussed), but 1-octanol molecules are 
+26 
+released during ionization.[44] This prevented the number of 1-octanol molecules in each aggregate from being 
+27 
+measured. The structure of these aggregates involved molecular dynamics simulations, which are dependent on 
+28 
+validation methods.[44] In this work, molecular dynamics simulations were validated from SWAXS data, where 
+29 
+1-octanol participates in the supramolecular aggregate via outer-sphere coordination. In contrast to this, 
+30 
+DMDOHEMA forms unique aggregates where some are a mixture of TODGA and DMDOHEMA and others 
+31 
+exist with DMDOHEMA as the sole extractant. [44] These results indicate that while 1-octanol appears to be a 
+32 
+true phase modifier for H2O extraction, DMDOHEMA acts as a co-extractant. Therefore, the polar moiety on the 
+33 
+phase modifier and their respective interactions with aggregates affects their role in fluid microstructure. 
+34 
+ 
+35 
+3.2 
+Aggregation Behavior of DGAs in HNO3 
+36 
+ 
+37 
+In DGA systems, high extractability of Ln3+ is accompanied by the formation of supramolecular aggregates.[2,57] 
+38 
+Therefore, understanding the critical point at which DGA systems form supramolecular aggregates is important 
+39 
+when designing separation systems. This critical point is often referred to as the CAC, the concentration of acid 
+40 
+or metal required to form supramolecular aggregates, such as reverse micelles,[48,85,123,132,141] at a known 
+41 
+DGA concentration.[54,93] Therefore, the CAC marks the critical point in which the organic phase changes from 
+42 
+being comprised of monomers and dimers to predominantly tetramers or supramolecular aggregates. The 
+43 
+aggregate size at this critical point is necessary to achieve formation of supramolecular aggregates. Operating 
+44 
+below these critical concentrations minimizes both aggregation and TPF.[54,93] The CAC is measured through 
+45 
+various interfacial tension techniques,[14] where differences between the intermolecular forces at the organic-
+46 
+aqueous interface, with cohesive forces between the molecules creating surface tension can be determined.[131] 
+47 
+Effective extractants are determined by their ability to obtain minimum interfacial tension and the rate at which 
+48 
+they rearrange to extract ions. Large interfacial tensions for both extractants and phase modifiers are desired to 
+49 
+prevent unwanted diffusion into the aqueous phase. Extraction of polar ions reduces the interfacial tension, a 
+50 
+behavior associated with formation of reverse micellar-like aggregates.[63] Once the extractant saturates the 
+51 
+interface, the CAC can be measured from the inflection points, indicating sufficient extractant activity to form 
+52 
+supramolecular aggregates in the bulk organic phase.[45]  
+53 
+ 
+54 

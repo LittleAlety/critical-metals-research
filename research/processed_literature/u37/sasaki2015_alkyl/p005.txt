@@ -1,0 +1,20 @@
+Accepted Manuscript
+ 
+4 
+well-known from the prior literature that the lipophilic component of an extractant does generally 
+impact system performance. The purpose of this study is to examine the effect of alkyl substituents 
+on Ln and An extraction; DGA compounds exhibit strong affinity for nitrate salts of Ln and An. 
+Figure 1 shows the structures of the twelve DGA derivatives used in this study. The primary focus 
+of the work is on developing an improved understanding of the influence of the amidic alkyl 
+groups on DGA solubility in water and n-dodecane, lanthanide loading capacity, and their 
+partitioning effectiveness (as indicated by D values).   
+Experimental 
+Preparation of DGA compounds 
+  Diglycolamide complexants can be synthesized by the reaction between a diglycolic anhydride 
+and a secondary amine. This method has been discussed previously.[20,24] Each DGA in Fig. 1 
+can be obtained using different secondary amines, in this study N,N-dimethylamine (TMDGA, 
+molecular weight (MW) 188.23), N,N-diethylamine (TEDGA, MW 244.34), N,N-dipropylamine 
+(TPDGA, MW 300.44), N,N-dibutylamine (TBDGA, MW 356.55), N,N-diamylamine (TADGA, 
+MW 412.66), N,N-dihexylamine (THDGA, MW 468.77), N,N-dioctylamine (TODGA, MW 
+580.97), N,N-didecylamine (TDDGA, MW 693.2), N,N-didodecylamine (TDdDGA, MW 
+Downloaded by [University of Nebraska, Lincoln] at 06:38 19 September 2015 

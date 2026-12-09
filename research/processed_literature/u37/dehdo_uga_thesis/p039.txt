@@ -1,0 +1,151 @@
+ 
+ Chapter 1 
+ 
+5
+U
+Pa
+Th
+γ)
+Th(n,
+233
+β
+233
+β
+233
+232
+
+
+
+
+ 
+Np
+U
+U(n,2n)
+237
+β
+237
+238
+
+
+ 
+Np
+U
+γ)
+U(n,
+239
+β
+239
+238
+
+
+  
+Np
+U
+γ)
+U(n,
+γ)
+U(n,
+237
+β
+237
+236
+235
+
+
+ 
+Pu
+Np
+239
+β
+239
+
+
+ 
+Pu
+γ)
+Pu(n,
+γ)
+Pu(n,
+γ)
+Pu(n,
+Np
+γ)
+Np(n,
+243
+242
+241
+240
+β
+240
+239
+
+
+
+
+
+
+ 
+Np
+Am
+Pu
+237
+241
+β
+241
+
+
+
+
+ 
+Cm
+Am
+γ)
+(n,
+ 
+Am
+242
+β
+242
+241
+
+
+ 
+Pu
+Cm
+Am
+γ)
+(n,
+ 
+Am
+ 
+Pu
+240
+α
+244
+β
+244
+243
+β
+243
+
+
+
+
+
+
+ 
+Scheme 1.1. Nuclear reactions that take place in the nuclear reactor in addition to 
+nuclear fission reaction. 
+ 
+The actinides Np, Am, and Cm that are formed by the above mentioned reactions are 
+called minor actinides (MA) as their concentration in the fuel is very less. 
+1.4. Radiotoxicity of spent nuclear fuel 
+The fuel discharged from the nuclear reactor is referred as spent nuclear fuel which 
+consists of FPs and MAs. Figure 1.2 shows the variation in the relative radiotoxicity of 
+different components of spent nuclear fuel with time. For the first 100 years after discharge 
+from nuclear reactor, spent fuel radiotoxicity is determined by the FPs [6]. It is then 
+determined by Pu and other minor actinides such as Np, Am and Cm. Plutonium is being 
+recovered quantitatively from the spent nuclear fuel by reprocessing. Thus, the radiotoxicity 
+contribution of Pu is minimized. The raffinite obtained from reprocessing of spent nuclear 
+fuel is called high-level liquid waste (HLLW), and its radiotoxicity is mainly determined by 
+the presence of MAs. 

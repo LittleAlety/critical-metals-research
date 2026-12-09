@@ -1,0 +1,6 @@
+26
+Figure 8. Dy L3-edge k3c(k) EXAFS data (a,c) and the corresponding Fourier transforms (b,d) of 
+dry DMDODGA resin used to extract Dy from 3 M HCl (a,b) and 3 M HNO3 (c,d). In all panels, 
+the experimental data are shown as continuous lines and the fits to the k3(k) EXAFS as well as 
+the Fourier transforms of the fits are shown as dashed lines. Low and high Dy loading data are 
+marked as LL and HL and shown in blue and red color, respectively. 

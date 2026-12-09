@@ -1,0 +1,19 @@
+ 
+ Chapter 1 
+ 
+3
+ 
+ 
+Figure 1.1. Illustration of nuclear fuel cycle 
+1.2. Indian nuclear power programme 
+As early as in 1954, Dr. Homi Jehangeer Bhabha charted a three stage nuclear power 
+programme based on a closed nuclear fuel cycle in order to meet the nation’s energy demands 
+and also considering the available resources. The first stage of Indian nuclear power 
+programme came on track with the building up of Pressurized Heavy Water Reactors 
+(PHWRs) and the allied fuel cycle facilities. These reactors use natural uranium as fuel. Part 
+of the uranium fuel is converted to fissile plutonium by a series of nuclear reactions in the 
+nuclear reactor as shown in scheme 1.1. At present, 15 PHWRs are in operation. The second 
+stage is based on the setting up of Fast Breeder Reactors (FBRs) by utilizing plutonium 
+recovered from the reprocessing of spent fuel of PHWRs. A 40 MWt Fast Breeder Test 
+Reactor (FBTR) is in operation at Kalpakkam since 1985[4] to demonstrate the second stage. 
+In the second stage nuclear power reactors, thorium (Th) is kept as blanket for converting the 

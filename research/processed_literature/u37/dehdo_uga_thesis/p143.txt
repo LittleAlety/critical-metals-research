@@ -1,0 +1,70 @@
+Chapter 4 
+109 
+ 
+D3DODGA/n-dodecane (100 mM) is expected to extract a maximum of 33 mM. The study 
+thus indicates that neodymium(III) could be loaded to near stoichiometric  levels from 3-4 M 
+nitric acid medium in 0.1 M D3DODGA/n-dodecane without the formation of third phase. 
+Thus, it is possible to use 0.1 M D3DODGA/n-dodecane for the partitioning of minor 
+actinides from HLLW without the need of any phase modifier.  
+Table 4.6. Third phase formation behavior of neodymium(III) in various 
+DGA/n-dodecane systems at different nitric acid concentrations at 298 K. Organic 
+phase: 0.1 M DGA/n-dodecane. Aqueous phase: Neodymium(III) in nitric acid. Organic 
+to aqueous phase=1:1. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+It is interesting to note from the table 4.5 and 4.6 that the third phase formation limits 
+for various DGAs are increasing with the increase of alkyl chain length attached to amidic 
+nitrogen atom. The stoichiometric amount of trivalent metal ion can be extracted without any 
+third phase formation when the dodecyl groups are present on the amidic nitrogen atom. 
+Sasaki et al.[67] studied the third-phase formation of neodymium in various symmetrical 
+DGAs. The LOC of neodymium(III) in symmetrical DGAs increased with increase in the 
+chain length of alkyl group attached to amidic nitrogen atom. Interestingly, the authors also 
+reported that the third phase was not formed in tetradodecyl diglycolamide/n-dodecane, 
+(TDdDGA/n-dodecane) system during the loading of neodymium(III) from 3 M nitric acid. 
+The stoichiometry of Nd:TDdDGA was as high as 1:3 was reported in this system. Despite 
+DGA 
+3 M HNO3 
+4 M HNO3 
+5 M HNO3 
+[Nd]ini/ 
+mM 
+LOC/ 
+mM 
+[Nd]ini/ 
+mM 
+LOC/ 
+mM 
+[Nd]ini/ 
+mM 
+LOC/ 
+mM 
+DHDODGA 
+Forms third phase even with trace level of Nd(III) at ≥ 3 M HNO3 
+TODGA[67] 
+8 
+6.4 
+6 
+2.8 
+< 1 mM 
+< 1 mM 
+D2DODGA 
+15 
+13.2 
+10 
+8.1 
+7 
+3.5 
+D3DODGA 
+>600 
+32 
+>600 
+31 
+105 
+24 

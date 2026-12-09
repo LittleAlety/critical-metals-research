@@ -1,0 +1,54 @@
+Chapter 4 
+106 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Figure 4.5. Variation in the DSr(II) with concentration of nitric acid in various DGA 
+systems at 298 K. Organic phase: 0.1 M DGA/n-dodecane. Aqueous phase: nitric acid 
+spiked with (85+89)Sr tracer. Organic to aqueous phase ratio=1:1. 
+ 
+It is interesting to observe that the DSr(II) in DHDODGA/n-dodecane is much lower 
+than all the other DGAs. Table 4.4 compares the separation factor of Am(III) over Sr(II) in 
+various DGAs as a function of nitric acid concentration. It is observed that the separation 
+factor increases with the increase in the equilibrium concentration of nitric acid in UDGA/n-
+dodecane systems. High separation factors are desirable to minimize the Sr(II) contamination 
+in the actinides. 
+ 
+ 
+ 
+ 
+0
+1
+2
+3
+4
+5
+6
+0
+1
+2
+3
+4
+5
+6
+Third phase-DHDODGA
+DSr(II)
+[HNO3]eq/ M
+ DHDODGA
+ TODGA[52]
+ D
+2DODGA

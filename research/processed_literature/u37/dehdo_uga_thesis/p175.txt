@@ -1,0 +1,54 @@
+Chapter 5 
+141 
+ 
+5.2.3. Batch extraction and stripping studies   
+ 
+Figure 5.2 shows the extraction profiles of Eu(III) and Am(III) in 0.1 M HDEHP+10 
+wt% TBP/n-dodecane. The aqueous phase composed of 0.1 M citric acid and 0.05 DTPA at a 
+pH 3. Extraction of both these metal ions increased with increase in the number of contacts of 
+fresh organic phase. However, the extraction was rapid in the case of Eu(III). Near 
+quantitative extraction of Eu(III) is achieved in 3 contacts, whereas extraction of Am(III) 
+requires 8 contacts. The loaded organic phase, when contacted with a solution of 0.1 M CA + 
+0.05 M DTPA at pH 3, nearly 90% of Am(III) is stripped to aqueous phase (figure 5.3), 
+where as 45% of extracted europium is stripped to aqueous phase under these conditions. 
+This shows that separation of Am(III) from Eu(III) could be done with the use of multistage 
+mixer-settlers in counter current mode. 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Figure 5.2. Cumulative extraction profile for the batch studies of Am(III) and Eu(III). 
+Organic phase: 0.1 M HDEHP+10 wt.%/V [TBP]/n-dodecane, Aqueous phase: 0.1 M 
+CA+0.05 M DTPA at pH 3 spiked with (152+154)Eu or 241Am tracer at 298 K. 
+ 
+ 
+0
+2
+4
+6
+8
+20
+30
+40
+50
+60
+70
+80
+90
+100
+ 
+ 
+Extraction (%)
+Stages
+ Eu(III)
+ Am(III)

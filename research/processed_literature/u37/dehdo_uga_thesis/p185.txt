@@ -1,0 +1,28 @@
+Chapter 5 
+151 
+ 
+was observed as described in chapter 4. Therefore, the presence of HDEHDGA in the solvent 
+lowers the participation of D3DODGA for extraction.  
+From table 5.4, the dependence of HDEHDGA at 0.5 M nitric acid is ~1. Therefore, 
+the study confirms that both acidic and neutral extractants are involved in the synergistic 
+extraction of trivalents as shown in equation 5.3. Further increase in the concentration of 
+nitric acid decreases the participation of HDEHDGA (slope at 1 M is further reduced, table 
+5.4) and enhances the participation of D3DODGA of extraction. At high nitric acid 
+concentration (> 1M ) when the DAm(III) in combined extractants tend to merge with that 
+observed in D3DODGA/n-dodecane alone, the extraction would be expected  to be governed 
+exclusively by the neutral extractant, D3DODGA, according to equation 5.2.   
+The dependence of Am(III) and Eu(III) extraction  on D3DODGA at lower nitric acid 
+concentration (10-2 M) was also studied and the results on the variation of DAm(III) and DEu(III) 
+with concentration of D3DODGA is shown in figure 5.7. It is interesting to observe that the 
+DAm(III) and DEu(III) decrease with increase in the concentration of D3DODGA at 10-2 M nitric 
+acid. Nayak et al. [111] studied the synergistic extraction of Am(III) and Eu(III) in a 
+combined extractant system composed of TEHDGA-HDEHP/n-dodecane. A positive 
+dependence of the neutral extractant, TEHDGA, reported at all acidities ranging from 10-3 M 
+to 1 M was attributed to the synergistic extraction. However, the negative dependence of the 
+neutral extractant observed in the present case is in good agreement with the antagonism 
+observed at low acidity.   
+ 
+ 
+ 
+ 
+ 

@@ -1,0 +1,22 @@
+Chapter 3 
+ 
+85 
+ 
+LOC values with increase in alkyl chain length of the diluent could be due to the lower 
+polarity with increase of alkyl chain length of the diluent. Moreover the LOC values 
+increases with the increase in temperature in all the diluents, as expected.  
+ 
+3.5. Nitric acid extraction by modified solvent 
+The extraction of metal ions from nitric acid solution by a neutral extractant is usually 
+accompanied by the co-extraction of nitric acid. The co-extracted nitric acid causes 
+difficulties during back extraction of metal ions from the loaded organic phase. The presence 
+of phase modifier in the solvent phase usually increases the acid extraction further. Figure 3.9 
+compares the extraction isotherm of nitric acid in 0.1 M DEHDODGA/n-dodecane in the 
+presence and absence of phase modifier, 0.5 M DHOA. It is observed that the extraction of 
+nitric acid in organic phase increases with increase in the concentration of nitric acid in 
+aqueous phase in both the cases. When the equilibrium concentration of nitric acid in aqueous 
+phase was ~6 M, the third phase formation was observed in case of 0.1 M 
+DEHDODGA/n-dodecane. However, the extraction of nitric acid is much higher in case of 
+0.1 M DEHDODGA-0.5 M DHOA/n-dodecane. About 0.6 M nitric acid is extracted into the 
+organic phase when the concentration of nitric acid in aqueous is ~6 M, without leading to 
+any third phase formation. 

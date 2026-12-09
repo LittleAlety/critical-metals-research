@@ -1,0 +1,55 @@
+ 
+207 
+ 
+Glossary 
+Abbrevation 
+Full name 
+ADS 
+Accelerator Driven System 
+An(III) 
+Trivalent Actinides 
+ANL 
+Argonne National Laboratory 
+CAC 
+Critical Aqueous Concentration 
+CMPO 
+n-Octyl(phenyl)-N,N-diisobutylCarbamoylMethyl Phosphine 
+Oxide 
+D2D3DGA 
+N,N-di-decyl-N’,N’-di-dodecyl-3-oxapentane-1,5-diamide or Di-
+Decyl-Di-DoDecyl-DiGlycolAmide 
+D2DODGA 
+N,N-di-decyl-N’,N’-di-octyl-3-oxapentane-1,5-diamide or Di-
+Decyl-Di-Octyl-DiGlycolAmide 
+D3DEHDGA 
+N,N-di-dodecyl-N’,N’-di-2-ethylhexyl-3-oxapentane-1,5-diamide 
+or Di-DoDecyl-Di-EthylHexyl-DiGlycolAmide 
+D3DHDGA 
+N,N-di-dodecyl-N’,N’-di-hexyl-3-oxapentane-1,5-diamide or Di-
+DoDecyl-Di-Hexyl-DiGlycolAmide 
+D3DODGA 
+N,N-di-dodecyl-N’,N’-di-octyl-3-oxapentane-1,5-diamide  or Di-
+DoDecyl-Di-Octyl-DiGlycolAmide 
+DBD3DGA 
+N,N-di-butyl-N’,N’-di-dodecyl-3-oxapentane-1,5-diamide or Di-
+DoDecyl-Di-Butyl-DiGlycolAmide 
+DEHDODGA 
+N,N-di-2-ethylhexyl-N’,N’-di-octyl-3-oxapentane-1,5-diamide or 
+Di-EthylHexyl-Di-Octyl-DiGlycolAmide 
+DGAs 
+Diglycolamides 
+DHDODGA 
+N,N-di-hexyl-N’,N’-di-octyl-3-oxapentane-1,5-diamide or Di-
+Hexyl-Di-Octyl-DiGlycolAmide 
+DIDPA 
+Di-IsoDecyl-Phosphoric Acid 
+DM 
+Distribution ratio of Metal ion, M 
+DMDBTDMA N,N’-DiMethyl-N,N’-DiButylTetraDecyl MalonAmide 
+DMDOHEMA N,N’-DiMethyl-N,N’-DiOctyl-2-HexylEthoxy MalonAmide 
+DOODA 
+N,N,N’,N’-tetra alkyl-3,6-dioxaoctane diamide 
+DTPA 
+Diethylenetriamine pentaacetic acid 
+FBRs 
+Fast Breeder Reactors 

@@ -1,0 +1,80 @@
+ 
+ 
+xxxi
+3.9 
+The limiting organic concentration of neodymium (III) in 0.1 M 
+DGA/n-dodecane at 303 K. Organic to aqueous phase ratio= 1:1. 
+ 
+ 
+81 
+3.10 
+Variation in the D of Am(III) and other metal ions present in SHLLW 
+at 
+298 K. 
+Organic 
+phase: 
+0.1 M 
+DEHDODGA-0.5 M 
+DHOA/n-dodecane. Aqueous phase: nitric acid solution spiked with 
+radioisotopes. Equilibration time: 1 hour; organic to aqueous 
+ratio=1:1. 
+ 
+88 
+3.11 
+ Variation in the DAm(III), fission products and structural component 
+metal ions with nitric acid concentration at 298 K. Organic phase: 
+0.1 M DEHDODGA-0.5 M DHOA/n-dodecane; Aqueous phase: 
+simulated HLLW spiked with HLLW tracer or radioisotope. Organic 
+to aqueous phase ratio=1:1. 
+ 
+89 
+3.12 
+LOC and CAC of nitric acid and Nd(III) in mixture of solvents and in 
+DEHDODGA/n-dodecane at 298 K.  
+ 
+94 
+4.1 
+The structures and names of the UDGAs. 
+ 
+99 
+4.2 
+The separation factor of Eu(III) over Am(III) in various DGAs at 
+298 K. Organic phase: 0.1 M DGA in n-dodecane. Aqueous phase: 
+Nitric acid spiked with (152+154)Eu or  241Am tracer. Organic to aqueous 
+phase ratio= 1:1. 
+ 
+103 
+4.3 
+DAm(III) in various UDGA/n-dodecane systems as a function of 
+equilibrium concentration of nitric acid at 298 K. Organic phase: 
+0.03 M and 0.1 M UDGA/n-dodecane. Aqueous phase: Nitric acid 
+spiked with 241Am tracer.  Organic to aqueous phase ratio= 1:1. 
+ 
+ 
+103 
+4.4 
+Separation factor of Am(III) over Sr(II) in 0.1 M DGA/n-dodecane as 
+a function of nitric acid concentration at 298 K.  
+ 
+107 
+4.5 
+Third phase formation behavior in nitric acid extraction in various 
+DGAs at 298 K. Organic phase: 0.1 M DGA in n-dodecane. Aqueous 
+phase: Nitric acid.  Organic to aqueous phase ratio= 1:1. 
+ 
+ 
+108 
+4.6 
+Third phase formation behavior of neodymium(III) in various 
+DGA/n-dodecane systems at different nitric acid concentrations at 
+298 K. Organic phase: 0.1 M DGA/n-dodecane. Aqueous phase: 
+Neodymium(III) in nitric acid.  Organic to aqueous phase ratio= 1:1. 
+ 
+109 
+4.7 
+Elemental composition of simulated high-level liquid waste (SHLLW) 
+arising from reprocessing of fast reactor spent fuels (100 GMWd/Te) 
+cooling period 1 year. The D of various elements in  0.1 M 
+D3DODGA/n-dodecane from SHLLW and 4 M nitric acid medium. 
+ 
+119 

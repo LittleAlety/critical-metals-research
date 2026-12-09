@@ -1,0 +1,28 @@
+Synopsis 
+xxi 
+ 
+In this context, the radiolytic stability of DEHDODGA, D3DODGA, and D3DEHDGA have 
+been evaluated under various process conditions. The influence of diluent (n-dodecane), 
+phase modifier (in the case of DEHDODGA), and nitric acid on the radiolysis of UDGAs was 
+investigated. The distribution ratio of Am(III), Eu(III), and Sr(II) in the irradiated solvents 
+was determined as a function of  absorbed dose of γ-radiation. The stripping behaviour of 
+Am(III) from the degraded organic phase was studied as a function of absorbed dose. Third 
+phase formation tendency of   irradiated D3DODGA, D3DEHDGA was examined as a 
+function of absorbed γ-dose during Nd(III) loading from 4 M nitric acid medium. The 
+influence of the presence of degradation products on the back extraction of trivalent actinides 
+has been investigated. The results related to these studies are described in detail in this 
+chapter.  
+Chapter 7 summarises the results and conclusions obtained in the present work. This 
+chapter also discusses about scope for the future work in this field.  
+ 
+REFERENCES 
+1. D. Olander, “Nuclear fuels – Present and future”, J. Nucl. Mat. 389 (2009) 1-22. 
+2. J. L. Swanson, “PUREX Process Flow sheets”, In: Science and Technology of 
+Tributyl phosphate, Eds. W.W. Schulz, L.L. Burger, J.D. Navratil, K.P. Bender, CRC 
+Press Inc. Boca Raton, p 55, 1984. 
+3.  Implications of Partitioning and Transmutation in Radioactive Waste Management. 
+IAEA Technical Reports Series, STI/DOC/010/435, 2004. 
+4. K.L. Nash, A review of the basic chemistry and recent developments in trivalent f-
+elements separation.  Solvent Extr. Ion Exch. 11 (1993) 729–768. 
+5. A. Geist, M. Weigle, K. Gompper, Effective Actinide(III)-Lanthanide(III) Separation 
+in Miniature Hollow Fibre Modules, In: Proceedings of the Seventh Information 

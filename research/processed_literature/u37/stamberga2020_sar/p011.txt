@@ -1,0 +1,101 @@
+Tune the Lanthanide Selectivity of Diglycolamides. ACS Cent. Sci.
+2018, 4 (6), 739.
+(32) Mowafy, E. A.; Aly, H. F. Synthesis of some N,N,N′,N′-
+Tetraalkyl-3-Oxa-Pentane-1,5-Diamide and their Applications in
+Solvent Extraction. Solvent Extr. Ion Exch. 2007, 25 (2), 205.
+(33) Sun, G.; Cai, X.; Han, J.; Li, Y.; Zhang, Y.; Yang, T.; Cui, Y.
+Extraction of uranium nitrate by novel unsymmetrical N,N′-dimethyl-
+N,N′-didodecyl diglycolamide. J. Radioanal. Nucl. Chem. 2016, 308
+(2), 753.
+(34) Sun, G. J.; Yang, J. H.; Yang, H. X.; Sun, G. X.; Cui, Y.
+Extraction Study of Rare Earth Elements with N,N′-Dibutyl-N,N′-
+Di(1-Methylheptyl)-Diglycolamide from Hydrochloric Acid. Nucl. Sci.
+Tech. 2016, 27 (75), 1.
+(35) Yang, J.; Cui, Y.; Sun, G.; Nie, Y.; Xia, G.; Zheng, G. Extraction
+of Sm(III) and Nd(III) with N,N,N′,N′-Tetrabutyl-3- Oxy-
+Diglycolamide from Hydrochloric Acid. J. Serb. Chem. Soc. 2013,
+78, 93.
+(36) Han, J.; Cai, X.; Sun, G.; Cui, Y. Effect of Structure on
+Extraction Behavior of Praseodymium with a Series of Unsymmetrical
+Diglycolamides from Hydrochloric Acid. J. Serb. Chem. Soc. 2018, 83
+(9), 969.
+(37) Narita, H.; Tanaka, M. Separation of Rare Earth Elements from
+Base Metals in Concentrated HNO3, H2SO4 and HCl Solutions with
+Diglycolamide. Solvent Extr. Res. Dev., Jpn. 2013, 20, 115.
+(38) Brigham, D. M.; Ivanov, A. S.; Moyer, B. A.; Delmau, L. H.;
+Bryantsev, V. S.; Ellis, R. J. Trefoil-Shaped Outer-Sphere Ion Clusters
+Mediate Lanthanide(III) Ion Transport with Diglycolamide Ligands.
+J. Am. Chem. Soc. 2017, 139 (48), 17350.
+(39) Mowafy, E. A.; Mohamed, D. Extraction and Separation of
+Nd(III), Sm(III), Dy(III), Fe(III), Ni(II), and Cs(I) from
+Concentrated Chloride Solutions with N,N,N′,N′-Tetra(2-Ethyl-
+hexyl) Diglycolamide as New Extractant. J. Rare Earths 2015, 33
+(4), 432.
+(40) Ma, J.; Sun, G.; Cui, Y.; Peng, X.; Li, Y. Extraction and
+Separation of Uranium(VI) and Fe(III) from Lanthanide Chlorides
+with N,N,N′,N′-Tetrasubstituted Alkyl Diglycolamide Extractants. J.
+Radioanal. Nucl. Chem. 2017, 313, 327.
+(41) Schreiner, P. R.; Chernish, L. V.; Gunchenko, P. A.;
+Tikhonchuk, E. Y.; Hausmann, H.; Serafin, M.; Schlecht, S.; Dahl,
+J. E. P.; Carlson, R. M. K.; Fokin, A. A. Overcoming lability of
+extremely long alkane carbon−carbon bonds through dispersion
+forces. Nature 2011, 477 (7364), 308.
+(42) Horwitz, E. P.; McAlister, D. R.; Bond, A. H.; Barrans, R. E.
+Novel Extraction of Chromatographic Resins Based on Tetraalkyldi-
+glycolamides: Characterization and Potential Applications. Solvent
+Extr. Ion Exch. 2005, 23 (3), 319.
+(43) Yorimitsu, H.; Wakabayashi, K.; Shinokubo, H.; Oshima, K.
+Radical addition of 2-iodoalkanamide or 2-iodoalkanoic acid to
+alkenols using a water-soluble radical initiator in water. A facile
+synthesis of γ-lactones. Tetrahedron Lett. 1999, 40 (3), 519.
+(44) Lloyd, P. J. D. Principles of Industrial Solvent Extraction. In
+Solvent Extraction Principles and Practice, 2nd ed.; Rydberg, J., Cox, M.,
+Musikas, C., Choppin, G. R., Eds.; Marcel Dekker, Inc.: New York,
+2004; p 339.
+(45) Zhang, J.; Zhao, B.; Schreine, B. Rare Earth Solvent Extraction
+Systems in Separation Hydrometallurgy of Rare Earth Elements;
+Springer, 2016; pp 79−169.
+(46) The loading capacity and phase-disengagement properties of
+ligands 11−15 in LnCl3 separation will be published elsewhere by
+K.L. and S.J.-P.
+(47) Sinegribova, A.; Muraviova, O. Selectivity of metal extraction at
+the micellar mechanism. Proc. ISEC 2002, 2002, 180.
+(48) Horwltz, E. P.; Martin, K. A.; Diamond, H.; Kaplan, L.
+Extraction of Am from Nitric Acid by Carbamoyl-Phosphoryl
+Extractants: The Influence of Substituents on the Selectivity of Am
+over Fe and Selectred Fission Products. Solvent Extr. Ion Exch. 1986, 4
+(3), 449.
+(49) Wiberg, K. B.; Martin, E. Barriers to rotation adjacent to double
+bonds. J. Am. Chem. Soc. 1985, 107 (18), 5035.
+(50) Antonio, M. R.; McAlister, D. R.; Horwitz, E. P. An
+europium(iii) diglycolamide complex: insights into the coordination
+chemistry of lanthanides in solvent extraction. Dalton Trans. 2015, 44
+(2), 515.
+(51) Yaita, T.; Herlinger, A. W.; Thiyagarajan, P.; Jensen, M. P.
+Influence of Extractant Aggregation on the Extraction of Trivalent f-
+Element Cations by a Tetraalkyldiglycolamide. Solvent Extr. Ion Exch.
+2004, 22 (4), 553.
+(52) Jensen, M. P.; Yaita, T.; Chiarizia, R. Reverse-Micelle
+Formation in the Partitioning of Trivalent f-Element Cations by
+Biphasic Systems Containing a Tetraalkyldiglycolamide. Langmuir
+2007, 23 (9), 4765.
+(53) Perdew, J. P.; Burke, K.; Ernzerhof, M. Generalized Gradient
+Approximation Made Simple. Phys. Rev. Lett. 1996, 77, 3865.
+(54) Perdew, J. P.; Burke, K.; Ernzerhof, M. Generalized Gradient
+Approximation Made Simple. Phys. Rev. Lett. 1997, 78, 1396.
+(55) Grimme, S.; Antony, J.; Ehrlich, S.; Krieg, H. A Consistent and
+Accurate Ab Initio Parametrization of Density Functional Dispersion
+Correction (DFT-D) for the 94 Elements H-Pu. J. Chem. Phys. 2010,
+132, 154104.
+(56) Materials Design, I. MedeA(R)-2.22; Angel Fire, NM, 2017.
+(57) Plimpton, S. Fast Parallel Algorithms for Short-Range
+Molecular Dynamics. J. Comput. Phys. 1995, 117, 1.
+(58) Sun, H.; Mumby, S. J.; Maple, J. R.; Hagler, A. T. Ab Initio
+Calculations on Small Molecule Analogs of Polycarbonates. J. Phys.
+Chem. 1995, 99 (16), 5873.
+Inorganic Chemistry
+pubs.acs.org/IC
+Article
+https://dx.doi.org/10.1021/acs.inorgchem.0c02861
+Inorg. Chem. XXXX, XXX, XXX−XXX
+K

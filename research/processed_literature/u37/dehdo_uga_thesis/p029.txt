@@ -1,0 +1,76 @@
+ 
+ 
+xxviii
+5.7 
+Variation in the DAm(III) and DEu(III) in a solution of 0.05 M 
+HDEHDGA-D3DODGA/n-dodecane at 298 K with D3DODGA 
+concentration. Aqueous phase: Nitric acid spiked with 241Am or 
+(152+154)Eu tracer. 
+ 
+152 
+5.8 
+Cumulative stripping of Am(III) and Eu(III) from loaded organic 
+phase using DTPA solution at pH 1.5. Organic to aqueous phase 
+ratio= 1:1. 
+ 
+156 
+5.9 
+Cumulative stripping of Am(III) and Eu(III) from the loaded organic 
+phase using 0.001 M DTPA at pH 1.5. Organic to aqueous phase 
+ratio= 1:1. 
+ 
+ 
+156 
+6.1 
+DAm(III) as a function of absorbed dose at 298 K in neat DEHDODGA 
+system. Aqueous phase: 3 M nitric acid. Aqueous to organic phase 
+ratio= 1:1. Equilibration time= 1 hour. 
+ 
+162 
+6.2 
+Variation in the DAm(III) with the absorbed dose at 298 K. Organic 
+phase: 0.1 M UDGA in n-dodecane prepared by using neat irradiated 
+UDGA. Aqueous phase: 4 M nitric acid spiked with 241Am tracer. 
+Organic to aqueous phase ratio = 1:1. 
+ 
+163 
+6.3 
+DAm(III) as a function of absorbed dose at 298 K in various 
+DEHDODGA systems. Aqueous phase: 3 M nitric acid. Aqueous to 
+organic phase ratio= 1:1. Equilibration time= 1 hour. 
+165 
+6.4 
+DEu(III) as a function of absorbed dose at 298 K in various 
+DEHDODGA systems. Aqueous phase: 3 M nitric acid. Aqueous to 
+organic phase ratio= 1:1. Equilibration time= 1 hour. 
+165 
+6.5 
+Variation in the DAm(III) with the absorbed dose at 298 K. Organic 
+phase: irradiated 0.1 M UDGA in n-dodecane. Aqueous phase: 4 M 
+nitric acid spiked with 241 Am tracer. Organic to aqueous phase ratio = 
+1:1. Equilibration time = 1 hour. 
+ 
+166 
+6.6 
+Variation in the DAm(III)with the absorbed dose at 298 K. Organic 
+phase: 0.1 M UDGA in n-dodecane irradiated along with equal 
+volume of 4 M nitric acid. Aqueous phase: 4 M nitric acid spiked with 
+241Am tracer. Organic to aqueous phase ratio = 1:1. Equilibration time 
+= 1 hour. 
+ 
+167 
+6.7 
+DSr(II) as a function of absorbed dose at 298 K in various 
+DEHDODGA systems. Aqueous phase: 3 M nitric acid spiked with 
+(85+89)Sr tracer. Aqueous to organic phase ratio= 1:1. Equilibration 
+time= 1 hour. 
+ 
+169 
+6.8 
+DSr(II) as a function of absorbed dose at 298 K in 0.1 M 
+UDGA/n-dodecane systems. Aqueous phase: 4 M nitric acid spiked 
+with 
+(85+89)Sr tracer. Aqueous to organic phase ratio= 1:1. 
+Equilibration time= 1 hour. 
+ 
+170 

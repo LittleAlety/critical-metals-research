@@ -1,0 +1,28 @@
+ 
+ Chapter 1 
+ 
+32
+diglycolamides indicate that there is a need to develop advanced class of diglycolamides, 
+which can resolve these issues and suitable for the treatment of HLLW arising from fast 
+reactor fuel reprocessing.   
+The advanced class of diglycolamides can be prepared by modifying the nature of 
+alkyl groups attached to amidic nitrogen atom. It is quite likely that the structure of DGAs 
+can be turned to avoid third phase formation during the extraction of trivalent actinides from 
+HLLW. One way of preparing these advanced class reagents is to introduce unsymmetry in 
+DGAs, where the alkyl groups attached to amidic nitrogen atom are different. In this context, 
+the present work is aimed at the synthesis of several unsymmetrical diglycolamides (UDGAs) 
+and studied for the feasibility of using them for partitioning of minor actinides from fast 
+reactor-HLLW. Using these UDGAs the extraction behaviour of actinides and other metal 
+ions, third phase formation behavior, basicity, metal to ligand stoichiometry during the 
+extraction, and their radiation stability etc., were studied, and correlated to the nature of alkyl 
+groups attached to the amidic nitrogen atoms. Based on the results, the UDGA suitable for 
+the minor actinide partitioning from FR-HLLW was identified.  
+Moreover, the current approach for partitioning of trivalent actinides from the HLLW 
+is carried out in a two-step process, where the actinides and lanthanides are co-extracted in 
+the first cycle, followed by their mutual separation in the second cycle. Using the UDGA and 
+diglycolamic acid synthesized in the present work, a novel approach namely, SMART 
+(Single-cycle process for Minor Actinide partitioning using completely incinerable 
+ReagenTs), was developed for the separation of trivalent actinides in a single processing step.    
+ 
+ 
+ 

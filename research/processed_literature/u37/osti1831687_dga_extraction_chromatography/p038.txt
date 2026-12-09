@@ -1,0 +1,70 @@
+38
+carbon types (sC) and an overall scaling of the path lengths for the Dy–Ca and Dy–Ce interatomic 
+distances were related by a single scaling of the path length. Each model for samples with low 
+Dy loading used fixed coordination numbers consistent with a homoleptic [Dy(DGA)3]3+ 
+complex, but floated the remaining variables during the fitting. The amplitude reduction factor 
+obtained for samples with low Dy loading was fixed during the fitting for samples with high Dy 
+loading, but the coordination number was allowed to change. With these constraints, the model 
+generated physically reasonable metrics for all of the four shells and significantly improved the 
+quality of the fits in all cases compared to a three-shell O,Ca,Ce model used previously for 
+homoleptic [Eu(TODGA)3]3+ complexes. [9, 16, 32]
+Table S2. Metrics from the Dy L3-edge EXAFS data fitting using the four-shell Oa,Oe,Ca,Ce model for 
+DEHPDGA 
+Parameter
+3 M HCl,      
+low loading,
+kmax = 12
+3 M HCl,    
+low loading, 
+kmax = 9.5
+3 M HNO3,         
+low loading, 
+kmax = 12
+3 M HNO3,    
+ low loading, 
+kmax = 9.5
+CN (Oa,Oe,Ca,Ce)
+So2
+E(0), eV
+r(Eu–Oa), Å
+r(Eu–Oe), Å
+r(Eu–Ca), Å
+r(Eu–Ce), Å
+O, Å2
+C, Å2
+6,3,6,6
+1.178(47)
+8.6(4)
+2.375(5)
+2.54(1)
+3.25(1)
+3.44(1)
+0.0039(6)
+0.0050(17)
+6,3,6,6
+1.171(76)
+8.6(10)
+2.375(10)
+2.53(3)
+3.25(3)
+3.44(3)
+0.0040(17)
+0.0047(28)
+6,3,6,6
+1.195(54)
+8.2(5)
+2.370(5)
+2.52(1)
+3.24(1)
+3.43(2)
+0.0049(9)
+0.0051(18)
+6,3,6,6
+1.190(88)
+8.0(12)
+2.369(9)
+2.51(4)
+3.23(3)
+3.42(3)
+0.0049(26)
+0.0051(31)

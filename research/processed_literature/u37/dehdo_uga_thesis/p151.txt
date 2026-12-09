@@ -1,0 +1,50 @@
+Chapter 4 
+117 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Figure 4.10. Variation in the D of hexavalent metal ions with nitric acid concentration 
+in the aqueous phase at 298 K. Organic phase: 0.1 M D3DODGA/n-dodecane. Aqueous 
+phase: Nitric acid containing metal ion. Organic to aqueous phase ratio=1:1. 
+ 
+4.8. Extraction of metal ions from simulated HLLW 
+The results presented in previous selections dealt with the extraction of individual 
+metal ions in a solution of 0.1 M D3DODGA/n-dodecane studied as a function of nitric acid 
+concentration. However, the extraction behavior of metal ions may be different when they are 
+extracted from HLLW. To understand the extraction behavior of metal ions in HLLW, 
+studies were carried out from simulated HLLW (SHLLW). The SHLLW was prepared by the 
+procedure described in section 2.3.7. The composition of fast reactor SHLLW of a burn up 
+100 GWd/Te is shown in table 4.7. The Ds of various elements were measured from 4 M acid 
+medium as well as from SHLLW and the results are included in table 4.7. It is quite 
+interesting to compare the DAm(III) and some other metal ions obtained at 4 M nitric acid with 
+those obtained in simulated high-level liquid waste (SHLLW).  
+0
+1
+2
+3
+4
+5
+6
+1E-4
+1E-3
+0.01
+0.1
+1
+10
+DM(VI)
+[HNO3]eq/ M
+ U(VI)
+ Mo(VI)
+ Cr(VI)
+ Te(VI)

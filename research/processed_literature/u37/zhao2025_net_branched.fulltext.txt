@@ -1,0 +1,1042 @@
+===== PAGE 1 =====
+Original Article
+Experimental and theoretical study of lanthanides extraction by 
+diglycolamides with branched chains
+Chuang Zhao a, Hao Zhou a, Chunhui Li a, Yang Gao a,*, Tingting Liu a, Yu Zhou a,  
+Hongguo Hou a, Meng Zhang a, Caishan Jiao a, Qunyan Wu c, Weifang Zheng a,b
+a College of Nuclear Science and Technology Harbin Engineering University, Harbin, 150001, PR China
+b Department of Radiochemistry, China Institute of Atomic Energy, Beijing, 102413, PR China
+c Laboratory of Nuclear Energy Chemistry, Institute of High Energy Physics, Chinese Academy of Sciences, Beijing, 100049, PR China
+A R T I C L E I N F O
+Keywords:
+HLLW liquid-liquid extraction lanthanides 
+diglycolamide DFT
+A B S T R A C T
+The PUREX process recovers most of the U and Pu, generating a large amount of high-level liquid waste (HLLW) 
+that still contains many valuable elements. Liquid-liquid extraction is an important and efficient technology for 
+treating HLLW from spent fuel reprocessing. Diglycolamides exhibit good selectivity for An(III) and Ln(III) and 
+are a key focus in research on treating HLLW for available nuclides. In this study, two asymmetric diglycolamides 
+with branched chains were synthesized: N,N′-dimethyl-N,N′-di(1-ethylhexyl) diglycolamide (DMDEHDGA, LI) 
+and N,N′-dimethyl-N,N′-di(2-ethylhexyl) diglycolamide (DMD2EHDGA, LII). The extraction performance of Ln 
+(III) was tested using these two ligands in 40/60 (v/v)% octanol/kerosene system. The structure-activity rela­
+tionship of the ligands were analyzed by density functional theory (DFT). The structures of the ligands and the 
+complexes of the ligands with Ln(III) were firstly optimised, and subsequently the differences between the two 
+ligands were analysed using hard and soft acid-base (HSAB) theories and bond level analysis. The results show 
+that the extraction performance of ligand LI with alkyl branch closer to the coordination center is better, and the 
+complexes formed with Ln(III) are more stable.
+1. Introduction
+As nuclear energy continues to develop and the number of nuclear 
+power plants increases, the annual consumption of nuclear fuel also 
+continues to increase, and more and more cumulative spent fuel is being 
+produced. The safe disposal of spent fuel is the key to the sustainable 
+development of nuclear energy[1–3]. The PUREX process for recovering 
+and reusing uranium and plutonium supports the sustainable develop­
+ment of nuclear energy, but it generates a significant amount of 
+high-level liquid waste (HLLW), which contains numerous highly 
+radioactive and toxic nuclides[4–6]. In recent decades, the partitioning 
+and transmutation (P&T) strategy has become central to treating and 
+disposing of HLLW [7,8]. Partitioning refers to the extraction of 
+long-lived fission products and minor actinides from HLLW. Trans­
+mutation converts long-lived fission products and minor actinides into 
+short-lived radionuclide or stable nuclides using fast reactors or accel­
+erators, significantly reducing their radioactivity and toxicity, thus 
+easing HLLW disposal challenges [5,9].
+Diglycolamides are ligands composed of C, H, O, and N, with strong 
+selectivity for lanthanides and actinides [10]. Diglycolamides are tri­
+dentate ligands with two amide groups connected by an ether-oxygen 
+bond, providing structural flexibility for optimal metal ion complexa­
+tion; therefore, the extraction performance of diglycolamides is superior 
+to that of structurally similar malonamide ligands [11,12]. In addition, it 
+has the advantage of having modifiable substituents that can be 
+designed and synthesized for ligands with different purposes. Symmet­
+rical diglycolamides contain four identical substituents (R1=R2 =
+R3=R4), such as N,N,N′,N′-tetrakis(octyl) diglycolamide (TODGA) and 
+N,N,N′,N′-tetrakis(2-ethylhexyl) diglycolamide (T2EHDGA), which have 
+been extensively studied in this field [13–17]. However, symmetric 
+diglycolamides with long alkyl chains of this type tend to form a third 
+phase during the extraction process [18,19]. The structure of diglyco­
+lamides are shown in Fig. 1.
+Asymmetric diglycolamide has different substituents, and various 
+properties of the ligand can be adjusted by modifying the substituents 
+[20–22]. Ravi [23] synthesized a series of diglycolamides with different 
+* Corresponding author.
+E-mail address: gaoyang@hrbeu.edu.cn (Y. Gao). 
+Contents lists available at ScienceDirect
+Nuclear Engineering and Technology
+journal homepage: www.elsevier.com/locate/net
+https://doi.org/10.1016/j.net.2024.103379
+Received 30 October 2024; Received in revised form 5 December 2024; Accepted 9 December 2024  
+Nuclear Engineering and Technology 57 (2025) 103379 
+Available online 9 December 2024 
+1738-5733/© 2024 Korean Nuclear Society, Published by Elsevier Korea LLC. All rights are reserved, including those for text and data mining, AI training, and 
+similar technologies. This is an open access article under the CC BY-NC-ND license ( http://creativecommons.org/licenses/by-nc-nd/4.0/ ). 
+
+===== PAGE 2 =====
+longer alkyl chains, such as N,N-di(2-ethylhexyl)-N′,N′-di(octyl) digly­
+colamide, N,N-di(decyl)-N′,N′-di(hexyl) diglycolamide, and N,N-di 
+(dodecyl)-N′,N′-di(butyl) diglycolamide. They found that although these 
+compounds have the same carbon-to-oxygen ratio, their extraction 
+performance and ability to inhibit third-phase formation vary signifi­
+cantly due to differences in the structure of the alkyl substituents. Sun 
+Guoxin and others [24–30] found that asymmetric diglycolamides with 
+both long and short alkyl chains can maintain good lipophilicity while 
+reducing steric hindrance, exhibiting better performance in inhibiting 
+the formation of a third phase. The extraction performance for trivalent 
+lanthanides and actinides is also still satisfactory. Ligands of this type 
+are also a research focus in this field. In the previous study, the research 
+group synthesized a series of asymmetric diglycolamides with methyl as 
+the short alkyl chain and n-octyl, n-decyl, and n-dodecyl as long alkyl 
+chains. They explored the structure-activity relationship of these 
+different long alkyl chains by measuring the distribution ratio [28,30]. 
+N, N′-dimethyl-N, N′-dioctyl diglycolamide (DMDODGA) with a long 
+n-octyl alkyl chain was found to have the best extraction performance on 
+Ln (III). The structure-activity relationship was analyzed using distri­
+bution ratio measurements and quasi-relativistic density functional 
+theory (DFT) [24].
+Previous studies mainly focused on the chain length of the alkyl 
+chains of diglycolamide, with relatively few studies related to branched 
+alkyl chains [29,31]. In this study, we synthesized two asymmetric 
+diglycolamides with branched chains using a two-step method [25]: N, 
+N′,-dimethyl-N,N′- di(1-ethylhexyl) diglycolamide (DMDEHDGA, LI), 
+and N,N′,-dimethyl-N,N′-di(2-ethylhexyl) diglycolamide (DMD2EHDGA, 
+LII). Extraction experiments of Ln(III) (La, Pr, Eu, Tb, Er, Yb) with these 
+two ligands were conducted to compare their extraction properties. The 
+coordination properties and complex structures of the ligands were 
+analyzed using software like Gaussian 16 and Multiwfn. The 
+structure-activity relationship of the two ligands was examined through 
+a combination of experimental and theoretical calculations. The 
+research results provide a theoretical basis for designing and synthe­
+sizing ligands with other specific functions.
+2. Experimental and methods
+2.1. Synthesis
+Fig. 2 illustrates the synthetic routes of the ligands. The secondary 
+amine was synthesized by reacting the corresponding brominated 
+alkane with methylamine in a hydrothermal reactor, while diacetyl 
+chloride was produced from diglycolic acid and sulfoxide chloride. 
+Diglycolamide was obtained by stirring diacetyl chloride with the pre­
+pared secondary amine at a 1:2.5 ratio for 2 h at temperatures below 
+278 K. The product underwent an overnight reaction at room temper­
+ature, followed by purification through rotary evaporation, filtration, 
+washing, and vacuum drying to yield the final target product. It was 
+characterized using HPLC and showed a purity greater than 95 %. The 
+yield was about 60 %.
+The structures of the target products N,N′,-dimethyl-N,N′-di(1-eth­
+ylhexyl) diglycolamide (DMDEHDGA, LI), and N,N′,-dimethyl-N,N′-di(2- 
+ethylhexyl) diglycolamide (DMD2EHDGA, LII) are shown in Fig. 3. LI 1H 
+NMR (CDCl3) δ: 0.86 (m, 6H, CH3
+1−ethylhexyl), 1.46 (m, 10H, 
+CH2
+1−ethylhexyl), 2.77 (t, 3H, CH3
+dimethyl), 3.50, 4.53 (dq, 1H, 
+CH1−ethylhexyl), 4.38, 4.36 (d, 2H, CH2
+amide). LII 1H NMR (CDCl3) δ: 0.90 
+(m, 6H, CH3
+1−ethylhexyl), 1.28 (m, 8H, CH2
+1−ethylhexyl), 1.65 (q, 1H, 
+CH1−ethylhexyl), 2.95 (t, 3H, CH3
+dimethyl), 3.24 (m, 2H, CH1−ethylhexyl), 4.34 
+(s, 2H, CH2
+amide).
+2.2. Solvent extraction
+The concentration of the Ln(NO3)3⋅6H2O aqueous phase was set to 3 
+mmol/L, with the aqueous phase made by diluting the concentrated 
+mother liquor of Ln(NO3)3⋅6H2O with varying concentrations of nitric 
+acid. The organic phase was prepared using corresponding ligands in a 
+40/60 (v/v)% n-octanol/kerosene diluent, where n-octanol acts as a 
+phase modifier to prevent third-phase formation during extraction. Prior 
+to the extraction experiments, the organic phase was thoroughly con­
+tacted with 3 mol/L nitric acid to eliminate its influence on the extrac­
+tion results. The extraction experiments were conducted in a mixer with 
+equal volumes of the two phases and an extraction time of 30 min. It was 
+observed that equilibrium was reached at around 20 min, so the 
+extraction time was set to 30 min. Afterward, the phases were separated 
+by centrifugation at 3000 rpm for 5 min. The aqueous phase was then 
+removed, diluted, and analyzed for metal ion concentration using ICP- 
+MS.
+The Ln (III) concentration in the organic phase was calculated by 
+subtracting its concentration in the aqueous phase from that in the initial 
+aqueous phase. The distribution ratio DLn is defined by equation (1): 
+DLn =
+[
+Ln3+]
+org
+[
+Ln3+]
+aq
+=
+Vaq
+( [
+Ln3+]
+ini −
+[
+Ln3+]
+aq
+)
+Vorg
+[
+Ln3+]
+aq
+=
+[
+Ln3+]
+ini −
+[
+Ln3+]
+aq
+[
+Ln3+]
+aq
+(1) 
+The subscripts aq and org represent the aqueous and organic phases, 
+respectively. [Ln3+]ini is the initial Ln(III) concentration in the aqueous 
+phase, while [Ln3+]aq and [Ln3+]org are the Ln(III) concentrations in the 
+Fig. 1. The structure of diglycolamides.(R1=R2 = R3=R4, it is called symmetric 
+diglycolamides; when different substituents exist, it is called asymmetric 
+diglycolamides).
+Fig. 2. The synthesis route of diglycolamides.
+Fig. 3. The structure of DMDEHDGA and DMD2EHDGA.
+C. Zhao et al.                                                                                                                                                                                                                                    
+Nuclear Engineering and Technology 57 (2025) 103379 
+2 
+
+===== PAGE 3 =====
+aqueous and organic phases after reaching extraction equilibrium. All 
+data were obtained from three sets of parallel tests, and the relative 
+standard deviation (RSD) was below 5 %.
+2.3. Theoretical calculations
+To compare the ligand and coordination structures of ligands and 
+complexes from a molecular perspective, a series of DFT calculations 
+were performed using the Gaussian 16 program package[32–34]. The 
+widely used three-parameter hybridized generalized B3LYP formula was 
+employed for lanthanide complex calculations, yielding more reliable 
+results [24,35,36]. The ECP28MWB_SEG pseudopotential basis set was 
+used for Ln(III), while the 6-311G(d) polarization basis set was applied 
+to C, H, O, and N [37–39]. The complex structures were optimized at the 
+B3LYP/6-311G(d)/RECP level of theory in the gas phase. The ligands 
+were analyzed using Multiwfn software for electrostatic potential (ESP), 
+Mulliken charge, and soft and hard acid-base theory. The complexes 
+were examined for Mayer bond orders (MBOs) and quantum theory of 
+atoms in molecules (QTAIM) at bond critical points (BCPs) [40–44].
+3. Results and discussion
+3.1. Effect of nitric acid concentration
+The extraction reaction of Ln(III) with the DGA ligand is a neutral 
+process [45,46]. DGA ligands extract Ln(III) while extracting nitric acid 
+[47,48]. The extraction equilibrium are represented by equation (2) and 
+equation (3): 
+Ln3+
+aq + 3NO−
+3 aq + nLorg⇌Ln (NO3)3⋅nLorg
+(2) 
+H+
+aq + NO−
+3 aq + mLorg⇌HNO3⋅mLorg
+(3) 
+The extraction experiment was conducted at 25 ◦C, with the organic 
+phase being a 0.02 mol/L ligand diluted in 40/60 (v/v)% n-octanol/ 
+kerosene, with the aqueous phase being a 3 mmol/L Ln(III) nitrate so­
+lution, maintaining a ratio of 1:1 between the two phases.
+Fig. 4 shows that ligand LI (branched chain in the α-position) out­
+performs ligand LII (branched chain in the β-position) in extraction 
+performance. The distribution ratio of Ln(III) for both ligands increase 
+and then decrease with rising acidity, with optimal extraction at 3–4 
+mol/L. The results indicate that the LI (branched chain in the α-position) 
+were more efficient than ligand LII (branched chain at the β position). At 
+lower nitric acid concentrations, the extraction process in Eq. (2) moves 
+positively with increasing nitric acid concentration due to the combined 
+effects of mass action and NO3
+−
+salting-out, leading to an increased 
+partition ratio. However, under high acidity, the concentration of nitric 
+acid is much greater than that of Ln(III), and the extent to which Eq. (3)
+reaction proceeds is greater. This makes H+ competitive effect stronger 
+than NO3
+−
+salting-out effect, reversing the extraction direction and 
+causing a decrease in Ln(III) distribution ratio as nitric acid concentra­
+tion increases [49,50].
+Fig. 5 illustrates the extraction performance of Ln(III) by different 
+ligands at a 3 mol/L nitric acid concentration. The two ligands show 
+similar extraction performance for light Ln(III), but LI outperforms LII for 
+heavy lanthanides. Additionally, the distribution ratio of Ln(III) in­
+creases with the atomic number, consistent with other reports on 
+diglycolamides ligand of Ln(III) [20,51–55]. Lanthanides exhibit radius 
+contraction, which means the ionic radius of Ln(III) decreases as the 
+atomic number increases. This leads to higher electron density and 
+stronger electrostatic interactions between heavy Ln(III) ions and li­
+gands compared to light Ln(III) ions, resulting in different distribution 
+ratios for light and heavy Ln(III).
+Fig. 4. Effect of HNO3 concentration on the distribution ratios of Ln (III) by ligands in 40/60 (v/v) % n-octanol/kerosene (O:A = 1:1, [Ln (III)] = 3 mmol/L, [L] =
+0.02 mol/L).
+Fig. 5. The variation trend of DLn with atomic number of lanthanides 
+([Ln (III)]ini = 3 mmol/L,[HNO3]ini = 3 mol/L,[L] = 0.02 mol/L,O:A = 1:1,T 
+= 298K).
+C. Zhao et al.                                                                                                                                                                                                                                    
+Nuclear Engineering and Technology 57 (2025) 103379 
+3 
+
+===== PAGE 4 =====
+3.2. Effect of ligand concentration
+Previous studies have shown that organic phases and metal ions do 
+not aggregate when lanthanide ions are extracted by DGA ligands [24,
+53]. The extraction process can be represented by equation (2), and the 
+extraction equilibrium constant is given by equation (4): 
+Kex =
+[Ln (NO3)3⋅nL]org
+γLn3+γ3
+NO−
+3
+[
+Ln3+]
+aq
+[
+NO−
+3
+]3
+aq[L]n
+org
+=
+[Ln (NO3)3⋅nL]org
+γ4
+Ln(NO3)3
+[
+Ln3+]
+aq
+[
+NO−
+3
+]3
+aq[L]n
+org
+=
+DLn
+γ4
+Ln(NO3)3
+[
+NO−
+3
+]3
+aq[L]n
+org
+(4) 
+where [Ln(NO3)3 nL]org and [L]org are the concentrations of extracted 
+species and free ligand in the organic phase, respectively. [Ln3+] and 
+[NO3
+−] are the concentrations of Ln(III) and NO3
+−in the aqueous phase, 
+respectively. γLn
+3+, γNO3
+- 
+and γLn(NO3)3 are the ionic activity coefficients for 
+Ln(III) and NO3
+−and the average ionic activity coefficient for Ln(NO3)3, 
+respectively. The average activity coefficient γNd(NO3)3 has been inves­
+tigated using a simplified Pitzer model in mixed electrolyte solutions 
+[56,57]. The equations, related parameters and average activity co­
+efficients for some lanthanides at different temperatures have been 
+solved in our previous studies [53].
+The distribution ratio equation can be written as: 
+DLn = γ4
+Ln(NO3)3Kex
+[
+NO−
+3
+]3
+aq[L]n
+org
+(5) 
+Bringing equation (5) into equation (4) and take the logarithm: 
+lg DLn = n lg [L]org + lg KMγ4
+Ln(NO3)3
+[
+NO−
+3
+]3
+aq
+(6) 
+Fig. 6 illustrates the impact of free ligand L concentration on DLn in 3 
+mol/L HNO3. The results indicate that lgDLn increases linearly with the 
+logarithm of free ligand L concentration. Slope analysis reveals n is 
+approximately equal to 2, indicating a 2:1 complex formation with Ln 
+(III).
+3.3. Thermodynamics of extraction
+The trend of the extraction equilibrium constant K with temperature 
+was studied in the range of 298 K–313 K. According to the Van’t Hoff 
+equation, the relationship between ΔG, ΔH, ΔS, K, and T is shown in 
+equation (7): 
+ΔG = ΔH −TΔS = −2.303RT lg K
+(7) 
+Combined with equation (6), the following thermodynamic equa­
+tions can be obtained: 
+lg K = lg
+DLn
+γ4
+Ln(NO3)3
+[
+NO−
+3
+]3
+aq[L]n
+org
+= −
+ΔH
+2.303RT +
+ΔS
+2.303R
+(8) 
+where T and R are thermodynamic temperature and ideal gas constant, 
+respectively. The equilibrium constant K at each temperature can be 
+calculated by equation (8). By fitting the lgK with (1/T), the effect of 
+temperature on the equilibrium constant K of ligand in 40/60 (v/v) % n- 
+octanol/kerosene at 3.0 mol/L HNO3 was obtained, as shown in Fig. 7.
+The results indicate that the ligands’ extraction performance for Ln 
+(III) decreases as temperature increases, suggesting that the extraction 
+reaction is exothermic. There is a linear relationship between lgK and 
+(1/T). ΔH and ΔS are derived from the slope and intercept analysis of the 
+fitting function using equation (8), with their values presented in 
+Table 1.
+ΔH<0 indicates the extraction process is exothermic, and increasing 
+the temperature hinders the reaction. ΔS<0 suggests that forming the 
+complex reduces system disorder. The ΔG<0 for ligand extraction of Ln 
+(III) ions shows that the process is spontaneous, similar to other DGA 
+ligand extractions of Ln (III) [51,58].
+3.4. Theory calculations
+Fig. 8 displays the electrostatic potential (ESP) diagrams for LI and LII 
+ligands. Their molecular geometries were optimized using the gas-phase 
+B3LYP/6-311G(d) theoretical level. Red regions indicate local maxima 
+or positive potentials, while blue regions show local minima or negative 
+potentials. Negative electrostatic potential signifies electron enrich­
+ment, which is the preferred site for Ln(III) coordination [10,28,59,60].
+In Fig. 8, the ether oxygen atoms are labeled as Oether, while the two 
+amide bond oxygen atoms are labeled as Oamide 1 and Oamide 2. A mini­
+mum electrostatic site exists around these three oxygen atoms. The 
+negative electrostatic potential of Oamide is greater than that of Oether, 
+making it easier to coordinate with Ln (III). The structural differences in 
+alkyl branch chains result in varying ESP values for the Oamide atoms of 
+the two ligands. However, the average ESP values for the Oamide atoms of 
+the LI ligand are higher than those of the LII ligand, which may partly 
+explain why the extraction performance of LI is superior to that of LII.
+Table 2 presents the Mulliken charges of the Oether and two amide 
+Oamide atoms in the ligand. The charge on Oether is smaller than that on 
+the Oamide atoms. In LI, with an α-ethylhexyl alkyl chain, the charge 
+distribution between the two Oamide atoms is relatively uniform. How­
+ever, in LII, with a β-ethylhexyl alkyl chain, it is not uniform. This dif­
+ference in charge affects interactions between the ligand and Ln (III), 
+Fig. 6. Effect of free ligand concentration on the distribution ratios of Ln (III) by ligand in 40/60 (v/v) % n-octanol/kerosene (O:A = 1:1, [Ln (III)] = 3 mmol/L, 
+[HNO3] = 3 mol/L).
+C. Zhao et al.                                                                                                                                                                                                                                    
+Nuclear Engineering and Technology 57 (2025) 103379 
+4 
+
+===== PAGE 5 =====
+impacting extraction performance; consequently, LII has poor extraction 
+performance.
+Since Ln(III) is a hard acid according to the soft and hard acid-base 
+theory, the ligand was analyzed using this framework [61]. Hardness 
+(η) is defined as η = (IP - EA)/2, where IP is the vertical ionization po­
+tential and EA is the vertical electron affinity[62–64]. Table 3 shows that 
+η (LI) > η (LII), indicating that ligand LI is harder, more basic, and has 
+better coordination performance for Ln(III). This aligns with the 
+extraction experiment results. The electron configuration of Ln(III) 
+sequentially fills the 4f electron shell. As the atomic number increases, 
+the shielding effect of the 4f electron layer on the nucleus weakens, 
+increasing the effective charge of heavy lanthanides. Thus, heavy lan­
+thanides are harder than light ones, explaining why ligands extract them 
+more effectively.
+Previous studies have found that when a DGA ligand complexes with 
+Ln(III), NO3
+−does not directly participate in the coordination center but 
+acts as an ion pair to balance the charge of [Ln-DGAn]3+ [65–67]. In this 
+paper, the complexes of ligands LI and LII with Ln(III) were optimized 
+using B3LYP/6-311G(d)/RECP theory in an ideal state. The slope 
+method indicates that the ligand and Ln(III) form a 2:1 complex. Pre­
+vious studies have shown that such ligands are tridentate [28], and the 
+structure optimization results of the complexes in this paper are shown 
+in Fig. 9. The complex has a coordination number of 6, forming an 
+octahedral structure. The Oether-Ln bond lengths for both ligands are 
+longer than the Oamide-Ln bond lengths, indicating that Oamide forms a 
+stronger coordination bond with Ln(III), the specific information is in 
+the supplementary document.
+The results of Meyer bond orders (MBOs) are shown in Table 4. 
+Values of MBOs of bonded compounds greater than 0.3, indicates that 
+Fig. 7. Variation trend of extraction equilibrium constant lgK of lanthanides by ligands with temperature ([Ln (III)] = 3 mmol/L, [HNO3]ini = 3 mol/L, [L] = 0.02 
+mol/L, O:A = 1:1).
+Table 1 
+Thermodynamic parameters of the extraction reaction between the ligands and 
+Ln (III).
+Element
+ΔH kJ/mol
+ΔS J/(mol⋅K)
+ΔG kJ/mol
+LI
+LII
+LI
+LII
+LI
+LII
+La
+−13.40
+−12.25
+−9.77
+−8.81
+−10.49
+−9.63
+Pr
+−18.38
+−16.85
+−14.93
+−12.45
+−13.93
+−13.14
+Eu
+−30.06
+−23.36
+−38.68
+−18.57
+−18.54
+−17.82
+Tb
+−36.00
+−24.89
+−47.68
+−19.91
+−21.79
+−18.96
+Er
+−41.74
+−38.68
+−65.67
+−61.65
+−22.17
+−20.30
+Yb
+−49.78
+−43.85
+−91.14
+−70.08
+−22.62
+−22.96
+Fig. 8. ESP plots of the optimized LI and LII ligands. 
+(isosurface value: 0.001 a.u.).
+Table 2 
+Mulliken charge (eV) population of the Oether and Oamide in the ligand of Ligands.
+Ligands
+Q-Oether
+Q-Oamide 1
+Q-Oamide 2
+LI
+−0.334
+−0.385
+−0.381
+LII
+−0.319
+−0.404
+−0.390
+Table 3 
+The vertical ionization potential IP (eV), vertical electron affinity EA (eV) and η 
+of the ligands.
+Ligands
+IP
+EA
+η
+LI
+7.912
+1.585
+3.163
+LII
+7.921
+1.651
+3.135
+C. Zhao et al.                                                                                                                                                                                                                                    
+Nuclear Engineering and Technology 57 (2025) 103379 
+5 
+
+===== PAGE 6 =====
+there is a coordination bond between O and Ln and the interactions 
+between them are weakly covalent, i.e., the bonding mode is weakly 
+covalent electrostatic interaction. As the atomic number of Ln (III) in­
+creases, the MBOs value for O bonded to Ln becomes larger, indicating 
+that heavy lanthanide elements bond more tightly to the ligand, which is 
+consistent with experimental results. The MBOs values for LII and Ln (III) 
+complexes are slightly smaller than those for LI, suggesting these com­
+plexes are slightly less stable, aligning with extraction experiment 
+results.
+As part of topological analysis, the quantum theory of atoms in 
+molecules (QTAIM) links electronic wave function information with 
+traditional chemical properties. In this paper, the electronic wave 
+functions of two ligands complexed with Ln (III) were analysed using 
+Multiwfn 3.8 dev. This method is widely used in analyzing Ln (III) 
+complexes [68,69]. The critical point is identified as the (3, −1) saddle 
+point on the electron density curvature. This saddle point, known as a 
+Bond Critical Point (BCP), is widely used to analyze the bonding be­
+tween the O atom in the ligand and Ln (III). Table 5 lists the electron 
+density distribution ρ(r), the Laplacian of electron density ▽2ρ(r), total 
+energy density H, and the ratio of potential energy density V to 
+lagrangian kinetic energy G at these BCPs. The electron density distri­
+bution ρ(r) and the Laplace operator ▽2ρ(r) provide information about 
+bonding properties. The electron density distribution ρ(r) and the po­
+tential energy density V indicate chemical bond strength [70].
+Table 5 shows that the electron density distributions ρ(r) of the 
+Oamide-Ln bonds in the ligands are very similar, and their Laplace op­
+erators ▽2ρ(r) are nearly identical, indicating uniform bond strength. 
+The ρ(r) and ▽2ρ(r) values for LI are slightly higher than those for LII, 
+suggesting that LI has a marginally stronger ligand bonding than LII. 
+When ρ(r) < 0.10 a.u at BCPs and ▽2ρ(r) values are positive, it is 
+generally considered a closed-shell interaction involving electrostatic, 
+hydrogen-bonding, or van der Waals forces. Therefore, the binding be­
+tween the two ligands and Ln (III) is primarily electrostatic [71,72].
+Additionally, the data indicate that |V|/G < 1 typically signifies a 
+closed shell interaction; 1 < |V|/G < 2 suggests a closed shell interaction 
+with a certain degree of covalence; and |V|/G > 2 indicates a covalent 
+interaction. H < 0 denotes bond interactions with covalent character­
+istics, while H > 0 signifies non-covalent interactions [24]. Table 5
+shows that in complexes formed by the two ligands with Ln (III), Oami­
+de-Ln has 1<|V|/G < 2 and H < 0, indicating mainly weak covalent 
+bonding. The Oether-Ln ligands exhibit primarily electrostatic properties. 
+Thus, Ln-L interactions are mostly electrostatic with some covalent 
+characteristics. Compared to our previous studies on straight-chain 
+diglycolamides, branched-chain diglycolamides bond more covalently 
+and stably to Ln (III). Therefore, the branched chains of long alkyl chains 
+can significantly affect the bonding properties of the complexes, which is 
+Fig. 9. The optimized structures of [Ln-L2]3+at the B3LYP/6-311G(d)/RECP level of theory 
+(cyan: C, white: H, blue: N, red: O, pink: La, green: Eu, mauve: Yb).
+Table 4 
+Calculated MBOs of the Oether–Ln and Oamide–Ln bonds in the [Ln-LI
+2]3+, [Ln- 
+LII
+2]3+ and complexes at the B3LYB/6-311G(d)/RECP level of theory.
+Ligand
+Bond
+MBOs
+Average
+LI
+Oether-La
+0.190
+0.393
+Oamide 1-La
+0.495
+Oamide 2-La
+0.495
+Oether-Eu
+0.210
+0.404
+Oamide 1-Eu
+0.502
+Oamide 2-Eu
+0.502
+Oether-Yb
+0.234
+0.423
+Oamide 1-Yb
+0.518
+Oamide 2-Yb
+0.518
+LII
+Oether-La
+0.193
+0.391
+Oamide 1-La
+0.489
+Oamide 2-La
+0.489
+Oether-Eu
+0.213
+0.402
+Oamide 1-Eu
+0.496
+Oamide 2-Eu
+0.497
+Oether-Yb
+0.236
+0.421
+Oamide 1-Yb
+0.513
+Oamide 2-Yb
+0.513
+Table 5 
+Calculated topological properties (a.u.) at the M–Oamide and M-Oether BCPs in the 
+[Ln-LI
+2]3+ and [Ln-LII
+2]3+complexes at the B3LYB/6-311G(d)/RECP level of 
+theory.
+Species
+Bond
+averge ρ(r)
+averge ▽2ρ(r)
+H
+|V|/G
+[La-LI
+2]3+
+Oamide 1-La
+0.06352
+0.23246
+−0.00478
+1.07593
+Oamide 2-La
+0.06352
+0.23246
+−0.00478
+1.07593
+Oether-La
+0.03494
+0.14398
+0.00227
+0.93254
+[Eu-LI
+2]3+
+Oamide 1-Eu
+0.07083
+0.30170
+−0.00649
+1.07917
+Oamide 2-Eu
+0.07083
+0.30170
+−0.00649
+1.07918
+Oether-Eu
+0.04021
+0.18838
+0.00242
+0.94585
+[Yb-LI
+2]3+
+Oamide 1-Yb
+0.07424
+0.35055
+−0.00737
+1.07757
+Oamide 2-Yb
+0.07424
+0.35054
+−0.00737
+1.07757
+Oether- Yb
+0.04416
+0.22494
+0.00205
+0.96208
+[La-LII
+2]3+
+Oamide 1-La
+0.06305
+0.23076
+−0.00461
+1.07395
+Oamide 2-La
+0.06305
+0.23076
+−0.00461
+1.07395
+Oether-La
+0.03535
+0.14527
+0.00222
+0.93480
+[Eu-LII
+2]3+
+Oamide 1-Eu
+0.07032
+0.29943
+−0.00629
+1.07753
+Oamide 2-Eu
+0.07046
+0.29984
+−0.00636
+1.07818
+Oether-Eu
+0.04061
+0.18980
+0.00234
+0.94803
+[Yb- 
+LII
+2]3+
+Oamide 1-Yb
+0.07380
+0.34823
+−0.00721
+1.07651
+Oamide 2-Yb
+0.07380
+0.34822
+−0.00721
+1.07651
+Oether- Yb
+0.04458
+0.22662
+0.00196
+0.96423
+C. Zhao et al.                                                                                                                                                                                                                                    
+Nuclear Engineering and Technology 57 (2025) 103379 
+6 
+
+===== PAGE 7 =====
+worthy of further study.
+4. Conclusions
+In this study, two asymmetric diglycolamides, DMDEHDGA (LI) and 
+DMD2EHDGA (LII), with branched chains were synthesized. Their 
+extraction performance for Ln(III) in a nitric acid environment was 
+studied using 40/60 (v/v) % n-octanol/kerosene as diluents. The results 
+showed that DLn initially increased and then decreased with rising nitric 
+acid concentration; it increased with higher ligand concentration; and it 
+decreased as temperature rose. The slope method indicated that both 
+ligands formed only 2:1 complexes with Ln(III). LI exhibited slightly 
+better extraction performance than LII.
+The different extraction performances were explained from a mo­
+lecular perspective by analyzing surface electrostatic potentials, Mul­
+liken charges, and soft and hard acid-base theories of the two ligands. 
+MBOs and QTAIM analysed of the [Ln-LI
+2]3+ and [Ln-LII
+2]3+ complexes 
+reveal that the bonding between the ligands and Ln(III) is primarily 
+electrostatic with some covalent character. DFT analysis also shows that 
+complexes formed by the same ligand with different Ln have greater 
+stability for heavy Ln(III), which is consistent with experimental 
+phenomena.
+These two ligands formed hexa-coordinated 2:1 complexes with Ln 
+(III) due to increased spatial resistance from the branched chain. Based 
+on extraction experiments and DFT calculations, the LI ligand with a 
+branched chain at the α-position shows better extraction performance 
+than the LII ligand, which with a branched chain at the β-position. This 
+may be due to the stronger electron-donating effect of the alkyl 
+branched chain on the O atoms and because these are only 2:1-type 
+complexes, where the alkyl branch has less impact on spatial resis­
+tance at the ligand center, enhancing extraction performance. The alkyl 
+side chains of the diglycolamides have a significant impact on their 
+extraction and coordination performance, warranting further study.
+CRediT authorship contribution statement
+Chuang Zhao: Writing – review & editing, Writing – original draft, 
+Methodology, Investigation, Formal analysis, Data curation. Hao Zhou: 
+Methodology, Investigation. Chunhui Li: Supervision, Methodology. 
+Yang Gao: Writing – review & editing, Resources, Project administra­
+tion, Methodology, Funding acquisition. Tingting Liu: Writing – review 
+& editing, Supervision. Yu Zhou: Writing – review & editing, Supervi­
+sion, Methodology. Hongguo Hou: Writing – review & editing, Super­
+vision. Meng Zhang: Supervision, Methodology. Caishan Jiao: Writing 
+– review & editing, Supervision, Methodology, Funding acquisition. 
+Qunyan Wu: Writing – review & editing, Software. Weifang Zheng: 
+Writing – review & editing, Supervision, Resources, Methodology, 
+Funding acquisition.
+Declaration of competing interest
+The authors declare that they have no known competing financial 
+interests or personal relationships that could have appeared to influence 
+the work reported in this paper.
+Appendix A. Supplementary data
+Supplementary data to this article can be found online at https://doi. 
+org/10.1016/j.net.2024.103379.
+References
+[1] Z. Gu, Z. Chai, Some thoughts on nuclear fuel reprocessing/recycling in China, 
+Prog. Chem. 23 (2011) 1263–1271.
+[2] B. Verlinden, A. Wilden, K. Van Hecke, R.J.M. Egberink, J. Huskens, W. Verboom, 
+M. Hupert, P. Weßling, A. Geist, P.J. Panak, R. Hermans, M. Verwerft, G. Modolo, 
+K. Binnemans, T. Cardinaels, Solvent optimization studies for a new EURO-GANEX 
+process with 2,2’-oxybis(N,N -di- n -decylpropanamide) (mTDDGA) and its 
+radiolysis products, Solvent Extr. Ion Exch. 41 (2023) 59–87.
+[3] C.E. Velasquez, F.B.G.L. E Estanislau, A.L. Costa, M.A.F. Veloso, C. Pereira, 
+Scenarios of nuclear energy for countries with different options of nuclear fuel 
+cycle: utilization and perspective, Prog. Nucl. Energy 136 (2021) 103747.
+[4] Y. Lu, H. Liang, Y. Zhao, S. Chen, The Progress of Improving the PUREX Abroad, 
+Foreign Nuclear News, 2020, pp. 22–25.
+[5] C. Wang, G. Yu, J. Wang, Treatment of spent radioactive organic solvents from 
+nuclear fuel reprocessing plant: advances and perspectives, Nucl. Eng. Des. 422 
+(2024) 113138.
+[6] Y. Wei, Research progress and investigation of chemical separation technology for 
+nuclear fuel reprocessing abroad, Prog. Chem. 23 (2011) 1272–1288.
+[7] S. Luo, Separation and transmutation of high-level radioactive waste, Radiat. 
+Protect. (1996) 72–75.
+[8] V.L. Vidanov, A.Yu Shadrin, L.I. Tkachenko, E.V. Kenf, P.V. Parabin, S.S. Shirokov, 
+Separation of americium and curium for transmutation in the fast neutron reactor, 
+Nucl. Eng. Des. 385 (2021) 111434.
+[9] A.V. Gelis, P. Kozak, A.T. Breshears, M.A. Brown, C. Launiere, E.L. Campbell, G. 
+B. Hall, T.G. Levitskaia, V.E. Holfeltz, G.J. Lumetta, Closing the nuclear fuel cycle 
+with a simplified minor actinide lanthanide separation process (ALSEP) and 
+additive manufacturing, Sci. Rep. 9 (2019) 12842.
+[10] Y. Liu, M. Bao, L. Wang, Y. Kang, Y. Dou, J. Qin, F. Guo, H. Hao, Z. Wang, X. Tang, 
+J. Chen, L. Wang, C. Xu, Ligand structure optimization leads to efficient acid-resist 
+Am(III)/Eu(III) separation in n-octanol, Chem. Eng. J. 485 (2024) 149730.
+[11] E.P. Horwitz, D.G. Kalina, L. Kaplan, G.W. Mason, H. Diamond, Selected alkyl 
+(phenyl)- N,N -dialkylcarbamoylmethylphosphine oxides as extractants for Am(III) 
+from nitric acid media, Separ. Sci. Technol. 17 (1982) 1261–1279.
+[12] K. Shimojo, K. Kurahashi, H. Naganawa, Extraction behavior of lanthanides using a 
+diglycolamide derivative TODGA in ionic liquids, Dalton Trans. (2008) 5083.
+[13] T. Koubský, J. Fojtíkov´a, L. Kalvoda, Radical degradation stability of ether linkage 
+in N,N,N′,N′ -tetraoctyldiglycolamide and related organic extractants: a density 
+functional study, Prog. Nucl. Energy 94 (2017) 208–215.
+[14] S. Mondal, D.K. Singh, J.N. Sharma, S. Musharaf Ali, Combined experimental and 
+theoretical insights on selectivity of rare earth elements with tetra-2-ethylhexyl 
+diglycolamide, ChemistrySelect 8 (2023) e202301842.
+[15] F. Li, A. Gong, L. Qiu, W. Zhang, J. Li, Y. Liu, Y. Liu, H. Yuan, Simultaneous 
+determination of trace rare-earth elements in simulated water samples using ICP- 
+OES with TODGA extraction/back-extraction, PLoS One 12 (2017) e0185302.
+[16] Z.-X. Zhu, Y. Sasaki, H. Suzuki, S. Suzuki, T. Kimura, Cumulative study on solvent 
+extraction of elements by N,N,N′,N′-tetraoctyl-3-oxapentanediamide (TODGA) 
+from nitric acid into n-dodecane, Anal. Chim. Acta 527 (2004) 163–168.
+[17] Y. Sasaki, Z.-X. Zhu, Y. Sugo, T. Kimura, Extraction of various metal ions from 
+nitric acid to n -dodecanen by diglycolamide (DGA) compounds, J. Nucl. Sci. 
+Technol. 44 (2007) 405–409.
+[18] N. Parvathy, K.R. Swami, T. Prathibha, K.A. Venkatesan, Antagonism in the 
+aggregation behaviour of N,N,N′,N′-tetraoctyldiglycolamide in n-dodecane upon 
+adding N,N-dioctylhydroxyacetamide during trivalent metal extraction, J. Mol. 
+Liq. 317 (2020) 113940.
+[19] K.R. Swami, K.A. Venkatesan, Unraveling the role of phase modifiers in the 
+extraction of Nd(III) from nitric acid medium in tetra-bis(2-ethylhexyl) 
+diglycolamide in n-dodecane containing long chain aliphatic alcohols, J. Mol. Liq. 
+296 (2019) 111741.
+[20] X. Peng, J. Han, G. Yuan, J. Zhao, Y. Cui, G. Sun, Separation of Pr(III) and Fe(III) by 
+unsymmetrical diglycolamides from nitric acid media, Separ. Purif. Technol. 217 
+(2019) 294–298.
+[21] G. Sun, X. Cai, J. Han, Y. Li, Y. Zhang, T. Yang, Y. Cui, Extraction of uranium 
+nitrate by novel unsymmetrical N,N’-dimethyl-N,N’-didodecyl diglycolamide, 
+J. Radioanal. Nucl. Chem. 308 (2016) 753–757.
+[22] H. Du, X. Peng, Y. Cui, G. Sun, Effect of diglycolamide ligands structure on 
+extraction performance of heavy rare earth ions, SERDJ 27 (2020) 81–89.
+[23] J. Ravi, K.A. Venkatesan, M.P. Antony, T.G. Srinivasan, P.R. Vasudeva Rao, Solvent 
+extraction behavior of trivalent metal ions in diglycolamides having same carbon 
+to oxygen ratio, Separ. Sci. Technol. 51 (2016) 32–40.
+[24] Y. Liu, Study on the Extraction Performance and Extraction Mechanism of Cis- 
+Trans Asymmetric Diglycoamide, Harbin Engineering University, 2022. Doctor.
+[25] S. Guoxin, L. Min, C. Yu, Y. Meilong, Y. Shaohong, Synthesis of N,N ′-Dimethyl- N,N 
+′-Dioctyl-3-Oxadiglycolamide and its extraction properties for lanthanides, Solvent 
+Extr. Ion Exch. 28 (2010) 482–494.
+[26] Q. Liu, J. Zhou, L. Zhu, D. Li, Y. Zhang, S. Yang, G. Tian, The complexation of U(IV) 
+ion with N, N, N′, N′-Tetraalkyl-Diglycolamide in aqueous solutions and extraction 
+systems of varying anions, Inorg. Chem. Commun. 143 (2022) 109730.
+[27] J. Han, X. Cai, G. Sun, Y. Cui, Effect of structure on extraction behavior of 
+praseodymium with a series of unsymmetrical diglycolamides from hydrochloric 
+acid, J. Serb. Chem. Soc. 83 (2018) 969–980.
+[28] Y. Liu, S. Liu, Z. Liu, C. Zhao, C. Li, Y. Zhou, C. Jiao, Y. Gao, H. He, S. Zhang, 
+A comparative study on the coordination of diglycolamide isomers with Nd(iii): 
+extraction, third phase formation, structure, and computational studies, RSC Adv. 
+11 (2021) 27969–27977.
+[29] D. Stamberga, M.R. Healy, V.S. Bryantsev, C. Albisser, Y. Karslyan, B. Reinhart, 
+A. Paulenova, M. Foster, I. Popovs, K. Lyon, B.A. Moyer, S. Jansone-Popova, 
+Structure activity relationship approach toward the improved separation of rare- 
+earth elements using diglycolamides, Inorg. Chem. 59 (2020) 17620–17630.
+[30] Z. Liu, Synthesis and Extraction Chemistry of Four Novel Unsymmetric 
+Diglycolamides, Master, Harbin Engineering University, 2022.
+[31] A. Bhattacharyya, A.S. Kanekar, R.J.M. Egberink, W. Verboom, J. Huskens, P. 
+K. Mohapatra, Unique selectivity reversal between Am 3+ and Eu 3+ ions by 
+C. Zhao et al.                                                                                                                                                                                                                                    
+Nuclear Engineering and Technology 57 (2025) 103379 
+7 
+
+===== PAGE 8 =====
+incorporation of alkyl branching in diglycolamide derivatives: DFT validation of 
+experimental results, New J. Chem. 46 (2022) 18543–18550.
+[32] J.P. Perdew, Erratum: density-functional approximation for the correlation energy 
+of the inhomogeneous electron gas, Phys. Rev. B 34 (1986), 7406–7406.
+[33] M.J. Frisch, G. Trucks, H.B. Schlegel, Gaussian 16 Revision B. 01, Gaussian Inc, 
+Wallingford CT, 2016.
+[34] R. Nityananda, P. Hohenberg, W. Kohn, Inhomogeneous electron gas, Reson 22 
+(2017) 809–811.
+[35] C. Lee, W. Yang, R.G. Parr, Development of the Colle-Salvetti correlation-energy 
+formula into a functional of the electron density, Phys. Rev. B 37 (1988) 785–789.
+[36] A.D. Becke, Density functional thermochemistry. III. The role of exact exchange, 
+J. Chem. Phys. 98 (1993).
+[37] W. Küchle, M. Dolg, H. Stoll, H. Preuss, Energy-adjusted pseudopotentials for the 
+actinides. Parameter sets and test calculations for thorium and thorium monoxide, 
+J. Chem. Phys. 100 (1994) 7535–7542.
+[38] X. Cao, M. Dolg, Segmented contraction scheme for small-core lanthanide 
+pseudopotential basis sets, J. Mol. Struct.: THEOCHEM 581 (2002) 139–147.
+[39] X. Cao, New basis sets for lanthanide and actinide energy-consistent small-core 
+pseudopotentials, J. Chin. Chem. Soc. (Taipei, Taiwan) 50 (2003) 665–676.
+[40] A.J. Bridgeman, G. Cavigliasso, L.R. Ireland, J. Rothery, The Mayer bond order as a 
+tool in inorganic chemistry, J. Chem. Soc. Dalton Trans. (2001) 2095–2108.
+[41] R.F.W. Bader, A quantum theory of molecular structure and its applications, Chem. 
+Rev. 91 (1991) 893–928.
+[42] R.F.W. Bader, A bond path: a universal indicator of bonded interactions, J. Phys. 
+Chem. A 102 (1998) 7314–7323.
+[43] T. Lu, F. Chen, Multiwfn: a multifunctional wavefunction analyzer, J. Comput. 
+Chem. 33 (2012) 580–592.
+[44] H.-B. Zhao, M. Zheng, G. Schreckenbach, Q.-J. Pan, Could new U(ii) complexes be 
+accessible via tuning hybrid heterocalix[4]arene? A theoretical study of redox and 
+structural properties, Dalton Trans. 47 (2018) 2148–2151.
+[45] Y. Sasaki, G.R. Choppin, Solvent Extraction of Eu, Th, U, Np and Am with N,N’- 
+Dimethyl-N,N’-dihexyl-3-oxapentanediamide and Its Analogous Compounds, Anal. 
+Sci. 12 (1996) 225–230.
+[46] D. Xu, Z. Shah, Y. Cui, L. Jin, X. Peng, H. Zhang, G. Sun, Recovery of rare earths 
+from nitric acid leach solutions of phosphate ores using solvent extraction with a 
+new amide extractant (TODGA), Hydrometallurgy 180 (2018) 132–138.
+[47] W.-B. Zhu, G.-A. Ye, F.-F. Li, H.-R. Li, Kinetics and mechanism of Am(III) extraction 
+with TODGA, J. Radioanal. Nucl. Chem. 298 (2013) 1749–1755.
+[48] R.B. Lauffer, Paramagnetic metal complexes as water proton relaxation agents for 
+NMR imaging: theory and design, Chem. Rev. 87 (1987) 901–927.
+[49] F. McLachlan, K. Greenough, A. Geist, B. McLuckie, G. Modolo, A. Wilden, 
+R. Taylor, Nitric Acid Extraction into the TODGA/TBP Solvent, Solvent Extraction 
+and Ion Exchange, vol. 34, 2016, pp. 334–346.
+[50] J. Ravi, K.A. Venkatesan, M.P. Antony, T.G. Srinivasan, P.R. Vasudeva Rao, 
+Feasibility of using di-dodecyl-di-octyl diglycolamide for partitioning of minor 
+actinides from fast reactor high-level liquid waste, Solvent Extr. Ion Exch. 32 
+(2014) 424–436.
+[51] Y. Sasaki, Y. Sugo, S. Suzuki, S. Tachimori, THE NOVEL EXTRACTANTS, 
+DIGLYCOLAMIDES, for the EXTRACTION of LANTHANIDES and ACTINIDES IN 
+HNO 3 – N -DODECANE SYSTEM, Solvent Extraction and Ion Exchange, vol. 19, 
+2001, pp. 91–103.
+[52] E.A. Mowafy, D. Mohamed, Extraction of rare earth elements from nitrate solution 
+using novel unsymmetrical diglycolamide, Separ. Sci. Technol. 52 (2017) 
+1006–1014.
+[53] Y. Liu, C. Zhao, Z. Liu, Y. Zhou, C. Jiao, M. Zhang, H. Hou, Y. Gao, H. He, G. Tian, 
+Extraction and stripping behaviors of 14 lanthanides from nitric acid medium by N, 
+N’-dimethyl-N,N’-dioctyl diglycolamide, J. Radioanal. Nucl. Chem. 325 (2020) 
+409–416.
+[54] H. Yuan, W. Hong, Y. Zhou, B. Pu, A. Gong, T. Xu, Q. Yang, F. Li, L. Qiu, W. Zhang, 
+Y. Liu, Extraction and back-extraction behaviors of 14 rare earth elements from 
+sulfuric acid medium by TODGA, J. Rare Earths 36 (2018) 642–647.
+[55] A.S. Kanekar, A. Bhattacharyya, P.K. Mohapatra, Ligand structure and diluent 
+nature in defining improved Am 3+ and Cm 3+ separation using diglycolamides: a 
+combined solvent extraction and DFT study, Dalton Trans. (2024).
+[56] K.S. Pltzer, Thermodynamics of electrolytes. I. Theoretical basis and general 
+equations, J. Phys. Chem. 77 (1973).
+[57] X. Liu, Extraction of U(VI) with N,N,N′,N′-tetraoctyl diglycolamide from nitric acid 
+solution, J. Radioanal. Nucl. Chem. 306 (2015) 549–553.
+[58] P. Deepika, K.N. Sabharwal, T.G. Srinivasan, P.R. Vasudeva Rao, Studies on the use 
+of N,N,N’,N’ -Tetra(2-ethylhexyl) diglycolamide (TEHDGA) for actinide 
+partitioning. I: investigation on third-phase formation and extraction behavior, 
+Solvent Extr. Ion Exch. 28 (2010) 184–201.
+[59] T. Lu, S. Manzetti, Wavefunction and reactivity study of benzo[a]pyrene diol 
+epoxide and its enantiomeric forms, Struct. Chem. 25 (2014) 1521–1533.
+[60] R.G. Surbella, L.C. Ducati, K.L. Pellegrini, B.K. McNamara, J. Autschbach, J. 
+M. Schwantes, C.L. Cahill, Transuranic hybrid materials: crystallographic and 
+computational metrics of supramolecular assembly, J. Am. Chem. Soc. 139 (2017) 
+10843–10855.
+[61] R.G. Pearson, Hard and soft acids and bases, J. Am. Chem. Soc. 85 (1963) 
+3533–3539.
+[62] M. Zhang, Synthesis, Characterization and Properties of Transition Metal 
+Complexes Containing N, O Ligands, Ynbian University, Doctor, 2010.
+[63] C. De Sahb, L.A. Watson, J. Nadas, B.P. Hay, Design criteria for polyazine 
+extractants to separate an III from Ln III, Inorg. Chem. 52 (2013) 10632–10642.
+[64] H. Wu, Q.-Y. Wu, C.-Z. Wang, J.-H. Lan, Z.-R. Liu, Z.-F. Chai, W.-Q. Shi, New 
+insights into the selectivity of four 1,10-phenanthroline-derived ligands toward the 
+separation of trivalent actinides and lanthanides: a DFT based comparison study, 
+Dalton Trans. 45 (2016) 8107–8117.
+[65] Y. Gong, G. Tian, L. Rao, J.K. Gibson, Dissociation of diglycolamide complexes of 
+Ln 3+ (Ln = La–Lu) and an 3+ (an = Pu, Am, Cm): redox chemistry of 4f and 5f 
+elements in the gas phase parallels solution behavior, Inorg. Chem. 53 (2014) 
+12135–12140.
+[66] G. Tian, S.J. Teat, L. Rao, Structural and thermodynamic study of the complexes of 
+Nd(III) with N , N , N ′, N ′-Tetramethyl-3-oxa-glutaramide and the acid analogues, 
+Inorg. Chem. 53 (2014) 9477–9485.
+[67] D.M. Brigham, A.S. Ivanov, B.A. Moyer, L.H. Delmau, V.S. Bryantsev, R.J. Ellis, 
+Trefoil-Shaped outer-sphere ion clusters mediate lanthanide(III) ion transport with 
+diglycolamide ligands, J. Am. Chem. Soc. 139 (2017) 17350–17358.
+[68] Y.-M. Chen, C.-Z. Wang, Q.-Y. Wu, J.-H. Lan, Z.-F. Chai, C.-M. Nie, W.-Q. Shi, 
+Theoretical insights into modification of nitrogen-donor ligands to improve 
+performance on Am(III)/Eu(III) separation, Inorg. Chem. 59 (2020) 3221–3231.
+[69] X. Chen, Z. Xiong, Y. Gong, Complexation of Ln 3+ with pyridine-2,6- 
+dicarboxamide: formation of the 1:2 complexes in solution and gas phase, Inorg. 
+Chem. 59 (2020) 14486–14492.
+[70] C. Wang, Q.-Y. Wu, C.-Z. Wang, J.-H. Lan, C.-M. Nie, Z.-F. Chai, W.-Q. Shi, 
+Theoretical insights into selective separation of trivalent actinide and lanthanide 
+by ester and amide ligands based on phenanthroline skeleton, Dalton Trans. 49 
+(2020) 4093–4099.
+[71] P.-W. Huang, C.-Z. Wang, Q.-Y. Wu, J.-H. Lan, G. Song, Z.-F. Chai, W.-Q. Shi, 
+Understanding Am 3+/Cm 3+ separation with H 4 TPAEN and its hydrophilic 
+derivatives: a quantum chemical study, Phys. Chem. Chem. Phys. 20 (2018) 
+14031–14039.
+[72] P.-W. Huang, C.-Z. Wang, Q.-Y. Wu, J.-H. Lan, G. Song, Z.-F. Chai, W.-Q. Shi, 
+Uncovering the impact of ‘capsule’ shaped amine-type ligands on Am(iii)/Eu(iii) 
+separation, Phys. Chem. Chem. Phys. 20 (2018) 1030–1038.
+C. Zhao et al.                                                                                                                                                                                                                                    
+Nuclear Engineering and Technology 57 (2025) 103379 
+8 

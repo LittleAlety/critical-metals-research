@@ -1,0 +1,32 @@
+Chapter 2 
+49 
+ 
+drop-wise to the reaction mixture and stirred for about seven days to ten days at constant 
+temperature, 298 K depending upon the alkyl chain length of the reactants. The temperature 
+was seen slightly get elevated to 303 K when the reactants have dodecyl groups (see the 
+second step of the scheme 2.1). The progress of the reaction was monitored using thin layer 
+chromatography. The excess solvent was removed by heating the reaction mixture in water 
+bath after the completion of the reaction. The crude reaction mixture was dissolved in either 
+petroleum ether or in n-hexane and filtered using Whatmann filter paper to remove the by-
+product, dicyclohexyl urea. The filtrate in hexane was taken in separating funnel and washed 
+thoroughly with distilled water followed by ~1 M HCl several times to remove the unreacted 
+amine, if present. Excess solvent was removed from using rotary evaporator and then the 
+product was purified by column chromatography using silica gel. The yield of this reaction 
+varied from 60-70 % depending upon the alkyl chain length attached to amidic nitrogen atom 
+of UDGA.  
+A series of UDGAs namely, N,N-di-2-ethylhexyl-N’,N’-di-octyl-3-oxapentane-1,5-
+diamide or di-ethylhexyl-di-octyl-diglycolamide (DEHDODGA), N,N-dihexyl-N’,N’-dioctyl-
+3-oxapentane-1,5-diamide or di-hexyl-di-octyl-diglycolamide  (DHDODGA, N,N-didecyl-
+N’,N’-dioctyl-3-oxapentane-1,5-diamide or di-decyl-di-octyl diglycolamide (D2DODGA),  
+N,N-didodecyl-N’,N’-dioctyl-3-oxapentane-1,5-diamide or di-dodecyl-di-octyl diglycolamide 
+(D3DODGA), 
+N,N-di-butyl-N’,N’-di-dodecyl-3-oxapentane-1,5-diamide 
+or 
+di-butyl-di-
+dodecyl diglycolamide (DBD3DGA), N,N-di-dodecyl-N’,N’-di-hexyl-3-oxapentane-1,5-
+diamide or di-dodecyl-di-octyl diglycolamide (D3DHDGA), N,N-di-decyl-N’,N’-di-dodecyl-
+3-oxapentane-1,5-diamide or di-dodecyl-di-decyl diglycolamide (D3D2DGA). N,N-di-
+dodecyl-N’,N’-di-2-ethylhexyl-3-oxapentane-1,5-diamide, 
+or 
+di-dodecyl-di-ethylhexyl 
+diglycolamide (D3DEHDGA) were synthesized and characterized by using NMR, IR, and 

@@ -1,0 +1,75 @@
+4620 | New J. Chem., 2023, 47, 4619–4627
+This journal is © The Royal Society of Chemistry and the Centre National de la Recherche Scientifique 2023
+partly reduce radiolysis.16,21–23 Another approach with interesting
+results concerns diastereomers of the doubly methylated TODGA
+derivative with methyl substitutions in the backbone.24,25 Usually,
+DGAs present higher affinity for Cm over Am. For the methyl-
+substituted derivatives an inverse selectivity of Am over Cm by the
+Me2-TODGA anti-diastereomer was observed, which was explained
+by the orientation influencing the interaction between the nitrate
+ions and the extracted metal complex.23 Generally, the influence
+of the stereochemistry of extractants has yet only received little
+attention in the field of spent nuclear fuel treatment, despite the
+evidence on extraction differences caused by the orientation in
+ligands.23,26–31 Based on these results, n-octyl and n-decyl DGAs
+were synthesised with dipropyl and ethyl-methyl substituents
+in the backbone of the molecules and their respective syn- and
+anti-isomers were isolated (Fig. 1), and their extraction behaviour
+and selectivity for An(III) and Ln(III), and specifically for Am(III) and
+Cm(III) was studied. Fundamental chemistry studies are planned
+on ligands with wider applicability. Here, the synthesis and first
+extraction studies were covered.
+Results and discussion
+The diastereomeric ligands 4, 5 and 9, 10 were prepared in an
+analogous way as described for Me2-TODGA.23 2-Bromobutanoate
+was reacted with ethyl (S)-lactate in the presence of NaH as a base
+to give diastereomeric diesters 1 in a ratio of 3 :1, which were
+separated by flash chromatography. Analogously, 2-bromovalerate
+was reacted with ethyl ()-2-hydroxyvalerate to give diastereomeric
+diesters 6 in a ratio of 5 :1. Saponification of the ester groups in 1
+and 6 aﬀorded the corresponding dicarboxylic acids 2 and 5 in
+quantitative yields. Using Schotten-Baumann conditions,32 2 and
+5 were converted into the target compounds 4,5 and 9,10, via the
+in situ prepared dichlorides, in varying yields.
+In our previous study23 we assigned the stereochemistry of
+the related Me2-TODGA based on the diﬀerence in the 1H NMR
+spectra upon complexation with lanthanum(III) triflate. In the
+1H NMR spectrum of the starting diester, the anti-diastereomer
+showed the C(O)OCH2-signal as a quartet, as expected. However,
+in case of the syn-diastereomer the corresponding methylene
+group resides as a complicated multiplet due to steric interaction
+with the methyl group at the backbone. This characteristic feature
+is used for the assignment of the stereochemistry of the diesters 1
+and 6, showing the same characteristics, and consequently also
+holds for the ligands 4,5 and 9, 10, respectively.
+We expected low distribution ratios (D) associated with high
+uncertainties due to steric hindrance produced by the long
+alkyl side chains and the substitution of the methylene carbon
+atoms in the backbone. However, we are interested in the
+extraction behaviour and trends of each diastereomer and
+their aﬃnity for Am(III) over Cm(III).23 Distribution ratios were
+calculated as the ratio of activity or metal ion (M) concentration
+in the organic phase vs. the activity or metal ion concentration
+in the aqueous phase ([M]org/[M]aq) from single measurements.
+Fig. 2 shows the Am(III) distribution ratios for all synthesized
+ligands as a function of the nitric acid concentration. The first
+results of the ligand screening confirmed our predictions
+for the trivalent metal ions (e.g., Am(III)). Distribution ratios
+increased with increasing HNO3 concentration.13 Generally,
+ethyl-methyl substitution for both alkyl side chain lengths (C8
+and C10) extracted more Am(III) than for dipropyl substitution
+and regarding the orientation of the substituents in the back-
+bone syn-diastereomers showed higher D values. The highest
+Am(III) D value was 7.0 for syn-Et-Me-TDDGA 5A at 9.8 mol L1
+HNO3. The anti-Et-Me-TDDGA 5B diastereomer showed a distri-
+bution ratio of 5.5 at the same HNO3 concentration. At lower
+HNO3 concentrations the distribution ratios were approximately
+one to two orders of magnitude lower than for the syn
+Fig. 1
+Overview of the diglycolamide ligands used in this study with diﬀerent alkyl side chain lengths (n-octyl and n-decyl), diﬀerent substituents in the
+ligand backbone (dipropyl and ethyl-methyl), as well as diﬀerent stereochemical orientation (syn or anti).
+Paper
+NJC
+Open Access Article. Published on 12 January 2023. Downloaded on 1/22/2024 11:06:14 AM. 
+This article is licensed under a Creative Commons Attribution 3.0 Unported Licence.
+View Article Online

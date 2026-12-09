@@ -1,0 +1,79 @@
+39 
+ 
+numbers of TODGA molecules as predicted by the increase in polydispersity of Nd-DGA systems. Each 
+1 
+aggregate is comprised of either 3, 4, or 5 TODGA molecules, further illustrating the importance of outer-sphere 
+2 
+DGA interactions. Increasing the concentration of HNO3 to 2 M resulted in an increase in the length of the 
+3 
+aggregates with minimal change to the aggregate diameter.[85] Similarly, this effect on aggregate morphology 
+4 
+was observed with increasing Nd3+ concentration, as shown in Figure 21. This observed increase in aggregate 
+5 
+length was the result of the number of TODGA molecules present, which varied from 2-7, dependent upon the 
+6 
+Nd3+ concentration.  
+7 
+ 
+8 
+Figure 21. Varying Nd3+
+in contact with 
+TODGA/n-octane and 0.48 M HNO3, where the 
+data was offset for clarity. Figure obtained from 
+Jensen et al. [85] 
+ 
+These studies support the hypothesis that the extractant mechanism is perhaps related to the concentration of acid 
+9 
+and Ln3+ contacted with the solvent. This suggests a correlation between the D values and aggregate size, where 
+10 
+larger aggregates should be the result of a higher extraction of polar solutes. SANS results support the regression 
+11 
+analysis from solvent extraction results that suggested 3-4 TODGA molecules per Nd. The fact that these two 
+12 
+techniques agree, indicates that when the correct assumptions are made, SANS provides valuable information 
+13 
+regarding aggregate structure. 
+14 
+ 
+15 
+3.3.1 
+Synergistic Effect between H+ and Ln3+ on Aggregation 
+16 
+ 
+17 
+Extraction of water and acid serve as nucleating agents for the supramolecular DGA aggregates.[94] Perhaps the 
+18 
+importance of H+ extraction in facilitating an extensive hydrogen bonding network has not been realized. 
+19 
+Previous studies with the malonamide DMDOHEMA resulted in an average of 4.17 hydrogen bonds per Eu3+ for 
+20 
+3 M LiNO3, and 18.4 hydrogen bonds per Eu3+ for 3 M HNO3.[146] Hydrogen bonding within the aggregates is 
+21 
+responsible for stabilizing the extracted Ln3+ complex as well as bridging the Ln3+ to the surrounding extractant 
+22 
+molecules, thus creating large supramolecular aggregates.[146] In contrast, the neutral system is starved for 
+23 
+hydrogen bonds therefore limiting the size of the aggregates. The significant increase in the number of hydrogen 
+24 
+bonds present in the acidic system demonstrates the importance of H+ for establishing a hydrogen bonding 
+25 
+network.  
+26 
+ 
+27 
+Without the presence of protons to induce hydrogen bonding networks, the aggregates are starved of acidity and 
+28 
+the synergistic effect between H+ and Ln3+ for C=Oδ- does not occur. This is correlated with the formation of 
+29 
+smaller aggregates for neutral systems (NaNO3 or LiNO3), with nitrates mostly coordinating bidentate to Ln3+. 
+30 
+Whereas bidentate coordination is typically preferred, under acidic conditions the energy of monodentate 
+31 
+coordination approaches that for bidentate coordination, resulting in mixed nitrate denticity to Ln. Monodentate 
+32 
+nitrate coordination increases the hydrogen bonding network through the number of available oxygen atoms for 
+33 
+hydrogen bonding, as previously shown in Figure 9. 
+34 
+ 
+35 

@@ -1,0 +1,46 @@
+Chapter 5 
+149 
+ 
+5.3.3. Extraction mechanism- Effect of HDEHDGA 
+To understand the mechanistic aspects of Am(III) and Eu(III) extraction in 0.1 M 
+D3DODGA- HDEHDGA/n-dodecane, the effect of HDEHDGA concentration on the DAm(III) 
+and DEu(III) was studied. Figure 5.6 shows the variation in the DAm(III) as a function of 
+HDEHDGA concentration at different nitric acid concentrations. It is observed that the 
+DAm(III) increases with increase in the concentration of HDEHDGA at all acidities (10-3-1 M). 
+A similar behavior was also observed for the extraction of Eu(III) in different concentrations 
+of HDEHDGA. The magnitude of slope obtained by linear regression analysis of the 
+extraction data at all acidities are tabulated in table 5.4 for Am(III) and Eu(III) extraction. It 
+is interesting to observe a slope of ~3 at nitric acid concentrations ranging from 0.01 and 
+0.001 M. This indicates that three molecules of HDEHDGA are involved in the extraction of 
+Am(III) and Eu(III) by 0.1 M D3DODGA-0.05 M HDEHDGA/n-dodecane. However, 
+suneesh et al. [76,77] reported the involvement of two molecules of HDEHDGA for the 
+extraction of Am(III) and Eu(III) when the solvent was 0.05M HEHDGA/n-dodecane 
+(equation5.1). 
+ 
+(5.5) 
+Moreover, the extraction of Am(III) and Eu(III) in 0.05 M HDEHDGA/n-dodecane 
+alone, shown in figure 5.4 and 5.5, also indicated the involvement of two molecules of 
+HDEHDGA for extraction. A slope of 3 obtained in 0.05 M HDEHDGA-0.1 M 
+D3DODGA/n-dodecane shows that the presence of D3DODGA in combined system increases 
+the participation of HDEHDGA. Based on these observations, equation 5.5 is proposed for 
+the extraction of Am(III) and Eu(III) in 0.1 M D3DODGA-0.05 M HDEHDGA/n-dodecane at 
+low nitric acid concentrations (10-3-10-2 M). Above 10-2 M nitric acid, the magnitude of 
+slope, shown in table 5.4, decreases with increase in the concentration of nitric acid. This 
+indicates that the involvement of HDEHDGA for extraction decreases at higher nitric acid 
+.
+H
+3
+(DEHDGA)
+Am
+HDEHDGA
+3
+Am(III)
+aq
+org
+ 3
+org
+aq
+
+
+
+

@@ -1,0 +1,36 @@
+Chapter 3 
+ 
+78 
+ 
+phase is shifted to higher nitric acid concentrations with increase in the concentration of 
+DHOA. 
+Figure 3.4. Variation in the LOC and CAC of nitric acid with DHOA concentration in 
+0.1 M DEHDODGA-DHOA in n-dodecane at 298 K. 
+ 
+The third phase formed at the initial nitric acid concentration of 6 M in case of 0.1 M 
+DEHDODGA/n-dodecane is shifted to 7 M when 0.2 M DHOA is added in 0.1 M 
+DEHDODGA/n-dodecane. Further increase in DHOA shifts the third phase formation to 
+higher nitric acid concentrations. Figure 3.4 shows the variation in LOC and CAC of nitric 
+acid with concentration of DHOA in 0.1 M DEHDODGA-DHOA/n-dodecane at 298 K.  It is 
+observed that both LOC and CAC increase with increase in the concentration of DHOA, as 
+expected. 
+ 
+ 
+ 
+0.0
+0.2
+0.4
+0.6
+0.8
+1.0
+0
+1
+2
+3
+4
+5
+6
+LOC or CAC of nitric acid /M
+[DHOA] /M
+ LOC
+ CAC

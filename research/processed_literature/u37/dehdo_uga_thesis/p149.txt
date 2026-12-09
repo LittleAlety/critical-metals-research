@@ -1,0 +1,29 @@
+Chapter 4 
+115 
+ 
+4.7.3. Extraction of divalent metal ions  
+The divalent metal ions present in HLLW include the fission products such as Ba(II), 
+Cd(II), Sr(II), Pd(II) and corrosion products such as Mn(II), Ni(II), Co(II) (activation 
+product). The D of Sr(II), Pd(II), Ni(II) and Ba(II) in 0.1 M D3DODGA/n-dodecane as a 
+function of equilibrium nitric acid concentration is shown in figure 4.9. It is observed that 
+their Ds increase with increase in the equilibrium concentration of nitric acid, and reaches a 
+maximum at 3-4 M followed by decrease. This behavior is similar to the symmetrical DGAs. 
+At 3-4 M nitric acid concentration prevailing in HLLW, the Ds observed for these divalent 
+metal ions are about 2-3 orders lower than that observed for trivalent actinides. However, the 
+Ds of Sr(II) and Pd(II) are not insignificant enough to be rejected into aqueous phase. The D 
+of other metal ions such as Mn(II) and Co(II) in 0.1 M D3DODGA/n-dodecane were lower 
+than 10-3.  
+It is quite interesting to compare the D of divalent metal ions in 0.1 M D3DODGA/n-
+dodecane at 3 M nitric acid. The D of metal ions (given in parenthesis) increased in the order, 
+Ni(II) (0.028) ~ Ba(II) (0.03) < Pd(II) (0.54) ~Sr(II) (1.2). This extraction trend is similar to 
+that observed by, Zhu et al. [50]. The D of divalent metal ions was less than 0.1 when their 
+ionic radii of divalent metal ions were in the range of 0.060-0.080 nm. However, the D 
+increased to ~5 when the ionic radius was in the range 0.080-0.120 nm (Pd(II), Sr(II)). 
+Therefore, the Ds of Pd(II) and Sr(II) are relatively higher than that observed for other 
+divalent metal ions.  
+ 
+ 
+ 
+ 
+ 
+ 

@@ -1,0 +1,742 @@
+DOI 10.1515/ract-2014-2189
+|
+Radiochim. Acta 2014; 102(7): 609–617
+Jammu Ravi, K. A. Venkatesan*, M. P. Antony, T. G. Srinivasan, and P. R. Vasudeva Rao
+New unsymmetrical digycolamide ligands for
+trivalent actinide separation
+Abstract: New unsymmetrical diglycolamides (UDGAs),
+𝑁, 𝑁-di-butyl-𝑁󸀠, 𝑁󸀠-di-dodecyl-3-oxapentane-1,5-
+diamide
+(C12-C4),
+𝑁, 𝑁-di-dodecyl-𝑁󸀠, 𝑁󸀠-di-hexyl-3-
+oxapentane-1,5-diamide (C12-C6), 𝑁, 𝑁-di-decyl-𝑁󸀠, 𝑁󸀠-
+di-dodecyl-3-oxapentane-1,5-diamide (C12-C10) have been
+synthesized, and evaluated for the separation of ameri-
+cium(III) and europium(III) from nitric acid medium.
+The extraction behavior of Am(III), Eu(III), and Sr(II) in
+a solution of these UDGAs in 𝑛-dodecane was studied
+as a function of concentration of nitric acid in the aque-
+ous phase. The distribution ratio of Am(III) and Eu(III)
+increased with increase in the concentration of nitric
+acid. The third phase formation behavior of nitric acid
+and neodymium(III) in 0.1 M UDGA/𝑛-dodecane was
+studied. The third phase formation was not observed
+in all these UDGAs in 𝑛-dodecane (0.1 M), when the
+concentration of Nd(III) was ∼500 mM in 3–4 M nitric
+acid. The stoichiometry of Am(III)-UDGA was determined
+from the slope analysis of the extraction data, which
+indicated the formation of 1 : 3 complex in all cases.
+Our studies revealed that the UDGA ligands with dodecyl
+group attached to one amidic nitrogen atom is inevitable
+for preventing third phase formation and the alkyl group
+at the other amidic nitrogen can be varied from butyl to
+decyl group for obtaining efficient extraction of trivalent
+actinides from high-level nuclear waste.
+Keywords: Diglycolamides, Separation, Actinide, Third
+phase formation, High-level liquid waste.
+||
+*Corresponding Author: K. A. Venkatesan, Fuel Chemistry Divi-
+sion, Chemistry Group,Indira Gandhi Centre for Atomic Research,
+Kalpakkam-603102, India, e-mail: kavenkat@igcar.gov.in
+Jammu Ravi, M. P. Antony, T. G. Srinivasan, P. R. Vasudeva Rao:
+Fuel Chemistry Division, Chemistry Group,Indira Gandhi Centre for
+Atomic Research, Kalpakkam-603102, India
+1 Introdution
+Partitioning of long-lived minor actinides from high-level
+liquid waste (HLLW) resulting from reprocessing of spent
+nuclear fuel, and their subsequent transmutation into sta-
+ble products is being considered as the best strategy for the
+safe management of HLLW. Diglycolamide (DGA) class of
+ligands have received much attention in the recent past for
+the separation of trivalent actinides (Am(III) and Cm(III))
+from nitric acid medium
+[1]. These reagents are alkyl-
+3-oxapenatene-1,5- diamide derivatives containing three
+oxygen donor atoms in the molecule for tridentate co-
+ordination [2]. It is realized that the co-ordination chem-
+istry, extraction and other properties of these DGAs vary
+significantly with the nature of alkyl substituents attached
+to the amidic nitrogen atom. When the alkyl group was
+octylor higher, thesolubility of DGA was quitelowinaque-
+ous phase, and that in a nuclear diluent, 𝑛-dodecane was
+high. Increasing the chain length of alkyl group, in gen-
+eral, decreased the distribution ratio as well as the third
+phase formation tendency during the extraction of triva-
+lent metal ions from nitric acid medium [3, 4]. The third
+phase formation is an undesirable event, namely the split-
+ting of organic phase into two phases, during the course of
+solvent extraction. This phenomenon usually occurs when
+concentration of metal ion in the organic phase exceeds
+a particular value, referred as limiting organic concentra-
+tion (LOC), and the corresponding aqueous phase concen-
+trationreferred as criticalaqueous concentration(CAC)[5].
+In view of above, several researchers proposed
+the
+symmetrical
+octyl-derivatives
+of
+DGA,
+namely,
+𝑁,𝑁,𝑁󸀠,𝑁󸀠-tetraoctyl
+diglycolamide
+(TODGA)
+and
+𝑁,𝑁, 𝑁󸀠, 𝑁󸀠-tetra-2-ethylhexyl diglycolamide (TEHDGA)
+for solvent extraction applications, and studied for the
+feasibility of using them for the separation of trivalent
+actinides from high-level liquid waste (HLLW) [6–10].
+However, the main drawbacks of these lingands, TODGA
+and TEHDGA, are the third phase formation during the
+extraction of trivalent metal ions from nitric acid medium,
+and co-extraction of unwanted metal ions such as Zr(IV),
+Sr(II) etc. Since the third phase formation is an undesir-
+able event during the industrial scale solvent extraction
+operation, several authors have maneuvered this problem
+by adding phase modifiers to the organic phase, in sig-
+nificant concentrations, albeit the organic phase without
+any modifier is preferred. The phase modifiers in such
+cases are usually other extractants such as tri-𝑛-butyl
+phosphate (TBP), 𝑁, 𝑁-dihexyl octanamide (DHOA), etc.,
+Brought to you by | New York University Bobst Library Technical Services
+Authenticated
+Download Date | 6/1/15 12:57 PM
+
+610
+|
+Jammu Ravi et al., New unsymmetrical digycolamide ligands for trivalent actinide separation
+or long chain alcohols [11, 12]. However, addition of such
+phase modifiers could change the extraction behavior of
+unwanted metal ions present in HLLW, and thus could
+decrease the selectivity of trivalent actinides. Therefore, it
+is realized that the DGA operable without the need of any
+phase modifier would be desirable for trivalent actinide
+partitioning from HLLW.
+In this context, we developed several unsymmet-
+rical diglycolamide (UDGA) ligands and evaluated for
+the extraction of trivalent metal ions from nitric acid
+medium [13–20]. Unlike the symmetrical DGAs, the struc-
+ture of alkyl groups attached to the amidic nitrogen atom
+in UDGAs are different. Considering the advantages of 𝑛-
+octyl group in obtaining higher distribution ratio com-
+parable to that of TODGA, the UDGAs developed in our
+previous study retained the 𝑛-octyl group on one arm of
+UDGA and the alkyl group at other amidic nitrogen was
+varied from hexyl to dodecyl group [15]. Our studies re-
+vealed that the UDGA, 𝑁, 𝑁-di-dodecyl-𝑁󸀠, 𝑁󸀠-di-octyl-
+3-oxapentane-1,5-diamide (C12-C8), offered significant ad-
+vantages over the existing other DGAs. The conjunction
+of dodecyl group and octyl group in C12-C8, in fact re-
+tained the properties of TODGA, such as high distribution
+ratio of trivalent metal ions, as well as the properties of
+tetra-dodecyl diglycolamide (TDdDGA) namely, no third
+phase formation during the extraction of trivalent metal
+ions from 3–4 M nitric acid medium [21]. However, the role
+Scheme 1: The synthetic procedure adopted for a typical UDGA.
+of alkyl group attached at the other amidic nitrogen atom
+was not studied systematically.
+In view of the above, the present study deals with the
+synthesis of new UDGAs with a dodecyl group attached
+to one amidic nitrogen atom, and the alkyl group at the
+other amidic nitrogen atom was varied from 𝑛-butyl to 𝑛-
+decyl groups. Depending upon the nature of alkyl group
+varied, the UDGAs were designed as C12-C4, C12-C6, and
+C12-C10 when the alkyl group attached to other amidic
+nitrogen atom was butyl, hexyl, and decyl respectively.
+The extraction behavior of Am(III), Eu(III), and Sr(II) from
+nitric acid medium in a solution of these UDGAs in 𝑛-
+dodecane was studied as a function of various parame-
+ters. The third phase formation of nitric acid, and Nd(III)
+in 0.1 M UDGA/𝑛-dodecane was a studied as function of
+nitric acid concentration. The results are reported in this
+paper.
+2 Experimental
+2.1 Materials
+All the chemicals and reagents used in this study were of
+analyticalgradeunless otherwisementioned. Theradioac-
+tive tracers (152+154)Eu and (85+89)Sr were procured from
+Board of Radiation and Isotope Technology, Mumbai, In-
+dia. Thetracer of 241Am was obtained from Bhabha Atomic
+Brought to you by | New York University Bobst Library Technical Services
+Authenticated
+Download Date | 6/1/15 12:57 PM
+
+Jammu Ravi et al., New unsymmetrical digycolamide ligands for trivalent actinide separation
+|
+611
+Research Centre, Mumbai, India. Neodymium nitrate
+was purchased from Alfa Aesar, Mumbai, India. Digly-
+colic anhydride, dibutylamine, dihexylamine, and dide-
+cylamine were procured from Aldrich. Didodecylamine
+was obtained from Fluka. Bruker AVANCEIII 500 MHz was
+used for NMR analysis. IR spectra were recorded using
+Bomem FTIR spectrometer model-103. A home built re-
+flectron time-of-flight mass spectrometer and Thermosci-
+entific DSQ II Thermo Fisher scientific Electron Ioniza-
+tion Mass Spectrometer coupled with gas-chromatography
+were used for mass analysis.
+2.2 Synthesis of unsymmetrical DGAs
+The UDGAs were synthesized and purified by the proce-
+dure described elsewhere [15]. First step involved the syn-
+thesis of di-dodecyl diglycolamic acid (D3DGAA) by a re-
+action between diglycolic anhydride and di-dodecylamine
+in dichloromethane medium (see step 1 in Scheme 1). The
+details of synthesis and characterization are described in
+our previous work [15].
+In the second step, the purified diglycolamic acid,
+D3DGAA was refluxed with desired dialkylamine in the
+presence of dicyclohexylcarbodiimide (DCC) at 308 K to
+obtain the UDGA. The reaction scheme for the synthesis of
+a typical UDGA is shown in Scheme 1. The structure of var-
+ious UDGAs studied in the present work are shown in Fig-
+ure 1. The product obtained was washed extensively with
+distilled water followed by ∼1 M HCl, and distilled wa-
+ter. This procedure was repeated several times to remove
+the un-reacted dialkyl amine, if any. The organic phase
+was dried with anhydrous sodium sulphate and the sol-
+vent was removed under vacuum. The product was then
+purified by column chromatography using silica gel. The
+pure compound was characterized by NMR, IR, and mass
+spectral techniques. The yield was ∼75%–85% depend-
+ing up on the alkyl chain length.
+The NMR, FTIR, and mass characterization details are
+provided below.
+C12-C4: 1H-NMR (500 MHz, CDCl3, TMS, 298 K) at 𝛿
+4.33 (s, 2H, -O-CH2-CO-N-), 4.30 (s, 2H, -O-CH2-CO-N-),
+3.93-3.3 (m, 4 H, -CO-N-CH2-R), 3.18-3.11 (m, 4 H-CO-N-
+CH2-R), 1.78–1.59 (m, 8 H, CH3-CH2-(CH2)𝑛-N-), 1.26(m, 40
+H- CH3-CH2-(CH2)𝑛-CH2-N-), 0.877 (m, 12 H -CH3-(CH2)𝑛-
+N). 13C-NMR (500 MHz, CDCl3, TMS, 298 K) at 𝛿169.04,
+168.43, 69.07, 68.48, 50.08, 47.27, 46.90, 45.75, 34.04, 32.24,
+31.80, 30.56, 29.37, 29.33, 29.28, 29.20, 29.16, 28.93, 28.78,
+28.55, 27.56, 27.47, 27.00, 26.97, 26.86, 26.66, 25.71, 25.32,
+25.01, 24.69, 22.59, 14.02, 13.96. The IR spectrum showed the
+transmittance bands at the following frequencies (cm−1)
+2928, 2851 (C–H stretching), 1654 (C=O stretching), 1376
+(C–N stretching), 1120 (C–O stretching). The molecular ion
+peak in the mass spectrum was found at 𝑚/𝑧524.3. Yield
+was >65%.
+C12-C6: 1H-NMR (500 MHz, CDCl3, TMS, 298 K) at 𝛿
+4.35 (s, 2H) -O-CH2-CO-N-, 4.31 (s, 2H, -O-CH2-CO-N-), 3.20-
+3.17 (m, 4H, -CO-N-CH2-R), 3.19-3.11(m, 4 H,-CO-N-CH2-),
+1.54–1.51 (m, 8 H, CH3-CH2-(CH2)𝑛-CH2-N-), 1.28-1.27(m,48
+H, CH3-CH2-(CH2)𝑛-CH2-N), 0.89-0.87 (m, 12H, CH3-(CH2)𝑛-
+N). 13C-NMR (500 MHz, CDCl3, TMS, 298 K) 𝛿169.08,
+168.47, 77.29, 77.04, 76.79, 71.59, 69.09, 68.48, 54.61, 50.09,
+47.03, 46.93, 46.22, 45.78, 32.29, 31.89, 31.88, 31.83, 31.80,
+31.74, 30.50, 29.58, 29.55, 29.51, 29.41, 29.37, 29.32, 29.30,
+29.24, 29.20, 28.96, 28.80, 27.59, 27.0, 26.87, 26.09, 25.4, 24.7,
+22.6, 14.75. The IR spectrum showed the transmittance
+bands at the following frequencies (cm−1) 2921, 2859 (C–H
+stretching), 1654 (C=O stretching), 1355 (C–N stretching),
+1112 (C–O stretching). The molecular ion peak in the mass
+spectrum was found at 𝑚/𝑧637.8. Yield was > 65%.
+C12-C10: 1H-NMR ( 500 MHz, CDCl3, TMS, 298 K)at 𝛿
+4.35 (s, 2H,-O-CH2-CO-N-), 4.17 (s, 2H,-O-CH2-CO-N-), 3.28-
+3.25 (m, 4H, -CO-N-CH2-R), 3.15-3.12 (m, 4H,-CO-N-CH2-
+R), 1.56-1.51(m, 8H, CH3-CH2-(CH2)𝑛-N-), 1.27-1.27 (m, 56H,
+CH3-CH2-(CH2)𝑛-CH2-N-), 0.90-0.88 (m, 12H, CH3-(CH2)𝑛-
+N). 13C-NMR (500 MHz, CDCl3, TMS, 298 K) 𝛿169.11,
+167.79, 153.57, 77.03, 76.78, 71.59, 69.09, 68.49, 54.62, 50.11,
+47.05, 46.94, 45.84, 45.79, 32.29, 31.91, 30.51, 29.64, 29.57,
+29.55, 29.50, 29.47, 29.43, 29.39, 29.35, 29.30, 28.99, 28.97,
+27.60,27.52,27.05, 27.02, 26.90, 26.84, 26.50, 26.09, 25.52,
+25.34,24.72, 23.86, 22.68, 20.81, 17.49, 14.11. The IR spectrum
+showed the transmittance bands at the following frequen-
+cies (cm−1) 2924 (C–H stretching), 1651 (C=O stretching),
+1350 (C–N stretching), 1126 (C–O stretching). The molecu-
+lar ion peak in the mass spectrum was found at 𝑚/𝑧748.
+Yield was > 60%.
+2.3 Extraction of metal ions
+All the extraction experiments were conducted in dupli-
+cate with 1 : 1 aqueous : organic phase ratio at 298 K un-
+less otherwise mentioned. The organic phase was com-
+posed of a desired concentration of UDGA in 𝑛-dodecane
+and the aqueous phase was nitric acid (0.1 M–6 M). The
+organic phase was pre-equilibrated with desired concen-
+tration of nitric acid. The extraction experiments involved
+equilibration of equal volumes (1 mL) of organic phase
+and nitric acid solution spiked with radioisotopes such as
+241Am(III), (152+154)Eu(III) or (85+89)Sr(II), for about one
+hour. The distribution ratio (𝐷M) of the metal ions was de-
+termined by measuring the radioactivity of these isotopes
+Brought to you by | New York University Bobst Library Technical Services
+Authenticated
+Download Date | 6/1/15 12:57 PM
+
+612
+|
+Jammu Ravi et al., New unsymmetrical digycolamide ligands for trivalent actinide separation
+Fig.1: The structure of di-dodecyl diglycolamic acid and various UDGAs.
+in aqueous and organic phases using a well-type NaI(Tl)
+scintillation detector, and using Eq. (1). The uncertainties
+in radioactivity measurements are ±5%.
+𝐷M = [M]org
+[M]aq
+(1)
+where M is the radioactivity of 241Am(III), (152+154)Eu(III)
+or (85+89)Sr(II).
+2.4 Third phase formation studies
+The studies related to third-phase formation were car-
+ried out by the procedure described elsewhere [5, 14]. The
+procedure is briefly described here. The organic phase
+was composed of 0.1 M UDGA in 𝑛-dodecane and the
+aqueous phase was a solution of desired concentration
+of neodymium nitrate in the desired concentration of ni-
+tric acid. The organic phase was pre-equilibrated twice
+with desired concentration of nitric acid and separated
+from aqueous phase. The experimental setup for the third
+phase formation studies consisted of an equilibration tube
+immersed in a double walled glass container. Tempera-
+ture of the container was maintained at a constant value
+by circulating water from a constant temperature water
+bath. The equilibration was carried out by mixing equal
+volumes (1 mL) of doubly pre-equilibrated organic phase
+with aqueous phase containing neodymium(III) nitrate in
+nitric acid at a fixed temperature. The concentration of
+nitric acid in this case was similar to that used for pre-
+equilibration. The mixing was carried out by using a mag-
+netic stirrer. The concentration of neodymium in organic
+and aqueous phases was determined by complexometric
+titrations using standard EDTA solution. The procedure in-
+volved titration of a known volume of aliquot, taken in
+a methanol water mixture, with standard EDTA solution
+using methyl thymol blue as indicator. To determine the
+limiting organic concentration (LOC) and critical aque-
+Brought to you by | New York University Bobst Library Technical Services
+Authenticated
+Download Date | 6/1/15 12:57 PM
+
+Jammu Ravi et al., New unsymmetrical digycolamide ligands for trivalent actinide separation
+|
+613
+ous concentration (CAC) of nitric acid, the organic phase
+was equilibrated with nitric acid until the third phase was
+formed. It was then dissolved by the addition of distilled
+water. The concentration of nitric acid present in organic
+and aqueous phases was determined by titrating a known
+volume of aliquot (organic or aqueous phase) with stan-
+dard sodium hydroxide solution.
+3 Results and discussion
+3.1 Extraction of metal ions
+Significant quantities of lanthanides (Ln(III)) are formed
+as fission products in nuclear fission reactions. Since the
+chemical and extraction behavior of these Ln(III) are quite
+similar to trivalent actinides (An(III)), the extraction be-
+havior of a Ln(III) representative, Eu(III), was also stud-
+ied along with a An(III) representative, Am(III). The vari-
+ation in the distribution ratio of Am(III) as a function of
+nitric acid concentration in 0.1 M UDGA/𝑛-dodecane is
+shown in Figure 2. It is observed that the distribution ra-
+tio increases with increase in the concentration of nitric
+acid as expected for the DGA systems. The distribution ra-
+tios of Am(III) in all UDGAs (expect for C12-C10) are greater
+than 300 at acidities more than 3 M. Some authors at-
+tributed the formation of reverse micelles of suitable size
+in DGAs is responsible for efficient extraction [22–24]. Al-
+though the extent of aggregation of DGAs may vary de-
+pendinguponthealkylgroups attached to amidic nitrogen
+atom [24], it is one of the possible reasons for the high ex-
+Fig. 2: Variation in the 𝐷Am(III) with nitric acid concentration in the
+queous phase in various 0.1 M UDGA/𝑛-dodecane solution at 298 K.
+Organic to aqueous phase ratio = 1 : 1.
+Fig. 3: Variation in the 𝐷Eu(III) with concentration in the aqueous
+phase in various 0.1 M UDGA/𝑛-dodecane solution at 298 K. Organic
+to aqueous phase ratio = 1 : 1.
+traction efficiency of DGAs. A similar explanation is also
+attributed to the present UDGAs. However, more studies
+are needed to confirm the formation of reverse-micelles in
+the present UDGAs. It is interesting to observe from Fig-
+ure 2, that the distribution ratio of Am(III) decreases in the
+order C12-C4 ∼C12-C6 > C12-C8 > C12-C10. A similar trend is
+also observed for the extraction of Eu(III) as shown in Fig-
+ure 3. However, the distribution ratio of Eu(III) is higher
+than that of Am(III) for all UDGAs at all the acidities stud-
+ied. A similar observation was also reported by others in
+symmetrical DGA systems [13]. The separation factor (=
+𝐷Eu(III)/𝐷Am(III)) of Eu(III) over Am(III) in various DGA sys-
+tems are shown in Table 1. It is observed that the separa-
+tion factor decreases, in general, with increase in concen-
+tration of nitric acid. Above 2 M nitric acid, the separation
+factor approaches unity in all cases, indicating that the ex-
+traction of Eu(III) and Am(III) is comparable under these
+conditions by these extractants.
+Table 1: The separation factor of Eu(III) over Am(III) as a function of
+concentration of nitric acid in various 0.1 M UDGA/𝑛-dodecane
+systems at 298 K. Separation factor = 𝐷Eu(III)/𝐷Am(III).
+[HNO3]/M
+Separation factor achieved in
+C12-C4
+C12–C6
+C12-C8
+C12-C10
+0.1
+18.5
+9.5
+9.8
+11.1
+0.5
+9.7
+7.6
+7.5
+5.6
+1
+6.3
+3.9
+8.8
+19.1
+1.5
+6.0
+5.3
+10
+23.9
+2
+2.9
+2.5
+5.5
+8.4
+3
+1.8
+1.3
+1.4
+3.8
+Brought to you by | New York University Bobst Library Technical Services
+Authenticated
+Download Date | 6/1/15 12:57 PM
+
+614
+|
+Jammu Ravi et al., New unsymmetrical digycolamide ligands for trivalent actinide separation
+Fig.4: Variation in the 𝐷Am(III) with concentration of UDGA at 298 K.
+3.2 Extraction stoichiometry
+The stoichiometry of metal-solvate was determined by
+slope analysis of extraction data. The variation in the dis-
+tribution ratio of Am(III) as a function of UDGA concentra-
+tion in organic phase is shown in Figure 4. It is observed
+that the distribution ratio increases with increase in the
+concentration of UDGA. The magnitude of slope obtained
+from such plot (Figure 4) is usually taken as the stoichiom-
+etry of metal-solvate complex in organic phase. In all cases
+the slope was found to vary from 2.8 to 2.9. This indicates
+that about three molecules of UDGA are involved in the ex-
+traction of Am(III) from nitric acid medium. These results
+are consistent with other DGAs and UDGAs reported [15].
+3.3 Strontium extraction
+Our previous studies [13, 15] with UDGAs indicated that the
+introduction of unsymmetry in diglycolamides decreased
+the extraction of Sr(II). Therefore, the separation factor
+of Am(III) over Sr(II) achieved in those UDGAs were quite
+high as compared to that in symmetrical DGAs. In this con-
+text, it is interesting to investigate the extraction behav-
+ior of Sr(II) in the present UDGAs and in TODGA. Figure 5
+shows the variation in the distribution ratio of Sr(II) in var-
+ious UDGAs as a function of concentration of nitric acid.
+The distribution ratio of Sr(II) increases with increase of
+equilibrium concentration of nitric acid in the aqueous
+phase, and reaches a maximum at 4 M nitric acid. This
+trend isquitesimilar to thatobserved inseveralDGAs stud-
+ied so far [15, 25]. However, it is important to note from Fig-
+ure 5 that the distribution ratio of Sr(II) in present UDGAs
+Fig.5: Variation in the 𝐷Sr(II) with concentration of nitric acid in the
+aqueous phase in various 0.1 M UDGA/𝑛-dodecane solutions at
+298 K.
+Table 2: Separation factor of Am(III) over Sr(II) achieved with the use
+of 0.1 M UDGA/𝑛-dodecane as a function of nitric acid concentration
+at 298 K. The uncertainty in the measurement in ±5%.
+[HNO3]/M
+C12-C4
+C12-C6
+C12-C8
+C12-C10
+0.1
+12.5
+33.3
+100
+1.3
+0.5
+64
+∗
+26
+23
+1
+161
+233
+12
+27
+3
+863
+1000
+177
+830
+4
+1304
+1034
+231
+984
+∗Not determined.
+is quite lower than that of 0.1 M TODGA/𝑛-dodecane. Ta-
+ble 2 shows the separation factor of Am(III) over Sr(II) in
+various 0.1 M UDGA/𝑛-dodecane as a function of equilib-
+rium concentration of nitric acid in the aqueous phase.
+3.4 Third phase formation
+Third phase formation is an important phenomenon,
+which need to be studied for robust solvent extraction ap-
+plications [5]. Sasaki et al. [21] studied the third phase for-
+mation tendency of various symmetrical DGAs during the
+extraction of Nd(III) from nitric acid medium. The LOC
+of Nd(III) in symmetrical DGAs increased with increase
+in the chain length of alkyl group attached to amidic ni-
+trogen atom. Previously we also reported the LOC of ni-
+tric acid and Nd(III) in some UDGAs [14, 15]. The LOC val-
+ues increased with increase in the chain length of alkyl
+group attached to amidic nitrogen atom, which was in
+good agreement with the results reported in the litera-
+Brought to you by | New York University Bobst Library Technical Services
+Authenticated
+Download Date | 6/1/15 12:57 PM
+
+Jammu Ravi et al., New unsymmetrical digycolamide ligands for trivalent actinide separation
+|
+615
+Fig. 6: Variation in the LOC of nitric acid in various 0.1 M
+DGA/𝑛-dodecane systems with the total number of carbon atoms in
+the alkyl groups at 298 K. DEHDODGA is
+𝑁, 𝑁-di-2-ethylhexyl-𝑁󸀠, 𝑁󸀠-di-octyl diglycolamide [13, 14].
+ture. Table 3 shows the LOC of nitric acid in various 0.1 M
+UDGAs/𝑛-dodecane at 298 K. It is observed that the LOC
+of nitric acid increases, in general, with increase in the
+chain length of alkyl group attached to amidic nitrogen
+atom. Figure 6 shows the variation in the LOC of nitric
+acid as a function of total number of carbon atom in the
+alkyl chain group attached to DGAs. It is observed that
+the concentration of nitric acid extracted into DGA at LOC
+increases with increase in the number of carbons, even
+though the coordinating atoms are same. The correct rea-
+son for this behavior is not clear at present, perhaps, it
+could be due to the stabilization of the DGA-HNO3 com-
+plex in 𝑛-dodecane phase by DGAs having higher chain
+length.
+The present study (Table 3) thus shows that the third
+phase is observed only when the initial concentration of
+nitric acid exceeds 10 M in all the UDGAs. It is worthwhile
+to mention here that the concentration of nitric acid pre-
+vailing in HLLW is 3–4 M only. Therefore, the UDGAs re-
+ported in this paper do not form any third phase during the
+extraction of trivalent actinides from HLLW, whereas the
+symmetrical DGAs such as 0.1 M TODGA/𝑛-dodecane and
+0.2 M TEHDGA/𝑛-dodecane form third phase with 6 M
+and 4 M nitric acid respectively [12, 14].
+Previously, we studied the third phase formation be-
+havior of Nd(III) from 3 to 5 M nitric acid in 0.1 M solu-
+tions of some other UDGAs in 𝑛-dodecane [15]. Our studies
+revealed that the UDGA, C12-C8 (0.1 M C12-C8/𝑛-dodecane)
+offered significant advantages, such as no third phase for-
+mation even with 500 mM of Nd(III) in 3–4 M nitric acid
+medium [15]. In the present work, the alkyl group at one
+Table 3: Limiting organic concentration (LOC), and critical aqueous
+concentration (CAC) of nitric acid in 0.1 M UDGA/𝑛-dodecane, at
+298 K.
+0.1 M
+HNO3/M
+UDGA/𝑛-
+Initial
+LOC
+CAC
+dodecane
+C12-C4
+15.7
+0.26
+12.4
+C12-C6
+10.9
+0.23
+8.3
+C12-C8
+12
+0.29
+9.3
+C12-C10
+12
+0.30
+9.4
+arm of UDGA was fixed with dodecyl group and the other
+alkyl group at the other amidic nitrogen atom was varied
+from butyl to decyl. The third phase formation of Nd(III)
+from 3–4 M nitric acid was studied. The concentration
+of Nd(III) was varied up to 500 mM, which is about 10
+times higher than the concentration of trivalent metal ions
+present in HLLW [26]. Our studies revealed that all the
+UDGAs investigated in the present study does not lead
+to any third phase formation. Therefore, the studies con-
+firmed that the UDGA with dodecyl group attached to one
+amidic nitrogen atom is inevitable for preventing third
+phase formation and the alkyl group at the other amidic
+nitrogen can be varied from butyl to decyl group for ob-
+tainingefficientextractionof trivalentactinides from nitric
+medium.
+4 Conclusions
+Some new trivalent actinide selective unsymmetrical
+diglycolamides with dodecyl group attached to one amidic
+nitrogen atom, and the varied alkyl group(1-butyl-𝑛-
+dodecyl) at the other amidic nitrogen varied from 𝑛-butyl
+to 𝑛-decyl were prepared and studied for the extraction of
+Am(III) and Eu(III) from nitric acid medium. The distribu-
+tion ratio of Am(III) and Eu(III) decreased with increase in
+the chain length of alkyl group attached to amidic nitro-
+gen atom of UDGA. The third phase formation of nitric acid
+in 0.1 M UDGA/𝑛-dodecane indicated that the LOC values
+increased with increase in the chain length alkyl group
+attached to amidic nitrogen atom. The third phase for-
+mation was not observed during the extraction of Nd(III)
+from 3–4 M nitric acid medium even at the initial Nd(III)
+concentration of ∼500 mM. Our studies confirmed that
+the unsymmetrical diglycolamides with dodecyl group at-
+tached to one amidic nitrogen atom is inevitable for pre-
+venting third phase formation. The alkyl group at the other
+amidic nitrogen can be varied from butyl to decyl group
+for obtaining efficient extraction properties required for
+Brought to you by | New York University Bobst Library Technical Services
+Authenticated
+Download Date | 6/1/15 12:57 PM
+
+616
+|
+Jammu Ravi et al., New unsymmetrical digycolamide ligands for trivalent actinide separation
+trivalent actinides from nitric acid medium. Therefore,
+these UDGAs are promising candidates for the separation
+of trivalent actinides from high-level liquid waste, which
+contain ∼50 mM trivalent metal ions in 3–4 M HNO3
+medium. However, more studies are needed to confirm the
+mechanistic aspects of the extraction, radiochemical sta-
+bility, physico-chemical properties of the present UDGAs
+for robust applications.
+Acknowledgement: The authors thank Sophisticated An-
+alytical Instrument Facility (SAIF), IIT Madras for 1H-NMR
+and 13C-NMR spectral recordings. One of the authors, T. G.
+Srinivasanwould like to acknowledge with thanks, the De-
+partment of Atomic Energy, India, for the award of “Raja
+Ramanna Fellowship”.
+Received September 30, 2013; accepted December 2, 2013.
+References
+1. Ansari, S. A., Pathak, P. N., Mohapatra, P. K., Manchanda, V. K.,
+Chemistry of diglycolamides: Promising extractants for ac-
+tinide partitioning. Chem. Rev. 112, 751 (2012).
+2. Narita, H., Yaita, T., Tamura, K., Tachimori, S.: solvent extrac-
+tion of trivalent lanthanoid ions with 𝑁, 𝑁󸀠-dimethyl-𝑁,𝑁󸀠-
+diphenyl-3-oxapentanediamide. Radiochim. Acta. 81, 223
+(1998).
+3. Sasaki, Y., Sugo, Y., Suzuki, S., Tachimori, S.: The novel extrac-
+tants, the diglycolamides, for the extraction of lanthanides and
+actinides in HNO3 −𝑛-dodecane system. Solvent Extr. Ion Exch.
+19, 91 (2001).
+4. Mowafy, E. A., Aly, H.F,: Synthesis of some 𝑁,𝑁,𝑁󸀠,𝑁󸀠-
+tetraalkyl-3-oxa-pentane-1, 5-diamide and their applications
+in solvent extraction, Solvent Extr. Ion Exch. 25, 205 (2007).
+5. Vasudeva Rao, P. R., Kolarik, Z.: A review of third phase forma-
+tion in extraction of actinides by neutral organophosphorus
+extractants, Solvent Extr. Ion Exch 14, 955 (1996).
+6. Ansari, S. A., Pathak, P. N., Manchanda, V. K., Hus-
+sain, M., Prasad, A. K., Parmar, V. S.: 𝑁,𝑁,𝑁󸀠,𝑁󸀠-
+Tetraoctyldiglycolamide (TODGA): A promising extractant for
+actinide –partitioning from high-level waste (HLW), Solvent
+Extr. Ion Exch. 23, 463 (2005).
+7. Modolo, G., Asp, H., Schreinemachers, C., Vijgen, H.: Develop-
+ment of TODGA based process for partitioning of actinides from
+purex raffinate part-I: batch extraction optimisation studies
+and stability test, Solvent Extr. Ion Exch. 25, 703 (2007).
+8. Modolo, G., Asp, H., Vijgen, H., Malmbeck, R., Magnusson, D.,
+Sorel, C.: Demonstration of a TODGA based continuous counter
+current extraction process for the partitioning of actinides from
+a simulated PUREX raffinate Part-II: Centrifugal contactor runs.
+Solvent Extr. Ion Exch. 19, 62 (2008).
+9. Gujar, R. B., Ansari, S. A., Mohapatra, P. K., Manchanda, V. K.:
+Development of T2EHDGA based process for actinide partition-
+ing. Part I: batch studies for process optimization, Solvent Extr.
+Ion Exch. 28, 350 (2010).
+10. Gujar, R. B., Ansari, S. A., Prabhu, D. R., Raut, D. R.,
+Pathak, P. N., Sengupta, A., Thulasidas, S. K., Mohapatra, P. K.,
+Manchanda, V. K.: Demonstration of T2EHDGA based process
+for actinide partitioning. Part II: Counter-Current extraction
+studies, Solvent Extr. Ion Exch. 28, 764 (2010).
+11. Magnusson, D., Christiansen, B., Glatz, J. P., Malmeck, R.,
+Modolo, G., Purroy, D. S., Sorel, C.: Demonstration of a TODGA
+based extraction process for the partitioning of minor actinides
+from a PUREX raffinate, Solvent Extr. Ion Exch. 27, 26 (2009).
+12. Deepika, P., Sabharwal, K. N., Srinivasan, T. G., Vasudeva
+Rao, P. R.: Studies on the use of 𝑁, 𝑁, 𝑁󸀠𝑁󸀠-tetra(2-ethylhexyl)
+diglycolamide (TEHDGA) for actinide partitioning I: Investiga-
+tion on third-phase formation and extraction behavior, Solvent
+Extr. Ion Exch.28, 184 (2010).
+13. Ravi, J., Suneesh, A. S., Prathibha, T., Venkatesan, K. A.,
+Antony, M. P., Srinivasan, T. G., Vasudeva Rao, P. R.: Extrac-
+tion Behaviour of Some Actinides and Fission Products from
+Nitric Acid Medium by a New Unsymmetrical Diglycolamide,
+Solvent Extr. Ion Exch. 29, 86 (2011).
+14. Ravi, J., Prathibha, T., Venkatesan, K. A., Antony, M. P., Srini-
+vasan, T. G., Vasudeva Rao, P. R.: Third phase formation of
+neodymium(III) and nitric acid in unsymmetrical 𝑁, 𝑁-di-2-
+ethylhexyl-𝑁󸀠, 𝑁󸀠-dioctyl-diglycolamide. Sep. Pur. Technol. 85,
+96 (2012).
+15. Ravi, J., Venkatesan, K. A., Antony, M. P., Srinivasan, T. G.,
+Vasudeva Rao, P. R.: Tuning the diglycolamides for modifier-
+free minor actinide partitioning. J. Radioanal. Nucl. Chem. 295,
+1283 (2013).
+16. Ravi, J., Venkatesan, K. A., Antony, M. P., Srinivasan, T. G., Va-
+sudeva Rao, P. R.: Co-extraction and stripping behavior of triva-
+lent actinides and fission products in 𝑁, 𝑁-di-2-ethylhexyl-
+𝑁󸀠, 𝑁󸀠-dioctyl-diglycolamide, Radiochimica Acta 101, 301
+(2013).
+17. Ravi, J., Venkatesan, K. A., Antony, M. P., Srinivasan, T. G.,
+Vasudeva Rao, P. R.: Unsymmetrical diglycolamide for the safe
+management of nuclear waste, J. Environ. Chem. Eng. 1, 690
+(2013).
+18. Ravi, J., Robert Selvan, B., Venkatesan, K. A., Antony, M. P.,
+Srinivasan, T. G., Vasudeva Rao, P. R.: Radiolytic stability of
+di-2-ethylhexyl-di-octyl diglycolamide. Radiochimica Acta
+DOI:10.1515/ract-2013-2123.
+19. Ravi, J., Venkatesan, K. A., Antony, M. P., Srinivasan, T. G.,
+Vasudeva Rao, P. R.: Evaluation of radiation stability of 𝑁, 𝑁-
+didodecyl 𝑁, 𝑁󸀠-di-octyldiglycolamide- a promising reagent
+for actinide partitioning, J. Radioanal. Nucl. Chem. 298, 879
+(2013).
+20. Ravi, J., Venkatesan, K. A., Antony, M. P., Srinivasan, T. G.,
+Vasudeva Rao, P. R. Feasibility of using di-dodecyl-di-octyl
+diglycolamide for partitioning of minor actinides from fast
+reactor high-level liquid waste. Solvent Extr. Ion Exch.
+DOI:10.1080/07366299.2013.866857.
+21. Sasaki, Y., Sugo, Y., Suzuki, S., Kimura, T.: A method for
+the determination of extraction capacity and its applica-
+Brought to you by | New York University Bobst Library Technical Services
+Authenticated
+Download Date | 6/1/15 12:57 PM
+
+Jammu Ravi et al., New unsymmetrical digycolamide ligands for trivalent actinide separation
+|
+617
+tion to 𝑁,𝑁,𝑁󸀠,𝑁󸀠-tetraalkylderivatives of diglycolamide-
+monamide/𝑛-dodecane media, Anal. Chim. Acta 543, 31 (2005).
+22. Jensen, P., Yaita, T., Chiarizia, R.: Reverse-Micelle formation
+in the partitioning of trivalent f-elements cations by biphasic
+systems containing a tetraalkyl diglycolamide, Langmuir 23,
+4765 (2007).
+23. Nave, S., Modolo, G., Madic, C., Testard, F.: Aggregation prop-
+erties of 𝑁,𝑁,𝑁󸀠,𝑁󸀠- tetraalkyl-3-oxapentanediamide (TODGA)
+in 𝑛-dodecane, Solvent Extr. Ion Exch. 22, 527 (2004).
+24. Pathak, P. N., Ansari, S. A., Kumar, S., Tomar, B. S., Man-
+chanda, V. K.: Dynamic light scattering study on the aggre-
+gation behaviour of 𝑁,𝑁,𝑁󸀠,𝑁󸀠-tetraoctyldiglycolamide
+(TODGA)and its correlation with the extraction behaviour of
+metal ions, J. Colloid Interf. Sci. 342, 114 (2010).
+25. Tachimori, S., Suzuki, S., Sasaki, Y., Apichaibukol, A.: Solvent
+extraction of alkaline earth metal ions by diglycolic amides
+from nitric acid solutions, Solvent Extr. Ion Exch. 21, 707
+(2003).
+26. Ansari, S. A., Prabhu, D. R., Gujar, R. B., Kanekar, A. S., Ra-
+jeswari, B., Kulakarni, M. J., Murali, M. S., Babu, Y., Natara-
+jan, V., Rajeswari, S., Suresh, A., Manivannan, R., Antony, M. P.,
+Srinivasan, T. G., Manchanda, V. K.: Counter current extraction
+of uranium and lanthanides from simulated high level waste
+using 𝑁,𝑁,𝑁󸀠,𝑁󸀠-tetraoctyl diglycolamide, Sep. Puri. Technol
+66, 118 (2009).
+Brought to you by | New York University Bobst Library Technical Services
+Authenticated
+Download Date | 6/1/15 12:57 PM

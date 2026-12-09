@@ -1,0 +1,30 @@
+Chapter 4 
+104 
+ 
+4.4. Extraction stoichiometry of Am(III)-UDGA 
+UDGAs form complexes with Am(III) as shown in equation 4.1. Figure 4.4 shows the 
+variation in the DAm(III)  with  UDGA concentration. It is observed that the D increases with 
+increase in the concentration of UDGA. Usually the magnitude of slope obtained from such a 
+plot of log D vs log [UDGA] (figure 4.4) is regarded as the stoichiometry of metal-solvate 
+complex in organic phase according to equation 4.1.  
+             Am+3
+(aq) + 3 NO3-
+(aq) + x UDGA(org) ⇌  Am(NO3) 3.(UDGA)x (org)              (4.1)    
+It is interesting to note that the magnitude of slope varies in the order D3DODGA (3) 
+=D2DODGA (3) < DHDODGA (4). Therefore, the number of UDGA molecules associated 
+with Am(III) increase with decreasing the alkyl chain length attached to amidic nitrogen atom 
+of UDGA. It is quite likely that the UDGA with higher alkyl chain length could be hindering 
+the extraction and thus lowers the slope value. Due to the differences in slope, the straight 
+line obtained for DHDODGA intersects the straight line of other UDGAs at two points as 
+shown in figure 4.4. This indicates that the DAm(III) in  DHDODGA would be higher than that 
+observed for both D2DODGA and D3DODGA when the concentration of UDGA is more than 
+0.1 M. On the other hand, when the concentration of UDGA is lower than 0.005 M the 
+DAm(III) in DHDODGA would be less than that observed for both D2DODGA and 
+D3DODGA. When the concentration of UDGA is in between 0.005- 0.1 M, the DAm(III) in 
+DHDODGA would be intermediate between D2DODGA and D3DODGA systems. To 
+confirm this, the DAm(III) in 0.03 M, and 0.1 M UDGA/n-dodecane was measured, and the 
+results are shown in table 4.3. It is observed that the DAm(III) increases in the order D3DODGA 
+< D2DODGA < DHDODGA when the concentration of UDGA is 0.1 M. The order changes 
+to D3DODGA < DHDODGA < D2DODGA when the concentration of UDGA is 0.03 M. 
+This explains the anomalous extraction behavior of Am(III) observed in DHDODGA as 
+discussed in section 4.3. The DAm(III) determined using 0.005 M were not adequate (10-4) for 

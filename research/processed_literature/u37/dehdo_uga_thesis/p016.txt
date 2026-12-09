@@ -1,0 +1,29 @@
+Synopsis 
+xv 
+ 
+public health and the environmental safety. Therefore, the success of nuclear energy depends 
+on the safe management of HLLW. Currently, immobilization of HLLW in a suitable ceramic 
+or glass matrix, followed by the deposition in deep geological repositories is being practiced. 
+However, it demands the long-term surveillance due to the presence of these minor actinides. 
+In case of accidental ground-water invasion into these repositories, the radiotoxic actinide 
+metal ions can get dispersed far and wide due to their high mobility in aqueous medium. Such 
+repositories thus require continuous long-term surveillance for thousands of years, making it 
+a very expensive option. Alternatively, partitioning (P) of these radiotoxic elements followed 
+by transmutation (T) of them into stable or short-lived products by neutron bombardment in 
+accelerators or fast-breeder reactors is also envisaged. P&T reduces the radiotoxicity of 
+HLLW enormously and minimises the surveillance period and therefore, it is being 
+considered as one of the viable options for the safe management of HLLW [3].  
+The transplutonium actinides essentially exhibit trivalent oxidation state and 
+chemically behave like trivalent lanthanides (Ln(III)) [4]. Due to the close chemical 
+similarity of minor actinides (Am, Cm) with Ln(III), and the bulk concentration of Ln(III) in 
+HLLW, it is difficult to separate the trivalent actinides (An(III)) directly from HLLW. 
+Therefore, in general it is proposed to separate the minor actinides from HLLW by means of 
+two extraction cycles: the first cycle separates the (An(III)) and (Ln(III)) together from bulk 
+of the fission products and the second cycle aims to separate the Ln(III) from An(III). The 
+separation of Ln(III) from An(III)  prior to the transmutation of actinides is essential. Owing 
+to high neutron absorption cross sections, lanthanides capture the neutrons, and reduce the 
+efficiency of actinide transmutation. As most of the lanthanide isotopes are stable, there is no 
+much additional advantage in transmuting them. Moreover, only a limited amount of 
+elements can be incorporated in the targets. In addition, Ln(III) do not form solid solutions in 
+metal alloys or in mixed oxide transmutation targets, and as a result they segregate into 
+separate phases with a tendency to grow under thermal treatment. Thus, the minor actinides 

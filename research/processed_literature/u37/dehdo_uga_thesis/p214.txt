@@ -1,0 +1,65 @@
+Chapter 6 
+180 
+ 
+nitrogen atoms of these UDGAs playing important role in preventing third phase formation 
+during the extraction of trivalents of HLLW concentration under unirradiated conditions. The 
+third phase formation in these solutions after the irradiation indicates the cleavage of dodecyl 
+groups attached to the amidic nitrogen atoms. Table 6.5 and Table 6.6 shows the LOC of 
+Nd(III) in irradiated 0.1 M D3DEHDGA/n-dodecane and D3DODGA/n-dodecane 
+respectively  as a function of absorbed dose at 298 K. It is interesting to note from the tables 
+6.4 and 6.5 that the LOC of Nd(III) increases with increase of absorbed dose. This may be 
+due to the formation of polar degradation products in the organic phase. Moreover, the third 
+phase formation was not induced at higher doses even the initial concentration of Nd(III) 
+increased to as high as 1 M.  
+Table 6.5. Third phase formation limits of UDGA as a function of absorbed dose. 
+Organic phase: Irradiated 0.1 M solution of D3DEHDGA in n-dodecane. Aqueous 
+phase: 4 M nitric acid. NT –No third phase.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Dose/ 
+Nd(III) loading in irradiated 0.1 M 
+D3DEHDGA/n-dodecane 
+Initial 
+LOC/mM 
+CAC/mM 
+0 
+120 
+19 
+41.6 
+20 
+150 
+20 
+115 
+50 
+350 
+25 
+256 
+100 
+1000 
+NT 
+NT 
+300 
+1000 
+NT 
+NT 
+500 
+1000 
+NT 
+NT 

@@ -1,0 +1,20 @@
+Accepted Manuscript
+ 
+15 
+Ln extraction by DGA compounds 
+  Figure 8 shows the relationships between D(Ln) and their atomic numbers. Studies of the 
+trans-lanthanide pattern of extraction by TPDGA, TODGA, TDdDGA, TEHDGA, and 
+DMDPDGA were completed in six solvents using 0.04–0.1 M DGA and 1 M HNO3. With the 
+exception of the extractions of TPDGA into TL, DMDPDGA into CL and TL, and TEHDGA 
+into 6 diluents, a gradual increase of D(Ln) with their atomic numbers is seen from La to 
+approximately Ho, then a leveling off of extraction for Er–Lu. Greater difference of D values 
+between light and heavy Ln can be observed for the conditions, TPDGA in NB, DCE, OC, or CL 
+and TODGA and TDdDGA in NB, DCE, OC, and DD, in Figs. 8(a), (b) and (c). Using these 
+data, the mutual separation factors (SF), defined as D(Ln)/D(La), are summarized in 
+Supplemental Tables S7–S11. It is seen that TODGA or TDdDGA dissolved in NB, OC, and DD 
+give a SF(Lu/La) over 100 which suggests some potential utility of these DGA derivatives for 
+lanthanide-specific separations. In contrast, DGA extractions into CL and TL give not only low 
+D(Ln) values but also low SF(Ln/La). The Ln pattern of extraction is useful information in the 
+context of the separation of An from Ln but also potentially of Am from Cm.[42–46] It can be 
+seen from the present work that the diluents can have a profound effect on separation efficiency, 
+Downloaded by [University of Nebraska, Lincoln] at 06:38 19 September 2015 

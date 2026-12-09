@@ -1,0 +1,26 @@
+References 
+205 
+ 
+105. H. Suzuki, Y. Sasaki, Y. Sugo, A. Apichaibukol, T. Kimura, Extraction and separation 
+of Am(III) by N,N,N’,N’-tetraoctyl-3-oxapentanediamide (TODGA). Radiochim. Acta. 
+92 (2004) 463-466. 
+106. L.L. Burger, The neutral organophosphorus compounds as extractants. J. Nucl. Sci. 
+Eng, 1963, 16, 428-439. 
+107. D. Magnusson, A. Geist, A. Wilden, G. Modolo, Direct selective extraction of 
+actinides(III) from PUREX raffinate using a mixture of CyMe4-BTBP and TODGA as 
+1-cycle SANEX solvent part II: Flow-sheet design for a counter-current centrifugal 
+contactor demonstration process. Solvent Extr. Ion Exch. 31 (2013) 1-11. 
+108. A. Wilden, G. Modolo, C. Schreinemachers, F. Sadowski1, S. Lange, M. Sypula, D. 
+Magnusson, A. Geist, F.W. Lewis, L. M. Harwood, M. J. Hudson, Direct Selective 
+Extraction of Actinides (III) from PUREX Raffinate using a Mixture of CyMe4BTBP 
+and TODGA as 1-cycle SANEX Solvent Part III: Demonstration of a Laboratory-Scale 
+Counter-Current Centrifugal Contactor Process. Solvent Extr. Ion Exch. 2013, 
+DOI:10.1080/07366299.2013.775890. 
+109. G.J. Lumetta, J.C. Carter, A.V. Gelis, G.F. Vandegrift, Combining Octyl(phenyl)-N,N-
+diisobutylcarbamoylmethylphosphine Oxide and Bis-(2-ethylhexyl)phosphoric acid 
+extractants for recovering transuranic elements from irradiated nuclear fuel. In: 
+Nuclear Energy and the Environment, C.M. Wai and B.J. Mincher, eds., ACS 
+Symposium Series 1046, American Chemical Society, Washington, DC;pp. 107–118. 
+110. B. Gannaz, R. Chiarizia, R.K. Antonio, C. Hill, G. Cote, Extraction of lanthanides(III) 
+and Am(III) by mixtures of malonamide and dialkylphosphoric acid. Solvent Extr. Ion 
+Exch. 25 (2007) 313-337. 

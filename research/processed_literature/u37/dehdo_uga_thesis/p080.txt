@@ -1,0 +1,34 @@
+Chapter 2 
+46 
+ 
+DODGAA is given in figure 2.2. It is interesting to note from figure 2.2 that the two 
+methelene protons present in between two carbonyl groups of DODGAA appeared at two 
+different positions  due to their different chemical environment. The IR spectrum (figure 2.3) 
+showed the transmittance bands at the following frequencies (cm-1) 3413 (broad, O-H 
+stretching) 2926 (-CH3-stretching), 1713 (C=O stretching), 1628 (C=O stretching), 1466 
+(CH2-bending), 1400 (–C-N- stretching), 1375 (–CH3-bending), 1120 (C-O-stretching). The 
+two bands for C=O groups are clearly seen in the IR spectrum for two carbonyl groups. The 
+molecular ion peak in the mass spectrum was found at m/z 357.4 as shown in figure 2.4. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Figure 2.2. 1H-NMR spectrum of DODGAA 
+N
+O
+O
+O
+O
+H

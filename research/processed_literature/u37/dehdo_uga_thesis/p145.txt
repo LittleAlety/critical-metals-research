@@ -1,0 +1,33 @@
+Chapter 4 
+111 
+ 
+4.7.1. Trivalent metal ion extraction  
+Figure 4.6 shows the extraction behavior of several trivalent metal ions such as Y(III), 
+Ce(III), Eu(III) and Am(III). It is observed that the D of these metal ions in 0.1 M 
+D3DODGA/n-dodecane increases with increase in the equilibrium concentration of nitric acid 
+in the aqueous phase. The Ds are greater than 300, when the extraction was carried out from 
+higher nitric acid media (>4 M HNO3). High D of An(III) and Ln(III) from 3-4 M nitric acid 
+medium ensures their quantitative extraction of them in minimum number of contacts. 
+However, this behavior is quite similar to that observed in other diglycolamides such as 
+TODGA/n-dodecane [41].  
+ 
+Figure 4.6. Variation in the D of trivalent metal ions with nitric acid concentration in 
+the aqueous phase at 298 K. Organic phase: 0.1 M D3DODGA/n-dodecane, Aqueous 
+phase: Nitric acid, Organic to aqueous phase ratio =1:1. 
+ 
+ 
+1
+2
+3
+0.01
+0.1
+1
+10
+100
+1000
+DM(III)
+[HNO3]eq/ M
+ Y(III)
+ Eu(III)
+ Am(III)
+ Ce(III)

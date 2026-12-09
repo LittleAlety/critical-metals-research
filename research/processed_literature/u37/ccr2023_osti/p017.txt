@@ -1,0 +1,90 @@
+17 
+ 
+cm-1 and in-growth of a redshifted band at 1280 cm-1 is observed. Increasing Nd3+ increases the O-N-O 
+1 
+asymmetric band, observed as a shoulder at 1500 cm-1. [17] Based on this relationship between the O-N-O 
+2 
+symmetric and asymmetric stretch, the Nd-T2EHDGA system having a difference in wavenumbers of ~ 198 cm-1, 
+3 
+and the progressive redshift upon increasing Nd3+, it is likely that nitrate anions coordinate bidentate to Nd3+. 
+4 
+These various Nd-NO3- interactions are shown in Figure 9.  
+5 
+ 
+6 
+Figure 9. Various possible interactions between 
+nitrate anion and Ln3+. 
+ 
+ 
+7 
+Although nitrate coordinating bidentate to Ln3+ appears likely, as suggested by FT-IR evidence and that bidentate 
+8 
+coordination typically exhibits lower required energy, this might not be the case in these DGA/n-alkane systems. 
+9 
+Specifically for acidic media, when H+ is available for hydrogen bonding networks, monodentate nitrate 
+10 
+coordination to Ln3+ could happen. [58] This is the result of lower energy of the monodentate nitrate Ln3+ 
+11 
+interaction and with monodentate coordination, more oxygen atoms are available for hydrogen bonding thereby 
+12 
+increasing the hydrogen bonding network. To make the conclusion regarding the coordination of nitrate in this 
+13 
+system, additional studies are needed that support these results. 
+14 
+ 
+15 
+This is particularly important because the two FT-IR studies with T2EHDGA, Nd [17] and Eu [29] provide 
+16 
+evidence of different structures. The main difference between these structures is the location of NO3-, which has 
+17 
+evidence for inner-sphere coordination for Nd, but this is not the case with Eu. In the Eu-T2EHDGA system, 
+18 
+NO3-- anions are likely located in the outer-coordination sphere as predicted for TODGA. The limited number of 
+19 
+spectroscopic investigations with these systems makes it difficult to draw conclusions as to what the extracted Ln 
+20 
+structure is. With this understanding of various Ln-NO3 interactions and changes in the organic phase observed 
+21 
+via FT-IR, comparisons can be made to the crystal structures for Ln-TEDGA complexes. The Ln-TEDGA crystal 
+22 
+structures are consistent with the FT-IR spectra observed for both Nd3+ and Eu3+ with T2EHDGA. Evidence for 
+23 
+Nd-NO3- coordination could either arise from a mixed coordination of NO3- and T2EHDGA coordinating to Nd3+, 
+24 
+or it could result from multiple unique Nd3+ centers existing in each complex. Conclusive critiques regarding a 
+25 
+specific Ln-DGA structure require additional studies that probe the organic phase across the Ln for the particular 
+26 
+DGA of interest. As the Ln series is traversed, for the middle Ln (Eu), the crystal structure of 
+27 
+[Ln(TEDGA)3](NO3)3 is consistent with FT-IR data, where no coordinating nitrates are observed.[96] This 
+28 
+hypothesis for change in molecular structure across the Ln series is supported by TRLFS which had no evidence 
+29 
+of coordinating H2O molecules for Eu3+ and Tb3+. [100] The spectroscopic investigations conducted thus far 
+30 
+indicate there is a change in the interactions between Ln3+/DGA/HNO3 across the Ln series. The change in 
+31 
+interactions for Ln3+/DGA/HNO3 species across the Ln series impact the observed distribution coefficients. 
+32 
+ 
+33 
+2.2.3 
+Acidic Effects and the Hoffmeister Series 
+34 
+ 
+35 
+In addition to understanding speciation of Ln-DGA molecules from HNO3, it is equally important to assess how 
+36 
+the extracted species change in different acids, as it is common for hydrometallurgical process to use either HNO3 
+37 
+or HCl.[101] The distribution coefficients of Ln3+ in various strong acids were determined for TODGA/n-
+38 
+dodecane following contact with 0.01 M to 6 M HCl, HNO3, and HClO4. Gujar et al. demonstrated the ability of 
+39 
+0.01 M HClO4 to result in distribution values exceeding that for the HNO3 and HCl systems by 10,000-fold, [102] 
+40 
+resulting in more efficient extraction of both H2O and Ln3+.[85,103] These results have led to the development in 
+41 
+the following extractability trend, HClO4 > HNO3 > HCl. This has been attributed to the polarizability of the 
+42 

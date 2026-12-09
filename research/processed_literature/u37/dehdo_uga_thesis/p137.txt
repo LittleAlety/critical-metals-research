@@ -1,0 +1,87 @@
+Chapter 4 
+103 
+ 
+extraction trend observed in the present study is also in good agreement with the trend 
+reported by others.  
+A similar observation was also reported by others in symmetrical DGA systems 
+[41,42]. The separation factors of Eu(III) over Am(III) (DEu(III)/DAm(III)) in various DGA 
+systems are shown in table 4.2. It is observed that the separation factor decreases with 
+increase in the concentration of nitric acid. Above 2 M nitric acid, no separation observed in 
+all cases, due to the comparable extraction of Eu(III) and Am(III) under these conditions. 
+Table 4.2. The separation factor of Eu(III) over Am(III) in various DGAs at 298 K. 
+Organic phase: 0.1 M DGA in n-dodecane. Aqueous phase: Nitric acid spiked with 
+(152+154)Eu or  241Am tracer. Organic to aqueous phase=1:1. 
+ 
+ 
+ 
+ 
+ 
+ 
+Table 4.3. DAm(III) in various UDGA/n-dodecane systems as a function of equilibrium 
+concentration of nitric acid at 298 K. Organic phase: 0.03 and 0.1  M 
+UDGA/n-dodecane. Aqueous phase: Nitric acid spiked with 241Am tracer. Organic to 
+aqueous phase=1:1. 
+ 
+ 
+ 
+ 
+SF= DEu(III)/DAm(III) 
+[HNO3]eq/M DHDODGA D2DODGA D3DODGA 
+0.1 
+39 
+11 
+38 
+0.5 
+14 
+9 
+21 
+1 
+4 
+5 
+6 
+2 
+1.8 
+2 
+2 
+[HNO3]
+eq /M 
+0.03 M DGA 
+ 
+0.1 M DGA 
+DHDO
+DGA 
+D2DODGA D3DODGA 
+ DHDODGA 
+D2DODGA 
+D3DODGA 
+1 
+0.10 
+0.24 
+0.02 
+ 
+21 
+14 
+1.2 
+2 
+5.3 
+10 
+10 
+ 
+165 
+158 
+23 
+3 
+60 
+84 
+60 
+ 
+>300 
+285 
+214 
+4 
+96 
+>300 
+120 
+Third phase 
+>300 
+>300 

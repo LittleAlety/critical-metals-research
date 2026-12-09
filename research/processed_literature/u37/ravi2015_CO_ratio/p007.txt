@@ -1,0 +1,37 @@
+that of diluent. The DGAs chosen were N,N,N’,N’-tetra-
+hexyl diglycolamide (THDGA), N,N,N’,N’-tetra-octyl
+diglycolamide
+(TODGA)
+and
+N,N,N’,N’-tetra-decyl
+diglycolamide
+(TDDGA)
+and
+the
+diluents
+were
+n-hexane to n-tetradecane. The results of LOC and
+CAC of nitric acid in these systems are shown in
+Fig. 5. It is interesting to note that the LOC and CAC
+of nitric acid decreases with increase in the chain length
+of the diluent. A similar trend was also observed in the
+LOC of Nd(III) at 3 M HNO3 in these DGAs, as shown
+in Fig. 6. It is noteworthy to mention here that the
+DGA having the hexyl group (THDGA) forms third
+phase in n-hexane diluent at the LOC of 12 mM (Nd
+(III) in 3 M HNO3). On the other hand, TDDGA does
+not lead to any third phase even at the concentration of
+~500 mM of Nd(III), when 0.1 M TDDGA in n-hexane
+was employed for Nd(III) extraction from 3 M nitric
+acid medium. Contrary to this, the DGA, THDGA,
+having a shorter alkyl chain group readily forms third
+phase in longer paraffinic diluents such as n-tetradecane.
+The study thus indicates that DGAs having longer alkyl
+chain length does not seem to form reverse micelles
+Figure 5. LOC and CAC of nitric acid in various symmetrical DGAs as function of alkyl chain length of diluent at 298 K. Organic phase:
+0.1 M DGA/n-alkane. Aqueous phase: Nitric acid. Organic to Aqueous phase ratio=1:1.
+Figure 6. Variation of LOC of Nd(III) in 0.1 M DGA solutions in various diluents at 298 K. Aqueous to organic phase ratio = 1:1.
+Aqueous phase: 3 M Nitric acid containing Nd(III).
+SEPARATION SCIENCE AND TECHNOLOGY
+37
+Downloaded by [RMIT University] at 01:18 27 January 2016 

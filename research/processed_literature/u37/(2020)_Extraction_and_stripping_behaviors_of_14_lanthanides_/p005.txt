@@ -1,0 +1,81 @@
+Journal of Radioanalytical and Nuclear Chemistry	
+1 3
+stabilization of the complexes of heavier lanthanides with 
+DMDODGA are better than those of lighter lanthanides.
+Besides lanthanide elements themselves, the stoichio-
+metries of complexes of Ln(III) with DGAs are also closely 
+related with the nature of diluents and acid medium [34–38]. 
+Sasaki et al. [11] studied the relationship between DEu, DAm 
+and the concentration of the TODGA in different diluent 
+systems, and they found that complexes of 1:2 for metal: 
+TODGA complex are present in polar diluents, while in 
+non-polar diluents, the complexes contain three or more 
+TODGA molecules [38]. Mowafy et al. [35] studied the 
+effect of initial TEHDGA concentration in 25/75 (V/V)% 
+1-octanol/ n-dodecane on the distribution ratios of Nd(III), 
+Sm(III), and Dy(III) at 2 mol/L HCl, and the results showed 
+that Ln(III) are extracted as di-solvate (n = 2). Liu et al. [34] 
+investigated the extraction of U(VI) from 0.01 mol/L nitric 
+acid solution with TODGA, the main extracted specie is 
+­UO2(NO3)2·2TODGA, which is different from three DGA 
+molecules coordinated with U(VI) ion in 1 mol/L nitric acid.
+Effect of temperature
+In order to learn about the thermodynamic property in the 
+extraction process, the thermodynamic experiments were 
+carried out in the temperature range of 298–313 K. The 
+relationship among Gibbs energy change, enthalpy change, 
+entropy change, extraction equilibrium constant K, and tem-
+perature T was determined by Van’t Hoff equation:
+Combining with Eq. (4), the following thermodynamic 
+equation can be employed:
+(11)
+ΔG = ΔH −TΔS = −2.303RT lg K
+(12)
+lg K = lg
+D
+훾4
+Ln(NO3)3[NO−
+3 ]3
+aq[DMDODGA]n
+org
+= −
+ΔH
+2.303RT +
+ΔS
+2.303R
+where, R is the gas constant, and T denotes to the absolute 
+temperature.
+The effect of temperature on the equilibrium constant K 
+with DMDODGA in 40/60 (V/V)% 1-octanol/kerosene at 
+3.0 mol L−1 ­HNO3 is presented in Fig. 4. The results indi-
+cate that the extraction performance of metal ions decreases 
+as temperature increases, which mean the extraction pro-
+cess is exothermic. The results concur with many results 
+of the extraction of Ln(III) with various symmetrical and 
+unsymmetrical DGAs [35, 36]. The values of ΔH, ΔS, ΔG 
+determined by the slope analysis are given in Table 2. The 
+enthalpy decreases as the atomic number increases, which is 
+similar to the change trend of DLn with the atomic number. 
+Our result is similar to other reported results for the extrac-
+tion of Ln(III) with DGAs [11, 15, 16].
+Striping behaviour of Ln(III) by nitric acid
+Deionized water and various concentrations of ­HNO3 
+were applied in stripping experiments. The effect of 
+the ­HNO3 concentration on the stripping efficiencies of 
+La(III), Nd(III), Eu(III), Dy(III), Tm(III) exhibited in 
+Fig. 5. The results show that there is little difference in 
+the stripping efficiencies of La(III) and Nd(III) using dif-
+ferent stripping agents, other than 0.5 mol/L ­HNO3. As the 
+concentration of nitric acid decreases, the stripping effi-
+ciencies of Eu(III), Dy(III), Tm(III) gradually increases. 
+The stripping efficiencies of deionized water is slightly 
+lower than 0.001 mol/L nitric acid. Therefore, 0.001 mol/L 
+­HNO3 is selected as the stripping agent for the following 
+experiments.
+A range of experiments were carried out to obtain the 
+stripping efficiencies of 14 lanthanides by 0.001 mol/L 
+­HNO3, and the results are exhibited in Fig. 6. It is obvious 
+that the stripping efficient of light lanthanide elements can 
+reach more than 70% after a single stripping, but for heavy 
+Fig. 3   Effect of free DMDODGA concentration on the distribution ratios of Ln(III) by DMDODGA in 40/60 (V/V)% 1-octanol/kerosene, 
+O:A = 1:1, [Ln(III)] = 3 mmol/L, ­[HNO3] = 3 mol/L

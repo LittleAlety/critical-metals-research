@@ -1,0 +1,37 @@
+Chapter 3 
+ 
+82 
+ 
+The simulated HLLW was spiked with (152+154)Eu(III) tracer to monitor the extraction 
+of trivalent lanthanides. The results confirmed the absence of third phase formation during 
+the extraction of lanthanides(III) from simulated HLLW using the optimized solvent, namely 
+0.1 M DEHDODGA-0.5 M DHOA/n-dodecane. However, the DEu(III) decreased from a value 
+of ~300 for its extraction from 4 M nitric acid medium to the value of 170 from simulated 
+HLLW. The reduction in the D could be attributed to the extraction of other metal ions apart 
+from the trivalents that are present in simulated HLLW. 
+Figure 3.6. Variation in the LOC of Nd(III) with equilibrium aqueous phase acidity at 
+different DHOA concentrations. Extractant: 0.1 M DEHDODGA-DHOA/n-dodecane, T 
+= 300 K. 
+ 
+3.4.3. Effect of temperature on third phase formation 
+Figure 3.7 shows variation in LOC of neodymium(III) with temperature at various 
+concentrations of DHOA in 0.1 M DEHDODGA/n-dodecane. A couple of factors seem to  
+1
+2
+3
+4
+5
+6
+2
+4
+6
+8
+10
+12
+14
+LOC of Nd(III)/ mM
+Equilibrium aqueous phase acidity/ M
+ DHOA = 0.0 M
+ DHOA = 0.1 M
+ DHOA = 0.2 M
+T = 300 K

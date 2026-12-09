@@ -1,0 +1,31 @@
+ 
+ Chapter 1 
+ 
+27
+nitric acid is more for DOODA-C8 (19 mM) than TODGA (6.4 mM), the distribution ratios 
+are lower in DOODA. On the other hand, 0.1 M DOODA-C12/n-dodecane did not form third 
+phase during the Nd(III) loading from 3 M nitric acid medium containing 100 mM Nd(III). 
+However, the distribution ratios of An(III) in the case of DOODA class of extractants 
+are much lower (< 10) than that observed in DGA class of extractants. These values may 
+further reduce when the extraction is carried out from HLLW. Therefore, DGA class of 
+extractants appear to be more promising for the partitioning of minor actinides from HLLW. 
+ 
+ 
+1.10. Mutual separation of lanthanides and actinides 
+The An(III) and Ln(III) separated together from HLLW are further separated from 
+each other. This separation is necessary for the effective transmutation of An(III) because 
+Ln(III) act as neutron poisons. i.e. they tend to absorb neutrons efficiently. For instance, the 
+neutron capture cross section for 157Gd is > 2,50,000 barns, for 143Nd is 330 barns, and for 
+149Sm is > 40,000 barns etc., since most of the lanthanide isotopes are stable, and only a few 
+are long-lived radioisotopes, there is no much gain in transmuting them, and further more 
+only a limited amount of elements can be incorporated in the targets. In addition, Ln(III) do 
+not form solid solutions in metal alloys or in mixed oxide transmutation targets, and as a 
+result they segregate in separate phases with the tendency to grow under thermal treatment. 
+Minor actinides tend to concentrate in these phases and this will lead to an unacceptable non-
+uniform heat distribution in the transmutation fuel matrix under irradiation. Therefore, the 
+minor actinide fraction should not contain more than 0.2 % of Ln(III) [71]. 
+However, the separation of Ln(III) from An(III) is a challenging task due to their 
+similarities in chemical and extraction properties. A marginal size difference between Ln(III) 
+and An(III) is being exploited for their mutual separations. Although, both An(III) and 
+Ln(III) are classified as hard acids, according to Pearson’s hard-soft acid base theory, the 
+An(III) have slightly softer nature than the Ln(III) [72,73]. Being lighter ions, Ln(III) act as 

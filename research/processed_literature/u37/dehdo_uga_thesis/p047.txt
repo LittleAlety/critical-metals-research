@@ -1,0 +1,30 @@
+ 
+ Chapter 1 
+ 
+13
+other components such as diluent, modifier and synergists is called the solvent. The most 
+widely used diluent in the nuclear fuel reprocessing is n-dodecane. In view of these, and for 
+applications in nuclear industry, the extractant is expected to have the following 
+properties[12] 
+1. High solubility in paraffinic solvents. 
+2. Low solubility in the aqueous phase. 
+3. Non-volatility, non-toxicity and non-inflammability. 
+4. High complexation ability with the metal ions of interest. 
+5. No third phase formation (will be discussed in the following section) during the 
+solvent extraction. 
+6. High solubility of the metal-ligand complex in the organic phase, i.e. high metal 
+loading capacity in the organic phase. 
+7. Ease of stripping of metal ions from the loaded organic phase. 
+8. High selectivity for the metal ion of interest over the other species present in the 
+aqueous solution. 
+9. Optimum viscosity for the ease of flow and optimum inter-facial tension to enable fast 
+phase disengagement. 
+10.  Ease of regeneration of the extractant for recycling. 
+11.  High thermal, radiolytic and hydrolytic stability during operation.  
+12.  Ease of synthesis or availability at a reasonable cost. 
+13.  Contain C,H,N,O atoms preferably for the complete incineration after the usage. 
+However, there is no single extractant which exhibits all these desirable properties. 
+Therefore, it is challenging and interesting, for many researchers to synthesize an ideal 
+solvent, which can exhibit most of the above mentioned properties.  
+ 
+ 

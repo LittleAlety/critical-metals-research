@@ -1,0 +1,38 @@
+Chapter 5 
+144 
+ 
+during extraction, and the mutual separation of An(III) and Ln(III) from the loaded organic 
+phase was controlled by the acidic extractant, during stripping. Lumetta et al. [109] studied 
+the extraction behavior of Am(III) and Eu(III) in a TRUSPEAK (TRUEX and TALSPEAK) 
+solvent consisting of 0.1 M n-octyl(phenyl)-N,N-diisobutylcarbamoylmethylphosphine oxide 
+(CMPO) + 1 M bis(2-ethylhexyl) phosphoric acid (HDEHP) in n-dodecane from 1 M nitric 
+acid medium. Selective stripping of Am(III) from the loaded organic phase was achieved 
+using 
+an 
+aqueous 
+formulation 
+composed 
+of 
+ 
+citric 
+acid 
+(CA) 
+anddi 
+ethylenetriaminepentaaceticacid (DTPA) at pH 3.5. The Am(III) to Eu(III) separation factor 
+of ~12 was reported.  
+Gannaz et al. [110] reported the extraction behavior of Eu(III) and Am(III) by a 
+mixture of extractants composed of DMDOHEMA and dihexyl phosphoric acid (HDHP). 
+Once the trivalents were extracted to the organic phase by DMDOHEMA, the selective 
+stripping of trivalents was controlled by the differential complexing ability of HDHP present 
+in organic phase and polycarboxylic acid complexing reagent present in aqueous phase. 
+Alternatively Hérès et al. [85] reported a PALADIN (Partition of Actinides and Lanthanides 
+with Acidic extractant, Diamide, and INcinerable complexants) process for a single-step 
+separation of trivalent actinide. The solvent used in PALADIN process was composed of 
+0.5 M DMDOHEMA and 0.3 M bis(2-ethylhexyl)phosphoric acid (HDEHP) in hydrogenated 
+tetrapropylene (TPH). Completely incinerable complexing agents such as lactate or citrate 
+buffered solutions (pH 3 to 4) of N-(2-hydroxyethyl) ethylenediamine-triacetate (HEDTA) or 
+DTPA were used for selective stripping of An(III) from the loaded organic phase. A SF 12.5 
+was achieved for Eu/Am in PALADIN process. Recently, Nayak et al. [111] studied the 
+feasibility of using tetra(2-ethylhexyl)diglycolamide (TEHDGA) and HDEHP extractants in 
+n-dodecane for the separation of trivalent actinides from HLLW. The stripping of Am(III) 
+alone from the loaded organic phase was accomplished by using DTPA and citric acid.  

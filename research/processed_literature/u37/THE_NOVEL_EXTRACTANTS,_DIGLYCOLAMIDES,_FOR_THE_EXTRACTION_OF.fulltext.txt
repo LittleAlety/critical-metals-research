@@ -1,0 +1,612 @@
+This article was downloaded by: [University of Arizona]
+On: 10 May 2013, At: 08:39
+Publisher: Taylor & Francis
+Informa Ltd Registered in England and Wales Registered Number: 1072954 Registered office: Mortimer
+House, 37-41 Mortimer Street, London W1T 3JH, UK
+Solvent Extraction and Ion Exchange
+Publication details, including instructions for authors and subscription information:
+http://www.tandfonline.com/loi/lsei20
+THE NOVEL EXTRACTANTS, DIGLYCOLAMIDES, FOR
+THE EXTRACTION OF LANTHANIDES AND ACTINIDES IN
+HNO3–n-DODECANE SYSTEM
+Yuji Sasaki a , Yumi Sugo a , Shinichi Suzuki a & Shoichi Tachimori a
+a Research Group for Separation Chemistry, Department of Materials Science, Japan
+Atomic Energy Research Institute, Tokai, Ibaraki, 319-1195, Japan
+Published online: 15 Feb 2007.
+To cite this article: Yuji Sasaki , Yumi Sugo , Shinichi Suzuki & Shoichi Tachimori (2001): THE NOVEL EXTRACTANTS,
+DIGLYCOLAMIDES, FOR THE EXTRACTION OF LANTHANIDES AND ACTINIDES IN HNO3–n-DODECANE SYSTEM, Solvent
+Extraction and Ion Exchange, 19:1, 91-103
+To link to this article:  http://dx.doi.org/10.1081/SEI-100001376
+PLEASE SCROLL DOWN FOR ARTICLE
+Full terms and conditions of use: http://www.tandfonline.com/page/terms-and-conditions
+This article may be used for research, teaching, and private study purposes. Any substantial or systematic
+reproduction, redistribution, reselling, loan, sub-licensing, systematic supply, or distribution in any form to
+anyone is expressly forbidden.
+The publisher does not give any warranty express or implied or make any representation that the contents
+will be complete or accurate or up to date. The accuracy of any instructions, formulae, and drug doses
+should be independently verified with primary sources. The publisher shall not be liable for any loss, actions,
+claims, proceedings, demand, or costs or damages whatsoever or howsoever caused arising directly or
+indirectly in connection with or arising out of the use of this material.
+
+SOLVENT EXTRACTION AND ION EXCHANGE, 19(1), 91–103 (2001)
+THE NOVEL EXTRACTANTS,
+DIGLYCOLAMIDES, FOR THE
+EXTRACTION OF LANTHANIDES
+AND ACTINIDES IN HNO3–n-DODECANE
+SYSTEM
+Yuji Sasaki, Yumi Sugo, Shinichi Suzuki,
+and Shoichi Tachimori
+Research Group for Separation Chemistry, Department
+of Materials Science, Japan Atomic Energy Research
+Institute, Tokai, Ibaraki 319-1195, Japan
+ABSTRACT
+The novel extractants, six diglycolamides synthesized in our
+laboratory, were investigated for actinide extraction from nitric
+acid into n-dodecane. The dependence of the distribution coef-
+ﬁcients of Eu(III) and Am(III) on the length of alkyl chain in
+the extractants was examined. Among the diglycolamides stud-
+ied, N,N,N ′,N ′-tetraoctyl-3-oxapentanediamide (TOOPDA) and
+N,N,N ′,N ′-tetradecyl-3-oxapentanediamide (TDOPDA) showed
+asufﬁcientsolubilityinn-dodecane,duetotheirappropriatelipophi-
+licity modiﬁed by increasing the length of the alkyl chain attached
+to amidic N atoms. The distribution coefﬁcients, DM, of actinides
+obtained by TOOPDA increased with an increase in HNO3 concen-
+tration. The number of diglycolamide molecules coordinated to the
+Address correspondence to Yuji Sasaki.
+91
+Copyright C⃝2001 by Marcel Dekker, Inc.
+www.dekker.com
+Downloaded by [University of Arizona] at 08:39 10 May 2013 
+
+ORDER                        REPRINTS
+92
+SASAKI ET AL.
+actinide ions was estimated to be three for Th(IV), U(VI), Pu(IV),
+and four for Am(III) and Cm(III) by slope analysis. The order of
+DM for the actinides at high nitric acid concentrations is An(III),
+An(IV) > An(VI) > An(V) and that for lanthanides, heavier >
+lighter. It is concluded that TOOPDA diluted in n-dodecane can
+extract both actinides and lanthanides completely from aqueous
+HNO3 solution.
+INTRODUCTION
+The development of the novel extractants for the trivalent actinides is in-
+dispensable to the chemical treatment of the high-level radioactive liquid waste
+(HLW). The neutral bidentate ligands, octyl(phenyl)-N,N-diisobutylcarbamoyl-
+methylphosphineoxide(OφD(iB)CMPO)(1),diphenyl-N,N-di-n-butylcarbamoy-
+lmethylphosphine oxide (DφDBCMPO) (2), and dimethyldibutyltetradecylmalon-
+amide (DMDBTDMA) (3), have been proposed as extractants for the recovery of
+actinides directly from the HLW and have been examined thoroughly for the ex-
+traction of not only actinides but also ﬁssion products. The diamide derivatives
+possessing a good extractability are advantageous for the treatment of the HLW,
+because they are completely incinerable and produce no radioactive solid waste
+by combustion.
+Stefan et al. (4,5) reported the extraction of various metal ions with multi-
+dentate amide podands; Yao et al. (6) and Sasaki and Choppin (7,8) investigated the
+extractions of lanthanides(III) and actinides with diglycolamides, which have an
+ether oxygen between two amide groups. These preceding studies have focused on
+the extraction of the metal ions from aqueous solutions of pH range between 1 and
+4. Narita et al. (9) studied the lanthanide(III) extractions from acidic solutions of
+HCl and HNO3 into chloroform by a diglycolamide having two phenyl groups, and
+proved the tridentate coordination of the diglycolamide to the lanthanides not only
+in solid form but also in solution by XRD and EXAFS studies (10). As an alkane
+diluent has usually been utilized in liquid–liquid extraction processes involving
+the HLW, n-hexane and n-dodecane, together with some polar solvents, have been
+used in the present investigation to assess the applicability of the extractants. In this
+work, diglycolamides having the same central frame but different alkyl chains at-
+tached to amidic N atoms were synthesized. The existence of the long alkyl chain in
+an extractant may decrease the polarity of its metal complex and increase the stabil-
+ity in the nonpolar solvents. After conﬁrming the solubility of the extractants in the
+solvents in question, the extraction of actinides and lanthanides from nitric acid was
+investigated.
+Downloaded by [University of Arizona] at 08:39 10 May 2013 
+
+ORDER                        REPRINTS
+EXTRACTION WITH DIGLYCOLAMIDES
+93
+EXPERIMENTAL
+Chemicals
+The reagents used in the organic synthesis were commercially available.
+Standard solutions of lanthanides for atomic absorption spectrometry (Wako) were
+employed. The radioactive tracers of 233U, 237Np, and 238Pu were obtained from
+Sceti Company, Ltd., and 230Th, 241Am, 244Cm, and 252Cf were from Isotope
+Products Laboratories. The nitric acid and the organic diluents were of analytical
+grade.
+Organic Synthesis
+The diglycolic anhydride and one of six kinds of amine, (1) dipropylamine,
+(2) dibutylamine, (3) diamylamine, (4) dihexylamine, (5) dioctylamine, or (6) dide-
+cylamine, were reacted with dicyclohexylcarbodiimide in ethyl acetate, following
+the procedure in Refs. (7) and (8). After conclusion of the organic reactions, the
+synthesized products dissolved in ethyl acetate were separated from the precipi-
+tates, and the solvent was evaporated. The sample liquids were heated at 300◦C
+under vacuum, volatilizing the byproducts and leaving materials desired in the
+ﬂask. The extractants were puriﬁed by the silica gel column chromatography more
+thantwice.Afterpuriﬁcation,thesamplewasidentiﬁedbyNMR(UNITYplus400,
+Varian) and GC–MS (TurboMass, Perkin Elmer, Inc.) spectrometers. The general
+structures of the products synthesized were R,R–N-CO-CH2-O-CH2-CO-N–R,R
+(R = CnH2n + 1, 3  n  10). They are designated as N,N,N ′,N ′-tetrapropyl-3-
+oxapentanediamide
+(TPOPDA),
+N,N,N ′,N ′-tetrabutyl-3-oxapentanediamide
+(TBOPDA), N,N,N ′,N ′-tetraamyl-3-oxapentanediamide (TAOPDA), N,N,N ′,
+N ′-tetrahexyl-3-oxapentanediamide
+(THOPDA),
+N,N,N ′,N ′-tetraoctyl-3-
+oxapentanediamide(TOOPDA),and N,N,N ′,N ′-tetradecyl-3-oxapentanediamide
+(TDOPDA) for the products prepared by the combination of diglycolic anhydride
+with amine (1), (2), (3), (4), (5), or (6).
+In the H NMR spectrum of TPOPDA, the signal peaks were triplets at 0.92,
+1.56, 3.18, and 3.27, and singlet at 4.39 ppm; these peaks were assigned to the
+protons of N-CH2-CH2-CH∗
+3, N-CH2-CH∗
+2-CH3, N-CH∗
+2-CH2-CH3 and O-CH∗
+2-
+CO in the structure of O(-CH2-CO-N(-CH2-CH2-CH3)2)2. In the case of other
+materials, the signals appeared at the same ppm as those in TPOPDA. Com-
+plex peaks with two, three, four, six, and eight times the integrated intensity of
+TPOPDAwerefoundaround1.2–1.6ppm,whichcorrespondstotheintegralsofthe
+protons in O(-CH2-CO-N(-CH2-C(n−2)H∗
+2(n−2)-CH3)2)2 for TBOPDA, TAOPDA,
+THOPDA, TOOPDA, and TDOPDA, respectively. Results obtained by GC-MS
+Downloaded by [University of Arizona] at 08:39 10 May 2013 
+
+ORDER                        REPRINTS
+94
+SASAKI ET AL.
+give the amounts of impurities coexisiting in the synthesized diglycolamides: it
+was obvious that these are less than 5%.
+Preparation of the Oxidation State of Actinides
+The neptunium and plutonium ions were prepared as follows: Np ion was
+added to less than 0.5 mL concentrated HClO4 and the Np-HClO4 solution was
+evaporated to dryness. Dissolving the residue in 0.01 M HClO4, the valence of
+Np was (VI). In order to reduce the oxidation state from Np(VI) to Np(V), NOx
+gas, generated from the dissolution of Cu metal by HNO3, was introduced into the
+sample solution during 2–3 min.
+The plutonium ion was fumed with HClO4. Evaporating to dryness and dis-
+solving Pu by the use of 1 mL of 1 M HNO3, the oxidation state of Pu was then
+(VI). The Pu was reduced to (III), by adding 1 mL of 1 M NH2OH·HNO3 into
+the Pu solution, and the solution was kept at 60◦C for 1 h. By introduction of
+1 mL of 1 M NaNO2 into the Pu(III) solution, Pu(IV) was prepared and kept in
+7 M HNO3 to prevent disproportionation to other oxidation states. After prepara-
+tion of Np(V) and Pu(IV), these solutions were assayed by UV–Vis spectroscopy
+(V-570, JASCO Corp.). All the preparation methods followed those given in
+Refs. (11,12).
+Extraction Procedure
+Three milliliters of the organic solvent containing 0.001–0.2 M diglyco-
+lamide pre-equilibrated with the same volume of the nitric acid of desired con-
+centration without tracers or metal ions. After centrifugation, 2 mL of the pre-
+equilibrated organic phase was mixed with 2 mL of the same concentration of
+nitric acid and spiked with 10 µL of radioactive tracer solution or nonradioactive
+lanthanide solution. The concentrations of metal ions (in ppm) used in each ex-
+traction experiment were 10 for lanthanides, 5 × 10−2 for Th, 0.1 for U, 1 for Np,
+6 × 10−5 for Pu, 3 × 10−4 for Am, 1 × 10−5 for Cm, and 2 × 10−6 for Cf. The
+mixture was shaken mechanically for 2 h at 25 ± 0.1◦C. After centrifuging and
+separating both phases, duplicate 0.50 mL aliquots were analyzed by NaI scin-
+tillation counting (COBRA 5003, Packard Instrument Company) for the gamma
+activities of 152Eu and 241Am, or liquid scintillation counting (Tri-Carb 1600 TR,
+Packard Instrument Company) for the alpha activities of 230Th, 233U, 237Np, 238Pu,
+244Cm, and 252Cf in 5 mL of PICO-AQUA cocktail. The amounts of lanthanides in
+the sample solutions prepared from the aqueous and the organic phases were mea-
+sured by ICP-MS (VG-PQ , Fisons). All extraction experiments were repeated
+more than twice for each condition.
+Downloaded by [University of Arizona] at 08:39 10 May 2013 
+
+ORDER                        REPRINTS
+EXTRACTION WITH DIGLYCOLAMIDES
+95
+RESULTS AND DISCUSSION
+Solubility of Diglycolamides in the Organic Diluents and Water
+Nakamura and Miyake (13) studied the solubility of malonamide in
+some diluents, and they reported low solubility in the non polar solvents.
+In this work, the dissolution of synthesized diglycolamides was tested using four
+kinds of solvents, chloroform, toluene, n-hexane, and n-dodecane. TPOPDA,
+TBOPDA, TAOPDA, and THOPDA are only slightly soluble in n-hexane and
+n-dodecane, and their dissolved solutions were not clear. The reason of the low
+solubilities in such solvents is the high polarity of these organic compounds.
+The carbon/oxygen (C/O) atom ratio, which related to lipophilicity, in the
+molecules of TPOPDA, TBOPDA, TAOPDA, and THOPDA is 5.3, 6.7, 8, and
+9.3, respectively. As these values are lower than those of the extractants men-
+tioned above, OφD(iB)CMPO: 12 and DMDBTDMA: 13.5, TPOPDA, TBOPDA,
+TAOPDA, and THOPDA are not applicable to HNO3–n-dodecane extraction
+system.
+ThesolubilitiesinmM,ofthesixdiglycolamidesinwaterare57forTPOPDA,
+2.3 for TBOPDA, 0.27 for TAOPDA, 0.11 for THOPDA, 0.042 for TOOPDA, and
+0.042 for TDOPDA. These values also support the fact that the diglycolamides
+with shorter alkyl chain attached to amidic N atoms are more hydrophilic. On
+the other hand, TOOPDA and TDOPDA, which show low solubility in water,
+can be dissolved in n-dodecane satisfactorily. Gasparini and Grossi (14) sug-
+gested that an amide with more than 12–13 carbon atoms will not form a third
+phase. TOOPDA and TDOPDA, having 36 and 44 carbon atoms respectively,
+did not form a third phase even when equilibrated with an aqueous solution of
+6 M HNO3, despite the presence of three polar oxygen atoms in each extractant
+molecule.
+Extraction of Eu(III) and Am(III) with Different Diglycolamides
+The distribution coefﬁcients, DM, of Eu(III) and Am(III) in the system of
+1 M HNO3/0.1 M diglycolamide/diluent are shown in Figure 1 for several diluents,
+as a function of the length of amidic alkyl chain (n). Apparently, the DM values
+gradually decreased from TPOPDA (n = 3) to TDOPDA (n = 10), showing that
+the longer alkyl chain suppresses the extraction. There are few papers concerning
+the effect of the length of alkyl chain in monoamide and diamide derivatives
+on distribution of actinides (15–18): the correlations, however, were not deﬁned
+clearly. As shown in Figure 1, our results have the correlation between the length
+of n, which corresponds to the hydrophilic property of diglycolamide, and DEu
+and DAm.
+Downloaded by [University of Arizona] at 08:39 10 May 2013 
+
+ORDER                        REPRINTS
+96
+SASAKI ET AL.
+Figure 1.
+The log D values obtained using the following conditions: 1 M HNO3 and
+0.1 M diglycolamide, O(-CH2-CO-N(-CnH2n+1)2)2 (n = 3, 4, 5, 6, 8, 10) in chloroform (a),
+toluene (b), n-hexane (c), and n-dodecane (d). : Eu(III), G: Am(III). The diglycolamides,
+O(-CH2-CO-N(-CnH2n+1)2)2, of n = 3, 4, 5, 6, 8, and 10 correspond to TPOPDA, TBOPDA,
+TAOPDA, THOPDA, TOOPDA, and TDOPDA, respectively.
+Effect of Diluents on DM
+As shown in Figure 1, n-hexane and n-dodecane provided higher DM values
+than chloroform or toluene. To clarify the effect of diluent, the DAm and DEu
+Downloaded by [University of Arizona] at 08:39 10 May 2013 
+
+ORDER                        REPRINTS
+EXTRACTION WITH DIGLYCOLAMIDES
+97
+Table 1.
+DM Values of Eu(III) and Am(III) in the Extraction System
+0.1 M TOOPDA and 1 M HNO3 for Various Organic Diluents
+Organic Solvent
+DEu
+DAm
+Nitrobenzene
+>500
+220
+1,2-Dichloroethane
+34
+9.9
+1-Octanol
+>500
+81
+Ethyl acetate
+>500
+>500
+Chloroform
+0.097
+0.12
+Diethylether
+300
+100
+Benzene
+0.83
+0.39
+Toluene
+0.79
+0.3
+Tetrachloromethane
+0.39
+0.095
+n-Dodecane
+265
+30
+n-Hexane
+>500
+33
+values were measured for 11 selected diluents, under the same conditions. The
+results are summarized in Table 1. The DM values are high with nitrobenzene
+and 1-octanol, which have high dielectric constants, but low with the chlorinated
+and aromatic solvents. Horwitz and Schulz, and Horwitz et al. (19,20) studied
+the DAm values with several diluents in the system of 0.2 M CMPO–0.25 M
+HNO3, and reported that DAm was higher with n-dodecane than with toluene or
+CCl4. Our results are in good agreement with their results for CMPO. Aromatic
+or halogenated solvents have high accepter numbers and they may react with the
+donor oxygen of diglycolamide, which results in the decrease of the activities of
+extractants.
+Dependence of DM of Actinides (Ans) on Nitric Acid Concentration
+The extraction behaviors of Th(IV), U(VI), Np(V), Pu(IV), Am(III), and
+Cm(III) with 0.1 M TOOPDA/n-dodecane as a function of nitric acid concentra-
+tion are illustrated in Figure 2. The log DM values of all actinides increase with
+an increase in HNO3 concentration, which indicates that the anion, NO−
+3 , plays an
+important role in this extraction system. The increase of DM is steady even at the
+HNO3 concentration of 6 M. A similar phenomenon was reported by Narita et al.
+(9) in the system of N,N ′-dimethyl-N,N ′-diphenyl-diglycolamide/chloroform,
+where the DM of lanthanides(III) increased up to 8 M HNO3 or HCl. DM of
+Pu(IV) shows an unexpected tendency, the slope is approximately unity, and
+a plausible reason might be the effect of hydrolysis of Pu(IV) in a low-acidic
+region.
+Downloaded by [University of Arizona] at 08:39 10 May 2013 
+
+ORDER                        REPRINTS
+98
+SASAKI ET AL.
+Figure 2.
+Extraction behavior of Th(IV), U(VI), Np(V), Pu(IV), Am(III), and Cm(III)
+with TOOPDA against HNO3 concentration.
+Extraction Mechanisms of Ans with Diglycolamide
+Fromtheneutralcharacterofthediglycolamideandthestrongdependencyof
+DM on HNO3 concentration, the main extraction reaction of Mn+ by diglycolamide
+is expressed as
+Mn+ + n(NO−
+3 ) + aDA ⇀
+↽M (NO3)n(DA)a
+(1)
+where Mn+ is an actinide or a lanthanide ion and DA is diglycolamide. The ex-
+traction equilibrium concentration constant, Kex, in reaction (1) is described as
+Kex = [M(NO3)n(DA)a]/[Mn+][NO−
+3 ]n[DA]a
+(2)
+The concentration terms, [M(NO3)n(DA)a], [Mn+], [NO−
+3 ], and [DA], in Equa-
+tion (2) are given in molarity. The distribution coefﬁcient, DM, is deﬁned as
+DM = [M(NO3)n(DA)a]/[Mn+]
+(3)
+Downloaded by [University of Arizona] at 08:39 10 May 2013 
+
+ORDER                        REPRINTS
+EXTRACTION WITH DIGLYCOLAMIDES
+99
+By substituting Equation (3) into Equation (2), and converting Equation (2) into
+the logarithmic form, Equations (4) and (5) are obtained:
+log Kex = log DM −a log [DA] −n log [NO−
+3 ]
+(4)
+log DM = log Kex + a log [DA] + n log [NO−
+3 ]
+(5)
+Todeterminethestoichiometricnumber,a,inreaction(1)byslopeanalysis,the DM
+values of actinides at the different TOOPDA concentrations and a constant aqueous
+1 M HNO3 were measured and are plotted in Figure 3. Here, the log Kex value in
+Equation (5) was assumed to be constant in these extraction conditions. The slopes
+of these lines of Figure 3 were determined by linear regression, and the log Kex
+value was obtained from the intercept according to Equation (4). The values of a
+and log Kex are summarized in Table 2. The a values indicate the average number
+of diglycolamide molecules coordinated to each metal ion. The principal extraction
+Figure 3.
+Plots of log DM of Th(IV), U(VI), Np(V), Pu(IV), Am(III), and Cm(III) versus
+log [TOOPDA].
+Downloaded by [University of Arizona] at 08:39 10 May 2013 
+
+ORDER                        REPRINTS
+100
+SASAKI ET AL.
+Table 2.
+log Kex and a Values of Actinide Ions in the Extraction
+System 0.1 M TOOPDA/n-Dodecane/1 M HNO3
+Element
+log Kex
+a
+Th(IV)
+5.55 ± 0.04
+3.39 ± 0.02
+U(VI)
+2.9 ± 0.2
+3.1 ± 0.2
+Np(V)
+0.81
+–
+Pu(IV)
+4.0 ± 0.4
+2.8 ± 0.3
+Am(III)
+5.3 ± 0.1
+3.75 ± 0.07
+Cm(III)
+6.0 ± 0.2
+4.2 ± 0.1
+Figure4.
+log DM versusatomicnumberofLnandAnunder0.1 M TOOPDA/n-dodecane–
+HNO3 system. 0.5 M HNO3: open symbols, 1.0 M HNO3: closed symbols.
+Downloaded by [University of Arizona] at 08:39 10 May 2013 
+
+ORDER                        REPRINTS
+EXTRACTION WITH DIGLYCOLAMIDES
+101
+Table 3.
+DM Values of Ln(III) and An(III), and SF
+Concerning Am (DM/DAm) in the Extraction System
+0.1 M TOOPDA/n-dodecane–1 M HNO3
+Element
+DM
+DM/DAm
+La(III)
+5.3
+0.18
+Eu(III)
+265
+8.8
+Lu(III)
+631
+21
+Th(IV)
+147
+4.9
+U(VI)
+0.8
+0.027
+Np(V)
+0.0056
+0.00020
+Am(III)
+30
+1.0
+Cm(III)
+78
+2.6
+Cf(III)
+156
+5.2
+species are estimated to be Th(DA)3(NO3)4, UO2(DA)3(NO3)2, Pu(DA)3(NO3)4,
+Am(DA)4(NO3)3, and Cm(DA)4(NO3)3. From the log Kex values in Table 2, the
+order of extractability from 1 M HNO3 is An(III), An(IV) > An(VI) > An(V). The
+overwhelming extraction of An(III) is peculiar to the diglycolamide. Other extrac-
+tants such as 2-thenoyltriﬂuoroacetone, di-2-ethylhexylphosphoric acid, tributyl
+phosphate, OφD(iB)CMPO, DMDBTDMA, and amidic and maronamidic deriva-
+tives show order of extractability of An(IV) > An(VI) > An(III) > An(V) or
+An(VI) > An(IV) > An(III) > An(V) (1,3,14,17,19,21,22).
+The log DM of trivalent lanthanides (Lns) and Ans are plotted against the
+atomic number of these elements in Figure 4. The values of log DM increases
+gradually with an increase in atomic number of Lns and Ans. Turanov et al.
+also found an ascending pattern with phosphoryl-containing podands (23). This
+ascending pattern is just opposite to or different from those obtained by other
+bidentate ligands, for example, tetra(p-)tolylmethylene diphosphine dioxide (24),
+diamide (25), or CMPO (26–28).
+The DM values of Lns and Ans and separation factor (deﬁned as DM/DAm)
+withrespecttoAm(III)intheextractionsystemof1 M HNO3 and0.1 M TOOPDA/
+n-dodecane are shown in Table 3. The separation factors are not high enough to
+apply to either the mutual separation of Ans(III) or Lns(III) or the group separation
+of Ans(III) from Lns(III).
+CONCLUSIONS
+Six diglycolamides having different amidic alkyl chain lengths were syn-
+thesized and examined for the extraction of Ans and Lns from HNO3. The effect
+of the chain length showed that shorter chain increases the extractability. However,
+Downloaded by [University of Arizona] at 08:39 10 May 2013 
+
+ORDER                        REPRINTS
+102
+SASAKI ET AL.
+the extractants with longer chain, N,N,N ′,N ′-tetraoctyl-3-oxapentanediamide
+(TOOPDA)and N,N,N ′,N ′-tetradecyl-3-oxapentanediamide(TDOPDA),showed
+better solubility in n-dodecane and satisfactory extractabilities toward An(III),
+(IV), (VI), and Ln(III) from highly acidic solutions. The change of bidentate di-
+amide to the tridentate diglycolamide causes drastic variation in the log DM versus
+atomic number pattern of lanthanides. More detailed work to elucidate these pat-
+terns is underway. The diglycolamide developed seems to be a candidate extractant
+for the partitioning of HLW.
+ACKNOWLEDGMENTS
+The authors gratefully acknowledge to Drs. H. Naganawa, T. Yaita, and
+H. Narita of Japan Atomic Energy Research Institute for helpful discussions, and
+Mr. H. Takeishi of Japan Atomic Energy Research Institute for the preparation of
+Np and Pu solutions.
+REFERENCES
+1.
+Schulz, W.W.; Horwitz, E.P. Sep. Sci. Tech. 1988, 23, 1191.
+2.
+Myasoedov, B.F.; Chmutova, M.K.; Smirnov, I.V.; Shadrin, A.U. In Proceed-
+ings of Global ’93, Seattle, USA, 1993; Vol. 1, 581.
+3.
+Madic, C.; Blanc, P.; Condamines, N.; Baron, P.; Berthon, L.; Nicol, C.;
+Pozo, C.; Lecomte, M.; Philippe, M.; Masson, M.; Hequet, C.; Hudson, M.J.
+CEA-CONF-12297, 1994.
+4.
+Stephan, H.; Gloe, K.; Beger J.; Muhl, P. Solvent Extr. Ion Exch. 1991, 9,
+435.
+5.
+Stephan, H.; Gloe, K.; Beger, J.; Muhl, P. Solvent Extr. Ion Exch. 1991, 9,
+459.
+6.
+Yao, J.; Wharf, R.M.; Choppin, G.R. In Separation of Elements; Nash, K.L.;
+Choppin, G.R., Eds.; Plenum Press: New York, 1995.
+7.
+Sasaki, Y.; Choppin, G.R. Anal. Sci. 1996, 12, 225.
+8.
+Sasaki, Y.; Choppin, G.R. J. Radioanal. Nucl. Chem. 1996, 207, 383.
+9.
+Narita, H.; Yaita, T.; Tamura, K.; Tachimori, S. Radiochim. Acta 1998, 81,
+223.
+10.
+Narita, H.; Yaita, T.; Tachimori, S. In Proceeding of the ISEC ’99, in press.
+11.
+Sasaki, Y.; Choppin, G.R. Radiochim. Acta 1998, 80, 85.
+12.
+Katz,J.J.;Seaborg,G.T.;Morss,L.R.TheChemistryoftheActinideElements,
+2nd Ed.; Chapman Hall: New York, 1986; Vol. 1, 509–76.
+13.
+Nakamura, T.; Miyake, C. Solvent Extr. Ion Exch. 1995, 13, 253.
+14.
+Gasparini, G.M.; Grossi, G. Solvent Extr. Ion Exch. 1986, 4, 1233.
+Downloaded by [University of Arizona] at 08:39 10 May 2013 
+
+ORDER                        REPRINTS
+EXTRACTION WITH DIGLYCOLAMIDES
+103
+15.
+Cuillerdier, C.; Musikas, C.; Hoel, P.; Nigond, L.; Vitart, X. Sep. Sci. Tech.
+1991, 26, 1229.
+16.
+Prabhu, D.R.; Mahajan, G.R.; Nair, G.M.; Subramanian, M.S. Radiochim.
+Acta 1993, 60, 109.
+17.
+Spjuth, L.; Liljenzin, J.O.; Skalberg, M.; Hudson, M.J.; Chan, G.Y.S.; Drew,
+M.G.B.; Feaviour, M.; Iveson, P.B.; Madic, C. Radiochim. Acta 1997, 78,
+39.
+18.
+Tachimori, S.; Suzuki, S. In Proceedings of Global ’95, Versailles, France,
+1995; Vol. 2, 1171.
+19.
+Horwitz, E.P.; Schulz, W.W. CONF-900579-2, 1990.
+20.
+Horwitz, E.P.; Martin, K.A.; Diamond, H. Solvent Extr. Ion Exch. 1988, 6,
+859.
+21.
+Mathur, J.N.; Murali, M.S.; Natarajan, P.R.; Badheka, L.P.; Banerji, A. INIS-
+mf-13025, 1991.
+22.
+Choppin, G.R. Sep. Sci. Tech. 1984-85, 19, 911.
+23.
+Turanov, A.N.; Karandashev, V.K.; Baulin, V.E. Solvent Extr. Ion Exch. 1999,
+17, 1423.
+24.
+Yaita, T.; Tachimori, S. Radiochim. Acta 1996, 73, 27.
+25.
+Narita, H.; Yaita, T.; Tamura, K.; Tachimori, S. J. Radioanal. Nucl. Chem.
+1999, 239, 381.
+26.
+Delmau, L.H.; Simon, N.; Schwing-Weill, M.-J.; Arnaud-Neu, F.; Dozol,
+J.-F.; Eymard, S.; Tournois, B.; Gruttner, C.; Musigmann, C.; Tunayar, A.;
+Bohmer, V. Sep. Sci. Tech. 1999, 34, 863.
+27.
+Naganawa, H.; Suzuki, H.; Tachimori, S. Phys. Chem. Chem. Phys., in press.
+28.
+Koma, Y. JNC, Private communication, 2000.
+Received February 25, 2000
+Downloaded by [University of Arizona] at 08:39 10 May 2013 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Order now!
+ 
+Reprints of this article can also be ordered at
+http://www.dekker.com/servlet/product/DOI/101081SEI100001376
+Request Permission or Order Reprints Instantly! 
+Interested in copying and sharing this article? In most cases, U.S. Copyright 
+Law requires that you get permission from the article’s rightsholder before 
+using copyrighted content. 
+All information and materials found in this article, including but not limited 
+to text, trademarks, patents, logos, graphics and images (the "Materials"), are 
+the copyrighted works and other forms of intellectual property of Marcel 
+Dekker, Inc., or its licensors. All rights not expressly granted are reserved. 
+Get permission to lawfully reproduce and distribute the Materials or order 
+reprints quickly and painlessly. Simply click on the "Request 
+Permission/Reprints Here" link below and follow the instructions. Visit the 
+U.S. Copyright Office for information on Fair Use limitations of U.S. 
+copyright law. Please refer to The Association of American Publishers’ 
+(AAP) website for guidelines on Fair Use in the Classroom.
+The Materials are for your personal use only and cannot be reformatted, 
+reposted, resold or distributed by electronic means or otherwise without 
+permission from Marcel Dekker, Inc. Marcel Dekker, Inc. grants you the 
+limited right to display the Materials only on your personal computer or 
+personal wireless device, and to copy and download single copies of such 
+Materials provided that any copyright, trademark or other notice appearing 
+on such Materials is also retained by, displayed, copied or downloaded as 
+part of the Materials and is not removed or obscured, and provided you do 
+not edit, modify, alter or enhance the Materials. Please refer to our Website 
+User Agreement for more details. 
+ 
+ 
+Downloaded by [University of Arizona] at 08:39 10 May 2013 

@@ -1,0 +1,109 @@
+x 
+ 
+2.2.13. Electronic single pan balance  
+                                                           42      
+2.14. Thin Layer Chromatrography  
+ 
+ 
+ 
+                       42 
+2.3. Methods   
+ 
+ 
+ 
+ 
+ 
+ 
+                                   42 
+ 
+2.3.1. Preparation of scintillation Cocktail 
+ 
+ 
+ 
+                          42 
+2.3.2. Column chromatography 
+ 
+ 
+ 
+ 
+                       43 
+2.3.3. Organic synthesis  
+ 
+ 
+ 
+ 
+                                   43 
+2.3.4. Extraction of nitric acid and KH determination 
+ 
+                       55 
+2.3.5. Extraction of metal ions  
+ 
+ 
+ 
+ 
+                       57 
+2.3.6. Metal to ligand stoichiometry  
+ 
+ 
+ 
+                       59 
+2.3.7. Preparation of simulated HLLW  
+ 
+ 
+                                   59 
+2.3.8. Stripping studies 
+ 
+ 
+ 
+ 
+ 
+                       61 
+2.3.9. Third phase formation studies  
+ 
+ 
+ 
+                       61 
+2.3.10. Effect of temperature of extraction of metal ions 
+ 
+                       62 
+ 
+ 
+CHAPTER 3-DEHDODGA for minor actinide partitioning 
+3.1. Introduction 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+                        63 
+3.2. Determination of basicity of DEHDODGA 
+ 
+ 
+ 
+                        66 
+3.3. Extraction of metal ions by DEHDODGA 
+ 
+ 
+ 
+                        68 
+3.3.1. Enthalpy of Extraction  
+ 
+ 
+ 
+ 
+                       73 
+3.3.2. Extraction of metal ions by 0.1 M DEHDODGA/n-dodecane                        74 
+3.4. Third phase formation behavior of DEHDODGA 
+ 
+ 
+                          77 
+3.4.1. Third phase formation with nitric acid  
+                                               77 
+3.4.2. Third phase formation with neodymium 
+                                               79 
+ 
+3.4.3. Effect of temperature on third phase formation 
+ 
+                        82 

@@ -1,0 +1,1475 @@
+Competitive extraction of lanthanides by solvent extraction using Cyanex 272:
+Analysis, classiﬁcation and mechanism
+Basudev Swain, Emmanuel O. Otu ⇑
+School of Natural Sciences, Indiana University Southeast, New Albany, IN 47150, USA
+a r t i c l e
+i n f o
+Article history:
+Received 3 May 2011
+Received in revised form 1 September 2011
+Accepted 2 September 2011
+Available online 13 September 2011
+Keywords:
+Lanthanides
+Solvent extraction
+Cyanex 272
+Mechanism
+Modeling
+a b s t r a c t
+The competitive simultaneous extraction and separation of 14 lanthanide elements (La, Ce, Pr, Nd, Sm, Eu,
+Gd, Tb, Dy, Ho, Er, Tm, Yb and Lu) from perchloric acid aqueous solution by solvent extraction using
+bis(2,4,4-trimethylpentyl)phosphinic acid (Cyanex 272) as an extractant was studied. The effect of differ-
+ent parameters such as aqueous phase equilibrium pH and Cyanex 272 concentration in the organic
+phase on the extraction/separation behavior was investigated. From the experimental data a suitable cat-
+ion exchange mechanism has been proposed. Dependencies of log D versus pH and log D versus log [Cya-
+nex 272] and the cation exchange mechanism were analyzed and the proposed mechanism validated.
+Mathematical models (2D and 3D) were developed to correlate metal extractability. Hierarchical cluster
+analysis reveals the existence of (dis)similarity among elements in the series. Statistical cluster analysis
+divides the series into four different groups within the broad grouping of light and heavy lanthanides. An
+interesting diagonal relationship with consecutive elements was observed.
+ 2011 Elsevier B.V. All rights reserved.
+1. Introduction
+Lanthanide (Ln) elements and Ln compounds have a wide range
+of applications such as in ﬂuorescent materials, magnets, supercon-
+ductors, lasers, ceramics, semiconductors, catalysts, and thermal
+neutron absorbents [1–4]. These elements are also incorporated into
+components of hybrid or electric cars, wind turbines, thin ﬁlm solar
+cells, LEDs, high performance batteries and cell phones. Modern
+warfare, security or emergency instruments also contain lantha-
+nides as essential components for radar, missile guidance systems,
+navigation, and night vision goggles [2]. Biological applications of
+lanthanides are expected to be signiﬁcant based on their similarity
+to calcium [4].
+New applications in the electronic and other industries have re-
+sulted in increased demand for high purity Ln or Ln materials. How-
+ever, the primary resources are scarce. Recovery of these metals
+from secondary resources or from post-consumer scrap becomes
+a motivation for extraction/recovery of the Ln metals [1–4].
+Although information is available on the separation and extraction
+mechanism for the lanthanide series it is not completely under-
+stood in some cases. Selective separation of individual lanthanide
+element continues to be a challenge. The lack of selectivity is due
+to the high degree of chemical similarity of the elements. Develop-
+ing an efﬁcient, economical and environment friendly technology
+to separate the Ln elements requires understanding the fundamen-
+tal behavior and mechanism of the extraction process.
+Solvent extraction and ion exchange processes are mainly used
+in laboratory and process industry to selectively extract particular
+metals with requisite purity. Solvent extraction is a versatile meth-
+od for the removal, separation and concentration of metallic spe-
+cies from mixed metal aqueous media and has also been used in
+the extraction of either individual lanthanides or their mixture
+[5–19]. Selective extraction of some lanthanides using commercial
+extractants such as Cyanex 301 [5], Cyanex 925 [10] and Cyanex
+923 [17] have been reported. Some of these reports indicate limi-
+tations like poor separation and selectivity.
+The present work examines possibility of the separation of all
+the lanthanides in an aqueous perchloric acid solution by solvent
+extraction using bis(2,4,4-trimethylpentyl)phosphinic acid (Cya-
+nex 272) as an extractant. To our knowledge detailed information
+on the competitive simultaneous extraction of lanthanides in this
+medium using the commercial extractant, Cyanex 272, has not
+been reported elsewhere. The effect of equilibrium pH, concentra-
+tion of Cyanex 272 and extraction mechanism and classiﬁcation of
+the lanthanides have been investigated. A suitable mathematical
+modeling approach using MATLAB R2010a and an interactive
+curve ﬁtting procedure has been used to predict and compare with
+experimental results. The feasibility of using the proposed model
+for prediction of efﬁcient use of Cyanex 272 has been examined.
+2. Theory
+2.1. Solvent extraction mechanism
+The mechanism of extraction can be represented as follows
+[20–23]:
+1383-5866/$ - see front matter  2011 Elsevier B.V. All rights reserved.
+doi:10.1016/j.seppur.2011.09.015
+⇑Corresponding author. Tel.:+1 812 941 2578; fax: +1 812 941 2637.
+E-mail address: eotu@ius.edu (E.O. Otu).
+Separation and Puriﬁcation Technology 83 (2011) 82–90
+Contents lists available at SciVerse ScienceDirect
+Separation and Puriﬁcation Technology
+journal homepage: www.elsevier.com/locate/seppur
+
+Mnþ
+aq þ mðHLÞ2;org 
+K ½ðMLÞnðHLÞ2mnorg þ nHþ
+aq
+ð1Þ
+where the subscripts aq and org denote species in the aqueous and
+organic phases, respectively. The acidic form of Cyanex 272 exists as
+dimer at higher aqueous phase acid conditions and as a monomer at
+lower acid conditions.
+The equilibrium constant, K, of the reaction can be written as:
+K ¼
+D½Hþn
+aq
+½ðHLÞ2m
+org
+ð2Þ
+where, distribution ratio, D ¼ ½ðMLnÞðHLÞ2mnorg=½Mnþaq
+Eq. (2) could be arranged as:
+log D ¼ log K þ m log½ðHLÞ2org þ npH
+ð3Þ
+Consequently
+@ log D
+@ pH
+
+
+½ðHLÞ2org
+¼ m;
+@ log D
+@ ½ðHLÞorg
+"
+#
+ðpHÞ
+¼ n
+ð4Þ
+The distribution ratio can be used to calculate the percent metal
+extracted, E:
+E ¼
+DVorg
+Vaq
+1 þ
+DVorg
+Vaq
+
+  100
+ð5Þ
+where Vaq and Vorg are the volumes of the aqueous and organic
+phases respectively. In the case where the volumes of aqueous
+and organic phases are equal (as in this study) Eq. (5) reduces to:
+E ¼
+D
+1 þ D  100
+ð6Þ
+3. Experimental
+3.1. Solutions and reagents
+La(NO3)36(H2O), Ce(NO3)36(H2O), Pr(NO3)36(H2O), Nd(NO3)3
+6(H2O), Sm(NO3)36(H2O), Eu(NO3)36(H2O), Gd(NO3)36(H2O), Tb
+(NO3)36(H2O),
+Dy(NO3)35(H2O),
+Ho(NO3)35(H2O),
+Er(NO3)3
+5(H2O), Yb(NO3)35(H2O) and Lu(NO3)35(H2O) and perchloric acid
+(70%) were purchased from Alfa Aesar (Ward Hill, MA). A stock
+solution containing 1 g/L of each lanthanide element was prepared
+by dissolving weighed amounts in HClO4, evaporating three times
+to remove nitrate. Aqueous phase solutions used for extraction
+were obtained by dilution. The abbreviation ‘‘Ln’’ will be used in-
+stead for the all the lanthanides, except where a speciﬁc element
+within the series needs to be emphasized.
+Bis(2,4,4-trimethylpentyl)phosphinic acid (Cyanex 272) was
+supplied by Cytec (Mississauga, Canada) and was used as received
+without further puriﬁcation. Cyanex 272 has an average molecular
+weight of 290 g/mol, a Brookﬁeld viscosity of 142 cp at 25 C, den-
+sity, of 0.92 g/mL at 24 C, and a purity of 85%. J.T. Baker (Phillips-
+burg, NJ) analytical grade o-xylene was used as diluent. Solutions
+of Cyanex 272 were prepared by dissolving or diluting in o-xylene.
+3.2. Solvent extraction procedures
+Extractions were performed by contacting equal volumes of
+aqueous phase containing 0.1 g/L of Ln in perchloric acid and or-
+ganic phase containing Cyanex 272 in o-xylene in a home-made
+cell at 25 C. The cell was fabricated from six 10 mL glass wells en-
+closed in a glass chamber and equipped with inlet and outlet ports
+for water circulation [24]. The phases were contacted for 25 min
+with stirring at the desired temperature. This time period was
+more than sufﬁcient for both temperature and chemical equilib-
+rium to be reached. The aqueous phase equilibrium pH was con-
+trolled by adding minimal amounts of 5 M HClO4 or 5 M NH4OH
+to avoid error. The equilibrium pH and metal concentrations in
+the aqueous phase were measured after phase separation. The
+pH was measured with an Orion 611 pH meter equipped with a
+Symphony electrode (VWR Cat No.14002-760). Ln concentrations
+in the aqueous phases were determined on an ICP-AES (Leeman
+Labs PS-1000) after dilution with 0.5 M HClO4. Concentrations of
+Ln in the organic phase were calculated from mass balance using
+the measured concentrations of Ln in the aqueous solutions before
+and after extraction.
+3.3. Modeling and statistical analysis
+Competitive extraction behavior of Ln by solvent extraction
+using commercial extractant Cyanex 272 was investigated at dif-
+ferent experimental condition. Distribution and percent extraction
+of Ln were calculated from measured metal ion concentrations.
+MATLAB R2010a program was used to develop the curve ﬁtting
+models. Interactive curve ﬁtting procedure was used to predict
+and understand validity of the models. A set of best ﬁt parameters
+were estimated using nonlinear least squares method, trust-region
+algorithms and LAR robust method for performing the minimiza-
+tion of the objective function given by the sum of squares due to
+error (SSE) P
+ie2
+i , for each model and individual curve of the respec-
+tive model. The error (e) is the difference between the observed
+and predicted responses for percent metal extraction (E). The pre-
+dicted responses are two dimensionally (2D) ﬁtted values obtained
+by evaluating the best ﬁt equation at the observed values of inde-
+pendent variable: i.e. aqueous phase equilibrium pH/organic Cya-
+nex 272 concentration. The asymptotic standard error values (SE)
+were also computed for each best ﬁt parameter. The 95% conﬁ-
+dence interval value was calculated for each case.
+The results obtained by experiment and calculated data from
+the model were analyzed and classiﬁed, using hierarchical cluster
+analysis. SYSSTAT 12 program was used for statistical analysis
+purposes. The objective of cluster analysis (CA) is to sort samples
+(elements) into groups of (dis)similar characteristics (properties
+or descriptors). The SYSSTAT 12 program was used for dendro-
+gram generation purpose. The dendrograms were generated by
+the use of hierarchical cluster analysis method, using Single link-
+age and Euclidian distance analysis procedure to classify the lan-
+thanides depending upon their extraction behavior.
+4. Results and discussion
+4.1. Metal extraction isotherm and equilibrium pH
+The extraction of Ln from perchloric acid aqueous phase was
+studied using 0.5 M Cyanex 272 in the equilibrium pH range of
+0.50–4.00. The effect of equilibrium pH on the extraction of lantha-
+nides with respect to radius of each element is shown in Fig. 1.
+Based on these conditions the lanthanides can be separated into
+four groups. Percent extraction increases remarkably from 39.96%
+to 99.16%, 29.43% to 99.51%, and 15.09% to 99.30% with increasing
+equilibrium pH from 0.90 to 4.00 in the aqueous phase, respec-
+tively for Lu, Yb and Tm. The extractability of Er, Ho, Dy and Tb in-
+creases from 26.20% to 99.16%, 15.75% to 99.46%, 10.47% to 99.31%
+and 6.56% to 99.30%, respectively, with increasing aqueous phase
+equilibrium pH from 1.25 to 4.00. Similarly the extractability of
+Gd, Eu and Sm increases from 18.85% to 99.09%, 12.00% to
+99.40%, and 16.67% to 99.19 %, respectively, as aqueous phase equi-
+librium pH increased from 1.50 to 4.00. Finally, for Nd, Pr and Ce
+percent extraction increased from 14.02% to 99.47%, 13.16% to
+99.15%, and 11.11% to 99.28%, respectively, as aqueous phase
+B. Swain, E.O. Otu / Separation and Puriﬁcation Technology 83 (2011) 82–90
+83
+
+equilibrium pH increased from 1.75 to 4.0. Lanthanum exhibits a
+signiﬁcantly different extraction isotherm than the other elements
+of the Ln series with respect to aqueous phase equilibrium pH. In
+the pH range 2.00–4.00 its extractability increased from 11.60%
+to 99.21%. If quantitative extraction of lanthanides is contem-
+plated, the whole series can be divided into four different groups
+(tetrads) [25,26], which are individually as well as group-wise
+diagonally related with equilibrium pH. The distribution ratio
+shows a diagonal relationship with respect to equilibrium pH as
+well as radius of the lanthanides. A model to validate the diagonal
+relationship is presented and discussed below.
+4.2. Metal extractability behavior and modeling with respect to
+equilibrium pH
+The percent Ln extracted as a function of aqueous phase equilib-
+rium pH exhibits a truncated sigmoid-shaped trend with an insig-
+niﬁcant lower portion. A nonlinear modiﬁed sigmoid function was
+proposed to predict percent extracted, E, in terms of equilibrium
+pHaq as given in Eq. (7):
+E ¼ 100  A1 exppH=B1
+ð7Þ
+The unstructured parameters A1 and B1 were estimated by a
+multivariate nonlinear regression analysis using Trust-Region algo-
+rithms [27,28]. pHaq is the aqueous phase equilibrium pH and E is
+the percent Ln extracted. In the aqueous phase equilibrium pH
+range from 0.9 to 4.0, the percentage of lanthanides extracted
+was predicted and compared with experimental values. The pre-
+dicted and observed results were compared graphically by plotting
+E versus pHaq as shown in Fig. 2. The curves were generated using
+estimated parameters in the generic model equation. An interac-
+tive curve ﬁtting procedure was used to predict and understand
+the parameters A1 and B1. The model parameters such as SSE, R2,
+RMSE and adjusted-R2 were analyzed by aforementioned methods.
+The parameters estimated by the above method are given in
+Table 1a and the model shown by the lines in Fig. 2.
+Linear regression at 95% conﬁdence interval for dependencies of
+log D versus equilibrium pH was analyzed using the said MATLAB
+program. The average SSE was 0.046, average R2 was 0.99, average
+RMSE was 0.083 and average adjusted-R2 was about 0.99. Both the
+average and individual R2 and adjusted-R2 values were about 0.99
+for all Ln. The minimal SSE and RMSE values indicate good ﬁt of the
+linear dependencies of log D on equilibrium pH. The average slope
+values were 2.7. The slope values represent the exchange ratio for
+H+ ion with respect to each lanthanide element. According to Eq.
+(3), if the extraction were to occur by a simple cation exchange
+mechanism, the plot of log D versus aqueous phase equilibrium
+pH should be straight line with slope equal to 3 (i.e., the extraction
+should occur with the exchange of three moles of H+ for one mole
+of each Ln element; the lanthanides should exist predominantly in
+the +3 state under the conditions of the extraction). The experi-
+mental results indicate an ion-exchange mechanism.
+4.3. Extraction isotherm and Cyanex 272 concentration
+Competitive extraction of Ln from perchloric acid aqueous
+phase was studied varying the concentration of Cyanex 272 in
+the range 0.05–1 M at different but constant aqueous phase equi-
+librium pH (namely 1.25, 1.50, 1.75, 2.00, 2.25 and 2.50). Fig. 3
+shows the percent lanthanides extraction with respect to different
+Cyanex 272 concentrations and aqueous phase equilibrium pH and
+reveals two basic grouping of the lanthanides into light and heavy.
+As Cyanex 272 concentration varies at constant aqueous phase
+equilibrium pH percent extraction increases; similarly when aque-
+ous phase equilibrium pH increases at constant Cyanex 272 con-
+centration the percent Ln extraction increases in a consistent
+pattern. At pH 1.75 extractability of the heavy lanthanides consis-
+tently increased with increase in Cyanex 272 concentration. The
+percent extraction increased remarkably from 49.49% to 98.76%,
+37.85% to 99.13%, and 15.83% to 98.72% for Lu, Yb and Tm, respec-
+tively, when the Cyanex 272 concentration increased from 0.05 to
+1 M at equilibrium pH of 1.75. For the light lanthanides, there is a
+strong competition at lower pH and lower Cyanex 272 concentra-
+tion which is not the case at higher Cyanex 272 concentration and
+higher equilibrium pH. A sudden bump at 0.1 M Cyanex 272 and
+trough at 0.25 M Cyanex 272 is consistent for all the equilibrium
+pH studied. This could indicate a change in composition of the ex-
+tracted species. A discussion on extraction mechanism is presented
+below.
+4.4. Metal extractability behavior and modeling with respect to Cyanex
+272 concentration
+Percent Ln extraction at aqueous phase equilibrium pH of 1.75
+with varying Cyanex 272 concentration exhibits an exponential in-
+crease. A nonlinear modiﬁed sigmoid function was proposed to
+predict E in terms of Cyanex 272 concentration:
+0
+20
+40
+60
+80
+100
+0.8
+0.9
+1.0
+1.1
+1.2
+0
+1
+2
+3
+4
+%, Extraction
+(Radius)-1
+-1
+x102, pm
+Equilibrium pH
+La
+Ce
+Pr
+Nd
+Sm
+Eu
+Gd
+Tb
+Dy
+Ho
+Er
+Tm
+Yb
+Lu
+Fig. 1. Effect of equilibrium pH on percent extraction of lanthanides. Experimental
+condition: 0.1 g/L of each Ln, 0.5 M of Cyanex 272, aqueous/organic phase volume
+ratio = 1.
+1
+2
+3
+4
+0
+10
+20
+30
+40
+50
+60
+70
+80
+90
+100
+Equilibrium pH
+%, Extraction
+La
+  La
+Ce
+  Ce
+Pr
+  Pr
+Nd
+  Nd
+Sm
+  Sm
+Eu
+  Eu
+Gd
+  Gd
+Tb
+  Tb
+Dy
+  Dy
+Ho
+  Ho
+Er
+  Er
+Tm
+  Tm
+Yb
+  Yb
+Lu
+  Lu
+Fig. 2. Extraction of Ln at different equilibrium pH values; the lines are the best
+ﬁtted line generated by model equation and points are experimental results.
+Experimental condition: 0.1 g/L of each Ln, 0.5 M of Cyanex 272, aqueous/organic
+phase volume ratio = 1.
+84
+B. Swain, E.O. Otu / Separation and Puriﬁcation Technology 83 (2011) 82–90
+
+E ¼ 100  A2 exp½Cyanex 272=B2
+ð8Þ
+The unstructured parameters A2 and B2 were estimated by a
+multivariate nonlinear regression analysis using Trust-Region algo-
+rithms [27,28]. [Cyanex 272]org is the initial concentration of Cya-
+nex 272 in the organic solution and E is percent extraction. In the
+Cyanex 272 concentration range 0.05–1 M the predicted percent
+extraction was compared to experimental values. The plot of E ver-
+sus predicted and experimental results are shown in Fig. 4. The
+curves were generated using MATLAB R2010a program as
+mentioned above. The parameters estimated by this method are gi-
+ven in Table 1b and the model shown by the lines in Fig. 4. The ran-
+dom patterns of the residuals indicate that the model is reasonably
+free of systematic errors. The efﬁcient use of Cyanex 272 for quan-
+titative extraction of lanthanides can be predicted by a suitable
+compromise between maximum metal or group of metals needed
+to be separated and minimum consumption of extractant.
+Linear regression at 95% conﬁdence interval for dependencies of
+log D versus log [Cyanex 272] gave average SSE of 0.062, average R2
+of 0.95, average RMSE of 0.143 and average adjusted-R2 of about
+0.90. The average and individual R2 and adjusted-R2, the minimal
+SSE and RMSE values indicate that the linear dependencies of log
+D on log [Cyanex 272] are well correlated. The slope values of
+the linear regressed lines were 0.7, 0.6, 0.7, 1.1, 1.8, 0.8, 0.8, 2.6,
+2.6, 2.6, 2.5, 2.0, 1.8 and 1.4 for La, Ce, Pr, Nd, Sm, Eu, Gd, Tb, Dy,
+Ho, Er, Tm, Yb and Lu, respectively. According to Eq. (3), the slope
+value of log D versus log [Cyanex 272] plot represents the mole ra-
+tio of Cyanex 272 to Ln in the extracted complex. In this case of
+competitive extraction, for the heavy lanthanides (Tb, Dy, Ho, Er,
+Tm, Yb and Lu) the slopes are between 2.00 and 2.60 and much
+lower for the light lanthanides. The slope analysis results indicate
+Table 1
+Estimated model parameters and goodness of ﬁt for lanthanides extraction at (a) different equilibrium pH values and 0.5 M of Cyanex 272, (b) different Cyanex 272
+concentrations at equilibrium pH of 1.75 and (c) simultaneous variation of Cyanex 272 concentration and equilibrium pH.
+Table 1a
+Table 1b
+Table 1c
+Ln
+A ± SE
+B ± SE
+Goodness of ﬁt
+A1 ± SE
+B1 ± SE
+Goodness of ﬁt
+A2 ± SE
+B2 ± SE
+Goodness of ﬁt
+SSE
+R2
+RMSE Adj-R2
+SSE
+R2
+RMSE Adj-R2
+SSE
+R2
+RMSE Adj-R2
+La
+7812 ± 20938
+1.92 ± 1
+37 0.99 4.3
+0.99
+99 ± 14
+0.10 ± 0.24
+1
+0.96
+1.2
+0.93
+209.6 ± 365
+55.07 ± 48
+851 0.53 17
+0.37
+Ce
+7557 ± 17228
+2.20 ± 1 218 0.96 7.4
+0.95
+99 ± 8
+0.13 ± 0.14
+9
+0.89
+2.2
+0.83
+436.6 ± 479 14.37 ± 63
+1467 0.74 22
+0.65
+Pr
+2161 ± 3019
+1.77 ± 1 522 0.93 9.3
+0.92
+99 ± 8
+0.26 ± 0.18
+12
+0.95
+2.4
+0.93
+471.7 ± 449
+5.39 ± 59
+1291 0.79 21
+0.72
+Nd
+16930 ± 33320
+2.74 ± 1 134 0.97 5.2
+0.97
+101 ± 2
+0.33 ± 0.03
+0 1.00
+0.5
+1.00
+499.3 ± 429
+1.08 ± 556 1178 0.82
+20
+0.76
+Sm
+3197 ± 2626
+2.38 ± 1 424 0.97 6.5
+0.97
+106 ± 40
+0.93 ± 1.01
+182
+0.91
+9.6
+0.87
+565.6 ± 549
+11.94 ± 72
+1930 0.78 25
+0.71
+Eu
+16550 ± 31010
+3.10 ± 1 397 0.96 7.5
+0.95
+110 ± 49
+1.44 ± 1.48
+224
+0.93
+10
+0.90
+570.8 ± 488
+14.44 ± 64
+1526 0.82 23
+0.76
+Gd
+4608 ± 5356
+2.63 ± 1
+360 0.96 6.7
+0.96
+110 ± 45
+1.47 ± 1.40
+195
+0.94
+9.9
+0.91
+568.1 ± 468
+14.45 ± 64
+1298 0.84 21
+0.79
+Tb
+3724 ± 4025
+2.70 ± 1 914 0.95 8.7
+0.94
+118 ± 71
+2.74 ± 3.19
+318
+0.94 12
+0.92
+578.7 ± 233
+21.18 ± 30
+171 0.94
+9
+0.91
+Dy
+10690 ± 12870
+3.58 ± 1 469 0.96 6.3
+0.96
+120 ± 64
+3.41 ± 3.45
+223
+0.96
+10
+0.94
+552.5 ± 419
+23.54 ± 42
+264 0.96
+9
+0.95
+Ho
+14230 ± 12227 3.85 ± 1 174 0.98 3.8
+0.98
+121 ± 43
+3.90 ± 2.59
+90
+0.98
+6.7
+0.98
+567.7 ± 203
+27.19 ± 26
+349 0.95 11
+0.94
+Er
+5878 ± 5852
+3.54 ± 1 174 0.98 3.8
+0.98
+125 ± 19
+5.30 ± 1.48
+13 1.00
+2.5
+1.00
+559.9 ± 294
+29.42 ± 38
+554 0.92 14
+0.9
+Tm
+2609 ± 1956
+3.37 ± 1 612 0.95 6.6
+0.95
+163 ± 85
+13.68 ± 8.07
+87
+0.98
+5.4
+0.98
+493.1 ± 377
+28.69 ± 49
+909 0.85 17
+0.8
+Yb
+5059 ± 3100
+4.39 ± 1 497 0.95 5.8
+0.94
+236 ± 139 26.72 ± 8.73
+14
+0.99
+2.2
+0.99
+402.1 ± 455
+25.48 ± 59
+1324 0.72 21
+0.63
+Lu
+5107 ± 2745
+4.67 ± 1
+86 0.98 2.4
+0.97
+246 ± 157 31.69 ± 12.08
+11
+0.99
+1.9
+0.99
+343 ± 433
+21.69 ± 57
+1201 0.68
+20
+0.57
+0
+20
+40
+60
+80
+100
+1.2
+1.4
+1.6
+1.82.02.2
+2.4
+2.6
+0.0
+0.2
+0.4
+0.6
+0.8
+1.0
+%, Extraction
+Equilibrium pH
+[Cyanex 272], M
+La
+Ce
+Pr
+Nd
+Sm
+Eu
+Gd
+Tb
+Dy
+Ho
+Er
+Tm
+Yb
+Lu
+0
+20
+40
+60
+80
+100
+0.8
+0.9
+1.0
+1.1
+1.2
+0.0
+0.2
+0.4
+0.6
+0.8
+1.0
+%, Extraction
+(Radius)-1
+-1
+x102, pm
+[Cyanex 272], M
+La
+Ce
+Pr
+Nd
+Sm
+Eu
+Gd
+Tb
+Dy
+Ho
+Er
+Tm
+Yb
+Lu
+(b)
+(a)
+Fig. 3. Effect of [Cyanex 272] on (a) percent extraction lanthanides with respect to
+equilibrium pH, (b) percent extraction of lanthanides with respect to radius of Ln.
+Experimental condition: 0.1 g/L of each Ln, aqueous/organic phase volume ratio = 1.
+0
+0.2
+0.4
+0.6
+0.8
+1
+1.2
+0
+10
+20
+30
+40
+50
+60
+70
+80
+90
+100
+[Cyanex 272], M at pH 1.75
+%, Extraction
+La
+  La
+Ce
+  ce
+Pr
+  Pr
+Nd
+  Nd
+Sm
+  Sm
+Eu
+  Eu
+Gd
+  Gd
+Tb
+  Tb
+Dy
+  Dy
+Ho
+  Ho
+Er
+  Er
+Tm
+  Tm
+Yb
+  Yb
+Lu
+  Lu
+(a)
+Fig. 4. Extraction of Ln at different concentrations of Cyanex 272. Experimental
+condition: 0.1 g/L of each Ln, equilibrium pH = 1.75; aqueous/organic phase volume
+ratio = 1.The lines are the best ﬁtted line generated by model equation and points
+are experimental results.
+B. Swain, E.O. Otu / Separation and Puriﬁcation Technology 83 (2011) 82–90
+85
+
+that the mechanism of extraction of the light lanthanides is not
+simple perhaps due to low extractability from the 1.75 aqueous
+phase equilibrium pH with 0.5 M Cyanex 272.
+From the extraction isotherms, Figs. 2 and 4, it is reasonable to
+expect that one equilibrium pH or only one extractant concentra-
+tion analysis/investigation is not adequate enough to explain the
+kind of mechanism involved as the elements in the series exhibit
+varying extractabilities. Hence an extensive study of the extraction
+of lanthanides with varying concentrations of Cyanex 272 (0.05,
+0.1, 0.25, 0.5 and 1 M) at different equilibrium pH’s (1.25, 1.50,
+1.75, 2.00, 2.25 and 2.50) was investigated. All the results were
+analyzed in terms of log D versus log pH and/or log D versus log
+[Cyanex 272] and presented below.
+4.5. Determination of the nature of the extracted complex for
+lanthanides
+As discussed above (Fig. 3a), two trends were observed for dis-
+tribution coefﬁcients in the lower (0.05–0.25 M) and higher (0.25–
+1 M) extractant concentration ranges, where there is limited and
+excess extractant available. It could be reasonably presumed that
+at lower extractant concentration competition for extraction will
+be very high. Conversely, at higher extractant concentration com-
+petition for extraction will be relatively low. The log D versus log
+[Cyanex 272] trends are different and dependent on Cyanex 272
+concentration for a certain equilibrium pH. Analysis of log D versus
+log [Cyanex 272], has to be divided into two parts as well, i.e. low
+and high extractant concentration regions. Fig. 5 shows represen-
+tative dependencies of log D versus log [Cyanex 272] at equilib-
+rium pH 1.25, 1.75 and 2.50 in two different sets. Depending
+upon Cyanex 272 and equilibrium pH, the linear regressed lines
+are different or similar, with respect to dis(similar) groups or ele-
+ments extraction. Hence, two sets of log–log plot are shown for
+each equilibrium pH. A thorough analysis for all equilibrium pH
+investigated revealed an interesting complimentary relationship
+between lower to higher pH and light lanthanides to heavy lantha-
+nides (as exempliﬁed in Fig. 5). At lower equilibrium pH of 1.25, Lu,
+Yb, Tm are extracted at all Cyanex 272 concentrations; and show
+log D versus log [Cyanex 2727] slope values around 1.5. For the
+same equilibrium pH 1.25 the rest of the elements are extracted
+appreciably only at relatively higher Cyanex 272 concentrations
+and there show a gradual decrease in slope values from Er(III)
+through Pr(III) (slope 1.45–0.81). At equilibrium pH of 1.75 the
+heavy Ln (Tb–Lu) are extracted at all Cyanex 272 concentrations,
+showing slope values from 2.20 to 2.35 from Tm(III) to Tb(III) with
+exception of Yb(III) and Lu(III) which had slopes 1.75 and 1.44,
+respectively. For the same equilibrium pH 1.75 the light Ln are ex-
+tracted but the effective extraction range was different at higher
+pH=2.50
+logD
+logD
+logD
+-1.0
+-0.5
+0.0
+0.5
+1.0
+1.5
+2.0
+2.5
+3.0
+pH=2.50
+logD
+logD
+logD
+-1.0
+-0.5
+0.0
+0.5
+1.0
+1.5
+2.0
+2.5
+log[Cyanex 272]equil.
+-1.6
+-1.2
+-0.8
+-0.4
+0.0
+0.4
+-2.0
+-1.5
+-1.0
+-0.5
+0.0
+0.5
+1.0
+pH= 1.75
+-3
+-2
+-1
+0
+1
+2
+pH= 1.75
+-1.5
+-1.0
+-0.5
+0.0
+0.5
+log[Cyanex 272]equil.
+-0.6
+-0.4
+-0.2
+0.0
+-1.8
+-1.6
+-1.4
+-1.2
+-1.0
+-0.8
+-0.6
+-0.4
+-0.2
+0.0
+0.2
+La
+Ce
+Pr
+Nd
+Sm
+Eu
+Gd
+Tb
+Dy
+Ho
+Er
+Tm
+Yb
+Lu
+pH= 1.25
+pH= 1.25
+Fig. 5. log D versus log [Cyanex 272] at different pH values. Experimental condition: 0.1 g/L of Ln and pH values mentioned in the legend.
+86
+B. Swain, E.O. Otu / Separation and Puriﬁcation Technology 83 (2011) 82–90
+
+Cyanex 272 concentrations and the log D versus log [Cyanex 272]
+showed a gradual decrease in slope values from Gd(III) through
+Pr(III) (slope 1.95–0.55) with the exception of La(III) and Ce(III).
+At higher equilibrium pH of 2.50 all Ln are extracted at all Cyanex
+272 concentrations, except La(III) and Ce(III). For other equilibrium
+pH like 1.50, 2.00 and 2.25, a similar kind of complimentary rela-
+tionship between light and heavy Ln was observed.
+The nature of this competition could be related to the effective
+nuclear charge (electric ﬁeld) of the lanthanide ions. Thus, the ¶(log
+D)/¶(log [Cyanex 272]) trend with respect to atomic number of the
+lanthanides was analyzed in three different ways: (i) at lower
+extractant concentration or stronger competitive extraction, (ii)
+at higher extractant concentration or weaker competitive extrac-
+tion and (iii) border line between (i) and (ii). Fig. 6a shows the
+slope values for ¶(log D)/¶(log [Cyanex 272]) versus 1/r at different
+equilibrium pH (1.25, 1.50, 1.75, 2.00, 2.25 and 2.50). At lower
+equilibrium pH (1.25 and 1.50) and lower Cyanex 272 concentra-
+tion where there is strong competition among lanthanides, almost
+all light Ln extraction were suppressed and heavier lanthanides
+were extracted, but the results are inconsistent. At equilibrium
+pH 2.00 the slopes for ¶(log D)/¶(log ([Cyanex 272])) were around
+2 for light lanthanides but were about 2.5–3 for heavy lanthanides.
+At equilibrium pH 2.25 the slopes for ¶(log D)/¶(log ([Cyanex
+272])) gradually increased from 0.30 to 2.30 for light lanthanides.
+At equilibrium pH 2.50 the slopes for ¶(log D)/¶(log [Cyanex
+272]) increased from 1.88 to 2.50 from La to Tm, then decreased
+to 2.38. Also, Fig. 6a shows ¶(log D)/¶log [Cyanex 272]) with re-
+spect to Ln radius and a clear quartet grouping for the range of
+equilibrium pH. Hence depending on the Cyanex 272 concentra-
+tion and equilibrium pH the reaction mechanism varies even with-
+in
+the
+light
+and
+heavier
+lanthanides.
+The heavy
+and
+light
+lanthanides can each be further divided into two subgroups
+[25,26].
+The m and n values in Eq. (3) indicate whether dimeric or mono-
+meric Cyanex 272 species are forming complexes with the lantha-
+nides. When n is greater than m, this indicates involvement of
+monomeric Cyanex 272 and when n is lower than m dimeric Cya-
+nex 272 species are involvement in complex formation. Fig. 6b
+shows dependencies of ¶(log D)/¶(log (pH)) with respect to radius
+of lanthanides at different concentrations of Cyanex 272. At lower
+Cyanex 272 concentration (0.05, 0.1 and 0.25 M) the slope is less
+than unity for lighter lanthanides indicating that when strong com-
+petition exists the dimeric Cyanex 272 forms complexes with light-
+er lanthanides. In the same Cyanex 272 concentration range, the
+slope values for heavier lanthanides are between 1 and 2.5, indicat-
+ing that monomeric Cyanex species form complexes with the hea-
+vier and better extracted lanthanides when there is strong
+competition. At higher Cyanex 272 concentrations (0.5 and 1 M),
+(¶(log D)/¶(log pH) with respect to radius again reveals four differ-
+ent groups for the lanthanides. In this case the slope increased
+from La to Tb and then decreased. The increasing slope for ¶(log
+D)/¶(log pH) indicates formation of complexes involving dimeric
+Cyanex 272 species and the decreasing slope indicates formation
+of complexes involving monomeric Cyanex 272 species.
+4.6. Extraction mechanism
+From the foregoing discussion, the cation exchange mechanism
+is controlled by two important factors, aqueous phase equilibrium
+pH and Cyanex 272 concentration. The following scenarios can ex-
+plain the cation-exchange mechanism depending on equilibrium
+condition.
+4.6.1. Scene I, Lower [H+], Higher [Cyanex 272]
+Lower equilibrium [H+] was achieved by adding 5 M NH4OH.
+The NH4OH cannot substitute the (P–O–H) bond or cannot break
+the hydrogen bonding that exists for dimeric Cyanex 272. Hence,
+at lower equilibrium [H+] and higher [Cyanex 272], where there
+is no opportunity to break hydrogen bonding, Cyanex 272 exists
+predominantly as a dimer [29]. The extraction reaction can be writ-
+ten as [30]:
+Mnþ
+aq þ nðHLÞ2;org 
+k ½MðHLÞnorg þ nHþ
+aq
+ð9Þ
+At equilibrium pH of 2.25 and 2.50, ¶(log D)/¶(log [Cyanex 272])
+slopes for Gd(III), Eu(III), Sm(III), and Nd(III) was about 2.5. At Cya-
+nex 272 concentrations 0.5 and 1 M, the ¶(log D)/¶(log pH) slopes
+for Gd(III), Eu(III), Sm(III), and Nd(III) was about 2.5. At equilibrium
+pH of 1.75 and 2.00, ¶(log D)/¶(log [Cyanex 272]) slopes for Tb(III),
+Dy(III), Ho(III), and Er(III) was about 2.5. At Cyanex 272 concentra-
+tions 0.5 and 1 M, the ¶(log D)/¶(log pH) slopes for Tb(III), Dy(III),
+Ho(III), and Er(III) was about 3.00. Ideally and from stoichiometry
+1/r, pm-1
+0.008
+0.009
+0.010
+0.011
+d(log D)/d(log [Cyanex 272])
+0.0
+0.5
+1.0
+1.5
+2.0
+2.5
+3.0
+pH 1.25
+pH 1.50
+pH 1.75
+pH  2.00
+pH  2.25
+pH  2.50
+1/r, pm-1
+0.009
+0.010
+0.011
+0.012
+d(log D)/d(pH)
+0.0
+0.5
+1.0
+1.5
+2.0
+2.5
+3.0
+0.05 M Cy 272
+0.10 M Cy 272
+0.25 M Cy 272
+0.50 M Cy 272
+1.00 M Cy 272
+scence I
+scence II
+scence IV
+scence III
+scence I
+scence II
+scence IV
+scence III
+(a)
+(b)
+Fig. 6. (a) Slopes of d(log D)/d(log[Cyanex 272]) versus radius of each Ln. Experimental condition: 0.1 g/L of each Ln; pH values are mentioned in the legend. (b) Slopes of
+d(log D)/d(equilibrium pH) versus radius of each Ln. Experimental Condition: 0.1 g/L of each Ln, [Cyanex 272] are mentioned in the legend.
+B. Swain, E.O. Otu / Separation and Puriﬁcation Technology 83 (2011) 82–90
+87
+
+the slopes for ¶(log D)/¶(log [Cyanex 272]) and ¶(log D)/¶(log pH)
+should be 3. The slopes of 2.5 support the proposed extraction
+reaction equilibrium and proposed species formation as depicted
+in Eq. (9).
+4.6.2. Scene II, Higher [H+], Higher [Cyanex 272]
+At higher equilibrium [H+] and higher [Cyanex 272], there is no
+possibility to break hydrogen bonding in dimeric Cyanex 272 from
+addition of HClO4 [29]. But, because of hard acid-hard base interac-
+tion between smaller Ln(III) and oxygen in Cyanex 272 [(Ln(III)–O–
+P)] formation of monomeric Cyanex 272 is facilitated [29]. Hence,
+there is signiﬁcantly higher monomerization of Cyanex 272 than
+in scene I. The extraction reaction can be written as [31]:
+Mnþ
+aq þ mðHLÞ2;org 
+k ½ðMLnÞðHLÞ2mnorg þ nHþ
+aq
+ð10Þ
+At equilibrium pH of 1.50, 1.75 and 2.00, ¶(log D)/¶(log [Cyanex
+272]) slopes for Tm(III), Yb(III), and Lu(III) was about 2.00. At Cya-
+nex 272 concentrations 0.1, 0.25 and 0.5 M, the ¶(log D)/¶(log pH)
+slopes for Tm(III), Yb(III), and Lu(III) was about 2.5. As in scene I, in
+an ideal system and stoichiometry, if the monomeric species were
+formed, the slopes for ¶(log D)/¶(log [Cyanex 272]) and ¶(log D)/
+¶(log pH) should be 2 and 3, respectively. The observed slopes sup-
+port the proposed extraction reaction equilibrium and proposed
+species formation as mentioned in Eq. (10).
+Borderline scenarios between scene I and scene II exist and can
+be explained as follows:
+4.6.3. Scene III, Lower [H+], Lower [Cyanex 272], (n-x<n)
+At lower H+ concentration when relatively lower amount of
+Cyanex 272 is available, dimeric Cyanex 272 is the predominant
+species forming complexes with Ln. The proposed extraction reac-
+tion can be written as [32]:
+Mnþ
+aq þ ðn  xÞðHLÞ2;org 
+k ½ðMnxÞðHLÞnxorg þ ðn  xÞHþ
+aq
+ð11Þ
+At equilibrium pH of 2.25 and 2.50, ¶(log D)/¶(log [Cyanex 272])
+slopes for Tb(III), Dy(III), and Ho(III) was about 2.0; correspond-
+ingly ¶(log D)/¶(log pH) slopes for Cyanex 272 concentrations 0.1
+and 0.25 M was about 2.00. At equilibrium pH of 1.75 and 2.00,
+¶(log D)/¶(log [Cyanex 272]) slopes for Gd(III), Eu(III), and Sm(III)
+was about 2, and ¶(log D)/¶(log pH) slopes was about 2.00. The ob-
+tained log–log slopes of 2.0 supports the proposed extraction reac-
+tion equilibrium and proposed species formation as depicted in Eq.
+(11).
+4.6.4. Scene IV, Higher [H+], lower [Cyanex 272], (m  x < m)
+The active Cyanex 272 species forming complexes with Ln is the
+monomer. The proposed extraction reaction can be written as [32]:
+Mnþ
+aq ¼ ðm  xÞðHLÞ2;org 
+k ½ðMnmþxÞðHLÞorg þ ðm  xÞHþ
+aq
+ð12Þ
+At equilibrium pH of 1.25, ¶(log D)/¶(log [Cyanex 272]) slopes
+for all Ln(III) varied between 1 and 1.5; correspondingly ¶(log D)/
+¶(log pH) slopes for Cyanex 272 concentrations 0.05 and 0.1 M
+was about twice ¶(log D)/¶(log [Cyanex 272]) slopes. At equilib-
+rium pH of 1.50, log–log slopes show similar behavior for all Ln ele-
+ments other than Tm(III), Yb(III) and Lu(III). The obtained log–log
+slopes supports the proposed extraction reaction equilibrium and
+proposed species formation as depicted in Eq. (12).
+Some slope values were not signiﬁcant, hence are not included
+in our discussion. Statistical correlation and cluster analysis was
+performed on the slope values of the o(log D)/o(log pH) and o(log
+D)/o(log [Cyanex 272]) plots at the different experimental condi-
+tions. This revealed a diagonal relationship along the series which
+can be explained by the combined mechanisms proposed in Eqs.
+(9)–(12).
+4.7. Metal extractability behavior and modeling of simultaneous
+variation in equilibrium pH and Cyanex 272 concentration
+Fig. 7a shows the extractability of lanthanides as equilibrium
+pH increased from 1.25 to 2.50 and Cyanex 272 varied from 0.05
+to 1 M. The extraction behavior was consistent and the percent
+extraction steadily increased with simultaneous increase in equi-
+librium pH and Cyanex 272 concentrations. However, for light lan-
+thanides the increase was not regular. At higher concentrations of
+Cyanex 272 the extractability of the heavy lanthanides was consis-
+tent as there was less competition, which was not the case at the
+lower Cyanex 272 concentration range.
+Percent Ln extracted was studied as a function of the Cyanex
+272 concentration as well as the aqueous phase equilibrium pH.
+A non-planar modiﬁed exponential function increasing to a maxi-
+mum of 100% was proposed to predict E as a function of [Cyanex
+272] as well as equilibrium pH as given in Eq. (13).
+E ¼ 100  A3 exp½Cyanex 272 þ pH þ B3
+ð13Þ
+The unstructured parameters A3 and B3 were estimated by a
+multivariate surface ﬁtting non-planar regression analysis using
+Trust-Region algorithms [27,28]. For Cyanex 272 concentrations
+in the range 0.05–1 M and equilibrium pH in the range 1.50–
+2.50, the percent of Ln extracted from the aqueous phase was pre-
+dicted and compared with observed values. The predicted and ob-
+served results were compared graphically by plotting E versus
+Cyanex 272 concentration versus equilibrium pH as shown in
+Fig. 7b. Though, the surface ﬁtting studies were carried out for all
+elements in the lanthanides series, only the representative data
+for Tb is presented in Fig. 7b. The non-planar surfaces were gener-
+Fig. 7. Effect of [Cyanex 272] and pH when both are varied simultaneously on (a)
+percent extraction of Ln. (b) Surface ﬁtting model for the same. Experimental
+condition: 0.1 g/L of each Ln, aqueous/organic phase volume ratio = 1.
+88
+B. Swain, E.O. Otu / Separation and Puriﬁcation Technology 83 (2011) 82–90
+
+ated using MATLAB R2010a program. Interactive Surface Fitting
+procedure was used to predict and compare each surface at differ-
+ent Cyanex 272 concentration and equilibrium pH. The set of best
+ﬁt parameters were estimated using non-planar least squares
+method, trust-region algorithms and LAR robust method for per-
+forming minimization of the objective function given by the sum
+of squares due to error (SSE). The parameters thus estimated are gi-
+ven in Table 1c. Again, the random patterns of the residuals indi-
+cate that the model is reasonably free of systematic errors.
+4.8. Validity of proposed models
+Validity of the proposed model (Eq. (7)) for dependencies of Ln
+extraction on pH was veriﬁed by ascertaining the relationship be-
+tween experimental and predicted distribution coefﬁcients. Fig. 8a
+shows that the plot of experimental versus model-predicted distri-
+bution coefﬁcient is a straight line with slope of 0.99 for all Ln.
+Within 95% conﬁdence interval, the linear regression predicted val-
+ues and calculated values are in very good agreement. The validity
+of the proposed model (Eq. (8)) for dependencies of Ln extraction
+on [Cyanex 272] was also veriﬁed. Fig. 8b shows the plot of exper-
+imental versus model-predicted distribution coefﬁcient which is
+linear with a slope of 0.8. In this case experimental and model pre-
+dicted results agree reasonably well. Hence, the models proposed
+in Eqs. (7) and (8) hold well within 95% conﬁdence interval. The
+proposed models can be used to predict percent extraction of each
+lanthanide.
+4.9. Extraction isotherms and statistical analysis
+Cluster analysis (CA) for extraction isotherm data obtained from
+equilibrium pH range 0.9 to 4.00 using 0.5 M Cyanex 272 was ana-
+lyzed by SYSSTAT 12 program. A dendogram was generated using
+above mentioned method and is depicted in Fig. 9a. A careful
+examination of the CA results and Fig. 9a reveals groupings of
+‘‘light’’ lanthanides (La, Ce, Pr, Nd, Sm, Eu and Gd) and ‘‘heavy’’ lan-
+thanides (Tb, Dy, Ho, Er, Tm, Yb and Lu). Fig. 9b shows cluster trees
+for experimental percent Ln extraction with respect to Cyanex 272
+concentration at equilibrium pH 1.75. The cluster trees in Fig. 9b
+shows both the heavy and light lanthanide groups can each be sub-
+divided into two groups. This supports our proposed mechanisms
+explained in Eqs. (9)–(12). Fig. 9c shows cluster trees for experi-
+mental percent Ln extraction with respect to 0.05, 0.1, 0.25, 0.5
+and 1 M Cyanex 272 at different equilibrium pH’s (1.25, 1.50,
+1.75, 2.00, 2.25 and 2.50). The two sub-groups within the light
+and heavy lanthanides groups are also evident in Fig. 9c. The light
+lanthanides are situated in the upper half of the diagram, with the
+elements La, Ce, Pr and Nd placed in the ﬁrst quadrant and Sm, Eu
+and Gd in the second quadrants. The heavy lanthanides are situ-
+ated in the lower half of the diagram (Fig. 9), with Tb, Dy, Ho
+and Er in the third and Tm, Yb and Lu in the fourth quadrants. By
+log D, Experimental 
+-2
+-1
+0
+1
+2
+3
+log D, Calculated 
+-2
+0
+2
+4
+La
+Ce
+Pr
+Nd
+Sm
+Eu
+Gd
+Tb
+Dy
+Ho
+Er
+Tm
+Yb
+Lu
+linear 
+regression
+confidence
+interval (95%)
+predicted
+interval
+(a)
+-4
+-2
+0
+2
+4
+log D, Calculated 
+-4
+-2
+0
+2
+4
+(b)
+Fig. 8. Agreement of model results with experimental data (a) experimental
+distribution ratio versus model predicted distribution ratio for variable equilibrium
+pH at constant 0.5 M Cyanex 272 (b) experimental distribution ratio versus model
+predicted distribution ratio for variable Cyanex 272 and constant equilibrium pH at
+1.75.
+Fig. 9. Cluster analysis for percent extraction of Ln with respect to (a) equilibrium
+pH with 0.5 M Cyanex 272, (b) [Cyanex 272] at constant equilibrium pH of 1.75 and
+(c) variable [Cyanex 272] and equilibrium pH. Experimental condition: 0.1 g/L of
+each Ln, aqueous/organic phase volume ratio = 1.
+B. Swain, E.O. Otu / Separation and Puriﬁcation Technology 83 (2011) 82–90
+89
+
+careful visual examination of the cluster analysis results it is easy
+to see from the dendrogram (Fig. 9c) that La(III) behaves differently
+from the rest of the lanthanide series. The distinct extraction
+behavior can be ascribed to the electronic conﬁguration of La3+
+([Xe] 4f0 5d0); the electron from d-orbital of La3+ forms complexes
+with p-orbital of oxygen in Cyanex 272. Whereas the rest of the
+lanthanides form complexes because of Ln–O (Oxygen from Cya-
+nex 272) f–p orbital interaction.
+5. Conclusions
+In comparison to bis-2-ethylhexylphosphoric acid (HDEPA) and
+2-ethylhexyl phenylphosphonic acid (HEHUP), bis(2,4,4-trimeth-
+ylpentyl)phosphinic acid (Cyanex 272) did not extract the lantha-
+nide elements from very acidic solutions (H3O+ > 0.5 M) [14].
+However, it exhibits excellent physical phase separation properties
+at low acid concentrations compared to the two extractants.
+Although not widely used for lanthanide elements separation, the
+present work sought not to preclude the possibility. The novelty
+of our work is that the proposed models show that it is possible
+to predict Cyanex 272 concentrations/pH values for the sequential
+extraction/separation of individual or quartets of lanthanide ele-
+ments, in a solution that contains all fourteen elements.
+The lanthanide elements could be separated into two broad
+groups, light (La–Gd) and heavy (Tb–Lu), and each group could
+be further separated into two subgroups – the tetrad26. The extrac-
+tion order for the lanthanides was La < Ce < Pr < Nd (light sub-
+group 1) < Sm < Eu < Gd (light sub-group 2) < Tb < Dy < Ho < Er
+(heavy sub-group 1) < Tm < Yb < Lu (heavy sub-group 2).
+The lanthanide series could be fractionated using Cyanex 272 as
+ligand by starting at high acidity and progressively increasing pH.
+The proposed models (which are backed with experimental data)
+reveal the existence of a characteristic diagonal relationship for
+elements in the series. The diagonal relationship is an interesting
+pattern that could be very important fundamental information in
+developing separation processes for the lanthanide elements. The
+developed models could be predictive tools for the sequential
+extraction/separation of individual or quartets of lanthanides in a
+solution that contained all the elements, within 95% conﬁdence
+level.
+Although organophorus acids used in liquid–liquid extraction
+may have consistent mechanism, the results also show that spe-
+ciﬁc stoichiometries could result based on the Cyanex 272-aqueous
+phase equilibrium pH combination. One of the challenges our mod-
+el addressed is the feasibility to quantitatively extract/separate the
+lanthanide elements from leach/soluble waste solutions.
+References
+[1] F. Dehghani, T. Wells, N.J. Cotton, N.R. Foster, Extraction and separation of
+lanthanides using dense gas CO2 modiﬁed with tributyl phosphate and di(2-
+ethyl hexyl)phosphoric acid, The Journal of Supercritical Fluids 9 (1996) 263–
+272.
+[2] D. Xue, S. Zuo, H. Ratajczak, Electronegativity and structural characteristics of
+lanthanides, Physica B: Condensed Matter 352 (2004) 99–104.
+[3] K. Murthy, R. Krupadam, Y. Anjaneyulu, Studies on the solvent extraction of
+trivalent
+lanthanides
+with
+hexaﬂuoroacetylacetone
+(HFAA)
+and
+tri-n-
+octylphosphineoxide (TOPO), Journal of Chemical Sciences 110 (1998) 83–88.
+[4] S.P. Fricker, The therapeutic application of lanthanides, Chemical Society
+Reviews 35 (2006) 524–533.
+[5] A. Bhattacharyya, P.K. Mohapatra, S.A. Ansari, D.R. Raut, V.K. Manchanda,
+Separation
+of
+trivalent
+actinides
+from
+lanthanides
+using
+hollow
+ﬁber
+supported liquid membrane containing Cyanex-301 as the carrier, Journal of
+Membrane Science 312 (2008) 1–5.
+[6] I.L. Dukov, V.M. Jordanov, Synergistic solvent extraction of lanthanides with
+mixtures
+of
+1-phenyl-3-methyl-4-benzoyl-pyrazol-5-one
+and
+aliphatic
+amines: inﬂuence of the ammonium salt ions, Monatshefte für Chemie/
+Chemical Monthly 127 (1996) 1109–1114.
+[7] S. Inoue, Q. Zhang, M. Uto, Solvent extraction of lanthanides(III) with N-p-
+Phenylbenzoyl-N-phenylhydroxylamine, Solvent Extraction and Ion Exchange
+22 (2004) 121–133.
+[8] Y. Komatsu, H. Freiser, Extraction separation of trivalent lanthanide metals
+with bis(2,4,4-trimethylpentyl) phosphoric acid, Analytica Chimica Acta 222
+(1989) 397–404.
+[9] Li Ke-an, Henry Freiser, Extraction of lanthanide metals with bis (2,4,4-
+trimethylpentyl) phosphinic acid, Solvent Extraction and Ion Exchange 4
+(1986) 739–755.
+[10] W. Li, X. Wang, H. Zhang, S. Meng, D. Li, Solvent extraction of lanthanides and
+yttrium from nitrate medium with Cyanex 925 in heptane, Journal of Chemical
+Technology & Biotechnology 82 (2007) 376–381.
+[11] J.W. Mitchel, C.V. Banks, Synergic solvent extraction of lanthanides with
+mixtures of aliphatic ﬂuorinated [beta]-diketones and organophosphorus
+donors, Talanta 19 (1972) 1157–1169.
+[12] E.O. Otu, Alan D. Westland, Liquid–liquid extraction of some MII and MIII ions
+with 2-ethylhexylhydrogenphenylphosphonate, Polyhedron 8 (1989) 1307–
+1313.
+[13] E.O. Otu, Allan D. Westland, Solvent extraction with organophosphonic mono-
+acidic esters, Solvent Extraction and Ion Exchange 8 (1990) 759–781.
+[14] D.F. Peppard, G.W. Mason, J.L. Maier, W.J. Driscoll, Fractional extraction of the
+lanthanides as their di-alkyl orthophosphates, Journal of Inorganic and
+Nuclear Chemistry 4 (1957) 334–343.
+[15] D.F. Peppard, Progress in the Science and Technology of Rare Earths, in: L.
+Eyring (Ed.), Pergamon, Oxford, Oxford, 1964, pp. 89–108.
+[16] J.S. Preston, A.C. Du Preez, Solvent extraction of the trivalent lanthanides and
+yttrium
+by
+mixtures
+of
+3,5-diisopropylsalicylic
+acid
+and
+neutral
+organophosphorus
+compounds,
+Journal
+of
+Chemical
+Technology
+&
+Biotechnology 60 (1994) 317–325.
+[17] B.S. Shaibu, M.L.P. Reddy, A. Bhattacharyya, V.K. Manchanda, Evaluation of
+Cyanex 923-coated magnetic particles for the extraction and separation of
+lanthanides and actinides from nuclear waste streams, Journal of Magnetism
+and Magnetic Materials 301 (2006) 312–318.
+[18] K. Shimojo, Solvent extraction of lanthanides into an ionic liquid containing
+N,N,N0,N0-Tetrakis(2-pyridylmethyl)ethylenediamine,
+Chemistry
+Letters
+35
+(2006) 484–485.
+[19] J. Tang, C.M. Wai, Solvent extraction of lanthanides with a crown ether
+carboxylic acid, Analytical Chemistry 58 (1986) 3233–3235.
+[20] G.M. Ritcey, A.W. Ashbrook, Solvent extraction principles and applications to
+process
+metallurgy,
+Elsevier
+Science
+Publishers
+B.V.,
+Amsterdam,
+The
+Netherlands, 1984.
+[21] N.B. Devi, K.C. Nathsarma, V. Chakravortty, Separation of divalent manganese
+and cobalt ions from sulphate solutions using sodium salts of D2EHPA, PC 88A
+and Cyanex 272, Hydrometallurgy 54 (2000) 117–131.
+[22] B. Swain, J. Jeong, J. Lee, G.-H. Lee, Separation of cobalt and lithium from mixed
+sulphate solution using Na–Cyanex 272, Hydrometallurgy 84 (2006) 130–138.
+[23] B. Swain, J. Jeong, J.-c. Lee, G.-H. Lee, Development of process ﬂow sheet for
+recovery of high pure cobalt from sulfate leach liquor of LIB industry waste: a
+mathematical model correlation to predict optimum operational conditions,
+Separation and Puriﬁcation Technology 63 (2008) 360–369.
+[24] E.O. Otu, The thermodynamics of synergistic extraction of bismuth by 2-
+ethylhexyl phenylphosphonic acid and micelles of dinonyl naphthalene
+sulfonic acid, Thermochimica Acta 329 (1999) 117–121.
+[25] I. Fidelis, S. Siekierski, The inﬂuence of enthalpy and entropy on the separation
+factor of the lanthanides in the HEHUP–HNO3 system, Journal of Inorganic and
+Nuclear Chemistry 29 (1967) 2629–2635.
+[26] D.F. Peppard, G.W. Mason, S. Lewey, A tetrad effect in the liquid-liquid
+extraction ordering of lanthanides(III), Journal of Inorganic and Nuclear
+Chemistry 7 (1969) 2271–2272.
+[27] W.S.
+Cleveland,
+Robust
+locally
+weighted
+regression
+and
+smoothing
+scatterplots, Journal of American Statistical Association 74 (1979) 829–836.
+[28] W.S. Cleveland, S.J. Devlin, Locally weighted regression: an approach to
+regression analysis by local ﬁtting, Journal of American Statistical Association
+83 (1988) 596–610.
+[29] K.C. Sole, J.B. Hiskey, Solvent extraction of copper by Cyanex 272, Cyanex 302
+and Cyanex 301, Hydrometallurgy 37 (1995) 129–147.
+[30] M.I. Saleh, M.F. Bari, B. Saad, Solvent extraction of lanthanum(III) from acidic
+nitrate-acetato medium by Cyanex 272 in toluene, Hydrometallurgy 63 (2002)
+75–84.
+[31] R.-S. Juang, S.-H. Lee, Analysis of the transport rates of Europium(III) across an
+organophosphinic acid supported liquid membrane, Journal of Membrane
+Science 110 (1996) 13–23.
+[32] A. Bhattacharyya, P.K. Mohapatra, V.K. Manchanda, Separation of Am3+ and
+Eu3+
+using
+an
+extraction
+chromatographic
+resin
+containing
+bis(2,4,4-
+trimethylpentyl)dithiophosphinic acid as the stationary phase, Journal of
+Chromatography A 1123 (2006) 26–30.
+90
+B. Swain, E.O. Otu / Separation and Puriﬁcation Technology 83 (2011) 82–90

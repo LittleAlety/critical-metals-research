@@ -1,0 +1,20 @@
+Accepted Manuscript
+ 
+16 
+though the effect cannot be fully understood from these observations. Previous reports have 
+indicated that different extraction species occur in different diluents,[35] and Yaita et al. showed 
+the extracted species of monomer and dimer and M-TODGA with large number of nitrates.[10] 
+To explain the trans-Ln patterns seen in Fig. 8, the extracted species of Ln-TODGA must be 
+studied in detail using a variety spectroscopic and thermochemical methods.   
+Conclusion 
+Diglycolamide extractants with 12 different arrangements of alkyl groups have been investigated 
+for solvent extraction of f-elements in six different diluents. TMDGA, TEDGA, and TPDGA, 
+which are highly water soluble, and TODGA, TDDGA, TDdDGA, and TEHDGA, which are very 
+soluble in n-dodecane, can be used for solvent extraction in HNO3 and n-dodecane systems. 
+Studies of the masking effect of the three water-miscible DGAs indicate that TEDGA is the very 
+effective aqueous complexing reagent. Loading capacity studies of four DGA show that TDdDGA 
+has the highest lanthanide loading capacity. The D values of actinide ions decreased gradually with 
+the number of carbon atoms in the amide groups of. TEHDGA and DMDPDGA with branched 
+alkyl chain and asymmetric alkyl-phenyl amide groups, respectively, have relatively low D values 
+compared to the DGA with normal alkyl chains. Ln extractions were also performed in which it 
+Downloaded by [University of Nebraska, Lincoln] at 06:38 19 September 2015 

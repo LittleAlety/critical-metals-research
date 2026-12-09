@@ -1,0 +1,23 @@
+Chapter 6 
+161 
+ 
+6.2. Effect of γ- radiation on the extraction of trivalent metal ions  
+The radiation stability of UDGAs was studied by irradiating the neat extractants to 
+various dose levels of γ-radiation. The irradiated UDGAs were diluted with n-dodecane, and 
+the distribution ratio of Am(III) was measured to assess the degree of degradation in the 
+solvent. Figure 6.1 and 6.2 shows the variation in the distribution ratio of Am(III) (DAm(III)) in 
+irradiated DEHDODGA, and D3DODGA and D3DEHDGAs respectively as a function of 
+absorbed dose. DAm(III) decreased with increase in absorbed dose, indicating the degradation 
+of UDGAs during  γ-irradiation. The DAm(III) decreased rapidly from ~300 to 71 with the 
+increase of absorbed dose from 0 kGy to 50 kGy in the case of DEHDODGA (Figure 6.1). 
+However, the change in DAm(III)  is negligible thereafter up to 1000 kGy. Though DAm(III) 
+values decreased with increase in the absorbed dose in the case of D3DODGA and 
+D3DEHDGA, they are sufficient enough (183 and 79 respectively) for the process 
+applications. To assess the influence of diluent n-dodecane and nitric acid on the radiolytic 
+degradation of  DEHDODGA, equal volume of 0.1 M DEHDODGA in n-dodecane together 
+with 3 M nitric acid was irradiated to various absorbed doses. Prior to the irradiation, the 
+organic phase was pre-equilibrated with 3 M nitric acid. The results on the variation in the 
+DAm(III) in the irradiated 0.1 M DEHDODGA/n-dodecane are shown in figure 6.3. It is 
+observed that the DAm(III) decreased with the increase of absorbed dose in this case also. It is 
+interesting to compare the DAm(III) observed when DEHDODGA irradiated alone (figure 6.1) 
+and that irradiated in the presence of n-dodecane (0.1 M solution) and nitric acid (figure 6.3). 

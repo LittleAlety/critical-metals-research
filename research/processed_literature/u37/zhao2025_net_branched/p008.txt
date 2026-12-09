@@ -1,0 +1,118 @@
+incorporation of alkyl branching in diglycolamide derivatives: DFT validation of 
+experimental results, New J. Chem. 46 (2022) 18543–18550.
+[32] J.P. Perdew, Erratum: density-functional approximation for the correlation energy 
+of the inhomogeneous electron gas, Phys. Rev. B 34 (1986), 7406–7406.
+[33] M.J. Frisch, G. Trucks, H.B. Schlegel, Gaussian 16 Revision B. 01, Gaussian Inc, 
+Wallingford CT, 2016.
+[34] R. Nityananda, P. Hohenberg, W. Kohn, Inhomogeneous electron gas, Reson 22 
+(2017) 809–811.
+[35] C. Lee, W. Yang, R.G. Parr, Development of the Colle-Salvetti correlation-energy 
+formula into a functional of the electron density, Phys. Rev. B 37 (1988) 785–789.
+[36] A.D. Becke, Density functional thermochemistry. III. The role of exact exchange, 
+J. Chem. Phys. 98 (1993).
+[37] W. Küchle, M. Dolg, H. Stoll, H. Preuss, Energy-adjusted pseudopotentials for the 
+actinides. Parameter sets and test calculations for thorium and thorium monoxide, 
+J. Chem. Phys. 100 (1994) 7535–7542.
+[38] X. Cao, M. Dolg, Segmented contraction scheme for small-core lanthanide 
+pseudopotential basis sets, J. Mol. Struct.: THEOCHEM 581 (2002) 139–147.
+[39] X. Cao, New basis sets for lanthanide and actinide energy-consistent small-core 
+pseudopotentials, J. Chin. Chem. Soc. (Taipei, Taiwan) 50 (2003) 665–676.
+[40] A.J. Bridgeman, G. Cavigliasso, L.R. Ireland, J. Rothery, The Mayer bond order as a 
+tool in inorganic chemistry, J. Chem. Soc. Dalton Trans. (2001) 2095–2108.
+[41] R.F.W. Bader, A quantum theory of molecular structure and its applications, Chem. 
+Rev. 91 (1991) 893–928.
+[42] R.F.W. Bader, A bond path: a universal indicator of bonded interactions, J. Phys. 
+Chem. A 102 (1998) 7314–7323.
+[43] T. Lu, F. Chen, Multiwfn: a multifunctional wavefunction analyzer, J. Comput. 
+Chem. 33 (2012) 580–592.
+[44] H.-B. Zhao, M. Zheng, G. Schreckenbach, Q.-J. Pan, Could new U(ii) complexes be 
+accessible via tuning hybrid heterocalix[4]arene? A theoretical study of redox and 
+structural properties, Dalton Trans. 47 (2018) 2148–2151.
+[45] Y. Sasaki, G.R. Choppin, Solvent Extraction of Eu, Th, U, Np and Am with N,N’- 
+Dimethyl-N,N’-dihexyl-3-oxapentanediamide and Its Analogous Compounds, Anal. 
+Sci. 12 (1996) 225–230.
+[46] D. Xu, Z. Shah, Y. Cui, L. Jin, X. Peng, H. Zhang, G. Sun, Recovery of rare earths 
+from nitric acid leach solutions of phosphate ores using solvent extraction with a 
+new amide extractant (TODGA), Hydrometallurgy 180 (2018) 132–138.
+[47] W.-B. Zhu, G.-A. Ye, F.-F. Li, H.-R. Li, Kinetics and mechanism of Am(III) extraction 
+with TODGA, J. Radioanal. Nucl. Chem. 298 (2013) 1749–1755.
+[48] R.B. Lauffer, Paramagnetic metal complexes as water proton relaxation agents for 
+NMR imaging: theory and design, Chem. Rev. 87 (1987) 901–927.
+[49] F. McLachlan, K. Greenough, A. Geist, B. McLuckie, G. Modolo, A. Wilden, 
+R. Taylor, Nitric Acid Extraction into the TODGA/TBP Solvent, Solvent Extraction 
+and Ion Exchange, vol. 34, 2016, pp. 334–346.
+[50] J. Ravi, K.A. Venkatesan, M.P. Antony, T.G. Srinivasan, P.R. Vasudeva Rao, 
+Feasibility of using di-dodecyl-di-octyl diglycolamide for partitioning of minor 
+actinides from fast reactor high-level liquid waste, Solvent Extr. Ion Exch. 32 
+(2014) 424–436.
+[51] Y. Sasaki, Y. Sugo, S. Suzuki, S. Tachimori, THE NOVEL EXTRACTANTS, 
+DIGLYCOLAMIDES, for the EXTRACTION of LANTHANIDES and ACTINIDES IN 
+HNO 3 – N -DODECANE SYSTEM, Solvent Extraction and Ion Exchange, vol. 19, 
+2001, pp. 91–103.
+[52] E.A. Mowafy, D. Mohamed, Extraction of rare earth elements from nitrate solution 
+using novel unsymmetrical diglycolamide, Separ. Sci. Technol. 52 (2017) 
+1006–1014.
+[53] Y. Liu, C. Zhao, Z. Liu, Y. Zhou, C. Jiao, M. Zhang, H. Hou, Y. Gao, H. He, G. Tian, 
+Extraction and stripping behaviors of 14 lanthanides from nitric acid medium by N, 
+N’-dimethyl-N,N’-dioctyl diglycolamide, J. Radioanal. Nucl. Chem. 325 (2020) 
+409–416.
+[54] H. Yuan, W. Hong, Y. Zhou, B. Pu, A. Gong, T. Xu, Q. Yang, F. Li, L. Qiu, W. Zhang, 
+Y. Liu, Extraction and back-extraction behaviors of 14 rare earth elements from 
+sulfuric acid medium by TODGA, J. Rare Earths 36 (2018) 642–647.
+[55] A.S. Kanekar, A. Bhattacharyya, P.K. Mohapatra, Ligand structure and diluent 
+nature in defining improved Am 3+ and Cm 3+ separation using diglycolamides: a 
+combined solvent extraction and DFT study, Dalton Trans. (2024).
+[56] K.S. Pltzer, Thermodynamics of electrolytes. I. Theoretical basis and general 
+equations, J. Phys. Chem. 77 (1973).
+[57] X. Liu, Extraction of U(VI) with N,N,N′,N′-tetraoctyl diglycolamide from nitric acid 
+solution, J. Radioanal. Nucl. Chem. 306 (2015) 549–553.
+[58] P. Deepika, K.N. Sabharwal, T.G. Srinivasan, P.R. Vasudeva Rao, Studies on the use 
+of N,N,N’,N’ -Tetra(2-ethylhexyl) diglycolamide (TEHDGA) for actinide 
+partitioning. I: investigation on third-phase formation and extraction behavior, 
+Solvent Extr. Ion Exch. 28 (2010) 184–201.
+[59] T. Lu, S. Manzetti, Wavefunction and reactivity study of benzo[a]pyrene diol 
+epoxide and its enantiomeric forms, Struct. Chem. 25 (2014) 1521–1533.
+[60] R.G. Surbella, L.C. Ducati, K.L. Pellegrini, B.K. McNamara, J. Autschbach, J. 
+M. Schwantes, C.L. Cahill, Transuranic hybrid materials: crystallographic and 
+computational metrics of supramolecular assembly, J. Am. Chem. Soc. 139 (2017) 
+10843–10855.
+[61] R.G. Pearson, Hard and soft acids and bases, J. Am. Chem. Soc. 85 (1963) 
+3533–3539.
+[62] M. Zhang, Synthesis, Characterization and Properties of Transition Metal 
+Complexes Containing N, O Ligands, Ynbian University, Doctor, 2010.
+[63] C. De Sahb, L.A. Watson, J. Nadas, B.P. Hay, Design criteria for polyazine 
+extractants to separate an III from Ln III, Inorg. Chem. 52 (2013) 10632–10642.
+[64] H. Wu, Q.-Y. Wu, C.-Z. Wang, J.-H. Lan, Z.-R. Liu, Z.-F. Chai, W.-Q. Shi, New 
+insights into the selectivity of four 1,10-phenanthroline-derived ligands toward the 
+separation of trivalent actinides and lanthanides: a DFT based comparison study, 
+Dalton Trans. 45 (2016) 8107–8117.
+[65] Y. Gong, G. Tian, L. Rao, J.K. Gibson, Dissociation of diglycolamide complexes of 
+Ln 3+ (Ln = La–Lu) and an 3+ (an = Pu, Am, Cm): redox chemistry of 4f and 5f 
+elements in the gas phase parallels solution behavior, Inorg. Chem. 53 (2014) 
+12135–12140.
+[66] G. Tian, S.J. Teat, L. Rao, Structural and thermodynamic study of the complexes of 
+Nd(III) with N , N , N ′, N ′-Tetramethyl-3-oxa-glutaramide and the acid analogues, 
+Inorg. Chem. 53 (2014) 9477–9485.
+[67] D.M. Brigham, A.S. Ivanov, B.A. Moyer, L.H. Delmau, V.S. Bryantsev, R.J. Ellis, 
+Trefoil-Shaped outer-sphere ion clusters mediate lanthanide(III) ion transport with 
+diglycolamide ligands, J. Am. Chem. Soc. 139 (2017) 17350–17358.
+[68] Y.-M. Chen, C.-Z. Wang, Q.-Y. Wu, J.-H. Lan, Z.-F. Chai, C.-M. Nie, W.-Q. Shi, 
+Theoretical insights into modification of nitrogen-donor ligands to improve 
+performance on Am(III)/Eu(III) separation, Inorg. Chem. 59 (2020) 3221–3231.
+[69] X. Chen, Z. Xiong, Y. Gong, Complexation of Ln 3+ with pyridine-2,6- 
+dicarboxamide: formation of the 1:2 complexes in solution and gas phase, Inorg. 
+Chem. 59 (2020) 14486–14492.
+[70] C. Wang, Q.-Y. Wu, C.-Z. Wang, J.-H. Lan, C.-M. Nie, Z.-F. Chai, W.-Q. Shi, 
+Theoretical insights into selective separation of trivalent actinide and lanthanide 
+by ester and amide ligands based on phenanthroline skeleton, Dalton Trans. 49 
+(2020) 4093–4099.
+[71] P.-W. Huang, C.-Z. Wang, Q.-Y. Wu, J.-H. Lan, G. Song, Z.-F. Chai, W.-Q. Shi, 
+Understanding Am 3+/Cm 3+ separation with H 4 TPAEN and its hydrophilic 
+derivatives: a quantum chemical study, Phys. Chem. Chem. Phys. 20 (2018) 
+14031–14039.
+[72] P.-W. Huang, C.-Z. Wang, Q.-Y. Wu, J.-H. Lan, G. Song, Z.-F. Chai, W.-Q. Shi, 
+Uncovering the impact of ‘capsule’ shaped amine-type ligands on Am(iii)/Eu(iii) 
+separation, Phys. Chem. Chem. Phys. 20 (2018) 1030–1038.
+C. Zhao et al.                                                                                                                                                                                                                                    
+Nuclear Engineering and Technology 57 (2025) 103379 
+8 

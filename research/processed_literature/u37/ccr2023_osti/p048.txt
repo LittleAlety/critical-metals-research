@@ -1,0 +1,80 @@
+48 
+ 
+[70] 
+Z. Liu, H. Li, Y. Liu, C. Zhao, C. Jiao, Y. Zhou, M. Zhang, Y. Gao, Recent progress on the structure-
+performance relationship between diglycolamide extractants and f-elements, Solvent Extr. Ion Exch. 40 
+(2022) 540–570. https://doi.org/10.1080/07366299.2021.2006884. 
+[71] 
+N.K. Gupta, Ionic liquids for transuranic extraction (TRUEX)—Recent developments in nuclear waste 
+management: A review, J. Mol. Liq. 269 (2018) 72–91. https://doi.org/10.1016/j.molliq.2018.08.036. 
+[72] 
+P.K. Mohapatra, Diglycolamide-based solvent systems in room temperature ionic liquids for actinide ion 
+extraction: A review, Chem. Prod. Process. Model. 10 (2015) 135–145. https://doi.org/10.1515/cppm-
+2014-0030. 
+[73] 
+S.M. Ali, S. Pahan, A. Bhattacharyya, P.K. Mohapatra, Complexation thermodynamics of diglycolamide 
+with f-elements: Solvent extraction and density functional theory analysis, Phys. Chem. Chem. Phys. 18 
+(2016) 9816–9828. https://doi.org/10.1039/c6cp00825a. 
+[74] 
+G. Ferru, D. Gomes Rodrigues, L. Berthon, O. Diat, P. Bauduin, P. Guilbaud, Elucidation of the structure 
+of organic solutions in solvent extraction by combining molecular dynamics and X-ray scattering, Angew. 
+Chem. Int. Ed. 53 (2014) 5346–5350. https://doi.org/10.1002/anie.201402677. 
+[75] 
+J.R. Perumareddi, G.V.S. Rayudu, V. Ramachandra Rao, V.S. Sastri, J.C.G. Bunzli, V.R. Sastri, 
+Spectroscopy of lanthanide complexes, in: Modern Aspects of Rare Earths and Their Complexes, Elsevier, 
+Amsterdam, 2003: pp. 569–731. 
+[76] 
+M. Matsumiya, Y. Tsuchida, Y. Sasaki, R. Ono, M. Nakase, K. Takeshita, Trichotomic separation of light 
+and heavy lanthanides and Am by batchwise multi-stage extractions using TODGA, J. Radioanal. Nucl. 
+Chem. 327 (2021) 597–607. https://doi.org/10.1007/s10967-020-07464-3. 
+[77] 
+L. Lefrançois, J.J. Delpuech, M. Hébrant, J. Chrisment, C. Tondre, Aggregation and protonation 
+phenomena in third phase formation: An NMR study of the quaternary malonamide/dodecane/nitric 
+acid/water system, J. Phys. Chem. B. 105 (2001) 2551–2564. https://doi.org/10.1021/jp002465h. 
+[78] 
+E.L. Campbell, V.E. Holfeltz, G.B. Hall, K.L. Nash, G.J. Lumetta, T.G. Levitskaia, Nitric acid and water 
+extraction by T2EHDGA 
+in n-dodecane, 
+Solvent 
+Extr. 
+Ion 
+Exch. 35 (2017) 586–603. 
+https://doi.org/10.1080/07366299.2017.1400161. 
+[79] 
+K. Bell, A. Geist, F. McLachlan, G. Modolo, R. Taylor, A. Wilden, Nitric acid extraction into TODGA, 
+Procedia Chem. 7 (2012) 152–159. https://doi.org/10.1016/j.proche.2012.10.026. 
+[80] 
+Z. Chen, X. Yang, L. Song, X. Wang, Q. Xiao, H. Xu, Q. Feng, S. Ding, Extraction and complexation of 
+trivalent rare earth elements with tetraalkyl diglycolamides, Inorg. Chim. Acta. 513 (2020) 1–11. 
+https://doi.org/10.1016/j.ica.2020.119928. 
+[81] 
+Y. Sasaki, P. Rapold, M. Arisaka, M. Hirata, T. Kimura, C. Hill, G. Cote, An additional insight into the 
+correlation between the distribution ratios and the aqueous acidity of the TODGA system, Solvent Extr. 
+Ion Exch. 25 (2007) 187–204. https://doi.org/10.1080/07366290601169345. 
+[82] 
+P.S. Sit, Studying molecular-scale protein-surface interactions in biomaterials, in: Characterization of 
+Biomaterials, Elsevier Ltd., 2012: pp. 182–223. https://doi.org/10.1533/9780857093684.182. 
+[83] 
+R.J. Ellis, L. D’Amico, R. Chiarizia, M.R. Antonio, Solvent extraction of cerium(III) using an aliphatic 
+malonamide: The role of acid in organic phase behaviors, Sep. Sci. Technol. 47 (2012) 2007–2014. 
+https://doi.org/10.1080/01496395.2012.697506. 
+[84] 
+S.A. Ansari, P.N. Pathak, V.K. Manchanda, M. Husain, A.K. Prasad, V.S. Parmar, N,N,N’,N’-Tetraoctyl 
+diglycolamide (TODGA): A promising extractant for actinide-partitioning from high-level waste (HLW), 
+Solvent Extr. Ion Exch. 23 (2005) 463–479. https://doi.org/10.1081/SEI-200066296. 
+[85] 
+M.P. Jensen, T. Yaita, R. Chiarizia, Reverse-micelle formation in the partitioning of trivalent f-element 
+cations by biphasic systems containing a tetraalkyldiglycolamide, Langmuir. 23 (2007) 4765–4774. 
+https://doi.org/10.1021/la0631926. 
+[86] 
+B. Sadhu, A.E. Clark, Molecular dynamics and network analysis reveal the contrasting roles of polar 
+solutes within organic phase amphiphile aggregation, J. Mol. Liq. 359 (2022) 119226. 
+https://doi.org/10.1016/j.molliq.2022.119226. 
+[87] 
+T. Prathibha, K.A. Venkatesan, M.P. Antony, Comparison in the aggregation behaviour of amide 
+extractant systems by dynamic light scattering and ATR-FTIR spectroscopy, Colloids Surf., A . 538 
+(2018) 651–660. https://doi.org/10.1016/j.colsurfa.2017.11.035. 
+[88] 
+R. Motokawa, S. Suzuki, H. Ogawa, M.R. Antonio, T. Yaita, Microscopic structures of tri-n-butyl 
+phosphate/n-octane mixtures by x-ray and neutron scattering in a wide q range, J. Phys. Chem. B. 116 
+(2012) 1319–1327. https://doi.org/10.1021/jp210808r. 

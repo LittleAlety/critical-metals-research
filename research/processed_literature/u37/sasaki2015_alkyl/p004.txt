@@ -1,0 +1,20 @@
+Accepted Manuscript
+ 
+3 
+in a study of synergistic extraction with thenoyltrifluoroacetone (TTA).[3,4] The DMDHDGA 
+used in these reports has limited solubility in n-dodecane. To remedy this limitation, Sasaki et al. 
+synthesized N,N,N’,N’-tetraoctyl-diglycolamide (TODGA), which exhibits good lipophilicity and 
+moderate solubility in n-dodecane.[5,6] These authors demonstrated the use of TODGA as the 
+extractant for a broad selection of metals including actinides.[7,8] Several reports have established 
+that TODGA can be used as an extractant for the recovery of minor actinides from high-level 
+radioactive liquid waste (HLW), and both fundamental studies and applications-development 
+work using DGA compounds have been reported.[9,14] Though several DGA compounds have 
+been studied worldwide, the effect of alkyl substituents on extractability has not been examined in 
+detail.   
+  One of the most important factors in developing novel extractants is the selection of suitable 
+functional groups. Among the class of solvating extractants, diamides, phosphonates, 
+phosphinates, and phosphine oxides with different secondary functional groups have been 
+reported.[15–23] These studies have principally focused on measuring their distribution ratios, 
+loading capacities, and basicity. The alkyl groups attached to the amide functional groups in these 
+investigations appear generally to have limited effect on metal ion extractability. However, it is 
+Downloaded by [University of Nebraska, Lincoln] at 06:38 19 September 2015 

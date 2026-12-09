@@ -1,0 +1,32 @@
+Chapter 4 
+130 
+ 
+This indicates that three molecules of D3DEHDGA are involved in the extraction of trivalent 
+f-elements from nitric acid medium.  
+ 
+ Figure 4.18. Variation in the DAm(III) and DEu(III) with the concentration of 
+D3DEHDGA/n-dodecane at 298 K. Aqueous phase: 1 M nitric acid. Organic to aqueous 
+phase=1:1. 
+ 
+ 
+4.13.3. Extraction of other fission products  
+The extraction behaviour of some fission products such as Ba(II), Sr(II), Ru(III), 
+Cs(I), and Sb(III) was studied in 0.1 M D3DEHDGA/n-dodecane from nitric acid medium, 
+and results are shown in figure 4.19. It is observed that the DSr(II) increases marginally  with 
+increase in the concentration of nitric acid. These Ds are about 2-3 orders lower than that 
+observed for An(III) and  Ln (III). Figure 4.17 also compares the DSr(II) in 0.1 M 
+TODGA/n-dodecane with that in 0.1 M D3DEHDGA. The DSr(II) is quite lower in 0.1 M 
+0.01
+0.1
+1E-4
+1E-3
+0.01
+0.1
+1
+10
+100
+DM
+[D
+3DEHDGA]/ M
+ Eu(III); slope 3.0
+ Am(III); slope 3.1

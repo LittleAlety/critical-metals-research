@@ -1,0 +1,34 @@
+Chapter 6 
+162 
+ 
+Figure 6.1. DAm(III) as a function of absorbed dose at 298 K in neat DEHDODGA system. 
+Aqueous phase: 3 M nitric acid. Aqueous to organic phase ratio= 1:1. Equilibration 
+time= 1 hour. 
+ 
+The DAm(III) decreased rapidly from 300 to ~70 with increase of absorbed dose from 0 
+kGy to 50 kGy in the case of neat DEHDODGA.  The degradation of extractant is more when 
+it was irradiated in the presence of n-dodecane and 3 M HNO3 especially at irradiation doses 
+greater than 300 kGy. Since 0.1 M DEHDODGA/n-dodecane forms third phase during the 
+extraction of trivalent metal ions from HLLW, the solvent composition was modified to 
+0.1 M DEHDODGA- 0.5 M DHOA in n-dodecane. Therefore it is necessary to study the 
+radiolytic degradation of 0.1 M DEHDODGA–0.5 M DHOA/n-dodecane. To understand the 
+net effect of diluent, phase modifier, and nitric acid present in the aqueous phase, the organic 
+phase, (0.1 M DEHDODGA-0.5 M DHOA/n-dodecane) was irradiated along with equal 
+volume of 3 M nitric acid. Figure 6.3 shows the variation in the DAm(III) with the absorbed 
+dose in 0.1 M DEHDODGA-0.5 M DHOA/n-dodecane. It is observed that the DAm(III) 
+decreases from 80 to 0.4 with increase of absorbed dose from 0 kGy to 1000 kGy. 
+0
+200
+400
+600
+800
+1000
+50
+100
+150
+200
+250
+300
+ DEHDODGA
+DAm(III)
+Absorbed dose/ kGy

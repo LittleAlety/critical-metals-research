@@ -1,0 +1,83 @@
+3 
+ 
+ 
+1 
+Intra-lanthanide separations have been extensively studied with phosphoric acids, as they achieve a linear trend in 
+2 
+log DLn across the lanthanides, with an average adjacent lanthanide separation factor of 2.5.[18] Extraction of Ln 
+3 
+is measured by the distribution coefficient (D) – the ratio of Ln equilibrium concentration in the organic phase to 
+4 
+the Ln equilibrium concentration in the aqueous phase. A linear trend in distribution coefficients across the Ln 
+5 
+series indicates separation efficacy between lanthanides is similar for the series.[19–22]  
+6 
+ 
+7 
+Recent advances in f-element separations have focused on CHON based extractants for mitigating the abundance 
+8 
+of secondary waste generated.[8,23,24] These investigations have implemented efficient extractants, (tetraoctyl 
+9 
+diglycolamide) TODGA or (tetra(2-ethylhexyl) diglycolamide) T2EHDGA, specifically for Ln3+ as well as the 
+10 
+actinides (An).[25] Most importantly, the light lanthanides (La-Nd) can be separated from the middle lanthanides 
+11 
+(Sm-Gd) with tetradecyl diglycolamide (TDDGA)/n-dodecane in just 15 stages.[10] The ability to only have 15 
+12 
+stages to obtain optimal purity for Ln is desirable, as there are typically hundreds of stages required as a result of 
+13 
+similar Ln chemistry. These extractants are various alkyl derivatives of diglycolamides (DGAs) and are attractive 
+14 
+for hydrometallurgy as both processes operate under similar conditions and they don’t require acid-base 
+15 
+neutralization during extraction.[26,27] The principal advantage of amides over organophosphorus compounds is 
+16 
+their complete incinerability, as well as the benign nature and easy removal of degradation products.[28,29] 
+17 
+DGAs abide by the CHON principle with a high affinity for Ln3+ and unique selectivity across the Ln series, 
+18 
+which may be exploited for separations.[30–35] Other diamide extractants that follow the CHON principle 
+19 
+include malonamides, alkyl diamide amines, and dioxaoctane diamides, with their center framework depicted in 
+20 
+Figure 1.[25,32,36,37] Of these various extractants, DGAs are of particular interest as they play an important role 
+21 
+in chelating to Ln3+ from HNO3, have a simple synthesis, milder stripping conditions, higher extraction efficiency 
+22 
+and increased partitioning across Ln3+ than malonamides.[17,32,38–43] Additionally, DGAs are size selective for 
+23 
+metals with ionic radii ranging from 83-119 pm (which describes the size of f-element cations) making DGAs a 
+24 
+suitable extractant for Ln separations.[31]  
+25 
+ 
+26 
+Figure 1. Center framework structures for solvating 
+extractants (a) malonamide, (b) dioxaoctane diamide, 
+(c) alkyl diamide amine, and (d) diglycolamide are 
+represented, where R represents an alkyl chain. 
+ 
+Across the Ln period, log DLn obtained with linear DGAs steadily increases, until a plateau is formed, deviating 
+27 
+from the expected trend if the driving force was the iconic Ln contraction.[44] Probing the origin of this behavior 
+28 
+has been the goal of several research efforts, where multiple working hypotheses have formed. Such hypotheses 
+29 
+for this unique trend include co-extracted water molecules, co-extracted anions, hydration enthalpy of Ln3+, and 
+30 
+the ability for the complexes with heavier Ln3+ to reorganize into distinct geometries.[6,11,24,28], As a result of 
+31 
+the above-mentioned hypotheses, the extraction efficiency of DGAs is thought to be related to both electrostatic 
+32 
+effects and steric hindrances around the binding site.[28,41,45] Chemical and extraction properties of DGAs are 
+33 
+strongly dependent on the structure of substituents on the amidic nitrogen atoms and the diluent type.[13,26,46–
+34 
+48] DGAs with shorter alkyl chains, are water soluble and cannot be used for extraction, but those with longer 
+35 
+alkyl chains readily dissolve in non-polar diluents (e.g., n-alkanes and kerosene) and exhibit poor solubility in 
+36 
+water (≤ 0.04 mM).[23,48–50] The variety of DGA derivatives and their respective R-groups discussed 
+37 
+throughout this paper are shown in Figure 2. 
+38 

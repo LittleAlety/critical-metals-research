@@ -1,0 +1,110 @@
+41 
+ 
+octanol (black). Figure obtained from Swami et 
+al.[53] 
+ 
+ 
+1 
+Evidence for a morphology change with increasing Nd3+ loading was observed for TODGA/n-heptane in contact 
+2 
+with 3 M LiNO3 and 0.01 M HNO3. Upon addition of 5 vol% 1-octanol, the number of TODGA molecules 
+3 
+participating in the overall Nd-DGA extracted complex decreased to 2-4. [44] In the presence of 5 vol% 1-
+4 
+octanol, there was a decrease in the power-law X-ray scattering at low q-values, but an I(q) dependence of zero 
+5 
+was not observed. This indicates either polydisperse reverse micellar-like aggregates or aggregates independent 
+6 
+of Nd3+ concentration.[44] Whereas with the phase modifier 0.5 M DMDOHEMA, mixed aggregates formed, 
+7 
+increasing the polydispersity of the solutes.[44] The q0-dependence at low q-values indicates that with 
+8 
+DMDOHEMA the aggregates maintain their globular characteristics. Molecular dynamics simulations suggest 
+9 
+that polymetallic complexes are bridged by nitrates, where the core is surrounded by TODGA molecules and 
+10 
+either 1-octanol or DMDOHEMA, if present, in the system.[44] These results are consistent with those reported 
+11 
+for the DMDOHEMA/n-heptane system with Eu3+ in 3 M LiNO3, which determined that a concentration of 0.03 
+12 
+M Eu3+ was required to induce changes in the SAXS response, to a power-law dependence of q-1.[16] The 
+13 
+SWAXS response for TODGA resembles that of the DMDOHEMA system with a strong q-dependent power-law 
+14 
+scattering of -1, indicating a potentially similar microstructure for both malonamides and DGAs. 
+15 
+ 
+16 
+The result from molecular dynamic simulations deviates from the structure hypothesized from solvent extraction 
+17 
+and spectroscopic investigation where 3 TOGDA molecules coordinate to Ln with outer-sphere nitrates that 
+18 
+further interact with phase modifiers, which solvate the Ln-DGA complex. As a limited number of studies have 
+19 
+been performed with small-angle scattering techniques with Ln in the system, it is imperative that additional 
+20 
+studies be performed to draw broader conclusions. However, Berthon et al. Describe results from ESI-MS that are 
+21 
+consistent with other phase modifier data where a decrease in the average number of DGAs associated with the 
+22 
+overall extracted Ln complex is observed.[44] This decrease in number of DGA molecules is attributed to 
+23 
+efficient solvation of Ln-DGA complex by the phase modifier preventing additional (DGA)⋅(HNO3) adduct from 
+24 
+hydrogen bonding to the Ln-DGA complex.  
+25 
+4 
+Outlook 
+26 
+Through use of the multimodal research conducted in the field of chemical separations with DGAs, a variety of 
+27 
+multiscale system perspectives have been reported. When surveyed together as done herein, one finds consistent 
+28 
+insights into the nature of the organic phases, on the one hand, as well as points of contradiction and 
+29 
+disagreement, on the other. Some of the conflicting views can be attributed to the fundamentally different scales 
+30 
+of interrogation using, for example, photon probes that cover the infrared to the visible, UV, and X-ray, not to 
+31 
+mention the different inherent sensitivities of photons, electrons, and neutrons to soft matter aggregates in 
+32 
+complex fluids. Furthermore, one finds results that were either inconclusive or used questionable assumptions in 
+33 
+data modeling and analyses. For example, the contents of Table 5 illustrate where some discrepancies are found 
+34 
+in the literature of Ln-DGA separation science. 
+35 
+ 
+36 
+Table 5. Selected issues of contradiction in the published literature for measurements that are inconclusive or 
+37 
+where questionable assumptions were made. 
+38 
+ 
+39 
+Topic
+Comment
+Ref
+Role of nitrates in molecular 
+structure 
+Nitrates are inner-sphere coordinated to Ln
+[17,44]
+Nitrates are located in outer-sphere
+[29,66] 
+EXAFS ambiguities   
+[Ln(T2EHDGA)2(H2O)3]3+ and [Ln(T2EHDGA)3]3+ had 
+the same fit 
+[24] 
+Assumptions for aggregate 
+distributions in DLS  
+The refractive index was assumed and not measured 
+[17,52,57,87,148] 
+Effect of Ln3+ ion on aggregate 
+size 
+Addition of Ln does not change aggregate size
+[34]
+Addition of Ln results in larger aggregatess
+[85] 
+Charge neutrality of Ln-DGA 
+Activity of aqueous phase was neglected in slope 
+[48,81]

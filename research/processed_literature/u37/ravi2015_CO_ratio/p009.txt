@@ -1,0 +1,152 @@
+[2] Mathur, J. N.; Murali, M. S.; Nash, K. L. (2001)
+Actinide partitioning: A review. Solvent Extr. Ion
+Exch. 19: 357–390.
+[3] Ansari, S. A.; Pathak, P. N.; Mohapatra, P. K.;
+Manchanda, V. K. (2011) Aqueous partitioning of
+minor actinides by different processes. Sep. Purif. Rev.
+40: 43–76.
+[4] Narita, H.; Yaita, T.; Tachimori, S.; Tamura, K.;
+Tachimori, S. (1998) Solvent extraction of trivalent
+lanthanoid ions with N,N’-dimethyl-N,N’-diphenyl-
+3-oxapentanediamide. Radiochim. Acta. 81: 223–
+226.
+[5] Ansari, S. A.; Pathak, P. N.; Mohapatra, P. K.;
+Manchanda V. K. (2012) Chemistry of diglycolamides:
+Promising extractants for actinide partitioning. Chem.
+Rev. 112: 1751–1772.
+[6] Sasaki, Y.; Sugo, Y.; Suzuki, S.; Tachimori, S. (2001)
+The novel extractants diglycolamides for extraction of
+lanthanides and actinides in HNO3-n-dodecane sys-
+tem. Solvent Extr. Ion Exch. 19: 91–103.
+[7] Mowafy, E. A.; Aly, H. F. (2007) Synthesis of some N,
+N,
+N’N’-tetraalkyl-3-oxa-pentane-1,
+5-diamide
+and
+their applications in solvent extraction. Solvent Extr.
+Ion Exch. 25(2): 205–224.
+[8] Modolo, G.; Asp, H.; Vijgen, H.; Malmbeck, R.;
+Magnusson, D.; Sorel, C. (2008) Demonstration of a
+TODGA based continuous counter current extraction
+process for the partitioning of actinides from a simu-
+lated PUREX raffinate, Part-II: Centrifugal contactor
+runs. Solvent Extr. Ion Exch. 19(1): 62–76.
+[9] Ansari, S. A.; Pathak, P. N.; Manchanda, V. K.;
+Hussain, M.; Prasad, A. K.; Parmar, V. S. (2005) N,N,
+N’N’-Tetraoctyldiglycolamide (TODGA): A promising
+extractant for actinide-partitioning from high-level
+waste (HLW). Solvent Extr. Ion Exch. 23(4): 463–479.
+[10] Gujar, R. B.; Ansari, S. A.; Prabhu, D. R.; Raut, D. R.;
+Pathak, P. N.; Sengupta, A.; Thulasidas, S. K.; Mohapatra,
+P. K.; Manchanda,V. K. (2010) Demonstration of
+T2EHDGA based process for actinide partitioning Part
+II: Counter-current extraction studies. Solvent Extr. Ion
+Exch. 28: 764–777.
+[11] Jensen, P.; Yaita, T.; Chiarizia, R. (2007) Reverse-
+micelle formation in the partitioning of trivalent
+Felements cations by biphasic systems containing a
+tetraalkyl diglycolamide. Langmuir. 23: 4765–4774.
+[12] Nave, S.; Modolo, G.; Madic, C.; Testard, F. (2004)
+Aggregation properties of N,N,N’,N’-Tetraalkyl-3-oxa-
+pentanediamide (TODGA) in n-dodecane. Solvent
+Extr. Ion. Exch. 22: 527–551.
+[13] Tachimori,
+S.;
+Sasaki,
+Y.;
+Suzuki,
+S.
+(2002)
+Modification of TODGA-n-dodecane solvent with a
+monoamide for high loading of lanthanides(III) and
+actinides(III). Solvent Extr. Ion Exch. 20: 687–699.
+[14] Sasaki, Y.; Sugo, Y.; Suzuki, S.; Kimura, T.; Kimura, T.
+(2005) A method for the determination of extraction
+capacity and its application to N, N, N’, N’-tetraalkyl-
+derivatives
+of
+diglycolamidemonamide/n-dodecane
+media. Anal. Chim. Acta. 543(1–2): 31–37.
+[15] Ansari, S. A.; Prabhu, D. R.; Gujar, R. B.; Kanekar, A.
+S.; Rajeswari, B.; Kulakarni, M. J.; Murali, M. S.; Babu,
+Y.;
+Natarajan,
+V.;
+Rajeswari,
+S.;
+Suresh,
+A.;
+Manivannan, R.; Antony, M. P.; Srinivasan, T. G.;
+Manchanda, V. K. (2009) Counter current extraction
+of uranium and lanthanides from simulated high level
+waste using N,N,N’,N’-tetraoctyl diglycolamide. Sep.
+Purif. Technol. 66: 118–124.
+[16] Vasudeva Rao, P. R.; Kolarik, Z. (1996) A review of
+third phase formation in extraction of actinides by
+neutral organophosphorus extractants. Solvent Extr.
+Ion Exch. 14: 955–993.
+[17] Suresh, A.; Srinivasan, T. G.; Vasudeva Rao, P. R.
+(2009) Parameters influencing third phase formation
+in the extraction of Th(NO3)4 by some trialkyl phos-
+phates. Solvent Extr. Ion Exch. 27: 132–158.
+[18] Erlinger, C.; Belloni, L.; Zemb, Th.; Madic, C. (1999)
+Attractive interactions between reverse aggregates and
+phase separation in concentrated malonamide extrac-
+tant solutions. Langmuir 15: 2290–2300.
+[19] Chiarizia, R.; Jensena, M. P.; Borkowskia, M.; Ferraroa,
+J. R.; Thiyagarajan, P.; Littrell, K. C. (2003) Third phase
+formation revisited: The U(VI), HNO3–TBP, n-dode-
+cane system. Solvent Extr. Ion Exch. 21: 1–27.
+[20] Bauduin, P.; Testard, F.; Berthon, L.; Zemb, Th.
+(2007) Relation between the hydrophile/hydrophobe
+ratio of malonamide extractants and the stability of
+the organic phase: Investigation at high extractant
+concentrations. Phys. Chem. Chem. Phys. 9: 3776–
+3785.
+[21] Ravi, J.; Venkatesan, K. A.; Antony, M. P.; Srinivasan,
+T. G.; Vasudeva Rao, P. R. (2013) Tuning the diglyco-
+lamides for modifier-free minor actinide partitioning. J
+Radioanal. Nucl. Chem 295: 1283–1292.
+[22] Ravi, J.; Venkatesan, K. A.; Antony, M. P.; Srinivasan,
+T. G.; Vasudeva Rao, P. R. (2014) New unsymmetrical
+digycolamide ligands for trivalent actinide separation.
+Radiochim. Acta 102: 609–617.
+[23] Ravi, J.; Venkatesan, K. A.; Antony, M. P.; Srinivasan,
+T. G.; Vasudeva Rao, P. R. (2013) Unsymmetrical
+diglycolamide for the safe management of nuclear
+waste. J. Environ. Chem. Eng. 1: 690–695.
+[24] Ravi, J.; Venkatesan, K. A.; Antony, M. P.; Srinivasan,
+T. G.; Vasudeva Rao, P. R. (2014) Single-cycle method
+for partitioning of trivalent actinides using completely
+incinerable
+reagents
+from
+nitric
+acid
+medium.
+Radiochim. Acta. 102: 599–607.
+[25] Ravi, J.; Venkatesan, K. A.; Antony, M. P.; Srinivasan,
+T. G.; Vasudeva Rao, P. R. (2014) Feasibility of using
+di-dodecyl-di-octyl diglycolamide for partitioning of
+minor actinides from fast reactor high-level liquid
+waste. Solvent Extr. Ion Exch. 32: 424–436.
+[26] Ravi, J.; Robert Selvan, B.; Venkatesan, K. A.; Antony,
+M. P.; Srinivasan, T. G.; Vasudeva Rao, P. R. (2014)
+Radiolytic
+stability
+of
+N,N-didodecyl-N’,N’-diethyl-
+hexyl diglycolamide. J. Radioanal. Nucl. Chem. 300:
+981–986.
+[27] Ravi, J.; Robert Selvan, B.; Venkatesan, K. A.;
+Antony, M. P.; Srinivasan, T. G.; Vasudeva Rao, P.
+R. (2014) Evaluation of radiation stability of N,N-
+didodecyl-N′,N′-di-octyl diglycolamide: A promising
+reagent for actinide partitioning. J Radioanal. Nucl.
+Chem 299: 879–885.
+[28] Ravi, J.; Suneesh, A. S.; Prathibha, T.; Venkatesan, K.
+A.; Antony, M. P.; Srinivasan, T. G.; Vasudeva Rao,
+P. R. (2011) Extraction behavior of some actinides
+SEPARATION SCIENCE AND TECHNOLOGY
+39
+Downloaded by [RMIT University] at 01:18 27 January 2016 

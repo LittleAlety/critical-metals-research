@@ -1,0 +1,128 @@
+site, a diﬀerent eﬀect takes place, perhaps involving
+aggregation, when the N-alkyl substituent length is increased
+beyond eight carbon atoms, reversing the extraction trend.
+The placement of the branching point on the N-alkyl
+substituent further away from the metal-ion binding site (from
+β to γ to δ to ε positions) has a profound positive eﬀect on the
+DGA’s performance and results in improved D values and
+selectivity proﬁle across the lanthanide(III) series relative to 2
+(Figure 5c). Interestingly, N,N′-di(2-ethylhexyl)-N,N′-dioctyl-
+diglycolamide (DEHDODGA) in comparison to 2 was shown
+to be ineﬀective in improving the extraction eﬃciency of
+lanthanides(III) from 1.5 M nitric acid (DLa = 0.52 and DLu =
+3.40 vs DLa = 0.72 and DLu = 6.35 using 2).25 Even though
+compounds 13−15 are not isostructural because of the
+inaccessibility of such branched 1° amines, halides, aldehydes,
+or alcohols required for the synthesis, they show a notable
+change in separation of lanthanides(III). As shown in Figures
+4g and 5f, compounds 13 and 14 with branching at the γ and δ
+sites, respectively, are weaker extractants than 1 and 12, likely
+because of the closer proximity of these tertiary carbon sites to
+the metal-ion binding site. When the tertiary carbon site is
+furthest from the amide nitrogen atom, as in 15, extractive
+power and selectivity increase and resemble that of 1.
+Compounds 12 and 15 are isomeric, each have two n-octyl
+and two C12H25 N-substituents, and even though their
+performance is comparable (Figure 5f and Table 1), the less
+bulky 12 extracts lanthanides(III) more eﬃciently. This pair in
+particular emphasizes that subtle changes to the extracting
+agent’s structure have great impact on its performance in
+lanthanide(III) separation.
+DGAs are applicable either for the separation of lanthanides-
+(III) into groups or for adjacent lanthanide separation early in
+the lanthanide series, where the change in D is the most
+pronounced. Noticeably, the DGAs display diﬀerent selectivity
+trends in this region. To draw meaningful comparisons and to
+identify the structural characteristics of the extracting agents
+that yield the highest selectivity among the adjacent light
+lanthanides, the slope was calculated for four data points in
+early lanthanide(III) series (lanthanum, praseodymium, neo-
+dymium, and samarium) for all DGAs. An example of the ﬁtted
+slopes for seven diﬀerent DGAs is shown in Figure 5g. The
+slopes were then plotted in the order of decreasing steepness of
+the line and compared to the selectivity for neodymium over a
+praseodymium pair. On average, comparable trends between
+the two data sets are observed (Figure 5h). The majority of the
+DGAs display similar selectivity among the light lanthanides-
+(III); however, compounds with branched N,N′-alkyl sub-
+stituents that are weak extractants are also the least eﬀective in
+achieving good adjacent lanthanide separation (e.g., 2 and 13
+in Figure 5i). Additionally, the data in Figure 5h suggest that
+DGAs with two short N,N′-alkyl (e.g., methyl) and two larger
+N,N′-alkyl substituents perform worse than DGAs with four
+large N-substituents; for example, 4−6 and 11 display
+signiﬁcantly lower selectivity among adjacent lanthanides
+than 1, 12, 14, and 15. Having diﬀerent substitution at each
+of the two amide nitrogen atoms, the DGA 9 shows the highest
+selectivity for neodymium over praseodymium of 3.2. The
+change in selectivity using N,N-dimethyl-N′,N′-di(n-octyl)-
+diglycolamide (9) could be attributed to variation in the Ln−O
+and Ln−Cl distances as well as in the O−Ln−O bite angles
+due to the particular arrangement of the short N-alkyl
+substituents around the metal-ion binding site. For compar-
+ison, TODGA displays a lower selectivity of 2.5 for the same
+pair. Further exploration of DGAs having diﬀerent substitu-
+tions at each of the two amide nitrogen atoms might uncover
+extractants with improved selectivity among light REEs.
+Solution Structure. On the basis of previous studies, the
+persistence of homoleptic [Ln(1)3]Cl3
+38,50 complexes and/or
+larger aggregates51,52 has been identiﬁed through the use of
+experimental and theoretical studies. Compound 2, on the
+other hand, forms 1:2 complexes with LnCl3, as was
+determined by Mowafy and Mohamed,39 a ﬁnding consistent
+with our results (Figures 2 and 6). According to the extraction
+reaction
++
++
+[
+]
++
+−
+n
+Eu
+3Cl
+DGA
+Eu(DGA) Cl
+n
+3
+aq
+aq
+org
+3 org
+V
+(1)
+the relationship between log DEu and log [DGA] depicted in
+Figure 6 was used to determine the stoichiometry of extracted
+species for new lipophilic extractants 11 and 13. The results
+suggest that 13, similar to 1, forms 3:1 DGA to europium(III)
+complexes in the organic phase, whereas 2:1 species are formed
+with 2 and 11. The result for 11 is unexpected because it is a
+substrate with reduced steric hindrance around the three
+oxygen-donor binding sites. Similar to 3,40 we were
+anticipating a stoichiometry closer to 3:1 of 11 to EuCl3.
+Here we are assuming that aggregation and organic-phase
+nonideality can be neglected in interpretation of the slopes, as
+discussed previously.24
+EXAFS Spectroscopy. To investigate the coordination
+structure of the extracted complexes directly in organic
+solutions, Eu L3-edge EXAFS was applied for europium(III)
+complexes with 1, 2, 11, and 13. Organic-phase samples for
+EXAFS analysis were obtained by the extraction of europium-
+(III) from 3 M HCl into Isopar L with 30 vol % of Exxal 13.
+Relatively high organic-phase extractant (0.25 M) and
+aqueous-phase europium(III) (0.05 M) concentrations were
+employed to obtain EXAFS spectra with good signal-to-noise
+ratios. The k3χ(k) EXAFS data are very similar (Figure 7, left),
+with only minor diﬀerences in the peak positions and
+intensities, suggesting that the ﬁrst-shell coordination is similar
+in all cases. The Fourier transform (FT) spectra of k3χ(k)
+EXAFS (Figure 7, right) reveal similar main features that are
+Figure 6. Extraction of 1.2 mM europium(III) from 3 M HCl by the
+DGAs 2, 11, and 13 into Isopar L with 30 vol % Exxal 13 at 25 °C.
+Inorganic Chemistry
+pubs.acs.org/IC
+Article
+https://dx.doi.org/10.1021/acs.inorgchem.0c02861
+Inorg. Chem. XXXX, XXX, XXX−XXX
+G

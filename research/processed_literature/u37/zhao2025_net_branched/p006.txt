@@ -1,0 +1,219 @@
+there is a coordination bond between O and Ln and the interactions 
+between them are weakly covalent, i.e., the bonding mode is weakly 
+covalent electrostatic interaction. As the atomic number of Ln (III) in­
+creases, the MBOs value for O bonded to Ln becomes larger, indicating 
+that heavy lanthanide elements bond more tightly to the ligand, which is 
+consistent with experimental results. The MBOs values for LII and Ln (III) 
+complexes are slightly smaller than those for LI, suggesting these com­
+plexes are slightly less stable, aligning with extraction experiment 
+results.
+As part of topological analysis, the quantum theory of atoms in 
+molecules (QTAIM) links electronic wave function information with 
+traditional chemical properties. In this paper, the electronic wave 
+functions of two ligands complexed with Ln (III) were analysed using 
+Multiwfn 3.8 dev. This method is widely used in analyzing Ln (III) 
+complexes [68,69]. The critical point is identified as the (3, −1) saddle 
+point on the electron density curvature. This saddle point, known as a 
+Bond Critical Point (BCP), is widely used to analyze the bonding be­
+tween the O atom in the ligand and Ln (III). Table 5 lists the electron 
+density distribution ρ(r), the Laplacian of electron density ▽2ρ(r), total 
+energy density H, and the ratio of potential energy density V to 
+lagrangian kinetic energy G at these BCPs. The electron density distri­
+bution ρ(r) and the Laplace operator ▽2ρ(r) provide information about 
+bonding properties. The electron density distribution ρ(r) and the po­
+tential energy density V indicate chemical bond strength [70].
+Table 5 shows that the electron density distributions ρ(r) of the 
+Oamide-Ln bonds in the ligands are very similar, and their Laplace op­
+erators ▽2ρ(r) are nearly identical, indicating uniform bond strength. 
+The ρ(r) and ▽2ρ(r) values for LI are slightly higher than those for LII, 
+suggesting that LI has a marginally stronger ligand bonding than LII. 
+When ρ(r) < 0.10 a.u at BCPs and ▽2ρ(r) values are positive, it is 
+generally considered a closed-shell interaction involving electrostatic, 
+hydrogen-bonding, or van der Waals forces. Therefore, the binding be­
+tween the two ligands and Ln (III) is primarily electrostatic [71,72].
+Additionally, the data indicate that |V|/G < 1 typically signifies a 
+closed shell interaction; 1 < |V|/G < 2 suggests a closed shell interaction 
+with a certain degree of covalence; and |V|/G > 2 indicates a covalent 
+interaction. H < 0 denotes bond interactions with covalent character­
+istics, while H > 0 signifies non-covalent interactions [24]. Table 5
+shows that in complexes formed by the two ligands with Ln (III), Oami­
+de-Ln has 1<|V|/G < 2 and H < 0, indicating mainly weak covalent 
+bonding. The Oether-Ln ligands exhibit primarily electrostatic properties. 
+Thus, Ln-L interactions are mostly electrostatic with some covalent 
+characteristics. Compared to our previous studies on straight-chain 
+diglycolamides, branched-chain diglycolamides bond more covalently 
+and stably to Ln (III). Therefore, the branched chains of long alkyl chains 
+can significantly affect the bonding properties of the complexes, which is 
+Fig. 9. The optimized structures of [Ln-L2]3+at the B3LYP/6-311G(d)/RECP level of theory 
+(cyan: C, white: H, blue: N, red: O, pink: La, green: Eu, mauve: Yb).
+Table 4 
+Calculated MBOs of the Oether–Ln and Oamide–Ln bonds in the [Ln-LI
+2]3+, [Ln- 
+LII
+2]3+ and complexes at the B3LYB/6-311G(d)/RECP level of theory.
+Ligand
+Bond
+MBOs
+Average
+LI
+Oether-La
+0.190
+0.393
+Oamide 1-La
+0.495
+Oamide 2-La
+0.495
+Oether-Eu
+0.210
+0.404
+Oamide 1-Eu
+0.502
+Oamide 2-Eu
+0.502
+Oether-Yb
+0.234
+0.423
+Oamide 1-Yb
+0.518
+Oamide 2-Yb
+0.518
+LII
+Oether-La
+0.193
+0.391
+Oamide 1-La
+0.489
+Oamide 2-La
+0.489
+Oether-Eu
+0.213
+0.402
+Oamide 1-Eu
+0.496
+Oamide 2-Eu
+0.497
+Oether-Yb
+0.236
+0.421
+Oamide 1-Yb
+0.513
+Oamide 2-Yb
+0.513
+Table 5 
+Calculated topological properties (a.u.) at the M–Oamide and M-Oether BCPs in the 
+[Ln-LI
+2]3+ and [Ln-LII
+2]3+complexes at the B3LYB/6-311G(d)/RECP level of 
+theory.
+Species
+Bond
+averge ρ(r)
+averge ▽2ρ(r)
+H
+|V|/G
+[La-LI
+2]3+
+Oamide 1-La
+0.06352
+0.23246
+−0.00478
+1.07593
+Oamide 2-La
+0.06352
+0.23246
+−0.00478
+1.07593
+Oether-La
+0.03494
+0.14398
+0.00227
+0.93254
+[Eu-LI
+2]3+
+Oamide 1-Eu
+0.07083
+0.30170
+−0.00649
+1.07917
+Oamide 2-Eu
+0.07083
+0.30170
+−0.00649
+1.07918
+Oether-Eu
+0.04021
+0.18838
+0.00242
+0.94585
+[Yb-LI
+2]3+
+Oamide 1-Yb
+0.07424
+0.35055
+−0.00737
+1.07757
+Oamide 2-Yb
+0.07424
+0.35054
+−0.00737
+1.07757
+Oether- Yb
+0.04416
+0.22494
+0.00205
+0.96208
+[La-LII
+2]3+
+Oamide 1-La
+0.06305
+0.23076
+−0.00461
+1.07395
+Oamide 2-La
+0.06305
+0.23076
+−0.00461
+1.07395
+Oether-La
+0.03535
+0.14527
+0.00222
+0.93480
+[Eu-LII
+2]3+
+Oamide 1-Eu
+0.07032
+0.29943
+−0.00629
+1.07753
+Oamide 2-Eu
+0.07046
+0.29984
+−0.00636
+1.07818
+Oether-Eu
+0.04061
+0.18980
+0.00234
+0.94803
+[Yb- 
+LII
+2]3+
+Oamide 1-Yb
+0.07380
+0.34823
+−0.00721
+1.07651
+Oamide 2-Yb
+0.07380
+0.34822
+−0.00721
+1.07651
+Oether- Yb
+0.04458
+0.22662
+0.00196
+0.96423
+C. Zhao et al.                                                                                                                                                                                                                                    
+Nuclear Engineering and Technology 57 (2025) 103379 
+6 

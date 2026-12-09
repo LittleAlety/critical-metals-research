@@ -1,0 +1,1157 @@
+===== PAGE 1 =====
+Structure Activity Relationship Approach toward the Improved
+Separation of Rare-Earth Elements Using Diglycolamides
+Diana Stamberga,† Mary R. Healy,† Vyacheslav S. Bryantsev, Camille Albisser, Yana Karslyan,
+Benjamin Reinhart, Alena Paulenova, Mac Foster, Ilja Popovs, Kevin Lyon, Bruce A. Moyer,
+and Santa Jansone-Popova*
+Cite This: https://dx.doi.org/10.1021/acs.inorgchem.0c02861
+Read Online
+ACCESS
+Metrics & More
+Article Recommendations
+*
+sı
+Supporting Information
+ABSTRACT: The separation of adjacent lanthanides continues to
+be a challenge worldwide because of the similar physical and
+chemical properties of these elements and a necessity to advance
+the use of clean-energy applications. Herein, a systematic
+structure−performance relationship approach toward understand-
+ing the eﬀect of N-alkyl group characteristics in diglycolamides
+(DGAs) on the separation of lanthanides(III) from a hydrochloric
+acid medium is presented. In addition to the three most extensively
+studied
+DGA
+complexants
+[N,N,N′,N′-tetra(n-octyl)-
+diglycolamide, TODGA; N,N,N′,N′-tetra(2-ethylhexyl)-
+diglycolamide, TEHDGA; N,N′-dimethyl-N,N′-di(n-octyl)-
+diglycolamide, DMDODGA], 12 new extracting agents with varying substitution patterns were designed to study the interplay of
+steric and electronic eﬀects that control rare-earth element extraction. Subtle changes in the structure around diglycolamide carbonyl
+oxygen atoms result in dramatic shifts in the lanthanide extraction strength and selectivity. The eﬀects of the chain length and
+branching position of N-alkyl substituents in DGAs are elaborated on with the use of experimental, computational, and solution-
+structure characterization techniques.
+■INTRODUCTION
+One of the most challenging questions in chemistry asks how
+to achieve chemical recognition of similar species in a complex
+mixture. This question rises in importance in view of global
+needs for sustainable recovery and the use of critical materials,1
+which demand more eﬃcient separation chemistry to enable
+economical extraction from raw sources, recycle of end-of-life
+products, and puriﬁcation for clean-energy technologies.2−4
+Tools for the design of selective receptors for metal-ion
+recognition are beginning to emerge but with limited success
+because it is increasingly apparent that our understanding of
+recognition is grossly incomplete. While the inner coordination
+environment around a metal ion in solution has been yielding
+to better spectroscopic and scattering techniques and
+ultimately control, the role of the environment more than
+one or two atoms away from the metal center proves decisive
+in ways that we cannot yet discern. Here, we present our
+approach to this problem through a representative recognition
+system involving the industrially important technique of
+liquid−liquid extraction, in which extraction complexes
+generally feature a lipophilic exterior shell whose structure
+plays a critical role in determining the strength and selectivity
+of the resulting metal-ion recognition properties.
+Rare-earth elements (REEs), comprising 15 lanthanides
+(lanthanum−lutetium), scandium, and yttrium, possess unique
+physical and chemical properties and are integral for a variety
+of technology applications, ranging from energy generation to
+defense and military.3 The Department of Energy (DOE) and
+European Commission have named REEs as “critical raw
+materials” based on the challenges associated with their
+separation4 and continuous increase in global consumption.5
+The lack of a domestic supply chain of pure REEs has left the
+United States dependent on other nations, as China continues
+to be the major global producer and supplier of REE
+compounds and manufactured products.6,7 Moreover, the
+low minable concentration of REEs in the Earth’s crust and
+their very similar chemical and physical properties make it
+diﬃcult to recover and economically separate them.3,5,8
+Liquid−liquid separation is accepted as the most appropriate
+technology to individually recover REEs and oﬀers a
+continuous operation and sizable production capacity.9−13
+The organophosphorus acid 2-ethylhexylphosphonic acid
+mono(2-ethylhexyl) ester, also known under the common
+Received:
+September 25, 2020
+Article
+pubs.acs.org/IC
+© XXXX American Chemical Society
+A
+https://dx.doi.org/10.1021/acs.inorgchem.0c02861
+Inorg. Chem. XXXX, XXX, XXX−XXX
+Downloaded via SAN FRANCISCO STATE UNIV on November 17, 2020 at 13:27:51 (UTC).
+See https://pubs.acs.org/sharingguidelines for options on how to legitimately share published articles.
+
+===== PAGE 2 =====
+names EHEHPA or PC88A, is the predominant extractant
+used industrially to separate light REEs (lanthanum−
+gadolinium) from heavy REEs (yttrium and terbium−
+lutetium) as well as to purify individual elements. Indicative
+of the daunting nature of the separation challenge, the adjacent
+lanthanide selectivity is quite low, with the reported selectivity
+for neodymium over praseodymium in the REE(III)-HCl-
+EHEHPA system being just 1.17.14 The pH-swing mechanism
+by which the organophosphorus acids operate requires the
+consumption of acid and base involving saponiﬁcation to
+overcome the adverse liberation of acid encountered during
+REE extraction.15 These drawbacks could be addressed,
+however, by using neutral organic compounds, where the
+swing of the coanion concentration drives extraction and
+stripping equilibria in the liquid−liquid separation process.
+The diglycolamides (DGAs)tridentate oxygen-based com-
+plexantsat ﬁrst developed for actinide/lanthanide partition-
+ing in the nuclear fuel cycle,16−23 are proposed as an eﬀective
+alternative to acidic extractants to achieve the eﬃcient
+separation of heavy REEs from light REEs (the reported
+average adjacent-lanthanide separation factor for light REEs
+lanthanum−praseodymium in the REE(III)-HCl-TODGA
+system is 2.624). Most studies reported so far have looked at
+the separation of REE(s) by DGAs from nitric acid
+media,21−23,25−33 whereas only a few studies have focused on
+the separation of REE(s) from hydrochloric acid.34−39 While
+hydrochloric acid oﬀers cost and environmental advantages for
+hydrometallurgical REE applications, new questions arise
+regarding how to control the selectivity and overcome weaker
+extraction of hydrophilic chloride salts into a nonpolar diluent
+using neutral extracting agents.
+N,N,N′,N′-Tetra(n-octyl)diglycolamide (TODGA; 1),
+N,N,N′,N′-tetra(2-ethylhexyl)diglycolamide (TEHDGA; 2),
+and
+N,N′-dimethyl-N,N′-di(n-octyl)diglycolamide
+Figure 1. Synthesis of DGAs: (a) synthesis of DGAs with linear and branched N-alkyl substituents; (b) synthesis of pyrrolidine-based DGAs.
+Figure 2. Chemical structures of the known DGAs 1−3 and new DGAs 4−15.
+Inorganic Chemistry
+pubs.acs.org/IC
+Article
+https://dx.doi.org/10.1021/acs.inorgchem.0c02861
+Inorg. Chem. XXXX, XXX, XXX−XXX
+B
+
+===== PAGE 3 =====
+(DMDODGA; 3) are the most extensively studied DGA
+structures known in the literature. It has been shown that the
+shortening of N,N′-alkyl substituents leads to reduced steric
+hindrance around the metal binding site, which results in an
+improved extraction eﬃciency of lanthanides(III).40 However,
+shortening the alkyl substituents can negatively aﬀect the
+solubility of DGAs in hydrocarbon solvents and phase
+disengagement. The incorporation of branched alkyl sub-
+stituents, such as 2-ethylhexyl in 2, addresses these short-
+comings by virtue of increased van der Waals dispersion
+forces,41 which lead to poor alignment of such molecules in the
+liquid phase. However, these spacious groups, if placed too
+close to the DGA oxygen atoms, sterically reduce the binding
+strength with lanthanides(III), resulting in decreased extrac-
+tion eﬃciency.22,28,40,42 To the best of our knowledge, N,N′-
+alkyl substituents with branching only at the nearest two
+carbon atoms to amide nitrogen (α34 and β positions) have
+been investigated in lanthanide(III) extraction and the
+interplay between the extractant structure and performance
+in lanthanide separation from hydrochloric acid is unexplored.
+Herein, we present a structure−activity relationship study of
+12 novel diﬀerently substituted DGA extracting agents in the
+separation of 14 lanthanides (excluding promethium) from
+hydrochloric acid media and the use of solution-phase
+extended X-ray absorption ﬁne structure (EXAFS) spectros-
+copy and density functional theory (DFT) simulations to
+investigate the coordination structure of the formed complexes.
+■RESULTS AND DISCUSSION
+Synthesis. To study the interplay between the length of the
+alkyl substituents and the branching point, DGA compounds
+4−15 were synthesized using the synthesis protocol depicted
+in Figure 1a, where diglycolyl chloride was reacted with 1° or
+2° amine to produce either di- or tetrasubstituted DGA,
+respectively. The disubstituted DGAs were further function-
+alized using alkyl iodide as an alkylating agent and sodium
+hydride as a base to produce tetrasubstituted DGAs.
+Furthermore, we introduce a novel strategy that reduces steric
+crowding around the metal-ion binding site by converting
+linear N,N′-alkyl substituents into a ﬁve-membered pyrrolidine,
+which is represented by the DGA 11. Compound 11 was
+synthesized by the free-radical-induced addition of alkylthiol
+(R′-SH)43 to N,N′-diallyl-substituted DGA, as shown in Figure
+1b. The location of thioether in 11 is too far away from the
+binding site to be directly involved in the coordination with
+lanthanides(III).
+Solvent Extraction. Industrial solvent-extraction practices
+typically maximize the use of expensive extracting agents by
+saturation of the organic phase, signiﬁcantly reducing free
+extractant concentrations within the system.44 Reported
+process parameters for mixed light REE separations indicate
+that the rather high concentration of 1.5 M EHEHP in a
+sulfonated kerosene diluent is used,45 thus maximizing the
+solvent loading without the third-phase formation that can be
+caused by excessive REE concentration. Consequently, N,N′-
+alkyl substituents of DGA not only inﬂuence the intra-
+lanthanide selectivity but also play a role in the observed
+phase-disengagement and gelling behaviors that may be
+encountered under saturated solvent loading conditions.46
+The DGAs presented in Figure 2 can be separated into two
+main groups: compounds 4−11, which have two or one short
+N-alkyl substituent, and compounds 12−15, where each N-
+alkyl substituent is at least six carbon atoms long. The partition
+coeﬃcients for the least lipophilic compounds 3, 4, and 9, with
+identical molecular weights, are estimated to be 104. In the
+worst case, 99.99% of the extractant molecules are expected to
+be partitioned to the organic phase, and therefore loss to the
+aqueous phase cannot account for any observed diﬀerences in
+REE extraction among any of the studied DGA compounds.
+The DGAs 12−15 have much higher lipophilicity and are good
+candidates for REE separations, as evidenced by their ability to
+achieve organic-phase solvent loading comparable to that of
+EHEHP while maintaining adequate phase-disengagement
+properties suitable for use in solvent extraction equipment.45
+The separation of trivalent lanthanides from hydrochloric
+acid in this study was performed under conditions that are
+relevant to REE reﬁning; readily available isoparaﬃnic C11−
+C13 hydrocarbon (Isopar L) mixed with 30 vol % isotridecanol
+(Exxal 13) was used as the organic phase and 3 M hydrochloric
+acid in water as the aqueous phase. The use of an aliphatic
+alcohol (30 vol %) as a phase modiﬁer prevents third-phase
+formation.38,47 Distribution ratios (D) are calculated from
+metal-ion extraction studies, where the concentration of metal
+ion in the organic phase is divided by its concentration in the
+aqueous phase. The D values simultaneously provide
+information on the extraction strength, selectivity, and point
+in the series at which these eﬀects are no longer noticeable.
+The selectivity of separating two metal ions is expressed as the
+separation factor, deﬁned as the distribution ratio of one metal
+to another; for example, SFLu/La = DLu/DLa. All experiments
+were performed in triplicate using compound 1 as a control for
+all measurements presented in this work. The variance in the
+results is displayed using the error bar for each average value of
+triplicate presented in the graphs.
+The nonlinear ascending trend is observed across the
+lanthanide(III) series by DGAs and may be explained by the
+increased ion-dipole interactions between the extractant
+molecules and lanthanides(III) with a smaller ionic radius
+and the ability of extractant molecules to dehydrate
+lanthanides(III) during the separation process (Figure 3).48
+Because the electron density of the oxygen atoms for the
+Figure 3. Variation of log D in the extraction of lanthanides(III), 0.5
+mM each, with 0.1 M DGAs 1 (TODGA), 2 (TEHDGA), and 3
+(DMDODGA) from 3 M HCl media into Isopar L with 30 vol %
+Exxal 13 at 25 °C after 1 h. Data points above the red dotted line
+represent greater than 97% extraction.
+Inorganic Chemistry
+pubs.acs.org/IC
+Article
+https://dx.doi.org/10.1021/acs.inorgchem.0c02861
+Inorg. Chem. XXXX, XXX, XXX−XXX
+C
+
+===== PAGE 4 =====
+Figure 4. Variation of log D in the extraction of 14 lanthanides(III), 0.5 mM each, with 0.1 M DGA from 3 M HCl media into Isopar L with 30 vol
+% Exxal 13 at 25 °C after 1 h. The log D value for europium(III) using 3 is missing due to analytically complete extraction (i.e., the aqueous-phase
+Eu3+ concentration is below the detection limit by inductively coupled plasma optical emission spectrometry). The same is true for dysprosium(III)
+and erbium(III)−lutetium(III) using 9.
+Inorganic Chemistry
+pubs.acs.org/IC
+Article
+https://dx.doi.org/10.1021/acs.inorgchem.0c02861
+Inorg. Chem. XXXX, XXX, XXX−XXX
+D
+
+===== PAGE 5 =====
+DGAs presented in Figure 2 is comparable (with the exception
+of compound 11), the change in log D versus lanthanides(III),
+presented in Figures 4 and 5, may be attributed to the steric
+changes in DGA molecules because of the presence of N,N′-
+alkyl substituents of various lengths and branching. Mini-
+mization of the allylic strain (A1,3 strain) between the alkyl
+substituents on amide nitrogen and amide carbonyl groups as
+well as minimization of eclipsing interactions in the alkyl
+chains is needed to eliminate disfavoring interactions.49 These
+disfavoring interactions increase as the alkyl substituents get
+longer and larger in size and aﬀect the accessibility of
+lanthanide(III) ions to complex with oxygen-donor atoms in
+DGA (vide infra).
+In agreement with the previous studies,40 the reduction of
+the steric hindrance around the metal center (DMDODGA <
+TODGA < TEHDGA) results in a dramatic increase in the
+extraction strength (Figure 3). The replacement of N,N′-n-
+octyl substituents in 1 with methyl groups (3) results in a large
+increase in D for all lanthanides(III) but lower overall
+selectivity (2 orders of magnitude change in D from lanthanum
+to lutetium for 3 versus 3 orders of magnitude change for 1)
+because even the most poorly extracted lantahnum(III) has an
+increase in D by over 1 order of magnitude (Table 1). Note
+that nearly quantitative (>97%) extraction of lanthanides is
+reached starting at neodymium(III) using 3 and at terbium-
+(III) using 1. Compound 2 is by far the weakest extractant in
+the series; even though the inductive eﬀects should favor
+strong interactions with metal ions, the steric hindrance
+originating by ethyl substituents at the β position on
+N,N,N′,N′-hexyl substituents eﬀectively weakens ﬁrst-shell
+interaction with the metal.
+Figure 5. (a−c) Change in log D for praseodymium(III) when the length/size of two N,N′-alkyl substituents in N,N′-di(n-octyl) and N,N′-
+dimethyl-substituted DGA is varied. (d−f) Change in log D for gadolinium(III) with a change in steric hindrance around the binding site in DGA.
+(g−i) Change in the selectivity when the size of the N,N′-alkyl substituents in DGA is varied. The data points included in the yellow boxes have
+comparable values.
+Inorganic Chemistry
+pubs.acs.org/IC
+Article
+https://dx.doi.org/10.1021/acs.inorgchem.0c02861
+Inorg. Chem. XXXX, XXX, XXX−XXX
+E
+
+===== PAGE 6 =====
+The replacement of two out of four 2-ethylhexyl substituents
+in 2 with methyl groups has a more considerable eﬀect on the
+extractant 4 performance than does the change of n-octyl
+substituents in 1 with two methyl groups (3). Overall, 4
+surpasses 1 in terms of extractive power and shows an increase
+in D by over 2 orders of magnitude in comparison to 2 (Figure
+4a).
+As depicted in Figure 4b, the eﬀects of moving the
+branching point further away from the binding site in DGA
+(from β in 4 to δ in 5 to ε-carbon in 6) are pronounced in
+terms of the extraction strength and selectivity across the
+lanthanide(III) series. On the basis of the knowledge that an
+increase in the alkyl length suppresses the extractive power of
+DGAs,25 a similar behavior is expected for 4−6. Therefore, it is
+not surprising to see that 4, which has nearly 2 times fewer
+carbon atoms than 5 and 6, is a more eﬀective extractant
+(Figure 5b). Extractants 3 and 4 have the same overall carbon
+count, but because of the proximity of the branching sites in 4
+to the binding site, the log D values drop on average by a factor
+of 1.3 (Figure 5e). As expected, the more structurally similar
+compounds 5 and 6 show extraction strengths comparable to
+those of lanthanides(III); however, their selectivities across the
+lanthanide(III) series are notably diﬀerent. Similar to 4, the
+extraction curve of 6 levels oﬀstarting at terbium(III), whereas
+5 shows a steady increase in extraction throughout the series
+with good selectivity among adjacent lanthanides (e.g., SFEu/Sm
+= 2.2, SFTb/Gd = 1.9, and SFEr/Ho = 2.0).
+Han et al. demonstrated that the N,N′-di(n-dodecyl) DGAs
+with smaller N,N′-alkyl substituents are beneﬁcial to
+praseodymium(III) extraction and follow the trend methyl >
+ethyl > propyl > butyl.36 We observe the same overall trend in
+our series of extracting agents 3, 7, and 8; that is, the extraction
+strength increases with shortening of the alkyl substituent
+(Figures 4c and 5a). Interestingly, this eﬀect is only
+pronounced in the early lanthanide region (from lanthanum
+to samarium) because all three extractants show comparable D
+for europium through lutetium.
+The structural isomer of 3, compound 9, shows diﬀerent
+interfacial properties. Among all compounds, only 9 formed a
+third phase at the 0.1 M DGA concentration when contacted
+with a 3 M HCl solution containing lanthanides(III). Analysis
+of the aqueous phase after extraction shows a steady increase in
+D from lanthnum(III) to terbium(III) and an absence of
+heavier elements (dysprosium and erbium−lutetium) assumed
+to reside as a white precipitate at the oil and water interface.
+Among all DGAs tested, 9 shows the greatest extraction
+strength, consistent with markedly reduced steric hindrance
+around the 3-oxygen-donor binding site (Figure 5d).
+Compound 10, an intermediate structure between 1, 3, and
+9 with only one N-methyl substituent, performs as expected,
+extracting less lanthanum(III) than 3 and 9, but is a stronger
+extractant than 1 (Figures 4d and 5d).
+Compound 11 provides an alternative strategy for the
+reduction of steric hindrance around the metal-ion binding
+site, while maintaining good interfacial properties through the
+inclusion of long, branched alkyl substituents on pyrrolidines.
+On the basis of the results displayed in Figure 4e and Table 1,
+the conversion of linear N-alkyl substituents into a ﬁve-
+membered N-heterocycle results in markedly improved
+extraction of lanthanides(III), surpassing the performance of
+compound 1 and resembling that of 3. The slightly lower
+extraction of lanthanides(III) using 11 relative to 3 can be
+attributed to a presence of longer alkyl substituents, which,
+similar to 5 and 6 with respect to 3 (Figure 5e), results in
+suppressed extraction power of DGAs. A reverse takes place
+when the linear N-alkyl substituents are extended beyond eight
+carbon atoms, 12 in Figure 4f serving as an example.
+The extension of two N-n-octyl groups in 1 by four carbon
+atoms results in improved extraction of all lanthanides(III),
+which is counterintuitive to what has been discussed earlier. A
+similar behavior has been observed in a study by Mowafy and
+Mohamed,25 where the DGA with four n-dodecyl substituents
+showed greater extraction strength than TODGA (1), whereas
+N,N,N′,N′-tetra(n-hexyl)diglycolamide was stronger than
+either of these extracting agents. While it is true that DGAs
+with shorter alkyl substituents (less than C8) are stronger
+extractants of lanthanides(III) than TODGA (1), mainly
+because of reduced steric hindrance around the metal binding
+Table 1. Dependence of Alkyl Substituents’ Length, Size, and Branching Point on the Separation of Lanthanides(III) from 3 M
+HCl Using 0.1 M DGA in Isopar L with 30 vol % Exxal 13 at 25 °C
+ligand
+N,N-
+substituent
+N′,N′-substituent
+branching
+DLa
+DSm
+SFSm/La
+DPr
+DNd
+SFNd/Pr
+1 (TODGA)
+n-octyl
+n-octyl
+0.0 ± 0.47
+5.99 ± 0.07
+90 ± 39
+0.34 ± 0.15
+0.85 ± 0.09
+2.5 ± 0.1
+2 (TEHDGA)
+2-ethylhexyl
+2-ethylhexyl
+β
+0.04 ± 0.27
+0.11 ± 0.11
+2.9 ± 0.4
+0.07 ± 0.14
+0.08 ± 0.11
+1.1 ± 0.1
+3
+(DMDODGA)
+methyl
+n-octyl
+4.13 ± 0.02
+259 ± 0.2
+63 ± 8
+17.5 ± 0.0
+482 ± 0.0
+2.8 ± 0.1
+4
+methyl
+2-ethylhexyl
+β
+0.7 ± 0.04
+40.9 ± 0.3
+56 ± 13
+4.64 ± 0.06
+11.7 ± 0.1
+2.5 ± 0.1
+5
+methyl
+4-butyldecyl
+δ
+0.14 ± 0.06
+2.66 ± 0.05
+20 ± 0
+0.61 ± 0.03
+0.60 ± 0.04
+1.0 ± 0.0
+6
+methyl
+5,9-dimethyldecyl
+ε
+0.66 ± 0.04
+8.37 ± 0.20
+13 ± 2
+1.50 ± 0.06
+2.66 ± 0.08
+1.8 ± 0.0
+7
+ethyl
+n-octyl
+0.73 ± 0.04
+61.9 ± 0.1
+85 ± 4
+4.89 ± 0.05
+10.4 ± 0.1
+2.1 ± 0.0
+8
+propyl
+n-octyl
+0.34 ± 0.07
+38.5 ± 0.1
+114 ± 5
+2.84 ± 0.05
+5.86 ± 0.05
+2.1 ± 0.0
+9
+n-octyl,
+methyl
+n-octyl, methyl
+3.69 ± 0.04
+>3 × 103
+>1 × 103
+22.3 ± 0.1
+70.5 ± 0.2
+3.2 ± 0.2
+10
+n-octyl
+n-octyl, methyl
+0.34 ± 0.10
+23.2 ± 0.1
+69 ± 2
+2.01 ± 0.07
+3.61 ± 0.07
+1.8 ± 0.0
+11
+2-methyldec-2a-
+nyl
+1.93 ± 0.07
+21.5 ± 0.0
+11 ± 0
+4.65 ± 0.05
+5.56 ± 0.06
+1.2 ± 0.0
+12
+n-octyl
+n-decyl
+0.08 ± 0.07
+11.1 ± 0.0
+146 ± 14
+0.53 ± 0.01
+1.44 ± 0.02
+2.7 ± 0.0
+13
+n-octyl
+3,5-
+trimethylhexyl
+γ
+0.05 ± 0.07
+1.52 ± 0.02
+32 ± 2
+0.37 ± 0.02
+0.28 ± 0.03
+0.8 ± 0.0
+14
+n-octyl
+4-butyldecyl
+δ
+0.00 ± 0.86
+0.67 ± 0.03
+211 ± 103
+0.03 ± 0.09
+0.10 ± 0.04
+3.1 ± 0.2
+15
+n-octyl
+5,9-dimethyldecyl
+ε
+0.040 ± 0.07
+4.21 ± 0.02
+97 ± 4
+0.23 ± 0.01
+0.58 ± 0.02
+2.5 ± 0.0
+Inorganic Chemistry
+pubs.acs.org/IC
+Article
+https://dx.doi.org/10.1021/acs.inorgchem.0c02861
+Inorg. Chem. XXXX, XXX, XXX−XXX
+F
+
+===== PAGE 7 =====
+site, a diﬀerent eﬀect takes place, perhaps involving
+aggregation, when the N-alkyl substituent length is increased
+beyond eight carbon atoms, reversing the extraction trend.
+The placement of the branching point on the N-alkyl
+substituent further away from the metal-ion binding site (from
+β to γ to δ to ε positions) has a profound positive eﬀect on the
+DGA’s performance and results in improved D values and
+selectivity proﬁle across the lanthanide(III) series relative to 2
+(Figure 5c). Interestingly, N,N′-di(2-ethylhexyl)-N,N′-dioctyl-
+diglycolamide (DEHDODGA) in comparison to 2 was shown
+to be ineﬀective in improving the extraction eﬃciency of
+lanthanides(III) from 1.5 M nitric acid (DLa = 0.52 and DLu =
+3.40 vs DLa = 0.72 and DLu = 6.35 using 2).25 Even though
+compounds 13−15 are not isostructural because of the
+inaccessibility of such branched 1° amines, halides, aldehydes,
+or alcohols required for the synthesis, they show a notable
+change in separation of lanthanides(III). As shown in Figures
+4g and 5f, compounds 13 and 14 with branching at the γ and δ
+sites, respectively, are weaker extractants than 1 and 12, likely
+because of the closer proximity of these tertiary carbon sites to
+the metal-ion binding site. When the tertiary carbon site is
+furthest from the amide nitrogen atom, as in 15, extractive
+power and selectivity increase and resemble that of 1.
+Compounds 12 and 15 are isomeric, each have two n-octyl
+and two C12H25 N-substituents, and even though their
+performance is comparable (Figure 5f and Table 1), the less
+bulky 12 extracts lanthanides(III) more eﬃciently. This pair in
+particular emphasizes that subtle changes to the extracting
+agent’s structure have great impact on its performance in
+lanthanide(III) separation.
+DGAs are applicable either for the separation of lanthanides-
+(III) into groups or for adjacent lanthanide separation early in
+the lanthanide series, where the change in D is the most
+pronounced. Noticeably, the DGAs display diﬀerent selectivity
+trends in this region. To draw meaningful comparisons and to
+identify the structural characteristics of the extracting agents
+that yield the highest selectivity among the adjacent light
+lanthanides, the slope was calculated for four data points in
+early lanthanide(III) series (lanthanum, praseodymium, neo-
+dymium, and samarium) for all DGAs. An example of the ﬁtted
+slopes for seven diﬀerent DGAs is shown in Figure 5g. The
+slopes were then plotted in the order of decreasing steepness of
+the line and compared to the selectivity for neodymium over a
+praseodymium pair. On average, comparable trends between
+the two data sets are observed (Figure 5h). The majority of the
+DGAs display similar selectivity among the light lanthanides-
+(III); however, compounds with branched N,N′-alkyl sub-
+stituents that are weak extractants are also the least eﬀective in
+achieving good adjacent lanthanide separation (e.g., 2 and 13
+in Figure 5i). Additionally, the data in Figure 5h suggest that
+DGAs with two short N,N′-alkyl (e.g., methyl) and two larger
+N,N′-alkyl substituents perform worse than DGAs with four
+large N-substituents; for example, 4−6 and 11 display
+signiﬁcantly lower selectivity among adjacent lanthanides
+than 1, 12, 14, and 15. Having diﬀerent substitution at each
+of the two amide nitrogen atoms, the DGA 9 shows the highest
+selectivity for neodymium over praseodymium of 3.2. The
+change in selectivity using N,N-dimethyl-N′,N′-di(n-octyl)-
+diglycolamide (9) could be attributed to variation in the Ln−O
+and Ln−Cl distances as well as in the O−Ln−O bite angles
+due to the particular arrangement of the short N-alkyl
+substituents around the metal-ion binding site. For compar-
+ison, TODGA displays a lower selectivity of 2.5 for the same
+pair. Further exploration of DGAs having diﬀerent substitu-
+tions at each of the two amide nitrogen atoms might uncover
+extractants with improved selectivity among light REEs.
+Solution Structure. On the basis of previous studies, the
+persistence of homoleptic [Ln(1)3]Cl3
+38,50 complexes and/or
+larger aggregates51,52 has been identiﬁed through the use of
+experimental and theoretical studies. Compound 2, on the
+other hand, forms 1:2 complexes with LnCl3, as was
+determined by Mowafy and Mohamed,39 a ﬁnding consistent
+with our results (Figures 2 and 6). According to the extraction
+reaction
++
++
+[
+]
++
+−
+n
+Eu
+3Cl
+DGA
+Eu(DGA) Cl
+n
+3
+aq
+aq
+org
+3 org
+V
+(1)
+the relationship between log DEu and log [DGA] depicted in
+Figure 6 was used to determine the stoichiometry of extracted
+species for new lipophilic extractants 11 and 13. The results
+suggest that 13, similar to 1, forms 3:1 DGA to europium(III)
+complexes in the organic phase, whereas 2:1 species are formed
+with 2 and 11. The result for 11 is unexpected because it is a
+substrate with reduced steric hindrance around the three
+oxygen-donor binding sites. Similar to 3,40 we were
+anticipating a stoichiometry closer to 3:1 of 11 to EuCl3.
+Here we are assuming that aggregation and organic-phase
+nonideality can be neglected in interpretation of the slopes, as
+discussed previously.24
+EXAFS Spectroscopy. To investigate the coordination
+structure of the extracted complexes directly in organic
+solutions, Eu L3-edge EXAFS was applied for europium(III)
+complexes with 1, 2, 11, and 13. Organic-phase samples for
+EXAFS analysis were obtained by the extraction of europium-
+(III) from 3 M HCl into Isopar L with 30 vol % of Exxal 13.
+Relatively high organic-phase extractant (0.25 M) and
+aqueous-phase europium(III) (0.05 M) concentrations were
+employed to obtain EXAFS spectra with good signal-to-noise
+ratios. The k3χ(k) EXAFS data are very similar (Figure 7, left),
+with only minor diﬀerences in the peak positions and
+intensities, suggesting that the ﬁrst-shell coordination is similar
+in all cases. The Fourier transform (FT) spectra of k3χ(k)
+EXAFS (Figure 7, right) reveal similar main features that are
+Figure 6. Extraction of 1.2 mM europium(III) from 3 M HCl by the
+DGAs 2, 11, and 13 into Isopar L with 30 vol % Exxal 13 at 25 °C.
+Inorganic Chemistry
+pubs.acs.org/IC
+Article
+https://dx.doi.org/10.1021/acs.inorgchem.0c02861
+Inorg. Chem. XXXX, XXX, XXX−XXX
+G
+
+===== PAGE 8 =====
+quantitatively reminiscent of FT-EXAFS peaks from the
+previously characterized homoleptic [Eu(TODGA)3]3+ com-
+plexes. The latter structural model was used to obtain
+quantitative information on the europium(III) coordination
+environment through shell-based nonlinear least-squares curve-
+ﬁtting analyses, the details of which are provided in the
+Supporting Information (SI). Perhaps unsurprisingly, a model
+with a 3:1 DGA-to-europium(III) ratio and the one assuming
+2:1 coordination, with the rest of the inner-sphere occupied by
+either three water or three alcohol molecules, resulted in ﬁts
+quite similar to those in the EXAFS spectra, indicating that
+EXAFS alone is unable to diﬀerentiate between these
+coordination modes.
+Despite their similarities, there are minor diﬀerences in the
+metrics obtained for 1 and 13 compared to 2 and 11, when
+ﬁtted to the 3:1 DGA−metal structural model. For the latter
+two extractants, the Eu−Oa bond length is ∼0.01 Å longer and
+the Debye−Waller factors for the average Eu−O bonds and
+Eu−C distances are consistently larger (Table SI17). Because
+these two compounds are presumed to form 2:1 complexes on
+the basis of slope analysis (Figure 6), it is not inconceivable to
+attribute the slight elongation of the Eu−Oa(amide) bond and
+the increased Debye−Waller factors to the presence of either
+water or alcohol oxygen-donor atoms in the inner sphere of
+europium(III). This will also explain seemingly inconsistent
+elongation of the Eu−O bonds by ∼0.01−0.02 Å and at the
+same time contractions of the Eu−C bonds by ∼0.02 Å for 11,
+compared to 1 and 13, which can be reconciled by assuming
+water/alcohol coordination with a slightly longer Eu−O bond
+compared to the Eu−Oa(amide) bond.
+EXAFS results do not support inner-sphere coordination of
+the chloride counterions with any of the studied DGAs. If this
+were the case, there would be damping of the main peak and
+additional features between the main and second peaks in the
+FT-EXAFS spectra. However, EXAFS modeling suggests
+outer-sphere ion pairing (Table SI17), supporting previous
+work31,38 for outer-sphere interaction between the [Nd-
+(TODGA)3]3+ complex and chloride counterions. Indeed,
+the inclusion of six nitrogen and three chlorine backscatters in
+the structural model not only accounts for an additional peak
+at 4.0 Å (r + D) in the FT-EXAFS spectra (Figure 7, right) but
+also improves the overall ﬁt statistics for the other shells.
+Theoretical Calculations. DFT calculations (the PBE-D3
+method53−55) and classical molecular dynamics (MD)
+simulations56,57 (the PCFF+ force-ﬁeld58) were employed to
+rationalize diﬀerent stoichiometries for Eu-DGA complexes, as
+suggested by slope analysis (Figure 6). While it is not currently
+possible to run DFT-based calculations for untruncated ligands
+to obtain reliable free-energy diﬀerences between the
+complexes with diﬀerent stoichiometries in explicit solvents,
+we can use geometric criteria to conjecture that the stability of
+the outer-sphere ion clusters in nonpolar organic solvents is
+dependent on how closely the chloride counterions can
+approach the inner-sphere [Eu(DGA)3]3+ cationic coordina-
+tion complex. The formation of such solvent- or ligand-
+separated ion pairs is expected to be very common in nonpolar
+solvents, where small hydrophilic anions are not suﬃciently
+strongly solvated by a hydrocarbon solvent to overcome the
+electrostatic stabilization of outer-sphere ion clusters. These
+are assembled to balance attractive long-range electrostatic
+interactions with repulsive short-range steric forces.
+Table 2 provides a comparison of the computed Eu−O and
+Eu−Cl distances for 3:1 DGA−metal complexes with 1, 2, 11,
+and 13. The average inner-sphere Eu−Oa(amide) bond
+distances decrease from 2.410 Å for 2 to 2.377 Å for 11,
+reﬂecting the observed trend in the ligand binding strength
+(Figure 4a,e). Structural analysis shows that the stronger
+electron-donating ability of the amide oxygen is due to a more
+favorable (perpendicular) orientation of the ring α-CH2 groups
+with respect to the amide moiety, which increases hyper-
+conjugation with the amide π system. As a result, the amide
+moiety becomes more delocalized with a higher weight of the
+ionic resonance form. Interestingly, the shortest Eu−
+Oa(amide) bond for 11 comes at the expense of the longest
+Eu−Oe(ether) bond. This elongation is clear in the FT-EXAFS
+spectrum of 11 as a very pronounced shoulder at around 2.5 Å
+(r + D; Figure 7). The shortest computed Eu−Oa(amide)
+bond for 11 translates into the shortest Eu−C(amide/ether)
+distances, which is fully consistent with the EXAFS results
+(Tables SI17 and SI18). This further reinforces the assumption
+that an apparently longer EXAFS-derived Eu−Oa(amide) bond
+for 11 compared to 1 and 13 is a reﬂection of mixed
+coordination, where one of the three ligands with shorter Eu−
+Oa(amide) bonds is replaced by water/alcohol molecules with
+longer Eu−O bonds. Because 11 is one of the strongest
+extractants, the unexpected 2:1 DGA-to-europium(III) stoi-
+chiometry of the extracted complexes is likely due to
+phenomena that come into play beyond the primary
+coordination shell. DFT calculations reveal that the geometry
+of the [Eu(DGA)3]3+ complexes with 1 and 13 allows the
+chloride counterions to more closely approach the metal-ion
+center (Table 2). While it is not surprising that steric crowding
+brought about by a branched isomer of TODGA (2) prevents
+chlorides from having access to the vicinity of the cationic site,
+Figure 7. Eu L3-edge k3χ(k) EXAFS data (left) and the
+corresponding FTs (right) for the organic solutions generated via
+the extraction of europium(III) from 3 M HCl by the DGAs 1, 2, 11,
+and 13 into Isopar L with 30 vol % Exxal 13. Abbreviations: Oa/e,
+oxygen of the amide and ether groups; Ca, carbon of the amide group;
+Ce, carbon next to the ether oxygen; Cl, chloride.
+Table 2. Average DFT-Optimized Eu−O and Eu−Cl Bond
+Distances (Å) in [Eu(DGA)3](Cl)3 Complexes
+bond
+1
+2
+11
+13
+Eu−Oa(amide)
+2.385
+2.410
+2.377
+2.391
+Eu−Oe(ether)
+2.504
+2.492
+2.516
+2.494
+Eu−Cl
+4.686
+5.581
+5.084
+4.769
+Inorganic Chemistry
+pubs.acs.org/IC
+Article
+https://dx.doi.org/10.1021/acs.inorgchem.0c02861
+Inorg. Chem. XXXX, XXX, XXX−XXX
+H
+
+===== PAGE 9 =====
+a larger interionic distance in the case of 11 is not entirely
+expected. Visual inspection of the structures of supramolecular
+complexes (Figure SI17) indicates that the C−H groups of the
+alkyl substituents on the ﬁve-membered rings are in direct
+contact with the chloride anions. Furthermore, we ﬁnd that
+three 1 and 13 ligands can be additionally stabilized in the
+complex by hydrophobic interactions of three straight-chain
+alkyl groups coming from each ligand. A total of six alkyl
+groups are involved in such interactions above and below the
+equatorial plane of the complex formed by three chloride
+anions, which opens the space between the coordinating DGAs
+to better accommodate counterions. This eﬀect is clear by
+comparing the average Cl−N(amide) distance that is shorter
+for 11 (3.35 Å) compared to 1 (3.50 Å), even though Cl−ions
+in 11 are further away from Eu3+.
+Classical MD simulations were performed to get a better
+sampling of the conformational space and obtain time-
+averaged coordination metrics for chloride counterions in the
+explicit solvent environment. A single [Eu(DGA)3]3+(Cl−)3
+complex was placed in a periodic box together with 72
+dodecane and 29 isotridecyl alcohol molecules, and each
+system was equilibrated at T = 298 K for 6 ns (see the SI for
+details). The results corroborate gas-phase calculations on the
+symmetric placement of Cl−ions into pockets between
+coordinating DGAs. As shown in Figure 8, the Cl−ions for
+1 and 13 are located closer to Eu3+ (4.43−4.58 Å) than for 2
+and 11 (∼4.68 Å). The interionic distances from the MD
+simulations for 1 and 13 are in quantitative agreement with our
+EXAFS metrics (4.50 Å) but somewhat shorter than those
+obtained from DFT calculations (4.69−4.77 Å). The overall
+trend is consistent with the DFT results, indicating that
+electrostatic attraction with the metal ion in the second
+coordination shell is likely to play a pivotal role in stabilizing
+ion clusters in organic solutions and controlling the
+stoichiometry of the extracted species.
+■CONCLUSIONS
+The structure−activity relationship study of DGAs has
+uncovered important interplay between subtle steric and
+electronic changes that markedly aﬀect the extractant perform-
+ance in lanthanide separation from hydrochloric acid media. In
+general, an increase in the N,N′-alkyl group size results in
+reduced extraction of lanthanides(III) due to increased
+crowding around the metal-ion binding site, which interferes
+with the eﬃcient accommodation of counterions in a
+secondary coordination shell. Critically, placement of the
+branching sites on the N,N′-alkyl substituents further away
+from amide functional groups results in the improved
+extraction of lanthanides(III). The subtle structural changes
+in the DGAs also aﬀect their selectivity trends across the
+lanthanides(III) series, uncovering DGAs that show an
+ascending trend of extraction from lanthanum through
+lutetium without leveling oﬀin a series and improved adjacent
+lanthanide selectivity. A combination of experimental and
+computational studies suggests that electrostatic interactions
+beyond the ﬁrst coordination sphere constitute variation in the
+extraction behavior and complexation of the DGAs.
+■ASSOCIATED CONTENT
+*
+sı Supporting Information
+The Supporting Information is available free of charge at
+https://pubs.acs.org/doi/10.1021/acs.inorgchem.0c02861.
+Experimental section, solvent extraction studies, EXAFS,
+theoretical calculations, and NMR data (PDF)
+■AUTHOR INFORMATION
+Corresponding Author
+Santa Jansone-Popova −Chemical Sciences Division, Oak
+Ridge National Laboratory, Oak Ridge, Tennessee 37831,
+United States;
+orcid.org/0000-0002-0690-5957;
+Email: jansonepopos@ornl.gov
+Authors
+Diana Stamberga −Chemical Sciences Division, Oak Ridge
+National Laboratory, Oak Ridge, Tennessee 37831, United
+States
+Mary R. Healy −Chemical Sciences Division, Oak Ridge
+National Laboratory, Oak Ridge, Tennessee 37831, United
+States
+Vyacheslav S. Bryantsev −Chemical Sciences Division, Oak
+Ridge National Laboratory, Oak Ridge, Tennessee 37831,
+United States;
+orcid.org/0000-0002-6501-6594
+Camille Albisser −Chemical Sciences Division, Oak Ridge
+National Laboratory, Oak Ridge, Tennessee 37831, United
+States
+Yana Karslyan −Laboratory of Transuranic Elements,
+Department of Chemistry, Oregon State University, Corvallis,
+Oregon 97330, United States; Argonne National Laboratory,
+Chicago, Illinois 60439, United States
+Benjamin Reinhart −Argonne National Laboratory, Chicago,
+Illinois 60439, United States
+Alena Paulenova −Laboratory of Transuranic Elements,
+Department of Chemistry, Oregon State University, Corvallis,
+Oregon 97330, United States
+Mac Foster −Marshallton Research Laboratories, King, North
+Caroline 27021, United States
+Ilja Popovs −Chemical Sciences Division, Oak Ridge National
+Laboratory, Oak Ridge, Tennessee 37831, United States;
+orcid.org/0000-0002-9767-3353
+Kevin Lyon −Idaho National Laboratory, Idaho Falls, Idaho
+83415, United States;
+orcid.org/0000-0003-1877-1244
+Figure 8. Radial distribution functions [g(r)] of Cl−anions around
+Eu3+ in dodecane with 30 vol % isotridecyl alcohol.
+Inorganic Chemistry
+pubs.acs.org/IC
+Article
+https://dx.doi.org/10.1021/acs.inorgchem.0c02861
+Inorg. Chem. XXXX, XXX, XXX−XXX
+I
+
+===== PAGE 10 =====
+Bruce A. Moyer −Chemical Sciences Division, Oak Ridge
+National Laboratory, Oak Ridge, Tennessee 37831, United
+States;
+orcid.org/0000-0001-7484-6277
+Complete contact information is available at:
+https://pubs.acs.org/10.1021/acs.inorgchem.0c02861
+Author Contributions
+†The manuscript was written through contributions of all
+authors. All authors have given approval to the ﬁnal version of
+the manuscript. These authors contributed equally.
+Notes
+The authors declare no competing ﬁnancial interest.
+■ACKNOWLEDGMENTS
+This research was supported by the Critical Materials Institute,
+an Energy Innovation Hub funded by the U.S. DOE, Oﬃce of
+Energy Eﬃciency and Renewable Energy, Advanced Manu-
+facturing Oﬃce. We thank The Advanced Photon Source
+Sector 12BM-B at Argonne National Laboratory, which is
+supported by the U.S. DOE, Oﬃce of Science, Oﬃce of Basic
+Energy Sciences, Scientiﬁc User Facilities Division, under
+Contract DE-AC02-06CH11357. This research used resources
+of the National Energy Research Scientiﬁc Computing Center,
+a U.S. DOE of Science User Facility operated under Contract
+DE-AC02-05CH11231. This manuscript has been authored by
+UT-Battelle, LLC, under Contract DE-AC05-00OR22725 with
+the U.S. DOE.
+■REFERENCES
+(1) Graedel, T. E., van der Voet, E., Eds. Linkages of Sustainability;
+MIT Press: Cambridge, MA, 2010.
+(2) National Academies of Sciences, Engineering, and Medicine. A
+Research Agenda for Transforming Separation Science; The National
+Academies Press: Washington, DC, 2019.
+(3) Cheisson, T.; Schelter, E. J. Rare earth elements: Mendeleev’s
+bane, modern marvels. Science 2019, 363 (6426), 489.
+(4) Sholl, D. S.; Lively, R. P. Seven chemical separations to change
+the world. Nature 2016, 532, 435.
+(5) Critical Materials Strategy; Report DOE/PI-0009; U.S. Depart-
+ment of Energy: Washington, DC, 2011; https://www.energy.gov/
+policy/downloads/2011-critical-materials-strategy, accessed May 15,
+2020.
+(6) Fröhlich, P.; Lorenz, T.; Martin, G.; Brett, B.; Bertau, M.
+Valuable MetalsRecovery Processes, Current Trends, and Recycling
+Strategies. Angew. Chem., Int. Ed. 2017, 56, 2544.
+(7) Nassar, N. T.; Du, X.; Graedel, T. E. Criticality of the Rare Earth
+Elements. J. Ind. Ecol. 2015, 19 (6), 1044.
+(8) Izatt, R. M.; Izatt, S. R.; Bruening, R. L.; Izatt, N. E.; Moyer, B.
+A. Challenges to achievement of metal sustainability in our high-tech
+society. Chem. Soc. Rev. 2014, 43 (8), 2451.
+(9) Špadina, M.; Bohinc, K.; Zemb, T.; Dufrêche, J.-F. Synergistic
+Solvent Extraction Is Driven by Entropy. ACS Nano 2019, 13 (12),
+13745.
+(10) Gupta, C. K.; Krishnamurthy, N. Extractive Metallurgy of Rare
+Earths; CRC Press: Boca Raton, FL, 2005.
+(11) Lyon, K.; Greenhalgh, M.; Herbst, R. S.; Garn, T.; Welty, A.;
+Soderstrome, M. D.; Jakovljevic, B. Enhanced Separation of Rare
+Earth Elements. International Mineral Processing Congress, September
+2016.
+(12) Wilson, A. M.; Bailey, P. J.; Tasker, P. A.; Turkington, J. R.;
+Grant, R. A.; Love, J. B. Solvent extraction: the coordination
+chemistry behind extractive metallurgy. Chem. Soc. Rev. 2014, 43 (1),
+123.
+(13) He, Y.; Guo, S.; Chen, K.; Li, S.; Zhang, L.; Yin, S. Sustainable
+Green Production: A Review of Recent Development on Rare Earths
+Extraction and Separation Using Microreactors. ACS Sustainable
+Chem. Eng. 2019, 7, 17616.
+(14) Xie, F.; Zhang, T. A.; Dreisinger, D.; Doyle, F. A critical review
+on solvent extraction of rare earths from aqueous solutions. Miner.
+Eng. 2014, 56, 10.
+(15) Lee, M.-S.; Lee, J.-Y.; Kim, J.-S.; Lee, G.-S. Solvent extraction of
+neodymium ions from hydrochloric acid solution using PC88A and
+saponified PC88A. Sep. Purif. Technol. 2005, 46 (1), 72.
+(16) Tachimori, S.; Morita, Y. Overview of Solvent Extraction
+Chemistry for Reprocessing. In Ion Exchange and Solvent Extraction;
+Moyer, B. A., Ed.; CRC Press: Boca Raton, FL, 2010; Vol. 19, pp 1−
+65.
+(17) Ansari, S. A.; Pathak, P.; Mohapatra, P. K.; Manchanda, V. K.
+Chemistry of Diglycolamides: Promising Extractants for Actinide
+Partitioning. Chem. Rev. 2012, 112, 1751.
+(18) Whittaker, D.; Geist, A.; Modolo, G.; Taylor, R.; Sarsfield, M.;
+Wilden, A. Applications of Diglycolamide Based Solvent Extraction
+Processes in Spent Nuclear Fuel Reprocessing, Part 1: TODGA.
+Solvent Extr. Ion Exch. 2018, 36 (3), 223.
+(19) Gujar, R. B.; Ansari, S. A.; Murali, M. S.; Mohapatra, P. K.;
+Manchanda, V. K. Comparative Evaluation of Two Substituted
+Diglycolamide Extractants for “Actinide Partitioning. J. Radioanal.
+Nucl. Chem. 2010, 284 (2), 377.
+(20) Leoncini, A.; Huskens, J.; Verboom, W. Ligands for f-element
+extraction used in the nuclear fuel cycle. Chem. Soc. Rev. 2017, 46
+(23), 7229.
+(21) Sasaki, Y.; Sugo, Y.; Suzuki, S.; Tachimori, S. The Novel
+Extractants, Diglycolamides, for the Extraction of Lanthanides and
+Actinides in HNO3−n-Dodecane System. Solvent Extr. Ion Exch.
+2001, 19, 91.
+(22) Sasaki, Y.; Sugo, Y.; Morita, K.; Nash, K. L. The Effect of Alkyl
+Substituents on Actinide and Lanthanide Extraction by Diglycolamide
+Compounds. Solvent Extr. Ion Exch. 2015, 33, 625.
+(23) Sasaki, Y.; Choppin, R. Solvent Extraction of Eu, Th, U, Np and
+Am with N,N′-Dimethyl-N,N′-dihexyl-3-oxapentanediamide and Its
+Analogous Compounds. Anal. Sci. 1996, 12 (2), 225.
+(24) Ellis, R. J.; Brigham, D. M.; Delmau, L.; Ivanov, A. S.; Williams,
+N. J.; Vo, M. N.; Reinhart, B.; Moyer, B. A.; Bryantsev, V. S.
+Straining” to Separate the Rare Earths: How the Lanthanide
+Contraction Impacts Chelation by Diglycolamide Ligands. Inorg.
+Chem. 2017, 56 (3), 1152.
+(25) Mowafy, E. A.; Mohamed, D. Extraction Behavior of Trivalent
+Lanthanides from Nitric Acid Medium by Selected Structurally
+Related Diglycolamides as Novel Extractants. Sep. Purif. Technol.
+2014, 128, 18.
+(26) Liu, Y.; Gao, Y.; Wei, Z.; Zhou, Y.; Zhang, M.; Hou, H.; Tian,
+G.; He, H. Extraction Behavior and Third Phase Formation of
+Neodymium(III) from Nitric Acid Medium in N,N′-Dimethyl-N,N′-
+Dioctyl-3-Oxadiglcolamide. J. Radioanal. Nucl. Chem. 2018, 318 (3),
+2087.
+(27) Lange, S.; Wilden, A.; Modolo, G.; Sadowski, F.; Gerdes, M.;
+Bosbach, D. Direct Selective Extraction of Trivalent Americium from
+PUREX Raffinate Using a Combination of CyMe4BTPhen and
+TEDGAA Feasibility Study. Solvent Extr. Ion Exch. 2017, 35 (3),
+161.
+(28) Panja, S.; Mohapatra, P. K.; Tripathi, S. C.; Dhekane, G. D.;
+Gandhi, P. M.; Janardan, P. Liquid - Liquid Extraction and Pertraction
+of Eu(III) from Nitric Acid Medium Using Several Substituted
+Diglycolamide Extractants. Sep. Sci. Technol. 2013, 48 (14), 2179.
+(29) Ravi, J.; Prathibha, T.; Venkatesan, K. A.; Antony, M. P.;
+Srinivasan, T. G.; Vasudeva Rao, P. R. Third Phase Formation of
+Neodymium (III) and Nitric Acid in Unsymmetrical N,N-Di-2-
+Ethylhexyl-N′,N′-Dioctyldiglycolamide. Sep. Purif. Technol. 2012, 85,
+96.
+(30) Zhang, Y. J.; Cui, Y.; Hu, Y. F.; Sun, G. Extraction of Gd(III)
+with N,N,N′,N′-tetrabutyl-3-oxa-diglycolamide in different diluents.
+Chinese J. Inorg. Chem. 2010, 26, 663.
+(31) Baldwin, A. G.; Ivanov, A. S.; Williams, N. J.; Ellis, R. J.; Moyer,
+B. A.; Bryantsev, V. S.; Shafer, J. C. Outer-Sphere Water Clusters
+Inorganic Chemistry
+pubs.acs.org/IC
+Article
+https://dx.doi.org/10.1021/acs.inorgchem.0c02861
+Inorg. Chem. XXXX, XXX, XXX−XXX
+J
+
+===== PAGE 11 =====
+Tune the Lanthanide Selectivity of Diglycolamides. ACS Cent. Sci.
+2018, 4 (6), 739.
+(32) Mowafy, E. A.; Aly, H. F. Synthesis of some N,N,N′,N′-
+Tetraalkyl-3-Oxa-Pentane-1,5-Diamide and their Applications in
+Solvent Extraction. Solvent Extr. Ion Exch. 2007, 25 (2), 205.
+(33) Sun, G.; Cai, X.; Han, J.; Li, Y.; Zhang, Y.; Yang, T.; Cui, Y.
+Extraction of uranium nitrate by novel unsymmetrical N,N′-dimethyl-
+N,N′-didodecyl diglycolamide. J. Radioanal. Nucl. Chem. 2016, 308
+(2), 753.
+(34) Sun, G. J.; Yang, J. H.; Yang, H. X.; Sun, G. X.; Cui, Y.
+Extraction Study of Rare Earth Elements with N,N′-Dibutyl-N,N′-
+Di(1-Methylheptyl)-Diglycolamide from Hydrochloric Acid. Nucl. Sci.
+Tech. 2016, 27 (75), 1.
+(35) Yang, J.; Cui, Y.; Sun, G.; Nie, Y.; Xia, G.; Zheng, G. Extraction
+of Sm(III) and Nd(III) with N,N,N′,N′-Tetrabutyl-3- Oxy-
+Diglycolamide from Hydrochloric Acid. J. Serb. Chem. Soc. 2013,
+78, 93.
+(36) Han, J.; Cai, X.; Sun, G.; Cui, Y. Effect of Structure on
+Extraction Behavior of Praseodymium with a Series of Unsymmetrical
+Diglycolamides from Hydrochloric Acid. J. Serb. Chem. Soc. 2018, 83
+(9), 969.
+(37) Narita, H.; Tanaka, M. Separation of Rare Earth Elements from
+Base Metals in Concentrated HNO3, H2SO4 and HCl Solutions with
+Diglycolamide. Solvent Extr. Res. Dev., Jpn. 2013, 20, 115.
+(38) Brigham, D. M.; Ivanov, A. S.; Moyer, B. A.; Delmau, L. H.;
+Bryantsev, V. S.; Ellis, R. J. Trefoil-Shaped Outer-Sphere Ion Clusters
+Mediate Lanthanide(III) Ion Transport with Diglycolamide Ligands.
+J. Am. Chem. Soc. 2017, 139 (48), 17350.
+(39) Mowafy, E. A.; Mohamed, D. Extraction and Separation of
+Nd(III), Sm(III), Dy(III), Fe(III), Ni(II), and Cs(I) from
+Concentrated Chloride Solutions with N,N,N′,N′-Tetra(2-Ethyl-
+hexyl) Diglycolamide as New Extractant. J. Rare Earths 2015, 33
+(4), 432.
+(40) Ma, J.; Sun, G.; Cui, Y.; Peng, X.; Li, Y. Extraction and
+Separation of Uranium(VI) and Fe(III) from Lanthanide Chlorides
+with N,N,N′,N′-Tetrasubstituted Alkyl Diglycolamide Extractants. J.
+Radioanal. Nucl. Chem. 2017, 313, 327.
+(41) Schreiner, P. R.; Chernish, L. V.; Gunchenko, P. A.;
+Tikhonchuk, E. Y.; Hausmann, H.; Serafin, M.; Schlecht, S.; Dahl,
+J. E. P.; Carlson, R. M. K.; Fokin, A. A. Overcoming lability of
+extremely long alkane carbon−carbon bonds through dispersion
+forces. Nature 2011, 477 (7364), 308.
+(42) Horwitz, E. P.; McAlister, D. R.; Bond, A. H.; Barrans, R. E.
+Novel Extraction of Chromatographic Resins Based on Tetraalkyldi-
+glycolamides: Characterization and Potential Applications. Solvent
+Extr. Ion Exch. 2005, 23 (3), 319.
+(43) Yorimitsu, H.; Wakabayashi, K.; Shinokubo, H.; Oshima, K.
+Radical addition of 2-iodoalkanamide or 2-iodoalkanoic acid to
+alkenols using a water-soluble radical initiator in water. A facile
+synthesis of γ-lactones. Tetrahedron Lett. 1999, 40 (3), 519.
+(44) Lloyd, P. J. D. Principles of Industrial Solvent Extraction. In
+Solvent Extraction Principles and Practice, 2nd ed.; Rydberg, J., Cox, M.,
+Musikas, C., Choppin, G. R., Eds.; Marcel Dekker, Inc.: New York,
+2004; p 339.
+(45) Zhang, J.; Zhao, B.; Schreine, B. Rare Earth Solvent Extraction
+Systems in Separation Hydrometallurgy of Rare Earth Elements;
+Springer, 2016; pp 79−169.
+(46) The loading capacity and phase-disengagement properties of
+ligands 11−15 in LnCl3 separation will be published elsewhere by
+K.L. and S.J.-P.
+(47) Sinegribova, A.; Muraviova, O. Selectivity of metal extraction at
+the micellar mechanism. Proc. ISEC 2002, 2002, 180.
+(48) Horwltz, E. P.; Martin, K. A.; Diamond, H.; Kaplan, L.
+Extraction of Am from Nitric Acid by Carbamoyl-Phosphoryl
+Extractants: The Influence of Substituents on the Selectivity of Am
+over Fe and Selectred Fission Products. Solvent Extr. Ion Exch. 1986, 4
+(3), 449.
+(49) Wiberg, K. B.; Martin, E. Barriers to rotation adjacent to double
+bonds. J. Am. Chem. Soc. 1985, 107 (18), 5035.
+(50) Antonio, M. R.; McAlister, D. R.; Horwitz, E. P. An
+europium(iii) diglycolamide complex: insights into the coordination
+chemistry of lanthanides in solvent extraction. Dalton Trans. 2015, 44
+(2), 515.
+(51) Yaita, T.; Herlinger, A. W.; Thiyagarajan, P.; Jensen, M. P.
+Influence of Extractant Aggregation on the Extraction of Trivalent f-
+Element Cations by a Tetraalkyldiglycolamide. Solvent Extr. Ion Exch.
+2004, 22 (4), 553.
+(52) Jensen, M. P.; Yaita, T.; Chiarizia, R. Reverse-Micelle
+Formation in the Partitioning of Trivalent f-Element Cations by
+Biphasic Systems Containing a Tetraalkyldiglycolamide. Langmuir
+2007, 23 (9), 4765.
+(53) Perdew, J. P.; Burke, K.; Ernzerhof, M. Generalized Gradient
+Approximation Made Simple. Phys. Rev. Lett. 1996, 77, 3865.
+(54) Perdew, J. P.; Burke, K.; Ernzerhof, M. Generalized Gradient
+Approximation Made Simple. Phys. Rev. Lett. 1997, 78, 1396.
+(55) Grimme, S.; Antony, J.; Ehrlich, S.; Krieg, H. A Consistent and
+Accurate Ab Initio Parametrization of Density Functional Dispersion
+Correction (DFT-D) for the 94 Elements H-Pu. J. Chem. Phys. 2010,
+132, 154104.
+(56) Materials Design, I. MedeA(R)-2.22; Angel Fire, NM, 2017.
+(57) Plimpton, S. Fast Parallel Algorithms for Short-Range
+Molecular Dynamics. J. Comput. Phys. 1995, 117, 1.
+(58) Sun, H.; Mumby, S. J.; Maple, J. R.; Hagler, A. T. Ab Initio
+Calculations on Small Molecule Analogs of Polycarbonates. J. Phys.
+Chem. 1995, 99 (16), 5873.
+Inorganic Chemistry
+pubs.acs.org/IC
+Article
+https://dx.doi.org/10.1021/acs.inorgchem.0c02861
+Inorg. Chem. XXXX, XXX, XXX−XXX
+K

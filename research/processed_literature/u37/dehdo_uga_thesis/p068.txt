@@ -1,0 +1,28 @@
+Chapter 2 
+34 
+ 
+2.1.2. Preparation of HLLW tracer 
+The dissolver solution was obtained by the dissolution of irradiated fast breeder test 
+reactor fuel of composition (U0.71Pu0.29)O2 with burn-up of 112 GWd/Te in concentrated 
+nitric acid. The dissolver solution (0.2 mL) was taken in 4 M HNO3 (3 mL). The oxidation 
+state of plutonium was adjusted to Pu(IV) by adding few drops of concentrated sodium nitrite 
+solution. The aqueous phase was then contacted with equal volume of 1.1 M 
+TBP/n-dodecane. After equilibration, the organic phase was removed and the aqueous phase 
+contacted again with equal volume of fresh organic phase. The organic phase was then 
+removed. This procedure was repeated 3-4 times to remove uranium(VI) and plutonium(IV) 
+quantitatively. The aqueous phase obtained after the extraction of U(VI) and Pu(IV) as an 
+equivalent of HLLW to monitor the radioisotopes such as 95Zr, 106Ru, 125Sb, 60Co, 54Mn and 
+144Ce. 
+ 
+2.1.3. Plutonium tracer   
+Plutonium was purified by anion-exchange. The isotopic composition of the 
+plutonium is as follows (values in atom%) 238Pu: 0.017, 239Pu: 93.60, 240Pu: 6.24, 241Pu: 0.12, 
+242Pu: 0.023. The specific activity of this plutonium tracer was 1.665 x 105 dpm/μg. The 
+plutonium (IV) tracer was prepared by the following procedure. The acidity of the plutonium 
+solution was adjusted to 1 M HNO3 and about 0.2 – 0.4 mL of 2.5 M NaNO2 solution was 
+added drop-wise with constant shaking. The resulting Pu(IV) was extracted with 0.5 M 
+thenoyltrifluoroacetone(TTA)/xylene solution. The organic phase was scrubbed with 1 M 
+HNO3 solution to remove the impurities. The loaded plutonium was stripped by 8 M HNO3 
+and used as a stock solution. For the Pu(III) extraction studies, the oxidation state of 
+plutonium was adjusted to Pu(III) by adding freshly prepared ferrous sulfamate, and 
+hydroxylamine hydrochloride [96]. 

@@ -1,0 +1,85 @@
+Structure Activity Relationship Approach toward the Improved
+Separation of Rare-Earth Elements Using Diglycolamides
+Diana Stamberga,† Mary R. Healy,† Vyacheslav S. Bryantsev, Camille Albisser, Yana Karslyan,
+Benjamin Reinhart, Alena Paulenova, Mac Foster, Ilja Popovs, Kevin Lyon, Bruce A. Moyer,
+and Santa Jansone-Popova*
+Cite This: https://dx.doi.org/10.1021/acs.inorgchem.0c02861
+Read Online
+ACCESS
+Metrics & More
+Article Recommendations
+*
+sı
+Supporting Information
+ABSTRACT: The separation of adjacent lanthanides continues to
+be a challenge worldwide because of the similar physical and
+chemical properties of these elements and a necessity to advance
+the use of clean-energy applications. Herein, a systematic
+structure−performance relationship approach toward understand-
+ing the eﬀect of N-alkyl group characteristics in diglycolamides
+(DGAs) on the separation of lanthanides(III) from a hydrochloric
+acid medium is presented. In addition to the three most extensively
+studied
+DGA
+complexants
+[N,N,N′,N′-tetra(n-octyl)-
+diglycolamide, TODGA; N,N,N′,N′-tetra(2-ethylhexyl)-
+diglycolamide, TEHDGA; N,N′-dimethyl-N,N′-di(n-octyl)-
+diglycolamide, DMDODGA], 12 new extracting agents with varying substitution patterns were designed to study the interplay of
+steric and electronic eﬀects that control rare-earth element extraction. Subtle changes in the structure around diglycolamide carbonyl
+oxygen atoms result in dramatic shifts in the lanthanide extraction strength and selectivity. The eﬀects of the chain length and
+branching position of N-alkyl substituents in DGAs are elaborated on with the use of experimental, computational, and solution-
+structure characterization techniques.
+■INTRODUCTION
+One of the most challenging questions in chemistry asks how
+to achieve chemical recognition of similar species in a complex
+mixture. This question rises in importance in view of global
+needs for sustainable recovery and the use of critical materials,1
+which demand more eﬃcient separation chemistry to enable
+economical extraction from raw sources, recycle of end-of-life
+products, and puriﬁcation for clean-energy technologies.2−4
+Tools for the design of selective receptors for metal-ion
+recognition are beginning to emerge but with limited success
+because it is increasingly apparent that our understanding of
+recognition is grossly incomplete. While the inner coordination
+environment around a metal ion in solution has been yielding
+to better spectroscopic and scattering techniques and
+ultimately control, the role of the environment more than
+one or two atoms away from the metal center proves decisive
+in ways that we cannot yet discern. Here, we present our
+approach to this problem through a representative recognition
+system involving the industrially important technique of
+liquid−liquid extraction, in which extraction complexes
+generally feature a lipophilic exterior shell whose structure
+plays a critical role in determining the strength and selectivity
+of the resulting metal-ion recognition properties.
+Rare-earth elements (REEs), comprising 15 lanthanides
+(lanthanum−lutetium), scandium, and yttrium, possess unique
+physical and chemical properties and are integral for a variety
+of technology applications, ranging from energy generation to
+defense and military.3 The Department of Energy (DOE) and
+European Commission have named REEs as “critical raw
+materials” based on the challenges associated with their
+separation4 and continuous increase in global consumption.5
+The lack of a domestic supply chain of pure REEs has left the
+United States dependent on other nations, as China continues
+to be the major global producer and supplier of REE
+compounds and manufactured products.6,7 Moreover, the
+low minable concentration of REEs in the Earth’s crust and
+their very similar chemical and physical properties make it
+diﬃcult to recover and economically separate them.3,5,8
+Liquid−liquid separation is accepted as the most appropriate
+technology to individually recover REEs and oﬀers a
+continuous operation and sizable production capacity.9−13
+The organophosphorus acid 2-ethylhexylphosphonic acid
+mono(2-ethylhexyl) ester, also known under the common
+Received:
+September 25, 2020
+Article
+pubs.acs.org/IC
+© XXXX American Chemical Society
+A
+https://dx.doi.org/10.1021/acs.inorgchem.0c02861
+Inorg. Chem. XXXX, XXX, XXX−XXX
+Downloaded via SAN FRANCISCO STATE UNIV on November 17, 2020 at 13:27:51 (UTC).
+See https://pubs.acs.org/sharingguidelines for options on how to legitimately share published articles.

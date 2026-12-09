@@ -1,0 +1,28 @@
+Chapter 4 
+98 
+ 
+alkyl groups attached to amidic nitrogen atom, and thus can be tuned with the appropriate 
+selection of alkyl groups [41,42].  
+In this context, the present chapter deals with the tuning of DGA structure by varying 
+the alkyl groups attached to the amidic nitrogen atom to suit partitioning of minor actinides 
+from HLLW. The tuning of DGA structure has been carried out in two modes. In the first 
+mode, octyl groups on one amidic nitrogen atom are kept constant and the alkyl group on the 
+other amidic nitrogen atom varied from hexyl to dodecyl. The octyl groups were chosen to be 
+fixed on one amidic nitrogen atom to retain the desirable extraction properties of TODGA. 
+The alkyl groups on the other nitrogen atom varied to identify the most suitable alkyl groups 
+for the realization of other desirable properties, for example prevention of third phase 
+formation. In the second mode of tuning, dodecyl groups on one amidic nitrogen atom were 
+kept constant, and the alkyl groups on other amidic nitrogen are varied from butyl to decyl. 
+Dodecyl groups were chosen to retain the properties of tetra-dodecyl diglycolamide 
+(TDdDGA), with respect to prevention of third phase formation. The alkyl groups on the 
+other amidic nitrogen atom were varied from butyl to decyl to improve the other desirable 
+properties. It was reported that the TDdDGA/n-dodecane extracts stoichiometric amount of 
+trivalent metal ions from nitric acid medium without leading to any third phase formation 
+[67]. Extraction behavior of actinides, fission products and other structural metal ions which 
+are likely to present in HLLW has been studied in these unsymmetrical diglycolamide 
+(UDGA) solutions, and correlated with the nature of alkyl group attached to amidic nitrogen 
+atom.  
+PART A-Tuning the DGAs with octyl groups 
+In the present part, octyl groups on one amidic nitrogen atom were kept constant, and 
+the alkyl groups on other amidic nitrogen atom were varied from hexyl to dodecyl. The 
+structures and names of various UDGAs studied in this part are shown in table 4.1. The new 

@@ -1,0 +1,80 @@
+14 
+ 
+coordination sphere participating in the hydrogen bonding network. Understanding the hydrogen bonding 
+1 
+network within the organic phase for these DGA systems provides the foundation for these extended structures 
+2 
+and supramolecular aggregates. 
+3 
+ 
+4 
+This coordination complex stoichiometry is supported by solid-state X-ray crystallographic studies with the 
+5 
+shorter, water-soluble DGA derivative TEDGA (tetraethyl diglycolamide) across the 4f period.  Kawaski et al. 
+6 
+crystallized La3+ to Gd3+ where two distinct Ln3+ environments form, one with a 1:3 [Ln(TEDGA)3]3+ complex 
+7 
+and the second forms a 1:6 [Ln(NO3)6]3- complex, as shown in Figure 6a. [95] In contrast to this, Okumura et al. 
+8 
+crystallized Tb3+ to Lu3+ and found the homoleptic 1:3 [Ln(TEDGA)3]3+ with three nitrate molecules in the outer-
+9 
+coordination sphere, as shown in Figure 6b.[96] It is interesting to note that the light Ln can form a 12-coordinate 
+10 
+geometry complex, with six nitrate anions coordinating bidentate. Most importantly, is the change in structure 
+11 
+across the Ln series, which could also be relevant for the organic phase Ln-DGA complexes. Organic phase 
+12 
+structures are expected to deviate from the crystal structures for several reasons. First, DGAs used as extractants 
+13 
+have longer alkyl chains increasing the complexity and movement of the oleophilic tails. Second, the organic 
+14 
+phase is a solution where the interactions are dynamic, unlike the static structure of a solid-state crystal structure. 
+15 
+Therefore, probing the structure of the organic phase is desirable. 
+16 
+ 
+17 
+Interactions between Eu and longer, solvent-soluble TODGA has been characterized by EXAFS in both solution 
+18 
+and solid-state. This same structural motif—namely the tris-TODGA homoleptic cationic complex—was found 
+19 
+for Ce in the organic solution phase of 1 M TODGA in n-dodecane obtained by extraction of 0.1 M [Ce(NO3)3] 
+20 
+from 5 M HNO3.[60] Solid-state EXAFS reported for a Nd TODGA system with either chloride or nitrate as the 
+21 
+counter anion are also in agreement, showing that homoleptic [Nd(TODGA)3]3+ complexes are prevalent.[59] 
+22 
+These independent EXAFS structures without either water or nitrate molecules in the inner-coordination sphere 
+23 
+support both crystal structures with TEDGA either [Ln(TEDGA)3]3+ or [Ln(TEDGA)3](NO3)3 about the 
+24 
+complexation of the Ln3+, as shown in Figure 6, in which three DGA molecules coordinate to Ln3+. Additional 
+25 
+characterization via Time Resolved Laser-induced Fluorescence Spectroscopy (TRLFS) determined no H2O 
+26 
+molecules were in the inner-coordination sphere of Eu3+ in the extracted Eu-TODGA complex, in support of the 
+27 
+1:3 homoleptic [Ln(DGA)3]3+ complex where the Ln3+ is coordinatively-saturated by DGAs.[50] 
+28 
+ 
+29 
+These homoleptic 1:3 Ln:DGA complexes are supported by FT-IR spectra from a Eu3+/T2EHDGA/HNO3 system, 
+30 
+as shown in Figure 7. Following contact with 3 M HNO3 there is a slight red shift of the C=O band at 1608 cm-1 
+31 
+indicating coordination of Eu3+ to T2EHDGA. Campbell et al. suggested that the appearance of both symmetric 
+32 
+and asymmetric O-N-O stretches indicate metal-nitrate interactions, since there was a 206 cm-1 shift between the 
+33 
+symmetric and asymmetric O-N-O stretches.[29] Comparison of the symmetric and asymmetric stretch of O-N-O 
+34 
+provides information regarding whether the nitrate is coordinating monodentate (< 115 cm-1 difference) or 
+35 
+bidentate (> 186 cm-1 difference).[29] The authors suggested this is evidence of bidentate nitrate coordination to 
+36 
+Figure 6. Two crystal structures occur across the lanthanide series with TEDGA, (a) [Ln(TEDGA)3][Ln(NO3)6] 
+for La-Gd and (b) [Ln(TEDGA)3](NO3)3 for Tb-Lu.[95,96] The colors represent different atoms, with La (teal), 
+Tb (green), O (red), N (blue), C (gray), and H are omitted for clarity. 
+ 
+(a)
+(b)

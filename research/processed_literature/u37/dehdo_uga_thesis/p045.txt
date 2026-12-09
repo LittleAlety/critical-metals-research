@@ -1,0 +1,31 @@
+ 
+ Chapter 1 
+ 
+11
+contribute to the source of HLLW. Currently, this HLLW is vitrified in the form of 
+borosilicate glass and stored in deep geological repositories. Since the half-lives of the minor 
+actinides concerned, range between a few hundred and millions of years, the surveillance of 
+canisters for such a long period is debatable from economical as well as environmental safety 
+considerations. On the other hand, the vitrified mass of HLLW will have to withstand the 
+heat and radiation damages caused by the decay of beta/gamma emitting fission products, 
+such as 137Cs and 90Sr for about 200 years. Consequently, it may cause the risk for the 
+migration of long-lived alpha emitting minor actinides from repository to the aquatic 
+environment. The residual activity level of 4000 Bq per gram (in terms of alpha activity) is 
+considered benign enough to be treated as Low Level Waste (LLW), which can be disposed 
+of in sub-surface repositories [10, 11]. Thus, the safe management of nuclear waste plays an 
+important role in the success of nuclear energy. Details regarding the removal of major and 
+minor actinides from HLLW will be discussed in the section 1.9.  
+Solvent extraction process is widely used for the aqueous reprocessing and allied 
+waste management all over the world. 
+ 
+1.6. Solvent extraction for aqueous reprocessing and waste management 
+ 
+ Solvent extraction is considered as the most efficient method for the separation of 
+desired products from a complex mixture, and plays a very important role in various 
+industries such as nuclear, metallurgical, pharmaceutical, food and beverage, chemical, 
+petrochemical, biochemical, catalysis, polymers, etc,. 
+Solvent extraction essentially depends on the distribution of a solute (for example a 
+desired metal ion, M) between two immiscible/partially miscible liquids generally aqueous 
+and organic liquids in contact with each other. A solute M, dissolved in one liquid distributes 
+into another immiscible liquid until its chemical potential becomes equal in both the phases. 
+This condition is referred as equilibrium. The distribution ratio of a solute M (DM) is defined 

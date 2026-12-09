@@ -1,0 +1,110 @@
+Extraction behavior of trivalent lanthanides from nitric acid medium
+by selected structurally related diglycolamides as novel extractants
+E.A. Mowafy ⇑, D. Mohamed
+Chemistry Department, Faculty of Science, Hail University, P.O. Box 2440, Hail, Saudi Arabia
+a r t i c l e
+i n f o
+Article history:
+Received 10 December 2013
+Received in revised form 26 February 2014
+Accepted 1 March 2014
+Available online 12 March 2014
+Keywords:
+Solvent extraction
+Trivalent lanthanides
+Nitric acid
+Diglycolamides
+a b s t r a c t
+The extraction afﬁnity of trivalent lanthanides, Ln(III), from nitric acid medium has been explored using a
+series of ten structurally related synthesized diglycolamides (DGA) diluted with toluene. The structure-
+reactivity relationship with extraction of trivalent lanthanides as well as their atomic number was inves-
+tigated. The extraction of nitric acid and selected lanthanide ions by N,N,N0,N0-tetradodeceyldiglycola-
+mide (TDDGA), from nitric acid medium was studied in details. Distribution ratio of the trivalent
+lanthanide ions has been studied as a function of aqueous HNO3 concentrations, DGA concentration,
+and temperature. The stoichiometry of La(III), Nd(III), and Eu(III) was determined at different nitric acid
+concentrations by slope analysis of extraction data, and enthalpy change accompanied by extraction was
+also determined and reported in this work.
+ 2014 Elsevier B.V. All rights reserved.
+1. Introduction
+Developing the valuable extractants is an important task in the
+application of innovative chemical separation techniques to the
+efﬁcient recovery and separation of metal ions from raw materials
+and industrial waste as well as partitioning of the high level radio-
+active liquid [1,2]. Radiolytic and hydrolytic degradation of extract-
+ants,
+phase
+modiﬁers,
+and
+diluents
+are
+integral
+parts
+of
+hydrometallurgical processing of radioactive materials [3–7].
+Study of the solvent extraction of lanthanides and actinides ele-
+ments using monoamides and diamides has continued over the last
+20 years [5–9]. The principal advantage of amides over organo-
+phosphorus compounds is their complete incincerability and the
+fact that the formed degradation products can be easily removed
+[3–9]. Within this context, studies relating to the utilization of a
+number of diamides for actinides and lanthanides extraction from
+aqueous nitrate media have been carried out over a number of
+years [10–12]. Malonamides are one of the favorable bidentate dia-
+mide ligands for actinides extraction [13–15]. A judicious choice of
+alkyl groups enhanced the selectivity of malonamides [12–15].
+Mowafy et al. [12,15–17], reported on the extraction of actini-
+des and lanthanides from nitrate media by several synthesized
+monoamides and diamides. Several malonamides substituted with
+oxyalkyl group at the central methelene carbon showed a higher
+afﬁnity to extract different metal ions than alkyl group-substituted
+or non-substituted malonamides at a central carbon atom [18–19].
+This
+behavior
+was
+related
+to
+the
+basic
+character
+of
+these
+malonamides.
+On
+search
+of
+new
+extractant,
+diglycolamides,
+Fig. 1, was recently introduced. Diglycolamides contain three
+oxygen atoms that can vigorously capture the metal ions, and act
+as tridentate ligands. This produces a very stable complex through
+the bonding of the extractant with the actinides. These attractive
+features make them good candidates for further investigations to
+assess their possible use in nuclear waste management. Studies
+with some diglycolamides derivatives [20–22] showed that theses
+new class of diamides were successfully used as extractants for
+selected metal ions from nitrate media and worthy for further
+investigation. Narita et al. [23,24] investigated the tridentate coor-
+dination of diglycolamide having two phenyl group in chloroform
+to the lanthanides by XRD and EXAFS analysis. The inﬂuence of
+the nature and concentration of different acids such as HCl,
+HNO3 and HClO4 extraction on the aggregation properties of digly-
+colamides such as TODGA in n-octane, 1-octanol or n-dodecane
+was investigated by several authors [25–28]. They found that the
+aggregation of TODGA increased with acid concentration of
+equilibrating solutions. However, the aggregation tendency was
+independent on TODGA concentration at ﬁxed acidity. Although,
+diglycolamides have been extensively studied for the extraction
+of actinide and lanthanide ions, only a very few work is available
+to understand the effect of diglycolamides structure on the metal
+extraction behavior.
+In our previous works [29,30], we reported on the synthesis of a
+number of novel structurally related diglycolamide compounds by
+http://dx.doi.org/10.1016/j.seppur.2014.03.005
+1383-5866/ 2014 Elsevier B.V. All rights reserved.
+⇑Corresponding author. Tel.: +966 535470594.
+E-mail address: Mowafy69@yahoo.com (E.A. Mowafy).
+Separation and Puriﬁcation Technology 128 (2014) 18–24
+Contents lists available at ScienceDirect
+Separation and Puriﬁcation Technology
+journal homepage: www.elsevier.com/locate/seppur

@@ -1,0 +1,36 @@
+Chapter 7 
+187 
+ 
+observed when 0.1 M D3DEHDGA/n-dodecane was employed for the extraction of Am(III) 
+from fast reactor SHLLW, as well as from the nitric acid medium containing 100 mM of 
+Nd(III) in 4 M HNO3. Therefore, these UDGAs are promising candidates for the separation 
+of trivalent actinides from HLLW, which contain a maximum of ~50 mM trivalent metal ions 
+in 3-4 M HNO3 medium. 
+ 
+7.3. Development of advanced method for actinide partitioning from HLLW 
+Separation of Ln(III)  from An(III) was studied from citric acid -nitric acid medium. 
+The method involves the use of 0.1 M N,N-di-2-ethylhexyl diglycolamic acid (HDEHDGA)-
+Tri-n-butyl phosphate (TBP)(10 wt.%/V) in n-dodecane as organic phase that gives a SF of 7 
+from pH 3 solution. Even though the SF achieved with the present aqueous phase (0.1 M 
+citric acid-0.05 M DTPA at pH 3) is only moderate, separation of Am(III) from lanthanides 
+could be achieved with the use of multistage mixer-settlers. A new approach, 
+SMART(Single-cycle process for Minor Actinide partitioning using completely incinerable 
+ReagenTs), developed using completely incinerable reagents, UDGA and diglycolamic acid 
+compatible with n-dodecane, for the separation of An(III) from nitric acid medium. The 
+desirable properties of D3DODGA and HDEHDGA were exploited to examine the feasibility 
+of using these extractants together for a single-cycle separation of minor actinides from 
+HLLW. Extraction behavior of these metal ions in 0.1 M D3DODGA-0.05 M 
+HDEHDGA/n-dodecane 
+was 
+compared 
+with 
+individual 
+solvents, 
+namely 
+0.1 M 
+D3DODGA/n-dodecane and 0.05 M HDEHDGA/n-dodecane. Synergistic extraction of 
+Am(III) and Eu(III) observed in 0.1 M D3DODGA-0.05 M HDEHDGA/n-dodecane at nitric 
+acid concentrations above 0.1 M, was due to the involvement of both HDEHDGA and 
+D3DODGA for extraction. The dependence of Am(III) and Eu(III) on HDEHDGA 
+concentration decreased and that on D3DODGA increased with increase in the concentration 
+of nitric acid in aqueous phase. The present SMART approach revealed that by using 0.05 M 

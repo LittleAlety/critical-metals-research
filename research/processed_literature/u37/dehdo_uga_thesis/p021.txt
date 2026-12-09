@@ -1,0 +1,29 @@
+Synopsis 
+xx 
+ 
+However, extensive studies were carried out using D3DODGA including the extraction and 
+stripping behavior of Am(III) from simulated HLLW of fast reactor fuel, and the results are 
+discussed in this chapter. 
+Chapter 5 deals with the studies related to mutual separation of Ln(III) and An(III) 
+from the feed composition of 0.1 M HNO3 and 0.1 M citric acid (CA), which was employed 
+for back extraction from the An(III)-Ln(III) loaded TRUEX solvent. A solvent of 
+composition of 0.1 M HDEHP-TBP (10 wt%/V) in n-dodecane was used as the organic phase 
+for the selective separation of Ln(III). The separation factor of Eu(III) over Am(III) was 
+measured as a function of various parameters. The results regarding these studies are 
+discussed in this chapter. This chapter also involves the development of a novel approach 
+“Single-cycle process for Minor Actinide partitioning using completely incinerable ReagenTs 
+(SMART process)” for the partitioning of long-lived actinides from HLLW in a single-cycle. 
+The SMART solvent was a combination of D3DODGA and an acidic extractant, N,N-di-2-
+ethylhexyldiglycolamic acid (HDEHDGA), in n-dodecane, and DTPA was used for the 
+selective stripping of An(III) from the loaded organic phase. The extraction mechanism of 
+Eu(III) and Am(III) in combined solvent system was compared with that in individual 
+solvents. Optimization studies of organic phase and aqueous phase compositions for holding 
+Ln(III) in the organic phase and for selective stripping of An(III) are discussed in detail in 
+this chapter. 
+Chapter 6 describes the radiolytic stability of UDGAs proposed for actinide 
+partitioning in the present work. The extractants to be employed for the separation of 
+radioactive elements such as actinides and long-lived fission products invariably exposed to 
+the high energetic radiation associated with them. Under these conditions, the covalent bonds 
+in extractant may undergo cleavage to generate degradation products. Presence of 
+degradation products in organic phase alters the physico-chemical properties [9]. Therefore, 
+the reagents used for the actinide separations need to be robust with respect to high radiation. 

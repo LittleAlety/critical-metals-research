@@ -1,0 +1,30 @@
+Chapter 7 
+188 
+ 
+D3DODGA-0.2 M HDEHDGA/n-dodecane as solvent, and 0.001 M DTPA at pH 1.5 as 
+aqueous formulation, it is possible to separate Am(III) from HLLW in a single-processing 
+cycle.  
+ 
+7.4. 
+Radiation stability of UDGAs 
+The UDGAs are promising extractants for the partitioning of minor actinide from 
+HLLW. The radiation stability of DEHDODGA, D3DEHDGA, and D3DODGA was 
+evaluated by measuring the DAm(III) as a function of absorbed γ dose. The DAm(III) decreased 
+with increase of absorbed dose in all the UDGAs under all the conditions studied. The 
+addition of diluent, n-dodecane accelerated radiolytic cleavage of UDGAs and seems to act as 
+sensitizer. The influence of nitric acid on the radiolysis of UDGAs was marginal. However, 
+the presence of nitric acid and n-dodecane did not influence the degradation of DEHDODGA 
+to a significant extent. On the other hand, the addition of phase modifier, 0.5 M DHOA in 
+0.1 M DEHDODGA/n-dodecane increased the radiolytic damage of DEHDODGA. Though 
+the DAm(III) decreased with increase of absorbed dose, they are sufficiently high for the 
+partitioning of trivalent minor actinides from HLLW in all the UDGAs even up to a high dose 
+of 500 kGy. The efficient extraction of Am(III) was achieved with the extraction by 
+irradiated D3DEHDGA and D3DODGA even from the simulated HLLW of fast reactor fuel 
+without the need of any phase modifiers indicating the robust nature of these UDGAs. The 
+quantitative recovery of Am(III) during stripping from the loaded irradiated UDGAs suggests 
+the innocuous nature of the degradation products.  
+ 
+ 
+ 
+ 
+ 

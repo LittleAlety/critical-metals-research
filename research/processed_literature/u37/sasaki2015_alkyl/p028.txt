@@ -1,0 +1,21 @@
+Accepted Manuscript
+ 
+27 
+ 
+Table 1   Results of Loading Capacity for Different DGA Compounds in n-dodecane 
+Carbon chain attached to amidic N atom  
+ loading capacity of Nd/ mM 
+THDGA hexyl (n-C6H13)  
+ 0 
+TODGA octyl (n-C8H17)  
+ 6.4 
+TDDGA decyl (n-C10H21)  
+ 25.8 
+TDdDGA dodecyl (n-C12H25)  
+ 32.5 
+TEHDGA 2-ethylhexyl (iso-C8H17)  
+ 1.61 
+Conditions: Extractant concentration, 0.1 M, and HNO3 concentration, 3 M. 
+ 
+ 
+Downloaded by [University of Nebraska, Lincoln] at 06:38 19 September 2015 

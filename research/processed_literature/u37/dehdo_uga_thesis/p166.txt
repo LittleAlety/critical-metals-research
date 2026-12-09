@@ -1,0 +1,28 @@
+Chapter 4 
+132 
+ 
+4.14. Third phase formation in D3DEHDGA 
+The third phase formation behavior of 0.1 M D3DEHDGA/n-dodecane was studied 
+for the extraction of Nd(III) from nitric acid medium. The LOC and CAC of nitric acid in 0.1 
+M D3DEHDGA/n-dodecane were determined and the results are shown in table 4.12. It is 
+interesting to note that third phase formation was not observed in  organic phase, even when 
+~11 M nitric acid was equilibrated with equal volume of 0.1 M D3DEHDGA/n-dodecane. 
+The LOC and CAC values for the extraction of Nd(III) in 0.1 M  D3DEHDGA/n-dodecane  
+at  298 K are given in table 4.12. The LOC and CAC values of Nd(III) decrease with increase 
+of concentration in nitric acid in the aqueous phase. It is worthwhile to note that the third 
+phase formation is observed when the Nd(III) concentration in 4 M HNO3 exceeds 100 mM, 
+which is much higher than the typical concentration of trivalent actinides and lanthanides 
+present in HLLW(~50mM) in 3-4 M nitric acid medium. This indicates that 0.1 M 
+D3DEHDGA/n-dodecane does not require any phase modifier for the extraction of trivalent 
+actinides from HLLW. In order to verify this, the extraction behavior of some metal ions, 
+Am(III), Eu(III), Sr(II) and Ba(II), from fast reactor simulated HLLW was studied and the 
+results are shown in table 4.13. It is observed that the D of all these metal ions are lowered as 
+compared to that observed in 4 M nitric acid (figures 4.17 and 4.19), perhaps, due to 
+competition of several metal ions present in simulated HLLW for the extraction. However, it 
+is important to note that the D observed for Am(III) and Eu(III) is sufficient for complete 
+extraction of these metal ions from SHLLW, in few contacts. Moreover, the distribution 
+ratios of Sr(II) and Ba(II) are quite low during the extraction from simulated HLLW. In 
+particular, no third phase formation was observed during the extraction of Am(III) and 
+Eu(III) from simulated HLLW, confirming that 0.1 M D3DEHDGA/n-dodecane is a 
+promising candidate for minor actinide partitioning from fast reactor HLLW. 
+ 

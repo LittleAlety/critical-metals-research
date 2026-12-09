@@ -1,0 +1,67 @@
+CRediT authorship contribution statement
+Chuang Zhao: Writing – review & editing, Writing – original draft, 
+Methodology, Investigation, Formal analysis, Data curation. Jiale Song: 
+Methodology, Investigation. Chunhui Li: Validation, Supervision, 
+Methodology. Yang Gao: Writing – review & editing, Supervision, Re­
+sources, Project administration, Funding acquisition, Conceptualization. 
+Tingting Liu: Methodology. Yu Zhou: Resources, Methodology. Hon­
+gguo Hou: Supervision. Meng Zhang: Supervision, Resources. Caishan 
+Jiao: Supervision, Resources. Qunyan Wu: Software. Weifang Zheng: 
+Supervision, Methodology, Investigation.
+Declaration of competing interest
+The authors declare that they have no known competing financial 
+interests or personal relationships that could have appeared to influence 
+the work reported in this paper.
+Acknowledgements
+Natural Science Foundation of Heilongjiang Province (NO. 
+LH2022E037).
+Appendix A. Supplementary data
+Supplementary data to this article can be found online at https://doi. 
+org/10.1016/j.net.2025.103927.
+References
+[1] F. Bunus¸, R. Dumitrescu, Simultaneous extraction of rare earth elements and 
+uranium from phosphoric acid, Hydrometallurgy 28 (3) (1992) 331–338.
+[2] Y. Nakamura, Y. Tsumura, Y. Tonogai, et al., Differences in behavior among the 
+chlorides of seven rare earth elements administered intravenously to rats, Toxicol. 
+Sci. 37 (2) (1997) 106–116.
+[3] K. Kondo, M. Umetsu, M. Matsumoto, Adsorption characteristics of gadolinium and 
+dysprosium with microcapsules containing an extractant, J. Water Proc. Eng. 7 
+(2015) 237–243.
+[4] Q. Chen, Unfolding the extraction and coordination behaviors of trivalent 
+lanthanides by two novel cyclohexyl o-oxydiamides ligands, Separ. Purif. Technol. 
+318 (2023) 123876.
+Table 3 
+Energy decomposition analysis of the interactions (in kcal/mol) between fragments Ln(III) and DMDODGA in [Ln⋅L3]3+ complexes.
+Complexes
+Steric interaction
+Orbital interaction
+Dispersion interaction
+Total bonding energy
+Electrostatic
+Pauli
+Sum
+[La⋅L3]3+
+−540.41
+203.13
+−337.28
+−324.73
+−43.47
+−705.48
+[Eu⋅L3]3+
+−584.06
+238.26
+−345.80
+−359.79
+−44.61
+−724.81
+[Yb⋅L3]3+
+−613.05
+240.50
+−372.55
+−373.20
+−52.20
+−757.79
+Fig. 10. Orbital deformation density and Pauli deformation density plots of complexes.
+C. Zhao et al.                                                                                                                                                                                                                                    
+Nuclear Engineering and Technology 58 (2026) 103927 
+7 

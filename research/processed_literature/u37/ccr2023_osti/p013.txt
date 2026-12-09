@@ -1,0 +1,110 @@
+13 
+ 
+the anticipated 1:3 speciation. The increase in number of nitrate molecules that Sasaki et al. reported could be 
+1 
+from an inaccurate definition of the concentration of nitrates in the organic phase. If an assumption was made that 
+2 
+the H+ concentration is equal to the NO3- concentration, this may not have accounted for the possibility that HNO3 
+3 
+could be both associated and dissociated in the organic phase. The ability for some HNO3 molecules to not 
+4 
+dissociate would explain the higher number of nitrate molecules reported by Sasaki et al. In support of this, 
+5 
+Chavan et al. showed a hyper-stoichiometric nitrate dependence on Ln extraction can be explained by the 
+6 
+extraction of a [Ln(DGA)x](NO3)3(HNO3)y complex, where y is the number of nitrates that are extracted as HNO3 
+7 
+molecules.[91] Coincidentally hyper-stoichiometric complexation of Eu3+ was noted with physisorbed TODGA 
+8 
+on solid support materials.[92] 
+9 
+ 
+10 
+As high acid concentrations are typically involved in extraction systems, evaluating the number of H+ involved 
+11 
+per complex was determined for extraction of Ln3+ by TODGA. The distribution of Ln3+ from a mixture of HNO3 
+12 
+and NaNO3 was studied while varying the concentration of HNO3 and keeping the concentration of nitrate at 3 M. 
+13 
+In the Ce system, log DLn vs. log [HNO3] resulted in an average of 1.1 molecules of HNO3 associated with the 
+14 
+extracted Ce TODGA complex.[41] However, the Eu complex has an average of 2 HNO3 molecules.[81] In both 
+15 
+the Ce and Eu studies, the extracted complexes involve 1-2 HNO3 molecules in addition to 3-4 nitrate anions. As 
+16 
+the Eu system on average contains 1 additional NO3- molecule more than the Ce system, and Eu also contains 1 
+17 
+additional H+ ion, it is likely that both the Ce and Eu systems contain 2 NO3- molecules, with Ce containing 1 
+18 
+HNO3 and Eu containing 2 HNO3 molecules.  
+19 
+ 
+20 
+As protons are important for forming the 1:1 and 1:2 (DGA)·(HNO3) adducts, H+ favors Ln3+ extraction, creating 
+21 
+a synergistic effect. The presence of this effect is important because it explains why H+ are necessary in this 
+22 
+process, where H+ works with DGAs to extract Ln3+ rather than in a competing fashion. Comparison of the role of 
+23 
+H+ interactions across the Ln series reveals a change in the total number of nitrates per Ln, However, there is a 
+24 
+constant number of free NO3- molecules involved in each Ln complex with an increase in the number of HNO3 
+25 
+molecules. Having a greater number of HNO3 molecules per complex would enable larger hydrogen bonding 
+26 
+networks with the later Ln, and a higher degree of extraction if the hydrogen bonding networks are responsible 
+27 
+for or involved in extraction. 
+28 
+ 
+29 
+Solvent extraction has been widely used to probe coordination chemistry of metal-extractant interactions in the 
+30 
+organic phase. Through varying the concentration of TODGA and analyzing the relationship between log DLn vs. 
+31 
+log [TODGA], the slope from the linear regression fit is equivalent to the number of TODGA molecules 
+32 
+participating in the extracted Ln3+ complex. The assumption that the slope corresponds to the metal-to-ligand 
+33 
+ratio is only valid if the extraction mechanism is the same at low and high metal loading.[93] Additionally, if 
+34 
+there is deviation from linearity, the slope method also becomes invalid due to the existence of multiple extracted 
+35 
+complexes and aggregation phenomena.[94] Interpretation of the slope can also be skewed from other competing 
+36 
+equilibria in either the organic or aqueous phase.[49] Applying the slope analysis to the DGA systems presents 
+37 
+difficult interpretation due to the polydispersity of aggregates in the organic phase. Nonetheless, it is still 
+38 
+important to consider the multitude of studies and their results.[49] 
+39 
+ 
+40 
+The formation of aggregates in the organic phase can be minimized by either working in low HNO3 
+41 
+concentrations or at low TODGA concentrations.[11,30] In a system of 0.1 M TODGA/n-dodecane in contact 
+42 
+with 1 M HNO3 and either La3+ or Lu3+ yielded a slope of log DLn vs. log [TODGA] corresponding to 2.95 and 
+43 
+2.79, respectively. This indicates the presence of a 1:3 Ln:TODGA complex.[73] The extracted Ln-TODGA 
+44 
+complex, therefore, involves 1 Ln3+, 3 TODGA, 3 NO3-, and 1-2 HNO3. As these results were obtained via 
+45 
+solvent extraction methods, the values obtained for the number of participating molecules in the complex, merely 
+46 
+describes the average number of molecules and does not account for whether they coordinate within the inner- or 
+47 
+outer-spheres. Lanthanide coordination complexes typically occur in 8-9 coordinate geometries with O atoms, 
+48 
+therefore, the Ln3+ cannot accommodate all these molecules in the inner-coordination sphere, suggesting the 
+49 
+importance of outer-sphere effects. If three TODGA molecules coordinate via 9 O atoms to the Ln3+ in the 
+50 
+organic phase, then any co-extracted anions would be involved in outer-sphere coordination. Under systems with 
+51 
+dilute HNO3 (less than 2 M), the number of TODGA molecules involved in the Ln complex across the Ln series 
+52 
+remains relatively constant, with the main change in composition occurring in the number of HNO3 molecules 
+53 
+involved in the complex. As HNO3 does not coordinate with the Ln, these molecules are likely found in the outer-
+54 

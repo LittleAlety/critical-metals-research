@@ -1,0 +1,53 @@
+Chapter 5 
+142 
+ 
+Though the SF achieved in the present study is only moderate, separation of Am(III) 
+from lanthanides could be achieved in the use of multistage mixer-settlers. Moreover, the 
+present method avoids use of the diluents such as 1, 4-di-isopropylbenze, and external 
+additives such as lactic acid or NaNO3 used in TALSPEAK process, offering additional 
+advantages.   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Figure 5.3. Cumulative stripping profile for Am(III) and Eu(III) in batch studies. 
+Organic phase: 0.1 M HDEHP+10 wt.%/V TBP in n-dodecane. Aqueous phase: 0.1 M 
+CA+0.05 M DTPA at pH 3 spiked with (152+154)Eu or 241Am tracer at 298 K. 
+ 
+5.3. Development of a single-cycle method for minor actinide partitioning 
+The studies so far carried out for the separation of trivalent minor actinides from 
+HLLW consists two extraction cycles: the first cycle separates trivalent actinides and 
+lanthanides from the bulk of other fission products and the second cycle aims to separate 
+selectively the trivalent actinides from lanthanides. However, this strategy involves the usage 
+of two different extractants in two separation processes, and generation of large volumes of 
+waste solutions. Alternatively, a single cycle separation of trivalent actinides directly from 
+0
+2
+4
+6
+8
+10
+40
+50
+60
+70
+80
+90
+100
+ 
+ 
+Cumulative stripping (%)
+stages
+ Eu(III)
+ Am(III)

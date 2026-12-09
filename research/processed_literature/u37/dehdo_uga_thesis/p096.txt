@@ -1,0 +1,28 @@
+Chapter 2 
+62 
+ 
+as DHOA. The concentrations of various components in the organic phase were varied 
+depending upon the nature of experiment. In all the third phase formation studies, the organic 
+phase was pre-equilibrated twice with desired concentration of nitric acid and separated from 
+aqueous phase. The experimental setup for the third phase formation studies consisted of a 
+equilibration tube immersed in a double walled glass container. The temperature of the 
+container was maintained at a desired temperature by circulating the water from a constant 
+temperature water bath. The equilibration was carried out by mixing equal volumes(1mL) of 
+doubly pre-equilibrated organic phase with aqueous phase containing neodymium (III) nitrate 
+in nitric acid at a fixed temperature. The concentration of the nitric acid in this case is similar 
+to that used for pre-equilibration. However, pre-equilibration was not carried out in the third 
+phase formation studies of nitric acid. The mixing was carried out by using a magnetic stirrer. 
+The third phase formed, was then carefully dissolved by a drop-wise addition of the pre-
+equilibrated organic phase until the third phase/ turbidity was dissolved. The formation as 
+well as the disappearance of the third phase was monitored visually. The concentrations of 
+neodymium in organic and aqueous phases were determined by complexometry to obtain the 
+limiting organic concentration (LOC) and critical aqueous concentration (CAC) of 
+neodymium respectively. To determine the LOC and CAC of nitric acid, the organic phase 
+was equilibrated with nitric acid until the third phase was formed. It was then dissolved by 
+the addition of distilled water. The concentration of nitric acid in organic and aqueous phase 
+was measured by standard acid-base titration. 
+2.3.10. Effect of temperature of extraction of metal ions 
+Enthalpy change accompanied by the extraction of Am(III), Eu(III), and Pu(III) in 
+0.03 M DEHDODGA/n-dodecane from 3 M nitric acid medium was determined by 
+measuring the distribution ratio of individual metal ions at various temperatures ranging from 
+293 K – 323 K.  

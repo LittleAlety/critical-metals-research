@@ -1,0 +1,37 @@
+ 
+ Chapter 1 
+ 
+28
+relatively hard acids and form complexes preferably with relatively shorter oxygen atom 
+based ligands over nitrogen based ones. On the other hand, An(III) being relatively larger in 
+size prefers nitrogen based soft donor ligands over oxygen based ligands [74]. However, 
+neither nitrogen based ligands nor oxygen based ligands can extract either An(III) or Ln(III) 
+preferably. Therefore, a suitable complexing agent is added to the aqueous phase to hold 
+actinide group of elements and the Ln(III) are exctracted using their preferential ligand or 
+vice versa. For example in the TALSPEAK process (Trivalent Actinides Lanthanide 
+Separation 
+Phosporous 
+based 
+reagent 
+Extraction 
+from 
+Aqueous 
+Komplexes), 
+diethylenetriamine pentaacetic acid (DTPA) containing soft donor nitrogen atoms is used as 
+the complexing agent in the aqueous phase to preferentially hold An(III), and Ln(III) 
+extraction is carried out using  di-2-ethylhexyl phosphoric acid (HDEHP), containing hard 
+donor oxygen atoms. This facilitates the preferential extraction of Ln(III) over the An(III), 
+with multiple stages of such extractions yielding better separation factors [75].  
+However, in TALSPEAK process, a phosphorous based reagent HDEHP is employed 
+and this process needs the maintenance of constant pH in the aqueous phase. The poor 
+solubility of HDEHP in n-dodecane, high phase disengagement time and the need of phase 
+modifier limit its usage in the process applications. To overcome these limitations, Suneesh et 
+al., [76,77] developed a completely incinerable acidic extractant, N,N-di-2-ethyl hexyl 
+diglycolamic acid (HDEHDGA) and studied for the Ln(III)–An(III) separations. This 
+extractant has shown promising nature for the efficient separation of Ln(III) from An(III).  
+ 
+1.11. Single-cycle separation of minor actinides from HLLW 
+Considering the difficulties in the selective and direct separation of An(III) from 
+HLLW, the An(III) are proposed to be separated in two extraction cycles. i.e. the first cycle 
+separates the An(III) and Ln(III) from the bulk of the fission products and the second cycle 
+aims to separate selectively the An(III) from Ln(III) as shown in the flow chart 1.1. In 

@@ -1,0 +1,23 @@
+30
+DEHPDGA and TODGA affinities indicate comparable or slightly reversed affinities depending 
+on loading conditions and acid media.  All DGAs exhibit the highest affinity for high atomic 
+weight Ln, with intra-Ln selectivity being the highest among lower-atomic-weight Ln.  EXC 
+loading experiments indicate that high Dy feed metal concentrations in nitric acid lead to a 
+theoretical 2:1 ligand-to-metal ratio for DMDODGA and TODGA. This finding is corroborated 
+by EXAFS results that indicate reduced intensity in FT-EXAFS peaks under high loading 
+conditions, suggesting less than three DGAs coordinated to Dy3+. DFT calculations were 
+performed for complexes with 2:1 ligand-to-metal ratios containing three, two, and no water 
+molecules.  DFT, in tandem with EXAFS, supports plausible models for the 2:1 ligand-to-metal 
+complex stoichiometry.  Extraction results, EXAFS analysis, and DFT calculations all conclude 
+that the 3:1 ligand-to-metal complex stoichiometry persists if the theoretical saturated loading 
+capacity is not reached, as is expected from previous studies.  The results from this work 
+underscore the importance of understanding the roles of coordination chemistry and its 
+implications on extraction, selectivity, and suitability for REE separation processes.
+Acknowledgements
+This research is sponsored by the Critical Materials Institute, an Energy Innovation Hub funded by the U.S. 
+Department of Energy, Office of Energy Efficiency and Renewable Energy, Advanced Manufacturing 
+Office. We thank the Advanced Photon Source Sector 12BM-B at Argonne National Laboratory, which is 
+supported by the U. S. Department of Energy, Office of Science, Office of Basic Energy Sciences, Scientific 
+User Facilities Division, under the contract No. DE-AC02-06CH11357. This research used resources of the 
+National Energy Research Scientific Computing Center (NERSC), a U.S. Department of Energy Office of 
+Science User Facility operated under Contract No. DE-AC02-05CH11231. 

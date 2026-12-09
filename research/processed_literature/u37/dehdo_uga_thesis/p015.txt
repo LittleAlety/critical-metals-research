@@ -1,0 +1,29 @@
+Synopsis 
+xiv 
+ 
+SYNOPSIS 
+1. Introduction 
+The demand for energy is steadily increasing with ever increasing population and 
+rapid industrialization all over the world. Huge consumption of natural energy resources, 
+such as oil and gas, and the uncertainty in the development of renewable resources such as 
+solar, tidal etc, makes nuclear option inevitable for the future energy demand. Nuclear 
+reactors employ natural or enriched uranium as the fuel [1]. The spent nuclear fuel discharged 
+from nuclear reactor contains substantial quantities of fissile elements such as plutonium, 
+depleted uranium, and several other elements formed by fission reaction, known as fission 
+products. The spent nuclear fuel is therefore reprocessed for recovery of these fissile elements 
+for further use in the reactors as fuel.  
+Two different technologically viable methods are available for the reprocessing of 
+spent nuclear fuel discharged from nuclear reactor. They are (i) Aqueous reprocessing, (ii) 
+Non-aqueous reprocessing. The first one is industrially well-established and being employed 
+in many countries. In this method, the spent nuclear fuel is dissolved in nitric acid medium 
+and the fissile elements such as uranium and plutonium are recovered by a process known as 
+PUREX (Plutonium Uranium Recovery by EXtraction) process. This involves the liquid-
+liquid extraction of U(VI) and Pu(IV) present in the dissolver solution by a solution of 1.1 M 
+tributyl phosphate (TBP) in n-dodecane [2]. The raffinate rejected after the PUREX process 
+is known as “high-level liquid waste” (HLLW). The HLLW is a complex mixture of several 
+elements such as minor actinides, lanthanides, other fission products, corrosion products of 
+structural materials and the additives etc, present in 3-4 M nitric acid medium.    
+The radiotoxicity of HLLW is essentially arising due to the presence of long-lived 
+radiotoxic minor actinides such as 237Np, 241Am, 243Am, 244Cm, 245Cm, 243Cm and fission 
+products such as 99Tc, 107Pd, 93Zr, 129I, 135Cs, 137Cs, and 90Sr. Since the half-lives of these 
+isotopes vary from few years to several hundred years, HLLW poses long-term risks to the 

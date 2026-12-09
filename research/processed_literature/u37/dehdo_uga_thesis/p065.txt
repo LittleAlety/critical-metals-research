@@ -1,0 +1,30 @@
+ 
+ Chapter 1 
+ 
+31
+separation factors, physical and chemical properties. In addition, the re-usability of its solvent 
+strongly depends on the radiolytic stability. Therefore, the components of the solvent 
+formulation to be employed in the nuclear solvent extraction process must have adequate 
+radiolytic stability. 
+In this context, it is very important to understand radiation chemistry and evaluation 
+of radiation stability of a solvent proposed for the extraction of actinides under biphasic, 
+acidic conditions.  
+ 
+1.13. Scope of the present work 
+The literature survey on diglycolamide (DGA) class of reagents indicates that they are 
+promising candidates for partitioning of minor actinides from HLLW. The survey also 
+indicates that the DGAs studied so far are symmetrical, i.e. the alkyl groups attached to the 
+both amidic nitrogen atom are identical. Among the various DGAs studied, the octyl 
+derivatives, TODGA and TEHDGA received much attention in the previous decade and they 
+are explored extensively for the separation of trivalent actinides form nitric acid medium and 
+HLLW. However, these reagents also have some limitations. They form third phase during 
+the extraction of trivalent metal ions from nitric acid medium and demand the addition of 
+phase modifiers, in significant concentration, to avoid third phase formation. The formation 
+of third phase is an undesirable event especially occurs during the treatment of HLLW arising 
+from fast reactor fuel reprocessing, where the concentration of trivalents are quite high. In 
+addition, these reagents, TODGA and TEHDGA, also co-extract other metal ions such as 
+Zr(IV), Sr(II), Mo(VI) and Pd(II) etc. along with trivalent metal ions to a significant extent. 
+Co-extraction of these metal ions during minor actinide partitioning complicates stripping of 
+metal ions from the loaded organic phase during recovery. This can be obviated by the 
+employment of scrubbing the organic phase before stripping. However, this practice leads to 
+the generation of large volumes of secondary wastes. Therefore, the literature survey on 

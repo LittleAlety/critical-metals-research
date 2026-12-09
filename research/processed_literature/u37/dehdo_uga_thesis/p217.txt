@@ -1,0 +1,40 @@
+Chapter 7 
+183 
+ 
+Summary and conclusions 
+ 
+ 
+This chapter summarizes the results of the studies aimed at the development of diglycolamide 
+(DGA) class of extractants having desirable properties for the separation of trivalent actinides 
+from high-level liquid waste (HLLW) arising from reprocessing of fast rector fuel. Several 
+new unsymmetrical diglycolamides(UDGAs) having different alkyl groups attached to 
+amidic nitrogen atom of UDGA were synthesized and studied. The summary of results is 
+described below.  
+ 
+7.1. Actinide partitioning using DEHDODGA 
+A new unsymmetrical diglycolamide, N,N-di-2-ethylhexyl-N’,N’-di-octyl-3-oxa-
+pentane-1,5-diamide (DEHDODGA) was synthesized, and characterized by 1H, and 13C nmr, 
+mass, and IR spectroscopic techniques. The distribution ratio (D) of Am(III), Eu(III)), and  
+Pu(IV) in DHEDODGA/n-dodecane was determined and the D values increased with 
+increase in the equilibrium concentration of nitric acid in the aqueous phase. The D increased 
+in the order Pu(III) < Am(III) < Eu(III), which was in the increasing order of their ionic 
+potentials (z/r). Nearly three molecules of DEHDODGA were involved in the complex 
+formation of Am(III) from nitric acid medium. The separation factor (SF) of americium over 
+strontium achieved with the use of DEHDODGA was higher than that obtained with the 
+corresponding symmetrical diglycolamides such as TODGA and TEHDGA.  The studies also 
+indicated that the basicity of the extractants are in the order TEHDGA ~ DEHDODGA < 
+TODGA. 
+ The limiting organic concentration (LOC) and critical aqueous concentration (CAC) 
+values 
+of 
+neodymium(III) 
+and 
+nitric 
+acid 
+were 
+determined 
+in 
+0.1 
+M 
+DEHDODGA/n-dodecane and 0.1 M DEHDODGA–dihexyl octanamide (DHOA)–paraffin 
+diluent system as a function of various parameters such as temperature, aqueous phase 

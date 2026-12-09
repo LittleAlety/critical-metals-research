@@ -1,0 +1,91 @@
+ 
+ 
+xxvi
+4.4 
+Variation in the DAm(III) with the concentration of UDGA  at 298 K. 
+Aqueous phase: 1 M HNO3 spiked with 241Am tracer. Organic to 
+aqueous phase ratio=1:1. 
+ 
+ 
+105 
+4.5 
+Variation in the DSr(II) with concentration of nitric acid in various 
+DGA systems at 298 K. Organic phase: 0.1 M DGA/n-dodecane. 
+Aqueous phase: nitric acid spiked with (85+89)Sr tracer. Organic to 
+aqueous phase ratio =1:1. 
+ 
+106 
+4.6 
+Variation in the D of trivalent metal ions with nitric acid concentration 
+in 
+the 
+aqueous 
+phase 
+at 
+298 K. 
+Organic 
+phase: 
+0.1 M 
+D3DODGA/n-dodecane, Aqueous phase: Nitric acid, Organic to 
+aqueous phase ratio= 1:1. 
+ 
+111 
+4.7 
+Variation in the D of trivalent metal ions with nitric acid concentration 
+in 
+the aqueous 
+phase at 
+298 K. Organic 
+phase: 
+0.1 M 
+D3DODGA/n-dodecane Aqueous phase: Nitric acid containing metal 
+ion Organic to aqueous phase ratio= 1:1. 
+ 
+113 
+4.8 
+Variation in the DZr(IV) with nitric acid concentration in the aqueous 
+phase at 298 K. Organic phase: 0.1 M D3DODGA/n-dodecane 
+Aqueous phase: Nitric acid containing Zr(IV). Organic to aqueous 
+phase ratio=1:1. 
+ 
+114 
+4.9 
+Variation in the D of divalent metal ions with nitric acid concentration 
+in 
+the aqueous 
+phase at 
+298 K. Organic phase: 
+0.1 M 
+D3DODGA/n-dodecane. Aqueous phase: Nitric acid containing metal 
+ion. Organic to aqueous phase ratio= 1:1. 
+ 
+116 
+4.10 
+Variation in the D of hexavalent metal ions with nitric acid 
+concentration in the aqueous phase at 298 K. Organic phase: 0.1 M 
+D3DODGA/n-dodecane. Aqueous phase: Nitric acid containing metal 
+ion. Organic to aqueous phase ratio=1:1. 
+ 
+117 
+4.11 
+Variation in the DAm(III) with equilibrium concentration nitric acid in 
+the aqueous phase in various 0.1 M UDGA/n-dodecane solutions at 
+298 K. Organic to aqueous phase ratio= 1:1. 
+ 
+121 
+4.12 
+Variation in the DEu(III) with equilibrium concentration of nitric acid in 
+the aqueous phase in various 0.1 M UDGA/n-dodecane solution at 
+298 K. Organic to aqueous phase ratio= 1:1. 
+ 
+122 
+4.13 
+Variation in the DAm(III) with concentration of UDGA/n-dodecane at 
+298 K. Aqueous phase: 1 M nitric acid. Organic to aqueous phase 
+ratio =1:1. 
+ 
+124 
+4.14 
+Variation in the DSr(II)with concentration of nitric acid in the aqueous 
+phase in various 0.1 M UDGA/n-dodecane solutions at 298 K. 
+125 

@@ -1,0 +1,33 @@
+13
+capacity on the resin. In addition, the extraction of Ln from HNO3 media is higher than that of 
+HCl for all three DGA resins. In 1 M HNO3, light Ln are extracted more strongly by DEHPDGA 
+and heavy Ln are extracted more strongly by TODGA. Whereas, in 3 M HNO3 DEHPDGA 
+displays worse extraction behavior than TODGA. In HCl, a trend similar to the stoichiometric 
+contact was observed, where the DEHPDGA resin extracts Ln higher at 1 M HCl and lower at 3 
+M HCl than TODGA resin. 
+Figure 4. Extraction of Ln from 1 M HNO3 (left) and 3 M HNO3 (right) in excess of 
+stoichiometric capacity of TODGA (filled circle), DMDODGA (filled diamond), and 
+DEHPDGA (filled triangle) resins.
+1
+10
+100
+1000
+10000
+TODGA
+DMDODGA
+EHPDGA
+La Ce Pr Nd Pm Sm Eu Gd Tb Dy Ho Er Tm Yb Lu
+D w,Ln
+1
+10
+100
+1000
+10000
+TODGA
+DMDODGA
+EHPDGA
+La Ce Pr Nd Pm Sm Eu Gd Tb Dy Ho Er Tm Yb Lu 
+3 M HNO 3 
+1 M HNO 3
+DEHPDGA 
+DEHPDGA

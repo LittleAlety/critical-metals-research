@@ -1,0 +1,117 @@
+24 
+ 
+ 
+1 
+To provide an understanding regarding the trends in slope analysis between various DGAs, these systems were 
+2 
+also evaluated via NMR spectroscopy, which detects the strength of interactions between Ln3+ and extractants 
+3 
+based on the observed chemical shift. Understanding the relative interaction strength between Ln3+ and alkyl 
+4 
+DGA derivatives can provide insight into driving forces behind extractability trends.[80] Specifically for 0.1 M 
+5 
+DGA/kerosene in 30 vol% n-octanol with Eu3+ in 3 M HNO3, the trend in extractability follows TBDGA > 
+6 
+THDGA > TODGA > T2EHDGA. The same trend was observed for the 1H-NMR chemical shifts of the two 
+7 
+methylene groups with sp3-hybridized C atoms between the carbonyl carbon and the ether oxygen, as observed in 
+8 
+Table 3.[80]  
+9 
+ 
+10 
+ 
+11 
+ 
+12 
+ 
+13 
+ 
+14 
+Table 3. 1H-NMR chemical shifts before and after 
+loading with Eu3+. δ and δ' represent the chemical 
+shift of methylene in between the carbonyl C and 
+ether O groups. [80] 
+Ligand
+@
+@′
+∆@
+TBDGA
+4.32
+4.75
+0.43
+THDGA
+4.31
+4.51
+0.20
+TODGA
+4.34
+4.69
+0.35
+T2EHDGA
+4.35
+4.36
+0.01
+ 
+15 
+This suggests the order of extractability from various alkyl chain length DGAs containing phase modifiers is 
+16 
+dependent on either its Ln-DGA bond distance or the bite-angle of Ocarbonyl-Ln-Oether. This variation in bite-angle 
+17 
+results from rearrangement of DGA molecules on Ln3+ with smaller ionic radii, was determined to follow a 
+18 
+similar trend observed for the distribution coefficients across Ln series with Ln-TEDGA complexes.[96] 
+19 
+ 
+20 
+Particularly for TODGA, additional spectroscopy methods (UV-Visible and FT-IR) were implemented to further 
+21 
+probe the coordination in the organic phase. Berthon et al. used a system containing 0.2 M TODGA/n-heptane in 
+22 
+contact with 0.02 M Nd3+ in 3 M LiNO3 and 0.01 M HNO3, with limited HNO3 and high LiNO3. The authors did 
+23 
+not observe a change in the hypersensitive bands and therefore the inner coordination sphere of Nd3+ upon 
+24 
+addition of 5 vol% 1-octanol into the organic phase does not change.[44] The -OH group on 1-octanol enables 
+25 
+participation in inner-sphere Ln3+ coordination, however the UV-Visible results suggest that 1-octanol solely 
+26 
+participates in outer-sphere effects. Whittaker et al. demonstrated that phase modifiers are used to increase 
+27 
+dispersion between DGAs and diluents, which is a result of outer-sphere effects.[65] Without changing inner-
+28 
+sphere coordination to Nd3+ there are significant changes in number of extractant molecules per Ln3+ with 
+29 
+modifiers. [26,38,39,47,80] The absence of modifier effects on the spectra suggest that the D values reflect 
+30 
+influences other than metal-ligand coordination chemistry that are beyond the Ln-O bonds.[11] FT-IR was then 
+31 
+implemented, to elucidate changes in the DGA motifs, where a decrease in the free C=O stretch with an increase 
+32 
+in the bound C=O stretch, at the same frequency was observed both with and without 5 vol% 1-octanol.[44] 
+33 
+However, without knowledge of the FT-IR spectrum following acid contact, it is difficult to make conclusions 
+34 
+regarding if this red-shift of the C=O stretch is a result of acid incorporation or Nd3+ and whether NO3- is bound to 
+35 
+Nd3+. However, these results indicate that the addition of 1-octanol does not result in structural change to the Ln 
+36 
+inner-sphere, with changes likely being experienced in the outer-sphere. 
+37 
+ 
+38 
+2.3.2 
+HCl Systems 
+39 
+ 
+40 
+In systems with counter-anions other than NO3-, the anion is less likely to coordinate to Ln3+, creating a 
+41 
+potentially different molecular structure. Changing the acidic conditions from 3 M HNO3 to 3 M HCl for 0.1 M 
+42 
+TBDGA/kerosene with 30 vol% n-octanol reduces DNd from 200 to 15, respectively. In addition to lowering the 
+43 
+distribution coefficient, the linear regression analysis of log DNd vs. log [TBDGA] in the 3 M HCl system resulted 
+44 
+in a 1:2 Nd:TBDGA complex.[101] Similarly, a decrease in the average number of TODGA molecules per Ln 
+45 

@@ -1,0 +1,77 @@
+16 
+ 
+could remain the same with the additional HNO3 molecules participating in a (DGA)·(HNO3) adduct that engages 
+1 
+in hydrogen bonding interactions to participate in the extracted Ln complex. Thus far, there is a lack of evidence 
+2 
+that suggests significant structural changes towards the inner-coordination sphere of Ln complexes in these DGA 
+3 
+systems across the Ln series. 
+4 
+ 
+5 
+To further probe the coordination of Ln3+ in these DGA systems, a variety of DGAs in n-dodecane were analyzed 
+6 
+via solvent extraction. A linear regression analysis of log DEu vs. log [DGA] for 0.1 M DGA/n-dodecane in 
+7 
+contact with 3 M HNO3 resulted in a distribution trend following the hypothesis that shorter alkyl DGAs have 
+8 
+higher distribution coefficients. The established trend is: tetrapentyl diglycolamide (TPDGA) > THDGA > 
+9 
+TODGA > TDdDGA > T2EHDGA.[99] Further proving there is a relationship between the structure of the 
+10 
+amidic alkyl chain and the extraction of Ln3+. Shorter alkyl DGAs more efficiently extract Ln3+ by means of 
+11 
+forming a specific extracted complex that has increased selectivity for Ln3+.[51,67] An average of four DGAs per 
+12 
+Ln in the extracted complex, whereas a slight decrease to 3-4 DGA per Ln is observed in the longer DGAs, 
+13 
+TODGA and TDdDGA. Sengupta et al. attributed the decrease in extraction efficiency associated with increasing 
+14 
+the alkyl chain lengths results in increasing oleophilicity.[99] These results align with previous data with TODGA 
+15 
+for the heavy Ln which also form 1:4 complexes, and have higher distribution values than the lighter Ln. It 
+16 
+appears that the 1:4 complex as predicted to involve a [Ln(DGA)3]3+ with outer-sphere nitrates and 
+17 
+(DGA)·(HNO3) adducts, has greater selectivity for Ln than the case with less DGAs involved in the extracted 
+18 
+complex. From this hypothesis, fewer DGAs would be involved in the complex with a reduction in hydrogen 
+19 
+bonding interactions.  
+20 
+ 
+21 
+However, the β-branched T2EHDGA derivative performs significantly worse than the linear alkyl DGA 
+22 
+derivatives.[80] Increasing the alkyl chain lengths and the addition of branching reduces the binding strength of 
+23 
+Ln3+ from steric interactions, resulting in an increase in VDW dispersion forces and a decrease in extraction 
+24 
+efficiency.[24,30,99] Particularly for T2EHDGA, the reduced distribution coefficients are the product of the 
+25 
+organic phase being dominated by monomers and dimers.[80]  
+26 
+ 
+27 
+Figure 8. FT-IR spectrum of the organic phase from 
+T2EHDGA/n-dodecane contacted with HNO3 and 
+Nd3+. Figure obtained from Swami et al.[17] 
+ 
+28 
+In the case of T2EHDGA, solvent extraction studies suggest the formation of a 1:2 Ln:DGA complex. To probe 
+29 
+changes in the DGA coordination in the organic phase, a system containing 0.2 M T2EHDGA/n-dodecane in 
+30 
+contact with 1-6 g/L Nd(NO3)3 in 1 M HNO3 system was studied, where the FT-IR spectra are displayed in Figure 
+31 
+8. Swami et al. observed an in growth of a C=O stretch at 1610 cm-1, which increases in intensity with increasing 
+32 
+Nd3+, where the intensity of the 1663 cm-1 band decreases.[17] An ingrowth of another C=O band is redshifted 
+33 
+and associated with coordination of Nd-O via the C=O motifs, where the C=O bond is weakened as a result. As 
+34 
+more Nd3+ is added to the system there is an increase in the Nd-T2EHDGA complex with a decrease in the 
+35 
+(DGA)·(HNO3) adduct. The addition of Nd3+ increases the intensities for the O-N-O symmetric stretch at 1298 
+36 

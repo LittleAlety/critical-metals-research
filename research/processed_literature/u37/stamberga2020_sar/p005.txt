@@ -1,0 +1,41 @@
+DGAs presented in Figure 2 is comparable (with the exception
+of compound 11), the change in log D versus lanthanides(III),
+presented in Figures 4 and 5, may be attributed to the steric
+changes in DGA molecules because of the presence of N,N′-
+alkyl substituents of various lengths and branching. Mini-
+mization of the allylic strain (A1,3 strain) between the alkyl
+substituents on amide nitrogen and amide carbonyl groups as
+well as minimization of eclipsing interactions in the alkyl
+chains is needed to eliminate disfavoring interactions.49 These
+disfavoring interactions increase as the alkyl substituents get
+longer and larger in size and aﬀect the accessibility of
+lanthanide(III) ions to complex with oxygen-donor atoms in
+DGA (vide infra).
+In agreement with the previous studies,40 the reduction of
+the steric hindrance around the metal center (DMDODGA <
+TODGA < TEHDGA) results in a dramatic increase in the
+extraction strength (Figure 3). The replacement of N,N′-n-
+octyl substituents in 1 with methyl groups (3) results in a large
+increase in D for all lanthanides(III) but lower overall
+selectivity (2 orders of magnitude change in D from lanthanum
+to lutetium for 3 versus 3 orders of magnitude change for 1)
+because even the most poorly extracted lantahnum(III) has an
+increase in D by over 1 order of magnitude (Table 1). Note
+that nearly quantitative (>97%) extraction of lanthanides is
+reached starting at neodymium(III) using 3 and at terbium-
+(III) using 1. Compound 2 is by far the weakest extractant in
+the series; even though the inductive eﬀects should favor
+strong interactions with metal ions, the steric hindrance
+originating by ethyl substituents at the β position on
+N,N,N′,N′-hexyl substituents eﬀectively weakens ﬁrst-shell
+interaction with the metal.
+Figure 5. (a−c) Change in log D for praseodymium(III) when the length/size of two N,N′-alkyl substituents in N,N′-di(n-octyl) and N,N′-
+dimethyl-substituted DGA is varied. (d−f) Change in log D for gadolinium(III) with a change in steric hindrance around the binding site in DGA.
+(g−i) Change in the selectivity when the size of the N,N′-alkyl substituents in DGA is varied. The data points included in the yellow boxes have
+comparable values.
+Inorganic Chemistry
+pubs.acs.org/IC
+Article
+https://dx.doi.org/10.1021/acs.inorgchem.0c02861
+Inorg. Chem. XXXX, XXX, XXX−XXX
+E

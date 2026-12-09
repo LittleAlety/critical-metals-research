@@ -1,0 +1,40 @@
+Chapter 4 
+100 
+ 
+log[DGA]free at 298 K for the UDGAs. The KH values from intercepts are found to be 0.08, 
+0.12, and 0.07 for DHDODGA, D2DODGA, and D3DODGA respectively. Excluding 
+DHDODGA, the magnitude of KH decreases with increase in chain length of alkyl group in 
+the order TODGA (0.38) [65] > D2DODGA (0.12) > D3DODGA (0.07). This indicates that 
+the KH of DGA decreases with increase in alkyl chain length attached to amidic nitrogen 
+atom, perhaps due to the steric hindrance during protonation.  
+Figure 4.1. Plot of (log[H+](org)-2 log[H+)]aq) vs log[DGA](free) for the extraction of nitric 
+acid by UDGAs at 298 K. Aqueous phase=1 M HNO3. 
+ 
+4.3. Extraction of trivalent metal ions by UDGAs 
+The UDGAs namely DHDODGA, D2DODGA and D3DODGA were studied for the 
+extraction of Am(III) from nitric acid medium and the results are compared with that of 
+TODGA. The variation in the DAm(III) in various 0.1 M UDGA and TODGA in n-dodecane 
+solutions with equilibrium aqueous phase acidity is shown in figure 4.2. It is observed that 
+the DAm(III) increases with increase in the concentration of nitric acid as expected for DGA 
+-1.8
+-1.6
+-1.4
+-1.2
+-1.0
+-0.8
+-0.6
+-2.5
+-2.0
+-1.5
+log[H
++]org-2log[H
++]aq
+log[DGA]free
+ DHDODGA, intercept: -1.097, KH: 0.08. R
+2: 0.997
+ D
+2DODGA,  intercept: -0.921, KH: 0.12. R
+2: 0.977
+ D
+3DODGA,  intercept: -1.155, KH: 0.07. R
+2: 0.973

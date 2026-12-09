@@ -1,0 +1,83 @@
+11 
+ 
+2.2.2 
+DGA Systems with HNO3 
+1 
+ 
+2 
+Interactions between DGAs and diluents are crucial for forming supramolecular aggregates.[85] Non-polar alkane 
+3 
+diluents have low dielectric constants, where extracted water and acid interact with the polar component of 
+4 
+TODGA molecules via hydrogen bonding.[49] In alkane diluents, the distribution coefficient is independent of 
+5 
+diluent alkyl chain length, as evident in studies conducted with 0.1 M TODGA in either n-dodecane or n-octane 
+6 
+resulting in similar distribution coefficients.[2,49] The independence of DLn on alkane diluent has motivated the 
+7 
+use of industrial alkane solvents, such as Exxal and Isopar derivatives. Distribution ratios across the Ln series 
+8 
+have been measured with such industrial solvents and exhibit the characteristic trend as shown in Figure 5, which 
+9 
+explicitly shows the differences in both extraction and separation ability of TODGA in comparison to 
+10 
+T2EHDGA. Specifically, with TODGA, there is an approximately linear increase in log DLn across the Ln series, 
+11 
+which approaches a plateau around Tb. This trend is not observed when T2EHDGA is used, where log DLn only 
+12 
+slightly increases throughout the Ln series with log DLn values below zero, suggesting minimal extraction. The 
+13 
+stark differences observed in trends across the Ln series with TODGA in comparison to T2EHDGA is correlated 
+14 
+with linear vs. branched alkyl chains and the impact it has on coordination to Ln.   
+15 
+ 
+16 
+Figure 5. Log of distribution ratios across the 
+lanthanide series for TODGA (filled blue circles) and 
+T2EHDGA (open orange circles). Organic phase: 0.1 
+M DGA / Isopar L + 30 vol% Exxal 13. Aqueous 
+phase: 0.5 mM Ln in 3 M HCl. Figure obtained from 
+Stamberga et al. [24] The dashed red line represents 
+97% extraction. 
+ 
+ 
+17 
+Increasing the concentrations of HNO3 encourages extraction of Ln3+ salts into the organic phase containing 
+18 
+TODGA/n-dodecane, resulting in both Ln3+ and protonated solvates.[51,52] To form either solvate, H2O acts as a 
+19 
+driving force behind local aggregation.[86] These solvates are more polar than the extractant alone, with extracted 
+20 
+Ln3+, H+, and H2O migrating inside the polar aggregate core.[44] Merging of these solvates into larger aggregates 
+21 
+results from extracted H2O and HNO3, which increase with increasing initial HNO3 in the aqueous 
+22 
+phase.[44,51,57,87] Favorable extraction for Ln3+ under high H+ concentrations contradicts optimal extraction 
+23 
+conditions for solvating extractants. Typically, as observed in other solvating extraction systems (e.g., TBP) 
+24 
+increasing the H+ concentration increases Ln3+ extraction, until a point where there is competition between H+ and 
+25 
+Ln3+ for TBP. [88–90] The enhancement of distribution values for Ln3+ in the presence of H+ suggests a 
+26 
+synergistic effect for DGA systems, even under high acid concentrations.[2] 
+27 
+ 
+28 
+ 
+ 
+29 
+TODGA
+T2EHDGA
+La Ce Pr Nd Pm Sm Eu Gd Tb Dy Ho Er Tm Yb Lu
+Log D
+-3
+-2
+-1
+0
+1
+2
+3
+4
+> 97%

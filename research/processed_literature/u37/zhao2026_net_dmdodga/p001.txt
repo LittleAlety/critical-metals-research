@@ -1,0 +1,74 @@
+Original Article
+Study on the structure and coordination properties of Ln (III) complexes of 
+asymmetric diglycolamide DMDODGA
+Chuang Zhao a,b, Jiale Song a,b, Chunhui Li a,b, Yang Gao a,b,*, Tingting Liu a,b,  
+Yu Zhou a,b, Hongguo Hou a,b, Meng Zhang a,b, Caishan Jiao a,b, Qunyan Wu d, Weifang Zheng a,c
+a College of Nuclear Science and Technology Harbin Engineering University, Harbin, 150001, PR China
+b Heilongjiang Provincial Key Laboratory of Nuclear Chemical Engineering and Radiochemistry, Harbin, 150001, PR China
+c Department of Radiochemistry, China Institute of Atomic Energy, Beijing, 102413, PR China
+d Laboratory of Nuclear Energy Chemistry, Institute of High Energy Physics, Chinese Academy of Sciences, Beijing, 100049, PR China
+A R T I C L E I N F O
+Keywords:
+Lanthanides
+Diglycolamide
+Nuclear fuel cycle
+Coordination
+DFT
+A B S T R A C T
+The partitioning and transmutation technology (P&T) is an important methods for the safety, efficiency and 
+sustainable development of nuclear energy. The extraction separation method is a research hotspot in the aspect 
+of “separation”. The diglycolamides have shown good extraction performance and selectivity to trivalent lan­
+thanides/actinides, and have been widely studied in this aspect. In this paper, N, N′-dimethyl-N, N′-dioctyl 
+diglycolamide (DMDODGA) was synthesized and the complexes were characterized by 1H NMR titration, 
+Luminescence emission spectroscopy and other spectroscopic methods. The stable structure of the complexes in 
+the gas phase were obtained through DFT. The interaction and coordination properties between the ligand and 
+Ln(III) were analyzed by means of IGMH, EDA and ETS-NOCV methods. The results show that lanthanides with 
+DMDODGA mainly form 1:3 complexes, and the coordination mode is electrostatic interaction with some 
+covalency. For light lanthanides, the interaction mainly occurs between the 5d orbitals of the lanthanide and the 
+2p orbitals of O in DMDODGA, while for heavy lanthanides, it mainly involves the 4f orbitals of the lanthanide 
+and the 2p orbitals of O. The coordination covalency between DMDODGA and heavy lanthanides is stronger, so 
+the complexes of DMDODGA with heavy lanthanides is more stable.
+1. Introduction
+Rare earth elements (REEs) are a group of 17 elements, including 15 
+lanthanides as well as scandium (Sc) and yttrium (Y). They can be 
+divided into light rare earth elements (La-Pm) and heavy rare earth el­
+ements (Eu-Lu, Sc, and Y) based on the filling state of electrons in the 4f 
+subshell [1,2]. They are widely used in many fields [3–5]. In addition, 
+lanthanides are also significant in the field of spent fuel reprocessing [6,
+7]. The separation and transmutation (P&T) technology is considered 
+the most effective method for clean and efficient processing of spent 
+fuel. Separation refers to the process of separating recyclable nuclides 
+(such as U, Pu, etc.) from long-lived fission products and minor actinides 
+through physical, chemical, or biological methods, while transmutation 
+involves transforming long-lived, highly radioactive nuclides into 
+short-lived or stable nuclides using accelerators or fast reactors [8–11]. 
+Solvent extraction is a key step in the separation process and is of great 
+importance to the treatment of nuclear fuel cycles [12,13]. In recent 
+decades, various countries have been developing relevant separation 
+processes for the lanthanide/actinide hydro-method separation, such as 
+the TRPO process [14], DIAMEX process [15], GANEX process [16], 
+ALSEP process [9], i-SANEX process [6], EURO-GANEX process, etc. 
+[13]. The extractants used in each process are different, thus having 
+their own advantages and disadvantages in different directions.
+The research history of diglycolamides ligands can be traced back to 
+the 1980s when Ammann and Kirsh et al. [17,18] synthesized 
+open-chain polydentate complexes with two ether bonds in the main 
+chain and containing amide groups, and studied their extraction per­
+formance for ions such as Mg(II) and Ca(II). In 1991, Stephan et al. [19] 
+used diglycolic acid as a reactant to synthesize a series of diglycola­
+mides, including asymmetric diglycolamides, and investigated their 
+extraction performance for metal ions such as Sr(II). As the research 
+progresses further, such ligands have gradually become a research hot­
+spot in the field of radionuclide separation. The characteristics of this 
+type of ligand include: Diglycolamides are tridentate ligands containing 
+* Corresponding author. College of Nuclear Science and Technology Harbin Engineering University, Harbin, 150001, PR China.
+E-mail address: gaoyang@hrbeu.edu.cn (Y. Gao). 
+Contents lists available at ScienceDirect
+Nuclear Engineering and Technology
+journal homepage: www.elsevier.com/locate/net
+https://doi.org/10.1016/j.net.2025.103927
+Received 22 March 2025; Received in revised form 21 July 2025; Accepted 17 September 2025  
+Nuclear Engineering and Technology 58 (2026) 103927 
+Available online 20 September 2025 
+1738-5733/© 2025 Korean Nuclear Society, Published by Elsevier Korea LLC. All rights are reserved, including those for text and data mining, AI training, and 
+similar technologies. This is an open access article under the CC BY-NC-ND license ( http://creativecommons.org/licenses/by-nc-nd/4.0/ ). 

@@ -1,0 +1,29 @@
+Synopsis 
+xviii 
+ 
+Chapter 2 details the various chemicals and reagents used for the synthesis of various 
+diglycolamic acids, and DGAs in the present work. This also includes the detailed synthetic 
+and purification procedures. A brief description of various experimental tools used for 
+characterization of synthesised diglycolamic acids and DGAs such as FT-IR, NMR, Mass 
+spectroscopic techniques are presented. The characterization details such as assignment of 
+spectral lines and their correlation with the structure of the reagents etc., are provided. 
+Methodologies adopted for the measurement of radioactivity of various radioisotopes using 
+α-scintillation counting, NaI(Tl) detector, high purity germanium detector(HpGe) are 
+discussed. Experimental set up, and the procedure adopted for the determination of third 
+phase limits such as limiting organic concentration (LOC) and critical aqueous concentration 
+(CAC) are also given. Usage of inductively coupled plasma-optical emission spectroscopy 
+(ICP-OES) for the determination of concentration of various metal ions presents in HLLW, 
+and thereby the distribution ratio measurements etc., are explained.  
+ Chapter 3 deals with the evaluation of a new UDGA, di-ethylhexyl-di-octyl-
+diglycolamide (DEHDODGA) for partitioning of minor actinides from HLLW. This 
+compound contains 2-ethylhexyl group in one arm, and the octyl moiety in the other. It is 
+prepared with a view to enjoy the properties of both TEHDGA, and TODGA, with an 
+expection to minimize the limitations of TEHDGA, and TODGA. The extraction behaviour 
+of various metal ions that are expected to present in HLLW such as Am(III), Eu(III), Y(III), 
+Zr(IV), Fe(III), Co(II), Sb(III), Mn(II), Cs(I), Cd(II), Ru(III), Pd(II), Mo(VI), Cr(VI), Ba(II), 
+Ni(II), and Sr(II) was studied in DEHDODGA/n-dodecane as a function of various 
+parameters. The third phase formation behaviour of DEHDODGA during the extraction of 
+trivalent f-elements from nitric acid medium was studied under various conditions. The 
+solvent composition was modified to 0.1 M DEHDODGA-0.5 M  N,N-dihexyl octanamide 
+(DHOA)/n-dodecane to prevent the third phase formation. The extraction behaviour of 
+various metal ions from nitric acid medium as well as from fast-reactor simulated HLLW in 

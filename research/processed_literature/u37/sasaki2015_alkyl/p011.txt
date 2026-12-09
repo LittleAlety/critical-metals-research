@@ -1,0 +1,20 @@
+Accepted Manuscript
+ 
+10 
+having long chains are stable in hydrocarbons. TEHDGA is the only DGA derivative in this 
+study having a branched-alkyl chain; lower loading capacity than that of a normal-octyl analog 
+suggests that the branching could result in steric hindrance in the metal-complex. This facet of 
+DGA chemistry will be considered further in the discussion of trans-lanthanide extraction trend. 
+The two best-known and widely studied DGA compounds, TODGA and TEHDGA, used for 
+partitioning of High Level Wastes (HLW),[29–32] each have relatively low lanthanide loading 
+capacities. The loading capacity of TODGA can be increased by adding a phase modifier like 
+tributyl phosphate (TBP) or a monoamide into the extraction solvent.[12,27]   
+Masking effect of hydrophilic DGAs 
+  The masking effects of hydrophilic DGA derivatives (TMDGA, TEDGA, and TPDGA) on the 
+extraction of Am and Pu were studied. Extractions of Am(III) and Pu(IV) were done using 0.2 M 
+TODGA/n-dodecane and 0.24 M HNO3 with and without water-soluble DGA. Similar studies 
+have been reported previously.[33,34] The D values are summarized in Table 2. Even at 1 mM, 
+hydrophilic DGA derivatives (TMDGA, TEDGA, and TPDGA) exhibited reduced values for 
+DAm and DPu compared to those seen in the absence of hydrophilic DGA (Do(Am) = 0.7; Do(Pu) 
+= 1.9), indicating that hydrophilic DGA masks the extraction of these An. From the D values in 
+Downloaded by [University of Nebraska, Lincoln] at 06:38 19 September 2015 

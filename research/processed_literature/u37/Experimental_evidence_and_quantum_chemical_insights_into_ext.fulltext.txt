@@ -1,0 +1,1434 @@
+Accepted Manuscript
+Experimental evidence and quantum chemical insights into extraction and third
+phase aggregation trends in Ce(IV) organophosphates
+Aditi Chandrasekar, N. Sivaraman, Tapan K. Ghanty, A. Suresh
+PII:
+S1383-5866(18)33637-2
+DOI:
+https://doi.org/10.1016/j.seppur.2019.02.007
+Reference:
+SEPPUR 15317
+To appear in:
+Separation and Purification Technology
+Received Date:
+16 October 2018
+Revised Date:
+28 January 2019
+Accepted Date:
+2 February 2019
+Please cite this article as: A. Chandrasekar, N. Sivaraman, T.K. Ghanty, A. Suresh, Experimental evidence and
+quantum chemical insights into extraction and third phase aggregation trends in Ce(IV) organophosphates,
+Separation and Purification Technology (2019), doi: https://doi.org/10.1016/j.seppur.2019.02.007
+This is a PDF file of an unedited manuscript that has been accepted for publication. As a service to our customers
+we are providing this early version of the manuscript. The manuscript will undergo copyediting, typesetting, and
+review of the resulting proof before it is published in its final form. Please note that during the production process
+errors may be discovered which could affect the content, and all legal disclaimers that apply to the journal pertain.
+
+  
+Page 1 of 28 
+ 
+Graphical abstract 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Solvent extraction behaviour of Ce(IV) which is a surrogate for Pu(IV) has been examined 
+for the first time with TsBP, both experimentally and through DFT studies. Our 
+investigations establish higher LOC values for TsBP compared to TBP. The results provide 
+crucial inputs for use of TsBP over TBP for the better handling of concentrated plutonium 
+solutions.   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+  
+Page 2 of 28 
+ 
+Highlights of the study 
+1. For the first time, Third-phase aggregation behaviour of Ce(IV) TsBP system was probed 
+2. DFT studies on complexation energetics of Ce(IV) complex corroborates with experimental 
+findings on distribution data 
+3. For the first time, reversal in binding energetics between Ce(III) and Ce(IV) have been  
+established  
+4. Theoretical elucidation of third-phase trend in Ce(IV) complexes 
+5. Calculated aggregation tendencies in Ce(IV) oxo-bridged dimers 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+  
+Page 3 of 28 
+ 
+Experimental evidence and quantum chemical insights into extraction and 
+third phase aggregation trends in Ce(IV) organophosphates 
+ 
+Aditi Chandrasekar1, N. Sivaraman1*, Tapan K. Ghanty2* and A. Suresh1 
+ 
+1Homi Bhabha National Institute, Indira Gandhi Centre for Atomic Research, Kalpakkam- 603102, INDIA  
+2Theoretical Chemistry Section, Chemistry Group, Bhabha Atomic Research Centre, Mumbai 400 085, INDIA 
+*E-mail: 1sivaram@igcar.gov.in and 2tapang@barc.gov.in  
+Abstract: “Third phase” formation is an aggregation phenomenon that arises due to the mutual 
+attraction of the polar cores of reverse micelles in a non-polar medium. A major concern in the 
+solvent extraction of actinides during processing of nuclear fuels is third phase formation at the 
+aqueous-organic interface. When the metal loaded in the organic phase exceeds a threshold 
+known as the limiting organic concentration (LOC) the organic phase splits into a metal-
+extractant rich third phase and a metal poor diluent rich phase; hampering the entire process. 
+Pu(IV) behaviour towards third phase formation is crucial for its extraction and processing as a 
+fissile material. In this light, in a preliminary study on the third phase behaviour of Ce(IV), 
+which is chemically similar to Pu(IV) and normally considered as a surrogate of Pu(IV)  has 
+been carried out in the present work. Tri-sec-butyl phosphate (TsBP) and tri-n-butyl phosphate 
+(TBP) have been evaluated for the extraction efficacy and their third phase thresholds. Superior 
+extraction as well as resistance to third phase formation has been shown by TsBP as compared to 
+the conventionally used TBP extractant. Apart from experimental studies, quantum chemical 
+calculations using density functional theory (DFT) have also been carried out. The solvent 
+corrected energetics of complex formation for these extraction systems with Ce(IV) have been 
+computed and are in good agreement with experimental observations. It is known that Ce(III) is 
+experimentally not extracted by organophosphates. In addition, Ce(III) complexation with TBP 
+has been theoretically investigated and resulted in unfavourable binding. Furthermore, our 
+electronic structure calculations have percolated into the experimentalist’s realm of third phase 
+formation in metal-extractant systems, and shed new light on the reasons behind the lower 
+tendency of Ce-TsBP complexes to form third phase.  
+ 
+ 
+ 
+ 
+ 
+
+  
+Page 4 of 28 
+ 
+1. Introduction 
+ 
+The extraction of tetravalent cerium by tri-n-butyl phosphate (TBP) from nitric acid is important 
+historically for rare-earth-element refining and also finds immediate application in nuclear fuel 
+reprocessing[1, 2]. Several studies on lanthanides investigate their complexation behaviour in 
+their stable trivalent state[3-7]. Cerium is a rare earth element with the advantage that it can be 
+stabilised in both the trivalent and tetravalent oxidation states[8]. The tetravalent oxidation state 
+of cerium is particularly of interest in the context of the nuclear fuel cycle due to its chemical 
+similarity with Pu(IV), as observed in aqueous solutions[9, 10], solid state[11, 12] as well as 
+quantum mechanically[13]. Extraction isotherms of Ce(IV), however, are challenging to obtain, 
+mainly because of the strong oxidizing power of tetravalent cerium which  gets converted to 
+Ce(III) readily. The extraction system is further complicated by the formation of “third phase” 
+whose composition is  not fully understood[14]. 
+A major concern that potentially arises during solvent extraction of metal ions is third 
+phase formation[15, 16]. When metal loading in the organic phase exceeds beyond a certain limit 
+(limiting organic concentration, LOC) for certain metal ions, the organic phase splits into a 
+metal-extractant rich third phase and a diluent rich phase[17, 18].  The diluent is a non-reactive 
+hydrocarbon medium used to dissolve the organic extractant. The phase splitting is induced by 
+the intermolecular attraction between the metal complexes leading to their aggregation in the 
+third phase. Owing to its high viscosity, third phase formation can disrupt solvent extraction 
+processes, especially during the large scale processing of nuclear fuels[19, 20]. The parameters 
+that affect third phase formation have been investigated in the past and it has been found that the 
+nature of extractant employed, the metal that is complexed, the diluent as well as temperature, 
+have a part to play[21]. Tetravalent metal ions such as Zr(IV), Th(IV), and Pu(IV) are more 
+likely to induce third phase with trialkyl phosphates compared to UO2
+2+ [19]. Investigating the 
+extraction[22-24] and third phase formation behaviour of Pu(IV) is crucial for designing solvent 
+extraction processes. In practice, handling high concentrations of Pu(IV) is difficult due to its 
+high specific activity and it is potentially unsafe as its build-up in the third phase can lead to 
+criticality issues. In this light, in a preliminary study the third phase formation behaviour of 
+Ce(IV), which is chemically very similar to Pu(IV) and often used as surrogate for Pu(IV) has 
+been examined in this work.  
+
+  
+Page 5 of 28 
+ 
+Tri-sec-butyl phosphate (TsBP) shows higher U/Th separation factor[25] compared to 
+TBP owing to its higher extraction of U(VI) due to the increased basicity of the phosphoryl 
+oxygen. Further, TsBP displayed higher tolerance for third phase formation compared to its 
+isomer TBP when used in the extraction of Th(IV)[26]. With these considerations TsBP was 
+evaluated in the present study for the extraction of Ce(IV) and was compared with the TBP 
+system.  
+Metal-ligand affinity and binding is a complex phenomenon in the sense that there are 
+combinations of factors which govern these interactions. Electronic factors like the nature of the 
+bond, and steric factors like the structure of the ligand close to the binding site and solvation 
+number are some of the parameters that influence the complexation energetics. However, the role 
+of complexation energy and its influence on the extraction efficacy and specificity cannot be 
+underestimated [27-32]. The steric and electronic factors that operate during the complexation, 
+particularly during metal extraction experiments [33-35] can be understood clearly by electronic 
+structure calculations within the framework of density functional theory (DFT).  
+In the present study, for the first time extraction of Ce(IV) from 4M nitric acid medium has been 
+carried out with the TsBP-dodecane system and compared under identical conditions with the 
+extraction achieved by TBP. The structures of TBP and TsBP are schematically represented 
+(Scheme 1). In general, extraction of metal ions in PUREX and other TBP based solvent 
+extraction processes is carried out from 4M nitric acid media and hence our entire study has been 
+carried out by maintaining these conditions. The concentration of Ce(IV) extracted into the 
+organic phase, third and diluent-rich phases after their formation has been determined. The 
+variation in the density of the phases and the acid extracted as a function of increasing 
+concentration of Ce(IV) in the aqueous phase has also been measured.  
+In addition to experiments, quantum chemical calculations were employed to understand the 
+electronic structure of Ce(IV) complexes and the extractants TBP and TsBP.  All structures have 
+been optimised using DFT. Furthermore, the solvent corrected energetics of complex formation 
+for these extraction systems with Ce(IV) have been computed. The D values obtained by solvent 
+extraction are related to the binding affinity between the metal-extractant species. The binding 
+free energy as well as geometric parameters has been correlated with the experimental findings. 
+In contrast to Ce(IV), Ce(III) shows nearly no extraction with organophosphates[36] as shown in 
+
+  
+Page 6 of 28 
+ 
+P
+O
+O
+O
+O
+P
+O
+O
+O
+O
+Tri–n–butyl phosphate (TBP)
+Tri–sec–butyl phosphate (TsBP)
+a recent study carried out in our laboratory. Theoretical investigation on the Ce(III)-TBP system 
+has also been carried out in order to compare with Ce(IV) binding energetics.   
+ 
+To this day, third phase formation in metal-extractant systems has been an experimentalist’s 
+domain[37-40]. In our investigation, DFT has widened perspectives on the understanding of third 
+phase and provided an explanation for the differential tendency of metal-extractant systems to 
+form aggregates leading to third phase. Meticulous geometric analysis of intra-molecular 
+interactions in the Ce(IV) complexes, and energy decomposition analysis (EDA) of the 
+interaction energy between the metal and ligands led to significant implications on the 
+aggregation behaviour.  This extended theoretical dimension successfully explains the trends 
+observed in the present work pertaining to TBP and TsBP complexes with Ce(IV).  
+ 
+ 
+Scheme 1: Representations of the structures of TBP and TsBP  
+ 
+ 
+ 
+ 
+ 
+ 
+
+  
+Page 7 of 28 
+ 
+2. Experimental 
+2.1 Materials, Instruments and methods 
+TBP and n-dodecane were obtained from Sigma Aldrich. TsBP employed in the present 
+study was synthesized by the condensation reaction between POCl3 with stoichiometric 
+equivalent of secbutyl alcohol in the presence of pyridine[21, 41]. The 1.1M solutions of 
+extractant in n-dodecane were prepared by taking an appropriate quantity of extractant (on 
+weight basis) in a standard flask, and making up the volume with n-dodecane. Prior to solvent 
+extraction experiments, the extractant solutions were equilibrated with 5M NaOH for two hours 
+to remove any acidic impurities present in the extractant. The NaOH traces were removed from 
+the organic phase by washing it several times with water until the wash water was nearly neutral. 
+The purity of the extractants was established using gas chromatographic technique (> 98%). The 
+extractants were verified as solvent extraction grade by extracting 233U tracer from 0.01M nitric 
+acid. The distribution ratio for the extraction of U(VI) from this acidity was less than 0.05, 
+confirming the absence of acidic impurities. Ce(IV) nitrate was prepared by dissolving ceric 
+oxide in hot concentrated nitric acid with the addition of micromole quantities of hydrofluoric 
+acid. The hydrofluoric acid was removed by evaporation and the acidity of the ceric nitrate 
+solution was adjusted to 4M by dilution with 0.5M nitric acid. Ferrous ammonium sulphate, 
+barium diphenylamine sulphonate (Merck) and potassium dichromate (Ranbaxy) were used as 
+received.  
+In order to study the distribution of Cerium between the aqueous and organic phases, an 
+aqueous phase containing Ce(IV) nitrate was equilibrated with the organic phase comprising of 
+1.1M of TBP or TsBP in n-dodecane as the diluent. Equal volumes of aqueous and organic 
+phases were taken in an equilibration tube along with a magnetic stirring bar. During all the 
+experiments, temperature was maintained at 303 K by placing the equilibration tube in a double 
+walled jacket connected to a water bath. The two phases were equilibrated for 30 minutes by 
+stirring at a speed such that the phases are mixed. Some of the acid from the aqueous phase gets 
+extracted into the organic phase causing the acidity of the aqueous phase to drop below the 
+required concentration of 4M. Acidity of the aqueous phase was maintained at 4M by adding a 
+few drops of concentrated nitric acid and equilibrating again such that the equilibrium aqueous 
+phase concentration of acid was 4M. After stopping the stirring, the phases were allowed to 
+
+  
+Page 8 of 28 
+ 
+separate and settle. The phases were analysed for cerium and acid concentrations and the density 
+of organic phase was measured. 
+Ce(IV) in all the phases were analysed by redox titrimetry using barium diphenylamine 
+sulphonate as the indicator. Back titration methodology was adopted due to the sluggish end 
+point observed in the case of direct titration of Ce(IV) with ferrous ammonium sulphate. Hence, 
+excess ferrous ammonium sulphate (standardised 0.1M) was added so as to convert all the 
+Ce(IV) in the analyte to Ce(III). The excess Fe(II) was back titrated with standard potassium 
+dichromate solution (0.025N). Ce(IV) in ppm levels was analysed by spectrophotometry in acetic 
+acid-acetate medium (pH~3) with Arsenazo-III as the chromogenic agent[42]. Acid 
+concentrations in organic samples were analysed by acid – base titration using a dilute 
+standardised NaOH solution after complexing the metal ions with neutral saturated potassium 
+oxalate solution prior to analysis. Density measurements were made by pipetting the samples 
+using a 500 µL pipette and taking the weight difference before and after the sample was pipetted.  
+To record the infrared spectra, Bruker FT-IR spectrometer was used. The infrared spectra of all 
+the samples were recorded in reflectance mode using Bruker PLATINUM ATR accessory 
+coupled to FT-IR spectrometer. The infrared spectrometer has a KBr beam splitter, covering the 
+range 400-4000 cm-1 and was operated at a resolution of 4 cm-1. 
+ 
+2.2 Computational details 
+Throughout the study, ORCA 3.0.3.[43, 44] electronic structure program was used to optimize 
+the geometries and compute the binding free energies. These calculations are extremely helpful 
+and provide valuable insights on the extraction experiments carried out in this study. The 
+geometries were optimized within the framework of DFT by employing PBE[45, 46] functional 
+in conjunction with TZVP[47, 48] basis set. For cerium, 28 inner-shell core electrons were 
+replaced by an effective core potential (ECP) generated by using quasi-relativistic methods[49] 
+and the explicitly treated electrons were described by standard def-TZVP basis sets. All the 
+geometries were verified as minima by computing their harmonic vibrational frequencies. 
+Further, the energetics on the computed geometries were evaluated using M06-2X functional in 
+conjunction with the all-electron, SARC def2-TZVP basis set [50] and the relativistic effects 
+have been incorporated within ZORA as implemented in ORCA 3.0.3. The solvent effects were 
+computed within the COSMO   model using the default radii of all atoms. For these, a dielectric 
+
+  
+Page 9 of 28 
+ 
+constant of 80 and 5 were used to mimic the aqueous and organic phases, respectively. This 
+computational protocol has been successfully employed for several systems including those 
+containing actinides[51-53]. Energy decomposition analysis of the cerium complexes has been 
+carried out using ADF 2016 programme employing the PBE functional and TZ2P basis set. 
+Relativistic effects have been incorporated by the ZORA approximation in ADF.  
+ 
+3. Results and discussion 
+3.1 Experimental studies on the extraction and third phase formation of Ce(IV) 
+Figure 1 shows the variation of organic cerium concentration as a function of [Ce(IV)]aq for TBP 
+and TsBP systems and the critical aqueous concentration (CAC) and LOC values are marked.  
+The CAC is the aqueous metal ion concentration above which the organic phase splits. There is 
+more Ce(IV) loaded in the third phase than that in the diluent phase. The extraction isotherms 
+indicate that the third phase formation limit as well as extraction of Ce(IV) by TsBP is higher 
+than that of TBP. Branching in TsBP provides fewer surfaces for the inter-molecular interactions 
+thereby reducing the tendency to form third phase. Further examinations into the aggregation 
+between the cerium-organophosphate complexes have been carried out by density functional 
+theory in order to elaborate on this aspect. The D value for TsBP is higher than TBP due to the 
+higher basicity of the phosphoryl oxygen in the case of TsBP. The higher basicity of TsBP can 
+be attributed to the higher inductive effect (electron donating ability) of sec-butyl groups in TsBP 
+as compared to the n-butyl groups in TBP. Therefore, TsBP exhibits higher D values due to 
+better binding of the ligand with the metal ion[54].  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+  
+Page 10 of 28 
+ 
+0.00
+0.01
+0.02
+0.5
+1.0
+1.5
+2.0
+0.0
+0.2
+0.4
+0.6
+0.8
+1.0
+1.2
+[Ce(IV)]aq.(M)
+ 1.1M TBP/DD
+ 1.1M TsBP/DD
+[Ce(IV)]org.(M)
+Diluent phase
+Third phase
+(0.024, 0.387)
+(0.011, 0.263)
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Figure 1: Variation of Ce(IV) concentration in organic phase, third and diluent phases as a 
+function of [Ce(IV)]aq. The (CAC, LOC) points are marked in the inset for both the extractants. 
+Error associated with this method is within 2%. The appropriate error bars are shown in the 
+Figure.   
+ 
+Figure 2 depicts the variation of organic phase density for TBP and TsBP systems as a function 
+of [Ce(IV)]aq. It can be seen that Ce(IV) concentration and the density in the third phase are 
+higher than those values for the diluent phase at a particular [Ce(IV)]aq for both the solvents 
+systems. The density profiles mimic the profile of Ce(IV) loaded in the organic phase (Figure 1). 
+This is because the density of the phases is dictated by the amount of metal complex present in 
+that phase rather than the solvent which is of relatively lower density. Extrapolating this idea, a 
+graph of organic phase cerium vs. density can be plotted (Figure 3). This gives a linear 
+correlation between the organic cerium concentration and the density of the phase. In principle 
+an online density monitor is a quick and effective method to estimate the cerium in the phase 
+without doing any explicit analysis. An unknown cerium concentration in the organic phase can 
+be computed from a linear fit y = mx+c where y is density and x is cerium concentration (molar) 
+in the organic phase. 
+ 
+
+  
+Page 11 of 28 
+ 
+0.00
+0.01
+0.02
+0.5
+1.0
+1.5
+2.0
+0.8
+0.9
+1.0
+1.1
+1.2
+1.3
+[Ce(IV)]aq.(M)
+ 1.1M TBP/DD
+ 1.1M TsBP/DD
+org. (g/mL)
+0.0
+0.2
+0.4
+0.6
+0.8
+1.0
+1.2
+0.8
+0.9
+1.0
+1.1
+1.2
+1.3
+ 
+Third phase region
+ 
+ (TBP)
+ (TsBP)
+ Linear fit (TBP)
+ Linear fit (TsBP)
+[Ce(IV)]org.(M)
+org. (g/mL)
+Biphasic region
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Figure 2: Variation of the density in the organic phase, third and diluent phases as a function of 
+[Ce(IV)]aq.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Figure 3: Graph of the density of the phase vs. biphasic and third phase concentration of cerium  
+ 
+
+  
+Page 12 of 28 
+ 
+0.00
+0.01
+0.02
+0.5
+1.0
+1.5
+2.0
+0.2
+0.4
+0.6
+0.8
+1.0
+1.2
+[Ce(IV)]aq.(M)
+ 
+ 1.1M TBP/DD
+ 1.1M TsBP/DD
+[H
++]org.(M)
+Acid concentration in the third phase is much higher than the diluent-rich phase. The reason for 
+this is the presence of higher extractant in the third phase which is responsible for the extraction 
+of acid. Another reason is that the diluent-rich phase is mostly non-polar and will not stabilize 
+the H+ ion. The acid loaded in the organic phase is higher in the case of TsBP solvent system 
+than TBP (Figure 4).  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Figure 4: Concentration of acid in the organic phase, third and diluent phases as a function of 
+[Ce(IV)]aq.  
+ 
+The extraction of Ce(IV) as a function of Ce(IV) concentration has been carried out for both the 
+extractants and various parameters have been measured. In addition, the extraction of Ce(IV) as a 
+function of nitric acid has been carried out for both 1.1M solutions of TBP and TsBP in 
+dodecane and the D values have been measured (Figure 5). The extraction studies have been 
+carried out for two different concentrations of Ce(IV) in the aqueous phase viz. 2000 and 10000 
+ppm solutions. The TsBP system shows higher extraction of Ce(IV) compared to TBP for both 
+concentrations of Ce(IV). Generally as metal loading in the organic phase increases, free 
+extractant availability reduces, leading to lower distribution. However, in the case of Ce(IV) 
+
+  
+Page 13 of 28 
+ 
+0
+1
+2
+3
+4
+5
+6
+7
+0
+2
+4
+6
+8
+15
+20
+25
+30
+35
+40
+ (~10000ppm)
+DCe(IV)
+[HNO3]aq.(M)
+                 
+ 1.1M TsBP/DD
+ 1.1M TBP/DD
+ (~2000ppm)
+extraction, dimer or higher clustering is formed in the organic phase leading to higher 
+distribution for increased metal loading. The observation of these Ce complex clusters are also 
+evidenced through the Ce-O-Ce bridged bond observed in the IR spectrum as reported by 
+Antonio et.al. [14] The Ce-O-Ce stretching at ~591 cm-1 is observed for such clusters and an 
+infra-red peak corresponding to this has been observed for Ce(IV) third phase with the TBP-
+dodecane system [14]. Before the onset of third phase, at higher Ce(IV) concentrations in the 
+biphasic region, evidence for the bridged cluster has been observed in our study (Figure 6). In the 
+case of TBP based system, the bare ligand does not have a feature at 591cm-1. However, in the 
+case of TsBP based system, the bare ligand does have a feature at the above wavenumber. Thus 
+Ce-O-Ce bridge stretching in the case of TsBP system is masked (unlike TBP) under the bare 
+ligand feature.   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Figure 5: Distribution ratio of Ce(IV) as a function of nitric acid concentration. The insets 
+indicate the initial aqueous concentration of Ce(IV).  
+ 
+ 
+ 
+ 
+
+  
+Page 14 of 28 
+ 
+0.4
+0.6
+0.8
+1.0
+500
+1000
+1500
+2000
+2500
+3000
+3500
+0.6
+0.8
+1.0
+Intensity
+Wavenumber (cm
+-1)
+ 1.1M TBP/DD
+ Ce(IV)-TBP biphasic
+592
+0.4
+0.6
+0.8
+1.0
+500
+1000
+1500
+2000
+2500
+3000
+3500
+0.6
+0.8
+1.0
+Wavenumber (cm
+-1)
+Intensity
+ 1.1M TsBP/DD
+592
+592
+ Ce(IV)-TsBP biphasic
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Figure 6: IR spectra for the cerium nitrate complex with TBP compared with 1.1M TBP/DD 
+system. The peak corresponding to the Ce-O-Ce bridged bond is marked. The spectra for 1.1M 
+TsBP/DD system and the corresponding Ce-complex is also shown. The bare TsBP extractant 
+itself has a peak at 592 cm-1.  
+ 
+3.2 Computational results: Structure and complexation of Ce(IV)-complexes  
+The estimated D values derived from solvent extraction experiments suggest that TsBP shows 
+higher extraction of the Ce(NO3)4 species compared to TBP. Geometry optimizations have been 
+carried out for the bare ligands, TBP and TsBP as well as the complexes of Ce(IV) with both 
+TBP and TsBP. Subsequently the complexes were analysed for their bond lengths (Figure 7 and 
+Table 1), and Hirshfeld charges (Table 2). M – OExt and M – ONO3 refer to the bond between the 
+metal and the phosphoryl (P=O) oxygen and metal and oxygen of nitrate group, respectively.  
+There is no significant difference between the charges between the two complexes or between 
+the two extractants. The calculated charges are not able to account for the difference in basicity 
+between TBP and TsBP.  In order to investigate if the difference in basicity of the P=O oxygen 
+between the two extractants can be found computationally by other means, solvent corrected 
+affinities for the protonation of phosphoryl oxygen in TBP and TsBP have been calculated. The 
+P=O oxygen in TsBP extractant has a higher affinity towards proton by 1.5 kcal/mol compared to 
+the P=O oxygen in TBP, which is in agreement with the experimentally observed higher acid 
+extraction ability of TsBP.  
+The experiments are a determination of the distribution of metal species as a function of nitric 
+acid between the aqueous and organic phase containing the extractant. The speciation of Ce(IV) 
+
+  
+Page 15 of 28 
+ 
+nitrate depends on the acidity of the aqueous phase [55]. At lower acidity, cationic species (e.g. 
+water solvated Ce4+, Ce(NO3)4OH2+) predominate. As acidity is increased higher than 2M, the 
+nitrate species such as Ce(NO3)4
+3+ are formed and eventually neutral Ce(NO3)4 water solvate 
+predominates. The predominance of the charge neutral species of both Ce(IV) and its surrogate 
+Pu(IV) causes neutral extractants such as TBP and TsBP to extract with higher distribution ratios 
+for acidities of 1− 4M [56]. Neutral species alone are extracted to the nearly non-polar organic 
+phase.  At acidities above 6M, formation of anionic species of cerium, e.g. Ce(NO3)6
+2− will result 
+in reduced extraction of metal ion into the organic phase. 
+For the given species present in the aqueous and organic phase under the conditions of the 
+experiment (4M nitric acid) as discussed above, Equation (1) has been employed to compute the 
+energies (B.E) of complex formation. Moreover, at every step the solvation energy for each 
+species in the respective solvent medium has been considered in the calculations. In the past this 
+protocol has successfully explained the experimental observations on actinide complexation [25, 
+32, 51, 53, 54, 57] 
+                     
+                                                         
+                   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Figure 7: Optimized geometries of Ce(NO3)4∙2TBP and Ce(NO3)4∙2TsBP complexes.  
+
+  
+Page 16 of 28 
+ 
+Table 1: Solvent corrected binding free energies (kcal mol-1) using M06-2X functional and 
+computed structural parameters (Å) of actinide extractant complexes. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+In the optimised structures of the Ce(IV) complexes, the two organophosphorous ligands are 
+positioned diametrically opposite to each other causing the least steric repulsions that can arise 
+by the interaction between carbon chains. The metal extractant bond length is lower in the case 
+of the Ce(NO3)4∙2TsBP complex compared to the Ce(NO3)4∙2TBP complex by 0.02Å 
+(comparing longer bond lengths on both complexes), indicating a stronger interaction between 
+the metal centre and TsBP compared to TBP. The solvent corrected binding free energies are 
+negative for the formation of both the complexes indicating that complex formation is 
+favourable. However the binding free energy is higher in magnitude for the Ce(NO3)4∙2TsBP 
+complex compared to the Ce(NO3)4∙2TBP complex; supporting the results obtained by the 
+solvent extraction experiments in which the D values for TsBP are higher than TBP for the 
+extraction of Ce(IV).  
+Table 2: Hirshfeld charges on phosphorous and phosphoryl oxygen atoms in the bare ligand and 
+after complexation calculated using M06-2X. Charges on the metal centre as wells as nitrate 
+oxygen atoms bound to the metal are also shown. 
+ 
+ 
+ 
+ 
+ 
+* The P=O oxygen in TsBP extractant has a higher affinity towards proton by 1.5 kcal/mol 
+compared to the P=O oxygen in TBP. 
+ 
+ 
+ 
+Complex 
+Ce(NO3)4∙2TBP 
+Ce(NO3)4∙2TsBP 
+Ce(NO3)3∙3TBP 
+Bonds 
+Bond lengths (Å) 
+ 
+M – OExt 
+2.362 − 2.377 
+2.355 − 2.357 
+2.489 − 2.497 
+M – ONO3 
+2.493 − 2.534 
+2.471 − 2.544 
+2.556 − 2.576 
+Binding free 
+energy 
+-5.52 
+-10.96 
++50.16 
+Complex 
+QP 
+QO 
+(P=O) 
+QO 
+(P-O) 
+QN-O 
+(NO3) 
+QN=O 
+(NO3) 
+QM 
+TBP 
+0.5001 
+-0.4317 
+-0.2039 
+... 
+... 
+... 
+TsBP 
+0.5001 
+-0.4317 
+-0.2021 
+... 
+... 
+... 
+Ce(NO3)4∙2TBP 
+0.5659 
+-0.3622 
+-0.1841 
+-0.2364 
+-0.2027 
+0.8804 
+Ce(NO3)4∙2TsBP 
+0.5628 
+-0.3648 
+-0.1802 
+-0.2396 
+-0.2012 
+0.8807 
+
+  
+Page 17 of 28 
+ 
+Ce(NO3)3∙3TBP
+3.3 Calculated structure and complexation of Ce(III)-complex 
+As DFT predictions successfully interpreted the experimental trends for Ce(IV) complexation, a 
+further venture has been undertaken to theoretically investigate the complexation behaviour of 
+Ce(III). It has been found that organophosphates show negligible extraction towards cerium in its 
+trivalent oxidation state (D < 0.05)[36]. The structure of the Ce(III)-TBP complex has been 
+considered as a representative and its geometry has been optimised (Figure 8). The composition 
+of trivalent lanthanide complexes with TBP has been established[58]. The complex has been 
+analysed for its geometric parameters (Table 1). The M – ONO3 bond lengths are reasonably close 
+to those in the Ce(IV)-TBP complex, however M – OExt bond lengths are greater in the Ce(III) 
+complex by ~0.13Å. In the Ce(III) complex as three extractant molecules are bound to the metal 
+instead of two (as in the Ce(IV) complex),  the steric and columbic effects near the metal centre 
+are likely to result in longer bond lengths. Further, Ce is in a lower oxidation state and hence 
+there is lower net positive charge to attract the phosphoryl oxygen of the extractant molecule. 
+Binding free energy for the complex formation has been calculated (Table 1) and resulted in a 
+positive value. This indicates unfavourable complex formation and is well matched with the 
+experimental results of the studies carried out earlier[36].   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Figure 8: Optimized geometry of Ce(NO3)3∙3TBP complex.  
+
+  
+Page 18 of 28 
+ 
+3.4 Theoretical predictions into the third phase formation tendency of Ce(IV)-complexes  
+The intermolecular interactions between metal-extractant complexes are a driving force for their 
+aggregation which culminates in third phase formation. Moreover, this intermolecular interaction 
+in the third phase is predominated by hydrogen bonding between the aggregating species. This 
+has been shown through molecular dynamics simulations of metal free TBP-HNO3 systems[59]. 
+It is well established that inter and intra molecular forces are inversely related viz. increasing 
+number of one implies the decrease of the other [60, 61]. Closer examination into the inter-
+atomic weak interactions within each of the two Ce(IV)-phosphate complexes revealed that the 
+Ce(NO3)4∙2TsBP complex possessed a number of weak-hydrogen bond interactions of the 
+CH∙·∙·∙O type. The distribution of these distances for both complexes is compared (Figure 9A). 
+The Ce(NO3)4∙2TsBP complex has more CH∙·∙·∙O interactions in the shorter distance ranges 
+including one within 2.4 Å. Between 2.4-2.6 Å there are only 3 weak hydrogen bonds in the TBP 
+complex compared to 11 in the TsBP complex implying the larger number of short range 
+interactions in the latter. At intermediate distances (2.6-2.8 Å) the numbers are comparable and 
+at longer distances between 2.8-2.9Å there are more long bonds in the TBP complex. The 
+combined effect of these interactions play an important part in the overall stabilisation of the 
+Ce(NO3)4∙2TsBP by a staggering ~20 kcal/mol compared to the compositionally identical 
+Ce(NO3)4∙2TBP complex (Figure 10). Some of the CH∙·∙·∙O interaction distances are indicated 
+and show generally shorter distances in the case of the Ce(NO3)4∙2TsBP complex. These 
+increased intra-molecular interactions in the Ce(NO3)4∙2TsBP complex, collectively make the 
+alkyl hydrogens on the surface of the complex less available for inter-molecular interactions. As 
+a consequence the aggregation of complexes which is the trigger for third phase onset is 
+significantly reduced.  
+ 
+ 
+
+  
+Page 19 of 28 
+ 
+ 
+Figure 9: (A) Distribution of the number of CH∙∙∙∙O interaction distances in each length range 
+and (B) Energy decomposition components of the total interaction energy for complexes of 
+Ce(IV) with TBP and TsBP. 
+ 
+Third phase formation occurs due to the electrostatic interaction between the polar cores of the 
+metal extractant system. Energy decomposition analysis (EDA) has been used in the recent past 
+to gain understanding about weak, non-covalent interactions[62] including hydrogen 
+bonding[63]. In this study, EDA on the two Ce(NO3)4∙2TBP and Ce(NO3)4∙2TsBP complexes 
+has also been carried out in order to obtain the contributions of the three energy components to 
+the total interaction energy. The total interaction energy between the nitrate fragments, ligand 
+fragments and metal core can be decomposed into Pauli repulsion, electrostatic and orbital 
+interaction. This interaction energy, ΔEint can be broken down into three components viz. 
+ΔEint = ΔEelec + ΔEPauli + ΔEorb 
+Where ΔEelec and ΔEPauli denote the electrostatic interaction energy and the Pauli repulsive 
+energy, respectively, between the fragments and ΔEorb is the orbital interaction term. In the case 
+of third phase, the polar metal-solvates mutually attract each other by predominantly electrostatic 
+forces between polar cores in a non-polar diluent environment[18, 64]. The results obtained by 
+energy decomposition of the two isomeric Ce(IV) complexes reveal that the electrostatic 
+interaction within the Ce(NO3)4∙2TsBP complex is higher than the Ce(NO3)4∙2TBP complex 
+(Figure 9B). Increased electrostatic intra-molecular interaction indicates a lower tendency 
+
+  
+Page 20 of 28 
+ 
+towards electrostatic attractions between neighbouring polar cores, in turn decreasing the driving 
+force towards aggregation.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Figure 10: Representation of the relative energies of Ce(NO3)4∙2TsBP and Ce(NO3)4∙2TsBP 
+complexes. A few of the CH∙∙∙∙O interaction distances are marked on the structures. 
+ 
+3.5 Theoretical predictions into the third phase formation tendency of Ce(IV)-dimers 
+As dimer formation has been observed in the organic phase at higher concentrations of the 
+Ce(IV) complexes, the dimers have also been considered in the theoretical calculations on third 
+phase formation. The dimers are constructed such that an oxo-bridge exists between two Ce(IV) 
+ions as observed from the IR and proposed by Antonio et. al.[14]. The oxo-bridge carries a -2 
+
+  
+Page 21 of 28 
+ 
+charge shared between the two Ce atoms. In order to maintain Ce in the +4 oxidation state, the 
+bridge replaces two negatively charged nitrate groups. Thus, structures of the cerium nitrate–
+TBP dimer of the composition TBP-Ce(NO3)3-O-Ce(NO3)3-TBP and the corresponding TsBP 
+dimer complex have been constructed and optimized. As D increases with increased loading, the 
+1:2 ratios in monomer must be reduced to 2:3 or 2:2 in dimer. Generally a decrease in D for 
+metal ions is due to the competition for the free extractant. In the case of Ce(IV), the increase in 
+D at higher loading implies that metal: extractant ratio in the dimer,  must decrease from the 1:2 
+ratio present in the monomer. For the sake of symmetry, dimers with 2:2 Ce: extractant ratio has 
+been considered. As observed in the case of the monomer, the Ce–TsBP dimer is lower in energy 
+than the Ce-TBP dimer. A stabilisation of ~25kcal/mol has been observed (Figure 11). The 
+optimized structure of the Ce–TBP dimer have Ce–ONO3 bond lengths in the range 2.445–2.504 
+Å and Ce–OExt bond lengths between 2.316–2.323 Å. In the case of the Ce–TsBP dimer these 
+bond lengths are 2.431–2.498Å and 2.315–2.365Å, respectively.  
+ 
+An analysis of the intra-molecular CH∙∙∙O bond lengths has been carried out in order to 
+understand the basis for this energy difference. As observed in the case of the monomers, the 
+shorter range CH∙∙∙O bond lengths (2.5–2.7Å) in the Ce–TsBP dimer are more than those in the 
+Ce–TBP dimer (Figure 12). Conversely, in the longer range of bond distances (2.7–2.9Å) the 
+Ce–TBP dimer has the larger number of such bonds. This is one of the factors for the lowering of 
+the energy. Apart from the difference in CH∙∙∙O bond lengths, in the case of the dimer geometries 
+(Figure 11) the optimized structures show a different orientation of one of the TsBP ligands in 
+the dimer. In the Ce–TBP dimer the two ligands are in ‘trans’ orientation. However, in the TsBP 
+case due to steric effect of branched ligand, during the geometry optimization one of the ligands 
+is oriented in a fashion such as to reduce the steric repulsion. This is an important factor that 
+contributes to the absolute energy of the dimer. This difference of orientation was not there in 
+monomer case; hence the weak interactions played a larger role in comparison with the dimers. 
+ 
+ 
+ 
+ 
+
+  
+Page 22 of 28 
+ 
+ΔG ≈−25 kcal/mol
+Ce nitrate-TBP Dimer
+Ce nitrate-TsBP Dimer
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Figure 11: Representation of the relative energies of Ce nitrate–TBP and Ce nitrate–TsBP 
+dimers. The energy scheme in the inset indicates the relative stabilisation of the Ce nitrate–TsBP 
+dimer. 
+ 
+Further, energy decomposition analysis has been carried out by considering the monomers as the 
+fragments, and the results show a 20% increase in the electrostatic interaction component in the 
+case of the Ce–TsBP dimer. This is consistent with the increased electrostatic interaction 
+observed in the case of the monomeric Ce–TsBP over the Ce–TBP complex.  
+ 
+ 
+ 
+ 
+ 
+ 
+
+  
+Page 23 of 28 
+ 
+0
+1
+2
+3
+4
+5
+6
+7
+2.5-2.6
+2.6-2.7
+2.7-2.8
+2.8-2.9
+Ce-TBP Dimer
+Ce-TsBP Dimer
+Bond length (Å)
+Number of bonds in range
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Figure 12: Distribution of the number of CH∙∙∙∙O interaction distances in each length range for 
+Ce–TsBP and Ce–TBP dimers. 
+ 
+The calculated infra-red spectra of cerium nitrate complexes with TBP and TsBP and the bare 
+ligands are shown (Figure 13) and compared with the experimentally recorded spectra for each 
+compound. The peaks corresponding to the P=O stretching frequency are indicated in the insets. 
+In the case of both TBP and TsBP complexes there is a red shift in the P=O stretching frequency 
+in comparison with the bare ligands.  
+ 
+ 
+ 
+ 
+ 
+ 
+
+  
+Page 24 of 28 
+ 
+0.5
+0.6
+0.7
+0.8
+0.9
+1.0
+500
+1000
+1500
+2000
+2500
+3000
+3500
+2500
+2000
+1500
+1000
+500
+0
+500
+1000
+1500
+2000
+2500
+3000
+3500
+Intensity
+592
+ Ce-TsBP Dimer Experimental
+Wavenumber (cm
+-1)
+573
+ Ce-TsBP Dimer Calculated
+ 
+1104
+1145
+1000
+800
+600
+400
+200
+0
+1000
+1500
+2000
+2500
+3000
+3500
+20
+40
+60
+80
+100
+1000
+1500
+2000
+2500
+3000
+3500
+Wavenumber (cm
+-1)
+ TBP calculated
+1242
+Intensity
+1273
+ 
+ TBP experimental
+1200
+800
+400
+0
+1000
+1500
+2000
+2500
+3000
+3500
+0
+20
+40
+60
+80
+100
+1000
+1500
+2000
+2500
+3000
+3500
+Wavenumber (cm
+-1)
+1230
+ TsBP calculated
+Intensity
+1263
+ 
+ 
+ TsBP experimental
+0.5
+0.6
+0.7
+0.8
+0.9
+1.0
+500
+1000
+1500
+2000
+2500
+3000
+3500
+3000
+2000
+1000
+0
+500
+1000
+1500
+2000
+2500
+3000
+3500
+1151
+592
+ Ce-TBP Dimer Experiemtal
+Wavenumber (cm
+-1)
+Intensity
+1094
+563
+ 
+ Ce-TBP Dimer Calculated
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Figure 13: Experimentally observed and calculated IR spectra for the cerium nitrate complex 
+dimer with TBP and TsBP. The peak corresponding to the Ce-O-Ce bridged bond is marked 
+along with the P=O stretching peak. The experimental and calculated spectra for and the bare 
+ligands TBP and TsBP are also shown. The frequencies shown mark the P=O stretch for the bare 
+ligands. 
+ 
+4. Conclusion 
+The extraction of Ce(IV) as a function of aqueous Ce(IV) concentration ranging from 1-
+280mg/mL has been carried out from nitric acid medium by employing TsBP-dodecane and 
+compared with the conventional TBP-dodecane system. It has been found that third phase 
+formation occurs in both extractant systems, however, TsBP has higher third phase limits 
+compared to TBP in the extraction of Ce(IV). TsBP showed higher distribution ratios compared 
+to TBP in both the biphasic and triphasic regions. The higher extraction of TsBP compared to 
+TBP can be attributed to the higher basicity of the phosphoryl oxygen that arises due to the 
+
+  
+Page 25 of 28 
+ 
+inductive effect of the secondary methyl branching. The acid extracted to the organic phase, by 
+TsBP is higher compared to TBP, confirming the higher basicity of TsBP as an extractant. The 
+density of the organic phase, third and diluent-rich phases were also measured as [Ce(IV)]aq was 
+increased. It was found that there is a linear correlation between density and the concentration of 
+Ce(IV) in each phase, enabling a rapid determination of cerium concentration with the use of a 
+density monitor. 
+In addition to experimental studies, theoretical investigations were carried out using DFT to 
+understand the binding between ligand and metal. The data on extractant-metal bond distances 
+suggest weaker binding of TBP to the Ce(IV) centre compared to TsBP. Binding energies 
+obtained by DFT suggest the formation of the Ce(IV)-TsBP complex to be more favourable than 
+the TBP complex corroborating well with experimental findings. As DFT successfully 
+interpreted the complexation energetics of Ce(IV), theoretical binding free energy for the 
+Ce(III)-TBP complex has also been obtained for comparison and yielded a positive complexation 
+energy value consistent with previous experimental reports. Beyond the purview of complexation 
+energetics, our electronic structure calculation took its founding step into the theoretically 
+unexplored domain of third phase formation in metal complexes. Our calculations and keen 
+geometric observations provide insights into the lower aggregation leading to higher third phase 
+limits of Ce-TsBP complexes as compared to the Ce-TBP complexes. As dimer formation has 
+been observed in the organic phase at higher concentrations of the Ce(IV) complexes, the dimers 
+with a metal: ligand ratio of 2:2 involving a Ce-O-Ce oxo-bridge have also been considered and 
+all the results are in agreement with the corresponding results obtained for the 1:2 metal ligand 
+complexes. The entire quantum chemical study is in excellent agreement with experimental 
+observations.  
+The present work effectively elaborates both experimentally as well quantum chemically, the 
+effects of structural isomerism on the complexation of both tetravalent and trivalent cerium. The 
+drastic effect of solely changing the oxidation state on the metal extraction energetics is clearly 
+derived from the calculations and corroborates well with experimental findings. Aggregation 
+tendencies are rightly predicted by wise interpretation of single-molecule parameters. This study 
+though pertaining to one kind of metal-ligand system, in its essence emphasises a consensus 
+between theory and experiments; forming a basis for theoretically predicting properties of many 
+atom complexes. 
+
+  
+Page 26 of 28 
+ 
+Acknowledgements 
+AC thanks HBNI for the fellowship and is immensely grateful to Computer Division, IGCAR for 
+computing time on IVY cluster. 
+ 
+References  
+[1] R.G. Bautista, Separation chemistry, Handbook on the Physics and Chemistry of Rare Earths, 21 (1995) 1-27. 
+[2] Z.O.U. Dan, C. Ji, L.I. Deqian, Separation chemistry and clean technique of cerium(IV): A review, Journal of 
+Rare Earths, 32 (2014) 681-685. 
+[3] S.A. Ansari, P.K. Mohapatra, D.R. Raut, V.C. Adya, S.K. Thulasidas, V.K. Manchanda, Separation of Am(III) 
+and trivalent lanthanides from simulated high-level waste using a hollow fiber-supported liquid membrane, 
+Separation and Purification Technology, 63 (2008) 239-242. 
+[4] A. Bhattacharyya, P.K. Mohapatra, V.K. Manchanda, Separation of trivalent actinides and lanthanides using a 
+flat sheet supported liquid membrane containing Cyanex-301 as the carrier, Separation and Purification Technology, 
+50 (2006) 278-281. 
+[5] D. Serrano-Purroy, P. Baron, B. Christiansen, J.-P. Glatz, C. Madic, R. Malmbeck, G. Modolo, First 
+demonstration of a centrifugal solvent extraction process for minor actinides from a concentrated spent fuel solution, 
+Separation and Purification Technology, 45 (2005) 157-162. 
+[6] J. Veliscek-Carolan, T.L. Hanley, V. Luca, Zirconium organophosphonates as high capacity, selective lanthanide 
+sorbents, Separation and Purification Technology, 129 (2014) 150-158. 
+[7] Z. Wang, J. Wang, S. Ding, Y. Liu, L. Zhang, L. Song, Z. Chen, X. Yang, X. Wang, New non-heterocyclic N-
+donor ligands of nitrilotriacetamide for Am3+/Eu3+ separation, Separation and Purification Technology, 210 (2019) 
+107-116. 
+[8] Y. Suzuki, T. Nankawa, J. Francis Arokiasamy, T. Ohnuki, Redox behavior of Ce(IV)/Ce(III) in the presence of 
+nitrilotriacetic acid: A surrogate study for An(IV)/An(III) redox behavior, in:  Radiochimica Acta International 
+journal for chemical aspects of nuclear science and technology, 2010, pp. 397. 
+[9] M.A. Bahri, A. Ruas, E. Labbe, P. Moisy, Electrochemical characterization of plutonium in n-tributyl phosphate, 
+Dalton Transactions, 46 (2017) 4943-4949. 
+[10] R. Marsac, F. Real, N.L. Banik, M. Pedrot, O. Pourret, V. Vallet, Aqueous chemistry of Ce(IV): estimations 
+using actinide analogues, Dalton Transactions, 46 (2017) 13553-13561. 
+[11] J.N. Cross, P.M. Duncan, E.M. Villa, M.J. Polinski, J.-M. Babo, E.V. Alekseev, C.H. Booth, T.E. Albrecht-
+Schmitt, From Yellow to Black: Dramatic Changes between Cerium(IV) and Plutonium(IV) Molybdates, Journal of 
+the American Chemical Society, 135 (2013) 2769-2775. 
+[12] M. Gilbert, J.H. Harding, Energetics of Ce and Pu incorporation into zirconolite waste-forms, Physical 
+Chemistry Chemical Physics, 13 (2011) 13021-13025. 
+[13] M. Šulka, L. Cantrel, V. Vallet, Theoretical Study of Plutonium(IV) Complexes Formed within the PUREX 
+Process: A Proposal of a Plutonium Surrogate in Fire Conditions, The Journal of Physical Chemistry A, 118 (2014) 
+10073-10080. 
+[14] M.R. Antonio, T.J. Demars, M. Audras, R.J. Ellis, Third phase inversion, red oil formation, and multinuclear 
+speciation of tetravalent cerium in the tri-n-butyl phosphate–n-dodecane solvent extraction system, Separation 
+Science and Technology, (2017) 1-14. 
+[15] J. Ravi, T. Prathibha, K.A. Venkatesan, M.P. Antony, T.G. Srinivasan, P.R. Vasudeva Rao, Third phase 
+formation of neodymium (III) and nitric acid in unsymmetrical N,N-di-2-ethylhexyl-N′,N′-dioctyldiglycolamide, 
+Separation and Purification Technology, 85 (2012) 96-100. 
+[16] A. Rout, K.A. Venkatesan, T.G. Srinivasan, P.R. Vasudeva Rao, Extraction and third phase formation behavior 
+of Eu(III) IN CMPO–TBP extractants present in room temperature ionic liquid, Separation and Purification 
+Technology, 76 (2011) 238-243. 
+[17] A.S. Kertes, The chemistry of the formation and elimination of a third phase in organophosphorous and amine 
+extraction systems, in: H.A.C. Mckay, T.V. Healy, I.L. Jenkins, A. Naylor (Eds.) Solvent Extraction Chemistry of 
+Metals, McMillan, London, 1965, pp. 377-400. 
+[18] P.R.V. Rao, Z. Kolarik, A review of third phase formation in extraction of actinides by neutral 
+organophosphorus extractants, Solvent Extraction and Ion Exchange, 14 (1996) 955-993. 
+
+  
+Page 27 of 28 
+ 
+[19] Z. Kolarik, The formation of a third phase in the extraction of Pu(IV), U(IV) and Th(IV) nitrates with tributyl 
+phosphate in alkane diluents, in: B.H. Lucas, G.M. Ritcey, H.W. Smith (Eds.) Proc. of the International Solvent 
+Extr. Conf. ISEC-77, Can. Inst. Mining Metallurgy, Toronto, Canada, 1979. 
+[20] T.G. Srinivasan, M.K. Ahmed, A.M. Shakila, R. Dhamodaran, P.R.V. Rao, C.K. Mathews, Third phase 
+formation in the extraction of plutonium by tri-normal-butyl phosphate, Radiochimica Acta, 40 (1986) 151-154. 
+[21] A. Suresh, T.G. Srinivasan, P.R.V. Rao, Parameters Influencing Third-Phase Formation in the Extraction of 
+Th(NO3)4 by some Trialkyl Phosphates, Solvent Extraction and Ion Exchange, 27 (2009) 132-158. 
+[22] R. Ruhela, S. Panja, B.S. Tomar, A.K. Singh, S.C. Tripathi, P.M. Gandhi, R.C. Hubli, Liquid–liquid extraction 
+studies for the separation and recovery of plutonium from acidic medium with novel ligand Benzodioxodiamide 
+(BenzoDODA), Separation and Purification Technology, 124 (2014) 49-53. 
+[23] K.K. Singh, S. Panja, R. Ruhela, M. Kumar, S.C. Tripathi, A.K. Singh, J.K. Chakravartty, P.N. Bajaj, Studies 
+on BenzoDODA encapsulated polymeric beads for separation of plutonium from acidic solution, Separation and 
+Purification Technology, 154 (2015) 186-192. 
+[24] M. Sivaramakrishna, D.R. Raut, S. Nayak, S.K. Nayak, P.K. Mohapatra, Unusual selective extraction of Pu4+ 
+by some novel diamide ligands in a room temperature ionic liquid, Separation and Purification Technology, 181 
+(2017) 69-75. 
+[25] C. Aditi, A. Suresh, M. Joshi, M. Sundararajan, T.K. Ghanty, N. Sivaraman, Highly selective separations of 
+U(VI) from a Th(IV) matrix by branched butyl phosphates: Insights from solvent extraction, chromatography and 
+quantum chemical calculations, Separation and Purification Technology, 210 (2019) 182-194. 
+[26] C. Aditi, A. Suresh, N. Sivaraman, Third phase formation in the extraction of Th(NO3)4 by Tri-sec-butyl 
+phosphate: a comparison with Tri-n-butyl phosphate, Radiochimica Acta, 105 (2017) 321-328. 
+[27] P. Kumar, P.G. Jaison, V.M. Telmore, D. Alamelu, S.K. Aggarwal, B. Sadhu, M. Sundararajan, Gas phase 
+reactions of uranyl with α-hydroxyisobutyric acid using electrospray ionization mass spectrometry and density 
+functional theory, Journal of Radioanalytical and Nuclear Chemistry, 308 (2016) 303-310. 
+[28] P. Kumar, P.G. Jaison, V.M. Telmore, B. Sadhu, M. Sundararajan, Speciation of uranium-mandelic acid 
+complexes using electrospray ionization mass spectrometry and density functional theory, Rapid Communications in 
+Mass Spectrometry, 31 (2017) 561-571. 
+[29] A. Bhattacharyya, T.K. Ghanty, P.K. Mohapatra, V.K. Manchanda, Selective Americium(III) Complexation by 
+Dithiophosphinates: A Density Functional Theoretical Validation for Covalent Interactions Responsible for Unusual 
+Separation Behavior from Trivalent Lanthanides, Inorganic Chemistry, 50 (2011) 3913-3921. 
+[30] A. Bhattacharyya, M. Mohapatra, P.K. Mohapatra, T. Gadly, S.K. Ghosh, D. Manna, T.K. Ghanty, N. Rawat, 
+B.S. Tomar, An Insight into the Complexation of Trivalent Americium Vis-à-Vis Lanthanides with Bis(1,2,4-
+triazinyl)bipyridine Derivatives, European Journal of Inorganic Chemistry, 2017 (2017) 820-828. 
+[31] C.-Z. Wang, J.-H. Lan, Y.-L. Zhao, Z.-F. Chai, Y.-Z. Wei, W.-Q. Shi, Density Functional Theory Studies of 
+UO2
+2+ and NpO2
++ Complexes with Carbamoylmethylphosphine Oxide Ligands, Inorganic Chemistry, 52 (2013) 
+196-203. 
+[32] B.G. Vats, D. Das, B. Sadhu, S. Kannan, I.C. Pius, D.M. Noronha, M. Sundararajan, M. Kumar, Selective 
+recognition of uranyl ions from bulk of thorium(iv) and lanthanide(iii) ions by tetraalkyl urea: a combined 
+experimental and quantum chemical study, Dalton Transactions, 45 (2016) 10319-10325. 
+[33] T. Sun, C. Xu, J. Fu, Q. Chen, J. Chen, X. Shen, Extraction of U(VI) by the ionic liquid 
+hexyltributylphosphonium bis(trifluoromethylsulfonyl)imides: An experimental and theoretical study, Separation 
+and Purification Technology, 188 (2017) 386-393. 
+[34] C. Tan, X. Zhang, S. Cao, S. Li, H. Guo, Y. Tian, D. Chen, W. Tian, L. Wang, Z. Qin, Solvent extraction of 
+americium(III) and europium(III) with 2,6-bis(5,6-diethyl-1,2,4-triazin-3-yl) pyridine in ionic liquids: Experimental 
+study and molecular dynamics simulation, Separation and Purification Technology, 192 (2018) 302-308. 
+[35] A. Vishnoi, T. Banerjee, P. Ghosh, S. Musharaf Ali, K.T. Shenoy, Theoretical prediction of distribution 
+coefficients of Sr2+ in nuclear waste/ionic liquid phases using COSMO-RS model, Separation and Purification 
+Technology, 133 (2014) 138-148. 
+[36] B. Sreenivasulu, A. Suresh, N. Sivaraman, P.V. Rao, Solvent extraction studies with some fission product 
+elements from nitric acid media employing tri-iso-amyl phosphate and tri-n-butyl phosphate as extractants, Journal 
+of Radioanalytical and Nuclear Chemistry, 303 (2015) 2165-2172. 
+[37] B. Braibant, D. Bourgeois, D. Meyer, Three-liquid-phase extraction in metal recovery from complex mixtures, 
+Separation and Purification Technology, 195 (2018) 367-376. 
+[38] S. Shen, Z. Chang, H. Liu, Three-liquid-phase extraction systems for separation of phenol and p-nitrophenol 
+from wastewater, Separation and Purification Technology, 49 (2006) 217-222. 
+
+  
+Page 28 of 28 
+ 
+[39] P. Yu, K. Huang, H. Liu, K. Xie, Three-liquid-phase partition behaviors of Pt(IV), Pd(II) and Rh(III): 
+Influences of phase-forming components, Separation and Purification Technology, 88 (2012) 52-60. 
+[40] C. Zhang, K. Huang, P. Yu, H. Liu, Salting-out induced three-liquid-phase separation of Pt(IV), Pd(II) and 
+Rh(III) in system of S201−acetonitrile−NaCl−water, Separation and Purification Technology, 80 (2011) 81-89. 
+[41] A. Suresh, T.G. Srinivasan, P.R.V. Rao, The effect of the structure of trialkyl phosphates on their 
+physicochemical properties and extraction behavior, Solvent Extraction and Ion Exchange, 27 (2009) 258-294. 
+[42] E. Bobrowska-Grzesik, A.M. Grossman, J. Ciba, Spectrophotometric determination of La, Ce, Pr and Nd in the 
+presence of copper by use of arsenazo III, Fresenius' journal of analytical chemistry, 345 (1993) 614-615. 
+[43] F. Neese, ORCA Version 3.0.3, An ab initio density functional and semiempirical program package, 2015. 
+[44] F. Neese, The ORCA program system, Wiley Interdisciplinary Reviews: Computational Molecular Science, 2 
+(2012) 73-78. 
+[45] J.P. Perdew, K. Burke, M. Ernzerhof, Generalized gradient approximation made simple, Physical review letters, 
+77 (1996) 3865. 
+[46] J.P. Perdew, Y. Wang, Accurate and simple analytic representation of the electron-gas correlation energy, 
+Physical Review B, 45 (1992) 13244. 
+[47] A. Schäfer, H. Horn, R. Ahlrichs, Fully optimized contracted Gaussian basis sets for atoms Li to Kr, The 
+Journal of Chemical Physics, 97 (1992) 2571-2577. 
+[48] F. Weigend, R. Ahlrichs, Balanced basis sets of split valence, triple zeta valence and quadruple zeta valence 
+quality for H to Rn: Design and assessment of accuracy, Physical Chemistry Chemical Physics, 7 (2005) 3297-3305. 
+[49] W. Küchle, M. Dolg, H. Stoll, H. Preuss, Energy‐adjusted pseudopotentials for the actinides. Parameter sets and 
+test calculations for thorium and thorium monoxide, The Journal of Chemical Physics, 100 (1994) 7535-7542. 
+[50] D.A. Pantazis, F. Neese, All-Electron Scalar Relativistic Basis Sets for the Actinides, J. Chem. Theory and 
+Computat., 7 (2011) 677-684. 
+[51] P.K. Verma, P.N. Pathak, N. Kumari, B. Sadhu, M. Sundararajan, V.K. Aswal, P.K. Mohapatra, Effect of 
+Successive Alkylation of N,N-Dialkyl Amides on the Complexation Behavior of Uranium and Thorium: Solvent 
+Extraction, Small Angle Neutron Scattering, and Computational Studies, The Journal of Physical Chemistry B, 118 
+(2014) 14388-14396. 
+[52] N.K. Jena, M. Sundararajan, S.K. Ghosh, On the interaction of uranyl with functionalized fullerenes: a DFT 
+investigation, RSC Advances, 2 (2012) 2994-2999. 
+[53] M. Sundararajan, G. Rajaraman, S.K. Ghosh, Speciation of uranyl ions in fulvic acid and humic acid: a DFT 
+exploration, Physical Chemistry Chemical Physics, 13 (2011) 18038-18046. 
+[54] C. Aditi, C.V.S. B. Rao, M. Sundararajan, T.K. Ghanty, N. Sivaraman, Remarkable structural effects on the 
+complexation of actinides with H-phosphonates: a combined experimental and quantum chemical study, Dalton 
+Transactions, 47 (2018) 3841-3850. 
+[55] L.O. Tuazon, The nature of cerium (IV) in aqueous nitric acid solution, (1959). 
+[56] T. Healy, H. McKay, The extraction of nitrates by tri-n-butyl phosphate (TBP). Part 2.—The nature of the TBP 
+phase, Transactions of the Faraday Society, 52 (1956) 633-642. 
+[57] C. Aditi, C.V.S.B. Rao, M. Sundararajan, T.K. Ghanty, S. Nagarajan, Structure-Modulated Complexation of 
+Actinides with Phosphonates: A Combined Experimental and Quantum Chemical Investigation, ChemistrySelect, 3 
+(2018) 11309-11315. 
+[58] W.W. Schulz, K. Bender, L. Burger, J. Navratil, Science and technology of tributyl phosphate, (1990). 
+[59] M.J. Servis, D.T. Wu, J.C. Braley, Network analysis and percolation transition in hydrogen bonded clusters: 
+nitric acid and water extracted by tributyl phosphate, Physical Chemistry Chemical Physics, 19 (2017) 11326-11339. 
+[60] R. Chelli, P. Procacci, G. Cardini, S. Califano, Glycerol condensed phases Part II.A molecular dynamics study 
+of the conformational structure and hydrogen bonding, Physical Chemistry Chemical Physics, 1 (1999) 879-885. 
+[61] T. Steiner, W. Saenger, Geometry of carbon-hydrogen.cntdot..cntdot..cntdot.oxygen hydrogen bonds in 
+carbohydrate crystal structures. Analysis of neutron diffraction data, Journal of the American Chemical Society, 114 
+(1992) 10146-10154. 
+[62] M.J. Phipps, T. Fox, C.S. Tautermann, C.-K. Skylaris, Energy decomposition analysis approaches and their 
+evaluation on prototypical protein–drug interaction patterns, Chemical Society Reviews, 44 (2015) 3177-3211. 
+[63] Y.P. Yurenko, J. Novotný, V. Sklenář, R. Marek, Exploring non-covalent interactions in guanine-and xanthine-
+based model DNA quadruplex structures: a comprehensive quantum chemical approach, Physical Chemistry 
+Chemical Physics, 16 (2014) 2072-2084. 
+[64] C. Aditi, A. Suresh, N. Sivaraman, V. Aswal, Trends in small angle neutron scattering of actinide–trialkyl 
+phosphate complexes: a molecular insight into third phase formation, RSC Advances, 6 (2016) 92905-92916. 
+ 

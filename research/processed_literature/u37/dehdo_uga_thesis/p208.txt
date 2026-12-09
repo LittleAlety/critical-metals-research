@@ -1,0 +1,26 @@
+Chapter 6 
+174 
+ 
+indicates degradation products are not interfering the stripping behavior of Am(III). The 
+innocuous nature of degradation products of DGA class of extractant was reported earlier, 
+and our results are in good agreement with literature [92, 93]. Complete metal ion recovery 
+was achieved in three contacts from the loaded organic phase irrespective of the absorbed 
+dose. However, it is interesting note the slight difference in the quantity of metal ion back 
+extracted at first two contacts. The recovery was more from the solvent irradiated up to 
+1000  kGy was more when compared with that from the less irradiated solvent. This may be 
+due to the lower concentration of metal ion present in the loaded organic phase irradiated to 
+1000 kGy, which can be completely back extracted by using strong complexing agent such as 
+DTPA. Figure 6.11 shows the stripping behavior of Am(III) from the loaded irradiated 0.1 M. 
+DEHDODGA/n-dodecane solution. In this case, 0.1 M DEHDODGA/n-dodecane was 
+irradiated and loaded with metal ion prior to the back extraction. It is interesting to note that 
+the quantitative recovery of metal ion was achieved at all doses, even in this system, which 
+indicates that the presence of diluent is not influencing the stripping behavior of trivalent 
+actinides. Figure 6.12 shows the stripping behavior of Am(III) from the loaded irradiated 
+0.1 M DEHDODGA-0.5 M DHOA/n-dodecane solution. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 

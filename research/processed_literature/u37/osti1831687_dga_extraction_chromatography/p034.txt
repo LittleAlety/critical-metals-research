@@ -1,0 +1,31 @@
+34
+[28] Grimme, S.; Antony , J.; Ehrlich, S.; Krieg, H. A consistent and accurate ab initio parametrization of 
+density functional dispersion correction (DFT-D) for the 94 elements H-Pu. J. Chem. Phys. 2010. 
+132(15), 154104. DOI: 10.1063/1.3382344.
+[29] Kou, F.; Yang, S.; Qian, H.; Zhang, L.; Beavers, C. M.; Teat, S. J.; Tian, G. A Fluorescence Study on the 
+Complexation of Sm(iii), Eu(iii) and Tb(iii) with Tetraalkyldiglycolamides (TRDGA) in Aqueous 
+Solution, in Solid State, and in Solvent Extraction. Dalton Trans. 2016, 45, 18484-18493. DOI: 
+10.1039/c6dt02930b.
+[30] Baldwin, A. G.; Ellis, R. J.; Ivanov, A. S.; Moyer, B. A.; Bryantsev, V. S.; Shafer, J. C. Outer-Sphere 
+Water Clusters Tune the Lanthanide Selectivity of Diglycolamides. ACS Cent. Sci. 2018, 4(6), 739-
+747. DOI:10.1021/acscentsci.8b00223.
+[31] Sengupta, A.; Bhattacharyya, W.; Verboom, S.; Musharaf A.; Prasanta, K. Insight into the 
+Complexation of Actinides and Lanthanides with Diglycolamide Derivatives: Experimental and 
+Density Functional Theoretical Studies. J. Phys. Chem. B. 2017, 121(12), 2640-2649. DOI: 
+10.1021/acs.jpcb.6b11222.
+[32] Antonio, M. R.; McAlister, D. R.; Horwitz, E. P. An Europium(III) Diglycolamide Complex: Insights 
+into the Coordination Chemistry of Lanthanides in Solvent Extraction. Dalton Trans, 2016, 44, 515-
+521. DOI: 10.1039/C4DT01775G.
+[33] Okumura, S.; Kawasaki, T.; Sasaki Y.; Ikeda, Y. Crystal Structures of Lanthanoids (Ln, Ln = Tb, Dy, Ho, 
+Er, Tm, Yb, and Lu) Nitrate Complexes with N,N,N’,N’-tetraethyldiglycolamide. Bull. Chem. Soc. Jpn. 
+2014, 87(10), 1133-1139. DOI: 10.1246/bcsj.20140139.
+[34] Persson, I.; D’Angelo, P.; De Panfilis, S.; Erikkson, L.; Sandström, M. Hydration of Lanthanoid(III) 
+Ions in Aqueous Solution and Crystalline Hydrates Studied by EXAFS Spectroscopy and 
+Crystallography: The Myth of the “Gadolinium Break”. Chem.−Eur. J. 2008, 14, 3056-3066. DOI: 
+10.1002/chem.200701281.
+[35] Zhang, J.; Heinz, N.; Dolg, M. Understanding Lanthanoid(III) Hydration Structure and Kinetics by 
+Insights from Energies and Wave functions. Inorg. Chem. 2014, 53 (14), 7700-7708. DOI: 
+10.1021/ic500991x.
+[36] Ravel, B.; Newville, M.; ATHENA, ARTEMIS, HEPHAESTUS: Data Analysis for X-ray Absorption 
+Spectroscopy Using IFEFFIT. J. Synchrotron Rad. 2005, 12, 537-541. DOI: 
+10.1107/S0909049505012719.

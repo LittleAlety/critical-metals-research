@@ -1,0 +1,38 @@
+Chapter 4 
+105 
+ 
+comparing with other UDGAs (figure 4.4). The study, thus, shows that depending upon the 
+concentration of UDGA employed for extraction, the order of selectivity is different. 
+Figure 4.4. Variation in the DAm(III) with the concentration of UDGA  at 298 K. Aqueous 
+phase: 1 M HNO3 spiked with 241Am tracer. Organic to aqueous phase ratio=1:1. 
+ 
+4.5. Strontium extraction by UDGAs 
+The DGAs exhibit strong affinity towards strontium (II) and extract significant 
+quantities of 90Sr(II) along with trivalent actinides. The co-extraction of Sr(II) along with 
+minor actinides poses several complications in obtaining pure actinides during the minor 
+actinide partitioning. Therefore, the extraction of Sr(II) is undesirable, and needs to be 
+minimized. In this context, the DSr(II) in the present UDGAs was also determined and the 
+results are shown in figure 4.5. It is observed that the DSr(II) increases with increase in the 
+equilibrium concentration of nitric acid and reaches a maximum at 4 M followed by a 
+decrease. The DSr(II) decreases in the order TODGA > D2DODGA  > DHDODGA > 
+D3DODGA. 
+0.01
+0.1
+1E-4
+1E-3
+0.01
+0.1
+1
+10
+100
+1000
+DAm(III)
+[DGA]/M
+ DHDODGA; R
+2=0.994; slope 4
+ D
+2DODGA; R
+2=0.998; slope 3
+ D
+3DODGA; R
+2=0.996; slope 3

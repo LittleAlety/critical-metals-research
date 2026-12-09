@@ -1,0 +1,10 @@
+Figure 4. Variation of log D in the extraction of 14 lanthanides(III), 0.5 mM each, with 0.1 M DGA from 3 M HCl media into Isopar L with 30 vol
+% Exxal 13 at 25 °C after 1 h. The log D value for europium(III) using 3 is missing due to analytically complete extraction (i.e., the aqueous-phase
+Eu3+ concentration is below the detection limit by inductively coupled plasma optical emission spectrometry). The same is true for dysprosium(III)
+and erbium(III)−lutetium(III) using 9.
+Inorganic Chemistry
+pubs.acs.org/IC
+Article
+https://dx.doi.org/10.1021/acs.inorgchem.0c02861
+Inorg. Chem. XXXX, XXX, XXX−XXX
+D

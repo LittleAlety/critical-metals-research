@@ -1,0 +1,20 @@
+Accepted Manuscript
+ 
+6 
+Solvent extraction 
+Various concentrations (0.002–6.0 M) of HNO3 containing Ln and An metals and various 
+concentrations (0.001–0.5 M) of DGA/n-dodecane after pre-equilibration were used as the 
+aqueous and organic phases. The Ln and An metal concentrations used in solvent extraction were 
+100 ppb and sub-ppb level, respectively. Loading-capacity experiments were performed with 
+1–100 mM Nd in 3 M HNO3 and 0.1 M DGA/n-dodecane. Both phases (0.5–1.0 mL) were 
+contacted and mechanically shaken at 1500 rpm for 50 min at 25 °C using a thermo-regulated 
+bath. The phase ratio of the aqueous and the organic phases is set normally to 1:1. After mixing 
+with 5 mL of PICO–AQUA cocktail, the alpha activities of 241Am, 230Th, 237Np, 233U, and 238Pu 
+in the aqueous and the organic phases were measured using a liquid scintillation counter 
+(Tri-Carb 1600 TR, Packard Instrument Company). The normal oxidation states of An are 
+employed, namely, Am(III), Th(IV), Pu(IV), Np(V), and U(VI). Pu(IV) can be prepared by 
+electrolysis and checked by UV-visible spectrophotometry.[25] To inhibit disproportionation to 
+Pu(III) and Pu(VI), Pu(IV) is kept in 5 M HNO3. The beta activity of 233Pa generated from the 
+decay of 237Np was removed weekly by solvent extraction using TODGA.[26] The aqueous 
+phase containing Ln metals was diluted with HNO3 and distilled water. The metal ion 
+Downloaded by [University of Nebraska, Lincoln] at 06:38 19 September 2015 

@@ -1,0 +1,29 @@
+Chapter 5 
+145 
+ 
+Thus, the literature indicates that the single-cycle processes reported so far either used 
+solvents, which are not completely incinerable, or employed unconventional diluents, other 
+than n-dodecane. In this chapter a novel approach namely, SMART (Single-cycle process for 
+Minor Actinide partitioning using completely incinerable ReagenTs) is being discussed, 
+which exploits the favorable properties of the diglycolamide, especially the unsymmetrical 
+diglycolamide (UDGA), and diglycolamic acid for the separation of trivalent actinides from 
+HLLW. Unlike other systems, the diglycolamide and diglycolamic acid are made-up of 
+CHON atoms, and thus completely incinerable, and are compatible with nuclear diluent, n-
+dodecane. In the present study, we have chosen the UDGA, N,N,-didodecyl-N’,N’-dioctyl-3-
+oxapentane-1,5-diamide (D3DODGA) and di-2-ethylhexyl diglycolamic acid (HDEHDGA) 
+reagents (figure 5.1) for extraction due to some excellent and desirable properties [76,77]. 
+These include optimum D for trivalents, no third phase formation during the extraction of 
+trivalents from 3 M nitric acid containing more than 600 mM of Nd(III), and poor extraction 
+of unwanted metal ions etc. Therefore, unlike other diglycolamides, D3DODGA does not 
+require any phase modifier during the extraction of trivalents from HLLW. Moreover, the 
+acidic extractant, N,N-di-2-ethylhexyl diglycolamic acid (HDEHDGA), is a promising 
+candidate developed for the mutual separation of Am(III) and Eu(III) from aqueous solution. 
+In view of these, the DAm(III) and DEu(III) in a solution of D3DODGA-HDEHDGA/n-dodecane 
+was measured as a function of various parameters to evaluate the feasibility of using these 
+extractants in a single-cycle process for the separation of trivalent actinides from HLLW.  
+ 
+5.3.1. Extraction by 0.05 M HDEHDGA/n-dodecane or 0.1 M D3DODGA/n-dodecane 
+The present SMART approach deals with the extraction behavior of Am(III) and 
+Eu(III) in a solution of combined extractants composed of a neutral extractant, D3DODGA, 
+and an acidic extractant, HDEHDGA, in n-dodecane. To understand the extraction behavior 
+observed in these combined extractants, the extraction of Am(III) and Eu(III) in 0.05 M 

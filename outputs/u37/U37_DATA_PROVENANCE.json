@@ -1,0 +1,38 @@
+{
+  "plan": "U3.7",
+  "generated": "2026-12-09",
+  "primary_matrix_source": {
+    "doi": "10.1021/acs.inorgchem.0c02861",
+    "figure": "Figure 4 (p.4), panels a-h",
+    "table": "Table 1 (p.6)",
+    "data_type": "IMAGE_DIGITIZED from Figure 4; Table 1 values transcribed from the printed page image (not OCR) as cross-check",
+    "figure_sha256_png": "ddafde654273829482c6040b9dab665454a47bd58bfb458e50e96209768dc9ba",
+    "table_page_sha256_png": "ba4c0bb88bd839dc93bbbb4e560beb4b665c6a5170477d8072fd6ed2c40b0a94",
+    "figure2_sha256_png": "e93512f47ee29def1b61e9f31dc5645e3a8c8ef14783cebf3171d9321e796419"
+  },
+  "digitization": {
+    "method": "pixel-level RGB colour classification per panel; x columns from bottom element labels; y from left-axis tick fit",
+    "panels": "a-h",
+    "validation_vs_table1": {
+      "n_pairs_panel_a": 15,
+      "median_abs_delta_logD": 0.011,
+      "note": "14/15 agree within 0.044; the single outlier is ligand3-Nd where the PRINTER table value D_Nd=482 is internally inconsistent with SF_Nd/Pr=2.8 (482/17.5=27.5); Figure 4 and the SF both imply D_Nd~48, matching the digitized value."
+    },
+    "cross_panel_consistency_ligand1": {
+      "n_elements": 14,
+      "median_range_logD": 0.054,
+      "max_range_logD": 0.179
+    }
+  },
+  "outputs": {
+    "distribution_matrix": "outputs/u37/U37_DISTRIBUTION_MATRIX.csv",
+    "double_difference": "outputs/u37/U37_DOUBLE_DIFFERENCE.csv",
+    "stats": "outputs/u37/U37_STATS.json"
+  },
+  "excluded_or_missing": {
+    "ligand_9": "partial coverage (7/14 elements) — colour overlap, NOT_RECOVERED fully",
+    "ligand_12": "partial coverage (5/14) — light-cyan faint markers",
+    "Pm": "no data (no stable isotope)",
+    "censored_points": "Eu(lig3), Dy&Er-Lu(lig9) are right-censored (below detection after complete extraction) — NOT assigned numeric values"
+  }
+}

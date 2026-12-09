@@ -1,0 +1,89 @@
+ 
+208 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+FBTR 
+Fast Breeder Test Reactor 
+FPs 
+Fission Products 
+FR 
+Fast Reactor 
+GDP 
+Gross Domestic Product 
+GWe 
+Giga Watt Electric 
+HDEHDGA 
+N,N-di-2-ethylhexyl diglycolamic acid 
+HDEHP 
+Di(2-ethylhexyl) Phosphoric Acid 
+HLLW 
+High Level Liquid Waste 
+KH 
+Basicity constant 
+kWh 
+Kilowatt hour 
+Ln(III) 
+Trivalent Lanthanides 
+LOC 
+Limiting Organic Concentration 
+MAs 
+Minor Actinides 
+MWd 
+Mega Watt days 
+P&T 
+Partitioning and Transmutation 
+PALADIN 
+Partition of Actinides and Lanthanides with Acidic extractant, 
+Diamide, and INcinerable complexants 
+PHWRs 
+Pressurized Heavy Water Reactors 
+PUREX 
+Plutonium Uranium Reduction Extraction process 
+RIAR 
+Russian’s Research Institute of Atomic Reactors 
+SHLLW 
+Simulated High Level Liquid Waste 
+TALSPEAK 
+Trivalent Actinides Lanthanide Separation Phosphorous based 
+reagent Extraction from Aqueous Komplexes 
+TBP 
+Tri-n-Butyl Phosphate 
+TDdDGA 
+N,N,N’,N’-tetra-dodecyl-3-oxapentane-1,5-diamide or 
+N,N,N’,N’-Tetra-Dodecyl DiGlycolAmide  
+TEHDGA 
+N,N ,N’,N’-ethylhexyl 3-oxapentane-1,5-diamide or N,N,N’,N’-
+tetra-2-ethylhexyl diglycolamide 
+TODGA 
+N,N,N’,N’-tetra-octyl-3-oxapentane-1,5-diamide or N,N,N’,N’-
+tetra-octyl diglycolamide 
+TRPO 
+TriAlkyl PhosphineOxides 
+TRUEX 
+TRans Uranium element EXtraction  
+UDGAs 
+Unsymmetrical Diglycolamides 

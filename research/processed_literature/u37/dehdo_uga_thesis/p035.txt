@@ -1,0 +1,30 @@
+ 
+ Chapter 1 
+ 
+1
+Introduction 
+   
+Electricity is one of the basic requirements of day-to-day life and it is a critical 
+component of infrastructure that determines the economic development of a country. Studies 
+point that to achieve eight percent Gross Domestic Product (GDP) growth per annum, 
+electricity generation needs to grow around twelve percent annually [1]. Being one of the fast 
+growing countries, India certainly needs huge quantity of energy for its sustainable growth in 
+terms of GDP. The total energy demand of our country by 2050 is estimated to be around 
+1000 GWe[2]. This can be met only by the appropriate use of all available fuel resources. 
+Nearly 75 % of the world energy production is mainly from the fossil fuels such as coal, gas, 
+and oil [3]. The use of these fossil fuels leads to the generation of greenhouse gases, which 
+pollute the environment. Moreover, their availability is very limited. In view of this as well as 
+due to the uncertainty in the development of renewable energy technologies such as solar, 
+tidal and wind etc., the dependence on nuclear energy seems to be inevitable for meeting the 
+future energy demand. Therefore the contribution of nuclear energy to the total energy 
+demand needs to be increased from the present 3% to at least 25% in coming years for a 
+sustained development of our nation. Nuclear energy has several advantages over the others 
+as follows, 
+1. Nuclear power plants need very less fuel than the ones which burn fossil fuels. One 
+ton of natural uranium produces much higher energy than that produced by two to 
+three million tons of coal or oil. 
+2. Nuclear plants do not generate any greenhouse gases. 
+3.  It is an extremely reliable source of energy because most nuclear reactors have a life 
+cycle of 40 years which can be easily extended further by 20 more years.  
+4. Using breeding technology, it is possible to produce more fuel than that consumed in 
+the nuclear reactor. 

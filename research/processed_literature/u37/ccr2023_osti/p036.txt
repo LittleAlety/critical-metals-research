@@ -1,0 +1,75 @@
+36 
+ 
+high acid loading, whether it be reverse micelles, bicontinuous microemulsion, or some combination of the two 
+1 
+has not yet been determined for these systems. 
+2 
+ 
+3 
+These studies with small-angle scattering data are important for understanding the fluid architecture because at 
+4 
+the molecular level, there was little to no difference observed in the organic phase following acid contact, when in 
+5 
+fact there are substantial differences observed following Ln contact. Understanding the different sizes of channels 
+6 
+or micelles in the organic phases with TODGA and T2EHDGA could explain the observations in distribution 
+7 
+ratios between these two DGAs. 
+8 
+ 
+9 
+3.2.2 
+Polydispersity of DGA Aggregates 
+10 
+ 
+11 
+In contrast to the average aggregate dimensions determined for TODGA and T2EHDGA via small-angle 
+12 
+scattering techniques, implementation of DLS reveals aggregates with an average diameter of about a 10-fold 
+13 
+difference. Although the average diameter measured by DLS is consistent with the aggregate length measured via 
+14 
+small-angle scattering, but the shape of the data shown in Figure 19 is right-skewed. This suggests that a spherical 
+15 
+model is incorrect for these particular DGA systems. After various DGAs were contacted with 1 M HNO3, the 
+16 
+intensity of the pair-distance distribution function remained constant, indicating a significant number of 
+17 
+aggregates exist even under low acid conditions.[51] Shorter alkyl chain DGA derivatives extract more H2O and 
+18 
+acid than DGAs with longer alkyl chains, as evident by the larger aggregate sizes (3.9 nm for THDGA vs. 2.1 nm 
+19 
+for TDdDGA), as seen in Figure 19.[51]  
+20 
+ 
+21 
+Figure 19. Average aggregate sizes for a variety of 
+DGAs in n-dodecane in contact with 1 M HNO3, 
+where THDGA (black), TODGA (red), TDDGA 
+(blue), and TDdDGA (pink). Figure obtained from 
+Swami et al. [51]  
+ 
+The trend in aggregate sizes is: THDGA > TODGA > TDDGA > TDdDGA. In the case of these smaller alkyl 
+22 
+chain derivatives, polar-polar interactions are dominant, which is observed by the rapid increase in both aggregate 
+23 
+size and polydispersity of the THDGA, TODGA, and T2EHDGA systems. Increasing the alkyl chain length, to 
+24 
+TDDGA or TDdDGA, results in smaller aggregates from decreasing aggregate swelling and increasing dispersion 
+25 
+of aggregates in the diluent.[51] This is observed in the decrease in polydispersity when compared to the shorter 
+26 
+alkyl chain DGA derivatives. Increasing the HNO3 concentration increases the FWHM of the pair-distance 
+27 
+distribution function, resulting in a greater size distribution of the aggregates. It is difficult to draw conclusions 
+28 
+from the DLS data as 1) the refractive indices were not measured and 2) the aggregate shapes were assumed to be 
+29 
+spherical. However, if one considers that the “diameter” as modeled by DLS is representative of the length as 
+30 
+measured by SANS, it appears that an increase in elongation occurs for DGAs with longer alkyl chains, although 
+31 
+this cannot be definitively stated without the SANS data to support it. 
+32 
+ 
+33 

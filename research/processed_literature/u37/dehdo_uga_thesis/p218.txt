@@ -1,0 +1,34 @@
+Chapter 7 
+184 
+ 
+acidity, extractant concentration, phase modifier concentration etc. The phase modifier, 
+DHOA, concentration required to avoid third phase formation during minor actinide 
+partitioning from HLLW was optimized to 0.5 M in the solution of 0.1 M DEHDODGA-
+DHOA in n-dodecane. The extraction behaviour of various metal ions present in HLLW was 
+studied in a solution of 0.1 M DEHDODGA-0.5 M DHOA/n-dodecane. The D of metal ions 
+decreased in the order M4+ > M3+ >> M2+ ~ MO2
+2+ > M+. The extraction of trivalent 
+actinides(An(III)) and lanthanides (Ln(III)) was accompanied by complete extraction of 
+Zr(IV) and Y(III). The D of Sr(II), Cr(VI), Mo(VI), Pd(II), Ru(III), Ba(II), and Cd(II) in 
+DEHDODGA/n-dodecane were lower than the corresponding symmetrical DGA, TODGA. A 
+crud-type precipitate was observed in the aqueous phase during the back extraction when the 
+organic phase was loaded from simulated HLLW, indicating the need of aqueous soluble 
+complexing agents for back extraction. Using a solution of diethylenetriaminepentaaceticacid 
+(DTPA)-citric acid at pH 3, quantitative recovery of trivalent metal ions from loaded organic 
+phase could be achieved within four contacts without any crud formation. The use of DTPA-
+citric acid for recovery offers additional advantage during Ln(III)-An(III) separation in the 
+subsequent step. The studies on a mixture of TODGA and TEHDGA solvents indicated that 
+the properties observed from the UDGAs are different from that obtained by mixing two 
+symmetrical DGAs. Therefore, use of UDGAs seems to be the inevitable option to achieve 
+mixed properties of symmetrical DGAs.   
+ 
+7.2. Tuning the DGA structure  
+The DGA structure has been tuned to obtain the desirable properties required for 
+minor actinide partitioning from nitric acid medium. The tuning was carried out in two 
+modes, in the first mode, keeping only octyl groups on one amidic nitrogen atom and varying 
+alkyl groups on the other nitrogen atom from hexyl to dodecyl groups namely, N,N-di-hexyl-
+N’,N’-di-octyl-3-oxapentane-1,5-diamide 
+known 
+as 
+di-hexyl-di-octyl 
+diglycolamide 

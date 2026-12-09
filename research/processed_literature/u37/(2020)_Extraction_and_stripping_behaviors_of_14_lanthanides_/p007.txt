@@ -1,0 +1,63 @@
+Journal of Radioanalytical and Nuclear Chemistry	
+1 3
+absorption band is blue-shifted from the 1652 cm−1 of the 
+pure DMDODGA to 1626, 1617 cm−1, respectively. The 
+absorption bands of the ether bond are red-shifted from orig-
+inal 1121 cm−1 to 1131 cm−1. It indicates that DMDODGA 
+molecule can form tridentate complex with La(III) and 
+Eu(III) through two carbonyl groups and one ether group. 
+Kou et al. [39, 40] studied the structure of complex between 
+DMDODGA and Eu(III), and the results showed that 
+Eu(III), in the center of the complex, is surrounded by three 
+DMDODGA molecules with tridentate coordination.
+Conclusion
+The extraction and stripping performances of triva-
+lent lanthanide elements (except for Pm) form ­HNO3 by 
+DMDODGA in 40/60(v/v%) 1-octanol/kerosene were stud-
+ied. The extractability of DMDODGA increases with the 
+atomic number of lanthanides increasing. DLn increases 
+firstly, then gradually declines with increasing nitric acid 
+concentration, and saturates at higher ­HNO3. The stoichi-
+ometry of the complexes of La(III), Ce(III), Pr(III) with 
+DMDODGA is 1:2, and that of other complexes is 1:3. 
+The extraction equilibrium constant of lanthanides and 
+DMDODGA increases with the atomic number increas-
+ing; and the extraction reactions are exothermic processes. 
+0.001 mol/L ­HNO3 is the most effective stripping agent, and 
+the stripping efficiency for four lanthanides can reach 90% 
+after three times of stripping. The IR spectra of the loaded 
+organic phase further proves that DMDODGA molecule can 
+form tridentate complexes with La(III) and Eu(III) through 
+the two carbonyl groups and one ether group.
+Acknowledgements  The work was supported by Special Fund of Cen-
+tral University Basic Scientific Research Fee (GK2150260176).
+References
+	 1.	 Sood DD, Patil SK (1996) Chemistry of nuclear fuel 
+reprocessing:current status. J Radioanal Nucl Chem 203:547–573
+	 2.	 Case ME, Fox RV, Baek DL, Mincher BJ, Wai CM (2017) Extrac-
+tion behavior of selected rare earth metals from acidic chloride 
+media using tetrabutyl diglycolamide. Solvent Extr Ion Exch 
+35:496–506
+	 3.	 Xu D, Shah Z, Cui Y, Jin L, Peng X, Zhang H, Sun G (2018) 
+Recovery of rare earths from nitric acid leach solutions of phos-
+phate ores using solvent extraction with a new amide extractant 
+(TODGA). Hydrometallurgy 180:132–138
+	 4.	 Liao C, Wu S, Cheng F, Wang S, Liu Y, Zhang B, Yan C (2013) 
+Clean separation technologies of rare earth resources in China. J 
+Rare Earths 31:331–336
+	 5.	 Liu YY, Liu ZB, Zhao C, Zhou Y, Gao Y, He H (2020) Separation 
+of actinides: extraction chemistry and application of unsymmetric 
+diglycolamides. Prog Chem 32:219–229
+	 6.	 Ravi J, Venkatesan KA, Antony MP, Srinivasan TG, Vasudeva 
+Rao PR (2012) Tuning the diglycolamides for modifier-free minor 
+actinide partitioning. J Radioanal Nucl Chem 295:1283–1292
+	 7.	 Ravi J, Venkatesan KA, Antony MP, Srinivasan TG, Vasudeva 
+Rao PR (2014) Single-cycle method for partitioning of trivalent 
+actinides using completely incinerable reagents from nitric acid 
+medium. Radiochim Acta 102:599–607
+	 8.	 Modolo G, Asp H, Schreinemachers C, Vijgen H (2007) Develop-
+ment of a TODGA based process for partitioning of actinides from 
+Fig. 7   Effect of stripping times on the stripping efficiency of 
+La(III), Eu(III), Dy(III), Tm(III) by nitric acid, O:A = 1:1, 
+­[HNO3] = 0.001 mol/L
+Fig. 8   The FT-IR of extraction complex

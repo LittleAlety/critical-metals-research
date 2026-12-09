@@ -1,0 +1,28 @@
+Chapter 2 
+57 
+ 
+known volume of organic phase in methanol-water solution with standardised sodium 
+hydroxide, using phenolphthalein as an indicator. A similar procedure was adopted for 
+determining the concentration of nitric acid present in aqueous phase. However, methanol 
+was not added in this case. 
+ 
+2.3.5. Extraction of metal ions  
+All the extraction experiments were conducted in duplicate at 298 K with 1:1 
+aqueous: organic phase ratio. The organic phase was the solution of extractant in n-dodecane 
+in the desired concentration. Depending upon the nature of experiment, organic phase 
+consisted either UDGA/n-dodecane alone or mixed with a phase modifier, or co-solvant etc,. 
+The aqueous phase was either desired concentration of nitric acid or simulated high-level 
+liquid waste (HLLW) spiked with a radioisotope or a metal ion. In the case of non-radioactive 
+metal ion extraction studies, the concentration of metal ion in aqueous phase was fixed at 20-
+200 ppm. The organic phase was pre-equilibrated with desired concentration of nitric acid 
+prior to metal ion extraction. The extraction experiments involved equilibration of equal 
+volumes (1 mL) of organic phase and aqueous phase unless otherwise mentioned for about 
+one hour in a constant temperature water bath. After equilibration the radioactivity present in 
+both organic and aqueous phases was measured. The γ-radioactivity for 241Am(III), 88Y(III), 
+(152+154)Eu(III), (82+85)Sr(II), 137Cs(I),  95Zr(IV), 106Ru(III), 125Sb(III), 60Co(II), 54Mn(II) and 
+144Ce(III) isotopes was measured using a well-type NaI(Tl) scintillation detector when they 
+are present alone. If more than one isotope was added as in the case of HLLW tracer, the 
+γ-radioactivity of various isotopes was measured using HPGe detector coupled with MCA. 
+The characteristic γ energies of various isotopes used for their quantitative measurement are 
+given in table 2.2. The alpha radioactivity of 233U(VI) and 239Pu was estimated by alpha-beta 
+discriminating liquid scintillation counter (300SL TDCR liquid scintillation analyzer, Hidex, 

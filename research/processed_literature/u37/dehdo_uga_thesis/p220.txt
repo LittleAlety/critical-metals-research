@@ -1,0 +1,35 @@
+Chapter 7 
+186 
+ 
+some contacts. The D of other metal ions was negligible (~10-2). The studies revealed that the 
+extraction behaviour of various metal ions in 0.1M D3DODGA/n-dodecane was similar to 
+TODGA/n-dodecane system. However, the exceptional difference was that D3DODGA did 
+not require any phase modifier for extraction from fast reactor simulated HLLW. Therefore, 
+it is advantages to employ 0.1 M D3DODGA/n-dodecane for partitioning of minor actinides 
+from HLLW.  
+Considering the advantages with dodecyl groups on amidic nitrogen atom in 
+preventing third phase formation during the extraction, several UDGAs containing dodecyl 
+groups have been synthesised and evaluated in the second mode of tuning. The alkyl groups 
+on the other amidic nitrogen atom were varied from n-butyl to n-decyl to obtain N,N-di-butyl-
+N’,N’-di-dodecyl-3-oxapentane-1,5-diamide (DBD3DGA), N,N-di-dodecyl-N’,N’-di-hexyl-3-
+oxapentane-1,5-diamide 
+(D3DHDGA), 
+N,N-di-decyl-N’,N’-di-dodecyl-3-oxapentane-1,5-
+diamide (D2D3DGA). The extraction behaviour of Am(III),  Eu(III), and Sr(II) from nitric 
+acid medium was studied in these UDGAs. The  DAm(III) and DEu(III) decreased with increase 
+in the chain length of alkyl group attached to amidic nitrogen atom of UDGA. The third 
+phase formation of nitric acid in 0.1 M UDGA/n-dodecane indicated that the LOC values 
+increased with increase in the chain length of alkyl groups attached to amidic nitrogen atom. 
+The third phase formation was not observed during the extraction of Nd(III) from 3-4 M 
+nitric acid medium even at the initial Nd(III) concentration of  ~500 mM. Thus, the studies 
+confirmed that the UDGAs with dodecyl group attached to one amidic nitrogen atom is 
+inevitable for preventing third phase formation.  
+Another UDGA containing dodecyl groups and ethylhexyl groups namely, N,N-di-
+dodecyl-N’,N’-di-2-ethylhexyl-3-oxapentane-1,5-diamide 
+(D3DEHDGA) 
+ 
+was 
+also 
+synthesized, and evaluated for the extraction of Am(III) and Eu(III) from nitric acid medium. 
+Studies indicated that nearly three molecules of D3DEHDGA were involved in the 
+complexation with trivalents from 1 M nitric medium. Third phase formation was not 

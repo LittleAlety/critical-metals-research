@@ -1,0 +1,29 @@
+ 
+ Chapter 1 
+ 
+15
+which usually accompanied by very less amount of loading than the theoretical loading and 
+reduce the efficiency of solvent extraction. Therefore, it is essential to avoid the third phase 
+formation during solvent extraction of actinides.  
+The minimisation of undesirable third phase formation can be achieved by reducing 
+the polarity differences between metal-solvate complexes and diluent molecules. It can be 
+accomplished by enhancing the compatibility between extractant and diluent. Sometimes, to 
+minimise the polarity differences between the metal-solvate complexes and diluent 
+molecules, another polar reagent, which is called as phase modifier is added. There are 
+several parameters such as temperature, nature of diluent, equilibrium aqueous phase acidity, 
+structure of the extractant, concentration of extractant, presence of phase modifier and its 
+concentration etc., that influence third phase formation behaviour [13]. The addition of phase 
+modifier changes the physico-chemical and extraction properties of extractant and increases 
+waste generation. Therefore, a solvent system which is devoid of third phase formation is 
+desirable.  
+ 
+1.8. Characteristics of extractants 
+Extractants (or reagents) are organic molecules generally which posses both 
+hydrophilic and hydrophobic structural parts. Usually polar hydrophilic groups take part in 
+the complexation with metal ions present in the aqueous phase. The hydrophobic character 
+provided by the organic part of the reagent molecule is required to maximize the solubility of 
+metal-complex in the organic phase and to reduce the aqueous solubility of the reagent in 
+aqueous phase. An extractant to be employed for commercial solvent extraction process has 
+to satisfy the properties as described in the section 1.6.  
+ 
+ 

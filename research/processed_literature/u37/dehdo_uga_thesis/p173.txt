@@ -1,0 +1,59 @@
+Chapter 5 
+139 
+ 
+5.2.1. Phase Disengagement 
+ 
+ 
+The HDEHP solution in n-dodecane has poor phase disengagement especially when 
+the aqueous phase acidity is low. Since the feed solution in the present case is composed of 
+citric acid (0.1 M), dilute nitric acid (0.1 M) and DTPA (0.05 M), the phase disengagement 
+time (PDT) required for the separation of organic and aqueous phase was measured and the 
+results are shown in table 5.1.  PDT is the time taken for the disappearance of all the 
+dispersed primary globules at the interface formed after a vigorous shaking of organic and 
+aqueous phases. It is observed that PDT is very high (> 1800 sec) when n-dodecane is used as 
+diluent (0.1 M HDEHP/n-dodecane) for extraction.  
+ 
+However, PDT can be lowered by adding phase modifiers such as 1-octanol or TBP. 
+It is interesting to note that PDT can be decreased to 45 sec. and 30 sec. by adding 10 wt.%/V 
+of 1-octanol or 10 wt.%/V TBP respectively.  Therefore, for all the subsequent studies 
+organic phase contained 10 wt.% octanol or TBP added to the organic phase.  
+Table 5.1. Phase disengagement time(PDT) needed for separation of organic and 
+aqueous phases. Organic phase: 0.1 M HDEHP/n-dodecane. TBP or 1-octanol is added 
+as modifier. Aqueous phase: 0.05 M DTPA and 0.1 M Citric acid at pH= 3. T = 298 K.  
+ 
+[1-octanol]/ 
+%
+ 
+Vol
+Wt
+ 
+PDT/sec 
+[TBP]/ 
+%
+ 
+Vol
+Wt
+ 
+PDT/sec 
+0 
+>1800 
+0 
+>1800 
+2 
+120 
+2 
+55 
+5 
+60 
+5 
+41 
+10 
+45 
+10 
+<30 
+ 
+5.2.2. Effect of phase modifiers on the separation of Ln(III) and An(III) 
+ 
+Table 5.2 shows the influence of some phase modifiers such as 1-octanol, TBP, 
+xylene, and OФ-CMPO on the separation of Ln(III) and An(III). It is observed that presence 
+of modifiers decreases the D of both these metal ions. However, the separation factors (SF) 

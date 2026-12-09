@@ -1,0 +1,110 @@
+emission intensity ratio of I (5D0-7F2)/I (5D0-7F1). As the ligand con­
+centration gradually increases, the ratio also gradually increases, indi­
+cating that the coordination ability is gradually enhanced. The 
+integrated area value of the 5D0-7F2 transition peak being larger than 
+that of the 5D0-7F1 transition peak suggests a certain degree of covalency 
+between DMDODGA and Eu(III).
+3.4. DFT calculations
+Based on the results of ESI-MS and 1H NMR, a model was constructed 
+for the formation of 3:1 complexes between DMDODGA and La(III), Eu 
+(III), and Yb(III). The structural optimization at the gas-phase B3LYP/6- 
+311G(d)/RECP level is shown in Fig. 6.
+The results of bond lengths and MBOs are shown in Table 1. As can be 
+seen from the table, the bond lengths of the heavy lanthanide complexes 
+are shorter and the values of MBOs are larger, indicating that the 
+complexes formed by heavy lanthanides and DMDODGA are more sta­
+ble. The bond lengths of Oether are longer than those of Ocarbonyl, and the 
+values of MBOs are smaller, suggesting that coordination in the ligand is 
+mainly through Ocarbonyl. Moreover, the MBOs values ranging from 
+0.100 to 0.321 indicate a weak covalent interaction between DMDODGA 
+and Ln(III).
+The pre-organization energy of a ligand refers to the energy required 
+for the ligand molecule to adjust its own structure in order to better 
+coordinate with a metal ion before the coordination occurs. Therefore, 
+studying the pre-organization energy of ligands can effectively reflect 
+differences in coordination performance. Based on the structural opti­
+mization results of the complexes, the pre-organization energies of free 
+ligand molecules and those forming complexes were calculated at the 
+gas-phase PBE0/6-311G(d)/RECP level, with the results shown in 
+Table 2. As can be seen from the table, as the atomic number of the 
+lanthanide elements increases, the pre-organization energy required for 
+complex formation decreases. This is due to the lanthanide contraction 
+effect: as the atomic number increases, the ionic radius decreases, the 
+electron cloud contracts, and the charge density increases, meaning that 
+significant conformational adjustments of the ligand are not necessary 
+during coordination. Consequently, the pre-organization energy 
+required for complex formation decreases, making it easier to form 
+complexes.
+There are certain interactions between the ligands and metal ions in 
+Fig. 5. (a) Luminescence emission spectroscopic titration of Eu (III) complex with DMDODGA; (b) The emission intensity ratio of I (5D0-7F2)/I (5D0-7F1).
+Fig. 6. The optimized structures of [Ln⋅L3]3+ at the B3LYP/6-311G(d)/RECP level of theory (cyan: C, white: H, blue: N, red: O, pink: La, green: Eu, mauve: Yb).
+Table 1 
+Average Ln(III)-O bond lengths (Å) of the [Ln L3]3+ complexes at the B3LYB/6- 
+311G(d)/RECP level of theory in the gas phase.
+Bonds
+Bond Length (Å)
+Average (Å)
+MBOs
+Average
+Oether-La
+2.724
+2.579
+0.100
+0.242
+Ocarbonyl 1-La
+2.507
+0.315
+Ocarbonyl 2-La
+2.507
+0.315
+Oether-Eu
+2.548
+2.447
+0.113
+0.247
+Ocarbonyl 1-Eu
+2.399
+0.318
+Ocarbonyl 2-Eu
+2.393
+0.318
+Oether-Yb
+2.464
+2.366
+0.120
+0.254
+Ocarbonyl 1-Yb
+2.314
+0.321
+Ocarbonyl 2-Yb
+2.318
+0.321
+Table 2 
+Pre-organization energy of DMDODGA complexes with La(III), Eu(III), and Yb 
+(III).
+Elements
+free ligand (a. 
+u.)
+n
+Pre-org ligands (a. 
+u.)
+Pre-org energy (kJ/ 
+mol)
+La
+−1200.448
+3
+−3601.199
+381.784
+Eu
+−1200.448
+3
+−3601.200
+378.659
+Yb
+−1200.448
+3
+−3601.206
+364.189
+C. Zhao et al.                                                                                                                                                                                                                                    
+Nuclear Engineering and Technology 58 (2026) 103927 
+4 

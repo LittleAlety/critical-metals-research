@@ -1,0 +1,30 @@
+ 
+ Chapter 1 
+ 
+20
+(An(III)). Due to the large concentration of lanthanides (Ln(III)) in HLLW and their close 
+extraction properties with An(III),  it is very difficult to separate An(III) selectively  from 
+HLLW. Therefore, it is proposed to extract the An(III) along with Ln(III) in one cycle, and 
+their mutual separation in the second cycle. The strategy for a two cycle separation of 
+actinides is shown in the flow chart 1.1. The necessity for the separation of Ln(III) from 
+An(III)s, prior to the transmutation of An(III) will be discussed in detail in the section 1.10.  
+For the co-extraction of An(III) and Ln(III) from HLLW several reagents were proposed as 
+extractants and evaluated in various processes such as TRans Uranium element EXtraction 
+(TRUEX) process developed in USA using Octyl(phenyl)-N,N-diisobutylcarbamoylmethyl 
+phosphine oxide (OФCMPO) [20-23], TriAlkyl Phosphine Oxides (TRPO) developed by 
+Chinese [24-27], Di-IsoDecyl-Phosphoric Acid (DIDPA) developed in Japan [28-31], N,N´-
+DiMethyl-N,N´-DiButylTetraDecyl MalonAmide (DMDBTDMA) [32-34], N,N’-DiMethyl-
+N,N’-DiOctyl-2-HexylEthoxyMalonAmide(DMDOHEMA)[35-39] developed by French 
+scientists, diglycolamides (DGAs) such as TODGA, TEHDGA are extensively being studied 
+by Japanese and others [40-69], and in the recent past N,N,N’,N’-tetraalkyl-3,6-dioxaoctane 
+diamides (DOODA) such as DOODA-C8 and DOODA-C12 are also being developed by 
+Japanese etc, [70]. The structures of these reagents are shown in figure 1.4.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 

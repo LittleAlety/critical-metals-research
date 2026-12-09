@@ -1,0 +1,45 @@
+Chapter 6 
+168 
+ 
+dose. Though, the DSr(II) decreased with increase of absorbed dose, the increment in 
+separation factor  is marginal. However, the separation factors achieved under high radiation 
+doses are higher than those observed for un-irradiated conditions. This is suggesting that high 
+separation factor of Am(III) over Sr(II) retain in DEHDODGA even under high exposure 
+doses. Similarly the extraction behavior of Sr(II) was studied in other UDGAs, namely 
+D3DODGA and D3DEHDGA. Figure 6.8 shows the variation in the DSr(II) with absorbed dose 
+from 4 M nitric acid. The DSr(II) decreased with increase of absorbed dose in both the cases. It 
+is interesting to note that the separation factor is increasing with increase of absorbed dose up 
+to 300 kGy. This may be due to the higher reduction in DSr(II) than DAm(III). The separation 
+factors of Am(III) over Sr(II) achieved at various doses are shown in table 6.3. 
+ 
+Table 6.2. Variation in the DAm(III) and DSr(II), and the separation factor with the 
+absorbed  dose. Organic phase: irradiated solution of 0.1 M DEHDODGA-0.5 M 
+DHOA/n-dodecane. Aqueous phase: 3 M nitric acid. Organic to aqueous phase 
+ratio=1:1. 
+ 
+Dose/ 
+kGy 
+DAm(III) 
+DSr(II) 
+Separation factor 
+(DAm(III)/ DSr(II)) 
+0 
+131 
+0.36 
+364 
+50 
+80 
+0.19 
+421 
+100 
+46 
+0.14 
+328 
+300 
+24 
+0.05 
+480 
+500 
+12 
+0.03 
+400 

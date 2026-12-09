@@ -1,0 +1,30 @@
+ 
+ Chapter 1 
+ 
+24
+3. Co -Extraction of U and Np is significantly higher [27]. 
+Di-isodecyl phosphoric acid (DIDPA) (figure 1.4) is another reagent proposed by 
+Japanese scientists for the partitioning of minor actinide from HLLW. Being acidic reagent, 
+DIDPA is not efficient for the metal ion extraction from 3-4 M nitric acid medium. 
+Therefore, the aqueous phase acidity of HLLW needs to be reduced either by de-nitration or 
+by dilution so as to make it 0.5 M, prior to the extraction. Moreover, the third phase 
+formation during the course of extraction demands the addition of phase modifier (0.1 M 
+TBP) into the organic phase [30, 31].  
+In addition, OФCMPO, TRPO, and DIDPA are phosphorous containing reagents and 
+give solid residue upon their inceneration at the end of their useful life. In view of these, 
+French researchers developed an extractant based on CHON principle (avoiding the use of S, 
+P containing reagents) to minimize the generation of wastes from extractant destruction. This 
+novel approach for the extractant design has received much attention from various research 
+groups. Numerous CHON based diamides were synthesized and employed for the extraction 
+of trivalent actinides from nitric acid media. Among these, N,N’-Di-Methyl-N,N’-Di-Butyl-2-
+Tetra-Decyl MalonAmide (DMDBTDMA) [32-34] has shown promising results. Extensive 
+studies were carried out using DMDBTDMA as a reference molecule in the DIAMEX 
+process. Later several malonamide molecules containing etheric oxygen atom into the 
+bridging alkyl chains of diamides were synthesized and evaluated for the actinide 
+partitioning. N,N’-Di-Methyl-N,N’-Di-Octyl Hexyl-Ethoxy MalonAmide(DMDOHEMA) 
+emerged as the promising alternate extractant to DMDBTDMA in the DIAMEX process, in 
+view of increased extraction efficiency, less the third phase formation tendency (due to 
+increased lipophilicity) and the possibility of easy elimination of degradation products (due to 
+the presence of shorter alkyl groups) etc,. DIAMEX process with genuine radioactive waste 
+has demonstrated using DMDBTDMA and DMDOHEMA [35-38] at Institute for Trans 
+Uranium elements (ITU), Karlsruhe, Germany. 

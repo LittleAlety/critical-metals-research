@@ -1,0 +1,31 @@
+Synopsis 
+xvii 
+ 
+reactor HLLW, and development of a novel and simplified flow-sheet for single-cycle 
+separation of actinides using completely incenerable reagents.  
+ 
+2. Organization of the thesis 
+This thesis is divided into seven chapters. The first chapter deals with a brief 
+introduction to reprocessing of spent nuclear fuel and the safe management of HLLW. This 
+chapter also describes the survey of literature on the development of new reagents and 
+methods for the separation of long-term radiotoxic actinides from HLLW. Chapter 2 provide 
+details regarding the chemicals, reagents, instrumentation used, and experimental methods 
+adopted in the present work. Chapter 3 deals with the evaluation of a new unsymmetrical 
+diglycolamide 
+(UDGA), 
+N,N-di-2-ethylhexyl-N’,N’-di-octyl-3-oxapentane-1,5-diamide 
+trivially known as di-ethylhexyl-di-octyl diglycolamide (DEHDODGA) for the trivalent 
+actinide separation from HLLW. Chapter 4 discusses the tuning of DGA structure to obtain 
+the desired solvent extraction properties for the efficient partitioning of An(III). Chapter 5 
+describes the development of a novel single-cycle separation methodology for the actinide 
+separation from HLLW. Chapter 6 deals with the evaluation of radiolytic stability of the 
+UDGAs developed in the present work under actinide partitioning conditions. Chapter 7 
+summarizes and concludes the important observations and results of the present work and 
+give the directions for the future works. 
+Chapter 1 describes the need of nuclear energy for sustainable development of the 
+nation, and importance of spent nuclear fuel reprocessing to utilize the nuclear materials 
+effectively. It also explains the importance of safe management of HLLW, in view of its 
+long-term radiotoxicity. This chapter provides a detailed literature survey on various 
+strategies proposed for the safe management of HLLW. It points out the merits and demerits 
+of various processes/reagents proposed for the separation of long-lived radiotoxic actinides 
+from HLLW, and the scope for further developments.  

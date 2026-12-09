@@ -1,0 +1,121 @@
+ix 
+ 
+1.10. Mutual separation of lanthanides and actinides                                                              27 
+1.11. Single-cycle separation of minor actinides from HLLW                                                28 
+1.12. Radiolytic stability of extractants                                                                                    30 
+1.13. Scope of the present work 
+ 
+ 
+ 
+ 
+ 
+                          31 
+ 
+CHAPTER 2- Experimental 
+2.1. Chemicals and reagents  
+ 
+ 
+ 
+ 
+                                     33 
+2.1.1. Radioactive tracers 
+ 
+ 
+ 
+ 
+ 
+                         33 
+2.1.2. Preparation of HLLW tracer 
+ 
+ 
+ 
+ 
+                         34 
+2.1.3. Plutonium tracer   
+ 
+ 
+ 
+ 
+ 
+                         34 
+2.1.4. Organic materials and solvents  
+ 
+                                                 35 
+2.1.5. Aqueous solutions and complexing agents 
+ 
+                                     37 
+2.2.  Instrumentation 
+ 
+ 
+ 
+ 
+ 
+ 
+                         39 
+2.2.1. Liquid scintillation counter 
+ 
+ 
+ 
+ 
+                         39 
+2.2.2. High Pure Gamma Spectrometer (HpGe Detector) 
+ 
+                         39 
+2.2.3. Gamma Counter 
+ 
+ 
+ 
+ 
+ 
+                         39 
+ 
+2.2.4. Gamma chamber 
+ 
+ 
+ 
+ 
+ 
+ 
+              40 
+2.2.5. Rotary evaporator 
+ 
+ 
+ 
+ 
+ 
+                         40 
+2.2.6. pH meter 
+ 
+ 
+ 
+ 
+ 
+ 
+                         40 
+2.2.7. Thermostatted rotary water bath shaker 
+ 
+ 
+                         40 
+2.2.8. FT-IR spectrometer  
+ 
+ 
+ 
+ 
+ 
+                         41 
+ 
+2.2.9. Spectrophotometer 
+                    
+ 
+ 
+ 
+ 
+              41 
+2.2.10. Mass spectrometer [Time-of- Flight mass spectra (TOF-MS)]                      41 
+2.2.11. NMR spectrometer  
+ 
+ 
+ 
+ 
+                                     41 
+2.2.12. Inductively coupled plasma-optical emission spectrometer                        41 

@@ -1,0 +1,38 @@
+Chapter 4 
+121 
+ 
+4.9. Extraction of metal ions in modifier-free UDGAs 
+4.9.1. Trivalent metal ion extraction 
+The extraction behavior of Am(III) and Eu(III) was studied in the present UDGAs as 
+a function of nitric acid concentration in the aqueous phase and the results are shown in 
+figures 4.11 and 4.12 respectively. It is observed that the D increases with increase in the 
+equilibrium concentration of nitric acid as expected for the DGA systems. The DAm(III) in all 
+UDGAs except for the D2D3DGA are greater than 300 at acidities greater than  3 M. It is 
+interesting to observe from figure 4.12, that the DAm(III) decreases in the order DBD3DGA ~ 
+D3DHDGA > D3DODGA > D3D2DGA. A similar trend is also observed for the extraction of 
+Eu(III) as shown in figure 4.12.  
+Figure 4.11.Variation in the DAm(III) with equilibrium concentration nitric acid in the 
+aqueous phase in various 0.1 M UDGA/n-dodecane solutions at 298 K. Organic to 
+aqueous phase ratio= 1:1. 
+ 
+ 
+1
+2
+3
+4
+1E-4
+0.01
+1
+100
+DAm(III)
+ 
+[HNO3]eq/ M
+ DBD
+3DGA
+ D
+3DHDGA
+ D
+3DODGA
+ D
+2D
+3DGA

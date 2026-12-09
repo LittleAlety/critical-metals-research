@@ -1,0 +1,111 @@
+32 
+ 
+distribution of aggregates could lead to better extraction performance (as measured by D) by controlling the 
+1 
+aggregate size through modifying water and extractant concentrations in the organic phase.[64] 
+2 
+ 
+3 
+Until the time that direct, real space (Å) imaging techniques, notably cryo-TEM with atomistic resolution, are 
+4 
+applied to organic phases from solvent extraction, multiscale structure observations are indirectly harvested in 
+5 
+reciprocal space (Å-1) through use of SAXS (small-angle X-ray scattering) and SANS (small-angle neutron 
+6 
+scattering). Both find applications to characterize the solute-organized architectures of supramolecular aggregates 
+7 
+in the organic phase solvents.[88,129,137] These techniques interrogate the aggregate morphology in bulk fluids 
+8 
+through scattering angles much less than 10°, corresponding to small momentum transfer values (q ≤ 1 Å-1) and a 
+9 
+resolution that ranges from roughly 5 Å to 100 Å.[138–140] As such, successful data acquisition and modeling 
+10 
+require the presence of supra- and micro-molecular (i.e., mesoscale) aggregates, as the absence of aggregates 
+11 
+results in weak scattering.[54] Whereas both techniques provide quantitative structural information, they differ in 
+12 
+the types of contrast they exploit in a solution sample.[138] SAXS contrast arises from the difference in electron 
+13 
+density between the aggregate solutes and the solvent.[138] For these DGA systems, SAXS is more sensitive to 
+14 
+the polar core of aggregates than SANS[45] because SANS contrast arises from the large difference in the 
+15 
+neutron cross-section between hydrogen and deuterium.[138] The contrast between the deuterated organic 
+16 
+solvents and the non-deuterated extractant allows SANS to be sensitive to aggregates as a whole.[45] Specifically 
+17 
+for smaller extractants or DGAs, SANS is typically used due to the difficulty in obtaining high contrast between 
+18 
+DGA and solvent molecules, commonly n-dodecane, with SAXS.[85]  
+19 
+ 
+20 
+Analyzing SAXS/SANS data requires key assumptions to be made for calculating the form factor and the 
+21 
+structure factor.[138,141] The form factor is sensitive to aggregate morphology, whereas the structure factor 
+22 
+reflects aggregate-aggregate interactions.[129] Inter-aggregate interactions are in dynamic equilibrium, where 
+23 
+DGA and phase modifiers participating in aggregates are constantly exchanging with free molecules in the bulk 
+24 
+organic phase.[94] Penetration of different diluents or phase modifiers into the aggregate shell limits the swelling 
+25 
+and aggregation through changing aggregate binding energy.[93] In the case of synergistic extraction systems, 
+26 
+aggregation increases as a result of extracted acid, inducing attractive interactions between extractant and phase 
+27 
+modifier.[12,89,93] These observed interactions are dependent on the composition of the organic phase and 
+28 
+whether aggregates are polydisperse and/or polymorphous.[138] Assuming these aggregates are spherical, and 
+29 
+that Baxter’s hard-sphere sticky potential applies, the first approximation for the Percus-Yevick solution is valid 
+30 
+if the inter-aggregate distance is equal to 10% of the aggregate diameter.[58,62,94,142,143] VDW forces act on 
+31 
+interactions between protruding alkyl chains to stabilize the aggregates.[141] The assumed complex of sticky 
+32 
+spheres in the organic phase refers to reverse micelles with surface adhesion, with short-range interaction 
+33 
+potentials arising from microemulsions close to a liquid-liquid phase transition.[141,144] The intensity of these 
+34 
+short-range interactions is related to the polarizability of their hydrophilic cores and the inter-aggregate 
+35 
+distance.[85] When phase modifiers are incorporated into the system, they dominate the self-assembly, reducing 
+36 
+the sticky sphere parameter thus pushing TPF to higher concentrations.[94]  
+37 
+ 
+38 
+SAXS and SANS data for most systems are modeled assuming that the organic phase consists of polar reverse 
+39 
+spherical micelles in deuterated and nondeuterated oils.[141] However, interpretations of both SAXS or SANS 
+40 
+data can be misleading vis-a-vis the strength of interaction energies between reverse micelles or, even worse, 
+41 
+predict non-attractive interactions, contradicting direct observations of phase splitting as a result of strong 
+42 
+attractive associations.[144] Thus, correctly modeling the shape of the aggregate (in terms of the form factor) is 
+43 
+relevant for correct modeling of the aggregate solvation (the structure factor).[74] Throughout the past, the 
+44 
+extracted solutes were generally assumed to be incorporated into either spherical or ellipsoidal aggregates prior to 
+45 
+understanding their coordination chemistry and aggregate morphologies.[144] More rigorous modeling as well as 
+46 
+model-independent approaches, such as GIFT (generalized indirect Fourier transformation), are being applied 
+47 
+nowadays. For example, correcting the over simplified fitting of incoherent scattering intensity from hydrogen 
+48 
+atoms in SANS provides the correct shape of the aggregate aggregate.[144] Applying colloidal models increases 
+49 
+the accuracy of SAXS and SANS data fitting by accounting for the meso-structuring of reverse micelles in the 
+50 
+organic phase.[128]  
+51 
+ 
+52 
+3.1 
+DGA Aggregation Following H2O Extraction 
+53 
+ 
+54 

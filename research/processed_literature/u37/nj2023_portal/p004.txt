@@ -1,0 +1,90 @@
+This journal is © The Royal Society of Chemistry and the Centre National de la Recherche Scientifique 2023
+New J. Chem., 2023, 47, 4619–4627 | 4621
+diastereomer. Anti-Et-Me-TODGA 4B distribution ratios (Fig. 2,
+black squares) were close to but slightly lower than the ones of
+syn-Et-Me-TDDGA 5A (Fig. 2, yellow diamonds). Even higher
+distribution ratios are expected for the syn-Et-Me-TODGA 4A
+diastereomer as the syn-diastereomers of these diglycolamide
+extractants usually give higher distribution ratios than the anti-
+diastereomer.23,30 However, the syn-Et-Me-TODGA 4A diastereo-
+mer was synthetically unavailable and could not be tested in the
+current study. The diﬀerences in extraction by the diﬀerent
+diastereomers was explained by the steric hindrance and orienta-
+tion created by the alkyl groups of the ligand backbone hindering
+the nitrate ion complexation in the outer sphere of the complexes
+influencing their selectivity for Am(III) over Cm(III).23,28–30
+The dipropyl substituted DGAs with the same orientation in
+both analogues showed similar behaviour. Anti-Orientation
+gave very low D values in a close range (0.005–0.009) slightly above
+the lower detection limit, without major differences among the
+HNO3 concentration. Syn-Orientation gave only slightly higher D
+values at 4 to 7 mol L1 nitric acid concentration. Hence, dipropyl
+substitutions present minimal differences on D ratios through the
+HNO3 concentrations studied here.
+The separation factor (SF) between two metal ions was
+calculated as the ratio of the corresponding distribution ratios
+(SFM1/M2 = DM1/DM2). As the SF is calculated from two D values
+with their individual uncertainties, best SF values are obtained
+where the corresponding D values are close to one. The separation
+factors reported here were determined accordingly. Concerning
+Am/Cm selectivity, the studied ligands showed a slight preference
+for Am(III) over Cm(III) with a separation factor of SFAm/Cm B 1.5
+(Fig. S1, ESI†). This finding is diﬀerent from the behaviour of the
+two Me2-TODGA diastereomers.23 Our first hypothesis to explain
+this phenomenon is, that the overall steric hindrance by the
+longer alky chains of the ligands studied here compared to Me2-
+TODGA might have a higher influence on Am(III)/Cm(III) selectivity
+compared to their orientation.
+For all the ligands, process-relevant distribution ratios for
+the trivalent actinides 41 could only be achieved at very high
+HNO3 concentrations of about 10 mol L1. Such high HNO3
+concentrations can cause splitting of the solvent phase into a
+light diluent rich phase with reduced extractant concentration,
+and a heavy phase containing complexes of HNO3 with the
+extractant.33,34 This 3rd phase formation phenomenon is unde-
+sirable for process applications. In other processes using
+diglycolamides (e.g., TODGA) and high HNO3 concentrations, a
+phase modifier like 1-octanol is used to mitigate 3rd phase
+formation.33,35 According to literature, DGAs can form inverse
+micelles with polar molecules (e.g., HNO3) in long-chain alkane
+diluents (e.g., n-dodecane or n-octane).33,36,37 Massey et al. found
+that the addition of n-octanol reduced the degree of aggregation
+and hence reduced the degree of 3rd phase formation.34 In our
+experiments, even at 10 mol L1 HNO3, no 3rd phase formation
+was observed. The steric hindrance from the substitution in the
+backbone seems to reduce the probability of increasing aggregate
+and cluster formation in solution, hence reducing the possibility
+of third-phase formation at high nitric acid concentrations.33,34,37
+Low distribution ratios are not necessarily a disadvantage, as
+for a process application it must also be possible to back-extract the
+desired metal ions from the loaded organic phase. Nevertheless,
+the distribution ratios of the ligands considered here are quite low
+at a ligand concentration of 0.1 mol L1 for the trivalent metal ions
+and associated with high uncertainties. Therefore, it is desirable to
+increase the distribution ratios maintaining the HNO3 concentra-
+tions. Hence, the concentration of syn-p-TODGA 9A was increased
+to 0.2 mol L1 for 1.9–9.8 mol L1 HNO3. Distribution values
+indeed improved approx. 10-fold. Although, due to the dipropyl
+substitution, those values are still low compared to the moderate
+D values required (D Z 1). Fig. 3 shows the comparison between
+0.1 and 0.2 mol L1 syn-p-TODGA 9A.
+Ethyl-methyl substitution in TODGA and TDDGA showed
+higher extraction for the Ln series (except Pm) and some FP
+compared to dipropyl substitution (see Fig. S2–S4, ESI†). For
+the other metal ions, anti-p-TODGA 9B showed a higher extrac-
+tion for Zr and Mo with values between 0.1 and 1 (Fig. S2–S3,
+ESI†), in comparison with syn-p-TODGA 9A (D values below 0.1).
+On the other hand, Ru was not well extracted for most ligands
+Fig. 3
+241Am distribution ratios of syn-p-TODGA 9A in two concentra-
+tions (exp. conditions see Fig. 2).
+Fig. 2
+Comparison of Am(III) distribution ratios for the diﬀerent ligands
+used in this study. Org.: [Ligands] = 0.1 mol L1 in n-dodecane; aq.:
+105 mol L1 Ln(III) (without Pm) + Y, Sr, Zr, Mo, Pd, Fe, Ru, 152Eu, 239Pu,
+241Am, 244Cm; extraction time: 30 min, 22 1C.
+NJC
+Paper
+Open Access Article. Published on 12 January 2023. Downloaded on 1/22/2024 11:06:14 AM. 
+This article is licensed under a Creative Commons Attribution 3.0 Unported Licence.
+View Article Online

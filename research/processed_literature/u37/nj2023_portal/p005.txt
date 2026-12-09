@@ -1,0 +1,72 @@
+4622 | New J. Chem., 2023, 47, 4619–4627
+This journal is © The Royal Society of Chemistry and the Centre National de la Recherche Scientifique 2023
+(Fig. S4, ESI†), which is a positive effect since Ru most of the
+times is co-extracted complicating the system application.17,36
+Dipropyl substitution for TODGA and TDDGA syn-diastereomers
+showed poor extraction for Ln(III), independent of the HNO3
+concentration (Fig. 4). All metal ions were tested as radioactive
+spikes or in low concentrations (1  105 mol L1, each) to avoid
+loading, precipitation or 3rd phase formation. For further pro-
+cess development, these effects, and possible changes in the
+metal ions speciation (e.g., Zr or Ru) would need to be studied.
+Fig. 4 compares the distribution ratios of Ln(III) (except Pm)
+as a function of the inverse ionic radius38,39 between ethyl-
+methyl and dipropyl substitutions. In this figure, the octad-
+eﬀect is visible for anti-Et-Me-TODGA 4B (Fig. 4, black squares)
+and syn-Et-Me-TDDGA 5A (Fig. 4, yellow diamonds) contrary to
+the dipropyl analogues. The octad (2 curves each of 8 elements,
+including Gd in both) or tetrad-eﬀects (four curves, each made
+of 4 elements, Gd is include in the 2nd and 3rd curve) observed
+in solvent extraction processes are due to half-filled f shells
+resulting in increased electronic stability.40,41
+Pu(IV) extraction was tested to study the complexing behaviour
+of the newly synthesized DGAs with tetravalent actinide ions.
+Interestingly, in all cases, Pu(IV) was extracted with high distribu-
+tion ratios. Syn-Et-Me-TDDGA 5A (Fig. 5, yellow diamonds) and
+anti-Et-Me-TODGA 4B Fig. 5, (black squares) gave the highest D
+values (see Fig. 5). Comparison of the diﬀerent stereochemical
+orientation for the Et-Me or dipropyl substitutions gave diﬀerent
+results for trivalent and tetravalent metal ions. For ethyl-methyl
+substitutions, the syn diastereomers showed better extraction, but
+interestingly, anti-dipropyl substitutions showed higher D values
+than their syn-analogues for Pu(IV).
+The metal : ligand ratio was studied using slope analysis,
+assuming a solvation mechanism.13 The slope of the log(D) vs.
+log(ligand concentration) plot then gives the number of ligand
+molecules per metal ion. For anti-p-TDDGA 10B, we chose a nitric
+acid concentration of 5.3 mol L1, for syn-p-TODGA 9A of 7.3 mol L1
+and varied the ligand concentration between 0.1 to 0.5 mol L1. Fig. 6
+shows the logarithms of distribution ratios vs. ligand concentration at
+the fixed nitric acid concentration, including the results from the first
+extraction experiments at 0.1 mol L1. According with the linear
+trend, the slopes suggest approximately three ligand molecules per
+metal ion, which agrees well with the formation of 1:3 DGA
+complexes in the literature.13,17,42,43
+Conclusions
+A series of syn- and anti-diastereomers of novel backbone alkyl-
+substituted tetra-n-octyl and tetra-n-decyl diglycolamides was pre-
+pared and evaluated. Ethyl-methyl substitution for both diglycola-
+mide groups (octyl and decyl side chains) gave the highest D values
+among the investigated molecules. However, these values were
+much lower than for their non-substituted parent molecules or
+for the methyl and dimethyl derivatives. Similarly, the dipropyl
+substitution for both extractants even further reduced the extraction
+of trivalent metal ions. Distribution ratios increased with increasing
+ligand concentration (tested only for the dipropyl substitutions) and
+Fig. 4
+Distribution ratios of Ln (w/o Pm, open symbols), Am and Cm
+(filled symbols) as a function of the inverse ionic radius for extraction at
+7.4 mol L1 HNO3 (exp. conditions see Fig. 2).
+Fig. 5
+Comparison of the Pu(IV) distribution ratios for the diﬀerent ligands
+(exp. conditions see Fig. 2).
+Fig. 6
+Slope analysis for the extraction of 241Am(III), 244Cm(III) and 239Pu(IV)
+by anti-p-TDDGA 10B (left; aq. phase: 5.3 mol L1 HNO3) and syn-p-
+TODGA 9A (right; aq. phase: 7.4 mol L1 HNO3). Org. phase: ligand
+concentrations 0.1–0.5 mol L1, Extraction time: 30 min, 22 1C.
+Paper
+NJC
+Open Access Article. Published on 12 January 2023. Downloaded on 1/22/2024 11:06:14 AM. 
+This article is licensed under a Creative Commons Attribution 3.0 Unported Licence.
+View Article Online

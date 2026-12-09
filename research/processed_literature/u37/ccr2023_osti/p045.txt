@@ -1,0 +1,108 @@
+45 
+ 
+[17] 
+K.R. Swami, A.S. Suneesh, R. Kumaresan, K.A. Venkatesan, M.P. Antony, Dynamic light scattering and 
+FTIR spectroscopic investigations on the reverse micelles produced during the extraction of Nd(III) and 
+nitric 
+acid 
+in 
+tetra 
+ethylhexyl 
+diglycolamide, 
+ChemistrySelect. 
+2 
+(2017) 
+11177–11186. 
+https://doi.org/10.1002/slct.201701465. 
+[18] 
+D.F. Peppard, G.W. Mason, J.L. Maier, W.J. Driscoll, Fractional extraction of the lanthanides as their di-
+alkyl orthophosphates, J. Inorg. Nucl. Chem. 4 (1957) 334–343. https://doi.org/10.1016/0022-
+1902(57)80016-5. 
+[19] 
+Z. Kolarik, Review: Dissociation, self-association, and partition of monoacidic organophosphorus 
+extractants, Solvent Extr. Ion Exch. 28 (2010) 707–763. https://doi.org/10.1080/07366299.2010.515172. 
+[20] 
+D. Li, Development course of separating rare earths with acid phosphorus extractants: A critical review, J. 
+Rare Earths. 37 (2019) 468–486. https://doi.org/10.1016/j.jre.2018.07.016. 
+[21] 
+K. Ishida, S. Takeda, T. Takahashi, T. Sato, Extraction behaviors of rare earth elements in solvent 
+extraction with single and mixed extractant systems:  Extraction of rare earths by phosphoric acid esters 
+containing 
+bulky 
+alkyl 
+groups 
+II, 
+Shigen 
+Sozai. 
+111 
+(1995) 
+114–118. 
+https://doi.org/10.2473/shigentosozai.111.114. 
+[22] 
+M.P. Jensen, R. Chiarizia, J.S. Ulicki, B.D. Spindler, D.J. Murphy, M.M. Hossain, A. Roca-Sabio, A. de 
+Blas, T. Rodríguez-Blas, Solvent extraction separation of trivalent americium from curium and the 
+lanthanides, Solvent Extr. Ion Exch. 33 (2015) 329–345. https://doi.org/10.1080/07366299.2015.1046292. 
+[23] 
+Y. Liu, C. Zhao, Z. Liu, Y. Zhou, C. Jiao, M. Zhang, H. Hou, Y. Gao, H. He, G. Tian, Extraction and 
+stripping behaviors of 14 lanthanides from nitric acid medium by N,N’-dimethyl-N,N’-dioctyl 
+diglycolamide, J. Radioanal. Nucl. Chem. 325 (2020) 409–416. https://doi.org/10.1007/s10967-020-
+07242-1. 
+[24] 
+D. Stamberga, M.R. Healy, V.S. Bryantsev, C. Albisser, Y. Karslyan, B. Reinhart, A. Paulenova, M. 
+Foster, I. Popovs, K. Lyon, B.A. Moyer, S. Jansone-Popova, Structure activity relationship approach 
+toward the improved separation of rare-earth elements using diglycolamides, Inorg. Chem. 59 (2020) 
+17620–17630. https://doi.org/10.1021/acs.inorgchem.0c02861. 
+[25] 
+S.A. Ansari, P. Pathak, P.K. Mohapatra, V.K. Manchanda, Chemistry of diglycolamides: Promising 
+extractants 
+for 
+actinide 
+partitioning, 
+Chem. 
+Rev. 
+112 
+(2012) 
+1751–1772. 
+https://doi.org/10.1021/cr200002f. 
+[26] 
+H. Du, X. Peng, Y. Cui, G. Sun, Effect of diglycolamide ligands structure on extraction performance of 
+heavy rare earth ions, Solvent Extr. Res. Dev., Jpn. 27 (2020) 81–89. https://doi.org/10.15261/serdj.27.81. 
+[27] 
+Y. Sasaki, M. Matsumiya, M. Nakase, K. Takeshita, Extraction and separation between light and heavy 
+lanthanides by N,N,N’,N’-tetraoctyl-diglycolamide from organic acid, Chem. Lett. 49 (2020) 1216–1219. 
+https://doi.org/10.1246/CL.200431. 
+[28] 
+E.A. Mowafy, D. Mohamed, Extraction behavior of trivalent lanthanides from nitric acid medium by 
+selected structurally related diglycolamides as novel extractants, Sep. Purif. Technol. 128 (2014) 18–24. 
+https://doi.org/10.1016/j.seppur.2014.03.005. 
+[29] 
+E. Campbell, V.E. Holfeltz, G.B. Hall, K.L. Nash, G.J. Lumetta, T.G. Levitskaia, Extraction behavior of 
+Ln(III) ions by T2EHDGA/n-dodecane from nitric acid and sodium nitrate solutions, Solvent Extr. Ion 
+Exch. 36 (2018) 331–346. https://doi.org/10.1080/07366299.2018.1447261. 
+[30] 
+Y. Sasaki, Y. Sugo, K. Morita, K.L. Nash, The effect of alkyl substituents on actinide and lanthanide 
+extraction 
+by 
+diglycolamide 
+compounds, 
+Solvent 
+Extr. 
+Ion 
+Exch. 
+33 
+(2015) 
+625–641. 
+https://doi.org/10.1080/07366299.2015.1087209. 
+[31] 
+Z.X. Zhu, Y. Sasaki, H. Suzuki, S. Suzuki, T. Kimura, Cumulative study on solvent extraction of elements 
+by N,N,N′,N′-tetraoctyl-3-oxapentanediamide (TODGA) from nitric acid into n-dodecane, Anal. Chim. 
+Acta. 527 (2004) 163–168. https://doi.org/10.1016/j.aca.2004.09.023. 
+[32] 
+H. Narita, T. Yaita, K. Tamura, S. Tachimori, Study on the extraction of trivalent lanthanide ions with 
+N,N’-dimethyl-N,N’-diphenyl-malonamide and-diglycolamide, J. Radioanal. Nucl. Chem. 239 (1999) 
+381–384. https://doi.org/10.1007/BF02349516. 
+[33] 
+R. Flores, M.A. Momen, M.R. Healy, S. Jansone-Popova, K.L. Lyon, B. Reinhart, M.C. Cheshire, B.A. 
+Moyer, V.S. Bryantsev, The coordination chemistry and stoichiometry of extracted diglycolamide 
+complexes of lanthanides in extraction chromatography materials, Solvent Extr. Ion Exch. 40 (2022) 6–27. 
+https://doi.org/10.1080/07366299.2021.1956121. 

@@ -1,0 +1,34 @@
+Chapter 3 
+ 
+65 
+ 
+The information available in the literature thus indicates that the extraction behaviour 
+is strongly dependent on the nature of alkyl groups. Considering the advantages and 
+limitations of n-octyl group in TODGA, and 2-ethylhexyl- moiety in TEHDGA, the synthesis 
+of a new unsymmetrical diglycolamide, namely, N,N-di-2-ethylhexyl-N’,N’-di-octyl-3-oxa-
+pentane-1,5-diamide, 
+trivially 
+known 
+as 
+di-ethylhexyl-di-octyl-digylcolamide 
+(DEHDODGA) which will have better extraction properties with lower third phase formation 
+tendency is envisaged in the present study. This compound contains 2-ethylhexyl groups in 
+one arm, and the octyl groups in the other arm. It is realized that, the alkyl groups present in 
+DGAs studied for minor actinide partitioning are symmetrical i.e. all the alkyl groups 
+attached to the diglycolamide are structurally identical. For instance, in TODGA all alkyl 
+groups are octyl, and in TEHDGA it is 2-ethylhexyl moiety. Since the extraction and 
+stripping behavior of trivalents are strongly dependent on the structure and properties of alkyl 
+group attached, and thus the separations are unique to substituents. Moreover the hydrophilic 
+and lipophilic properties of DGA can be manipulated by varying substituents [19, 21]. In 
+view of these the extractant DEHDODGA is prepared to have the properties of both 
+TEHDGA, and TODGA, and expected to minimize the limitations of TEHDGA, and 
+TODGA. The structures of these reagents are shown in table 3.1.  
+The present chapter deals with the evaluation of DEHDODGA for the separation of 
+Ln(III) and An(III) from nitric acid medium. These studies include determination of 
+extractant (DEHDODGA) basicity, optimization of extractant concentration for the 
+extraction, investigation of third phase formation limits during the extraction, modification of 
+solvent composition to prevent third phase formation, extraction behavior of actinides, fission 
+products and other metal ions in the modified solvent, interference of these metal ions on the 
+extraction of trivalent metal ions, the influence of phase modifier on the extraction behavior 
+of metal ions, and the  development of stripping formulation for the quantitative back 
+extraction of trivalent metal ions from the loaded organic phase etc. 

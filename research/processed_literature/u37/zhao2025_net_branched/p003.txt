@@ -1,0 +1,73 @@
+aqueous and organic phases after reaching extraction equilibrium. All 
+data were obtained from three sets of parallel tests, and the relative 
+standard deviation (RSD) was below 5 %.
+2.3. Theoretical calculations
+To compare the ligand and coordination structures of ligands and 
+complexes from a molecular perspective, a series of DFT calculations 
+were performed using the Gaussian 16 program package[32–34]. The 
+widely used three-parameter hybridized generalized B3LYP formula was 
+employed for lanthanide complex calculations, yielding more reliable 
+results [24,35,36]. The ECP28MWB_SEG pseudopotential basis set was 
+used for Ln(III), while the 6-311G(d) polarization basis set was applied 
+to C, H, O, and N [37–39]. The complex structures were optimized at the 
+B3LYP/6-311G(d)/RECP level of theory in the gas phase. The ligands 
+were analyzed using Multiwfn software for electrostatic potential (ESP), 
+Mulliken charge, and soft and hard acid-base theory. The complexes 
+were examined for Mayer bond orders (MBOs) and quantum theory of 
+atoms in molecules (QTAIM) at bond critical points (BCPs) [40–44].
+3. Results and discussion
+3.1. Effect of nitric acid concentration
+The extraction reaction of Ln(III) with the DGA ligand is a neutral 
+process [45,46]. DGA ligands extract Ln(III) while extracting nitric acid 
+[47,48]. The extraction equilibrium are represented by equation (2) and 
+equation (3): 
+Ln3+
+aq + 3NO−
+3 aq + nLorg⇌Ln (NO3)3⋅nLorg
+(2) 
+H+
+aq + NO−
+3 aq + mLorg⇌HNO3⋅mLorg
+(3) 
+The extraction experiment was conducted at 25 ◦C, with the organic 
+phase being a 0.02 mol/L ligand diluted in 40/60 (v/v)% n-octanol/ 
+kerosene, with the aqueous phase being a 3 mmol/L Ln(III) nitrate so­
+lution, maintaining a ratio of 1:1 between the two phases.
+Fig. 4 shows that ligand LI (branched chain in the α-position) out­
+performs ligand LII (branched chain in the β-position) in extraction 
+performance. The distribution ratio of Ln(III) for both ligands increase 
+and then decrease with rising acidity, with optimal extraction at 3–4 
+mol/L. The results indicate that the LI (branched chain in the α-position) 
+were more efficient than ligand LII (branched chain at the β position). At 
+lower nitric acid concentrations, the extraction process in Eq. (2) moves 
+positively with increasing nitric acid concentration due to the combined 
+effects of mass action and NO3
+−
+salting-out, leading to an increased 
+partition ratio. However, under high acidity, the concentration of nitric 
+acid is much greater than that of Ln(III), and the extent to which Eq. (3)
+reaction proceeds is greater. This makes H+ competitive effect stronger 
+than NO3
+−
+salting-out effect, reversing the extraction direction and 
+causing a decrease in Ln(III) distribution ratio as nitric acid concentra­
+tion increases [49,50].
+Fig. 5 illustrates the extraction performance of Ln(III) by different 
+ligands at a 3 mol/L nitric acid concentration. The two ligands show 
+similar extraction performance for light Ln(III), but LI outperforms LII for 
+heavy lanthanides. Additionally, the distribution ratio of Ln(III) in­
+creases with the atomic number, consistent with other reports on 
+diglycolamides ligand of Ln(III) [20,51–55]. Lanthanides exhibit radius 
+contraction, which means the ionic radius of Ln(III) decreases as the 
+atomic number increases. This leads to higher electron density and 
+stronger electrostatic interactions between heavy Ln(III) ions and li­
+gands compared to light Ln(III) ions, resulting in different distribution 
+ratios for light and heavy Ln(III).
+Fig. 4. Effect of HNO3 concentration on the distribution ratios of Ln (III) by ligands in 40/60 (v/v) % n-octanol/kerosene (O:A = 1:1, [Ln (III)] = 3 mmol/L, [L] =
+0.02 mol/L).
+Fig. 5. The variation trend of DLn with atomic number of lanthanides 
+([Ln (III)]ini = 3 mmol/L,[HNO3]ini = 3 mol/L,[L] = 0.02 mol/L,O:A = 1:1,T 
+= 298K).
+C. Zhao et al.                                                                                                                                                                                                                                    
+Nuclear Engineering and Technology 57 (2025) 103379 
+3 

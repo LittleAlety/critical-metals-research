@@ -1,0 +1,53 @@
+Chapter 5 
+152 
+ 
+Table 5.4. Magnitude of slope obtained from the linear regression of the data obtained 
+for the extraction of Am(III) and Eu(III) as a function of HDEHDGA concentration. 
+Organic to aqueous phase ratio=1:1. 
+   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Figure 5.7. Variation in the DAm(III) and DEu(III) in a solution of 0.05 M HDEHDGA-
+D3DODGA/n-dodecane at 298 K with D3DODGA concentration. Aqueous phase: Nitric 
+acid spiked with 241Am or (152+154)Eu tracer. 
+ 
+[HNO3]/M 
+slope 
+Am(III) 
+Eu(III) 
+0.001 
+2.7 
+--* 
+0.01 
+3.0 
+3.1 
+0.1 
+1.4 
+1.5 
+0.5 
+0.74 
+0.8 
+1.0 
+0.58 
+--* 
+* could not be determined due to 
+complete extraction of Eu(III) 
+0.01
+0.1
+1
+10
+100
+1000
+DM(III)
+[D
+3DODGA]/M
+ Am(III), 0.5 M HNO3, slope =2
+ Eu(III), 0.5 M HNO3, slope =2
+ Am(III), 0.01 M HNO3
+ Eu(III), 0.01 M HNO3

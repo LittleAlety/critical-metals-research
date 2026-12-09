@@ -1,0 +1,1289 @@
+===== PAGE 1 =====
+1
+The Coordination Chemistry and Stoichiometry of Extracted Diglycolamide Complexes of 
+Lanthanides in Extraction Chromatography Materials 
+Ramedy Flores,*1 M. Abdul Momen,2† Mary R. Healy,2 Santa Jansone-Popova,2 Kevin L. Lyon,1 
+Benjamin Reinhart,3 Michael C. Cheshire,2‡ Bruce A. Moyer,2 and Vyacheslav S. Bryantsev*2
+1Aqueous Separations and Radiochemistry, Idaho National Laboratory, Idaho Falls, Idaho 83415, 
+United States
+2Chemical Sciences Division, Oak Ridge National Laboratory, Oak Ridge, Tennessee 37831, 
+United States
+3Advanced Photon Source, Argonne National Laboratory, Argonne, Illinois 60439, United States
+†Current Address: SHINE Medical Technologies, LLC, Janesville, Wisconsin 53545, United 
+States
+‡Current Address: Chevron, Energy Technology Company., Houston, Texas 77402, United 
+States
+*Corresponding Authors: bryantsevv@ornl.gov and ramedy.flores@inl.gov
+Abstract
+Industrial rare earth element (REE) separations predominantly utilize solvent extraction 
+processes tailored toward conventional resources such as bastnäsite, monazite, and ion 
+adsorption clays. Advances in diglycolamide (DGA) chemistry have shown effective extraction 
+characteristics for REE separations. However, limitations associated with traditional DGA 
+solvent extraction techniques, such as third-phase formation and gelling, have hindered 
+commercial viability. By supporting DGA extractants on porous resins such as polystyrene 
+divinyl benzene (PS-DVB), the desirable combination of solvent extraction selectivity and ease 
+of operation of sorbent columns can be achieved. To design a low-cost model for such solid-
+supported DGAs, extraction characteristics as influenced by the underlying coordination 
+
+===== PAGE 2 =====
+2
+chemistry must be explored to achieve efficient functional systems. Within this study, we report 
+novel DGA resin materials each incorporating one of the DGAs N,N,N’,N’-tetra-(1-octyl)-3-
+oxapentane-1,5-diamide (TODGA), N,N′-dimethyl-N,N′-dioctyl-3-oxapentane-1,5-diamide 
+(DMDODGA), and 2,2'-oxybis(1-(3-(((2-ethylhexyl)thio)methyl)-4-methylpyrrolidin-1-yl)ethan-
+1-one) (DEHPDGA). The affinity of DGAs across the lanthanide (Ln) series was evaluated for 
+both hydrochloric acid and nitric acid media with varying Ln feed concentrations to study 
+distribution ratios and loading characteristics. Focusing on dysprosium, extended X-Ray 
+Absorption Fine Structure (EXAFS) and density functional theory (DFT) calculations were also 
+utilized to explore coordination chemistry and their effects on ligand performance. The general 
+trend for both acid media resulted in DMDODGA having the highest extraction strength of all 
+three DGAs at varying acid concentrations. Coordination-chemistry analysis supported by 
+loading data, DFT calculations, and EXAFS results under forced loading conditions posited less 
+than the expected 3:1 ligand-to-metal coordination. 
+Introduction
+Rare earth elements (REE) are crucial to the production of manufactured components used in 
+clean-energy and national-security applications. [1]  Given the lack of diversity in their supply, 
+REE, which include the lanthanides (Ln) plus Sc and Y, are considered critical materials, [2] 
+motivating research to find technical solutions enhancing supply-chain security and resiliency.  
+In this regard, separation and purification of REE stand as one of the most significant technical 
+and environmental challenges in the REE supply chain, historically dominating the cost of 
+production. [3] The development of improved separation agents for REE thus continues to be a 
+challenging area for research. [4]  Because of the difficulty in separating the REE from ores and 
+
+===== PAGE 3 =====
+3
+from each other, the problem has even been identified as one of the "seven chemical separations 
+to change the world". [5] 
+Recent advances in diglycolamide (DGA) extraction chemistry have shown that this family of 
+extractants exhibits unique selectivity trends across the Ln series that may be exploited for 
+separations. [6]  DGA derivatives have been synthesized and tested with variations in aliphatic or 
+branched-chain alkyl substituents attached to the central 3-oxapentane-1,5-diamide moiety. [7] 
+REE extraction research using DGAs has largely focused on solvent extraction separations 
+relevant to traditional forms of hydrometallurgical processing from conventional sources such as 
+bastnäsite and monazite. [8] In past research, data confirmed the homoleptic [Ln(DGA)3]3+ inner-
+sphere cationic coordination complex in liquid-liquid extraction studies. [9] However, additional 
+liquid-liquid extraction studies have also suggested the complexation of three to four DGA 
+ligands in the extracted Ln complexes, [10, 11] thus making the exact mechanism of assembly and 
+number of DGA coordination of Ln difficult to understand. 
+Solid-support substrates impregnated with DGA derivatives offer an alternative opportunity to 
+exploit the unique extraction chemistry of DGAs as an Extraction Chromatography (EXC) 
+material.  Chromatography in general has been utilized in niche industrial applications, primarily 
+those in pharmaceutical, food and sugar, as well as the petrochemical industries. [12, 13] Although 
+applications vary based on the industry, chromatography remains a relatively expensive 
+separation technique compared to traditional forms of purification, such as distillation or 
+crystallization, and it has been primarily used for rare or high-value products such as active 
+pharmaceutical ingredients. [13]  Chromatographic materials developed for REE separations 
+include traditional ion exchange resins functionalized with chelation ligands like 
+ethylenediaminetetraacetic acid (EDTA), diethylenetriaminepentaacetic acid (DTPA), and 
+
+===== PAGE 4 =====
+4
+iminodiacetic acid (IDA), [14] all of which have been incorporated onto varying solid supports. 
+Limitations associated with operational pH range, material regeneration, and expensive elution 
+solvents hinder the applicability of such methodology. [15] To address these constraints and 
+improve cost feasibility, DGA-impregnated resins offer a low-cost/low-maintenance solution. 
+DGAs extract lanthanides on an “anion swing” basis, where REE extraction is favored by a high 
+concentration of anions [16] and stripping by a low concentration of anions. Thus, commercially 
+available reagents such as hydrochloric acid can be utilized to reduce operational expenses. 
+Additionally, commercially available unfunctionalized porous polystyrene divinyl benzene (PS-
+DVB) resin beads can be used as the solid support substrate for the DGAs, unlike the biopolymer 
+supports referenced earlier with cross-linked chelating ligands that often requires elaborate 
+synthesis. Such advantageous factors make EXC DGA resins attractive alternatives to more 
+traditional ion-exchange alternatives.
+The DGA-EXC approach incorporates the advantages of REE selectivity without having to 
+provide for the necessity in solvent extraction to make and break liquid-liquid dispersions.  
+Problems with dispersions that are avoided include entrainment losses, slow phase 
+disengagement, crud, and third-phase formation, not to mention equipment costs for mixing and 
+settling.  One chemical feature that could be adopted from industrial solvent extraction 
+techniques is the use of fully saturated loading conditions to selectively elute and facilitate REE 
+separation, sometimes known as the "crowding effect". [17] To fully enhance the separation and 
+selectivity of this methodology and adapt it to EXC requires a further understanding of the 
+extraction stoichiometry and nature of the coordination of the DGA-REE interaction as a 
+function of loading. DGA sorbent-capacity studies have been performed, postulating that the 
+extracted metal-ligand complex can be forced to adopt a stoichiometric ratio of one mole of 
+
+===== PAGE 5 =====
+5
+trivalent Ln to two moles of DGA ligand. [18] Such a stoichiometry was achieved with high Ln 
+loading using an aqueous excess of approximately 3 times the stoichiometric amount of the 
+extractant present, based on the initial assumption that DGAs coordinate to trivalent Ln at a 3:1 
+ligand-to-metal stoichiometric relationship. This result suggests that under varying loading 
+conditions, the stoichiometry and coordination chemistry of Ln complexation in the same system 
+can change from the aforementioned DGA:Ln mole ratio of 3–4 observed in liquid-liquid 
+extraction studies to 2:1 at much higher forced loading. 
+The objective of the present research aims to determine how Ln loading affects the coordination 
+chemistry, stoichiometry, and selectivity associated with the metal–ligand complex for DGA–
+EXC in an effort to fully optimize EXC methodology. Three DGAs were evaluated for this study 
+as shown in Figure 1.: N,N,N’,N’-tetra-(1-octyl)-3-oxapentane-1,5-diamide (TODGA), N,N′-
+dimethyl-N,N′-dioctyl-3-oxapentane-1,5-diamide (DMDODGA), and 2,2'-oxybis(1-(3-(((2-
+ethylhexyl)thio)methyl)-4-methylpyrrolidin-1-yl)ethan-1-one) (DEHPDGA). These choices 
+follow our earlier EXC work [18] using TODGA and DMDODGA, extending the study with 
+Extended X-Ray Absorption Fine Structure (EXAFS) spectroscopy and adding a novel DGA 
+bearing cyclized amides with likely consequences of steric effects on Ln binding. 
+Characterization of ligand and resin performance was conducted through a series of liquid-liquid 
+and EXC distribution experiments spanning the Ln series to compare selectivity patterns. 
+Choosing Dy for more focused studies, owing to its position at the onset of the plateau in affinity 
+across the Ln series and also to its critical importance in magnets, EXAFS and density functional 
+theory (DFT) calculations were pursued to further elucidate the metal coordination environment 
+and its impacts on Ln extraction and selectivity. 
+
+===== PAGE 6 =====
+6
+Figure 1. TODGA, DMDODGA, and DEHPDGA extractants.
+Methods Section
+Materials. TODGA (>97% purity) and DMDODGA (>97% purity) were purchased from 
+Marshallton Research Laboratories, Inc. (King, NC). DEHPDGA (>97% purity) was synthesized 
+and isolated according to the method described in Supporting Information (SI) document. 
+ULTREX® II UltraPure Reagent Grade nitric acid (HNO3), hydrochloric acid (HCl), and HPLC 
+grade methanol (CH3OH) were obtained from Fisher Scientific (Waltham, MA).  Isopar-L and 
+Exxal-13 were obtained from Univar (Salt Lake City, UT). Metal ion solutions were prepared in 
+nitric acid or in hydrochloric acid (Ce, Dy, Er, Eu, Gd, Ho, La, Lu, Nd, Pr, Sm, Sr, Tb, Tm, Yb) 
+(Fisher Scientific). All water was obtained from a Milli-Q2 system and exhibited a specific 
+resistance of at least 18 MΩ-cm.
+Amberchrom CG-71m resin (50-100 μm diameter beads of porous poly(methyl methacrylate)) 
+was obtained from Rohm & Haas (Philadelphia, PA). ACS Reagent grade methanol (CH3OH) 
+and 2-propanol (C3H8O) were purchased from Sigma Aldrich (St. Louis, MO). Dysprosium 
+oxide (Dy2O3, 99.99%) was purchased from Pangea International (Shanghai, China). ACS 
+Reagent grade nitric acid (70%) and hydrochloric acid (37%) were purchased from GFS 
+Chemical (Powell, OH).
+O
+N
+O
+N
+O
+O
+N
+O
+N
+O
+S
+S
+O
+N
+O
+N
+O
+DEHPDGA
+TODGA
+DMDODGA
+
+===== PAGE 7 =====
+7
+Solvent Extraction Preparation. A 750 μL aqueous phase consisting of 7 mM Ln(III) (0.5 mM 
+of each Ln(III)) in 3 M HCl was contacted with an equal volume of organic phase containing 0.1 
+M DGA in Isopar-L with 30 vol% Exxal-13 that was pre-equilibrated with 3 M HCl. The two 
+phases were contacted at a 1:1 ratio of organic/aqueous by end-over-end rotation in individual 
+1.8 mL capacity snap-top Eppendorf tubes mounted on a rotating wheel in a constant-
+temperature air box set at 25.5°C ± 0.5°C. Contacts were performed in triplicate, each with a 
+contact time of 1 h. Following contacting, the triplicate samples were subjected to centrifugation 
+at 1811  g for two minutes at 20°C to separate the phases. Each triplicate was then subsampled, 
+transferring 500 μL aliquots of the aqueous phases to individual polypropylene tubes containing 
+2.5 mL of 4% HNO3 for analysis.  Thermo Scientific Inductively Coupled Plasma Optical 
+Emission Spectrometry (ICP-OES) iCAP 7000 Series was used to determine the aqueous-phase 
+Ln concentrations before and after extraction. Two samples of the initial Ln solution were also 
+prepared for the analysis; 500 μL aliquots were transferred for analysis to individual 
+polypropylene tubes containing 2.5 mL of 4% HNO3. Distribution ratios D, defined as 
+[M]org/[M]aq, where [M]org and [M]aq are respectively the concentrations of the desired Ln in the 
+organic and aqueous phases. Values of [M]org were calculated by mass balance as measured by 
+the difference in aqueous-phase Ln concentration pre- and post-extraction.  Separation factors 
+(SF = DLn1/DLn2), the comparison of extraction selectivity for two analytes, are calculated 
+according to ratio of the respective distribution ratios.
+EXC Aqueous Feed Solution Preparation. Four aqueous feed solutions were prepared to test the 
+two acid media at different Dy concentrations including 615 mM Dy in 3 M HCl, 9.23 mM Dy in 
+
+===== PAGE 8 =====
+8
+3 M HCl, .615 mM Dy in 3 M HNO3, and 9.23 mM Dy in 3 M HNO3.  All feed solutions were 
+prepared by dissolving known masses of dysprosium oxide in concentrated acid and diluting to 
+the desired final volume with 18 MΩ nanopure water.
+Synthesis of EXC Materials.  The EXC material was synthesized using a general procedure 
+described in previous work.[18] To determine the actual mass of the resin within the slurry, three 
+known volumes of the slurry were pipetted and dried overnight at 80°C in an oven. The dry mass 
+of each sample was correlated to the slurry volume. For detailed information to determine the 
+corresponding dry resin mass to slurry volume, please see supporting information section.
+EXC Batch Equilibrium Testing.  A corresponding slurry volume, which equated to 100 mg of 
+dry resin, was placed in a 20 mL borosilicate culture tube and contacted with 6 mL of the Dy 
+containing acid solutions at the varying concentrations. Mixing of the resin with the feed solution 
+was performed by rotating the tubes at 30 rpm for 2 h at 23°C on a rotary wheel mixer. The 
+aqueous phase was then filtered using a 0.45-m polytetrafluoroethylene (PTFE) syringe filter to 
+remove any resin particles and transferred to a 20 mL scintillation vial. The aqueous sample 
+concentrations for Dy were determined using ICP by an independent analytical laboratory. On 
+the basis of the initial and final REE concentration of a measured aliquot of this aqueous phase, 
+the weight distribution ratio (Dw) of the metal ion was calculated from the following equation:
+Dw = [(A0 – Af)/Af] (V/w)
+Here, A0 and Af represent the aqueous-phase concentration (mM) before and after equilibration, 
+respectively, w is the resin mass (g), and V is the volume of the aqueous phase (mL).
+Metal ion solutions for Ln metal extraction performance were prepared from 7–70 mM in HCl and 
+HNO3 containing Ce, Dy, Er, Eu, Gd, Ho, La, Lu, Nd, Pr, Sm, Sr, Tb, Tm, and Yb. Preparation of 
+these standards and determination of Dw values were according to previously described work. [18]
+
+===== PAGE 9 =====
+9
+Sample preparation for EXAFS experiments: EXC resin samples from the batch equilibrium 
+testing were also prepared for EXAFS analysis by drying overnight in an oven at 80°C.  Dry resin 
+samples were gently stirred with a glass rod to break up aggregates.  The dry resin was pipetted to 
+fill the annular space of a 0.24" ID  0.465" OD size Teflon washer laid on 0.0025" thick Kapton 
+tape.  The resin-filled washer was then sealed with Kapton tape on the reverse side, producing an 
+encapsulated dry resin sample suitable for EXAFS.
+Extended X-ray absorption fine structure measurements and data interpretation. Collection of 
+EXAFS data was conducted using the procedure reported previously in our publications. [19] For 
+detailed information, refer to the Supporting Information (SI) document.
+Density functional theory calculations. All DFT calculations were performed using the VASP 
+suite of software. [20, 21, 22, 23] The valence electronic states were expanded in a basis of plane waves, 
+and the core-valence interactions were described using the projector augmented-wave (PAW) 
+method. [24, 25] Non-spin-polarized calculations were carried out, wherein the Dy 4f orbitals were 
+included in the core. A 500 eV cutoff was used, along with the Perdew-Burke-Ernzerhof (PBE) 
+generalized-gradient-approximation (GGA) functional to describe exchange—correlation 
+interactions [26, 27] and Grimme’s D3 method [28] to account for van der Waals interactions. The 
+self-consistent-field (SCF) convergence threshold was set to 10−5 eV, and geometry optimizations 
+were deemed converged when the forces on all atoms fell below 0.01 eV Å−1. All DFT calculations 
+were conducted on the 3:1 ligand:Dy3+ complexes placed in a periodic 35  35  35 Å box. An 
+additional neutralizing background charge was applied to ensure charge neutrality. Each complex 
+was built by extending aliphatic chains in the crystal structure of the homoleptic [Ln(TMDGA)3]3+ 
+complexes [29] and exploring different placement of hydrophobic chains within a complex to 
+sample several input structures for geometry optimization.
+
+===== PAGE 10 =====
+10
+Results and Discussion
+Solvent Extraction. 
+Figure 2. Extraction of 0.5 mM LnCl3 (each) from 3 M HCl using 0.1 M DGA in Isopar-L with 
+30 vol% Exxal-13 at 25°C (O:A = 1:1, contact time = 1 h).
+As shown in Figure 2, liquid-liquid extraction results at relatively low loading indicate that 
+DMDODGA and DEHPDGA outperform TODGA in affinity for REEs. The general trend across 
+the Ln series shows a steep upward slope for light rare earths, which is indicative of promising 
+resolution and separation for individual elements. However, for mid and heavy Ln, the trend 
+starts to plateau, implying poor intra-Ln separation at this end of the series. 
+-2
+-1.5
+-1
+-0.5
+0
+0.5
+1
+1.5
+2
+2.5
+3
+3.5
+La Ce Pr Nd Pm Sm Eu Gd Tb Dy Ho Er Tm Yb Lu
+TODGA
+DMDODGA
+DEHPDGA
+logD
+
+===== PAGE 11 =====
+11
+The behavioral patterns for TODGA shown in Figure 2 have been qualitatively interpreted in 
+terms of steric interactions affecting the structure in the first coordination sphere and surrounding 
+alkane sheath. [9, 16, 30] Under these conditions of low loading, the 3:1 DGA: Ln stoichiometry 
+prevails at least in the case of TODGA, consistent with EXAFS, molecular modeling, and 
+distribution slope analysis. Across the light REE, the Ln–O distances decrease as the DGA 
+ligands crowd inward with decreasing Ln3+ ionic radius. This crowding-in ceases midway 
+through the series at about Gd, corresponding to the onset of the plateau behavior. The decreased 
+steric hindrance of DMDODGA and DEHPDGA relative to the four long chains of TODGA is 
+thought to allow tighter coordination and closer approach of the anions, thereby accounting for 
+the increased overall affinities. 
+Extraction Performance of the Resins at Stoichiometric Concentration of Lanthanides. Resin 
+extraction performance was evaluated by contacting with REE feed solutions corresponding to a 
+stoichiometric ratio of 1 mole Ln to 3 mole DGA (~7 mM), at 1 M and 3 M HCl as shown in 
+Figure 3. The initial aqueous solutions contained similar number of moles of Ln mixed together 
+each for a total of 7mM at the designated HCl concentration. DGA resin masses and contact 
+volumes were performed as in previous work. [18] By reference to the liquid-liquid extraction 
+behavior shown in Figure 2, a much wider range of affinities is evident. DMDODGA is by far 
+the strongest, which reflects not only its stronger inherent strength on the basis of equal 
+extractant molarities, but its higher capacity on the basis of equal DGA masses on the resins and 
+the much lower molecular weight of DMDODGA. Increasing the HCl concentration from 1 to 3 
+M increases the affinity of both DMDODGA and TODGA, consistent with an anion-swing 
+driving extraction mechanism. Anomalously, the affinity shown by DEHPDGA is much less at 3 
+M HCl as compared with that at 1 M HCl, which we suspect from observations made in the 
+
+===== PAGE 12 =====
+12
+course of the EXAFS study (see below) may be due to formation of a solid precipitate in the 
+resin. 
+Figure 3.  Extraction of Ln from 1 M HCl (left) and 3 M HCl (right) in stoichiometric capacity 
+of TODGA (filled circle), DMDODGA (filled diamond), and DEHPDGA (filled triangle) resins. 
+Quantitative extraction (black solid lines at the top of the plots) indicates >99.9% uptake. Points 
+exceeding quantitative extraction represent actual values or the analytical lower limit.
+Extraction Performance of the Resins at Stoichiometric Excess Concentration of Ln. When 
+contacted with excess Ln (~70 mM), the DGA ligands preferentially extract heavy Ln over light 
+Ln. The extraction of Ln by DGA resins was performed using a 1:1 DGA:Ln mole ratio. Results 
+are shown in Figures 4 and 5. The figures clearly show that forced loading tends to level the 
+affinities displayed by the three DGA extractants. The DMDODGA resin extracts Ln, especially 
+mid to heavy Ln, more strongly than the other resins, again expected on the basis of its greater 
+1
+10
+100
+1000
+10000
+TODGA
+DMDODGA
+EHPDGA
+La Ce Pr Nd Pm Sm Eu Gd Tb Dy Ho Er Tm Yb Lu
+D w , Ln
+Quantitative Extraction
+1
+10
+100
+1000
+10000
+TODGA
+DMDODGA
+EHPDGA
+La Ce Pr Nd Pm Sm Eu Gd Tb Dy Ho Er Tm Yb Lu
+Quantitative Extraction 
+3 M HCl 
+1 M HCl
+DEHPDGA 
+DEHPDGA
+
+===== PAGE 13 =====
+13
+capacity on the resin. In addition, the extraction of Ln from HNO3 media is higher than that of 
+HCl for all three DGA resins. In 1 M HNO3, light Ln are extracted more strongly by DEHPDGA 
+and heavy Ln are extracted more strongly by TODGA. Whereas, in 3 M HNO3 DEHPDGA 
+displays worse extraction behavior than TODGA. In HCl, a trend similar to the stoichiometric 
+contact was observed, where the DEHPDGA resin extracts Ln higher at 1 M HCl and lower at 3 
+M HCl than TODGA resin. 
+Figure 4. Extraction of Ln from 1 M HNO3 (left) and 3 M HNO3 (right) in excess of 
+stoichiometric capacity of TODGA (filled circle), DMDODGA (filled diamond), and 
+DEHPDGA (filled triangle) resins.
+1
+10
+100
+1000
+10000
+TODGA
+DMDODGA
+EHPDGA
+La Ce Pr Nd Pm Sm Eu Gd Tb Dy Ho Er Tm Yb Lu
+D w,Ln
+1
+10
+100
+1000
+10000
+TODGA
+DMDODGA
+EHPDGA
+La Ce Pr Nd Pm Sm Eu Gd Tb Dy Ho Er Tm Yb Lu 
+3 M HNO 3 
+1 M HNO 3
+DEHPDGA 
+DEHPDGA
+
+===== PAGE 14 =====
+14
+Figure 5. Extraction of Ln from 1 M HCl (left) and 3 M HCl (right) in excess of stoichiometric 
+capacity of TODGA (filled circle), DMDODGA (filled diamond), and DEHPDGA (filled 
+triangle) resins.
+Resin Loading Studies for Dy. The performance of each DGA ligand was assessed using the 
+weight distribution, extraction efficiencies, and theoretical loading capacity for Dy. Table 1 
+displays the weight distribution (Dw) values obtained for each ligand in HNO3 as well as DGA 
+loading ratios and extraction efficiency data. Molar loading is calculated according to two 
+respective DGA:Dy mole ratios, 3:1 and 2:1, in the last two columns.
+Table 1: Weight distribution, extraction efficiency, and DGA loading comparison obtained from 
+the extraction of Dy in 3 M HNO3 by TODGA, DMDODGA, and DEHPDGA.
+1
+10
+100
+1000
+10000
+TODGA
+DMDODGA
+EHPDGA
+1
+10
+100
+1000
+10000
+TODGA
+DMDODGA
+EHPDGA
+1 M HCl 
+3 M HCl
+D w,Ln
+La Ce Pr Nd Pm Sm Eu Gd Tb Dy Ho Er Tm Yb Lu 
+La Ce Pr Nd Pm Sm Eu Gd Tb Dy Ho Er Tm Yb Lu
+DEHPDGA 
+DEHPDGA
+
+===== PAGE 15 =====
+15
+DGA Resin and Contact 
+Concentration
+Dw
+% Extraction
+% DGA loading 
+based on 3:1 
+DGA:Dy Mole 
+Ratio
+% DGA loading
+Based on 2:1 
+DGA:Dy Mole 
+Ratio
+DEHPDGA 0.615 mM Dy
+1,751,000 
+99.99%
+15.3%
+10.2%
+DEHPDGA 9.23 mM Dy 
+51.03
+39.0%
+89.4%
+59.6%
+TODGA 0.615 mM Dy
+4,199,000
+99.99%
+15.1%
+10.0%
+TODGA 9.23 mM Dy
+181.4
+67.2%
+151%
+101%
+DMDODGA 0.615 mM Dy
+40,290,000
+99.999%
+10.0%
+6.60%
+DMDODGA 9.23 mM Dy
+4,144.0
+98.2%
+147%
+97.9%
+DMDODGA produced the greatest weight distribution values, followed by TODGA and lastly, 
+DEHPDGA. As expected, Dw values were greater at the lower Dy concentrations than that of the 
+higher concentrations. Ligand characteristics such as rare earth loading and molecular geometry 
+associated specifically with DMDODGA and DEHPDGA may have attributed to these varying 
+Dw results. DMDODGA’s molecular mass is significantly lower than that of TODGA and 
+DEHPDGA (385 g/mol vs 581g/mol and 585 g/mol, respectively), resulting in a higher molar 
+loading based on the 40 wt% DGA by mass in the resin. Previous studies examined DGA 
+molecular geometry and how it affects steric strain and coordination energies in Ln complexation 
+in liquid-liquid extraction. [16] Sasaki et. al., [7] reported the effects of alkyl substituents on DGA 
+Ln extraction from nitric acid. The results posit that DGAs with the shortest alkyl chains exhibit 
+the highest distribution ratios, while DGAs with branched chain substituents such as N,N,N’,N’-
+tetra-2-ethylhexyl diglycolamide (T2EHDGA) exhibit lower distribution ratios. Sengupta et. al., 
+
+===== PAGE 16 =====
+16
+[31] further corroborated these findings, reporting that increasing the alkyl chain length decreases 
+extraction efficiency. Furthermore, they postulated that T2EHDGA’s N,N’-alkyl substituents 
+cause significant steric crowding around the binding site, thus suppressing distribution ratios. 
+DMDODGA’s molecular architecture associated with its methyl group positioned adjacent to the 
+DGA binding site may contribute to the strong extraction characteristics of the ligand by causing 
+less steric hindrance for binding, as theorized by Sasaki et. al. [7] In contrast, DEHPDGA’s 
+functional groups, such as the heterocylic amine and branched chained hydrocarbon groups offer 
+an opposite effect, resulting in potential increased steric hindrance, as per Sengupta’s research. 
+The extraction efficiencies for all three resins at the lower Dy concentration resulted in 100% 
+extraction as shown in Table 1. For the two stronger extractants, complete saturation was 
+achieved at the higher Dy concentrations. This suggests that at excess metal concentration, 
+DMDODGA and TODGA load at a stoichiometric 2:1 ligand-to-metal ratio under forcing 
+conditions. 
+The general trend in ligand performance where DMDODGA produced the highest extraction 
+results, followed by TODGA and lastly DEHPDGA was not observed during the 3 M HCl batch 
+equilibrium testing. Although, DMDODGA remained the stronger extractant, TODGA and 
+DEHPDGA’s results were contrary to that of the HNO3 studies. Table 2 displays the weight 
+distribution (Dw) obtained for each ligand in HCl as well as DGA loading ratio’s and extraction 
+efficiency data.
+Table 2. Weight distribution, extraction efficiency, and DGA loading comparison for TODGA, 
+DMDODGA, and DEHPDGA extraction of Dy 3 M HCl.
+
+===== PAGE 17 =====
+17
+DGA Resin and Contact 
+Concentration
+Dw
+% 
+Extraction
+% DGA loading 
+based on 3:1 
+DGA:Dy Mole 
+Ratio
+% DGA loading
+Based on 2:1 
+DGA:Dy Mole 
+Ratio
+DEHPDGA 0.615 mM Dy
+134,200
+99.94%
+15.5%
+10.3%
+DEHPDGA 9.23 mM Dy 
+64.00
+44.5%
+100%
+67.1%
+TODGA 0.615 mM Dy
+91,020
+99.90%
+15.3%
+10.2%
+TODGA 9.23 mM Dy
+40.66
+31.4%
+70.1%
+46.7%
+DMDODGA 0.615 mM Dy
+1,273,000
+99.99%
+10.1%
+6.7%
+DMDODGA 9.23 mM Dy
+3,586
+97.9%
+144%
+96.2%
+Consistent with the HNO3 test results, DMDODGA was the strongest extractant among the three 
+in 3 M HCl media. TODGA and DEHPDGA performed similarly to one another, with 
+DEHPDGA achieving slightly higher extraction values. The results for the 3 M HCl testing for 
+TODGA and DEHPDGA contrasted that of the HNO3 tests discussed earlier, but were consistent 
+with solvent extraction studies, where DEHPDGA outperformed TODGA for extraction from 3 
+M HCl (Figure 2). One notable physical observation occurred during the experiment when the 
+resins and feed solutions were subjected to thorough mixing on a rotary wheel mixer. Upon 
+initial feed contact, clustered masses of resin formed. This phenomenon was not observed with 
+the HNO3 tests and may be a limitation associated with HCl. Additionally, as the mixing 
+progressed, larger masses formed, which may have inhibited optimal mass transfer and thus Dy 
+extraction. Excluding the TODGA Dw results, it could also be observed that testing performed 
+with HNO3 resulted in higher weight distribution values than those of HCl. 
+
+===== PAGE 18 =====
+18
+At the lower HNO3 Dy concentrations, DMDODGA achieved approximately a 30-fold increase 
+in the Dw, while DEHPDGA achieved a 13-fold increase as compared to their HCl counterpart.  
+The resin performance results obtained with HCl versus that of HNO3 differ significantly from 
+an extraction efficiency and loading perspective as well. This result is in agreement with 
+published literature that DGAs extract trivalent Ln much more strongly from nitric acid media as 
+opposed to hydrochloric acid media.
+DFT calculations. Previous [9, 16, 29, 32, 33] crystallographic studies and EXAFS measurements of 
+organic extractive solutions under low metal loading conditions are indicative of the persistence 
+of the homoleptic inner-sphere [Ln(DGA)3]3+ species across the Ln series. Striking similarity of 
+the EXAFS and the Fourier transform (FT-EXAFS) data among the three DGA ligands at low 
+Dy3+ loading (see below) strongly suggest that the same inner-sphere [Dy(DGA)3]3+ complexes 
+prevail in solid support substrates impregnated with different DGA ligands. We used the PBE-D3 
+flavor [26, 27, 28] of periodic DFT calculations to optimize [Dy(DGA)3]3+ complexes with untruncated 
+DEHPDGA, TODGA, and DMDODGA ligands, the structures of which are depicted in Figure 6. 
+Correlation lengths between the Dy3+ cation and four types of near-neighbor atoms < 3.6 Å are 
+shown in Table 3. Consistent with the EXAFS measurements, very similar bond distances with 
+amide and ether oxygen atoms are observed for all 3:1 complexes. A clear correlation between the 
+inner-sphere bond distances and extraction performance of the resins was not found, suggesting 
+that the stability of the outer-sphere ion clusters in the nonpolar environment plays a pivotal role 
+in determining ligand extraction strength. [30]
+
+===== PAGE 19 =====
+19
+Figure 6. Structures of the homoleptic [Dy(DGA)3]3+ complexes optimized in the gas phase. Bond 
+distances to Dy3+ are shown as thin dashed lines. 
+Table 3. Average bond and interatomic distance (Å) in DGA-Dy complexes optimized in the gas 
+phase.a
+Complex
+Dy–Oa
+Dy–Oe
+Dy–Ca
+Dy–Ce
+Dy–Owater
+[Dy(DEHPDGA)3]3+
+[Dy(TODGA)3]3+
+[Dy(DMDODGA)3]3+
+[Dy(DMDODGA)2(H2O)3]3+
+[Dy(DMDODGA)2(H2O)2]3+
+[Dy(DMDODGA)2]3+
+2.346
+2.341
+2.354
+2.320
+2.297
+2.216
+2.534
+2.529
+2.519
+2.476
+2.449
+2.413
+3.282
+3.297
+3.302
+3.269
+3.247
+3.190
+3.513
+3.515
+3.510
+3.468
+3.443
+3.407
+2.526
+2.420
+a Subscripts indicate amide (a), ether (e), or water (water) oxygen atoms.
+While the stoichiometry and coordination of extracted complexes at stoichiometric (3:1) and lower 
+ratio of trivalent Ln with DGA ligands is now better understood, the composition of the complexes 
+[Dy(DEHPDGA)3]3+
+[Dy(TODGA)3]3+
+[Dy(DMDODGA)3]3+
+
+===== PAGE 20 =====
+20
+formed at excess concentration of Ln is an important question. To corroborate our EXAFS 
+analysis, as detailed below, DFT calculations were performed for complexes with 2:1 ligand-to-
+metal ratio containing three, two, and no water molecules. The number of coordinating water 
+molecules in Ln aqua ions changes continuously from nine to eight across the Ln series. [34, 35]  It 
+is expected that a similar trend in coordination number will persist for complexes with two neutral 
+DGA ligands, though it is hard to determine the exact number of water molecules or reliable free 
+energy differences between the extractant complexes formed with DGA resins and variable 
+number of water molecules. Exemplified for DMDODGA, Table 5 shows by how much the 
+average computed bond and interatomic distances shorten by replacing one ligand with three water 
+molecules and decreasing the number of water molecules in the primary coordination shell. The 
+validity of these structural models will be assessed by comparing the changes in the near-neighbor 
+atom distances between 3:1 and 2:1 DGA-to-Dy complexes to the metrics obtained by EXAFS at 
+low and high Dy loading.
+EXAFS analysis. EXAFS spectroscopy is one of the few techniques that can directly probe metal 
+ion coordination structure in complex environments with no long-range order. However, being a 
+local-structure probe method, EXAFS has only weak sensitivity to the back-scattering atoms 
+located in the outer coordination shell. Consequently, the choice of either three tridentate DGA 
+ligand or two DGA ligands and three water molecules in the primary shell is not expected to 
+significantly impact the EXAFS metrics and result in unambiguous discrimination between these 
+two cases. Therefore, it was decided to dry resin samples overnight at 80oC to remove some water 
+that might reside in the primary shell, which would have a larger effect on the metrics for 
+coordination number and bond distances obtained from EXAFS fitting. One drawback of this 
+approach is that resin samples with different affinity for water will be losing water at different 
+
+===== PAGE 21 =====
+21
+rates, and this process might be far from complete. In essence, this methodology can provide an 
+upper bound of a number of coordinating DGA ligands or coordination number, including the 
+ligands, but excluding water molecules.       
+L3-edge EXAFS measurements were employed previously to obtain quantitative information on 
+Ln(III) coordination with TODGA, both in the solid state and in solution of aliphatic organic 
+solvents. These previous studies employed a three-shell Oa/e,Ca,Ce model to account for main 
+features in the FT-EXAFS spectrum, in which a major peak is due to amido (Oa) and ether (Oe) 
+oxygens and the minor oscillations are from the alpha and beta carbon atoms connected to amido 
+and ether oxygens, respectively. We found in the current work that the goodness of the fit can be 
+improved >60% without increasing the number of fitting parameters associated with separate 
+amido Oa and ether Oe donor contributions but imposing the same Debye-Waller factors for these 
+shells. Each model for samples with low Dy loading used fixed coordination numbers consistent 
+with a homoleptic [Dy(DGA)3]3+ complex, but floated the remaining variable, which are shown in 
+Tables 4 and 5 for extraction from 3 M HCl and 3 M HNO3, respectively. The experimental and 
+fitted Eu-L3 k3(k) EXAFS and corresponding Fourier transforms for all studied systems are 
+shown in Figures 7–9. Due to the presence of a diffraction peak for DEHPDGA resins with high 
+Dy loading, the k-range is more limited for these systems, resulting in larger uncertainties of the 
+fitting parameters. Importantly, truncating kmax from 12.0 to 9.5 Å-1 had little to no effect on the 
+fitting parameters for DEHPDGA samples with low Dy loading (Table S1), but resulting in higher 
+uncertanties. The presence of the diffraction peak suggests precipitation of a solid on the resin, and 
+since this peak was only observed for the case of 3 M HCl in Figure 3, it may explain the surprising 
+drop in affinity observed for DEHPDGA relative to TODGA.
+
+===== PAGE 22 =====
+22
+Table 4.  Metrics from the Dy L3-edge EXAFS data fitting using the four-shell Oa,Oe,Ca,Ce model 
+for homoleptic [Dy(DGA)n]3+ complexes extracted from 3 M HCl.a   
+DEHPDGA
+TODGA
+DMDODGA
+Parameters
+low Dy3+
+high Dy3+
+low Dy3+
+high Dy3+
+low Dy3+
+high Dy3+
+CN (Oa+Oe)
+So2
+E(0), eV
+r(Eu-Oa), Å
+r(Eu-Oe), Å
+r(Eu-Ca), Å
+r(Eu-Ce), Å
+O, Å2
+C, Å2
+9.0(6)
+1.171(76)
+8.6(10)
+2.375(10)
+2.53(3)
+3.25(3)
+3.44(3)
+0.0040(17)
+0.0047(28)
+8.2(8)
+1.171(109)
+8.4(15)
+2.373(12)
+2.52(5)
+3.23(4)
+3.42(4)
+0.0037(33)
+0.0025(37)
+9.0(7)
+1.231(90)
+8.5(9)
+2.374(8)
+2.50(3)
+3.26(2)
+3.45(2)
+0.0056(21)
+0.0037(26)
+9.0(6)
+1.231(78)
+8.9(6)
+2.365(8)
+2.48(2)
+3.27(2)
+3.47(2)
+0.0048(10)
+0.0056(21)
+9.0(6)
+1.225(79)
+8.8(7)
+2.374(8)
+2.52(2)
+3.27(2)
+3.46(2)
+0.0047(13)
+0.0033(22)
+6.9(4)
+1.225(79)
+9.0(8)
+2.370(8)
+2.51(2)
+3.24(2)
+3.44(3)
+0.0045(13)
+0.0071(31)
+a The coordination numbers for Oa, Oe, Ca, and Ce were fixed at 6, 3, 6, and 6 for samples at low 
+Dy3+ loading (615 mM). Coordination numbers at high (9.23 mM) Dy3+ loading were obtained 
+assuming the same amplitude reduction factors, So2, at low and high Dy3+ loading. Fitting of the 
+EXAFS data for DEHPDGA was done over a range of 3 to 9.5 Å
+−1 and for TODGA and 
+DMDODGA over a range of 3 to 12.0 Å
+−1.
+Table 5.  Metrics from the Dy L3-edge EXAFS data fitting using the four-shell Oa,Oe,Ca,Ce model 
+for homoleptic [Dy(DGA)n]3+ complexes extracted from 3 M HNO3.a    
+DEHPDGA
+TODGA
+DMDODGA
+Parameters
+low Dy3+
+high Dy3+
+low Dy3+
+high Dy3+
+low Dy3+
+high Dy3+
+
+===== PAGE 23 =====
+23
+CN (Oa+Oe)
+So2
+E(0), eV
+r(Eu-Oa), Å
+r(Eu-Oe), Å
+r(Eu-Ca), Å
+r(Eu-Ce), Å
+O, Å2
+C, Å2
+9.0(7)
+1.190(88)
+8.0(12)
+2.369(9)
+2.51(4)
+3.23(3)
+3.42(3)
+0.0049(26)
+0.0051(31)
+8.3(12)
+1.190(174)
+8.7(21)
+2.375(23)
+2.54(6)
+3.25(6)
+3.44(7)
+0.0046(32)
+0.0075(69)
+9.0(5)
+1.229(71)
+8.7(6)
+2.371(7)
+2.52(2)
+3.26(2)
+3.46(2)
+0.0044(11)
+0.0041(22)
+6.8(4)
+1.229(75)
+8.8(7)
+2.369(7)
+2.51(2)
+3.25(2)
+3.45(2)
+0.0047(13)
+0.0052(25)
+9.0(5)
+1.177(66)
+9.0(6)
+2.372(7)
+2.54(2)
+3.27(2)
+3.46(2)
+0.0034(8)
+0.0042(21)
+6.1(4)
+1.177(79)
+9.2(8)
+2.367(8)
+2.51(2)
+3.24(2)
+3.43(2)
+0.0042(14)
+0.0049(29)
+aThe coordination numbers for Oa, Oe, Ca, and Ce were fixed at 6, 3, 6, and 6 for samples at low 
+Dy3+ loading (615 mM). Coordination numbers at high (9.23 mM) Dy3+ loading were obtained 
+assuming the same amplitude reduction factors, So2, at low and high Dy3+ loading. Fitting of the 
+EXAFS data for DEHPDGA was done over a range of 3 to 9.5 Å
+−1 and for TODGA and 
+DMDODGA over a range of 3 to 12.0 Å
+−1.
+
+===== PAGE 24 =====
+24
+Figure 7. Dy L3-edge k3c(k) EXAFS data (a,c) and the corresponding Fourier transforms (b,d) of 
+dry TODGA resin used to extract Dy from 3 M HCl (a,b) and 3 M HNO3 (c,d). In all panels, the 
+experimental data are shown as continuous lines and the fits to the k3(k) EXAFS as well as the 
+Fourier transforms of the fits are shown as dashed lines. Low and high Dy loading data are 
+marked as LL and HL and shown in blue and red color, respectively. 
+The main EXAFS oscillations and the main three peaks in the FT-EXAFS spectra are similar for 
+all DGA resins after extraction at low Dy loading, as presented in Figure S1 of Supporting 
+Information for the chloride system. This suggests that under low metal-loading conditions three 
+different DGA ligands coordinate in a similar fashion, as that previously found for 
+[Ln(TODGA)3]3+. The results of the EXAFS fitting further indicate that there are only minor 
+differences in the metrics obtained for three ligands. The Dy–Oa and Dy–Oe bond distances fall in 
+
+===== PAGE 25 =====
+25
+the ranges of 2.369–2.375 Å and 2.50–2.54 Å, respectively. This is in excellent agreement with 
+the DFT calculations that underestimate the Dy–Oa bond lengths by 0.02–0.03 Å and yield the 
+Dy–Oe bond lengths that fall into the experimental range (Table 4). Furthermore, relative positions 
+and intensities of the first three peaks in the FT-EXAFS are similar for Dy samples with the same 
+ligands extracted from hydrochloric acid and nitric acids, signifying that chloride and nitrate 
+counterions do not participate in the inner-sphere coordination. As was suggested in the previous 
+work using TODGA as an extractant, chloride counterions assemble into a tight outer-sphere 
+aliphatic "pocket" in which they reside in equidistant positions that satisfy both attractive 
+electrostatic and repulsive steric interactions. In this work, we see enhanced features for chloride 
+compared to nitrate systems in the FT-EXAFS spectra at ~4.0 Å (r + ) with TODGA and more 
+profoundly with DMDODGA, but not so much with DEHPDGA, which is consistent with the 
+extent of steric crowding around the metal ion center. Concomitantly, there is a small, but 
+discernable difference in the Dy–Oe bond lengths that are shorter by 0.02 Å for TODGA and 
+DMDODGA in the chloride medium, likely due to repulsive interactions with nearby chloride 
+anions, but the opposite effect is found for DEHPDGA. 
+
+===== PAGE 26 =====
+26
+Figure 8. Dy L3-edge k3c(k) EXAFS data (a,c) and the corresponding Fourier transforms (b,d) of 
+dry DMDODGA resin used to extract Dy from 3 M HCl (a,b) and 3 M HNO3 (c,d). In all panels, 
+the experimental data are shown as continuous lines and the fits to the k3(k) EXAFS as well as 
+the Fourier transforms of the fits are shown as dashed lines. Low and high Dy loading data are 
+marked as LL and HL and shown in blue and red color, respectively. 
+
+===== PAGE 27 =====
+27
+Figure 9. Dy L3-edge k3c(k) EXAFS data (a,c) and the corresponding Fourier transforms (b,d) of 
+dry DEHPDGA resin used to extract Dy from 3 M HCl (a,b) and 3 M HNO3 (c,d). In all panels, 
+the experimental data are shown as continuous lines and the fits to the k3(k) EXAFS as well as 
+the Fourier transforms of the fits are shown as dashed lines. Low and high Dy loading data are 
+marked as LL and HL and shown in blue and red color, respectively.
+The effect of increasing the Dy loading on coordination chemistry of extracted complexes is 
+evident by the comparison of the heights (areas) of the main peaks in the FT-EXAFS plots shown 
+in the right panels of Figures 7–9. It can be seen that increasing Dy loading in 3 M HCl has almost 
+no effect on the main features in the FT-EXAFS spectrum, which is consistent with no change in 
+3:1 ligand-to-metal stoichiometry. In contrast, in 3 M HNO3 the main peak and two more 
+oscillations at 2.8–3.2 Å (r + ) corresponding to Dy–Ca and D–Ce correlation distances 
+
+===== PAGE 28 =====
+28
+proportionally diminish at high Dy concentration. This is in agreement with the performance of 
+the TODGA resin at higher Dy concentration, resulting in 2:1 ligand-to-metal coordination. A 
+slightly-higher-than-six inner-sphere coordination number (CN) derived from the EXAFS fitting 
+(CN = 6.8) can be interpreted as coming from the residual water occupying a vacant coordination 
+site. Perhaps even more striking is the comparison of the results for the DMDODGA resin, 
+revealing even more significant drop in the intensities of the FT-EXAFS correlation peaks at 
+higher Dy concentration. Most significantly, Dy CN in the presence of nitrate counterions 
+optimized to a value of 6.06, which is precisely what is anticipated for a complex formed with two 
+tridentate DGA ligands. A somewhat larger value of 6.9 for CN obtained in the chloride system is 
+most likely due to incomplete water removal. Assuming 2:1 ligand-to-metal coordination in both 
+HNO3 and HCl media, as observed in DMDODGA resin loading studies, more water is expected 
+to be retained in the presence of more hydrophilic Cl– counterions. Likewise, the amount of water 
+removed from the inner coordination sphere of Dy3+ is expected to be higher for DMDODGA, 
+being a stronger extractant than TODGA. DEHPDGA resin exhibits the smallest changes in the 
+FT-EXAFS peaks upon increasing Dy concentration, consistent with low Dy extraction efficiency 
+in both the nitrate and chloride systems.  
+Despite the uncertainties associated with characterization of the local structure of amorphous 
+solids, a reasonable structural model of Dy coordination at high loading emerges from the 
+combination of EXAFS and DFT modeling studies. Whenever the DGA loading based on 2:1 
+ligand-to-metal ratio is close to 100%, there is a drop in the intensities of the FT-EXAFS 
+correlation peaks indicating that on average there are less than three DGA ligands around each 
+Dy3+. In the most informative case involving extraction by the DMDODGA resin from the nitric 
+acid, the coordination number is very close to six, exactly what is expected for coordination with 
+
+===== PAGE 29 =====
+29
+two tridentate DGA ligands. Since, this is an unusually low coordination number for Ln(III) 
+involving only neutral ligands, we expect that under an abundance of water, these complexes 
+would add several inner-sphere water molecules. This assertion is supported by changes in the 
+bond distances for high and low Dy loading observed by EXAFS and DFT calculations for several 
+plausible 2:1 models with different numbers of water molecules. As can be seen from Tables 5 and 
+6, the largest contraction of the bond distances is for DMDODGA that is at most 0.03 Å for Dy–
+Oe bond lengths and Dy–Ca/e interatomic distances. Relatively minor changes in the distance 
+metrics found from the EXAFS analysis is most consistent with the initial complex containing 
+three water molecules. Here, we surmise that the changes in the inner-sphere coordination upon 
+removal of water are relatively minor, likely due to strong intermolecular forces and steric 
+constraints preventing ligands to fully relax at the coordination site. Complexes with fewer water 
+molecules are less plausible, because they would result in much larger bond distance contractions, 
+which is not supported by EXAFS.  
+Conclusions
+A study was performed to determine the extraction behavior of three distinct DGAs (DMDODGA, 
+TODGA, and DEHPDGA) impregnated on a porous polymethyl methacrylate substrate (CG 71M) 
+and their respective metal coordination under various loading conditions. Complementary liquid-
+liquid extraction results were presented to further elucidate extraction and selectivity trends across 
+the Ln series.  EXC extraction trends across the Ln series were determined along with EXC loading 
+studies using Dy in both nitric acid and hydrochloric acid media. DMDODGA exhibited the 
+strongest extraction characteristics under all conditions tested.  Lanthanides were observed to be 
+more strongly extracted from nitric acid media than hydrochloric acid media.  Extraction trends 
+indicate the following order of affinity: DMDODGA > DEHPDGA > TODGA. However, 
+
+===== PAGE 30 =====
+30
+DEHPDGA and TODGA affinities indicate comparable or slightly reversed affinities depending 
+on loading conditions and acid media.  All DGAs exhibit the highest affinity for high atomic 
+weight Ln, with intra-Ln selectivity being the highest among lower-atomic-weight Ln.  EXC 
+loading experiments indicate that high Dy feed metal concentrations in nitric acid lead to a 
+theoretical 2:1 ligand-to-metal ratio for DMDODGA and TODGA. This finding is corroborated 
+by EXAFS results that indicate reduced intensity in FT-EXAFS peaks under high loading 
+conditions, suggesting less than three DGAs coordinated to Dy3+. DFT calculations were 
+performed for complexes with 2:1 ligand-to-metal ratios containing three, two, and no water 
+molecules.  DFT, in tandem with EXAFS, supports plausible models for the 2:1 ligand-to-metal 
+complex stoichiometry.  Extraction results, EXAFS analysis, and DFT calculations all conclude 
+that the 3:1 ligand-to-metal complex stoichiometry persists if the theoretical saturated loading 
+capacity is not reached, as is expected from previous studies.  The results from this work 
+underscore the importance of understanding the roles of coordination chemistry and its 
+implications on extraction, selectivity, and suitability for REE separation processes.
+Acknowledgements
+This research is sponsored by the Critical Materials Institute, an Energy Innovation Hub funded by the U.S. 
+Department of Energy, Office of Energy Efficiency and Renewable Energy, Advanced Manufacturing 
+Office. We thank the Advanced Photon Source Sector 12BM-B at Argonne National Laboratory, which is 
+supported by the U. S. Department of Energy, Office of Science, Office of Basic Energy Sciences, Scientific 
+User Facilities Division, under the contract No. DE-AC02-06CH11357. This research used resources of the 
+National Energy Research Scientific Computing Center (NERSC), a U.S. Department of Energy Office of 
+Science User Facility operated under Contract No. DE-AC02-05CH11231. 
+
+===== PAGE 31 =====
+31
+Notice: This manuscript has been authored by UT-Battelle, LLC, under Contract No. DE-AC05-
+00OR22725 with the U.S. Department of Energy. The United States Government retains and the publisher, 
+by accepting the article for publication, acknowledges that the United States Government retains a non-
+exclusive, paid-up, irrevocable, world-wide license to publish or reproduce the published form of this 
+manuscript, or allow others to do so, for United States Government purposes.
+
+===== PAGE 32 =====
+32
+References
+[1] Du, X.; Graedel, T. Uncovering the End Uses of the Rare Earth Elements. Sci. Total Environ. 2013, 
+461, 781-784. DOI: 10.1016/j.scitotenv.2013.02.099.
+[2] Du, X.; Graedel, T. Criticality of the Rare Earth Elements. J. Ind. Ecol. 2015, 19, 1044-1054. DOI: 
+10.1111/jiec.12237.
+[3] Gupta, C.; Krishnamurthy, N. Extractive Metallurgy of Rare Earths. CRC Press: 2005. 
+[4] Cheisson, T; Schelter, E.J. Rare Earth Elements: Mendeleev's bane, modern marvels. Science. 2019, 
+363(6426), 489-493. DOI: 10.1126/science.aau7628.
+[5] Sholl, D.; Lively, R. Seven Chemical Separations to Change the World. Nature. 2016, 532(7600),435-
+437.DOI: 10.1038/532435a.
+[6] Ansari, S.A.; Pathak, P.; Mohapatra, P. K; Manchanda, V. K. Aqueous Partitioning of Minor Actinides 
+by Different Processes. Sep. & Pur. Rev. 2011, 43-76. DOI: 10.1080/15422119.2010.545466.
+[7] Sasaki, Y.; Sugo, Y.; Morita, K.; Nash, K. L. The Effect of Alkyl Substituents on Actinide and 
+Lanthanide Extraction by Diglycolamide Compounds. Solvent Extr. Ion Exch. 2015, 33, 625-641. DOI: 
+10.1080/07366299.2015.1087209.
+[8] Xie, F.; Zhang, T. A.; Dreisinger, D.; Doyle, F. A Critical Review on Solvent Extraction of Rare Earths 
+from Aqueous Solutions. Min. Eng. 2014, 56, 10-28. DOI: 10.1016/j.mineng.2013.10.021.
+[9] Brigham, D. M.; Ivanov, A. S.; Moyer, B. A.; Delmau, L. H.; Vyacheslav S. B.; Ellis, R. J. Trefoil-Shaped 
+Outer-Sphere Ion Clusters Mediate Lanthanide(III) Ion Transport with Diglycolamide Ligands. J. Am. 
+Chem. Soc. 2017, 139(48), 17350–17358. DOI: 10.1021/jacs.7b07318.
+[10] Pathak, P. N.; Ansari, S. A.; Mohapatra, P.K.; Manchanda, V. K.; Patra, A. K.; Aswal, V. K. Role of 
+Alkyl Chain Branching on Aggregation Behavior of Two Symmetrical Diglycolamides: Small Angle 
+Neutron Scattering Studies. J. Colloid Interface Sci. 2013, 393, 347-351.DOI: 
+10.1016/j.jcis.2012.10.023.
+[11] Jensen, M. P.; Yaita, T.; Chiarizia, R. Reverse-Micelle Formation in the Partitioning of Trivalent f-
+Element Cations by Biphasic Systems Containing a Tetraalkyldiglycolamide. Langmuir. 2007, 23(9), 
+4765–4774.DOI: 10.1021/la0631926.
+[12] Gomes, P. S.; Minceva, M.; Rodrigues, A. E. Simulated moving bed technology: old and new. 
+Adsorption. 2006, 12, 375-392. DOI: 10.1007/s10450-006-0566-9.
+[13] Tong, S.; Zhang, H.; Shen, M.; Ito, Y.; Yan, J. Application and Comparison of High-Speed 
+Countercurrent Chromatography and High Performance Liquid Chromatography in Preparative 
+Enantioseparation of α-substitution Mandelic Acids. Sep. Sci. & Tech. 2015, 50, 735-743. DOI: 
+10.1080/01496395.2014.959602.
+
+===== PAGE 33 =====
+33
+[14] Roosen, J.; Binnemans, K. Adsorption and chromatographic separation of rare earths with EDTA- 
+and DTPA-functionalized chitosan biopolymers. J. Mat. Chem. A. 2014, 2, 1530-1540. DOI: 
+10.1039/C3TA14622G.
+[15] Ling, L.; Wang, N. L. Ligand-assisted elution chromatography for separation of lanthanides. J. 
+Chrom. A. 2015, 1389, 28-38. DOI: 10.1016/j.chroma.2015.02.004.
+[16] Ellis, R. J.; Brigham, D. M.; Delmau, L.; Ivanov, A. S.; Williams, N. J.; Minh Nguyen, V.; Reinhart, B.; 
+Moyer, B. A.; Bryantsev, V. S. "Straining” to Separate the Rare Earths: How the Lanthanide," Inorg. 
+Chem. 2017, 56(3), 1152-1160. DOI: 10.1021/acs.inorgchem.6b02156.
+[17] Lloyd, P. J. D. "Principles of Industrial Solvent Extraction," in Solvent Extraction Principles and 
+Practice, 2nd Edition; Marcel Dekker: New York, 2004; p 339-366.
+[18] Momen, M. A.; Healy, M. R.; Tsouris, C.; Jansone-Popova, S.; DePaoli, D. W.; Moyer, B. A. Extraction 
+Chromatographic Materials for Clean Hydrometallurgical Separation of Rare-Earth Elements Using 
+Diglycolamide Extractants. Ind. Eng. Chem. Res. 2019, 58(43), 20081-20089. DOI: 
+10.1021/acs.iecr.9b04528.
+[19] Ellis, R. J.; Anderson, T. L.; Antonio, M. R.; Braatz, A.; Nilsson, M. A SAXS Study of Aggregation in the 
+Synergistic TBP-HDBP Solvent Extraction System. J. Phys. Chem. B. 2013, 117(19), 5916-5924 DOI: 
+10.1021/jp401025e.
+[20] Kresse, G.; Haffner, J. Ab initio molecular dynamics for liquid metals. Phys. Rev. B. 1993, 47, 558-
+561. DOI: 10.1103/PhysRevB.47.558.
+[21] Kresse, G.; Furthmüller, J. Efficiency of ab-initio total energy calculations for metals and 
+semiconductors using a plane-wave basis set. Comp. Mater. Sci, 1996, 6(1), 15-50. DOI: 
+10.1016/0927-0256(96)00008-0.
+[22] Kresse, G.; Furthmüller, J. Efficient iterative schemes for ab initio total-energy calculations using a 
+plane-wave basis set. Phys. Rev. B. 1996, 54(16), 11169-11186. DOI: 10.1103/PhysRevB.54.11169.
+[23] Kresse, G.; Hafner, J. Ab initio molecular-dynamics simulation of the liquid-metal--amorphous-
+semiconductor transition in germanium. Phys. Rev. B, 1994, 49(20), 14251-14269. DOI: 
+10.1103/PhysRevB.49.14251. 
+[24] Kresse, G.; Joubert D. From ultrasoft pseudopotentials to the projector augmented-wave method. 
+Phys. Rev. B. 1999, 59(3), 1758-1775. DOI: 10.1103/PhysRevB.59.1758.
+[25] Blöchl, P. E. Projector augmented-wave method. Phys. Rev. B. 1994, 50(24), 17953-17979. DOI: 
+10.1103/PhysRevB.50.17953.
+[26] Perdew, J. P.; Burke, K.; Ernzerhof, M. Generalized Gradient Approximation Made Simple. Phys. 
+Rev. Lett. vol. 1996, 77(18), 3865-3868. DOI: 10.1103/PhysRevLett.77.3865.
+[27] Perdew, J. P.; Burke, K.; Ernzerhof, M. Generalized Gradient Approximation Made Simple. Phys. 
+Rev. Lett. 1997, 78(7), 1396. DOI: 10.1103/PhysRevLett.78.1396.
+
+===== PAGE 34 =====
+34
+[28] Grimme, S.; Antony , J.; Ehrlich, S.; Krieg, H. A consistent and accurate ab initio parametrization of 
+density functional dispersion correction (DFT-D) for the 94 elements H-Pu. J. Chem. Phys. 2010. 
+132(15), 154104. DOI: 10.1063/1.3382344.
+[29] Kou, F.; Yang, S.; Qian, H.; Zhang, L.; Beavers, C. M.; Teat, S. J.; Tian, G. A Fluorescence Study on the 
+Complexation of Sm(iii), Eu(iii) and Tb(iii) with Tetraalkyldiglycolamides (TRDGA) in Aqueous 
+Solution, in Solid State, and in Solvent Extraction. Dalton Trans. 2016, 45, 18484-18493. DOI: 
+10.1039/c6dt02930b.
+[30] Baldwin, A. G.; Ellis, R. J.; Ivanov, A. S.; Moyer, B. A.; Bryantsev, V. S.; Shafer, J. C. Outer-Sphere 
+Water Clusters Tune the Lanthanide Selectivity of Diglycolamides. ACS Cent. Sci. 2018, 4(6), 739-
+747. DOI:10.1021/acscentsci.8b00223.
+[31] Sengupta, A.; Bhattacharyya, W.; Verboom, S.; Musharaf A.; Prasanta, K. Insight into the 
+Complexation of Actinides and Lanthanides with Diglycolamide Derivatives: Experimental and 
+Density Functional Theoretical Studies. J. Phys. Chem. B. 2017, 121(12), 2640-2649. DOI: 
+10.1021/acs.jpcb.6b11222.
+[32] Antonio, M. R.; McAlister, D. R.; Horwitz, E. P. An Europium(III) Diglycolamide Complex: Insights 
+into the Coordination Chemistry of Lanthanides in Solvent Extraction. Dalton Trans, 2016, 44, 515-
+521. DOI: 10.1039/C4DT01775G.
+[33] Okumura, S.; Kawasaki, T.; Sasaki Y.; Ikeda, Y. Crystal Structures of Lanthanoids (Ln, Ln = Tb, Dy, Ho, 
+Er, Tm, Yb, and Lu) Nitrate Complexes with N,N,N’,N’-tetraethyldiglycolamide. Bull. Chem. Soc. Jpn. 
+2014, 87(10), 1133-1139. DOI: 10.1246/bcsj.20140139.
+[34] Persson, I.; D’Angelo, P.; De Panfilis, S.; Erikkson, L.; Sandström, M. Hydration of Lanthanoid(III) 
+Ions in Aqueous Solution and Crystalline Hydrates Studied by EXAFS Spectroscopy and 
+Crystallography: The Myth of the “Gadolinium Break”. Chem.−Eur. J. 2008, 14, 3056-3066. DOI: 
+10.1002/chem.200701281.
+[35] Zhang, J.; Heinz, N.; Dolg, M. Understanding Lanthanoid(III) Hydration Structure and Kinetics by 
+Insights from Energies and Wave functions. Inorg. Chem. 2014, 53 (14), 7700-7708. DOI: 
+10.1021/ic500991x.
+[36] Ravel, B.; Newville, M.; ATHENA, ARTEMIS, HEPHAESTUS: Data Analysis for X-ray Absorption 
+Spectroscopy Using IFEFFIT. J. Synchrotron Rad. 2005, 12, 537-541. DOI: 
+10.1107/S0909049505012719.
+
+===== PAGE 35 =====
+35
+Supporting Information
+Synthesis
+2,2'-Oxybis(N,N-divinylacetamide): To a mixture of diallylamine (32.7 g, 128 mmol, 2.2 equiv.) 
+in THF (0.3 M) was added Et3N (2.1 equiv.). The reaction mixture was cooled in an ice-water 
+bath prior to slow addition of 2,2-oxydiacetyl chloride (1 equiv.) then stirred at room temperature 
+for 2 h. The solvent was evaporated under reduced pressure. To the crude material, Et2O (~0.3 
+M) was added, the precipitate was removed by filtration through a short Celite plug and rinsed 
+with Et2O (2x). The filtrate was concentrated under reduced pressure to yield crude product (23.6 
+g) that was used in the next step without further purification. 1H NMR (400 MHz, CDCl3) 5.80-
+5.70 (m, 4H), 5.21-5.12 (m, 8H), 4.30 (s, 4H), 3.99 (d, J = 6.0 Hz, 4H), 3.89 (d, J = 5 Hz, 4H).
+Dry Resin Mass and Corresponding Slurry Volume Determination
+After resin synthesis, the slurry was placed in a 125 mL Nalgene bottle for storage. Prior to 
+aliquoting a known volume of slurry for drying, the Nalgene bottles were shaken using a Fisher 
+Scientific vortex mixer at speed 10 for 3 minutes. A .5 mL volume of slurry was then pipetted 
+into watch glasses and dried at 80oC in an oven overnight. Three resin masses were averaged for 
+each resin and utilized to determine the corresponding slurry volume for a 100mg dry resin mass. 
+Slurry volume and corresponding resin masses are shown below.
+
+===== PAGE 36 =====
+36
+Table S1. Dry Resin Weights and Corresponding Slurry Volume
+DGA
+Watch Glass 
+Mass (g)
+Watch Glass 
++ .5 mL 
+Slurry Mass 
+(g)
+Watch Glass 
++ Dry Resin 
+Mass (g)
+Dry Resin 
+Mass (g)
+Corresponding 
+Volume for 100 
+mg Dry Resin 
+(mL)
+TODGA
+29.534
+30.0497
+29.5584
+.02
+TODGA
+29.6256
+30.1249
+29.6393
+.0137
+TODGA
+29.5330
+30.0339
+29.5503
+.0173
+2.94
+DMDO
+29.5422
+30.0330
+29.5678
+.0256
+DMDO
+29.6269
+30.1215
+29.6510
+.0241
+DMDO
+29.5335
+30.0458
+29.5634
+.0299
+1.88
+LDGA
+29.5366
+30.0485
+29.5562
+.0196
+LDGA
+29.6196
+30.1236
+29.6465
+.0269
+LDGA
+29.5306
+30.0271
+29.5580
+.0274
+2.03
+DEHPDGA (2,2'-oxybis(1-(3-(((2-ethylhexyl)thio)methyl)-4-methylpyrrolidin-1-yl)ethanone)): 
+To a mixture of 2,2'-oxybis(N,N-divinylacetamide) (1 equiv.) and 2-ethylhexylthiol (3 equiv.) in 
+MeOH (0.3 M) was added AIBN (15 mol%). The inert gas was bubbled through the reaction 
+mixture for 30 minutes before heating it at 66 °C for 12 hours. The solvent was evaporated to 
+yield crude product. The crude product was purified by column chromatography using normal 
+phase silica gel as a stationary phase and isocratic 50% MeOH in CH2Cl2 as an eluent system to 
+yield yellow oil (52.2 g, 66%). 1H NMR (400 MHz, CDCl3) 4.24 (m, 4H), 3.91-3.80 (m, 1H), 
+3.68-3.56 (m, 1H), 3.56-2.52 (m, 2H), 3.33-3.26 (m, 2H), 3.21-3.16 (m, 1H), 3.04-2.97 (m, 1H), 
+
+===== PAGE 37 =====
+37
+2.75-2.68 (m, 1H), 2.59-2.32 (m, 10H), 2.06-2.01 (m, 2H), 1.90-1.88 (m, 1H), 1.48-1.26 (m, 
+19H), 1.06-1.05 (m, 2H), 0.96-0.83 (m, 16H). 13C NMR (100.66 MHz, CDCl3) 168.0, 168.0, 
+167.7, 167.6, 69.9, 69.9, 69.7, 69.6, 69.5, 69.4, 53.1, 52.9, 52.9, 52.8, 52.8, 51.4, 51.4, 50.9, 50.9, 
+49.3, 48.9, 48.9, 46.4, 44.3, 42.3, 40.2, 39.5, 39.5, 39.4, 39.4, 39.4, 38.8, 37.4, 37.3, 37.3, 36.7, 
+35.6, 34.8, 34.6, 34.6, 33.5, 32.3, 31.7, 31.6, 31.5, 29.0, 29.0, 29.0, 25.6, 25.6, 23.1, 16.3, 14.2, 
+13.3, 13.2, 11.0, 10.9. HRMS m/z: [M+H]+, calculated for C32H61N2O3S2, 585.4123; found 
+585.4120.
+Extended X-ray absorption fine structure measurements and data interpretation The Dy L3-
+edge spectra were collected in fluorescence mode at beamline 12-BM-B at the Advanced Photon 
+Source (APS) at Argonne National Laboratory. A 13-element Ge detector (Canberra) was used to 
+detect the fluorescence signal at a sample-to-detector distance of 30 cm. The incident X-ray 
+energy was calibrated using Dy oxide foil. Three 15-minute scans were averaged for each 
+sample. The Athena and IFEFFIT 1.2.12 programs were used for XAFS data normalization, 
+background subtraction, and conventional nonlinear least-squares fitting of the experimental 
+EXAFS data. [36] Fitting of the EXAFS data was done over a range of 3.0 to 12.0Å–1 in k-space 
+and 1.0−3.4 Å in R space, except for DEHPDGA samples with high Dy loading for which due to 
+the presence of a diffraction peak in the EXAFS region the kmax value was limited to 9.5 A–1. The 
+EXAFS spectra were modeled in Athena starting from the crystallographic structure [29] of a 
+homoleptic [Tb(TMDGA)3]3+ complex (UVEJEM ref code), where TMDGA is N,N,N′,N′-
+tetramethyldiglycolamide.  EXAFS data were fitted using a four-shell Oa,Oe,Ca,Ce model with 
+distinguishable amido (Oa) and ether (Oe) oxygen atoms. Due to limited k-range and R-range 
+available for analysis and a large number of possible fitting parameters, several constraints were 
+employed: Debye-Waller factors were fixed to be the same for two oxygen types (sO) and two 
+
+===== PAGE 38 =====
+38
+carbon types (sC) and an overall scaling of the path lengths for the Dy–Ca and Dy–Ce interatomic 
+distances were related by a single scaling of the path length. Each model for samples with low 
+Dy loading used fixed coordination numbers consistent with a homoleptic [Dy(DGA)3]3+ 
+complex, but floated the remaining variables during the fitting. The amplitude reduction factor 
+obtained for samples with low Dy loading was fixed during the fitting for samples with high Dy 
+loading, but the coordination number was allowed to change. With these constraints, the model 
+generated physically reasonable metrics for all of the four shells and significantly improved the 
+quality of the fits in all cases compared to a three-shell O,Ca,Ce model used previously for 
+homoleptic [Eu(TODGA)3]3+ complexes. [9, 16, 32]
+Table S2. Metrics from the Dy L3-edge EXAFS data fitting using the four-shell Oa,Oe,Ca,Ce model for 
+DEHPDGA 
+Parameter
+3 M HCl,      
+low loading,
+kmax = 12
+3 M HCl,    
+low loading, 
+kmax = 9.5
+3 M HNO3,         
+low loading, 
+kmax = 12
+3 M HNO3,    
+ low loading, 
+kmax = 9.5
+CN (Oa,Oe,Ca,Ce)
+So2
+E(0), eV
+r(Eu–Oa), Å
+r(Eu–Oe), Å
+r(Eu–Ca), Å
+r(Eu–Ce), Å
+O, Å2
+C, Å2
+6,3,6,6
+1.178(47)
+8.6(4)
+2.375(5)
+2.54(1)
+3.25(1)
+3.44(1)
+0.0039(6)
+0.0050(17)
+6,3,6,6
+1.171(76)
+8.6(10)
+2.375(10)
+2.53(3)
+3.25(3)
+3.44(3)
+0.0040(17)
+0.0047(28)
+6,3,6,6
+1.195(54)
+8.2(5)
+2.370(5)
+2.52(1)
+3.24(1)
+3.43(2)
+0.0049(9)
+0.0051(18)
+6,3,6,6
+1.190(88)
+8.0(12)
+2.369(9)
+2.51(4)
+3.23(3)
+3.42(3)
+0.0049(26)
+0.0051(31)
+
+===== PAGE 39 =====
+39
+Figure S1. Dy L3-edge k3c(k) EXAFS data (left) and the corresponding Fourier transforms (right) of 
+dried TODGA, DMDODGA, and DEHPDGA resins used to extract Dy from 3 M HCl. 

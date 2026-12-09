@@ -1,0 +1,121 @@
+impacting extraction performance; consequently, LII has poor extraction 
+performance.
+Since Ln(III) is a hard acid according to the soft and hard acid-base 
+theory, the ligand was analyzed using this framework [61]. Hardness 
+(η) is defined as η = (IP - EA)/2, where IP is the vertical ionization po­
+tential and EA is the vertical electron affinity[62–64]. Table 3 shows that 
+η (LI) > η (LII), indicating that ligand LI is harder, more basic, and has 
+better coordination performance for Ln(III). This aligns with the 
+extraction experiment results. The electron configuration of Ln(III) 
+sequentially fills the 4f electron shell. As the atomic number increases, 
+the shielding effect of the 4f electron layer on the nucleus weakens, 
+increasing the effective charge of heavy lanthanides. Thus, heavy lan­
+thanides are harder than light ones, explaining why ligands extract them 
+more effectively.
+Previous studies have found that when a DGA ligand complexes with 
+Ln(III), NO3
+−does not directly participate in the coordination center but 
+acts as an ion pair to balance the charge of [Ln-DGAn]3+ [65–67]. In this 
+paper, the complexes of ligands LI and LII with Ln(III) were optimized 
+using B3LYP/6-311G(d)/RECP theory in an ideal state. The slope 
+method indicates that the ligand and Ln(III) form a 2:1 complex. Pre­
+vious studies have shown that such ligands are tridentate [28], and the 
+structure optimization results of the complexes in this paper are shown 
+in Fig. 9. The complex has a coordination number of 6, forming an 
+octahedral structure. The Oether-Ln bond lengths for both ligands are 
+longer than the Oamide-Ln bond lengths, indicating that Oamide forms a 
+stronger coordination bond with Ln(III), the specific information is in 
+the supplementary document.
+The results of Meyer bond orders (MBOs) are shown in Table 4. 
+Values of MBOs of bonded compounds greater than 0.3, indicates that 
+Fig. 7. Variation trend of extraction equilibrium constant lgK of lanthanides by ligands with temperature ([Ln (III)] = 3 mmol/L, [HNO3]ini = 3 mol/L, [L] = 0.02 
+mol/L, O:A = 1:1).
+Table 1 
+Thermodynamic parameters of the extraction reaction between the ligands and 
+Ln (III).
+Element
+ΔH kJ/mol
+ΔS J/(mol⋅K)
+ΔG kJ/mol
+LI
+LII
+LI
+LII
+LI
+LII
+La
+−13.40
+−12.25
+−9.77
+−8.81
+−10.49
+−9.63
+Pr
+−18.38
+−16.85
+−14.93
+−12.45
+−13.93
+−13.14
+Eu
+−30.06
+−23.36
+−38.68
+−18.57
+−18.54
+−17.82
+Tb
+−36.00
+−24.89
+−47.68
+−19.91
+−21.79
+−18.96
+Er
+−41.74
+−38.68
+−65.67
+−61.65
+−22.17
+−20.30
+Yb
+−49.78
+−43.85
+−91.14
+−70.08
+−22.62
+−22.96
+Fig. 8. ESP plots of the optimized LI and LII ligands. 
+(isosurface value: 0.001 a.u.).
+Table 2 
+Mulliken charge (eV) population of the Oether and Oamide in the ligand of Ligands.
+Ligands
+Q-Oether
+Q-Oamide 1
+Q-Oamide 2
+LI
+−0.334
+−0.385
+−0.381
+LII
+−0.319
+−0.404
+−0.390
+Table 3 
+The vertical ionization potential IP (eV), vertical electron affinity EA (eV) and η 
+of the ligands.
+Ligands
+IP
+EA
+η
+LI
+7.912
+1.585
+3.163
+LII
+7.921
+1.651
+3.135
+C. Zhao et al.                                                                                                                                                                                                                                    
+Nuclear Engineering and Technology 57 (2025) 103379 
+5 

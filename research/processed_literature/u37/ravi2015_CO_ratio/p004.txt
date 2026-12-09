@@ -1,0 +1,76 @@
+the doubly pre-equilibrated organic phase with equal
+volume of aqueous phase containing sufficiently high
+concentration of metal ion, Nd(III). The organic
+phase was 0.1 M DGA in desired diluent and the
+aqueous phase was nitric acid containing desired
+concentration of metal ion. The organic phase used
+was doubly pre-equilibrated with the same concen-
+tration of nitric acid prior to the third phase experi-
+ments in order to maintain the constant equilibrium
+aqueous phase acidity during metal ion loading.
+However, the barren organic phase and nitric acid
+media were employed for the third phase formation
+studies of nitric acid. All the experiments were con-
+ducted at constant temperature 298 K unless other-
+wise
+mentioned.
+The
+third
+phase
+formed
+was
+carefully dissolved with dropwise addition of doubly
+pre-equilibrated organic phase in the case of Nd(III)
+studies and with distilled water in the case of nitric
+acid studies. Formation and dissolution of third
+phase/cloudiness was observed visually. The LOC
+and CAC of Nd(III) were determined by estimating
+its concentration in organic and aqueous phases
+after the dissolution of third phase by complexo-
+metric titrations using standard ethelenediaminetetra
+aceticacid (EDTA). In order to determine the LOC
+and CAC of nitric acid, volumetric acid-base titra-
+tions were employed to estimate the nitric acid con-
+centration in the organic and aqueous phases, just
+after the dissolution of corresponding third phase.
+All the LOC and CAC measurements were done a
+minimum of three times and the associated uncer-
+tainities in the experimental results are found to be
+less than 5%.
+Results and discussion
+Extraction studies in isomeric DGAs
+The extraction behavior of Am(III) and Eu(III) from
+nitric acid medium was studied in a solution of 0.1 M
+DGA in n-dodecane and the results are shown in Figs. 1
+and 2, respectively. The DGAs studied were TEHDGA,
+DEHDODGA, TODGA, D2DHDGA, and DBD3DGA.
+Since the distribution ratio of Am(III) and Eu(III)
+exceeded a value of 300 at acidities greater than 3 M,
+and became lower than 10−3 at 0.01 M nitric acid, the
+distribution ratios are compared only in the acidity
+range 0.1 M to 3 M. It is observed from Fig. 1 and
+Fig. 2 that DAm(III) and DEu(III) increases with increase
+in the equilibrium concentration of nitric acid for all
+DGAs, as expected for DGA systems (5, 6). The reasons
+for such increase in the distribution ratio of trivalent
+metal ions are well documented in literature (23).
+However, the distribution ratio of Am(III) decreased in
+the order TODGA > D2DHDGA > DEHDODGA >
+DBD3DGA >TEHDGA. It is worth mentioning that
+these DGAs are structural isomers, having the same
+carbon to oxygen ratio, but differing only in the nature
+of alkyl group attached to amidic nitrogen atom.
+In case of DGAs having the n-alkyl group (no
+branching) substituents, the present study shows that
+the distribution ratio of Am(III) decreases in the order
+TODGA > D2DHDGA > DBD3DGA. The literature
+indicates that the distribution ratio of trivalent metal
+ions usually decrease with increase in the chain length
+of alkyl group attached to the amidic nitrogen atom
+(6, 22, 30). However, in the present case, the alkyl chain
+length was increased on one side and decreased to the
+Figure1. Distribution ratio of Am(III) as a function of equilibrium aqueous phase acidity in various isomeric DGAs at 298 K. Organic
+phase: 0.1 M DGA/n-dodecane. Aqueous phase: Nitric acid spiked with 241Am tracer. Organic to aqueous phase ratio = 1:1.
+34
+J. RAVI ET AL.
+Downloaded by [RMIT University] at 01:18 27 January 2016 

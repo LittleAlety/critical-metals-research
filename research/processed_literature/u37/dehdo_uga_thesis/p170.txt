@@ -1,0 +1,32 @@
+Chapter 5 
+136 
+ 
+Development of SMART approach for the separation of actinides 
+ 
+5.1. Introduction 
+Partitioning (P) and transmutation (T) of long-lived transplutonium actinides is being 
+considered as the best strategy for the safe management of high-level liquid waste (HLLW). 
+In this method, the long-term radiotoxic minor actinides are partitioned from HLLW and 
+transmutated to short-lived or stable products using advanced reactors or accelerator driven 
+sub-critical system. The transplutonium elements predominately exhibit +3 oxidation state 
+and their concentration in HLLW is relatively less. The concentration of trivalent lanthanide 
+fission products is much higher than the trivalent minor actinides (An(III)). Due to the similar 
+oxidation state and marginal difference in ionic size, both An(III) and lanthanides (Ln(III)) 
+exhibit similar chemical and extraction properties. In view of the large concentration of 
+Ln(III) than An(III) in HLLW, and their similar extraction properties,  it is very difficult to 
+separate An(III) selectively  from HLLW. However, the separation of Ln(III) from An(III) is 
+necessary for effective transmutation of An(III) because Ln(III) act as neutron poisons i.e., 
+they tend to absorb neutrons efficiently. Therefore, it is proposed to co-extract the An(III) 
+along with Ln(III) in one cycle, and their mutual separation in the second cycle.  
+ 
+5.2. Ln(III)- An(III) separation by HDEHP from citric acid – nitric acid medium 
+The separation of Ln(III) from An(III) is a challenging task due to their similarities in 
+chemical and extraction properties. A marginal size difference between Ln(III) and An(III) is 
+being exploited for their mutual separations. For example in the TALSPEAK process 
+(Trivalent Actinides Lanthanide Separation Phosporous based reagent Extraction from 
+Aqueous 
+Komplexes), 
+diethylenetriamine-N,N,N’,N’’,N’’’-pentaacetic 
+acid 
+(DTPA) 
+containing soft donor nitrogen atoms is used as the complexing agent in the aqueous phase to 

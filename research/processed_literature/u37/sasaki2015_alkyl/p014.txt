@@ -1,0 +1,20 @@
+Accepted Manuscript
+ 
+13 
+ The D values of different oxidation states of An can also be compared. Based on previous results, 
+DGA extractants are likely to exhibit high D values in Am3+ and Th4+ system, and D(Th) are 
+generally equal to or little higher than D(Am) values. The tridentate DGA shows significantly 
+weaker affinity for actinyl ions, Np(V) and U(VI), due to the steric strain imposed by the planar 
+bonding environment imposed by the equatorial coordination sites of the linear dioxocations. The 
+extractability of different An by DGA is Th(IV) ≥ Am(III) > U(VI) > Np(V), which is different 
+from that of similar bidentate extractants, (An(IV) > An(VI) > An(III) > An(V)).[36,37]   
+Influence of different alkyl chains attached to amidic N atoms on the D 
+values 
+Figure 7 illustrates the relationship between D(An) and the carbon numbers in the alkyl chain 
+attached to the amidic N atoms of the DGA extractants. TEH and DMDP in the x-axis are obtained 
+from TEHDGA and DMDPDGA, respectively; these extractants have substituents other than the 
+normal-alkyl chain. Polar diluents, CL (Fig. 7(a)), DCE (Fig. 7(b)), and NB (Fig. 7(c)), each of 
+which has a high solubility for all DGAs, were used in these experiments. It can be seen that the D 
+values of TEHDGA and DMDPDGA (branched or asymmetric amides) are relatively low, 
+compared to those of DGA derivatives that have straight-chained dialkyl amide groups. 
+Downloaded by [University of Nebraska, Lincoln] at 06:38 19 September 2015 

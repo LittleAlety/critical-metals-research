@@ -1,0 +1,22 @@
+7
+Solvent Extraction Preparation. A 750 μL aqueous phase consisting of 7 mM Ln(III) (0.5 mM 
+of each Ln(III)) in 3 M HCl was contacted with an equal volume of organic phase containing 0.1 
+M DGA in Isopar-L with 30 vol% Exxal-13 that was pre-equilibrated with 3 M HCl. The two 
+phases were contacted at a 1:1 ratio of organic/aqueous by end-over-end rotation in individual 
+1.8 mL capacity snap-top Eppendorf tubes mounted on a rotating wheel in a constant-
+temperature air box set at 25.5°C ± 0.5°C. Contacts were performed in triplicate, each with a 
+contact time of 1 h. Following contacting, the triplicate samples were subjected to centrifugation 
+at 1811  g for two minutes at 20°C to separate the phases. Each triplicate was then subsampled, 
+transferring 500 μL aliquots of the aqueous phases to individual polypropylene tubes containing 
+2.5 mL of 4% HNO3 for analysis.  Thermo Scientific Inductively Coupled Plasma Optical 
+Emission Spectrometry (ICP-OES) iCAP 7000 Series was used to determine the aqueous-phase 
+Ln concentrations before and after extraction. Two samples of the initial Ln solution were also 
+prepared for the analysis; 500 μL aliquots were transferred for analysis to individual 
+polypropylene tubes containing 2.5 mL of 4% HNO3. Distribution ratios D, defined as 
+[M]org/[M]aq, where [M]org and [M]aq are respectively the concentrations of the desired Ln in the 
+organic and aqueous phases. Values of [M]org were calculated by mass balance as measured by 
+the difference in aqueous-phase Ln concentration pre- and post-extraction.  Separation factors 
+(SF = DLn1/DLn2), the comparison of extraction selectivity for two analytes, are calculated 
+according to ratio of the respective distribution ratios.
+EXC Aqueous Feed Solution Preparation. Four aqueous feed solutions were prepared to test the 
+two acid media at different Dy concentrations including 615 mM Dy in 3 M HCl, 9.23 mM Dy in 

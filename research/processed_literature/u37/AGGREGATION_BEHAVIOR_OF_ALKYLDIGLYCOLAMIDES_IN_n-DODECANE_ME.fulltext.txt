@@ -1,0 +1,2724 @@
+Subscriber access provided by UNIV OF WESTERN ONTARIO
+is published by the American Chemical Society. 1155 Sixteenth Street N.W.,
+Washington, DC 20036
+Published by American Chemical Society. Copyright © American Chemical Society.
+However, no copyright claim is made to original U.S. Government works, or works
+produced by employees of any Commonwealth realm Crown government in the course
+of their duties.
+Separations
+AGGREGATION BEHAVIOR OF ALKYLDIGLYCOLAMIDES IN n-DODECANE
+MEDIUM DURING THE EXTRACTION OF Nd(III) AND NITRIC ACID
+K Rama Swami, K.A. Venkatesan, and M P Antony
+Ind. Eng. Chem. Res., Just Accepted Manuscript • DOI: 10.1021/acs.iecr.8b02396 • Publication Date (Web): 13 Sep 2018
+Downloaded from http://pubs.acs.org on September 15, 2018
+Just Accepted
+“Just Accepted” manuscripts have been peer-reviewed and accepted for publication. They are posted
+online prior to technical editing, formatting for publication and author proofing. The American Chemical
+Society provides “Just Accepted” as a service to the research community to expedite the dissemination
+of scientific material as soon as possible after acceptance. “Just Accepted” manuscripts appear in
+full in PDF format accompanied by an HTML abstract. “Just Accepted” manuscripts have been fully
+peer reviewed, but should not be considered the official version of record. They are citable by the
+Digital Object Identifier (DOI®). “Just Accepted” is an optional service offered to authors. Therefore,
+the “Just Accepted” Web site may not include all articles that will be published in the journal. After
+a manuscript is technically edited and formatted, it will be removed from the “Just Accepted” Web
+site and published as an ASAP article. Note that technical editing may introduce minor changes
+to the manuscript text and/or graphics which could affect content, and all legal disclaimers and
+ethical guidelines that apply to the journal pertain. ACS cannot be held responsible for errors or
+consequences arising from the use of information contained in these “Just Accepted” manuscripts.
+
+1 
+ 
+AGGREGATION BEHAVIOR OF ALKYLDIGLYCOLAMIDES IN n-DODECANE MEDIUM DURING THE 
+EXTRACTION OF Nd(III) AND NITRIC ACID 
+K. Rama Swamia,b,  K.A. Venkatesana*, M.P. Antonya,b 
+aMaterials Chemistry and Metal Fuel Cycle Group, Indira Gandhi Centre for Atomic Research, 
+Kalpakkam  603 102. India. 
+bHomi Bhabha National Institute, Training School Complex, Anushakti Nagar, Mumbai 400094. 
+India. 
+Abstract 
+ 
+  Diglycolamides (DGAs) are promising reagents for the separation of trivalent actinides and 
+lanthanides from the nitric acid medium. The alkyl group attached to DGAs plays an important role in 
+deciding the extraction and third phase formation behavior of trivalents in DGAs. To understand the role 
+of alkyl group (varied from hexyl to dodecyl) attached to DGA, the extraction behavior of Nd(III) from the 
+nitric acid medium was studied in  0.2 M alkyl DGA in n-dodecane (n-DD).  The organic phase obtained 
+after extraction was subjected to dynamic light scattering (DLS) studies to explore the behavior of reverse 
+micelles (or aggregates) formed in the organic phase. The data were compared with the self-aggregation 
+behavior of DGAs in n-DD. The results revealed that the aggregate size and their distribution in n-DD 
+increased with increase in the extraction of nitric acid and Nd(III) in organic phase for all DGAs. However, 
+at certain conditions of loading of HNO3 and Nd(III), the organic phase underwent splitting into two 
+phases namely “third phase” and “diluent phase medium”.  The DLS studies on third phase showed that 
+the concentration of aggregates in third phase was quite high and the average size of aggregate was 
+significantly large. Moreover, the tendency of third phase formation increased with decrease in the chain 
+length of alkyl group attached to DGA. These observations point out that, DGAs with longer alkyl chain 
+length would be desirable for preventing the third phase formation during the extraction of trivalent 
+actinides and lanthanides from the nitric acid medium.  
+Keywords: Solvent extraction; Tetraalkyl diglycolamide; Neodymium(III); Third phase; Reverse micelles; 
+Dynamic light scattering.  
+Corresponding Author: K A Venkatesan (kavenkat@igcar.gov.in) 
+Tel:+91 44 27480500 ext 24148, Fax: +91 44 27480068 
+ 
+ 
+Page 1 of 28
+ACS Paragon Plus Environment
+Industrial & Engineering Chemistry Research
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+
+2 
+ 
+1. Introduction 
+Diglycolamides (DGAs) are N,N,N’,N’-tetraalkyl-3-oxapentane-1,5-diamide derivatives, regarded 
+as the potential candidates for the separation of  trivalent actinides and lanthanides from high-level 
+nuclear waste[1,2]. The nature of alkyl group attached to 3-oxapentane-1,5-diamide plays an important 
+role in the extraction and the third phase formation behavior of trivalent metal ion from nitric acid medium 
+[3]. The diglycolamides can be considered as amphiphiles owing to the presence of a polar 3-
+oxapentane-1,5-diamide skeletal moiety tethered with a  non-polar long chain alkyl group[4,5]. When such 
+amphiphiles are dissolved in a non-polar diluent, such as n-dodecane, for carrying out solvent extraction 
+studies, they tend to undergo self-aggregation in n-DD medium due to polar-polar interactions between 
+the 3-oxapentane-1,5-diamide moieties[6,7]. This kind of interaction leads to the formation of reverse 
+micelles in n-DD medium with polar moiety at the center of the reverse micelle, acting as a core, 
+surrounded by a non-polar alkyl group at the periphery of the reverse micelle[6-8]. In addition, these 
+reverse micelles (known as aggregates) also interacts with n-DD through Van der Waals forces and get 
+dispersed and distributed homogenously in n-DD phase. It should be noted that a large number of 
+reverse micelles of different sizes are formed in n-DD phase[9-11].  
+ Extraction of trivalent metal ion (M(III)) from the nitric acid medium in DGA/n-DD phase results in 
+the protonation and coordination of DGAs by nitric acid and trivalent metal ion, respectively. They are, 
+known as protonated-solvates (DGAG(HNO3)x) and metal-solvates ((DGA)yGM(NO3)3),  extracted into 
+the core of the reverse micelles[9-12]. The presence of extracted species in organic phase imparts more 
+polarity to the organic phase and facilitates the formation of newer aggregates. In addition, the 
+aggregates present in organic phase undergo inter-aggregate interaction that leads to the merger of 
+aggregates[12-16].  In view of this, there is an increase in the concentration of aggregates and their size 
+upon extraction of nitric acid and trivalent metal ion. This trend continues until the aggregates are 
+dispersed and distributed homogeneously in n-DD [17-18]. However, at certain conditions of metal 
+loading in organic phase at a specified acidity, the polar-polar interactions among the aggregates are 
+significantly large as compared to their dispersive interactions with n-DD[14]. Under such conditions, the 
+aggregates undergo demixing and then separated from the bulk of n-DD phase. This leads to the 
+formation of a triphasic system with the expelled aggregates localized at the newly formed third phase 
+Page 2 of 28
+ACS Paragon Plus Environment
+Industrial & Engineering Chemistry Research
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+
+3 
+ 
+[19,20]. The third phase is composed of the majority of aggregates in the form of metal-solvates, 
+protonated-solvates and hydrated water present in a small volume of n-DD. The major volume of organic 
+phase obtained after the expulsion of the third phase is known as “n-DD rich” or “diluent rich” phase.  
+Since, the density of the third phase is in between the density of aqueous and “diluent rich” phases, the 
+third phase is observed in the middle of the triphasic system[18-23]. 
+ Third phase formation is an undesirable event in solvent extraction procedure, and the 
+consequences of third phase formation during the industrial scale solvent extraction procedure is 
+described elsewhere [23,24]. It is well-recognized that third phase formation is strongly dependent on the 
+structure of extractant and nature of substituents present in the extractant molecule. Previously, we 
+studied the extraction and third phase formation behavior of Am(III) and Eu(III) in alkyl derivates of DGAs. 
+It was reported that the distribution ratio Am(III) and Eu(III) decreased with increase in the chain length of 
+alkyl group attached to the DGA [25,26]. In addition, the tendency of third phase formation was reported 
+to decrease with increase in the chain length of alkyl group attached to the DGA molecule [3,26]. 
+However, the reason for the formation of third phase in case of DGAs with smaller alkyl chain length and 
+absence of third phase in DGAs with longer alkyl chain length is not known. To unravel the role of alkyl 
+chain length attached to DGA in determining the tendency of third phase formation, the aggregation 
+behavior alkyl diglycolamides in n-DD was studied as a function of extraction parameters. The alkyl group 
+attached to the DGA was varied from hexyl to dodecyl group. Since the DGAs with alkyl group lower than 
+hexyl exhibit significant solubility in aqueous phase and sparingly soluble in n-Dodecane [3,26], these 
+alkyl DGAs (alkyl groups lower than hexyl) are unsuitable for solvent extraction studies. Therefore these 
+alkyl DGAs (lower than hexyl) have not been employed for the present investigation. The extraction 
+behavior of nitric acid and Nd(III) was studied in a solution of 0.2 M alkyl DGAs/n-DD. The aggregation 
+behavior of alkyl DGAs in n-DD was probed by dynamic light scattering measurements. Since the amount 
+of trivalent metal ions (lanthanides + actinides) present in nuclear waste varies from 1 g/L to 7 g/ L in 3-4 
+M nitric acid, the concentration of Nd(III) in aqueous phase was varied  from 1 g/L to 7 g/L and the 
+concentration of nitric acid was varied up to ~16 M. The results obtained were discussed in this paper. 
+The structure of DGA is shown in figure1. 
+ 
+Page 3 of 28
+ACS Paragon Plus Environment
+Industrial & Engineering Chemistry Research
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+
+4 
+ 
+2. Experimental 
+2.1. Materials and methods 
+The chemicals neodymium(III) nitrate.6H2O, ethylenediamene tetra acetic acid (EDTA) and 
+potassium oxalate were purchased from Sigma Aldrich.  All the chemicals were of > 99% purity. n-
+dodecane purchased from Alfa Aesar. Deionised (Millipore) water obtained from milli-Q water purification 
+system was employed for dilution. Nitric acid of different concentration was prepared from 69 wt% 
+aqueous nitric acid solution (Merck).  Different concentrations Nd(III) stock solutions were prepared by 
+dissolving Nd(NO3)3.6H2O in the desired concentration of HNO3. Complexometric  titration with standard 
+EDTA solution as titrant and methyl thymol blue as indicator employed for the determination of Nd(III) in 
+aqueous and organic phases. The concentration of nitric acid at equilibrium in organic and aqueous 
+phases was determined by titrating the known volume of aliquot taken from organic and aqueous phases 
+by standard sodium hydroxide solution using phenolphthalein as indicator. However, the concentration of 
+nitric acid in presence of Nd(III) in organic and aqueous phases were determined by initially complexing 
+the  Nd(III) with potassium oxalate followed by titrating the nitric acid (known as free acidity) present in 
+organic or aqueous phase by sodium hydroxide to phenolphthalein end point. It should be noted that a 
+small volume of methanol (0.2 mL) was added to the solution when organic phase subjected to titration.  
+2.2 Synthesis of tetraalkyl diglycolamides  
+The tetraalkyl diglycolamides were prepared by the procedure described elsewhere [3,26]. The 
+product was purified by column chromatography using silica gel to obtain tetra alkyl diglycolamide (yield 
+75-80%). All the compounds were characterized by FTIR, NMR, and ESI-MS. The details of 
+characterization data are shown in Electronic Supplementary Information (ESI). 
+2.3. Sample preparation and DLS measurements 
+The DLS measurements for the organic phase are performed as follows. The organic phase was 
+composed of 0.2 M alkyl DGAs/n-DD and aqueous phase was composed of either nitric acid or 
+neodymium nitrate solution in nitric acid. The concentration of Nd(III) was varied from 1 g/L to 7 g/L and 
+Page 4 of 28
+ACS Paragon Plus Environment
+Industrial & Engineering Chemistry Research
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+
+5 
+ 
+concentration of HNO3 was varied from 1 M to ~16 M. The equilibration involved mixing of organic and 
+aqueous phases taken in a stoppered test tube. The tubes were rotated for about an hour. The solution 
+then allowed to settle in a test tube for two hours, after equilibration. The organic phase from the top was 
+separated from aqueous phase and subjected to DLS measurements. 
+The equipment for DLS studies was purchased from M/s. Malvern Instrument Company, UK 
+model: Zetasizer-nanoZS90. It has a 4 mW He-Ne layer beam (wavelength 632.8 nm) and the scattering 
+information was obtained at angle of 90o for the measurement of aggregate size. The aggregate size 
+obtained from the equipment was calibrated using the standard polystyrene colloidal suspension. The 
+samples were filtered through a 0.3 µm polypropylene membrane filter (Aldrich make) to remove the dust 
+particles if any before measurements and samples were taken in a well-cleaned cuvette of 4 cm path 
+length. The scattering data was recorded atleast 5 times, checked for reproducibility of the data and then 
+reported in the paper with the standard deviation of ± 5%. 
+Dynamic light scattering (DLS) technique is a well-recognized method for determining the size of 
+aggregates (reverse micelles) and their distribution in the liquid phase. The principle of DLS technique for 
+the measurement of size and distribution of aggregates is described elsewhere [27,28] and the 
+references therein. In liquids, the aggregates or reverse micelles are under constant Brownian motion due 
+to the random collisions with neighboring molecules, aggregates and solvent. When a beam of coherent 
+and monochromatic light is passed into such liquid suspension, the light is scattered at various angles 
+and the scattered photons has the information on the size of aggregate and size distribution in the 
+suspension [28]. The DLS technique measures the time-dependent fluctuations in the scattering intensity. 
+From these fluctuations the translational diffusion coefficient (D) can be computed [28]. Stokes-Einstein 
+relation shown in equation 1 was employed for the determination of apparent hydrodynamic diameter of 
+the aggreagtes. Poly dispersive Index (PDI) in dynamic light scattering studies describes that width of 
+experimental distribution data to the assumed Gaussian distribution. The PDI of 0.2 or less indicates that 
+the sample is mono dispersive and the PDI of more than 0.7 is not suitable for the DLS analysis. In the 
+present study the PDI for self-aggregation of. 0.2 M alkyl DGA in n-DD was determined to be less than 
+0.1 and those obtained during acid and Nd(III) extracted samples were in the range of 0.2 to 0.5. 
+Page 5 of 28
+ACS Paragon Plus Environment
+Industrial & Engineering Chemistry Research
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+
+6 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+dh = 
+
+πη
+  
+ 
+ 
+ 
+(1) 
+where kB is the Boltzmann constant, T is the absolute temperature and η is the viscosity of the dispersion 
+medium.  
+3. RESULTS AND DISCUSSIONS 
+3.1 Extraction of nitric acid 
+The extraction behavior of nitric acid in 0.2 M alkyl DGAs/n-DD is shown in figure 2. The 
+concentration of nitric acid in the aqueous phase was varied from 1 M to concentrated nitric acid (~ 16 M). 
+It can be seen that the extraction of nitric acid in organic phase increases with increase in the 
+concentration of nitric acid in aqueous phase, in all cases. The concentration of nitric acid extracted in 
+organic phase is quite similar for all DGA derivatives [3,26]. Even though the extraction of nitric was 
+similar, the splitting of organic phase was observed only in case of THDGA and TODGA, after contacting 
+the 0.2 M solution of these diglycolamides in n-DD with 2 M and 5 M nitric acid, respectively. However, 
+the third phase was not observed in case of TDDGA and TDdDGA even after contacting the 0.2 M 
+solution of these DGAs in n-DD with concentrated nitric acid [3]. The absence of third phase formation in 
+TDDGA and TDdDGA and the formation of the third phase in THDGA and TODGA shows that the alkyl 
+group attached to diglycolamide plays an important role in determining third phase formation. 
+3.2 Self-aggregation behavior of alkyl DGAs 
+Third phase formation is due to the aggregation of extractants in n-DD medium followed by 
+demixing and expulsion of aggregates from n-DD phase at certain conditions. In alkyl diglycolamides, the 
+etheric and amidic functional groups act as polar coordinating sites and the alkyl group attached to this 
+polar moiety serve as a non-polar organophilic group. When such amphiphilic DGAs are dissolved in a 
+non-polar diluent namely n-dodecane, DGAs tend to undergo self-aggregation in the n-dodecane medium 
+due to polar-polar interactions [7,12,17,30]. In contrast to this, the alkyl group attached to DGA interacts 
+Page 6 of 28
+ACS Paragon Plus Environment
+Industrial & Engineering Chemistry Research
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+
+7 
+ 
+with n-dodecane through Van der Waals forces and such interactions facilitate the dispersion of DGAs in 
+the n-DD medium. Therefore, the presence and absence of the third phase is essentially determined by 
+two opposing interactions, one favoring third phase formation and the other favoring dispersion and 
+dissolution of DGAs in n-DD [11-17].  
+  
+The self-aggregation of DGAs result in the formation of reverse micelles, with amidic and etheric 
+group of DGA act as a core and the alkyl group attached to DGA at the periphery of the reverse micelle. 
+The self-aggregation behavior of alkyl DGAs in n-DD was investigated by dynamic light scattering studies 
+and the results are shown in figure 3. It can be seen that the relative intensity of aggregates at maximum 
+(Imax) increases and the full width at half maximum (FWHM) decreases marginally with the increase in the 
+chain length of alkyl group attached to DGA as shown in table 1. The Imax represents the relative 
+concentration of aggregates and FWHM represents the size distribution of aggregates in n-DD phase. 
+The increase in Imax indicates that the concentration of aggregates increases with increase in the chain 
+length of alkyl group attached to DGA.  This shows that the DGAs with longer alkyl chain length have the 
+higher tendency to undergo self-aggregation in n-DD medium and the self-aggregation increases in order 
+THDGA < TODGA < TDDGA < TDdDGA. The reason for the self-aggregation trend observed in the 
+present system is not clear at present and more studies are needed to understand this behavior. The 
+decrease in FWHM shows that the distribution is narrow in case of DGAs with longer alkyl chain length 
+shown in table 1.  It is important to note that the average size of self- aggregates are ~2 nm in all cases, 
+and since these the aggregates are dispersed in n-DD, the organic phase is homogeneous. The average 
+aggregates size of 2 nm indicates that it is likely that the DGAs are existing as monomeric form [13, 14, 
+29] also. Several authors have determined the size of diglycolamides dispersed in n-dodecane as well as 
+in other n-paraffins by SANS and SAXS and VPO techniques, and reported a similar size (~2 nm) for 
+diglycolamides in n-dodecane [8, 9, 13, 14, 29] 
+3.3 Aggregation behavior of acid extracted DGAs 
+It would be interesting to investigate how the aggregate size of alkyl DGA changes with the 
+extraction of nitric acid in organic phase.  When 0.2 M alkyl DGA/n-DD was contacted with nitric acid, the 
+DGA present in the organic phase undergoes a protonation reaction leading to the formation of 
+Page 7 of 28
+ACS Paragon Plus Environment
+Industrial & Engineering Chemistry Research
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+
+8 
+ 
+protonated–solvates (DGAG.(HNO3)x) in organic phase. It should be noted that the nitric acid is extracted 
+into the core of reverse micelles and therefore, the acid extracted aggregates are more polar than the 
+aggregates before extraction [12]. As a result, the inter-aggregate interaction among the aggregates 
+present in n-DD phase increases and such interaction leads to the formation of bigger and swollen 
+aggregates [6,9]. The degree of aggregation and swelling depends upon the quantity of nitric acid 
+extracted into the organic phase and polarity of protonated solvates in n-DD. Figure 4 shows aggregation 
+behavior of 0.2 M alkyl DGAs/n-DD after equilibrating the organic phase with 1 M nitric acid. The average 
+size of self- aggregates in n-DD was determined to be~ 2 nm for all DGAs, as shown in figure 3 
+[8,9,14,29]. However, the average aggregate size obtained after equilibration with 1 M nitric acid 
+increases in the order of TDdDGA < TDDGA < TODGA < THDGA, as shown in figure 4. This shows that 
+DGAs with smaller alkyl group have more tendency to undergo aggregation. This could be due to the 
+relatively predominant polar-polar interactions among the DGA aggregates of smaller alkyl chain length, 
+as compared to the dispersive interactions acting between that DGA and n-DD. In contrast to this, the 
+distribution is skewed towards smaller aggregate size in case of DGAs having longer alkyl chain length as 
+shown in figure 4. This shows that these diglycolamides have less tendency to form bigger aggregates. It 
+should be noted that all these aggregates are soluble in n-DD irrespective of size and distribution. 
+ 3.4 Aggregation behavior of third phase  
+Figure 5 shows the aggregation behavior of 0.2 M TODGA in n-DD obtained after contacting the 
+organic phase with nitric acid. The nitric acid concentration was varied from 1 M to 5 M. The aggregate 
+distribution was compared with the self-aggregate (without contacting with nitric acid) distribution of 0.2 M 
+TODGA in n-DD. It can be seen that the average aggregate size and aggregate distribution increases 
+with increase in the concentration of nitric acid from 1 M to 4 M [9,12-15]. Increasing the concentration of 
+nitric acid in aqueous phase increases the concentration of protonated-solvates in organic phase and 
+facilitates the formation of newer and facilitates merger of aggregates. Pathak et al. studied the 
+aggregation behavior of 0.1 M TODGA in n-DD and 1-octanol. The authors observed that the average 
+aggregate size also increases (1.5 nm at 1 M HNO3 to 10 nm at 6 M HNO3) upon increasing the acid 
+concentration in the aqueous phase [15]. Therefore, the average size of aggregates and FWHM of the 
+Page 8 of 28
+ACS Paragon Plus Environment
+Industrial & Engineering Chemistry Research
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+
+9 
+ 
+distribution increases with increase in the concentration of nitric acid. This trend continues up to 4 M nitric 
+acid. However, when 0.2 M TODGA/n-DD was contacted with 5 M nitric acid, the organic phase 
+undergoes splitting into two phases namely the third phase and “diluent rich phase”. The aggregate 
+distribution of third phase and “diluent rich phase” are also shown in figure 5. It can be seen that the 
+average aggregate size of third phase is significantly large (45 nm) as compared to that observed at 4 M 
+nitric acid (25 nm). Since the polar-polar interaction among the aggregates are significantly strong as 
+compared to the dispersive interaction of aggregates at 5 M HNO3, the aggregates are expelled out from 
+bulk n-dodecane [8, 9, 14, 29, 30]. The expelled aggregates are concentrated into a small volume of third 
+phase.  In the view of this, the value of Imax is quite high for third phase than that obtained before third 
+phase formation. Since major quantity of aggregates are transferred to third phase at 5 M nitric acid, the 
+concentration of remaining aggregates in “diluent rich phase” is low. As a result, the aggregate size of 
+“diluent rich” phase is small, as shown in figure 5. A similar aggregation and third phase behavior was 
+also observed for 0.2 M THDGA/n-DD, when contacted with 2 M nitric acid (not shown). 
+3.5 Comparison of aggregation in different DGAs 
+Figure 6 shows that the aggregation behavior of 0.2 M alkyl DGAs/n-DD obtained after contacting 
+the organic phase with 3 M nitric acid. Since THDGA forms the third phase with 2 M nitric acid, its 
+aggregation behavior is not shown in the plot. It was noted from figure 2 that the amount of nitric acid 
+extracted into organic phase at 3 M nitric acid was quite similar for all these diglycolamides. However, the 
+aggregation behavior is significantly different, as shown in figure 6. It can be seen that the intensity and 
+FWHM decrease with increase in the chain length of alkyl group attached to the diglycolamides, as shown 
+in the table 1. This indicates that DGAs with longer alkyl chain length have less tendency to undergo 
+aggregation in n-DD, and dispersed in n-DD to a greater extent. 
+The aggregation behavior of  DGAs with longer alkyl chain length in n-DD was studied by 
+recording the aggregate distribution of TDDGA or TDdDGA in n-DD at higher nitric acid concentration, 
+wherein the DGA molecules are protonated beyond 1:1 (DGA:HNO3) mole ratios (figure 2). Figure 7 
+shows the aggregation behavior of 0.2 M TDDGA/n-DD obtained after equilibrating the organic phase 
+with nitric acid. The concentration of nitric acid in the aqueous phase was varied from 1 M to ~16 M 
+Page 9 of 28
+ACS Paragon Plus Environment
+Industrial & Engineering Chemistry Research
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+
+10 
+ 
+(concentrated HNO3). The distribution was compared with the self-aggregation behavior of 0.2 M 
+TDDGA/n-DD (without contacting with HNO3). It can be seen that the intensity at maximum (Imax), average 
+aggregate size and FWHM increases with increase in the concentration of nitric acid as expected. The 
+increase in Imax is observed up to 3 M nitric acid and thereafter Imax remains almost constant. It is 
+important to note that third phase was not observed in the present system even after equilibrating the 
+organic phase (0.2 M TDDGA/n-DD) with concentrated nitric acid. This confirms that DGAs with higher 
+alkyl chain length has lesser aggregation in the n-DD medium. The absence third phase formation in 
+TDDGA also indicates that the aggregates formed at the high concentration of nitric acid interacts 
+efficiently in n-DD and dispersed in n-DD phase without getting expelled from bulk of n-DD phase. A 
+similar behavior was also observed for 0.2 M TDdDGA/n-DD after contacting the organic phase with nitric 
+acid concentration varied from 1 M to concentrated nitric acid. 
+3.6 Nd(III) extraction and aggregation behavior  
+ 
+ The extraction behavior of Nd(III) in 0.2 M alkyl DGA/n-DD at 1 M nitric acid is shown in figure 8. 
+The initial amount of Nd(III) in aqueous phase was varied from 1 g/L to 7 g/L. Third phase formation was 
+observed in case of 0.2 M THDGA/n-DD and 0.2 M TODGA/n-DD solutions, when contacted with an 
+aqueous solution of 1 M nitric acid containing 2 g/L and 7 g/L Nd(III) respectively. However, the third 
+phase was not observed in case of TDDGA and TDdDGA. For all DGAs, the extraction of Nd(III) in 
+organic phase increases with increase in the initial amount of Nd(III) in the aqueous phase. The amount 
+of Nd(III) loaded in organic phase increases in the order of TDdDGA < TDDGA < TODGA < THDGA, 
+which is in good agreement with the results reported by Sasaki et al. and others [3,26]. Figure 9 and table 
+2 shows the variation in the average aggregate size and FWHM of the distribution obtained after 
+contacting the 0.2 M alkyl DGAs/n-DD with 1 g/L Nd(III) solution in the different concentration of nitric acid 
+respectively. It can be seen that the average aggregate size and FWHM decreases with increase in the 
+chain length of alkyl group attached to DGA. This shows that, as alkyl chain length of DGAs increases the 
+formation smaller aggregates is facilitated, due to relatively predominant dispersive interactions prevailing 
+in those DGAs. It is also noted from figure 9 and table 2 that the average aggregate size and FWHM 
+increases with increase the concentration of nitric acid respectively, as expected. This could be due to the 
+Page 10 of 28
+ACS Paragon Plus Environment
+Industrial & Engineering Chemistry Research
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+
+11 
+ 
+increase in the extraction of nitric acid and Nd(III) in organic phase with increase in aqueous phase 
+concentration of nitric acid [8,13,30]. Similarly Pathak et al.  also reported that aggregate size of the 
+organic phase (0.1 M TODGA/n-DD) increases with addition of  metal ion in aqueous phase[15]. In case 
+of THDGA and TODGA, third phase formation was observed upon equilibrating 0.2 M solution of these 
+DGAs in n-DD with 2 M and 5 M nitric acid respectively. Therefore, the loading behavior of Nd(III) at 
+higher concentrations of nitric acid (up to 10 M) could not studied for  these DGAs. 
+ Figure 10 shows the variation in the average aggregate size of the organic phase obtained after 
+equilibrating the organic phase with the solution of Nd(III) in nitric acid. The concentration Nd(III) in nitric 
+acid was varied from 1 g/L to 7 g/L. The nitric acid concentration  was varied from 1 M to 10 M. The 
+results indicate that the average aggregate size increases with increase in the initial amount of Nd(III) in 
+the aqueous phase. The splitting of the organic phase was observed in case of 0.2 M TDDGA/n-DD when 
+the initial amount of Nd(III) in aqueous phase was 7 g/L at 8 M nitric acid. However, third phase formation 
+was not observed in case of 0.2 M TDdDGA/n-DD, even at initial Nd(III) concentration of 7 g/L in 10 M 
+HNO3. All these observations indicate that DGAs with longer alkyl chain length have less tendency to 
+undergo aggregation and more tendency to get dispersed in n-DD medium.  
+4. CONCLUSIONS 
+ 
+ The extraction behavior of nitric acid and Nd(III) was studied in a solution of 0.2 M alkyl DGAs in 
+the n-DD. The alkyl moiety in DGA was varied from hexyl to dodecyl group.  The dissolution of alkyl DGAs 
+in n-DD resulted in the formation of reverse micelles or self-aggregates, with the average aggregate size 
+of 2 nm in n-DD medium. The tendency of self-aggregation increased in the order THDGA < TODGA < 
+TDDGA < TDdDGA. In contrast to this, the aggregation tendency of acid or Nd(III) extracted organic 
+phase increased in order  TDdDGA < TDDGA < TODGA < THDGA. The presence of nitric acid and 
+Nd(NO3)3 in the core of the aggregates increased the polarity of the organic phase and facilitated the 
+formation of newer aggregates and merger of existing aggregates. Since such polar-polar interactions 
+and inter-aggregate interactions seem to be predominant in case of DGAs with small alkyl chain length, 
+the aggregate size and their distribution increased in the order TDdDGA < TDDGA < TODGA < THDGA. 
+In addition to polar-polar interactions, the aggregates were also interacting with n-DD that led to 
+Page 11 of 28
+ACS Paragon Plus Environment
+Industrial & Engineering Chemistry Research
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+
+12 
+ 
+dispersion and homogenous distribution of aggregates in the n-DD medium. In the view of this, the 
+aggregates were soluble in the n-DD medium. The dispersive interaction of acid or Nd(III) extracted DGAs 
+increased in the order of THDGA < TODGA < TDDGA < TDdDGA. The increase in the concentration and 
+size of aggregates upon extraction continued until the aggregates were dispersed and distributed 
+homogenously in n-DD phase. 
+  
+At certain HNO3 or metal loading in organic phase, the polar-polar interactions among the 
+aggregates were significantly large as compared to the dispersive interaction of the aggregates with n-
+DD. Under such condition, the aggregates were expelled to the newly formed third phase in a solvent 
+extraction system. The third phase was characterized by a significant increase in the size of aggregates 
+as compared to that observed before third phase formation. The tendency of third phase formation was 
+dependent on the nature of alkyl group attached to the diglycolamide. The DGAs with longer alkyl chain 
+showed lesser tendency to form aggregates and third phase formation, owing to the predominant 
+dispersive interaction of the aggregates with n-DD. As a result, the tendency of third phase formation 
+increased in order TDdDGA < TDDGA < TODGA < THDGA. Among the DGAs, TDDGA and TDdDGA did 
+not form the third phase even with concentrated nitric acid and with the solution of Nd(III) ( 7 g/L)  in 5 M 
+nitric acid. However, the third phase was observed in TDDGA when the concentration of nitric acid was 
+increased to 8 M at the initial Nd(III) concentration of 7 g/L. Since the dodecyl group attached to the DGA 
+interacted efficiently with n-DD, the third phase was not observed for TDdDGA, even after contacting the 
+0.2 M solution of TDdDGA/n-DD with 7 g/L in 10 M. Since, the concentration of Nd(III) and in high-level 
+nuclear waste varies from 1 g/L to 7 g/L and 3-4 M in nitric acid respectively, it is recommended to employ 
+the DGA with longer alkyl chain length, for instance, TDDGA/n-DD or TDdDGA/n-DD, for the separation 
+of trivalent lanthanides and actinides from high-level liquid waste. 
+Acknowledgement 
+The authors would like to thank P. Dhivyabharathi, PSG College of arts and science, for her 
+assistance in some experiments. 
+Page 12 of 28
+ACS Paragon Plus Environment
+Industrial & Engineering Chemistry Research
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+
+13 
+ 
+Supporting Information: The supporting information contains complete characterization details for 
+tetraalkyl diglycolamides such as FTIR, NMR and ESI-MS. It also contains pictures obtained after the 
+extraction of nitric acid and Nd(III) and third phase formation observed in tetraalkyl diglycolamides 
+References  
+[1] 
+Ansari, S.A.; Pathak, P.N.; Mohapatra, P.K.; Manchanda, V.K.  Chemistry of diglycolamides: 
+Promising extractants for actinide partitioning. Chem. Rev. 2012, 112, 1751. 
+[2] 
+Sasaki, Y.; Choppin, R. Solvent extraction of Eu, Th, U, Np and Am with N, N′-dimethyl-N, N′-
+dihexyl-3-oxapentanediamide and its analogous compounds. Anal. Sci. 1996, 12, 225-230. 
+[3] 
+Sasaki, Y.; Sugo, Y.; Morita, K.; Nash, K.L. The effect of alkyl substituents on actinide and 
+lanthanide extraction by diglycolamide compounds, Solvent Extr. Ion Exch. 2015, 33, 625. 
+[4] 
+Guo,  F.; Li, H.; Zhang, Z.; Meng, S.;  Li, D. Reversed micelle formation in a model liquid–liquid 
+extraction system, J. Colloid Interface Sci. 2008,322, 605. 
+[5] 
+Wattal, P.K. Back-end of Indian nuclear fuel cycle-A road to sustainability. Prog. Nucl. Energy. 2017. 
+[6] 
+Ganguly, R.; Sharma, J.N.; Choudhury, N. TODGA based w/o microemulsion in dodecane: An 
+insight into the micellar aggregation characteristics by dynamic light scattering and viscometry, J. 
+Colloid Interface Sci.  2011,355, 458. 
+[7] 
+Osseo-Asare, K. Aggregation, reversed micelles, and microemulsions in liquid-liquid extraction: the 
+tri-n-butyl phosphatediluent-water-electrolyte system. Adv. Colloid Interface Sci, 1991, 37, 123. 
+[8] 
+Yaita, T.; Herlinger, A. W.; Thiyagarajan, P.; Jensen, M. P. Influence of extractant aggregation on 
+the extraction of trivalent f‐element cations by a tetraalkyldiglycolamide. Solvent Extr. Ion Exch. 
+2004, 22, 553. 
+[9] 
+Jensen, M.P.; Yaita, T.; Chiarizia, R. Reverse-micelle formation in the partitioning of trivalent f-
+element cations by biphasic systems containing a tetraalkyldiglycolamide. Langmuir. 2007, 234,4765 
+[10] Baldwin, A. G.; Bridges, N. J.; Braley, J. C. Distribution of Fission Products into Tributyl Phosphate 
+under Applied Nuclear Fuel Recycling Conditions. Ind. Eng. Chem. Res. 2016, 55, 13114. 
+[11]  Chiarizia, R.; Briand A.; Jensen M. P.; Thiyagarajan P. Sans Study of Reverse Micelles Formed 
+upon the Extraction of Inorganic Acids by TBP in n-Octane. Solvent Extr. Ion Exch.  2008, 26,333. 
+Page 13 of 28
+ACS Paragon Plus Environment
+Industrial & Engineering Chemistry Research
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+
+14 
+ 
+[12] Swami, K.R.; Suneesh, A.S.; Kumaresan, R.; Venkatesan, K.A.; Antony, M.P., Dynamic Light 
+Scattering and FTIR Spectroscopic Investigations on the Reverse Micelles Produced During the 
+Extraction of Nd (III) and Nitric Acid in Tetra Ethylhexyl Diglycolamide. ChemistrySelect. 2017, 2, 
+11177. 
+[13] Campbell, E.L.;  Holfeltz, V.E.; Hall, G.B.; Nash, K.L.; Lumetta, G.J.; Levitskaia, T.G. Nitric Acid and 
+Water Extraction by T2EHDGA in n-Dodecane. Solvent Extr. Ion Exch. 2017, 35, 586. 
+[14] Nave, S.; Modolo, G.; Madic, C.; Testard, F. Aggregation properties of N, N, N′, 
+N′‐tetraoctyl‐3‐oxapentanediamide (TODGA) in n‐dodecane. Solvent Extr. Ion Exch.  2004, 22, 527. 
+[15] Pathak, P. N.; Ansari, S. A.; Kumar, S., Tomar, B. S.; Manchanda, Dynamic light scattering study on 
+the aggregation behaviour of N, N, N′, N′-tetraoctyl diglycolamide (TODGA) and its correlation with 
+the extraction behaviour of metal ions. J. Colloid Interface Sci. 2010, 342, 114-118. 
+[16] Chiarizia, R.; Jensen, M. P.; Borkowski, M.; Ferraro, J. R.; Thiyagarajan, P.; Littrell, K. C.. Third 
+Phase Formation Revisited: The U (VI), HNO3–TBP, n‐Dodecane System. Solvent Extr. Ion Exch. 
+2003, 21, 1. 
+[17] Osseo-Asare, K. Volume changes and distribution of HCl and H2O in the tri-n-butyl phosphate-H2O-
+HCl liquid-liquid system: A reversed micellar phenomenological model."  Colloids Surf. 1990,50 ,373.  
+[18] Chiarizia, R.; Stepinski, D. C.; Thiyagarajan, P. SANS Study of third phase formation in the 
+extraction of HCl by TBP isomers in n‐octane. Sep. sci. technol. 2006, 41, 2075. 
+[19] Erlinger, C.; Belloni, L.; Zemb, T; Madic, C. Attractive interactions between reverse aggregates and 
+phase separation in concentrated malonamide extractant solutions. Langmuir. 1999,15, 2290. 
+[20] Berthon, L.; Martinet, L.; Testard, F.; Madic, C.; Zemb, T. Solvent penetration and sterical 
+stabilization of reverse aggregates based on the DIAMEX process extracting molecules: 
+Consequences for the third phase formation. Solvent Extr. Ion Exch. 2007,25, 545. 
+[21] Prathibha, T.; Venkatesan, K. A.; Antony, M. P. Comparison in the aggregation behaviour of amide 
+extractant systems by dynamic light scattering and ATR-FTIR spectroscopy. Colloids Surf. A. 
+2018,538, 651. 
+Page 14 of 28
+ACS Paragon Plus Environment
+Industrial & Engineering Chemistry Research
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+
+15 
+ 
+[22] Antonio, M. R.; Chiarizia, R.; Gannaz, B.; Berthon, L.; Zorz, N.; Hill, C.; Cote, G. Aggregation in 
+solvent extraction systems containing a malonamide, a dialkylphosphoric acid and their mixtures. 
+Sep. Sci. Technol. 2008, 43, 2572. 
+[23] Vasudeva Rao, P. R.; Kolarik, Z. A review of third phase formation in extraction of actinides by 
+neutral organophosphorus extractants. Solvent Extr. Ion Exch. 1996,14 ,955. 
+[24] Tachimori, S.; Sasaki, Y.; Suzuki, S. I.  Modification of TODGA-n-dodecane solvent with a 
+monoamide for high loading of lanthanides (III) and actinides (III). Solvent Extr. Ion Exch. 2002, 20, 
+687. 
+[25] Mowafy, E. A.; Aly, H. F. Synthesis of some N, N, N′, N′‐Tetraalkyl‐3‐Oxa‐Pentane‐1, 5‐diamide and 
+their applications in solvent extraction. Solvent Extr. Ion Exch. 2007, 25, 205-224. 
+[26] Sasaki, Y.; Sugo, Y.; Suzuki, S.; Tachimori, S. The novel extractants, diglycolamides, for the 
+extraction of lanthanides and actinides in HNO3–n-dodecane system. Solvent Extr. Ion Exch. 2001, 
+19, 91-103. 
+[27] Finsy, R. Particle sizing by quasi-elastic light scattering, Adv. Colloid Interface Sci. 1994, 52, 79. 
+[28] Cao, A. Light scattering. Recent applications. Anal. Lett. 2003, 36, 3185. 
+[29] Jensen, M.P. Yaita, T. Chiarizia. R. Reverse-micelle formation in the partitioning of trivalent f-
+element cations by biphasic systems containing a tetraalkyldiglycolamide. Langmuir. 2007, 
+234,4765-477  
+[30] Kumari, N. Pathak, P.N. Dynamic light scattering studies on the aggregation behavior of tributyl 
+phosphate and straight chain dialkyl amides during thorium extraction. J. Ind. Eng. Chem. 2014,20, 
+1382-1387.  
+ 
+ 
+ 
+Page 15 of 28
+ACS Paragon Plus Environment
+Industrial & Engineering Chemistry Research
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+
+16 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+                   
+ 
+ 
+Figure 1. Structure of  tetraalkyldiglycolamides 
+Page 16 of 28
+ACS Paragon Plus Environment
+Industrial & Engineering Chemistry Research
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+
+17 
+ 
+1
+10
+0.01
+0.1
+1
+ 
+ 
+Equilibrium concentration of 
+HNO3 in organic phase/ M
+Equilibrium concentration of 
+HNO3 in aqueous phase/ M
+ 0.2 M THDGA/n-DD
+ 0.2 M TODGA/n-DD
+ 0.2 M TDDGA/n-DD
+ 0.2 M TDdDGA/n-DD
+Third phase
+Diluent phase
+ 
+Figure 2. Extraction behavior of nitric acid in organic phase as a function of the equilibrium concentration 
+of nitric acid in the aqueous phase at 298 K. Organic phase: 0.2 M alkyl DGA/n-DD. Aqueous phase: : 
+[HNO3] varied from 1 M to ~ 16 M. 
+ 
+ 
+Page 17 of 28
+ACS Paragon Plus Environment
+Industrial & Engineering Chemistry Research
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+
+18 
+ 
+ 
+0
+1
+2
+3
+4
+5
+6
+0
+2
+4
+6
+8
+10
+ 
+ 
+% Intensity
+Aggregate size/nm
+ 0.2 M THDGA/n-DD
+ 0.2 M TODGA/n-DD
+ 0.2 M TDDGA/n-DD
+ 0.2 M TDdDGA/n-DD
+ 
+Imax
+ 
+Figure 3. Self-aggregate distribution of tetraalkyl DGAs in n-DD at 298 K.  
+ 
+ 
+ 
+Page 18 of 28
+ACS Paragon Plus Environment
+Industrial & Engineering Chemistry Research
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+
+19 
+ 
+ 
+0
+1
+2
+3
+4
+5
+6
+7
+8
+0
+2
+4
+6
+8
+10
+12
+14
+16
+ 
+ 
+% Intensity
+Aggregate size/nm
+ 0.2 M THDGA/n-DD+1 M HNO3
+ 0.2 M TODGA/n-DD+1 M HNO3
+ 0.2 M TDDGA/n-DD+1 M HNO3
+ 0.2 M TDdDGA/n-DD+1 M HNO3
+ 
+Figure 4. Aggregate distribution obtained after contacting the 0.2 M alkyl DGAs/n-DD phase with 1 M 
+nitric acid at 298 K. 
+ 
+ 
+Page 19 of 28
+ACS Paragon Plus Environment
+Industrial & Engineering Chemistry Research
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+
+20 
+ 
+0
+20
+40
+60
+80
+100
+0
+5
+10
+15
+20
+25
+30
+0
+20
+40
+60
+80
+100
+0
+5
+10
+15
+20
+25
+30
+ 
+ 
+% Intensity
+Aggregate size/nm
+ 0.2  M TODGA/n-DD
+ 0.2  M TODGA/n-DD+1 M HNO3
+ 0.2  M TODGA/n-DD+2 M HNO3
+ 0.2  M TODGA/n-DD+3 M HNO3
+ 0.2  M TODGA/n-DD+4 M HNO3
+ 
+ 
+Aggregate size/nm
+ 0.2 M TODGA /n-DD+5 M HNO3 
+0.2 M TODGA /n-DD +5 M HNO3
+Third phase
+Diluent
+phase
+ 
+Figure 5. Aggregate distribution obtained after contacting the 0.2 M TODGA/n-DD with different 
+concentrations of nitric acid varied from 1 M to 5 M at 298 K.  
+ 
+ 
+Page 20 of 28
+ACS Paragon Plus Environment
+Industrial & Engineering Chemistry Research
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+
+21 
+ 
+ 
+0
+10
+20
+30
+0
+2
+4
+6
+8
+10
+12
+14
+16
+18
+ 
+ 
+% Intensity
+Aggregate size/nm
+ 0.2 M TDdDGA/n-DD+3 M HNO3
+ 0.2 M TDDGA/n-DD+3 M HNO3
+ 0.2 M TODGA/n-DD+3 M HNO3
+ 
+Figure 6. Aggregate distribution obtained after contacting the 0.2 M  alkyl DGAs/n-DD with 3 M nitric acid 
+at 298 K 
+ 
+ 
+Page 21 of 28
+ACS Paragon Plus Environment
+Industrial & Engineering Chemistry Research
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+
+22 
+ 
+0
+10
+20
+30
+0
+5
+10
+15
+ 
+ 
+% Intensity
+Aggregate size/nm
+ 0.2 M TDDGA/n-DD
+ 0.2 M TDDGA+1 M HNO3/n-DD
+ 0.2 M TDDGA+3 M HNO3/n-DD
+ 0.2 M TDDGA+5 M HNO3/n-DD
+ 0.2 M TDDGA+10M HNO3/n-DD
+ 0.2 M TDDGA+16 M HNO3/n-DD
+ 
+Figure 7 Aggregates distribution obtained after contacting the 0.2 M TDDGA/n-DD with different 
+concentrations of nitric acid varied from 1 M to ~16 M at 298 K.   
+ 
+ 
+Page 22 of 28
+ACS Paragon Plus Environment
+Industrial & Engineering Chemistry Research
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+
+23 
+ 
+0
+2
+4
+6
+8
+1
+2
+3
+4
+5
+6
+ 
+ 
+Equilibrium concentration of Nd(III) 
+in organic phase/g.L
+-1
+Initial amount of Nd(III) 
+in aqueous phase/g.L
+-1
+ 0.2 M THDGA/n-DD+ 1 M HNO3
+ 0.2 M TODGA/n-DD+ 1 M HNO3
+ 0.2 M TDDGA/n-DD+ 1 M HNO3
+ 0.2 M TDdDGA/n-DD+ 1 M HNO3
+Beyond this third 
+phase formation
+ 
+Figure 8. The extraction behavior of Nd(III) in organic phase as a function of initial concentration of Nd(III) 
+in 1 M  nitric acid. Organic phase: 0.2 M alkyl DGAs/n-DD. Aqueous phase: [Nd(III)]initial varied from 1 g/L 
+to 7 g/L in 1 M nitric acid. 
+ 
+ 
+Page 23 of 28
+ACS Paragon Plus Environment
+Industrial & Engineering Chemistry Research
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+
+24 
+ 
+THDGA
+TODGA
+TDDGA
+TDdDGA
+4
+6
+8
+10
+12
+14
+16
+18
+Alkyl DGA
+ 
+ 
+ 1 M HNO3+1 g/L Nd(III)
+ 3 M HNO3+1 g/LNd(III)
+ 5 M HNO3+1 g/LNd(III)
+ 8 M HNO3+1 g/LNd(III)
+ 10 M HNO3+1 g/LNd(III)
+Aggregate size/nm
+ 
+Figure 9. Variation in the average aggregate size distribution obtained after contacting 0.2 M alkyl 
+DGAs/n-DD with the nitric acid solution containing Nd(III) of 1 g/L, at 298 K. The concentration of nitric 
+acid in the aqueous phase was varied from 1 M to 10 M.  
+ 
+ 
+Page 24 of 28
+ACS Paragon Plus Environment
+Industrial & Engineering Chemistry Research
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+
+25 
+ 
+1
+2
+3
+4
+5
+6
+7
+10
+1
+2
+3
+4
+5
+6
+7
+8
+4
+6
+8
+10
+12
+14
+ 
+ 
+Aggregate size/nm
+Initial amount of Nd(III) 
+in aqueous phase/g.L
+-1
+ 0.2 M TDDGA/n-DD+1 M HNO3
+ 0.2 M TDDGA/n-DD+3 M HNO3
+ 0.2 M TDDGA/n-DD+5 M HNO3
+ 0.2 M TDDGA/n-DD+8 M HNO3
+ 0.2 M TDDGA/n-DD+10 M HNO3
+Beyond this 
+third phase
+ formation
+ 
+ 
+ 0.2 M TDdDGA/n-DD+1 M HNO3
+ 0.2 M TDdDGA/n-DD+3 M HNO3
+ 0.2 M TDdDGA/n-DD+5 M HNO3
+ 0.2 M TDdDGA/n-DD+8 M HNO3
+ 0.2 M TDdDGA/n-DD+10 M HNO3
+Aggregate size/nm
+Initial amount of Nd(III) 
+in aqueous phase/g.L
+-1
+ 
+Figure 10. Variation in the average aggregate size of the organic phase obtained after contacting 0.2 M 
+TDDGA/n-DD or 0.2 M TDdDGA/n-DD with nitric acid solution containing Nd(III) at 298 K. The initial 
+amount of Nd(III) in nitric acid was varied from 1 g/L to 7 g/L and the concentration of nitric acid in 
+aqueous phase was varied from 1 M to 10 M. 
+ 
+ 
+ 
+Page 25 of 28
+ACS Paragon Plus Environment
+Industrial & Engineering Chemistry Research
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+
+26 
+ 
+ 
+Table 1. Full width at half maximum (FWHM) of aggregate distribution obtained after the extraction of 
+nitric acid in 0.2 M alkyl DGAs/n-DD at various concentrations of nitric acid. 
+ 
+ 
+ 
+ 
+ 
+Aqueous 
+phase 
+ 
+0.2 M  
+THDGA/n-DD 
+ 
+ 
+0.2 M 
+TODGA/n-DD 
+ 
+0.2 M 
+TDDGA/n-DD 
+ 
+0.2 M  
+TDdDGA/n-DD 
+Neat 
+1.2 
+0.96 
+0.88 
+0.78 
+1 M HNO3 
+2.36 
+2.25 
+2.1 
+2.05 
+3 M HNO3 
+- 
+8.63 
+2.82 
+2.51 
+5 M HNO3 
+- 
+- 
+3.8 
+2.8 
+10 M  HNO3 
+- 
+- 
+ 
+3.1 
+~16 M HNO3 
+- 
+- 
+5.8 
+3.6 
+ 
+ 
+ 
+Page 26 of 28
+ACS Paragon Plus Environment
+Industrial & Engineering Chemistry Research
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+
+27 
+ 
+ 
+Table2 . Full width at half maximum (FWHM) of aggregate distribution obtained after the extraction of 
+Nd(III) in 0.2 M alkyl DGAs/n-DD at various nitric acid concentrations. 
+ 
+ 
+Aqueous phase 
+ 
+0.2 M 
+THDGA/n-DD 
+ 
+ 
+0.2 M 
+TODGA/n-DD 
+ 
+0.2 M 
+ TDDGA/n-DD 
+ 
+0.2 M 
+TDdDGA/n-DD 
+Neat 
+1.2 
+0.96 
+0.88 
+0.78 
+1 M HNO3 +1g/L Nd(III) 
+4.1 
+3.4 
+2.8 
+2.6 
+3 M HNO3+1g/L Nd(III) 
+- 
+13.6 
+4.5 
+3.1 
+5 M HNO3 +1g/L Nd(III) 
+- 
+- 
+6.5 
+6.4 
+8 M  HNO3 +1g/L Nd(III) 
+- 
+- 
+4.1 
+4.2 
+ 
+ 
+Page 27 of 28
+ACS Paragon Plus Environment
+Industrial & Engineering Chemistry Research
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+
+28 
+ 
+ 
+ 
+Graphical Abstract: Increasing the chain length of alkyl group in DGA minimizes the aggregate formation 
+in organic phase during extraction.  
+Page 28 of 28
+ACS Paragon Plus Environment
+Industrial & Engineering Chemistry Research
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60

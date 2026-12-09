@@ -1,0 +1,44 @@
+Chapter 3 
+94 
+ 
+in solvent mixture. In addition to the extraction of trivalent metal ions, the third phase 
+formation studies were also carried out in 0.05 M TODGA+0.05 M TEHDGA/n-dodecane 
+during the Nd(III) loading into organic phase from nitric acid medium. Table 3.12 shows the 
+LOC and CAC of nitric acid and Nd(III) at 298K in solvent mixture as well as in 0.1 M 
+DEHDODGA/n-dodecane. It is interesting to note that the LOC and CAC values of Nd(III) 
+are also different in 0.05 M TODGA + 0.05 M TEHDGA/n-dodecane from that of 0.1 M 
+DEHDODGA/n-dodecane. The LOC of Nd(III) are relatively smaller in the solvent mixture 
+than that of DEHDODGA/n-dodecane under similar conditions.  
+Table 3.12. LOC and CAC of nitric acid and Nd(III) in mixture of solvents and in 
+DEHDODGA/n-dodecane at 298 K.  
+ 
+ 
+ 
+ 
+ 
+ 
+Thus the studies on 0.05 M TODGA + 0.05 M TEHDGA/n-dodecane indicate that the 
+extraction behavior of metal ions is different in the mixture of solvents from that of UDGA. 
+The properties of UDGAs are not likely to be achieved by mixing two solvents. Therefore, 
+synthesizing the UDGA is necessary and is a better option over combining two solvents in 
+order to obtain the mixed properties of two different DGAs.  
+Aqueous phase 
+Mixture of solvents 
+0.1 M DEHDODGA 
+Initial 
+LOC 
+initial 
+LOC 
+Nitric acid/ M 
+5.2 
+0.13 
+5.9 
+0.14 
+Nd(III) in 3 M HNO3/ mM 5 
+3.13 
+5.7 
+4.1 
+Nd(III) in 4 M HNO3/ mM 3.1 
+2 
+3.5 
+2.5 

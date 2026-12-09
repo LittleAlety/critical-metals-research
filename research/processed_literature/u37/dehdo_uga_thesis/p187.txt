@@ -1,0 +1,38 @@
+Chapter 5 
+153 
+ 
+5.3.5. Stripping studies 
+The 
+extraction 
+of 
+trivalent 
+actinides 
+in 
+0.05 
+M 
+HDEHDGA- 
+0.1 M 
+D3DODGA/n-dodecane from HLLW results in the co-extraction of chemically similar 
+lanthanides. Mutual separation of actinides and lanthanides is necessary to facilitate efficient 
+transmutation of actinides. Generally, the trivalent actinides are stripped from the organic 
+phase using aqueous soluble polycarboxylic acids such as DTPA. This method exploits the 
+differential complexing ability of the acidic extractant, HDEHDGA, present in organic phase 
+and DTPA present in aqueous phase for selective stripping of trivalent actinides. Therefore, 
+the extraction behavior of Am(III) and Eu(III) in a solution of 0.05 M HDEHDGA -0.1 M 
+D3DODGA/n-dodecane phase from DTPA solution was studied to explore the separation 
+factor (SF =DEu(III)/DAm(III)) of Eu(III) over Am(III). The DAm(III) and DEu(III) and the SF 
+obtained in the presence of DTPA at various experimental conditions are included in table 
+5.5. It is observed that the DAm(III) and DEu(III) are lowered remarkably in the presence of 
+DTPA. 
+This could be due to retention of Am(III) and Eu(III) by DTPA in aqueous phase. A 
+separation factor of about ~10 is obtained at pH 3. Under this condition both the metal ions 
+are inextractable. However, the DEu(III) and DAm(III) increased to 3.5 and 0.3 respectively with 
+decrease of pH to 1.5, leading to the SF of 10. Further decrease in pH to 1 led to poor 
+extraction of both metal ions. Del Cul et al. [112] developed a citric acid based TALSPEAK 
+process for the mutual separation of Ln(III) from An(III). The citric acid in this process acts 
+as buffer and enhances the SF of Am(III) from Eu(III). Therefore, citric acid could be 
+combined with DTPA in the present case also, to study the Am(III)-Eu(III) separation from 
+the loaded organic phase. However, present studies, shown in table 5.5, indicate that the SFs 
+do not improve to any significant extent with the addition of citric acid in the present case.   
+Figure 5.8 shows the stripping behavior of Am(III) and Eu(III) from the loaded 
+organic phase, 0.1 M D3DODGA-0.05 M HDEHDGA/n-dodecane. The extraction of Am(III) 

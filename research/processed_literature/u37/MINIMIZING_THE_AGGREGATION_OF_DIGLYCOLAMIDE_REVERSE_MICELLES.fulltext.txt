@@ -1,0 +1,1275 @@
+This is an Accepted Manuscript, which has been through the  
+Royal Society of Chemistry peer review process and has been 
+accepted for publication.
+Accepted Manuscripts are published online shortly after 
+acceptance, before technical editing, formatting and proof reading. 
+Using this free service, authors can make their results available 
+to the community, in citable form, before we publish the edited 
+article. We will replace this Accepted Manuscript with the edited 
+and formatted Advance Article as soon as it is available.
+You can find more information about Accepted Manuscripts in the 
+author guidelines.
+Please note that technical editing may introduce minor changes 
+to the text and/or graphics, which may alter content. The journal’s 
+standard Terms & Conditions and the ethical guidelines, outlined 
+in our author and reviewer resource centre, still apply. In no 
+event shall the Royal Society of Chemistry be held responsible 
+for any errors or omissions in this Accepted Manuscript or any 
+consequences arising from the use of any information it contains. 
+Accepted Manuscript
+rsc.li/njc
+NJC
+New Journal of Chemistry  
+A journal for new directions in chemistry
+www.rsc.org/njc
+ISSN 1144-0546
+PAPER
+Jason B. Benedict et al.
+The role of atropisomers on the photo-reactivity and fatigue of 
+diarylethene-based metal–organic frameworks
+Volume 40 Number 1 January 2016 Pages 1–846
+NJC
+View Article Online
+View Journal
+This article can be cited before page numbers have been issued, to do this please use:  K. Ramaswami, R.
+Kumaresan, K. A. Venkatesan and M. P. Antony, New J. Chem., 2018, DOI: 10.1039/C8NJ01074A.
+
+1 
+ 
+ MINIMIZING THE AGGREGATION OF DIGLYCOLAMIDE REVERSE MICELLES IN n-
+DODECANE PHASE BY BIS-(2-ETHYLHEXYL)PHOSPHORIC ACID "REACTIVE" PHASE 
+MODIFIER 
+K. Rama Swamia,b, R. Kumaresana, K.A. Venkatesana*, M.P. Antonya,b 
+aMaterials Chemistry and Metal Fuel Cycle Group, Indira Gandhi Centre for Atomic 
+Research, Kalpakkam  603 102. India. 
+bHomi Bhabha National Institute, Training School Complex, Anushakti Nagar, Mumbai 
+400094. India. 
+Abstract: Phase modifiers have been added to the solvent phase to prevent the undesirable 
+third phase formation during the course of solvent extraction. Bis(2-ethylhexyl)phosphoric acid 
+(HDEHP) has been explored as a phase modifier during the extraction of Nd(III) from nitric acid 
+medium in a binary solution of tetra-bis(2-ethylhexyl)diglycolamide (TEHDGA) and HDEHP in n-
+dodecane (n-DD). To unravel the peculiar role of HDEHP in this binary solution, the reverse 
+micellar aggregates formed in organic phase upon nitric acid and Nd(III) extraction was probed 
+by Dynamic Light Scattering (DLS) and Fourier Transform Infrared (FTIR) spectroscopy. The 
+aggregate size and its distribution in organic phase increased with increase in the concentration 
+of nitric acid and Nd(III) in aqueous phase. The limiting aggregate size for the formation of third 
+phase in 0.2 M TEHDGA/n-DD was determined to be ~30 nm at 1 M nitric acid. The effect of 
+HDEHP concentration on the aggregate size was studied and the concentration of HDEHP 
+needed for preventing third phase formation during the course of Nd(III) extraction from 4 M 
+nitric acid medium was optimized. The results revealed that employment of about 0.25 M 
+HDEHP in 0.2 M TEHDGA/n-DD not only prevented third phase formation during the extraction 
+of trivalent metal ions from nuclear wastes but also facilitated the extraction of trivalents into the 
+binary solution, due to synergism.  
+Keywords: Solvent extraction; Phase modifier; Diglycolamide; Ethylhexylphosphoric acid; 
+Dynamic light scattering  
+Corresponding Author: K A Venkatesan (kavenkat@igcar.gov.in) 
+Tel:+91 44 27480500 ext 24148, Fax: +91 44 27480068 
+Page 1 of 32
+New Journal of Chemistry
+New Journal of Chemistry Accepted Manuscript
+Published on 18 April 2018. Downloaded by University of New England on 25/04/2018 10:39:33. 
+View Article Online
+DOI: 10.1039/C8NJ01074A
+
+2 
+ 
+1. Introduction 
+Solvent extraction procedure has been adopted for the separation of target metal ions 
+from aqueous solution. In a biphasic solvent extraction system, the organic phase is composed 
+of a target metal specific ligand dissolved in a non-polar diluent such as n-dodecane1. When the 
+organic phase is contacted with an aqueous feed solution for separation, the ligands present in 
+the organic phase co-ordinates preferentially with the target metal ion, and separate it out from 
+other interferences1. Since the ligands in organic phase need to co-ordinate with target metal 
+ion, they are invariably made-up of polar functional groups that are electron rich for the 
+formation of co-ordinate bond 1,2. However, to dissolve such polar ligands in non-polar diluent 
+(n-dodecane), the polar moiety of the ligand is usually tethered with organophilic alkyl group. 
+Therefore, the ligands employed in solvent extraction procedure are regarded as amphiphiles, 
+as they contain both polar and non-polar functional moieties3.  
+When such amphiphilic ligands are dissolved in n-dodecane medium, they tend to 
+undergo self-aggregation in n-dodecane phase, due to polar-polar interactions. This results in 
+the formation of reverse micelles, with polar group of the ligand at the center and a non-polar 
+alkyl group at the periphery4-7. It should be noted that these reverse micelles (also known as 
+particles) are soluble in n-dodecane as long as the polar-polar interactions are weak as 
+compared to Van der Waals interactions occurring between alkyl group of the ligand and n-
+dodecane5-8. When the organic phase contacted with acid solution containing target metal ion, 
+the ligands in organic phase undergo protonation and co-ordination with target metal ion leading 
+to the formation protonated-solvates and metal-solvates in organic phase 5-9. It should be noted 
+that these metal solvates are more polar as compared to the solvent phase before extraction 8-
+14. In view of this, the inter-particle interaction among metal solvate increases leading to the 
+formation of bigger and swollen aggregates of different sizes. The swelling of aggregates upon 
+extraction continues as long as the swollen aggregates are soluble in n-dodecane 12-17. 
+Page 2 of 32
+New Journal of Chemistry
+New Journal of Chemistry Accepted Manuscript
+Published on 18 April 2018. Downloaded by University of New England on 25/04/2018 10:39:33. 
+View Article Online
+DOI: 10.1039/C8NJ01074A
+
+3 
+ 
+At a particular loading of metal ion in organic phase at a specified acidity, the polar 
+interactions among aggregates are sufficiently large as compared to the Van der Waals 
+interaction between aggregates and n-DD (n-dodecane). Under such conditions, significant 
+quantity of aggregates present in organic phase tend to segregate together and then expelled 
+out from n-dodecane phase6,14,16-19. This leads to the formation of a triphasic solvent extraction 
+system, wherein the aggregates are concentrated in the newly formed third phase 17-20. The 
+splitting of organic phase into “third phase” and “diluent rich phase” happens at a particular 
+metal ion loading in the organic phase known as limiting organic phase concentration (LOC), 
+and the corresponding aggregate size known as limiting aggregate size (LAS). The equilibrium 
+concentration of metal ion in aqueous phase for third phase formation is known as critical 
+aqueous phase concentration (CAC) 20. 
+Third phase formation is an undesirable event in solvent extraction procedure 19,20. Third 
+phase formation leads to large variations in the physicochemical properties of the solvent phase 
+such as changes in density, poor phase disengagement accompanied by flooding etc. during 
+industrial scale solvent extraction procedure14,19-22. Moreover, the accumulation of fissile 
+elements in the third phase causes criticality concerns. All these limitations call for the 
+development of a solvent extraction system that is devoid of third phase formation or 
+procedures to overcome third phase formation. Several authors have maneuvered this third 
+phase formation problem by adding phase modifiers to the organic phase 21-23. These phase 
+modifiers are generally another ligand or organophilic polar compounds that do not participate 
+directly in the extraction of target metal ion. Addition of such organophilic polar compounds 
+enhances the compatibility of the polar metal-solvate with n-dodecane. However, it should be 
+noted that these phase modifiers do not participate directly in the extraction of metal ion and 
+therefore these organic compounds can be regarded as “inert” phase modifiers 9,15,20,21-23. 
+Page 3 of 32
+New Journal of Chemistry
+New Journal of Chemistry Accepted Manuscript
+Published on 18 April 2018. Downloaded by University of New England on 25/04/2018 10:39:33. 
+View Article Online
+DOI: 10.1039/C8NJ01074A
+
+4 
+ 
+Tetra-bis(2-ethylhexyl)diglycolamide (TEHDGA) is a promising reagent for partitioning of 
+trivalent metal ions (lanthanides and actinides) from high-level liquid waste (HLLW). It is 
+proposed to use 0.2 M TEHDGA in n-DD for partitioning of trivalent actinides 22,24. Since the 
+concentration of nitric acid in HLLW ranges from 3-4 M in nitric acid, contacting 0.2 M 
+TEHDGA/n-DD with HLLW results in the formation of third phase16,17,22. Several authors have 
+maneuvered this third phase formation by adding n-octanol, tri-n-butyl phosphate (TBP) and 
+N,N’-dihexyl octanamide (DHOA) to the 0.2 M TEHDGA/n-DD phase15,22-25. Subsequently, 
+extensive studies have been carried out on the separation of trivalent metal ions from nitric acid 
+medium TEHDGA+ phase modifier/n-DD and demonstrated with real waste 24. In Actinide-
+Lanthanide SEParation (ALSEP) process28, Gelis et al. employed an acidic extractant 2-
+ethylhexylphosphonic acid mono-2-ethylhexyl ester (HEH[EHP]) as phase modifier in the 
+solution of TEHDGA in n-dodecane. However, the mechanism and role of HEH[EHP] as phase 
+modifier has not been reported by the authors. Similar to HEH[EHP],  bis(2-
+ethylhexyl)phosphoric acid (HDEHP) is a well-known mono acidic extractant employed for the 
+industrial scale separation of transition group metals from dilute acid solution. It is also 
+employed for the mutual separations of lanthanides and actinides from dilute nitric acid medium. 
+When HDEHP was used in conjunction with neutral extractants such as TEHDGA 
+(diglycoalmide), carbomyl phosphine oxide ligands, it was shown to facilitate the extraction of 
+the trivalent metal ions even at 3 M nitric acid26-33.   
+To unveil the role of HDEHP as phase modifier, the aim of the present paper is to study 
+the extraction behavior of Nd(III) from nitric acid medium in a solution of TEHDGA+HDEHP/n-
+DD and probe the aggregation behavior of organic phase by dynamic light scattering and ATR-
+FTIR spectroscopy. The results obtained in a binary solvent phase were compared with those 
+obtained in 0.2 M TEHDGA/n-DD. The structure of extractants TEHDGA and HDEHP used in 
+the present study are shown in figure 1. 
+Page 4 of 32
+New Journal of Chemistry
+New Journal of Chemistry Accepted Manuscript
+Published on 18 April 2018. Downloaded by University of New England on 25/04/2018 10:39:33. 
+View Article Online
+DOI: 10.1039/C8NJ01074A
+
+5 
+ 
+ 
+                            
+           
+ 
+Figure 1. Structure of the TEHDGA and HDEHP. 
+ 
+2. Experimental 
+2.1. Materials and methods 
+AR grade chemicals and reagents were used in the present study. Bis(2-
+ethylhexyl)phosphoric acid (HDEHP)  of purity 97% was procured from Sigma Aldrich,  Mumbai 
+and used as received. Tetra-bis(2-ethylhexyl)diglycolamide (TEHDGA) was synthesized as 
+described elsewhere 22. The diluent n-dodecane was obtained from Alfa Aesar and used as 
+such without further purification. The reagents such as Nd(NO3)3.6H2O, potassium oxalate and 
+ethylenediaminetetraacetic acid (EDTA) were purchased  from Sigma Aldrich. Millipore 
+(deionised) water obtained from milli-Q water purification system was employed for required 
+dilution. Concentrated nitric acid obtained from Merck was used for the preparation of solutions 
+with desired nitric acid concentration. The different concentrations of stock solutions of Nd(III) 
+prepared by dissolving required amount of Nd(NO3)3.6H2O with desired concentration of nitric 
+acid. The concentration of Nd(III) in aqueous and organic phases was estimated by 
+ethylenediaminetetraacetic acid (EDTA) complexometric titration using methyl thymol blue as an 
+Page 5 of 32
+New Journal of Chemistry
+New Journal of Chemistry Accepted Manuscript
+Published on 18 April 2018. Downloaded by University of New England on 25/04/2018 10:39:33. 
+View Article Online
+DOI: 10.1039/C8NJ01074A
+
+6 
+ 
+indicator. The nitric acid concentration in both phases was determined by titrating with standard 
+sodium hydroxide (NaOH) using phenolphthalein as indicator. The free acidity in organic phase 
+and aqueous phase was determined by titrating known volume of aliquot from organic and 
+aqueous phases with standard sodium hydroxide in the presence of saturated potassium 
+oxalate solution (for masking Nd(III)) to phenolphthalein end point. 
+2.2. Sample preparation and DLS measurements 
+For dynamic light scattering (DLS) measurements, the organic phase composed of 0.2 
+M TEHDGA/n-DD or 0.2 M TEHDGA+HDEHP/n-DD was equilibrated with the aqueous solution 
+containing either nitric acid or Nd(III) nitrate solution in a stoppered glass tube immersed in a 
+constant temperature water bath. The nitric acid concentration in the present study was varied 
+from 1 M to 6 M and Nd(III) concentration was varied from 1 g/L to 8 g/L. The glass tubes were 
+rotated in up-side-down manner for one hour.  After completion of equilibration, the stoppered 
+glass tubes were kept aside for two hours in order to settle the organic and aqueous phases.  
+After two hours, the organic phase was subjected to DLS measurements. Zetasizer- nano ZS90 
+(Malvern Instrument Company, UK) with a 4 mW He–Ne laser beam at a wavelength of 
+632.8nm  at a scattering angle of 90° was used for measuring the aggregate size. The 
+experiments were carried out in a 4 mm path length cell at 298 K. The equipment was calibrated 
+using standard colloidal suspension (polystyrene, Latex) before actual samples. About one mL 
+of sample was taken in transparent and well-cleaned glass cuvette was used for DLS 
+measurements to obtain accurate aggregate size. Prior to the DLS measurements, the cuvettes 
+were washed twice with methanol followed by Millipore water and dried with acetone. The 
+samples were filtered using a 0.3 µm polypropylene disposable membrane to filter the dust 
+present in the solution. Five independent measurements were carried out to obtain the 
+reproducibility of the data. The average standard deviation of measured data was ± 5%. 
+Page 6 of 32
+New Journal of Chemistry
+New Journal of Chemistry Accepted Manuscript
+Published on 18 April 2018. Downloaded by University of New England on 25/04/2018 10:39:33. 
+View Article Online
+DOI: 10.1039/C8NJ01074A
+
+7 
+ 
+Dynamic light scattering (DLS) technique is one of the methods employed for the 
+determination of size distribution of particle or aggregate in liquids. The DLS technique 
+determines average hydrodynamic diameter of the particles by measuring the fluctuations in the 
+intensity of scattered photons, as described elsewhere34,35, which gives the translational 
+diffusion coefficient (D). The apparent hydrodynamic diameter of the aggregates (dh) can be 
+calculated by using a Stokes–Einstein equation as shown in equation 1.  
+ 
+ 
+ 
+ 
+dh = 
+
+	
+  
+ 
+ 
+ 
+(1) 
+where, kB is the Boltzmann constant, T is the absolute temperature and η is the viscosity 
+of the dispersion medium.  
+2.3 ATR-FTIR spectroscopy  
+The organic phase composed of TEHDGA/n-DD or TEHDGA+HDEHP/n-DD was 
+equilibrated with desired concentration of nitric acid or Nd(III) in nitric acid. The organic phase 
+was separated and subjected to FTIR spectrophotometer. The FTIR spectrum of the sample 
+was recorded using BRUKER TENSOR II spectrometer.  ATR(attenuated total reflectance) 
+equipped with diamond crystal was used for sampling. The concentration of the extractant in 
+organic phase was varied from 0.05 M to 0.25 M depends upon the experiment. The 
+concentration of nitric acid in aqueous phase was varied from 1 M to 6 M and Nd(III) ion 
+concentration was varied from 1 g/L to 8 g/L in desired nitric acid medium. Few drops (0.02 mL) 
+of organic phase was placed on the diamond disk and the FTIR spectrum was recorded.  For 
+each sample, the data was acquired for about 16 scans with a resolution of 4 cm−1. The 
+acquired data was corrected with the background spectrum (without sample) and presented as 
+ATR-FTIR spectrum of the sample.  
+Page 7 of 32
+New Journal of Chemistry
+New Journal of Chemistry Accepted Manuscript
+Published on 18 April 2018. Downloaded by University of New England on 25/04/2018 10:39:33. 
+View Article Online
+DOI: 10.1039/C8NJ01074A
+
+8 
+ 
+2.4. Third phase formation 
+The organic phase was composed of a solution of 0.2 M TEHDGA+HDEHP or 0.2 M 
+TEHDGA in n-dodecane and the aqueous phase was the solution of neodymium nitrate 
+(Nd(NO3)3) in desired concentration of nitric acid. The organic phase was pre-equilibrated with 
+desired concentration of nitric acid before Nd(III) extraction. The experimental setup for the third 
+phase formation studies consisted of equilibration tube immersed in a double walled constant 
+temperature water bath. Mixing of organic and aqueous phase was carried out by using a 
+magnetic stirrer. The formation as well as the disappearance of third phase was monitored 
+visually. The third phase formed, was dissolved carefully by drop-wise addition of pre-
+equilibrated organic phase. After dissolution, the concentrations of Nd(III) in organic and 
+aqueous phases were determined by ethylenediaminetetraacetic acid (EDTA) complexometric 
+titration to obtain the limiting organic phase (LOC) and critical aqueous phase (CAC) of Nd(III), 
+respectively. To determine the LOC and CAC of nitric acid, the organic phase was equilibrated 
+with different concentrations of nitric acid until the third phase was formed. It was then dissolved 
+by drop wise addition of distilled water. After dissolution, the concentration of nitric acid in 
+organic and aqueous phase was determined by titration with standard NaOH. 
+3. Results and Discussions 
+3.1 Extraction of nitric acid  
+The extraction behavior of nitric acid in a solution of 0.2 M TEHDGA in n-DD is shown in 
+figure 2. It can be seen that the extraction nitric acid in organic phase increases gradually with 
+increases in the concentration of nitric acid in aqueous phase. Extraction of nitric acid leads to 
+protonaton of TEHDGA molecules in organic phase, and such protonation results in the 
+formation of aggregates (known as particles) of different sizes16,17,36. When the initial 
+concentration of nitric acid in aqueous phase was 3 M, the aggregates were soluble in n-DD and 
+Page 8 of 32
+New Journal of Chemistry
+New Journal of Chemistry Accepted Manuscript
+Published on 18 April 2018. Downloaded by University of New England on 25/04/2018 10:39:33. 
+View Article Online
+DOI: 10.1039/C8NJ01074A
+
+9 
+ 
+therefore they were distributed homogeneously in n-DD phase. However, when the initial 
+concentration of nitric acid in aqueous phase was increased to 4 M, the organic phase 
+underwent splitting into two phases, with the middle phase known as the “third phase” and the 
+upper “diluent rich phase”. The bottom phase is obviously the aqueous phase. The 
+concentration of nitric acid was high in third phase, as indicated in figure 2. The third phase was 
+then dissolved by adding distilled water to the triphasic system. After dissolution, the limiting 
+organic phase concentration (LOC) of nitric acid and critical aqueous phase concentration 
+(CAC) of nitric acid in a biphasic system was determined to be 0.23 M and 3.58 M respectively. 
+0.5
+1.0
+1.5
+2.0
+2.5
+3.0
+3.5
+4.0
+4.5
+5.0
+0.0
+0.2
+0.4
+0.6
+0.8
+1.0
+ 
+ 
+Equilibrium concentration of 
+HNO3 in organic phase/ M
+Equilibrium concentration of 
+HNO3 in aqueous phase/ M
+ 0.2 M TEHDGA/n-DD
+ 0.2 M TEHDGA+0.25 M HDEHP/n-DD
+Third 
+phase
+Diluent phase
+ 
+Figure 2. Variation in the extraction of nitric acid in organic phase as function of equilibrium 
+concentration of nitric acid in aqueous phase at 298 K. Organic phase: 0.2 M TEHDGA/n-DD or 
+0.2 M TEHDGA+0.25 M HDEHP/n-DD. Aqueous phase: [HNO3] varied from 1 M to 5 M. 
+Page 9 of 32
+New Journal of Chemistry
+New Journal of Chemistry Accepted Manuscript
+Published on 18 April 2018. Downloaded by University of New England on 25/04/2018 10:39:33. 
+View Article Online
+DOI: 10.1039/C8NJ01074A
+
+10 
+ 
+In the present study, it is proposed to use bis(2-ethylhexyl)phosphoric acid (HDEHP) as 
+phase modifier during the extraction of Nd(III) from nitric acid medium in a solution of 0.2 M 
+TEHDGA/n-DD. HDEHP is a well-known mono acidic extractant employed for the industrial 
+scale separation of transition group metals from dilute acid solution 37-39. It is also employed for 
+the mutual separations of lanthanides and actinides from dilute nitric acid medium 39. It should 
+be noted that HDEHP does not extract lanthanides and actinides from nitric acid solutions 
+above 0.5 M. However, when HDEHP is used in conjunction with neutral extractants such as 
+TEHDGA, and carbomyl phosphine oxide ligands, it aids the extraction of the trivalent metal 
+ions even at the nitric acid concentration of 3 M. This is due to the synergic participation of both 
+HDEHP and neutral ligand in the extraction of trivalent metal ion 26-33. Even though the role of 
+HDEHP as a synergist is well-known in solvent extraction, the role of HDEHP as phase modifier 
+has not been explored so far. 
+In this context, the extraction behavior of nitric acid in 0.2 M TEHDGA+0.25 M 
+HDEHP/n-DD was initially studied and the results are also shown in figure 2. It is compared with 
+the data obtained in the absence of HDEHP. It can be seen that the addition of HDEHP to 0.2 M 
+TEHDGA/n-DD lowers the extraction of nitric acid. This observation is in contrast to the 
+expected trend that the addition of extractants to organic phase usually increases extraction of 
+nitric acid in organic phase. This could be possible only when the added acidic extractant forms 
+an adduct (TEHDGAS.HDEHP) with TEHDGA that competes with the extraction of nitric acid.  
+Since HDEHP employed in the present study is sufficiently acidic (pKa = 3.24), it can coordinate 
+oxygen donors through hydrogen bonding 40. A similar adduct formation has been reported by 
+several authors when a neutral extractant such as carbamoylmethylphosphine oxide (CMPO), 
+tetra n-octyl diglycolamide (TODGA) etc. was combined with acidic extractant such as HDEHP, 
+PC88A32,41-47.  
+ 
+Page 10 of 32
+New Journal of Chemistry
+New Journal of Chemistry Accepted Manuscript
+Published on 18 April 2018. Downloaded by University of New England on 25/04/2018 10:39:33. 
+View Article Online
+DOI: 10.1039/C8NJ01074A
+
+11 
+ 
+3.2 Third phase formation in TEHDGA+HDEHP/n-DD with HNO3 
+The limiting organic phase (LOC) and critical aqueous phase (CAC) of nitric acid 
+determined in a solution of 0.2 M TEHDGA+HDEHP/n-DD are shown in table 1. The 
+concentration of HDEHP was varied from 0.05 M to 0.25 M in this case. It can be seen that the 
+values of LOC and CAC increases with increase in the concentration of HDEHP in organic 
+phase. This indicates that the third phase formation limits are shifted to higher nitric acid 
+concentrations by the addition of HDEHP to 0.2 M TEHDGA/n-DD. It can be seen that addition 
+of 0.1 M HDEHP to 0.2 M TEHDGA/n-DD shifts CAC of nitric acid from 3.58 M (in the absence 
+of HDEHP) to 5.8 M. This value (5.8 M) is beyond the concentration level of nitric acid prevailing 
+in high-level liquid waste (3-4 M). Therefore, it is sufficient to add about 0.1 M HDEHP to 0.2 M 
+TEHDGA/n-DD phase for preventing the third phase formation during the extraction of nitric acid 
+medium.  However, high-level liquid waste (HLLW) contains trivalent actinides and lanthanides 
+in addition to nitric acid, and they are also extracted into organic phase. The extraction of 
+trivalent metal ions increases the concentration of polar metal-solvate in organic phase. In order 
+to stabilize those polar metal-solvates and avoid third phase formation due to the extraction of 
+these trivalents, it is desirable to employ higher concentration of HDEHP in TEHDGA/n-DD 
+phase. From table 1, it can be seen that the use of 0.25 M HDEHP as phase modifier in 0.2 M 
+TEHDGA/n-DD increases the CAC of nitric acid to 8.1 M (Initial [HNO3] = 9 M), which is far 
+above the concentration HNO3 prevailing in HLLW. This composition (0.2 M TEHDGA+0.25 M 
+HDEHP/n-DD) could, therefore, ensure that there would not be any third phase even during 
+quantitative extraction of trivalent metal ions from HLLW. In view of this, all subsequent studies 
+were carried out with the organic phase composed of 0.2 M TEHDGA+0.25 M HDEHP/n-DD. 
+ 
+ 
+Page 11 of 32
+New Journal of Chemistry
+New Journal of Chemistry Accepted Manuscript
+Published on 18 April 2018. Downloaded by University of New England on 25/04/2018 10:39:33. 
+View Article Online
+DOI: 10.1039/C8NJ01074A
+
+12 
+ 
+Table 1. The limiting organic phase concentration (LOC) and critical aqueous phase 
+concentration (CAC) of nitric acid in 0.2 M TEHDGA+ HDEHP/n-DD at 298 K. 
+Organic phase 
+Initial[HNO3]/M 
+LOC/M 
+CAC/M 
+0.2 M TEHDGA/n-DD 
+4 M 
+0.23 
+3.58 
+0.2 M TEHDGA+0.05 M HDEHP/n-DD 
+5 M 
+0.29 
+4.49 
+0.2 M TEHDGA+0.1 M HDEHP/n-DD 
+6 M 
+0.33 
+5.8 
+0.2 M TEHDGA+0.15 M HDEHP/n-DD 
+7 M 
+0.39 
+6.23 
+0.2 M TEHDGA+0.25 M HDEHP/n-DD 
+9 M 
+0.52 
+8.14 
+ 
+3.3 Aggregation in TEHDGA/n-DD with nitric acid 
+When the ligands containing polar functional moieties are dissolved in a non polar n-DD 
+medium, the ligands tend to undergo aggregation to some extent in organic phase43.  The 
+aggregation behavior of 0.2 M TEHDGA/n-DD was investigated by dynamic light scattering 
+(DLS) and the results are shown in figure 3. It can be seen that the average aggregate size of 
+TEHDGA in n-DD is ~ 2 nm 16,17. Campbell et al.17 studied the aggregation behavior of 0.1 M 
+solution of TEHDGA in n-heptane by vapor pressure osmometry (VPO) measurements. The 
+author reported the self-aggregate size of 1.26 nm for 0.1 M TEHDGA/n-heptane, which is 
+comparable with the self aggregate size of 2 nm obtained in the present study. The figure 3 also 
+shows the aggregates distribution of the organic phase (0.2 M TEHDGA/n-DD) obtained after 
+contacting the organic phase with nitric acid. The concentration of nitric acid was varied from 1 
+M to 3 M. It can be seen that the average aggregate size increases with increase in the 
+concentration of nitric acid. In addition, the full width at half maximum of the aggregate 
+distribution also increases with increase in the concentration of nitric acid. This is due to the 
+protonation of TEHDGA molecules by nitric acid. Protonation of TEHDGA increases the polarity 
+Page 12 of 32
+New Journal of Chemistry
+New Journal of Chemistry Accepted Manuscript
+Published on 18 April 2018. Downloaded by University of New England on 25/04/2018 10:39:33. 
+View Article Online
+DOI: 10.1039/C8NJ01074A
+
+13 
+ 
+of the TEHDGAS..HNO3 species and facilitates the inter-particle interaction among various 
+particles and swelling of aggregates 15-17. As a result, the average aggregate size and its 
+distribution in organic phase increase with increase in the concentration of nitric acid in aqueous 
+phase. The average aggregate size and FWHM obtained at various concentrations of nitric acid 
+are shown in table 2. The average size of aggregates present in 0.2 M TEHDGA/n-DD obtained 
+after contacting the organic phase with 3 M nitric acid is 18.4 nm.  Campbell et al. 17 reported the 
+average aggregate size of 1.9 nm for 0.1 M TEHDGA/n-heptane. The difference in aggregate 
+size observed in the present study with that reported by Campbell et al.17 could be due to the  
+employment of lower concentration of TEHDGA lower alkyl chain length diluent  (n-heptane as 
+compared to n-dodecane). Decreasing the alkyl chain length of the diluent is reported to 
+decrease the aggregation of ligands in n-alkane medium. The aggregate size in 0.2 M 
+TEHDGA/n-DD was determined up to 3 M nitric acid, since the organic phase underwent 
+splitting into two phases at 4 M nitric acid. 
+Page 13 of 32
+New Journal of Chemistry
+New Journal of Chemistry Accepted Manuscript
+Published on 18 April 2018. Downloaded by University of New England on 25/04/2018 10:39:33. 
+View Article Online
+DOI: 10.1039/C8NJ01074A
+
+14 
+ 
+0
+10
+20
+30
+40
+50
+0
+5
+10
+15
+20
+25
+0
+10
+20
+30
+40
+50
+0
+5
+10
+15
+20
+25
+ 
+ 
+% Intensity
+Aggreagte size/nm
+ 0.2 M TEHDGA/n-DD
+ 0.2 M TEHDGA/n-DD+1 M HNO3
+ 0.2 M TEHDGA/n-DD+2 M HNO3
+ 0.2 M TEHDGA/n-DD+3 M HNO3
+ 
+ 
+Aggregate size/nm
+ 0.2 M TEHDGA+0.25 M HDEHP/n-DD
+ 0.2 M TEHDGA+0.25 M HDEHP/n-DD+3 M HNO3
+ 
+Figure 3. Variation in the aggregate size distribution as a function of nitric acid concentration in 
+aqueous phase. Organic phase: 0.2 M TEHDGA/n-DD or 0.2 M TEHDGA+0.25 M HDEHP/n-
+DD. Aqueous phase: [HNO3] varied from 0 M and 3 M. 
+ 
+3.4 Aggregation in 0.2 M TEHDGA+0.25 M HDEHP/n-DD 
+From Figure 2, it was noted that the addition of 0.25 M HDEHP to 0.2 M TEHDGA/n-DD 
+minimized the extraction of nitric acid.  Since the of nitric acid extraction was less, it can be 
+expected that the size of aggregates formed in 0.25 M HDEHP+0.2 M TEHDGA/n-DD phase 
+could also be smaller as compared to that observed in the absence of HDEHP. Figure 3 shows 
+the size distribution of aggregates in 0.2 M TEHDGA+0.25 M HDEHP/n-DD obtained after 
+Page 14 of 32
+New Journal of Chemistry
+New Journal of Chemistry Accepted Manuscript
+Published on 18 April 2018. Downloaded by University of New England on 25/04/2018 10:39:33. 
+View Article Online
+DOI: 10.1039/C8NJ01074A
+
+15 
+ 
+contacting the organic phase with 3 M nitric acid.  It can be seen that the size of aggregates is 
+reduced considerably in the presence of HDEHP, as expected. It is also noted from figure 3 that 
+the size of aggregates formed in 0.2 M TEHDGA+0.25 M HDEHP/n-DD phase before and after 
+contacting with 3 M nitric acid are fairly comparable. This indicates that the TEHDGASHDEHP 
+adducts formed in the solution of 0.2 M TEHDGA+0.25 M HDEHP/n-DD does not seem to allow 
+the protonation of TEHDGA molecules by nitric acid, that otherwise increases the distribution of 
+aggregates41-47.  
+Even though the addition of 0.25 M HDEHP to 0.2 M TEHDGA/n-DD has not increased 
+the average size of aggregates, as shown in figure 3, the intensity of aggregates is about four 
+times higher than that formed in the absence of HDEHP. This indicates that the concentration of  
+TEHDGAS.HDEHP aggregates in 0.2 M TEHDGA+0.25 M HDEHP/n-DD is  more as compared 
+to the self-aggregates of TEHDGA in 0.2 M TEHDGA in n-DD phase 41-47. Poor extraction of 
+nitric acid in 0.2 M TEHDGA+0.25 M HDEHP/n-DD as compared to 0.2 M TEHDGA/n-DD 
+(figure 2) also supports the fact that TEHDGAS..HDEHP aggregates are indeed formed in the 
+organic phase upon mixing of TEHDGA/n-DD with HDEHP. This was also supported by probing 
+the 0.2 M TEHDGA/n-DD phase before and after addition of HDEHP by ATR- FTIR 
+spectroscopy. Based on our previous work40, the ATR-FTIR spectrum of neat TEHDGA showed 
+transmittance band at 1663  cm-1 and 1117 cm-1 are due to the amidic carbonyl (C=O) and the 
+etheric C-O stretching frequencies respectively32,40. The intensities of these bands were 
+significantly reduced for the solution of 0.2 M TEHDGA in n-dodecane upon dilution. Similarly, 
+the neat HDEHP showed32,42 transmittance bands of phosphoryl P=O stretching at 1230 cm-1 , 
+P-O-C stretching band at 1032 cm-1 and weak transmittance bands of P-O-H asymmetric 
+stretching occurs at 2650 cm-1, 2327 cm-1 32,40,43.. In addition, the O-H bending bands of P(=O)O-
+H group occurs at 1691 cm-1 with less intensity. However, for the solution of 0.25 M HDEHP/n-
+DD, the intensities of these weak transmittance bands are further lowered due to dilution effect, 
+Page 15 of 32
+New Journal of Chemistry
+New Journal of Chemistry Accepted Manuscript
+Published on 18 April 2018. Downloaded by University of New England on 25/04/2018 10:39:33. 
+View Article Online
+DOI: 10.1039/C8NJ01074A
+
+16 
+ 
+whereas the intensity of other transmittance bands such as 1230 cm-1 and 1032 cm-1 are 
+apparent but lowered to some extent, as shown in figure 4 32,40. Figure 4 also shows the ATR-
+FTIR spectrum of 0.2 M TEHDGA+0.25 M HDEHP/n-DD. It can be seen that addition of 0.25 M 
+HDEHP to TEHDGA results in a marginal broadening of the amidic carbonyl stretching bands in 
+the region of 1610 cm-1 to 1550 cm-1 30,32,43. This indicates the possible coordination of TEHDGA 
+with HDEHP through amidic carbonyl groups. Other weak O-H stretching bands of P-O-H and 
+P(=O)O-H groups are not apparent in the ATR-FTIR spectrum of 0.2 M TEHDGA + 0.25 M 
+HDEHP/n-DD40.  
+4000
+3500
+3000
+2500
+2000
+1500
+1000
+P=O
+P-O-C
+C-O-C
+C=O
+ 
+ 
+% Transmittance
+Wavenumber/cm
+-1
+ 0.2 M TEHDGA/n-DD
+ 0.25 M HDEHP/n-DD
+ 0.2 M TEHDGA+0.25 M HDEHP/n-DD
+C=O
+P=O
+C-O-C
+P-O-C
+ 
+Figure 4. ATR-FTIR spectra of individual and combined extractants in n-dodecane.  0.2 M 
+TEHDGA/n-DD or 0.25 M HDEHP/n-DD or 0.2 M TEHDGA+0.25 M HDEHP/n-DD. 
+ 
+Page 16 of 32
+New Journal of Chemistry
+New Journal of Chemistry Accepted Manuscript
+Published on 18 April 2018. Downloaded by University of New England on 25/04/2018 10:39:33. 
+View Article Online
+DOI: 10.1039/C8NJ01074A
+
+17 
+ 
+Figure 5 shows the effect of HDEHP concentration on the aggregate size distribution in 
+0.2 M TEHDGA+HDEHP/n-DD phase. The concentration of HDEHP was varied from 0.05 M to 
+0.25 M, and the size distribution was compared with those obtained with absence of HDEHP, 
+i.e. in 0.2 M TEHDGA/n-DD. The organic phase in all cases was equilibrated with 3 M nitric acid 
+before dynamic light scattering (DLS) measurements. The average aggregate size and full width 
+at half maximum (FWHM) obtained in this study are shown in table 2. It can be seen that the 
+average aggregate size and FWHM decreases with increase in the concentration of HDEHP. 
+Significant decrease in the size is observed from 18.4 nm to 5.7 nm with the addition of 0.05 M 
+HDEHP to 0.2 M TEHDGA/n-DD. Further increase in the concentration of HDEHP to 0.25 M 
+decreases the aggregate size to 3.3 nm.  Increasing the concentration of HDEHP beyond 0.25 
+M does not result in a significant change in average aggregate size. Table 2 also shows the 
+effect of nitric acid on the average aggregate size and its size distribution in 0.2 M 
+TEHDGA+0.25 M HDEHP/n-DD phase. The organic phase was contacted with nitric acid 
+solutions of concentration varied from 1 M to 4 M, before DLS measurements. It can be seen 
+that the average aggregate size increases from 1.3 nm to 6.4 nm with increase in the 
+concentration of nitric acid from 1 M to 4 M.  
+Page 17 of 32
+New Journal of Chemistry
+New Journal of Chemistry Accepted Manuscript
+Published on 18 April 2018. Downloaded by University of New England on 25/04/2018 10:39:33. 
+View Article Online
+DOI: 10.1039/C8NJ01074A
+
+18 
+ 
+0
+5
+10
+15
+20
+25
+30
+35
+40
+0
+5
+10
+15
+20
+25
+ 
+ 
+% Intensity
+Aggregate size/nm
+ 0.2 M TEHDGA/n-DD+3 M HNO3
+ 0.2 M TEHDGA+0.05 M HDEHP/n-DD+3 M HNO3
+ 0.2 M TEHDGA+0.15 M HDEHP/n-DD+3 M HNO3
+ 0.2 M TEHDGA+0.25 M HDEHP/n-DD+3 M HNO3
+ 
+Figure 5. Variation in the aggregate size distribution as a function HDEHP concentration in 
+organic phase. Organic phase: 0.2 M TEHDGA+HDEHP/n-DD. Aqueous phase: [HNO3]= 3 M. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Page 18 of 32
+New Journal of Chemistry
+New Journal of Chemistry Accepted Manuscript
+Published on 18 April 2018. Downloaded by University of New England on 25/04/2018 10:39:33. 
+View Article Online
+DOI: 10.1039/C8NJ01074A
+
+19 
+ 
+ 
+Table 2. Aggregate size and full width at half maximum (FWHM) of aggregate distribution 
+obtained in various organic phases.  
+Organic phase 
+Initial 
+[HNO3]/M 
+Average 
+aggregate 
+size/nm 
+FWHM/nm 
+ 
+0.2 M TEHDGA/n-DD 
+0 M 
+2.0 
+1.8 
+1 M  
+3.1 
+2.6 
+2 M 
+8.0 
+7.3 
+3 M 
+18.4 
+13.8 
+ 
+ 
+ 
+ 
+0.2 M TEHDGA+0.05  M HDEHP/n-DD 
+3 M 
+5.7 
+3.2 
+0.2 M TEHDGA+0.1  M HDEHP/n-DD 
+3 M 
+4.2 
+2.8 
+0.2 M TEHDGA+0.15  M HDEHP/n-DD 
+3 M 
+3.8 
+2.6 
+0.2 M TEHDGA+0.25  M HDEHP/n-DD 
+3 M 
+3.4 
+2.2 
+ 
+ 
+ 
+ 
+0.2 M TEHDGA+0.25  M HDEHP/n-DD 
+0 M  
+1.2 
+0.9 
+1 M  
+1.3 
+1.2 
+2 M 
+1.9 
+1.5 
+3 M 
+3.4 
+2.2 
+4 M 
+6.4 
+4.8 
+ 
+ 
+3.5 Effect of diluent 
+Figure 6 shows the aggregate size distribution in the organic phase composed of 0.2 M 
+TEHDGA+0.25 M HDEHP present in various paraffinic diluents. The n-paraffin was varied from 
+heptane to tetradecane. The organic phase was contacted with 4 M nitric acid before DLS 
+measurements.  It can be seen that the average size and FWHM increases with increase in the 
+chain length of n-alkyl group of the diluent. Increasing the chain length of alkyl group increases 
+the hydrophobicity of the diluent in organic phase. Therefore, the protonated polar aggregates 
+formed in organic phase upon nitric acid extraction undergo efficient aggregation in the diluent 
+Page 19 of 32
+New Journal of Chemistry
+New Journal of Chemistry Accepted Manuscript
+Published on 18 April 2018. Downloaded by University of New England on 25/04/2018 10:39:33. 
+View Article Online
+DOI: 10.1039/C8NJ01074A
+
+20 
+ 
+phase that has longer alkyl chain length.  In view of this, the average aggregate size and its 
+distribution increases with increase in the chain length of the alkyl group of the n-paraffinic 
+diluent. 
+0
+5
+10
+15
+20
+25
+30
+0
+5
+10
+15
+20
+ 
+ 
+% Intensity
+ Aggregate size/nm
+ 0.2 M  TEHDGA+0.25 M HDEHP/HEPTANE+4 M HNO3
+ 0.2 M  TEHDGA+0.25 M HDEHP/DECANE+4 M HNO3
+ 0.2 M  TEHDGA+0.25 M HDEHP/DODECANE+4 M HNO3
+ 0.2 M  TEHDGA+0.25 M HDEHP/TETRADECANE+4 M HNO3
+ 
+Figure 6. Variation in the aggregate size distribution as a function of nature of diluent in organic 
+phase. Organic phase: 0.2 M TEHDGA+0.25 HDEHP/diluent. Aqueous phase: [HNO3]= 4 M. 
+ 
+3.6 Nd(III) extraction isotherm in TEHDGA/n-DD 
+The extraction isotherm of Nd(III) in 0.2 M TEHDGA/n-DD at 1 M nitric acid is shown in 
+figure 7. It can be seen that the extraction of Nd(III) in organic phase increases with increase in 
+the equilibrium concentration of Nd(III) in aqueous phase. When the equilibrium concentration of 
+Nd(III) in aqueous phase exceeds 2.55 g/L, the organic phase underwent splitting into two 
+Page 20 of 32
+New Journal of Chemistry
+New Journal of Chemistry Accepted Manuscript
+Published on 18 April 2018. Downloaded by University of New England on 25/04/2018 10:39:33. 
+View Article Online
+DOI: 10.1039/C8NJ01074A
+
+21 
+ 
+phases. The third phase was dissolved then by the addition 0.2 M TEHDGA/n-DD (pre-
+equilibrated with 1 M HNO3). After dissolution, the concentration of Nd(III) in organic phase was 
+determined to be 3.62 g/L, which is the limiting organic phase (LOC) of Nd(III) at 1 M nitric acid 
+in 0.2 M TEHDGA/n-DD. The corresponding initial concentration of Nd(III) in aqueous phase 
+was 6 g/L at LOC. Therefore, the batch equilibrium experiments showed it is desirable to 
+maintain the initial concentration of Nd(III) in 1 M nitric acid at 6 g/L or less to avoid third phase 
+formation 
+1
+2
+3
+4
+0
+5
+10
+15
+20
+Diluent phase
+Third phase
+ 
+ 
+Equilibrium concentration of Nd(III) 
+in organic phase/g.L
+-1
+ Equilibirum concentration of Nd(III) 
+in aqueous phase/g.L
+-1
+ 0.2 M TEHDGA/n-DD+1 M HNO3+Nd(III)
+[Nd]initial
+=6 g/L
+ 
+ 
+Figure 7. Variation in the extraction of Nd(III) in organic phase as function of equilibrium 
+concentration of Nd(III) in 1 M  nitric acid at 298 K. Organic phase: 0.2 M TEHDGA/n-DD. 
+Aqueous phase: : [Nd(III)]initial varied from 1 g/L to 8 g/L in 1 M nitric acid. 
+Page 21 of 32
+New Journal of Chemistry
+New Journal of Chemistry Accepted Manuscript
+Published on 18 April 2018. Downloaded by University of New England on 25/04/2018 10:39:33. 
+View Article Online
+DOI: 10.1039/C8NJ01074A
+
+22 
+ 
+3.7 Aggregation in TEHDGA/n-DD with Nd(III) 
+ Figure 8 shows the aggregate size distribution in 0.2 M TEHDGA/n-DD phase. The 
+organic phase was contacted with 1 M nitric acid solution containing various amounts of Nd(III) 
+before DLS measurements. It can be seen that the average aggregate size increases from 3.1 
+nm to 34.3 nm with increase in the amount of Nd(III) in 1 M nitric acid from 1 g/L to 6 g/L Nd(III). 
+Increasing the amount of Nd(III) in aqueous phase increases the extraction of Nd(III) resulting in 
+the formation of TEHDGAS.(Nd(NO3)3)x reverse micelles in organic phase in addition to 
+TEHDGAS(HNO3)x. Since, these reverse micelles formed in organic phase upon Nd(III) 
+extraction are more polar, they undergo efficient inter-particle interaction among various 
+particles present in organic phase. Therefore, the average size and distribution of aggregates 
+increases in organic phase with increase in the amount of Nd(III) in aqueous phase. It is 
+important to note that these aggregates are soluble in n-DD, when the initial amount of Nd(III)  
+in 1 M nitric acid is 6 g/L or less. Further increase in the amount of Nd(III) to 7 g/L at 1 M HNO3, 
+increases the loading of Nd(III) in organic phase and the associated inter-particle interaction. 
+Under such conditions the polar-polar interactions among the various aggregates exceeds the 
+Van der Waals interaction of the aggregates with n-dodecane. Therefore, the aggregates 
+formed under such conditions are no longer soluble in n–DD phase and separates out from the 
+bulk of n-DD as a distinct third phase. The estimation of Nd(III) in third phase and diluent phase 
+showed that the amount of Nd(III) in third phase and  diluent phase were 15.25 g/L and 1.92 g/L 
+respectively. Since the amount Nd(III) in third phase was significantly high, the average 
+aggregate size prevailing in third phase was also quite big (~ 61 nm), as shown in figure 8. 
+However, after dissolution of third phase (i.e. at LOC), the aggregate size was determined to be 
+35.1 nm, as shown in figure 8. Therefore, the DLS studies revealed that the formation of third 
+phase was facilitated when the aggregate size in 0.2 M TEHDGA/n-DD exceeds 35 nm after 
+Page 22 of 32
+New Journal of Chemistry
+New Journal of Chemistry Accepted Manuscript
+Published on 18 April 2018. Downloaded by University of New England on 25/04/2018 10:39:33. 
+View Article Online
+DOI: 10.1039/C8NJ01074A
+
+23 
+ 
+contacting the organic phase with Nd(III) in 1 M nitric acid. Therefore the limiting aggregate size 
+for third phase formation in 0.2 M TEHDGA/n-DD is 35.1 nm at 1 M nitric acid.  
+0
+10
+20
+30
+40
+50
+60
+70
+80
+90
+100
+0
+10
+20
+30
+40
+ 
+ 
+% Intensity
+Aggregate size/nm
+ 0.2 M TEHDGA/n-DD+1 M HNO3
+ 0.2 M TEHDGA/n-DD+1 M HNO3+1g/L Nd(III)
+ 0.2 M TEHDGA/n-DD+1 M HNO3+3g/L Nd(III)
+ 0.2 M TEHDGA/n-DD+1 M HNO3+6g/L Nd(III)
+ 0.2 M TEHDGA/n-DD +1 M HNO3+7g/L Nd(III)LOC
+  0.2 M TEHDGA/n-DD +1 M HNO3+7g/L Nd(III)THIRD PHASE
+Third phase
+ 
+Figure 8. Variation in the aggregate size distribution as a function of Nd(III) concentration at 1 M 
+HNO3. Organic phase: 0.2 M TEHDGA/n-DD. Aqueous phase: [Nd(III)] varied from 1 g/L to 7 g/L 
+at 1 M HNO3. 
+ 
+3.8 Aggregation in TEHDGA+HDEHP/n-DD with Nd(III) 
+In the absence HDEHP, the third phase was observed 7 g/L the aggregate size 
+prevailing in 0.2 M TEHDGA/n-DD exceeded the limiting aggregate size of 35.1 nm at 1 M nitric 
+acid. It would be interesting to understand how the aggregate size changes with the addition of 
+HDEHP in 0.2 M TEHDGA/n-DD phase. Figure 9 shows the variation in the size distribution of 
+Page 23 of 32
+New Journal of Chemistry
+New Journal of Chemistry Accepted Manuscript
+Published on 18 April 2018. Downloaded by University of New England on 25/04/2018 10:39:33. 
+View Article Online
+DOI: 10.1039/C8NJ01074A
+
+24 
+ 
+aggregates as a function of HDEHP concentration in organic phase. The organic phase (0.2 M 
+TEHDGA+HDEHP/n-DD) phase was contacted with 1 M nitric acid solution containing 7 g/L 
+Nd(III) before DLS measurements. It can be seen that the aggregate size decreases from 22.5 
+nm to 6.3 nm with increase in the concentration of HDEHP from 0.05 M to 0.25 M.  
+0
+5
+10
+15
+20
+25
+30
+35
+40
+45
+50
+0
+5
+10
+15
+20
+ 
+ 
+% Intensity
+Aggregate size/nm
+ 0.2 M TEHDGA+0.05 M HDEHP/n-DD+1 M HNO3+7g/L Nd(III)
+ 0.2 M TEHDGA+0.10 M HDEHP/n-DD+1 M HNO3+7g/L Nd(III)
+ 0.2 M TEHDGA+0.15 M HDEHP/n-DD+1 M HNO3+7g/L Nd(III)
+ 0.2 M TEHDGA+0.25 M HDEHP/n-DD+1 M HNO3+7g/L Nd(III)
+ 
+Figure 9. Variation in the aggregate size distribution as a function HDEHP concentration in 
+organic phase at 1 M HNO3. Organic phase: 0.2 M TEHDGA+HDEHP/n-DD. Aqueous phase: 
+[Nd(III)] = 7g/L at 1 M HNO3. 
+Figure 10 shows the loading behavior of Nd(III) in 0.2 M TEHDGA+ HDEHP/n-DD as a 
+function of Nd(III) concentration in 1 M nitric acid. The HDEHP concentration in this case was 
+varied from 0.05 M to 0.25 M. The initial amount of Nd(III) in 1 M HNO3 was varied from 1 g/L to 
+7 g/L. It can be seen that the extraction of Nd(III) in organic phase increases with increase in the 
+Page 24 of 32
+New Journal of Chemistry
+New Journal of Chemistry Accepted Manuscript
+Published on 18 April 2018. Downloaded by University of New England on 25/04/2018 10:39:33. 
+View Article Online
+DOI: 10.1039/C8NJ01074A
+
+25 
+ 
+concentration Nd(III) in aqueous phase, as expected, and there was no third phase formation in 
+all cases. It is also noted from figure 10 that the extraction of Nd(III) in organic phase increases 
+with increase in the concentration HDEHP in organic phase. This indicates that the added 
+HDEHP not only prevents the formation of third phase but also increases the extraction of 
+Nd(III). The increase in the extraction of Nd(III) in the presence of HDEHP can be attributed 
+synergic extraction of Nd(III), discussed elsewhere 26-29. However, the studies reported in 
+literature on phase modifiers indicate that the added phase modifiers generally does not play 
+much role in the extraction of metal ion except that they modulate the polar properties of the 
+organic phase and shifting the limits of third phase formation 22,23. In contrast to this, the HDEHP 
+used in the present study not only shifted/eliminated the third phase formation limits but also 
+enhanced the extraction of Nd(III) in 0.2 M TEHDGA+HDEHP/n-DD. Therefore, the phase 
+modifier HDEHP used in the present study could be regarded as “reactive” phase modifier, as 
+compared to the “inert” phase modifiers reported previously. 
+Page 25 of 32
+New Journal of Chemistry
+New Journal of Chemistry Accepted Manuscript
+Published on 18 April 2018. Downloaded by University of New England on 25/04/2018 10:39:33. 
+View Article Online
+DOI: 10.1039/C8NJ01074A
+
+26 
+ 
+2
+4
+6
+8
+2
+4
+6
+ 
+ 
+Amount of Nd(III) 
+in organic phase at equilibrium/g.L
+-1
+Initial amount of Nd(III) 
+in aqueous phase/g.L
+-1
+ 0.2 M TEHDGA+0.05 M HDEHP/n-DD+1 M HNO3
+  0.2 M TEHDGA+0.10 M HDEHP/n-DD+1 M HNO3
+  0.2 M TEHDGA+0.15 M HDEHP/n-DD+1 M HNO3
+  0.2 M TEHDGA+0.25 M HDEHP/n-DD+1 M HNO3
+ 
+ 
+Figure 10. Variation in the extraction of Nd(III) in organic phase as function of initial 
+concentration of Nd(III) in 1 M  nitric acid at 298 K. Organic phase: 0.2 M TEHDGA+HDEHP/n-
+DD. Aqueous phase:  [Nd(III)] varied from 1 g/L to 7g/L at 1 M nitric acid. 
+ 
+Significant quantities of lanthanides are formed as fission products in a nuclear reactor. 
+The concentration of lanthanides in high-level liquid waste (HLLW) varies from 0.5 g/L to 8 g/L 
+depending upon the type of the fuel employed and burn-up of the irradiated fuel etc48,49. This 
+indicates that the concentration of HDEHP in 0.2 M TEHDGA+HDEHP/n-dodecane needs to be 
+optimized to prevent the third phase formation during the extraction of trivalent metal ions from 
+HLLW. In view of this, batch equilibration experiments were performed with a solution of 0.2 M 
+Page 26 of 32
+New Journal of Chemistry
+New Journal of Chemistry Accepted Manuscript
+Published on 18 April 2018. Downloaded by University of New England on 25/04/2018 10:39:33. 
+View Article Online
+DOI: 10.1039/C8NJ01074A
+
+27 
+ 
+TEHDGA+HDEHP/n-DD and aqueous solution of Nd(III) in 4 M nitric acid. The concentration of 
+Nd(III) in 4 M HNO3 was varied from 7 g/L to 17 g/L . The results revealed that there was no 
+third phase formation when the HDEHP concentration in 0.2 M TEHDGA+HDEHP/n-DD 
+exceeds 0.15 M.  Moreover, the aggregate size prevailed 0.2 M TEHDGA+0.25 M HDEHP/n-DD 
+phase after contacting the organic phase with 17 g/L Nd(III) in 4 M nitric acid was determined to 
+be 33 nm. Therefore, the studies revealed that 0.2 M TEHDGA+0.25 M HDEHP in n-DD is a 
+desirable composition for the partitioning of minor trivalent actinides from HLLW. 
+4. Conclusions 
+The extraction behavior of nitric acid and Nd(III) was studied in a solution of 0.2 M 
+TEHDGA+0.25 M HDEHP/n-DD to understand the role of HDEHP in maneuvering the third 
+phase formation. The organic phase before and after extraction of nitric acid and Nd(III) was 
+probed by dynamic light scattering (DLS) measurements and ATR-FTIR spectroscopy, to 
+explore the reverse micelles formation and aggregate size distribution in organic phase. So far, 
+HDEHP was known to aid the extraction of trivalent metal ions upon combing with neutral 
+extractants, however the present study unveiled a new role to HDEHP that, it can be employed 
+for preventing the undesirable third phase formation during the extraction of Nd(III) from nitric 
+acid medium. Addition of HDEHP to TEHDGA resulted in the formation of TEHDGAS.HDEHP 
+adduct, that minimized the extraction of nitric acid and the consequent inter-particle interactions. 
+In view of this, the average particle size and the FWHM decreased with increase in the 
+concentration of HDEHP in organic phase. The limiting aggregate size for third phase formation 
+in 0.2 M TEHDGA/n-DD at 1 M nitric acid solution containing Nd(III) was determined to be ~35 
+nm respectively. However, in presence of HDEHP the aggregate size in organic phase was 
+much lower than 10 nm, and in some cases it was comparable to the self-aggregate size of 0.2 
+M TEHDGA/n-DD (without contacting with nitric acid). Extraction of Nd(III) in TEHDGA/n-DD 
+obviously increased the size of aggregates, however, the addition of HDEHP to 0.2 M 
+Page 27 of 32
+New Journal of Chemistry
+New Journal of Chemistry Accepted Manuscript
+Published on 18 April 2018. Downloaded by University of New England on 25/04/2018 10:39:33. 
+View Article Online
+DOI: 10.1039/C8NJ01074A
+
+28 
+ 
+TEHDGA/n-DD lowered the aggregate size to a significant extent, in this case also. The study 
+revealed that the use of 0.2 M TEHDGA+0.25 M HDEHP/n-DD prevented third phase formation 
+even from 4 M nitric acid solution containing 17 g/L Nd(III), which was much beyond the amount 
+of trivalent metal ions prevailing in HLLW.  
+ 
+Page 28 of 32
+New Journal of Chemistry
+New Journal of Chemistry Accepted Manuscript
+Published on 18 April 2018. Downloaded by University of New England on 25/04/2018 10:39:33. 
+View Article Online
+DOI: 10.1039/C8NJ01074A
+
+29 
+ 
+References 
+1. V.S. Kislik, Solvent Extraction: Classical and Novel Approaches, Elsevier, 2012. 
+2. M. Aguilar, J. L. Cortina. Solvent extraction and liquid membranes: Fundamentals and 
+applications in new materials. CRC Press. 2008. 
+3. A. G. Baldwin, N. J. Bridges, J. C. Braley.  Ind. Eng .Chem. Res. 2016, 55, 13114-13119. 
+4. F. Guo, H. Li, Z. Zhang, S. Meng, D. Li. J. Colloid Interface Sci. 2008,322, 605-610. 
+5. R. Chiarizia, A. Briand, M. P.Jensen, P. Thiyagarajan. Solvent Extr. Ion Exch.  2008, 
+26,333-359. 
+6. R. Ganguly, J. N. Sharma. N. Choudhury, J. Colloid Interface Sci. 2011, 355 ,458-463. 
+7. J. A. Gutierrez, M.A. Luna, N. M. Correa, J. J. Silber, R. D. Falcone.  New J. Chem. 
+2015,39, 8887-8895. 
+8. L. Gang, L. Xin zong, W. Eli. New J. Chem, 2007, 31, 348-351. 
+9. S. Nave, C. Mandin, L. Martinet, L. Berthon, F. Testard, C. Madic, T. Zemb. Phys. Chem. 
+Chem. Phys. 2004, 6, 799-808. 
+10. P. N. Pathak, S. A. Ansari, S. Kumar, B.S. Tomar, V. Manchanda. J. Colloid Interface Sci. 
+2010, 342, 114-118. 
+11. T. Yaita, A. W. Herlinger, P. Thiyagarajan, M. P. Jensen. Solvent Extr. Ion Exch. 2004, 22, 
+553-571. 
+12. R. Majumder, Y. Sarkar, S. Das, A. Ray, P.P. Parui. New J. Chem, 2017,41, 8536-8545.  
+13. M.P. Jensen, T. Yaita, R. Chiarizia. Langmuir.  2007, 234, 4765-4774. 
+14. L. Berthon, L. Martinet, F. Testard C. Madic, T. Zemb. Solvent Extr Ion Exch. 2007, 25,545-
+576. 
+15. Prathibha, T.; Venkatesan, K. A.; Antony, M. P. Colloids Surf. A. 2018,538, 651-660. 
+16. K.R. 
+Swami, 
+A.S. 
+Suneesh, 
+R. 
+Kumaresan, 
+K.A. 
+Venkatesan, 
+M.P. 
+Antony. 
+ChemistrySelect. 2017, 2, 11177-11186. 
+Page 29 of 32
+New Journal of Chemistry
+New Journal of Chemistry Accepted Manuscript
+Published on 18 April 2018. Downloaded by University of New England on 25/04/2018 10:39:33. 
+View Article Online
+DOI: 10.1039/C8NJ01074A
+
+30 
+ 
+17. E.L. Campbell, V.E. Holfeltz, G.B. Hall, K.L. Nash, G.J. Lumetta, T.G. Levitskaia. Solvent 
+Extr. Ion Exch. 2017, 35, 586-603. 
+18. S. Nave, G. Modolo, C. Madic, F. Testard. Solvent Extr. Ion Exch.  2004, 22, 527-551. 
+19. R. Chiarizia, M. P. Jensen, M. Borkowski, J. R. Ferraro, P. Thiyagarajan, K. C. Littrell. 
+Solvent Extr. Ion Exch. 2003, 21, 1-27. 
+20. P. R. Vasudeva Rao, Z. Kolarik. Solvent Extr. Ion Exch. 1996,14 ,955-993. 
+21. S. Tachimori, Y. Sasaki, S. I. Suzuki. Solvent Extr. Ion Exch. 2002, 20, 687-699. 
+22. P. Deepika, K. N. Sabharwal, T. G. Srinivasan, P. R. Vasudeva Rao. Solvent Extr. Ion 
+Exch. 2010, 28,184-201. 
+23. R.B. Gujar, S.A. Ansari, P.K. Mohapatra, V.K. Manchanda, Solvent Extr. Ion Exch. 2010, 
+28,350-366. 
+24. M. B. Singh, S.G. Nayak, A. D. Kanthe, R. B. Patil, V. G. Gaikar. J. Mol. Liq.  2017, 232,1-8. 
+25. R.J. Ellis.  Inorganica Chim. Acta. 2017, 460,159-164. 
+26. P.K. Nayak, R. Kumaresan, K.A. Venkatesan, M.P. Antony, P.R. Vasudeva Rao. Sep. Sci. 
+Technol. 2013, 48, 1409-1416. 
+27. G. J. Lumetta, A. V. Gelis, J. C. Braley, J. C. Carter, J. W. Pittman, M. G. Warner, G. F. 
+Vandegrift. Solvent Extr. Ion Exch. 2013, 31, 223-236. 
+28. A. V. Gelis, G. J. Lumetta. Ind. Eng. Chem. Res. 2014, 53, 1624-1631. 
+29. G. J. Lumetta, A. V. Gelis, J. C. Carter, C.M. Niver, M.R. Smoot. Solvent Extr. Ion Exch. 
+2014, 32, 333-347. 
+30. B. J. Gullekson, M. A. Brown, A. Paulenova, A. V. Gelis. Ind. Eng .Chem. Res. 2017, 56, 
+12174-12183. 
+31. V. E. Holfeltz, E. L. Campbell, D.R. Peterman, R.F. Standaert, A. Paulenova,; G.J. Lumetta 
+T.G. Levitskaia. Solvent Extr. Ion Exch. 2017, 36, 22-40. 
+32. B. J. Gullekson. 2017. Ph.D. dissertation, Oregon State University. 
+33. J.C. Braley, G.J. Lumetta, J.C. Carter. Solvent Extr. Ion Exch. 2013, 31, 567-577. 
+Page 30 of 32
+New Journal of Chemistry
+New Journal of Chemistry Accepted Manuscript
+Published on 18 April 2018. Downloaded by University of New England on 25/04/2018 10:39:33. 
+View Article Online
+DOI: 10.1039/C8NJ01074A
+
+31 
+ 
+34. R. Finsy. Adv. Colloid Interface Sci. 1994, 52, 79-143. 
+35. A. Cao. Anal. Lett. 2003, 36, 3185-3225. 
+36. C. Musikas, H. Hubert. Solvent Extr. Ion Exch.  1987, 5,877-893. 
+37. I. Komasawa, T. Otake, Y. Higaki, J. Inorg. Nucl. Chem. 1981, 43, 3351-3356. 
+38. J. Luo, C. Wang, J. Lan, Q. Wu, Y. Zhao, Z. Chai, W. Shi. Science China. Chemistry, 
+2016,59, 324-331. 
+39. M. Nilsson, K.L. Nash. Solvent Extr. Ion Exch. 2007, 25,665-701. 
+40. K.R. Swami, R. Kumaresan, P.K. Nayak, K.A. Venkatesan, M.P. Antony. Vib. Spectrosc 
+2017, 93, 1-11. 
+41. G.J. Lumetta, D. Neiner, S.I. Sinkov, J.C. Carter, J.C. Braley, S.L. Latesky, A.V. Gelis, P. 
+Tkac, and G.F. Vandegrift,. Proceedings of the 19th International Solvent Extraction 
+Conference, Gecamin Ltda, Santiago, Chile, Paper No. 68, 2011.  
+42. P. Calandra, M. Passarello, A. Ruggirello V. T. Liveri, J. Colloid Interface Sci. 2010,343, 
+149-154. 
+43. I. Nicotera, C.O. Rossi, C. Simari, V. T. Liveri, P. Calandra .Colloids Surf. A. 2016, 489, 
+447-453. 
+44. P. Calandra, D. Caschera, V. T. Liveri, D. Lombardo. Colloids Surf. A. 2015, 484, 164-183. 
+45. P. Calandra, A. Mandanici, V.T. Liveri. RSC Adv. 2013, 3, 5148-5155. 
+46. P. Calandra, I. Nicotera, C.O. Rossi, V.T. Liveri.  Langmuir, 2013, 29, 14848-14854. 
+47. I. Nicotera, C.O. Rossi, V.T. Liveri, P. Calandra. (2014). Langmuir, 2014, 30, 8336-8341. 
+48. A. Nagata, H. Sekimoto. American Nuclear Society, 555 North Kensington Avenue, La 
+Grange Park, IL 60526 (United States).2007. 
+49. S. A. Ansari, D. R. Prabhu, R.B. Gujar, A.S. Kanekar, B. Rajeswari, M. J. Kulkarni,; A. 
+Suresh. Sep. Purif. Technol. 2009, 66,118-124. 
+Page 31 of 32
+New Journal of Chemistry
+New Journal of Chemistry Accepted Manuscript
+Published on 18 April 2018. Downloaded by University of New England on 25/04/2018 10:39:33. 
+View Article Online
+DOI: 10.1039/C8NJ01074A
+
+ Aq. 
+phase 
+0.2 M TEHDGA 
+/n-DD 
+Thrid phase 
+In absence of  
+HDEHP 
+Aq phase 
+Diluent phase 
+Aq. phase 
+No third phase 
+formation 
+Organic 
+4 M HNO3 
+In presence of HDEHP 
+4 M HNO3 
+0
+5
+10
+15
+20
+25
+30
+35
+40
+45
+50
+55
+60
+ 
+ 
+Aggregate size/nm
+DLS of organic phase 
+in presence of HDEHP
+No Third phase 
+0
+10
+20
+30
+40
+50
+60
+ 
+ 
+Aggregate size/nm
+Third phase
+Diluent 
+phase
+DLS of organic phase
+In absence of HDEHP
+“Reactive“ phase modifiers enhances the extraction of trivalent metal ions through 
+synergism and prevent third phase formation. 
+ 
+Page 32 of 32
+New Journal of Chemistry
+New Journal of Chemistry Accepted Manuscript
+Published on 18 April 2018. Downloaded by University of New Englan

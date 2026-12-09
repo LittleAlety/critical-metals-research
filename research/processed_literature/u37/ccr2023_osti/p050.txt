@@ -1,0 +1,54 @@
+50 
+ 
+[106] A. Wilden, P.M. Kowalski, L. Klaß, B. Kraus, F. Kreft, G. Modolo, Y. Li, J. Rothe, K. Dardenne, A. 
+Geist, A. Leoncini, J. Huskens, W. Verboom, Unprecedented inversion of selectivity and extraordinary 
+difference in the complexation of trivalent f elements by diastereomers of a methylated diglycolamide, 
+Chem. - Eur. J. . 25 (2019) 5507–5513. https://doi.org/10.1002/chem.201806161. 
+[107] T. Hosseinnejad, S. Dehghanpour, S. Basiri-Nasab, A DFT study on the complexation of La3+ ion with 
+malonamide and diglycolamide ligands, Russ. J. Phys. Chem. A. 88 (2014) 2004–2011. 
+https://doi.org/10.1134/S0036024414110156. 
+[108] T. Hosseinnejad, S. Nikoo, Computational study on the complexation behavior of tetrapropyl 
+diglycolamide with Ln3+ (Ln = Nd, Pm, Sm, and Eu) cation series, Russ. J. Phys. Chem. A. 89 (2015) 
+1599–1604. https://doi.org/10.1134/S0036024415090332. 
+[109] J. Narbutt, A. Wodyński, M. Pecul, The selectivity of diglycolamide (TODGA) and bis-triazine-bipyridine 
+(BTBP) ligands in actinide/lanthanide complexation and solvent extraction separation-a theoretical 
+approach, Dalton Trans. 44 (2015) 2657–2666. https://doi.org/10.1039/c4dt02657h. 
+[110] V. Radchenko, T. Mastren, C.A.L. Meyer, A.S. Ivanov, V.S. Bryantsev, R. Copping, D. Denton, J.W. 
+Engle, J.R. Griswold, K. Murphy, J.J. Wilson, A. Owens, L. Wyant, E.R. Birnbaum, J. Fitzsimmons, D. 
+Medvedev, C.S. Cutler, L.F. Mausner, M.F. Nortier, K.D. John, S. Mirzadeh, M.E. Fassbender, 
+Radiometric evaluation of diglycolamide resins for the chromatographic separation of actinium from 
+fission product lanthanides, Talanta. 175 (2017) 318–324. https://doi.org/10.1016/j.talanta.2017.07.057. 
+[111] X. Peng, J. Su, H. Li, Y. Cui, J.Y. Lee, G. Sun, Theoretical elucidation of rare earth extraction and 
+separation by diglycolamides from crystal structures and DFT simulations, J. Rare Earths. 39 (2021) 858–
+865. https://doi.org/10.1016/j.jre.2020.09.013. 
+[112] A. Dhawa, A. Rout, N.R. Jawahar, K.A. Venkatesan, A systematic approach for achieving the maximum 
+loading of Eu(III) in TODGA/n-dodecane phase with the aid of TBP phase modifier, J. Mol. Liq. 341 
+(2021) 117397. https://doi.org/10.1016/j.molliq.2021.117397. 
+[113] J. Rey, S. Dourdain, J.F. Dufrêche, L. Berthon, J.M. Muller, S. Pellet-Rostaing, T. Zemb, Thermodynamic 
+description of synergy in solvent extraction: I. Enthalpy of mixing at the origin of synergistic aggregation, 
+Langmuir. 32 (2016) 13095–13105. https://doi.org/10.1021/acs.langmuir.6b02343. 
+[114] M. Basu, P. Sinharoy, J. Ramkumar, S.L. Gawali, B. Dutta, J.N. Sharma, Thermodynamics of mixing of 
+TEHDGA with isodecanol in dodecane: Effect of equilibration with aqueous nitric acid, J. Solution Chem. 
+48 (2019) 1318–1335. https://doi.org/10.1007/s10953-019-00914-x. 
+[115] F. Feixas, E. Matito, J. Poater, M. Solà, Understanding conjugation and hyperconjugation from electronic 
+delocalization measures, J. Phys. Chem. A. 115 (2011) 13104–13113. https://doi.org/10.1021/jp205152n. 
+[116] A.R. Katrifzky, R.D. Topsom, The sigma- and pi-inductive effects, J. Chem. Educ. 48 (1971) 427–431. 
+https://doi.org/10.1021/ed048p427. 
+[117] T. Yaita, M. Hirata, H. Narita, S. Tachimori, H. Yamamoto, N.M. Edelstein, J.J. Bucher, D.K. Shuh, L. 
+Rao, Coordination properties of diglycolamide to trivalent curium And lanthanides studied by XAS XRD 
+and XPS methods, in: Evaluation of Speciation Technology, 1999: pp. 273–280. 
+[118] M.P. Jensen, A.H. Bond, Comparison of covalency in the complexes of trivalent actinide and lanthanide 
+cations, J. Am. Chem. Soc. 124 (2002) 9870–9877. https://doi.org/10.1021/ja0178620. 
+[119] K.A. Allen, Aggregation of some of the amine extractant species in benzene, J. Phys. Chem. 62 (1958) 
+1119–1123. https://doi.org/10.1021/j150567a024. 
+[120] J.F. Blain, T. Kikindai, D. Gourisse, A study of third phase formation in trilaurylamine solutions, in: A.A. 
+Kertes, Y. Marcus (Eds.), Solvent Extraction Research: Proceedings on the 5th International Conference 
+on Solvent Extraction Chemistry (5th ICSEC), Wiley-Interscience, New York, 1969: pp. 201–209. 
+[121] R.D. Neuman, M.A. Jones, N.-F. Zhou, Photon correlation spectroscopy applied to hydrometallurgical 
+solvent extraction systems, Colloids Surf. 46 (1990) 45–61. https://doi.org/https://doi.org/10.1016/0166-
+6622(90)80047-8. 
+[122] R.W. Dodson, G.J. Forney, E.H. Swift, The extraction of ferric chloride from hydrochloric acid solutions 
+by isopropyl ether, J. Am. Chem. Soc. 58 (1936) 2573–2577. https://doi.org/10.1021/ja01303a058. 
+[123] R. Ganguly, J.N. Sharma, N. Choudhury, Phase separation in the TODGA reverse micellar solutions in 
+dodecane: Identifying an upper consolute temperature and an associated critical behavior, Soft Matter. 8 
+(2012) 1795–1800. https://doi.org/10.1039/c2sm06030b. 

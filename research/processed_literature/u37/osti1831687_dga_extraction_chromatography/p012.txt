@@ -1,0 +1,38 @@
+12
+course of the EXAFS study (see below) may be due to formation of a solid precipitate in the 
+resin. 
+Figure 3.  Extraction of Ln from 1 M HCl (left) and 3 M HCl (right) in stoichiometric capacity 
+of TODGA (filled circle), DMDODGA (filled diamond), and DEHPDGA (filled triangle) resins. 
+Quantitative extraction (black solid lines at the top of the plots) indicates >99.9% uptake. Points 
+exceeding quantitative extraction represent actual values or the analytical lower limit.
+Extraction Performance of the Resins at Stoichiometric Excess Concentration of Ln. When 
+contacted with excess Ln (~70 mM), the DGA ligands preferentially extract heavy Ln over light 
+Ln. The extraction of Ln by DGA resins was performed using a 1:1 DGA:Ln mole ratio. Results 
+are shown in Figures 4 and 5. The figures clearly show that forced loading tends to level the 
+affinities displayed by the three DGA extractants. The DMDODGA resin extracts Ln, especially 
+mid to heavy Ln, more strongly than the other resins, again expected on the basis of its greater 
+1
+10
+100
+1000
+10000
+TODGA
+DMDODGA
+EHPDGA
+La Ce Pr Nd Pm Sm Eu Gd Tb Dy Ho Er Tm Yb Lu
+D w , Ln
+Quantitative Extraction
+1
+10
+100
+1000
+10000
+TODGA
+DMDODGA
+EHPDGA
+La Ce Pr Nd Pm Sm Eu Gd Tb Dy Ho Er Tm Yb Lu
+Quantitative Extraction 
+3 M HCl 
+1 M HCl
+DEHPDGA 
+DEHPDGA

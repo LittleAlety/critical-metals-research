@@ -1,0 +1,29 @@
+Chapter 4 
+97 
+ 
+Tuning the diglycolamides for actinide separation 
+ 
+ 
+4.1. Introduction 
+In the recent past, diglycolamide (DGA) class of extractants are being studied 
+extensively for the separation of trivalent actinides from high-level liquid waste (HLLW). 
+Among the many DGAs studied, the octyl based DGAs such as N,N,N’,N’-tetra-octyl 
+diglycolamide (TODGA) and N,N,N’,N’-tetra-2-ethylhexyl diglycolamide (TEHDGA) 
+received much attention[46]. However, the solutions of these DGAs in n-dodecane form third 
+phase during the solvent extraction of trivalent actinides from equal volume of 3 M nitric acid 
+if the trivalent metal ions concentration exceeds 8 mM at 298 K [57,68]. The concentration of 
+trivalent lanthanides (Ln(III)) and actinides(An(III)) in fast reactor HLLW (composition of 
+simulated HLLW is given in table 4.7) is higher than this limit. Therefore, the TODGA and 
+TEHDGA solutions in n-dodecane result in third phase formation during the extraction from 
+fast reactor HLLW. To avoid the third phase formation, it was suggested to add another 
+organic solvent, known as phase modifier, in the organic phase [43,49,57]. The addition of 
+phase modifier, however, alters the extraction properties of the solvent and increases the 
+waste generation. In addition, these DGAs co-extract other metal ions such as Zr(IV), Sr(II), 
+Pd(II) and Mo(VI) etc, along with An(III). The contamination of other metal ions in An(III) 
+is undesirable for the effective transmutation of actinides. Several additional process 
+modification such as feed adjustment, scrubbing of loaded organic phase etc., need to be 
+carried out to minimize the extraction of these metal ions. 
+Therefore, the elimination of third phase formation and the suppression of undesirable 
+metal ion extraction are the major challenging issues, which need to be addressed during 
+partitioning of minor actinides by DGAs. It was reported that the physico-chemical, 
+extraction, and third phase formation properties of DGAs strongly depend on the nature of 

@@ -1,0 +1,93 @@
+Chapter 5 
+140 
+ 
+remained at 5-7. The SF as a function of concentration of TBP is shown in table 5.3. At a 
+DTPA concentration of 0.005 M the SF increased with increase of TBP whereas it remained 
+at a value of ~7 at 0.05 M DTPA. Therefore, for Ln(III)-An(III) separation it is desirable to 
+fix the concentrtion of DTPA and TBP as 0.05 M and 10 wt./V% as the DEu ≈ 3 and DAm ≈ 
+0.47.  
+Table 5.2. DEu(III) and DAm(III) and their separation factors, at 298 K in 0.1 M HDEHP - 
+10 wt.%/V phase modifier/n-dodecane. Aqueous phase: 0.1 M CA+ 0.05 M DTPA+pH 
+=3. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Table 5.3. DEu(III) and DAm(III) and their SFs as a function of concentration of TBP in the 
+organic phase at 298 K.  Organic phase: 0.1 M HDEHP-[TBP] (wt.%/V) in n-dodecane. 
+Aqueous phase: 0.1 M CA+ [DTPA] at pH =3. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Phase modifiers 
+DEu 
+DAm 
+SF=(DEu(III)/DAm(III) 
+1-octanol 
+12.2 
+2.33 
+5.23 
+TBP 
+3.12 
+0.47 
+6.64 
+Xylene 
+0.28 
+0.04 
+7 
+CMPO 
+4.0 
+0.74 
+5.38 
+[TBP]/ 
+ 
+%
+ 
+Vol
+Wt
+ 
+0.005 M DTPA 
+SF=DEu(III)
+/DAm(III) 
+0.05 M DTPA 
+SF=DEu(III)/
+DAm(III) 
+DEu 
+DAm 
+DEu 
+DAm 
+2 
+7.7 
+41.2 
+1.16 
+15.8 
+2.18 
+7.25 
+5 
+37.9 
+10.3 
+3.69 
+6.3 
+0.82 
+7.68 
+10 
+17 
+3.8 
+4.47 
+3.1 
+0.47 
+6.64 

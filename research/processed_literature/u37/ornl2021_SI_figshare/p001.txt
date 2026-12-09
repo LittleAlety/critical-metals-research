@@ -1,0 +1,26 @@
+ 
+1
+Supporting Information 
+ 
+The Coordination Chemistry and Stoichiometry of Extracted Diglycolamide Complexes of 
+Lanthanides in Extraction Chromatography Materials  
+Ramedy Flores,*1 M. Abdul Momen,2† Mary R. Healy,2 Santa Jansone-Popova,2 Kevin L. Lyon,1 
+Benjamin Reinhart,3 Michael C. Cheshire,2‡ Bruce A. Moyer,2 and Vyacheslav S. Bryantsev*2 
+1Aqueous Separations and Radiochemistry, Idaho National Laboratory, Idaho Falls, Idaho 83415, 
+United States 
+2Chemical Sciences Division, Oak Ridge National Laboratory, Oak Ridge, Tennessee 37831, 
+United States 
+3Advanced Photon Source, Argonne National Laboratory, Argonne, Illinois 60439, United States 
+†Current Address: SHINE Medical Technologies, LLC, Janesville, Wisconsin 53545, United 
+States 
+‡Current Address: Chevron, Energy Technology Company., Houston, Texas 77402, United 
+States 
+*Corresponding Authors: bryantsevv@ornl.gov and ramedy.flores@inl.gov 
+ 
+Synthesis 
+2,2'-Oxybis(N,N-divinylacetamide): To a mixture of diallylamine (32.7 g, 128 mmol, 2.2 equiv.) 
+in THF (0.3 M) was added Et3N (2.1 equiv.). The reaction mixture was cooled in an ice-water 
+bath prior to slow addition of 2,2-oxydiacetyl chloride (1 equiv.) then stirred at room temperature 
+for 2 h. The solvent was evaporated under reduced pressure. To the crude material, Et2O (~0.3 
+M) was added, the precipitate was removed by filtration through a short Celite plug and rinsed 
+with Et2O (2x). The filtrate was concentrated under reduced pressure to yield crude product (23.6 

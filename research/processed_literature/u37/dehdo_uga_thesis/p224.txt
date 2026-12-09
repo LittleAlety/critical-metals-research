@@ -1,0 +1,18 @@
+Chapter 7 
+190 
+ 
+studies can be carried out to examine the extraction behavior of other fission products and 
+corrosion products in the SMART solvent. The SFs achieved for Eu(III) to Am(III) are need 
+to be improved for their efficient separation in the minimum number of contacts, and 
+practical application of SMART process. The synergetic and antagonistic extraction in the 
+SMART solvent was explained solely based on the influence of involvement of one 
+extractant on the other. Future studies can be carried out to understand the influence of 
+addition of one extractant on the aggregation behavior of the other. The aggregation pattern 
+in the combined solvent systems and its influence on the extraction behavior under various 
+conditions need to be understood. 
+The UDGAs, DEHDODGA, D3DODGA and D3DEHDGA have shown adequate 
+radiation stability under various process conditions. However, the present work was restricted 
+to examine only the influence of γ-dose on the performance of UDGAs. No attempt was 
+made to understand the degradation pattern, and nature of degradation products. The radiation 
+stability under alpha-exposure and the hydrolytic stability also can be studied. 
+ 

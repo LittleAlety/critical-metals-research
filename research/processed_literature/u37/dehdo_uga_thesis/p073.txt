@@ -1,0 +1,37 @@
+Chapter 2 
+39 
+ 
+2.2. Instrumentation 
+2.2.1. Liquid scintillation counter 
+An in-house fabricated liquid scintillation counter was used for measuring alpha 
+activity. In liquid scintillation counting, the energy of alpha particles is absorbed by the 
+cocktail (solvent containing organic scintillators) and converted into photons in the visible 
+region which in turn are converted into photoelectrons by photomultiplier tube and 
+subsequently measured as an electronic pulse. 1,4-dioxane was used as the primary solvent, 
+2,5-diphenyloxazole 
+(PPO) 
+was 
+used 
+as 
+the 
+primary 
+scintillator. 
+1,4-di-2-(5-
+phenyloxazolyl)benzene (POPOP) was used as a wavelength shifter and tri-n-octylphosphine 
+oxide (TOPO) as the complexing agent. The liquid scintillation counter consists of a 
+machined perspex vial holder, coupled to a single low noise photo multiplier tube. The 
+discriminator was set with 241Am source and the efficiency was verified with a plutonium 
+source. 
+In addition, the α-radioactivity of various radioisotopes was also estimated by using 
+α-β discriminating liquid scintillation counter (300SL TDCR liquid scintillation analyzer, 
+Hidex, Finland). The known amount of sample from both organic and aqueous phase was 
+taken in ultima gold AB cocktail (Perkin Elmer) for liquid scintillation counting. 
+ 
+2.2.2. High Pure Gamma Spectrometer (HpGe Detector) 
+Gamma Spectrometry was used to identify fission products and their concentration. In 
+this technique, a planar high pure germanium (HpGe) crystal semiconductor obtained from 
+OXFORD Instruments, USA was used as the detector.  
+ 
+2.2.3. Gamma counter 
+The activity of 241Am, (152+154)Eu and other gamma emitting radioisotopes was 
+measured using a gamma counter with single channel analyzer and well type NaI(Tl) 

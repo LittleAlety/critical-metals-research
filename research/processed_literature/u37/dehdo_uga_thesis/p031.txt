@@ -1,0 +1,87 @@
+ 
+ 
+xxx
+List of tables 
+Table 
+No. 
+Title of the table 
+Page 
+No. 
+1.1 
+Half lives(Y) of actinides due to natural decay and by fission with fast 
+neutrons. The fission half-life was calculated using the relation τ ½ = 
+2/ (σ, Φ) where σ and Φ are the fission cross section and the neutron 
+flux respectively. The cross section data is based on the JEF 2. 2 data 
+file. The values used for a fission spectrum were taken from JEF 
+report 14, NEA/OECD1994. The neutron flux was assumed to be 5 x 
+10 15 cm-2 s-1[18]. 
+21 
+2.1 
+The structures of UDGAs synthesized 
+50 
+2.2 
+Characteristic γ-energy of various radioisotopes used for the assay  
+ 
+ 
+58 
+2.3 
+Elemental composition of simulated high-level liquid waste (SHLLW) 
+arising from reprocessing of fast reactor spent fuels (100 GWd/Te) 
+cooling period 1 year. 
+60 
+3.1 
+The structures and names of the DGAs 
+ 
+66 
+3.2 
+Comparison in the DAm(III) in a n-dodecane solution of DEHDODGA, 
+TODGA and TEHDGA at 298 K. 
+ 
+69 
+3.3 
+Distribution ratio of Am(III), Eu(III), Pu(III), and Pu(IV) in 0.03 M 
+DEHDODGA/n-dodecane 
+at 
+298 K. 
+Aqueous 
+phase: 
+Varied 
+concentration of nitric acid. Organic to aqueous phase ratio= 1:1. 
+ 
+71 
+3.4 
+Variation in the DAm(III) and DSr(II), and their separation factors (SF) 
+with DEHDODGA concentration at various nitric acid concentrations, 
+T = 298 K, SF= DAm/DSr, Organic to aqueous phase ratio= 1:1. 
+ 
+72 
+3.5 
+Enthalpy change accompanied by the extraction of some trivalents in 
+0.03 M 
+DEHDODGA/n-dodecane, 
+Aqueous 
+phase: 
+ 
+3 M 
+HNO3.Organic to aqueous phase ratio= 1:1. 
+ 
+74 
+3.6 
+Variation in the D of Am(III), fission products and structural 
+component metal ions with nitric acid concentration at 298 K. Organic 
+phase: 0.1 M DEHDODGA/n-dodecane; Aqueous phase: nitric acid. 
+Organic to aqueous phase ratio=1:1. 
+ 
+76 
+3.7 
+Critical aqueous concentration (CAC) of nitric acid for third phase 
+formation in DEHDODGA/n-dodecane at 298 K.  Organic to aqueous 
+phase ratio= 1:1. 
+ 
+77 
+3.8 
+Third phase formation in 0.1 M DEHDODGA-DHOA/n-dodecane at 
+298 K as a function of [HNO3]ini. N - No third phase, T – Third phase.  
+Organic to aqueous phase ratio= 1:1. 
+ 
+79 

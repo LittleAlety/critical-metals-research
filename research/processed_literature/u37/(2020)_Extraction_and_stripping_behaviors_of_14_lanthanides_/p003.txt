@@ -1,0 +1,107 @@
+Journal of Radioanalytical and Nuclear Chemistry	
+1 3
+Infrared spectroscopy
+The IR spectra of the extracted complexes were measured by 
+the Fourier Transform Infrared Spectrometer (Spectrum 100, 
+Perkin Elmer, American). The further details were described 
+elsewhere [24].
+Results and discussion
+Effect of acid concentration on extraction of Ln(III) 
+with DMDODGA
+The extraction reaction of lanthanides with DMDODGA 
+follows the neutral extraction process [3, 16, 28], and the 
+extraction equilibrium can be described as follows:
+At 0.024 mol/L DMDODGA in 40/60 (V/V)% 1-octanol/
+kerosene, the change of DLn as a function of the ­HNO3 acid-
+ity is showed in Fig. 2. It was indicated that DLn increases 
+firstly, then gradually declines with increasing nitric acid 
+concentration, the DLn value saturates at higher ­HNO3. At 
+low nitric acid concentration, this upward trend in distribu-
+tion ratio is caused by the law of mass action and the salting 
+out effect of ­NO3
+−. As shown in Eq. (3), with the increase of 
+the aqueous acidity, the nitrate concentration also increases, 
+which prompts the extraction reaction to proceed in positive 
+direction. At high nitric acid concentration, the competition 
+effect of ­H+ plays an important role, which suppresses the 
+extraction of Ln(III) by DMDODGA [26–28]. Moreover, 
+the extractability of DMDODGA towards light lanthanides 
+is poorer than that towards heavy lanthanides at the range of 
+the studied nitric acid concentration.
+Figure 2 also indicates that the dependence of DLn on 
+the lanthanide element atomic number. It manifests that DLn 
+increases with the increase of the atomic number, which is 
+consistent with other reports [11, 18, 29, 30]. Sun et al. [23] 
+verified that the heavier lanthanide cations in chloroform 
+can be effectively extracted by DMDODGA. Compared with 
+other pure diluent systems, the n-octanol/kerosene mixed 
+diluent system can better solvate the extracted species. In 
+a 1.5 mol/L nitric acid aqueous phase system, the distribu-
+tion ratio of Nd for organic phase system of 0.024 mol/L 
+DMDODGA solved in n-octanol kerosene diluent is higher 
+than that 0.1 mol/L DMDODGA in toluene and chloroform 
+[24, 29]. Mowafy et al. [29, 30] reported the extraction abil-
+ity of Ln(III) from nitric acid medium using N,N,N’,N’-
+tetradodecyl diglycolamide (TDDGA) diluted with toluene 
+and N,N-dihexyl-N’,N’-didecyl diglycolamide ­(DHD2DGA) 
+diluted with n-dodecane, respectively, and demonstrated that 
+the extraction ability of Ln(III) is positive sequence with the 
+(3)
+Ln3+ + 3NO−
+3 + nDMDODGA ⇌Ln(NO3)3 ∙nDMDODGA
+atomic number. This behavior can be related to the hydration 
+energy of the lanthanide ions and the degree of the extractant 
+to dehydrate lanthanide ions during extraction [29].
+Effect of DMDODGA concentration on extraction 
+of Ln(III)
+To obtain the composition of the extracted species, the 
+effect of the DMDODGA concentration in 40/60 (V/V)% 
+1-octanol/kerosene on DLn was studied.
+According to Eq. (3), equilibrium constant K could be 
+expressed as:
+where [Ln(NO3)3·nDMDODGA]org and ­[DMDODGA]org are 
+the concentrations of the extracted species and free extract-
+ant in the organic phase, respectively.[Ln3+] and ­[NO3
+−] are 
+the concentrations of Ln(III) and ­NO3
+− in aqueous phase, 
+respectively. γLn
+3+, γNO3
+− and γLn(NO3)3 are the ionic activity 
+coefficients of Ln(III), ­NO3
+−, and average ionic activity coef-
+ficient of Ln(NO3)3, respectively. The correlation between 
+γLn
+3+, γNO3
+− and γLn(NO3)3 is as follows:
+(4)
+Kex =
+[Ln(NO3)3 ⋅nDMDODGA]org
+훾Ln3+훾3
+NO−
+3 [Ln3+]aq[NO−
+3 ]3
+aq[DMDODGA]n
+org
+=
+[Ln(NO3)3 ⋅nDMDODGA]org
+훾4
+Ln(NO3)3[Ln3+]aq[NO−
+3 ]3
+aq[DMDODGA]n
+org
+=
+DLn
+훾4
+Ln(NO3)3[NO−
+3 ]3
+aq[DMDODGA]n
+org
+(5)
+훾Ln3+훾3
+NO−
+3 = 훾4
+Ln(NO3)3
+Fig. 2   Effect of ­HNO3 concentration on the distribution ratios 
+of Ln(III) by DMDODGA in 40/60 (V/V)% 1-octanol/kerosene, 
+O:A = 1:1, [Ln(III)] = 3 mmol/L, [DMDODGA] = 0.024 mol/L

@@ -1,0 +1,33 @@
+Chapter 4 
+116 
+ 
+ 
+Figure 4.9. Variation in the D of divalent metal ions with nitric acid concentration in the 
+aqueous phase at 298 K. Organic phase: 0.1 M D3DODGA/n-dodecane. Aqueous phase: 
+Nitric acid containing metal ion. Organic to aqueous phase ratio= 1:1. 
+ 
+4.7.4. Extraction of hexavalent metal ions by D3DODGA 
+The extraction behavior of some hexavalent metal ions is shown in figure 4.10 as a 
+function of equilibrium nitric acid concentration. The DU(VI) increased from 10-3 to 4 with 
+increase in nitric acid concentration from 0.1 to 5 M. The increase in D observed in this case 
+could be attributed to the increased formation of neutral uranyl nitrate complex (UO2(NO3)2), 
+which is extractable, with increase in the concentration of nitric acid. However, the DU(VI) are 
+much smaller when compared to the An(III) and Ln(III). In contract to this behavior, the D of 
+other hexavalent metal ions such as Cr(VI), Mo(VI) and Te(VI) decreases with increase in 
+the nitric acid concentration. A similar behavior was also observed in TEHDGA/n-dodecane 
+system [55]. This behavior was attributed to the existence of these ions in anionic form. 
+0
+1
+2
+3
+4
+5
+0.01
+0.1
+1
+DM(II)
+[HNO3]eq/ M
+ Sr(II)
+ Pd(II)
+ Ni(II)
+ Ba(II)

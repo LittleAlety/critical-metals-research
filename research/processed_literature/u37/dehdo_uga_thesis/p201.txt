@@ -1,0 +1,39 @@
+Chapter 6 
+167 
+ 
+Figure 6.6. Variation in the DAm(III)with the absorbed dose at 298 K. Organic phase: 
+0.1 M UDGA in n-dodecane irradiated along with equal volume of 4 M nitric acid. 
+Aqueous phase: 4 M nitric acid spiked with 241Am tracer. Organic to aqueous phase 
+ratio = 1:1. Equilibration time = 1 hour. 
+ 
+ 
+6.3. Influence of absorbed dose on extraction of  Sr(II) 
+The extraction of Sr(II) in 0.1 M DEHDODGA/n-dodecane was relatively lower  than 
+that  observed in its symmetrical analogues such as TODGA and TEHDGA as discussed in 
+chapter 3. However due to radiation effects, the extraction behavior of metal ions could be 
+altered, and therefore the separation factor also could change upon irradiation. In this context, 
+the extraction behavior of Sr(II) was studied in the irradiated solvents. Figure 6.7 shows the 
+variation in the DSr(II) with absorbed dose from 3 M nitric acid in the case of 
+DEHDODGA/n-dodecane. The DSr(II) decreases with increase of absorbed dose. The 
+separation factor of Am(III) over Sr(II) achieved at various doses are shown in table 6.2. 
+Even though, the DSr(II) decreased with absorbed dose, the variation in separation factor  is 
+marginal. This is due to the reduction in the DAm(III) with increase in the exposed radiation 
+0
+200
+400
+600
+800
+1000
+0
+50
+100
+150
+200
+250
+300
+DAm(III)
+Absorbed dose/ kGy
+ D
+3DODGA
+ D
+3DEHDGA

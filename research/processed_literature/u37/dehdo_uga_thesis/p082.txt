@@ -1,0 +1,28 @@
+Chapter 2 
+48 
+ 
+Similar characteristic features of other diglycolamic acids are seen in their NMR, IR 
+and mass spectra and the details are given below. 
+D3DGAA: 1H-NMR (500 MHz, CDCl3, TMS, 298 K),  0.89 (t, 6H, N-(CH2)11-CH3), 1.27, 
+1.56 (s, 40 H, -N-CH2-(CH2)10-CH3), 3.11, 3.36 (t, 4 H, -N-CH2-(CH2)10-CH3), 4.22 (s, 2H,-
+N-CO-CH2-O-), 4.40(s, 2H,-CH2-COOH). 13C-NMR (500 MHz, CDCl3, TMS, 298 K) 
+170.59, 77.28, 77.03, 76.78, 71.17, 46.88, 31.90, 29.61, 29.58, 29.52, 29.50, 29.33, 29.31, 
+29.23, 28.62, 27.41, 26.94, 26.8, 22.67, 14.09. The IR spectrum showed the transmittance 
+bands at the following frequencies (cm-1) 3424 (broad, O-H stretching) 2918, 2849 (-CH3-
+stretching), 1749 (C=O stretching), 1598 (C=O stretching), 1465 (CH2-bending), 1355 (–C-
+N- stretching), 1360 (–CH3-bending), 1126 (C-O-stretching). The molecular ion peak in the 
+mass spectrum was found at m/z 468.6. 
+HDEHDGA: 1H-NMR (500 MHz, CDCl3, TMS, 298 K),  10.67 (s, 1H, COOH), 4.32 (s, 
+2H, -OCH2-), 4.11(s, 2H, ‑CH2O‑), 3.17-3.31 (m, 4H, 2 CH2 - N ), 2.96-2.98 (m, 2H, CH ), 
+1.15-1.24 (m, 16H, CH2-R), 0.77-0.84(m, 12H, CH3 ). 13C NMR (500MHz, CDCl3, TMS , 
+298K): 172.22 , 172.14 ,77.21(-OCH2), 71.1,49.34, 37.16 ,30.35, 28.47, 23.58 , 22.86, 13.93 
+,10.47. IR specrum showed the transmittance bands at the following frequencies (cm-1): 3454 
+(COOH), 1739 (-CO in COOH), 1622(-CO in –CON).  A home built reflectron time of flight 
+mass spectrometer was used for mass analysis. The Electron ionization mass spectrum shows 
+a peak corresponding to the mass of 356.5. This results are in good agreement with those 
+reported by Suneesh et al.[76]. 
+Synthesis of UDGAs 
+The diglycolamic acid obtained was dissolved in dichloromethane taken in a round 
+bottom flask equipped with CaCl2 guard tube. A solution of dicyclohexylcarbodiimide (DCC) 
+in dichloromethane was added drop-wise to the diglycolamic acid solution and mixed 
+usingmagnetic stirrer for about fifteen minutes. The desired di-alkylamine was then added 

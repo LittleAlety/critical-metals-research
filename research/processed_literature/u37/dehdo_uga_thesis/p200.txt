@@ -1,0 +1,33 @@
+Chapter 6 
+166 
+ 
+ 
+Figure 6.6 shows the DAm(III) as a function of absorbed dose in 0.1 M D3DODGA/n-dodecane 
+and D3DEHDGA /n-dodecane in contact with equal volume of 4 M nitric acid. It is observed 
+that the DAm(III) decreases with increase of absorbed dose. However, the distribution ratios are 
+quite high (>50) even at a high dose of 500 kGy in both the solutions, 0.1 M D3DODGA and 
+0.1 M D3DEHDGA indicating the possibility of process scale application of these UDGAs. 
+From the comparison of figure 6.5 and figure 6.6, it is observed that there is no significant 
+influence of nitric acid on degradation of these UDGAs. 
+Figure 6.5. Variation in the DAm(III) with the absorbed dose at 298 K. Organic phase: 
+irradiated 0.1 M UDGA in n-dodecane. Aqueous phase: 4 M nitric acid spiked with     
+241 Am tracer. Organic to aqueous phase ratio = 1:1. Equilibration time = 1 hour. 
+0
+200
+400
+600
+800
+1000
+0
+50
+100
+150
+200
+250
+300
+DAm(III)
+Absorbed dose/ kGy
+ D
+3DODGA
+ D
+3DEHDGA

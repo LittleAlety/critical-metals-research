@@ -1,0 +1,54 @@
+interactions. Moreover, the orbital interaction between the 4f orbitals of 
+heavy lanthanides and the O 2p orbitals in the ligand is stronger than 
+that between the 5d orbitals of light lanthanides and the O 2p orbitals in 
+the ligand, indicating a higher degree of covalency in bonding. There­
+fore, complexes of heavy lanthanides are more stable.
+4. Conclusions
+In this paper, the asymmetric diglycolamide DMDODGA was syn­
+thesized, and the complexes formed by DMDODGA with La(III), Eu(III), 
+and Yb(III) were analyzed using spectroscopy and DFT. 1H NMR and ESI- 
+MS analyses showed that DMDODGA mainly formed 3:1 complexes with 
+Ln(III), and the interaction between heavy lanthanides and ligand was 
+stronger, resulting in the disappearance of 1H NMR peaks of free ligands. 
+Luminescence emission spectroscopy analysis results suggested that the 
+symmetry of the complex formed by the ligand and Ln(III) was not high. 
+The I(5D0-7F2)/I(5D0-7F1) of the Eu(III) complex increases with the in­
+crease of ligand concentration, indicating a certain covalency in the 
+interaction between the ligand and Eu(III), which is consistent with the 
+conclusions from previous studies.
+The DFT method was used to analyze the coordination sites and the 
+composition of coordination orbitals. The analysis of bond lengths and 
+MBOs values shows that the bond lengths of the complexes of heavy 
+lanthanide elements are shorter, the MBOs values are larger, the com­
+plexes are more stable, and the main coordination in the ligands is 
+Ocarbonyl. The coordination mode involves electrostatic interactions with 
+a certain degree of covalency. EDA and ETS-NOCV methods were 
+employed to analyze the TMDGA-Ln(III) complexes to explain their 
+composition. The results indicate that La(III) mainly forms complexes 
+through the 5d orbital interacting with the O 2p orbital, while Eu(III) 
+and Yb(III) predominantly form complexes via the 4f orbital interacting 
+with the O 2p orbital. Although the Pauli repulsion in heavy lanthanide 
+complexes is stronger, as the atomic number increases, the lanthanide 
+ion radius decreases, the effective charge increases, and the electrostatic 
+interaction becomes stronger, with its increase outweighing the strength 
+of Pauli repulsion. Consequently, the geometric interactions in heavy 
+lanthanide complexes are stronger, leading to greater stability. Orbital 
+interactions represent the covalency of the coordination bonds, and the 
+orbital interaction values for heavy lanthanides are larger, indicating 
+stronger covalency, which further enhances the stability of heavy 
+lanthanide complexes. This is consistent with the results of the extrac­
+tion experiments conducted earlier.
+This study investigates the complexation of diglycolamide with 
+lanthanide elements through a combination of spectroscopic studies and 
+theoretical calculations. It expands the depth of coordination research 
+on related complexes, contributes to the understanding of the coordi­
+nation characteristics of lanthanide complexes, and provides a data 
+foundation and theoretical support for the selection, design, and syn­
+thesis of novel ligands based on lanthanide/actinide separation 
+processes.
+Fig. 8. Isosurface diagrams of local IGMH analysis of [Ln⋅L3]3+ complexes (isovalue = 0.01).
+Fig. 9. The PDOS of the metal f/d orbitals and the Ocarbonyl/Oether 2p orbitals of 
+the ligands in the complexes.
+C. Zhao et al.                                                                                                                                                                                                                                    
+Nuclear Engineering and Technology 58 (2026) 103927 
+6 

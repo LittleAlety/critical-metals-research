@@ -1,0 +1,43 @@
+Chapter 3 
+93 
+ 
+increase in the nitric acid concentration similar to any other DGA/n-dodecane 
+system.Figure 3.12 also compares the extraction behavior of trivalent metal ions in the 
+solvent mixture with that of 0.1 M DEHDODGA/n-dodecane. Although, DEHDODGA is a 
+structural combination of TODGA and TEHDGA, the extraction properties in 0.1 M 
+DEHDODGA are not exactly same as that in 0.05 M TODGA + 0.05 M TEHDGA/n-
+dodecane. 
+Figure 3.12. Extraction of trivalent metal ions as a function of nitric acid concentration 
+in the aqueous phase at 298 K. 
+Figure 3.13 shows the extraction behavior of Ba(II) and Sr(II) as a function of nitric 
+acid 
+concentration 
+in 
+the 
+mixture 
+of 
+solvents(0.05 
+M 
+TODGA 
++ 
+0.05 M 
+TEHDGA/n-dodecane). The D of divalent metal ions increased with increase in nitric acid 
+concentration up to 4 M nitric acid followed by decrease. This behavior is quite similar to 
+that in DEHDODGA. Figure 3.13 compares the divalent metal ion extraction in the mixture 
+of solvents with that in 0.1 M DEHDODGA. However, the D of divalent metal ions is lower 
+1
+2
+3
+4
+1E-3
+0.01
+0.1
+1
+10
+100
+DM(III)
+[HNO3]eq/ M
+ Eu(III) in 0.05 M TODGA + 0.05 M TEHDGA
+ Am(III) in 0.05 M TODGA + 0.05 M TEHDGA
+ Eu(III) in 0.1 M DEHDODGA
+ Am(III) in 0.1 M DEHDODGA

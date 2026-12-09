@@ -1,0 +1,34 @@
+14
+Figure 5. Extraction of Ln from 1 M HCl (left) and 3 M HCl (right) in excess of stoichiometric 
+capacity of TODGA (filled circle), DMDODGA (filled diamond), and DEHPDGA (filled 
+triangle) resins.
+Resin Loading Studies for Dy. The performance of each DGA ligand was assessed using the 
+weight distribution, extraction efficiencies, and theoretical loading capacity for Dy. Table 1 
+displays the weight distribution (Dw) values obtained for each ligand in HNO3 as well as DGA 
+loading ratios and extraction efficiency data. Molar loading is calculated according to two 
+respective DGA:Dy mole ratios, 3:1 and 2:1, in the last two columns.
+Table 1: Weight distribution, extraction efficiency, and DGA loading comparison obtained from 
+the extraction of Dy in 3 M HNO3 by TODGA, DMDODGA, and DEHPDGA.
+1
+10
+100
+1000
+10000
+TODGA
+DMDODGA
+EHPDGA
+1
+10
+100
+1000
+10000
+TODGA
+DMDODGA
+EHPDGA
+1 M HCl 
+3 M HCl
+D w,Ln
+La Ce Pr Nd Pm Sm Eu Gd Tb Dy Ho Er Tm Yb Lu 
+La Ce Pr Nd Pm Sm Eu Gd Tb Dy Ho Er Tm Yb Lu
+DEHPDGA 
+DEHPDGA

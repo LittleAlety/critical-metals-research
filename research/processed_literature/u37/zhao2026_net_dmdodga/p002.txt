@@ -1,0 +1,104 @@
+only C, H, O, and N atoms, with three O atoms in each ligand molecule 
+available for coordination. Compared to structurally similar malona­
+mides, diglycolamides have an Oether between two carbonyl groups, 
+which increases the flexibility of the ligand structure and adds coordi­
+nation sites, enhancing their coordination performance [20–22]. Be­
+sides, the N atom of diglycolamides can be linked with other functional 
+groups (such as alkyl chains, phenyl group, etc.), which can change the 
+physicochemical properties of the ligand so that it can have more 
+application scenarios. Therefore, diglycolamides have been widely 
+studied in the field of extraction and separation of radionuclides [23]. 
+Currently, the most studied diglycolamides are mainly divided into two 
+categories: one is symmetric diglycolamide with four identical func­
+tional groups attached to the N atom, and the other is asymmetric 
+diglycolamide containing different substituents [24], as shown in Fig. 1. 
+Symmetric diglycolamides represented by N,N,N′,N′-tetrakis(octyl) 
+diglycolamide (TODGA) and N,N,N′,N′-tetrakis(2-ethylhexyl) diglyco­
+lamide (T2EHDGA) have been extensively studied for their extraction 
+performance on lanthanides [25–29]. However, symmetric diglycola­
+mides containing longer alkyl chains tend to form a third phase during 
+the extraction process, which affects extraction efficiency and the safety 
+of spent fuel reprocessing [30,31].
+Asymmetric diglycolamides containing different functional groups 
+can adapt to various extraction environments by altering the functional 
+groups, thereby reducing the impact of third-phase formation on 
+extraction behavior. Ravi [32] synthesized a series of asymmetric 
+diglycolamides with the same C/O ratio but different functional group 
+structures. They found that although these ligands had the same C/O 
+ratio, their extraction performance and ability to suppress third-phase 
+formation varied. Sun Guoxin[33–35] et al. discovered that replacing 
+two long alkyl chains with shorter alkyl chains in asymmetric diglyco­
+lamides could suppress third-phase formation while maintaining excel­
+lent extraction performance. In previous studies by our research group, 
+the structure-activity relationship of asymmetric diglycolamides with 
+varying lengths of long alkyl chains and substituents of branched long 
+alkyl chains was investigated through extraction experiments and 
+quasi-relativistic density functional theory (DFT). Among them, N, 
+N′-dimethyl-N, N′-dioctyl diglycolamide (DMDODGA) showed good 
+performance in terms of extraction performance and suppression of 
+third-phase formation [36–39]. In summary, researchers in various 
+countries have conducted extensive research on the extraction perfor­
+mance of such ligands. However, the coordination chemical behavior of 
+diglycolamides with Ln(III) has not been thoroughly studied, especially 
+regarding the structural characteristics of the complexes, which is 
+crucial for designing and synthesizing diglycolamides with better 
+selectivity [40,41].
+As is well-known, the special structure of 4f electron shell and 
+lanthanide contraction of lanthanides lead to the similar physical and 
+chemical properties of lanthanides ions, which results in the difficult 
+separation. Therefore, this paper focuses on the in-depth study of the 
+coordination form of the complex formed by DMDODGA and Ln(III) 
+through nuclear magnetic resonance (NMR) spectroscopy, electrospray 
+ionization mass spectrometry (ESI-MS), fluorescence spectroscopy and 
+DFT calculations. This work enriches the research on the complex 
+structure and coordination properties of diglycolamides with lantha­
+nides, and provides some new directions for designing and synthesizing 
+novel ligands.
+2. Methods
+2.1. Materials
+The trivalent lanthanide nitrates La(NO3)⋅6H2O, Eu(NO3)⋅6H2O, Yb 
+(NO3)⋅5H2O, anhydrous methanol, and deuterated methanol used for 
+complex research are all analytical grade. The N-methyloctylamine, 
+diglycolic acid, thionyl chloride, triethylamine, benzene, pyridine, 
+NaOH, HNO3, petroleum ether, etc. used in the synthesis experiments 
+are all analytical grade. All aqueous solutions were prepared using ultra- 
+pure water with a resistivity of 18 MΩ cm (at 25 ◦C).
+2.2. Synthesis
+Fig. 2 shows the synthetic scheme of DMDODGA. Based on the 
+method by Sun26 et al., diglycolyl chloride was first synthesized from 
+diglycolic acid and thionyl chloride under the addition of an acid- 
+binding agent. Under the given conditions, DMDODGA was synthe­
+sized by the overnight reaction of N-methyloctylamine with diglycolyl 
+chloride, followed by purification through acid washing, alkali washing, 
+and water washing, and finally overnight vacuum drying to obtain the 
+product. The purity was determined to be greater than 95 % by HPLC, 
+with a yield of approximately 60 %. The NMR results of DMDODGA are 
+shown in Fig. S1.
+2.3. NMR analysis
+The NMR analysis of the ligand was performed with CDCl3 as the 
+solvent, and its 1H NMR spectrum was collected on a Bruker Ascend 400 
+MHz (Germany). For the NMR titration analysis, CD3OD was used as the 
+solvent to dissolve La(NO3)⋅6H2O, Eu(NO3)⋅6H2O, Yb(NO3)⋅5H2O, and 
+DMDODGA, preparing the corresponding solutions. A 0.5 mL solution of 
+DMDODGA in CD3OD (0.01 mol/L) was added to the NMR tube to 
+obtain the corresponding 1H NMR spectrum. Subsequently, CD3OD so­
+lutions of La(III) (0.1 mol/L), Eu(III), and Yb(III) (0.025 mol/L) were 
+titrated into the tube respectively. After each drop was added, the 
+mixture was thoroughly mixed before testing, continuing until no 
+further changes occurred in the 1H NMR spectrum.
+2.4. ESI-MS methods
+Weigh a certain amount of DMDODGA, use CH3OH as the solvent to 
+prepare a 0.05 mol/L ligand solution. Weigh a certain amount of La 
+(NO3)⋅6H2O, Eu(NO3)⋅6H2O, and Yb(NO3)⋅5H2O, use CH3OH as the 
+solvent to prepare a 0.01 mol/L lanthanide ion nitrate solution. Mix the 
+ligand solution with the three lanthanide ion nitrate solutions in a vol­
+ume ratio of 1:1, dilute, and then test using an Agilent 1290-6545XT 
+(USA).
+2.5. Luminescence titration
+The emission spectrum of Eu(III) in a CH3OH solution (0.1 mmol/L) 
+was obtained using a British Edinburgh FLS1000 steady-state/transient 
+Fig. 1. Diglycolamides structure.
+Fig. 2. The synthesis route of DMDODGA.
+C. Zhao et al.                                                                                                                                                                                                                                    
+Nuclear Engineering and Technology 58 (2026) 103927 
+2 

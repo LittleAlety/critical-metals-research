@@ -1,0 +1,28 @@
+Chapter 2 
+54 
+ 
+0.877 (m, 12 H -CH3-(CH2)n-N). 13C-NMR (500 MHz, CDCl3, TMS, 298 K) at δ 169.04,  
+168.43, 69.07, 68.48, 50.08, 47.27, 46.90, 45.75, 34.04, 32.24, 31.80, 30.56, 29.37, 29.33, 
+29.28, 29.20, 29.16, 28.93, 28.78, 28.55, 27.56, 27.47, 27.00, 26.97, 26.86, 26.66, 25.71, 
+25.32, 25.01, 24.69, 22.59, 14.02, 13.96. The IR spectrum showed the transmittance bands at 
+the following frequencies (cm-1) 2928, 2851 (C-H stretching), 1654 (C=O stretching), 1376 
+(C-N stretching), 1120 (C-O stretching). The molecular ion peak in the mass spectrum of 
+D3DBDGA was found at m/z 524.3. Yield was >65 % and the purity was  >98%.   
+ 
+D3DHDGA: 1H-NMR (500 MHz, CDCl3, TMS, 298 K) at δ 4.35 (s, 2H) -O-CH2-CO-N-, 
+4.31 (s, 2H, -O-CH2-CO-N-), 3.20-3.17 (m, 4H, -CO-N-CH2-R),  3.19-3.11(m, 4 H,-CO-N-
+CH2-), 1.54-1.51(m, 8 H, CH3-CH2-(CH2)n-CH2-N-), 1.28-1.27(m,48 H, CH3-CH2-(CH2)n-
+CH2-N),  0.89-0.87 (m, 12H, CH3-(CH2)n-N). 13C-NMR (500 MHz, CDCl3, TMS, 298 K) δ 
+169.08, 168.47, 77.29, 77.04, 76.79, 71.59, 69.09, 68.48, 54.61, 50.09, 47.03, 46.93, 46.22, 
+45.78, 32.29, 31.89, 31.88, 31.83, 31.80, 31.74, 30.50, 29.58, 29.55, 29.51, 29.41, 29.37, 
+29.32, 29.30, 29.24, 29.20, 28.96, 28.80, 27.59, 27.0, 26.87, 26.09, 25.4, 24.7, 22.6, 14.75. 
+The IR spectrum showed the transmittance bands at the following frequencies (cm-1) 2921, 
+2859 (C-H stretching), 1654 (C=O stretching), 1355 (C-N stretching), 1112 (C-O stretching). 
+The molecular ion peak in the mass spectrum was found at m/z 637.8. Yield was >65 %. 
+ 
+D2D3DGA: 1H-NMR ( 500 MHz, CDCl3, TMS, 298 K)at δ 4.35 (s, 2H,-O-CH2-CO-N-), 4.17 
+(s, 2H,-O-CH2-CO-N-), 3.28-3.25 (m, 4H, -CO-N-CH2-R), 3.15-3.12 (m, 4H,-CO-N-CH2-R), 
+1.56-1.51(m, 8H, CH3-CH2-(CH2)n-N-), 1.27-1.27 (m, 56H, CH3-CH2-(CH2)n-CH2-N-), 0.90-
+0.88 (m, 12H, CH3-(CH2)n-N). 13C-NMR (500 MHz, CDCl3, TMS, 298 K) δ 169.11, 167.79, 
+153.57, 77.03, 76.78, 71.59, 69.09, 68.49, 54.62, 50.11, 47.05, 46.94, 45.84, 45.79, 32.29, 
+31.91, 30.51, 29.64, 29.57, 29.55, 29.50, 29.47, 29.43, 29.39, 29.35, 29.30, 28.99, 28.97, 

@@ -1,0 +1,65 @@
+Chapter 3 
+ 
+69 
+ 
+studied. This behavior is expected for the neutral ligands and it can be explained by 
+equilibrium equation 3.1.   
+Am+3
+(aq) + 3 NO3-
+(aq) + x DEHDODGA(org) ⇌  Am(NO3) 3.(DEHDODGA)x (org)    (3.1)         
+Increase in the concentration of nitric acid in the aqueous phase, shifts the equilibrium 
+towards forward direction, and thus increases complex formation. Therefore, at higher nitric 
+acid concentrations, the distribution ratios are higher and at lower acidities they are low. This 
+behavior is indeed desirable for complete extraction of trivalents from 3-4 M nitric acid 
+medium (HLLW acidity) and quantitative back extraction from the loaded organic phase 
+using dilute nitric acid or other stripping solution.  
+Table 3.2. Comparison in the DAm(III) in a n-dodecane solution of DEHDODGA, 
+TODGA[43] and TEHDGA[54] at 298 K. 
+[HNO3]eq 
+/M 
+DAm(III) 
+[DEHDODGA] 
+[TEHDGA] 
+[TODGA] 
+0.01 M 
+0.03 M 
+0.1 M 
+0.2 M 
+0.1 M 
+0.1 
+Nil 
+4 x10-4 
+6x10-3 
+-- 
+0.013 
+0.5 
+1 x10-4 
+3x10-3 
+0.14 
+-- 
+0.78 
+1 
+1 x10-4 
+0.03 
+2.3 
+3.4 
+24.1 
+2 
+0.06 
+2.42 
+108 
+32.1 
+171 
+3 
+1.00 
+30.13 
+279 
+87.1 
+297 
+ 
+Table 3.2 also compares the extraction behaviour of Am(III) in various isomeric 
+DGAs. It is interesting to note from table 3.2 that the extraction of Am(III) increases in the 
+order TEHDGA < DEHDODGA < TODGA. This indicates that branching in alkyl groups 
+attached to amidic nitrogen atom suppresses the extraction of metal ions. For a good 
+extraction and stripping of metal ions, a D of 10-40 is desirable. It is observed from table 3.2 
+that this range is obtained at 3 M nitric acid, when the concentration of DEHDODGA is 0.03 

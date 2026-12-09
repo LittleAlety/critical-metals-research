@@ -1,0 +1,86 @@
+19 
+ 
+Exploration of changes in coordination in the presence of various salts was accomplished with EXAFS. Similar to 
+1 
+the HNO3 system, the molecular structure was determined via EXAFS for a Eu3+ TODGA solid-state complex 
+2 
+from methanol resulting in 9 ± 1 oxygen atoms with an average distance of 2.40 Å from the Eu3+ cation.[66] 
+3 
+Thus, resulting in a [Eu(TODGA)3]3+ complex coordinating through 9 oxygen atoms with no features identified 
+4 
+beyond carbon atoms, despite the presence of the bismuth tetrachloride anion.[66] The results from the 
+5 
+Eu3+/TODGA/(BiCl4)1- study are shown in Figures 10 and 11, where both the Eu3+ and Bi3+ were modeled via 
+6 
+their L3-edge EXAFS. For Bi3+, the absence of interacting atoms beyond the first-coordination sphere is evident 
+7 
+in the Fourier transform data. As previous results with Ln-TODGA systems have suggested location of solute 
+8 
+molecules to be in the outer-sphere, the complexes [Eu(TODGA)3]3+ and [BiCl4]1- could be interacting through 
+9 
+outer-sphere effects at longer distances than those detectable via EXAFS, as depicted in Figure 11. 
+10 
+ 
+11 
+ 
+12 
+ 
+13 
+ 
+Figure 
+11. 
+Eu3+
+coordination 
+structure, 
+[Eu(TODGA)3] 
+[(BiCl4)3] 
+hypothesized 
+from 
+EXAFS organic phase data. 
+ 
+14 
+Interestingly, this same [Eu(TODGA)3]3+ structure was found in HCl media, suggesting the differences arising in 
+15 
+solvent extraction distribution coefficients are impacted by the hardness of Cl- and its ability to breakdown the 
+16 
+extended H2O hydrogen bonding network. The effectiveness of HNO3 versus HCl on Ln3+ distribution values was 
+17 
+demonstrated by Narita et al. with dimethyl diphenyl diglycolamide (DMDPhDGA).[32] The DMDPhDGA-
+18 
+HNO3 system is significantly more effective at both extracting (approx. 10,000 times more for Lu3+ extraction) 
+19 
+and partitioning the lanthanides than the corresponding DMDPhDGA-HCl system. This hypothesis that the 
+20 
+molecule‘s charge density is important in either encouraging or disrupting the hydrogen bonding network was 
+21 
+further explored across the Ln.  
+22 
+ 
+23 
+DFT calculations were performed on 1:3 [Ln(DGA)3]3+ complexes that were validated through comparison of Ln-
+24 
+O bond lengths to Ln-TEDGA crystal structures and Ln-TODGA EXAFS.[6,33,106–110] Multiple studies 
+25 
+reported a decrease in Ln-O bond length for heavier Ln, consistent with the Ln contraction where heavier Ln have 
+26 
+a greater charge density.[6,11,47,59,73,106,110] Stronger electrostatic interactions between Ln ions and DGA 
+27 
+oxygen donors are the result of greater overlap of donor-acceptor orbitals strengthening the Ln-DGA interaction 
+28 
+for heavier Ln.[6,111] Incorporating outer-sphere anions (NO3- or Cl-) into the calculation has proven to be 
+29 
+invaluable for predicting the trend in DLn by DGA molecules.[73] This trend can be predicted through using 
+30 
+either of two methods, 1) calculating free energy of extraction after implementing a dispersion model for a large 
+31 
+molecular system (DFT-D3) in a [Ln(TMDGA)3](NO3)3 complex [73] or 2) measuring the bond distance from Ln 
+32 
+to outer-sphere anions (either Ln-Cl or Ln-ONO2) in a [Ln(TEDGA)3]X3 (X = Cl- or NO3-) complex.[11] 
+33 
+ 
+Figure 10. Eu and Bi L3-edge EXAFS for the system TODGA/methanol – Eu3+/ (BiCl4)1-. (a) Experimental Eu 
+EXAFS and fit using a 3 shell (O, C, C) model, (c) Experimental Bi EXAFS and fit using a 1 shell (Cl) model for 
+Bi3+, and Fourier transform data for (b) Eu3+, and (d) Bi3+. The colors of the atoms in the corresponding structure 
+(Figure 11) correspond to the colors on the labeled peaks.[66] 
+ 
+ 

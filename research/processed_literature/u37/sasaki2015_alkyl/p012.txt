@@ -1,0 +1,20 @@
+Accepted Manuscript
+ 
+11 
+Table 2, the masking-effectiveness trend was found to be TEDGA > TPDGA > TMDGA. Under 
+the conditions of these experiments, suppression factors (Do/D) are larger for Pu(IV) than for 
+Am(III). The TPDGA concentration decreases after mixing with the organic phase, probably 
+because of its partial miscibility in the organic phase due to its relatively long alkyl chains (see 
+Supplemental Table S1). Considering these results, it can be observed that TEDGA is the best 
+masking agent of all DGA compounds used in this work.   
+General features of An extraction by DGA compounds 
+The D values of An (Am(III), Th(IV), Np(V), and U(VI)) using 6 diluents (chloroform, CL; 
+1,2-dichloroethane, DCE; n-dodecane, DD; nitrobenzene, NB; 1-octanol, OC; toluene, TL) and 10 
+DGA compounds are shown in Figs. 3–6 (Fig. 3, Am; Fig. 4, Th; Fig. 5, Np; and Fig. 6, U). There 
+are no results for TPDGA in n-dodecane, nitrobenzene, 1-octanol, and toluene; TBDGA in 
+n-dodecane; and DMDPDGA and TPhDGA in n-dodecane, 1-octanol, and toluene. In each case, 
+the absence of data is attributable to the low solubility of these DGA derivatives in the respective 
+diluents. The relationship between D values and extractant concentration are shown in Figs. 3–6.   
+The slope values for extractant dependencies of TPDGA, TODGA, TDdDGA, TEHDGA, and 
+DMDPDGA are summarized in Supplemental Tables S2–S6. It can be observed that the slope 
+Downloaded by [University of Nebraska, Lincoln] at 06:38 19 September 2015 

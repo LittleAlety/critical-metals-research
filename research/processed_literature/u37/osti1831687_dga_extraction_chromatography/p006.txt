@@ -1,0 +1,38 @@
+6
+Figure 1. TODGA, DMDODGA, and DEHPDGA extractants.
+Methods Section
+Materials. TODGA (>97% purity) and DMDODGA (>97% purity) were purchased from 
+Marshallton Research Laboratories, Inc. (King, NC). DEHPDGA (>97% purity) was synthesized 
+and isolated according to the method described in Supporting Information (SI) document. 
+ULTREX® II UltraPure Reagent Grade nitric acid (HNO3), hydrochloric acid (HCl), and HPLC 
+grade methanol (CH3OH) were obtained from Fisher Scientific (Waltham, MA).  Isopar-L and 
+Exxal-13 were obtained from Univar (Salt Lake City, UT). Metal ion solutions were prepared in 
+nitric acid or in hydrochloric acid (Ce, Dy, Er, Eu, Gd, Ho, La, Lu, Nd, Pr, Sm, Sr, Tb, Tm, Yb) 
+(Fisher Scientific). All water was obtained from a Milli-Q2 system and exhibited a specific 
+resistance of at least 18 MΩ-cm.
+Amberchrom CG-71m resin (50-100 μm diameter beads of porous poly(methyl methacrylate)) 
+was obtained from Rohm & Haas (Philadelphia, PA). ACS Reagent grade methanol (CH3OH) 
+and 2-propanol (C3H8O) were purchased from Sigma Aldrich (St. Louis, MO). Dysprosium 
+oxide (Dy2O3, 99.99%) was purchased from Pangea International (Shanghai, China). ACS 
+Reagent grade nitric acid (70%) and hydrochloric acid (37%) were purchased from GFS 
+Chemical (Powell, OH).
+O
+N
+O
+N
+O
+O
+N
+O
+N
+O
+S
+S
+O
+N
+O
+N
+O
+DEHPDGA
+TODGA
+DMDODGA

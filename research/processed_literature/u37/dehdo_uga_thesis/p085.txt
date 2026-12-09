@@ -1,0 +1,17 @@
+Chapter 2 
+51 
+ 
+DEHDODGA: 1H nmr (500 MHz, CDCl3, TMS, 298 K): 4.30 (S, 2H), 4.27 (S, 2H), 3.32-
+3.20 (m, 4H), 3.17- 3.14 (m, 2H), 3.06 (d, 2H, J=7.5), 1.77-1.65 (m, 2H), 1.50-1.49(m, 6H), 
+1.25 (m, 34H), 0.86-0.85 (m, 18H). 13C nmr (500 MHz, CDCl3, TMS, 298 K): 169.53, 
+168.49, 69.15, 69.07, 50.06, 47.98, 47.96, 46.94, 45.78, 37.95, 36.69, 31.78, 31.72, 30.56, 
+30.49, 29.34, 29.29, 29.20, 29.17, 28.95, 28.81, 28.70, 28.69, 27.58, 27.01, 26.82, 23.80, 
+23.78, 23.05, 22.98, 22.59, 22.58, 14.02, 13.98, 10.91, 10.59, 10.58. Figure 2.5 shows the of 
+1H-NMR spectrum of DEHDODGA. The IR spectrum has bands at ν (cm-1): 2928 (C-H 
+stretch), 2857(C-H), 1657(C=O), 1457 (-CH2-_), 1381 (C-N), and 1119(C-O-C). Figure 2.6 
+shows the IR spectrum of DEHDODGA. The EI mass spectrum shows the peak 
+corresponding to M+ at 580.6. 
+ 
+Figure 2.5. 1H-NMR spectrum of DEHDODGA.  
+ 
+ 

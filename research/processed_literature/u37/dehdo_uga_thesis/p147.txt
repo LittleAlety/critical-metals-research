@@ -1,0 +1,47 @@
+Chapter 4 
+113 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Figure 4.7. Variation in the D of trivalent metal ions with nitric acid concentration in 
+the aqueous phase at 298 K. Organic phase: 0.1 M D3DODGA/n-dodecane Aqueous 
+phase: Nitric acid containing metal ion. Organic to aqueous phase ratio= 1:1. 
+ 
+4.7.2. Extraction of Zr(IV) 
+The elements present in HLLW existing in tetravalent state include Zr(IV), Se(IV), 
+Sn(IV), etc, The extraction behavior of Zr(IV) from nitric acid medium in a solution of 0.1 M 
+D3DODGA/n-dodecane is shown in figure 4.8. It is observed that the DZr(IV) increases with 
+increase in the equilibrium concentration of nitric acid as expected for any DGA systems. A 
+D of >200 is achieved even at the nitric acid concentration of 1 M. This indicates that 
+complete extraction of Zr(IV) is achieved in a single contact using 0.1 M 
+D3DODGA/n-dodecane. A D of >300 is obtained at nitric acid concentration greater than 2 
+M. Quantitative extraction of the fission product, Zr(IV), in 0.1 M D3DODGA/n-dodecane 
+0
+1
+2
+3
+4
+1E-3
+0.01
+0.1
+DM(III)
+[HNO3]eq/ M
+ Ru(III)
+ Fe(III)
+ Rh(III)
+ Sb(III)

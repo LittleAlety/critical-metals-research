@@ -1,0 +1,68 @@
+(aggregates) readily in the diluents of shorter chain
+length, whereas the DGAs with shorter alkyl groups
+readily form third phase in longer paraffinic diluents.
+Effect of aqueous phase acidity
+To understand the influence of aqueous phase acidity
+on third phase formation, the LOC of Nd(III) was
+measured at different acidities and the results are
+shown in Fig. 7. The organic phase was made up of a
+0.1 M solution of THDGA or TODGA or TDDGA in
+various diluents such as n-hexane to n-tetradecane. The
+LOC of Nd(III) in each solvent decreases with increase
+in the chain length of n-paraffin diluent and concen-
+tration of nitric acid. These observations clearly indi-
+cate that the nitric acid extracted into organic phase
+increases the polarity of the metal-solvate complex as
+well as the attractive interactions among DGA aggre-
+gates. Since the nitric acid extracted into organic phase
+is more at higher equilibrium acidity, the third phase
+formation tendency increases with increase in the acid-
+ity of aqueous phase.
+Conclusions
+The extraction behavior of Am(III) and Eu(III), and the
+third phase formation behavior of Nd(III) and nitric
+acid, in various isomeric diglycolamides having the
+same carbon to oxygen ratio was studied. The results
+indicate that the extraction and third phase formation
+behavior were significantly different from each other.
+The distribution ratio of Am(III) and Eu(III) achieved
+in DGAs was predominantly controlled by the alkyl
+group having a longer alkyl chain length. The branch-
+ing alkyl group attached to amidic nitrogen atom
+decreased the distribution ratio of trivalents and
+increased third phase formation tendency. Increasing
+the chain length of alkyl group attached to amidic
+nitrogen atom suppressed the third phase formation.
+The presence of at least one dodecyl moiety in DGA
+was necessary to decrease the tendency of third phase
+formation to a significant extent. The diglycolamide
+containing shorter alkyl substituent readily formed
+third phase in longer paraffinic diluents than that
+observed in shorter alkane diluent. The third phase
+formation tendency of the DGAs increased with
+increase in aqueous phase acidity irrespective of the
+nature of DGA and the diluent used.
+Acknowledgements
+The authors thank Ms. N. Durga Devi, PSG College of
+Technology Coimbatore, for her assistance in some
+experiments.
+Funding
+One of the authors, T. G. Srinivasan, would like to
+acknowledge with thanks, the Department of Atomic
+Energy, India, for the award of the “Raja Ramanna
+Fellowship.”
+References
+[1] Artisyuk,
+V.;
+Saito,
+M.;
+Stankovsky,
+A.
+(2005)
+Challenge of transmutation of long-lived nuclides.
+Prog. Nucl. Energy. 47: 327–338.
+Figure 7. Variation of LOC of Nd(III) with the alkyl chain length of diluent at 298 K. Organic phase: 0.1 M DGA/n-alkane. Aqueous
+phase: Nitric acid containing Nd(III). Organic to aqueous phase = 1:1.
+38
+J. RAVI ET AL.
+Downloaded by [RMIT University] at 01:18 27 January 2016 

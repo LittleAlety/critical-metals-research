@@ -1,0 +1,47 @@
+Chapter 4 
+127 
+ 
+UDGAs. It is worthwhile to mention here that the concentration of nitric acid prevailing in 
+HLLW is 3-4 M only. Therefore, the UDGAs studied in this section do not require any phase 
+modifier during the extraction of trivalent actinides from HLLW, whereas the symmetrical 
+DGAs such as TODGA and TEHDGA demand the addition of phase modifiers.  
+ The third phase formation of Nd(III) from 3-4 M nitric acid was studied in the 
+present UDGAs, containing dodecyl groups  on one amidic nitrogen atom. The concentration 
+of Nd(III) was varied up to 500 mM, which is about 10 times higher than the total 
+concentration of all trivalent metal ions present in HLLW. Our studies revealed that all the 
+UDGAs investigated in the present study do not lead to any third phase formation. Therefore, 
+the studies confirmed that the UDGA with dodecyl group attached to one amidic nitrogen 
+atom is inevitable for preventing third phase formation and the alkyl group at the other 
+amidic nitrogen can be varied from butyl to decyl group for obtaining efficient extraction of 
+trivalent actinides from nitric medium.  
+ Figure 4.15. Variation in the LOC of nitric acid in various 0.1 M DGA/n-dodecane 
+systems with the total number of carbon atoms in the alkyl groups at 298 K. Organic to 
+aqueous phase ratio=1:1. 
+ 
+24
+28
+32
+36
+40
+44
+48
+0.05
+0.10
+0.15
+0.20
+0.25
+0.30
+0.35
+TEHDGA
+D
+2D
+3DGA
+D
+3DODGA
+DBD
+3DGA
+DEHDODGA
+TODGA
+DHDODGA
+LOC of nitric acid/ M
+Total number of carbon atoms

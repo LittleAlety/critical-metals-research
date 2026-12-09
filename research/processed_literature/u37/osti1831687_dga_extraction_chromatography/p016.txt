@@ -1,0 +1,22 @@
+16
+[31] further corroborated these findings, reporting that increasing the alkyl chain length decreases 
+extraction efficiency. Furthermore, they postulated that T2EHDGA’s N,N’-alkyl substituents 
+cause significant steric crowding around the binding site, thus suppressing distribution ratios. 
+DMDODGA’s molecular architecture associated with its methyl group positioned adjacent to the 
+DGA binding site may contribute to the strong extraction characteristics of the ligand by causing 
+less steric hindrance for binding, as theorized by Sasaki et. al. [7] In contrast, DEHPDGA’s 
+functional groups, such as the heterocylic amine and branched chained hydrocarbon groups offer 
+an opposite effect, resulting in potential increased steric hindrance, as per Sengupta’s research. 
+The extraction efficiencies for all three resins at the lower Dy concentration resulted in 100% 
+extraction as shown in Table 1. For the two stronger extractants, complete saturation was 
+achieved at the higher Dy concentrations. This suggests that at excess metal concentration, 
+DMDODGA and TODGA load at a stoichiometric 2:1 ligand-to-metal ratio under forcing 
+conditions. 
+The general trend in ligand performance where DMDODGA produced the highest extraction 
+results, followed by TODGA and lastly DEHPDGA was not observed during the 3 M HCl batch 
+equilibrium testing. Although, DMDODGA remained the stronger extractant, TODGA and 
+DEHPDGA’s results were contrary to that of the HNO3 studies. Table 2 displays the weight 
+distribution (Dw) obtained for each ligand in HCl as well as DGA loading ratio’s and extraction 
+efficiency data.
+Table 2. Weight distribution, extraction efficiency, and DGA loading comparison for TODGA, 
+DMDODGA, and DEHPDGA extraction of Dy 3 M HCl.

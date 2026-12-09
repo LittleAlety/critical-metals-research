@@ -1,0 +1,26 @@
+Chapter 3 
+96 
+ 
+TEHDGA.  The studies also indicated that the basicity of the extractants are in the increasing 
+order TEHDGA ~ DEHDODGA < TODGA. 
+ The LOC and CAC values of neodymium (III) and nitric acid were determined in 0.1 
+M DEHDODGA–DHOA–paraffin diluent system as a function of various parameters such as 
+temperature, aqueous phase acidity, extractant concentration, presence of phase modifier etc. 
+The DHOA concentration required to avoid third phase formation during minor actinide 
+partitioning of HLLW was optimised to 0.5 M in the solution of 0.1 M DEHDODGA-DHOA 
+in n-dodecane.  The extraction behaviour of various metal ions present in high-level liquid 
+waste (HLLW) was studied in a solution of 0.1 M DEHDODGA-0.5 M DHOA/n-dodecane. 
+The D of metal ions decreased in the order M4+ > M3+ >> M2+ ~ MO2
+2+ > M+. The extraction 
+of trivalent actinides and lanthanides is accompanied by complete extraction of Zr(IV) and 
+Y(III). The distribution ratios of Sr(II), Cr(VI), Mo(VI), Pd(II), Ru(III), Ba(II), Cd(II) in 
+DEHDODGA/n-dodecane are lower than the corresponding symmetrical DGA, TODGA. A 
+crud-type precipitate was observed in the aqueous phase when the organic phase was loaded 
+from simulated HLLW, indicating the need of aqueous soluble complexing agents for back 
+extraction. Using a solution of DTPA-citric acid at pH 3, quantitative recovery of trivalent 
+metal ions could be achieved within four contacts without leading to any crud formation. The 
+use of DTPA-citric acid for recovery offers additional advantage during lanthanide-actinide 
+separation in the subsequent step. The studies on a mixture of TODGA and TEHDGA 
+solvents indicated that the properties observed from the UDGAs are different from that 
+obtained by mixing two symmetrical DGAs. Therefore, use of UDGAs seems to be the 
+inevitable option to achieve unique properties required in the DGAs.    

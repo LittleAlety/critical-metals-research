@@ -1,0 +1,78 @@
+ 
+ 
+xxxii
+4.8 
+The structures and names of the UDGAs. 
+ 
+ 
+ 
+120 
+4.9 
+The separation factor of Eu(III) over Am(III) as a function of 
+concentration of nitric acid in various 0.1 M UDGA/n-dodecane 
+solution at 298 K. Separation factor = DEu(III)/DAm(III). 
+ 
+123 
+4.10 
+Separation factor of Am(III) over Sr(II) achieved with the use of 
+0.1 M UDGA/n-dodecane as a function of equilibrium nitric acid 
+concentration at 298 K.  Organic to aqueous phase ratio= 1:1. 
+ 
+ 
+125 
+4.11 
+Limiting organic concentration (LOC), and critical aqueous 
+concentration (CAC) of nitric acid in 0.1 M UDGA/n-dodecane at 
+298 K. 
+ 
+126 
+4.12 
+The limiting organic concentration (LOC) and critical aqueous 
+concentration (CAC) of neodymium (III) during the extraction from 
+nitric acid medium by 0.1 M D3DEHDGA/n-dodecane at 298 K. 
+Organic to aqueous phase ratio= 1:1. 
+ 
+133 
+4.13 
+ 
+ 
+ 
+D of Am(III) and some fission products from simulated HLLW in 
+0.1 M D3DEHDGA/n-dodecane at 298 K. [H+]SHLLW= 4 M. Organic to 
+aqueous phase ratio = 1:1. 
+133 
+ 
+5.1 
+Phase disengagement time(PDT) needed for separation of organic and 
+aqueous phases. Organic phase: 0.1 M HDEHP/n-dodecane. TBP or 
+1-octanol is added as modifier. Aqueous phase: 0.05 M DTPA and 
+0.1 M citric acid at pH= 3, T = 298 K. 
+ 
+ 
+139 
+5.2 
+DEu(III) and DAm(III) and their separation factors, at 298 K in 0.1 M 
+HDEHP-10 wt.%/V modifier/n-dodecane. Aqueous phase: 0.1 M 
+CA+ 0.05 M DTPA+ pH 3. 
+ 
+140 
+5.3 
+DEu(III) and DAm(III) and their separation factors as a function of 
+concentration of TBP in the organic phase at 298 K.  Organic phase: 
+0.1 M HDEHP-[TBP] (wt.%/V) in n-dodecane. Aqueous phase: 0.1 M 
+CA+ [DTPA] at pH =3. 
+ 
+140 
+5.4 
+Magnitude of slope obtained from the linear regression of the data 
+obtained for the extraction of Am(III) and Eu(III) as a function of 
+HDEHDGA concentration.  Organic to aqueous phase ratio= 1:1. 
+ 
+ 
+152 
+5.5 
+Variation in the DEu(III) and DAm(III) and the separation factor (SF= 
+DEu(III)/DAm(III)) with concentration of HDEHDGA in organic phase, 
+and aqueous phase conditions at 298 K.  
+ 
+155 

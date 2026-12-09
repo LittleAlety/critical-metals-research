@@ -1,0 +1,36 @@
+33
+[14] Roosen, J.; Binnemans, K. Adsorption and chromatographic separation of rare earths with EDTA- 
+and DTPA-functionalized chitosan biopolymers. J. Mat. Chem. A. 2014, 2, 1530-1540. DOI: 
+10.1039/C3TA14622G.
+[15] Ling, L.; Wang, N. L. Ligand-assisted elution chromatography for separation of lanthanides. J. 
+Chrom. A. 2015, 1389, 28-38. DOI: 10.1016/j.chroma.2015.02.004.
+[16] Ellis, R. J.; Brigham, D. M.; Delmau, L.; Ivanov, A. S.; Williams, N. J.; Minh Nguyen, V.; Reinhart, B.; 
+Moyer, B. A.; Bryantsev, V. S. "Straining” to Separate the Rare Earths: How the Lanthanide," Inorg. 
+Chem. 2017, 56(3), 1152-1160. DOI: 10.1021/acs.inorgchem.6b02156.
+[17] Lloyd, P. J. D. "Principles of Industrial Solvent Extraction," in Solvent Extraction Principles and 
+Practice, 2nd Edition; Marcel Dekker: New York, 2004; p 339-366.
+[18] Momen, M. A.; Healy, M. R.; Tsouris, C.; Jansone-Popova, S.; DePaoli, D. W.; Moyer, B. A. Extraction 
+Chromatographic Materials for Clean Hydrometallurgical Separation of Rare-Earth Elements Using 
+Diglycolamide Extractants. Ind. Eng. Chem. Res. 2019, 58(43), 20081-20089. DOI: 
+10.1021/acs.iecr.9b04528.
+[19] Ellis, R. J.; Anderson, T. L.; Antonio, M. R.; Braatz, A.; Nilsson, M. A SAXS Study of Aggregation in the 
+Synergistic TBP-HDBP Solvent Extraction System. J. Phys. Chem. B. 2013, 117(19), 5916-5924 DOI: 
+10.1021/jp401025e.
+[20] Kresse, G.; Haffner, J. Ab initio molecular dynamics for liquid metals. Phys. Rev. B. 1993, 47, 558-
+561. DOI: 10.1103/PhysRevB.47.558.
+[21] Kresse, G.; Furthmüller, J. Efficiency of ab-initio total energy calculations for metals and 
+semiconductors using a plane-wave basis set. Comp. Mater. Sci, 1996, 6(1), 15-50. DOI: 
+10.1016/0927-0256(96)00008-0.
+[22] Kresse, G.; Furthmüller, J. Efficient iterative schemes for ab initio total-energy calculations using a 
+plane-wave basis set. Phys. Rev. B. 1996, 54(16), 11169-11186. DOI: 10.1103/PhysRevB.54.11169.
+[23] Kresse, G.; Hafner, J. Ab initio molecular-dynamics simulation of the liquid-metal--amorphous-
+semiconductor transition in germanium. Phys. Rev. B, 1994, 49(20), 14251-14269. DOI: 
+10.1103/PhysRevB.49.14251. 
+[24] Kresse, G.; Joubert D. From ultrasoft pseudopotentials to the projector augmented-wave method. 
+Phys. Rev. B. 1999, 59(3), 1758-1775. DOI: 10.1103/PhysRevB.59.1758.
+[25] Blöchl, P. E. Projector augmented-wave method. Phys. Rev. B. 1994, 50(24), 17953-17979. DOI: 
+10.1103/PhysRevB.50.17953.
+[26] Perdew, J. P.; Burke, K.; Ernzerhof, M. Generalized Gradient Approximation Made Simple. Phys. 
+Rev. Lett. vol. 1996, 77(18), 3865-3868. DOI: 10.1103/PhysRevLett.77.3865.
+[27] Perdew, J. P.; Burke, K.; Ernzerhof, M. Generalized Gradient Approximation Made Simple. Phys. 
+Rev. Lett. 1997, 78(7), 1396. DOI: 10.1103/PhysRevLett.78.1396.

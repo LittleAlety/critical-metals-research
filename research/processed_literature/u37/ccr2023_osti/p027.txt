@@ -1,0 +1,88 @@
+27 
+ 
+coordination chemistry with the TODGA complexes of the smaller Ce3+, Nd3+ and Eu3+ ions. Most notably, the 
+1 
+Er3+ complexes are heteroleptic.[32] Only two DMDPhDGA molecules coordinate to Er3+ in tridendate fashion 
+2 
+for both the solid salt and ethanol solution, with 3 coordinating H2O molecules.[32] The inner shell Er3+ 
+3 
+environment is completed by the coordination of three water molecules in the solid state and two water molecules 
+4 
+in ethanol solution. [32,117] The structures of the heteroleptic complex cations [Er(DMDPhDGA)2(H2O)3]3+ and 
+5 
+[Er(DMDPhDGA)2(H2O)2]3+, respectively, are independent of the identity of the anions, nitrate and chloride. 
+6 
+Similar EXAFS structures have been reported for malonamides where heavier Ln3+ with increased charge density 
+7 
+form a more structured second solvation shell, allowing the formation of larger clusters.[16,58,60,61] It is evident 
+8 
+the aggregation properties that are imperative to selective Ln3+ extraction are present. Systems with asymmetrical 
+9 
+DGAs are also selective for the heavy Ln3+, thus providing another synthesis route to potential extractants within 
+10 
+this class of DGA extractants. 
+11 
+ 
+12 
+2.4 
+Effects of Polar Diluents on Ln-DGA Speciation 
+13 
+ 
+14 
+The number of carbons in the diluent (i.e., the alkyl chain length) and the diluent type (e.g., aliphatic or polar) 
+15 
+influence the distribution coefficients.[2] TODGA in polar diluents (e.g., alcohols, ketones, chloroform, 
+16 
+dichloroethane) extracts more HNO3 with shorter alkyl chains than their longer alkyl chain counterparts.[2] In 
+17 
+polar diluents, the distribution coefficient increases with the diluent chain length.[2,46] Particularly with 
+18 
+perfluorinated diluents, such as FS-13 or Formal n-1 (structures are shown in Figure 16), no plateau is observed 
+19 
+in distribution ratios across the Ln series, deviating from the trend for both TODGA and T2EHDGA shown in 
+20 
+Figure 5. Increasing the polarity of the solvent with the perfluorinated diluents reduces the solubility of TODGA, 
+21 
+thereby restricting the systems to dilute conditions. Polar diluents clearly demonstrate a different structure or 
+22 
+organization of the organic phase than in TODGA systems with an aliphatic diluent. 
+23 
+ 
+24 
+ 
+25 
+ 
+26 
+ 
+27 
+ 
+28 
+Figure 16. Fluorinated diluents (top) phenyl 
+trifluoromethyl sulfone (FS-13) and (bottom) 
+1,1,2,2,8,8,9,9-octafluor-4,6-dioxanonane (Formal 
+n-1). 
+ 
+ 
+29 
+ 
+30 
+Similarly, this trend in distribution coefficients was observed for TODGA in either dichloroethane or chloroform 
+31 
+in contact with 5 M HNO3. Although the distribution coefficients for light Ln, La-Nd in dichloroethane or 
+32 
+chloroform, are less than that for the petroleum ether and n-alkane systems, they follow the trend across the Ln 
+33 
+series previously observed with linear DGAs.[98,100] Decreasing HNO3 below 2 M and DGA below 0.1 M, 
+34 
+results in competitive distribution coefficients between select polar diluents and n-dodecane. In addition, the 
+35 
+separation factors for nitrobenzene, dichloroethane, 1-octanol, and chloroform for TPDGA, TODGA, and 
+36 
+TDdDGA are similar to the aliphatic diluent systems.[30] Understanding the coordination chemistry of Ln-DGA 
+37 
+complexes in polar diluents can then be compared to aliphatic diluents, to elucidate changes between the 
+38 
+extracted Ln-DGA complex and the outer-sphere interactions with the diluents.  
+39 
+ 
+40 

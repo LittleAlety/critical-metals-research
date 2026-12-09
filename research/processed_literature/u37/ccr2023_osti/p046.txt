@@ -1,0 +1,90 @@
+46 
+ 
+[34] 
+P.N. Pathak, S.A. Ansari, P.K. Mohapatra, V.K. Manchanda, A.K. Patra, V.K. Aswal, Role of alkyl chain 
+branching on aggregation behavior of two symmetrical diglycolamides: Small angle neutron scattering 
+studies, J. Colloid Interface Sci. 393 (2013) 347–351. https://doi.org/10.1016/j.jcis.2012.10.023. 
+[35] 
+S. Murakami, M. Matsumiya, Y. Sasaki, S. Suzuki, S. Hisamatsu, K. Takao, Investigation into 
+coordination states of diglycolamide and dioxaoctanediamide complexes with lanthanide elements using 
+spectroscopic 
+methods, 
+Solvent 
+Extr. 
+Ion 
+Exch. 
+35 
+(2017) 
+233–250. 
+https://doi.org/10.1080/07366299.2017.1336049. 
+[36] 
+H. Suzuki, Y. Tsubata, T. Kurosawa, M. Shibata, T. Kawasaki, S. Urabe, T. Matsumura, Highly practical 
+and simple ligand for separation of Am(III) and Eu(III) from highly acidic media, Anal. Sci. 32 (2016) 
+477–479. https://doi.org/10.2116/analsci.32.477. 
+[37] 
+Y. Sasaki, Y. Tsubata, Y. Kitatsuji, Y. Sugo, N. Shirasu, Y. Morita, T. Kimura, Extraction behavior of 
+metal Ions by TODGA, DOODA, MIDOA, and NTAamide extractants from HNO3 to n-dodecane, 
+Solvent Extr. and Ion Exch. 31 (2013) 401–415. https://doi.org/10.1080/07366299.2013.800431. 
+[38] 
+E.A. Mowafy, D. Mohamed, Extraction and separation of Nd(III), Sm(III), Dy(III), Fe(III), Ni(II), and 
+Cs(I) from concentrated chloride solutions with N,N,N′,N′-tetra(2-ethylhexyl) diglycolamide as new 
+extractant, J. Rare Earths. 33 (2015) 432–438. https://doi.org/10.1016/S1002-0721(14)60437-3. 
+[39] 
+E.A. Mowafy, A. Alshammari, D. Mohamed, Extraction behaviors of critical rare earth elements with 
+novel structurally tailored unsymmetrical diglycolamides from acidic media, Solvent Extr. Ion Exch. 40 
+(2021) 387–411. https://doi.org/10.1080/07366299.2021.1925002. 
+[40] 
+S. Kannan, M.A. Moody, C.L. Barnes, P.B. Duval, Lanthanum(III) and uranyl(VI) diglycolamide 
+complexes: Synthetic precursors and structural studies involving nitrate complexation, Inorg. Chem. 47 
+(2008) 4691–4695. https://doi.org/10.1021/ic7025076. 
+[41] 
+E. Metwally, A.S. Saleh, S.M. Abdel-Wahaab, H.A. El-Naggar, Extraction behavior of cerium by 
+tetraoctyldiglycolamide from nitric acid solutions, J. Radioanal. Nucl. Chem. 286 (2010) 217–221. 
+https://doi.org/10.1007/s10967-010-0641-2. 
+[42] 
+Y. Sasaki, T. Kimura, K. Oguma, Solvent extraction of various metals including actinides by bidentate 
+and tridentate diamides, J. Ion Exch. 18 (2007) 354–359. https://doi.org/10.5182/jaie.18.354. 
+[43] 
+Y. Sasaki, Y. Sugo, S. Suzuki, S. Tachimori, The novel extractants, diglycolamides, for the extraction of 
+lanthanides and actinides in HNO3-n-dodecane system, Solvent Extr. Ion Exch. 19 (2001) 91–103. 
+https://doi.org/10.1081/SEI-100001376. 
+[44] 
+L. Berthon, A. Paquet, G. Saint-Louis, P. Guilbaud, How phase modifiers disrupt third-phase formation in 
+solvent 
+extraction 
+solutions, 
+Solvent 
+Extr. 
+Ion 
+Exch. 
+39 
+(2021) 
+204–232. 
+https://doi.org/10.1080/07366299.2020.1831782. 
+[45] 
+J. Rey, M. Bley, J.F. Dufrêche, S. Gourdin, S. Pellet-Rostaing, T. Zemb, S. Dourdain, Thermodynamic 
+description of synergy in solvent extraction: II. Thermodynamic balance of driving forces implied in 
+synergistic extraction, Langmuir. 33 (2017) 13168–13179. https://doi.org/10.1021/acs.langmuir.7b02068. 
+[46] 
+M. Alyapyshev, V. Babain, I. Eliseev, E. Kenf, L. Tkachenko, New polar fluorinated diluents for diamide 
+extractants, J. Radioanal. Nucl. Chem. 310 (2016) 785–792. https://doi.org/10.1007/s10967-016-4907-1. 
+[47] 
+Y. Liu, C. Zhao, Z. Liu, S. Liu, Y. Zhou, C. Jiao, M. Zhang, Y. Gao, H. He, S. Zhang, Study on the 
+extraction of lanthanides by isomeric diglycolamide extractants: An experimental and theoretical study, 
+RSC Adv. 12 (2021) 790–797. https://doi.org/10.1039/d1ra07020g. 
+[48] 
+M.B. Singh, S.R. Patil, A.A. Lohi, V.G. Gaikar, Insight into nitric acid extraction and aggregation of 
+N,N,N’,N’-tetraoctyl diglycolamide (TODGA) in organic solutions by molecular dynamics simulation, 
+Sep. Sci. Technol. 53 (2018) 1361–1371. https://doi.org/10.1080/01496395.2018.1445107. 
+[49] 
+T. Yaita, A.W. Herlinger, P. Thiyagarajan, M.P. Jensen, Influence of extractant aggregation on the 
+extraction of trivalent f-element cations by a tetraalkyldiglycolamide, Solvent Extr. Ion Exch. 22 (2004) 
+553–571. https://doi.org/10.1081/SEI-120039640. 
+[50] 
+P.N. Pathak, S.A. Ansari, S. v. Godbole, A.R. Dhobale, V.K. Manchanda, Interaction of Eu3+ with 
+N,N,N′,N′-tetraoctyl diglycolamide: A time resolved luminescence spectroscopy study, Spectrochim. 
+Acta, Part A . 73 (2009) 348–352. https://doi.org/10.1016/j.saa.2009.02.040. 
+[51] 
+K. Rama Swami, K.A. Venkatesan, M.P. Antony, Aggregation behavior of alkyldiglycolamides in n-
+dodecane medium during the extraction of Nd(III) and nitric acid, Ind. Eng. Chem. Res. 57 (2018) 13490–
+13497. https://doi.org/10.1021/acs.iecr.8b02396. 

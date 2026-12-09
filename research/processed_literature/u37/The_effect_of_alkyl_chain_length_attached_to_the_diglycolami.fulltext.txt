@@ -1,0 +1,1233 @@
+Journal Pre-proof
+The effect of alkyl chain length attached to the diglycolamide and n-paraffin on the
+aggregation behaviour of diglycolamide and MD simulation of aggregates
+K. Rama Swami, K.A. Venkatesan, Pooja Sahu, Sk. Musharaf Ali
+PII:
+S0022-2860(20)31120-0
+DOI:
+https://doi.org/10.1016/j.molstruc.2020.128795
+Reference:
+MOLSTR 128795
+To appear in:
+Journal of Molecular Structure
+Received Date: 1 May 2020
+Revised Date:
+26 June 2020
+Accepted Date: 28 June 2020
+Please cite this article as: K.R. Swami, K.A. Venkatesan, P. Sahu, S.M. Ali, The effect of alkyl chain
+length attached to the diglycolamide and n-paraffin on the aggregation behaviour of diglycolamide
+and MD simulation of aggregates, Journal of Molecular Structure (2020), doi: https://doi.org/10.1016/
+j.molstruc.2020.128795.
+This is a PDF file of an article that has undergone enhancements after acceptance, such as the addition
+of a cover page and metadata, and formatting for readability, but it is not yet the definitive version of
+record. This version will undergo additional copyediting, typesetting and review before it is published
+in its final form, but we are providing this version to give early visibility of the article. Please note that,
+during the production process, errors may be discovered which could affect the content, and all legal
+disclaimers that apply to the journal pertain.
+© 2020 Published by Elsevier B.V.
+
+ 
+
+1 
+ 
+ The effect of alkyl chain length attached to the diglycolamide and n-paraffin on the 
+aggregation behaviour of diglycolamide and MD simulation of aggregates 
+K. Rama Swamia,b, K. A. Venkatesana,b*, Pooja Sahuc, Sk. Musharaf Alib,c* 
+aFuel Chemistry Division, Materials Chemistry and Metal Fule Cycle Group, Indira Gandhi Centre 
+for Atomic Research, Kalpakkam 603 102, India 
+bHomi Bhabha National Institute, Anushakthi Nagar, Mumbai 400094, India 
+cChemical Engineering Division, Bhabha Atomic Research Centre, Mumbai 400085, India 
+ 
+ 
+Abstract 
+The structure of diglycolamide (DGA) plays a vital role in the extraction of trivalent lanthanides and 
+actinides from high-level nuclear waste. The radiolytic degradation of the solvent phase composed of 
+DGAs in n-dodecane produces a range of alkanes differing in chain length and branching, and various 
+other derivatives of DGA in organic phase, known as degradation products. However, the alkyl chain 
+attached to the degraded DGA and n-dodecane degradation products determines the solubility of de-
+degraded DGA in n-dodecane, as well as the reverse micellar aggregation behavior of the extracted 
+species in organic phase. In the present study, the extraction behavior of nitric acid in 0.2 M alkyl DGAs 
+dissolved n-paraffins was studied. The alkyl chain attached to the DGA was varied from hexyl to dodecyl 
+moiety and that in n-paraffin was varied from n-octane to n-tetradecane to represent the radiolytic 
+degradation products of DGAs and n-dodecane respectively. The nitric acid extraction in all solvent 
+phases (0.2 M alkyl DGAs/n-paraffin) was quite similar. However, the reverse micellar aggregation 
+behavior of the organic phase and the consequent organic phase splitting tendency, known as third 
+phase formation, was significantly different in these solvent phases upon nitric acid extraction. It was 
+observed that the undesirable third phase formation was more in DGAs having lower alkyl chain and in n-
+paraffins with longer alkyl chain. To understand this behaviour, the nitric acid extracted organic phase 
+was subjected to dynamic light scattering studies and the results revealed that the aggregates size and 
+their distribution in organic phase increased with decreasing the alkyl chain length of DGA and increasing 
+the alkyl chain of n-paraffin, which were found to be responsible for early third phase formation in those 
+systems. The aggregation results obtained from DLS were validated by molecular dynamics simulation 
+studies. It was observed that the size of the clusters obtained from MD simulations was in good 
+agreement with the experimental results. The radial distribution data of the extracted phase showed that 
+
+2 
+ 
+the DGAs with shorter alkyl chain and the n-paraffins with longer chain length, if present in the solvent 
+phase were susceptible to early third phase formation.  
+Key words: Diglycolamides; Third phase formation; Dynamic light scattering; MD simulation; Pair-
+correlation function; Aggregation.  
+*Corresponding Author: kavenkat@igcar.gov.in (K.A. Venkatesan) or mushraf@barc.gov.in (Dr S.K. 
+Mushraf Ali) 
+Tel: +91 44 27480500 extension 22631, 26857 
+ 
+ 
+ 
+
+3 
+ 
+1.0 Introduction 
+ 
+The diglycolamides (DGAs) are proven candidates for the separation of trivalent actinides and 
+lanthanides from high-level liquid waste [1,2]. The DGA variants such as tetraoctyl DGA and tetra (2-
+ethylhexyl) DGA have been extensively studied for such separations and demonstrated with real high-
+level liquid waste. Usually, these DGAs are dissolved in n-dodecane medium for solvent extraction 
+applications [2-4]. However, when the solvent phase (DGAs/n-DD) is contacted with the high-level liquid 
+waste containing α- and β, γ- emitting radionuclides, the solvent phase as a whole, and n-dodecane in 
+particular undergo radiolytic degradation leading to a number of structural and physicochemical changes 
+in organic phase [5,6]. Previously, several authors reported the radiolytic degradation behaviour of 0.2 M 
+TEHDGA in n-dodecane [7,8]. The organic phase, in those studies was irradiated up to 500 kGy, and it 
+was reported that the diluent present in the organic phase was changed upon irradiation, from n-
+dodecane to a wide range of normal paraffins from hexane up to hexadecane, and various other 
+branched alkanes [7,8]. Similarly, the extractant TEHDGA was also reported to change its structure upon 
+irradiation. These observations indicate that there is a need to understand the extraction and the 
+aggregation behaviour of various DGAs in different paraffinic diluents widely differing in the structure [8-
+10]. 
+ 
+When the DGAs are dissolved in n-paraffins they tend to undergo a reverse micellar self-
+aggregation in organic phase due to the polar-polar interactions of the amidic carbonyl group present in 
+DGA. In addition, the Van der Waals interactions also operate between the alkyl chain of the DGAs and 
+the diluent, and such interactions tend to disperse or dissolve the DGAs in paraffin medium [11-13]. Since 
+the DGAs are regarded as amphiphiles, any factor that increases the polar-polar interaction facilitates the 
+reverse micellar aggregation, and the Van der Waals interaction minimizes the aggregation, as discussed 
+elsewhere [13-16]. The extraction of nitric acid and trivalent metal ion by DGA increases the polarity of 
+the solvent phase, due to the formation of polar reverse micelles containing DGA….HNO3 and 
+DGA….M(NO3)3 (M = trivalent metal ion) complexes [17,18].  Extensive aggregation of these reverse 
+micelles in organic phase leads to an undesirable event, namely the third phase formation in organic 
+phase. It is the splitting of organic phase into two phases with heavier one rich in reverse micellar 
+aggregates, and the lighter one rich in paraffin diluent that occurs during the course of solvent extraction 
+
+4 
+ 
+at a particular concentration of metal and nitric acid loading in organic phase [19,20]. The concentration of 
+nitric acid or metal ion in organic phase above which organic phase splits into two phases is called as 
+limiting organic phase concentration (LOC), and the corresponding aqueous phase concentration is 
+known as the critical aqueous phase concentration (CAC). The third phase formation is a serious concern 
+in the counter-current extraction of actinides, since the accumulation of aggregates containing the 
+strategic and fissile elements in the third phase can cause criticality (uncontrolled chain reaction), as 
+described elsewhere [21-22]. 
+ 
+Since n-dodecane is employed as a diluent and tetraoctyldiglycolamide (TODGA) is proposed as 
+a ligand for the solvent extraction of trivalent actinides, it is quite likely that the solvent phase (TODGA/n-
+DD) undergoes a number of changes in the structure of TODGA and n-dodecane upon radiolytic 
+degradation [2,10]. The radiolytic degradation of the solvent phase results in the formation of a number of 
+paraffinic products and different DGAs, as described elsewhere [10, 22-23]. Therefore, it is necessary to 
+understand the reverse micellar aggregation behaviour of different DGAs in various diluents. For this 
+purpose, the DGAs ranging from tetrahexyl DGA to tetradodecyl DGA have been prepared and diluted in 
+different n-paraffins such as n-octane to n-tetradecane and studied for the extraction of nitric acid in 0.2 M 
+tetraalkyl DGA in n-paraffin. The organic phase obtained after extraction was subjected to dynamic light 
+scattering studies to understand the behaviour of reverse micellar aggregation in organic phase. The 
+insight into the aggregation behavior of organic phase was investigated by molecular dynamic simulations 
+using GROMACS package. The energy minimized molecular structure of the organic phase before and 
+after the third phase formation was obtained and presented in the paper. The structures of DGAs 
+investigated in the present study are shown in Figure 1. 
+ 
+ 
+
+5 
+ 
+ 
+Figure 1. The structure of symmetrical DGAs.
+ 
+2.0 Experimental  
+2.1 Materials and methods 
+ 
+The purity of the chemicals and reagents employed in the present study was more than 98% and 
+AR grade. Tetraalkyl DGAs was synthesized by the procedure reported in our previous publication [24]. 
+The DGA was characterized by various methods such as FTIR, NMR, and GC-MS, as described 
+elsewhere [2,3,24]. The n-paraffin diluents such as n-octane, n-decane, n-dodecane and n-tetradecane 
+(purity > 98%) were purchased from Alfa Aesar, Mumbai, India and used without any further purification. 
+The concentrated nitric acid and sodium hydroxide were purchased from SD Fine Chemicals, Chennai, 
+India. The stock solution of nitric acid of desired concentration was prepared by diluting the concentrated 
+nitric acid with Millipore water, and its concentration was estimated by standard acid-base titration. 
+2.2 Extraction and third phase formation studies  
+ 
+The extraction of nitric acid in the organic phase was performed by batch equilibration. Equal 
+volumes (3 mL) of organic and aqueous phases were taken in a stoppered glass test tube (10 mL) and it 
+was rotated in an upside-down manner (50 revolutions per minute) for about 30 minutes at a constant 
+temperature of 298 K. The organic phase was composed of 0.2 M tetraalkyl DGA (alkyl = hexyl to 
+dodecyl) dissolved in n-paraffin (varied from n-octane to n-tetradecane), and the concentration of nitric 
+acid in aqueous phase was varied from 1 M to 15.6 M.  After equilibration, the phases were allowed to 
+settle and the concentration of nitric acid present in organic and aqueous phase was determined by 
+standard acid-base titration using phenolphthalein as indicator. The titration of organic phase was 
+
+6 
+ 
+performed in the presence of methanol to achieve homogenization.  In some cases, the third phase 
+formation was observed during the equilibration of the organic phase with nitric acid. The third phase 
+formation leads to a triphasic system in equilibrium with each other. The third phase was then dissolved 
+by adding millipore water drop-wise to the triphasic system under stirring and the phases were allowed to 
+settle for some time. The addition of millilipore water (drop-wise) was continued until the third phase 
+disappears and became a homogenous biphasic system containing organic and aqueous phases. Under 
+such conditions, the concentration of nitric acid in organic phase, known as the limiting organic 
+concentration (LOC), and the corresponding aqueous phase is called critical aqueous concentration 
+(CAC) were estimated.  
+2.3 Sample preparation for dynamic light scattering (DLS) studies  
+ 
+The sample preparation for recording the aggregate distribution is described below. The organic 
+phase in this experiment was composed of 0.2 M tetraalkyl DGAs dissolved in n-paraffin and the aqueous 
+phase was composed of nitric acid, whose  concentrations was varied from 1 M to 15.6 M.  The 
+equilibration of organic and aqueous phases was carried out as described above. After completion of 
+equilibration, the tubes were kept aside for about 30 minutes for settling and the organic sample (1 mL) 
+separated was filtered through a 0.3 μm polypropylene disposable membrane (Aldrich Make) filter to 
+remove the dust, if any. About 0.5 mL of the filtered organic phase was taken in a quartz cuvette (3 mm 
+path length) and placed in a Zetasizer-nano ZS90 (Malvern make, UK) for dynamic light scattering 
+studies. The 4 mW He-Ne laser of wavelength 632.8 nm was used as a source and the scattered photons 
+were collected at 90° angle, for determining the aggregate size. The experiments were performed at 
+constant temperature of 298 K. Prior to the measurement, the performance of the equipment was verified 
+using standard polystyrene particles of size 60 nm.  The scattering experiment was repeated at least 10 
+times to check the reproducibility of the data and it was observed that the data were in good agreement 
+with the standard deviation of ± 5%. 
+ 
+The theory of dynamic light scattering and the determination of aggregates size based on DLS 
+are well documented in the literature [25,26]. When a beam of monochromatic light is illuminated on the 
+liquid sample containing the aggregates, the light emerging from solution undergoes scattering in all 
+
+7 
+ 
+directions. Due to the Brownian motion of aggregates, there is temporal fluctuation in the intensity of the 
+scattered light in all directions. In DLS measurements, the fluctuations in the intensity of the light were 
+measured at a particular angle, which contains the information on the diffusion co-efficient (D) of 
+aggregates [26].  The diffusion coefficient can be related to the hydrodynamic diameter (dh) of the 
+aggregates by Stokes-Einstein relation shown in equation 1. 
+ 
+ = 
+
+	
+  
+ 
+ 
+ 
+(1) 
+where dh is hydrodynamic diameter of the particles in the solution, kB is the Boltzmann constant, T is the 
+absolute temperature of the solution and η is the viscosity of the dispersion medium or the solvent.  
+2.4 Molecular Dynamics Simulations 
+In the present molecular dynamics (MD) simulations, SPC/E [27] water model was used for water, 
+whereas OPLS-AA (all–atom optimized potential for liquid simulation) force field [28] was applied for all 
+DGAs and long chain alkanes. The initial converged coordinates at the B3LYP/SVP level of theory were 
+further subjected to single point energy calculation for generation of Mulliken partial atomic charges at the 
+B3LYP/TZVP level of theory [29-31] with TZVP basis set [32] using TURBOMOLE program [33]. The 
+Lorentz – Berthelot mixing rule was considered for all the non-bonded pair interactions using cutoff of 
+12Å. Particle mesh Ewald (PME) [34-36] method was applied to calculate long range electrostatic 
+interactions with an order of 6 and with a cutoff distance of 12Å. 
+All liquid state simulations (single phase and two phase systems) have been conducted using 
+GROMACS [37-40] MD simulation package in the simulation box with varying nitric acid concentrations. 
+The simulation details of DGAs, water, HNO3, octane are tabulated in Table 1, and other diluent systems 
+are shown in Table 1S (supplementary). The initial coordinates of the filled simulation box was allowed to 
+relax via steepest descent energy minimization technique followed by equilibration in NPT ensemble for 
+10ns simulation length with a time step of 2 fs. Berendsen like weak coupling methods for thermostat [41] 
+and Parrinello-Rahman [42] coupling method for barostat were employed to maintain the temperature and 
+pressure at 300K and 1 atm respectively. The periodic boundary conditions are applied in three 
+
+8 
+ 
+directions. Further, the 10ns production run was performed using NVT ensemble and then this production 
+data were analyzed for the determination of various structural properties and cluster analysis. 
+Table  1. Details of simulation box for octane-Ligand-HNO3-water system (single phase) 
+System 
+Acidity 
+(M) 
+Box dimension x, y,z 
+(nm3) 
+NLigand 
+Ndiluent 
+NWater 
+NHNO3 
+Octane-THDGA 
+1.2 
+4.905, 4.905, 4.905 
+10 
+400 
+12 
+3 
+Octane-THDGA 
+2 
+4.918, 4.918, 4.918 
+10 
+400 
+20 
+5 
+Octane-THDGA 
+3.5 
+4.921, 4.921, 4.921 
+10 
+400 
+48 
+12 
+Octane-THDGA 
+6 
+4.934, 4.934, 4.934 
+10 
+400 
+60 
+15 
+Octane-THDGA 
+8 
+4.946, 4.946, 4.946 
+10 
+400 
+80 
+20 
+Octane-THDGA 
+10 
+4.959, 4.959, 4.959 
+10 
+400 
+100 
+25 
+Octane-TODGA 
+1.2 
+4.919, 4.919, 4.919 
+10 
+400 
+12 
+3 
+Octane-TODGA 
+2 
+4.939, 4.939, 4.939 
+10 
+400 
+20 
+5 
+Octane-TODGA 
+3.5 
+4.950, 4.950, 4.950 
+10 
+400 
+48 
+12 
+Octane-TODGA 
+6 
+4.959, 4.959, 4.959 
+10 
+400 
+60 
+15 
+Octane-TODGA 
+8 
+4.983, 4.983, 4.983 
+10 
+400 
+80 
+20 
+Octane-TODGA 
+10 
+4.989, 4.989, 4.989 
+10 
+400 
+100 
+25 
+Octane-TDDGA 
+1.2 
+4.967, 4.967, 4.967 
+10 
+400 
+12 
+3 
+Octane-TDDGA 
+2 
+4.960, 4.960, 4.960 
+10 
+400 
+20 
+5 
+Octane-TDDGA 
+3.5 
+4.992, 4.992, 4.992 
+10 
+400 
+48 
+12 
+Octane-TDDGA 
+6 
+4.983, 4.983, 4.983 
+10 
+400 
+60 
+15 
+Octane-TDDGA 
+8 
+5.003, 5.003, 5.003 
+10 
+400 
+80 
+20 
+Octane-TDDGA 
+10 
+5.009, 5.009, 5.009 
+10 
+400 
+100 
+25 
+Octane-TDdDGA 
+1.2 
+4.988, 4.988, 4.988 
+10 
+400 
+12 
+3 
+Octane-TDdDGA 
+2 
+4.993, 4.993, 4.993 
+10 
+400 
+20 
+5 
+Octane-TDdDGA 
+3.5 
+5.019, 5.019, 5.019 
+10 
+400 
+48 
+12 
+Octane-TDdDGA 
+6 
+5.012, 5.012, 5.012 
+10 
+400 
+60 
+15 
+
+9 
+ 
+Octane-TDdDGA 
+8 
+5.030, 5.030, 5.030 
+10 
+400 
+80 
+20 
+Octane-TDdDGA 
+10 
+5.041, 5.041, 5.041 
+10 
+400 
+100 
+25 
+ 
+3.0 Results and Discussion 
+3.1 Extraction of behavior of nitric acid in different diluents 
+ 
+Diglycolamides are promising ligands for the partitioning of trivalent metal ions from nitric acid 
+medium [1-3]. Since, n-dodecane was used as a diluent in reprocessing application, previously, we 
+studied the extraction behaviour of nitric acid in different tetraalkyl DGAs in n-dodecane medium. The 
+alkyl group in these DGAs was varied from hexyl to dodecyl moiety. It was found that the limiting 
+concentration of nitric acid in organic phase for third phase formation increases with increase in the chain 
+length of alkyl group attached to DGA [24]. In contrast to the previous study, it would be interesting to 
+understand the behaviour of third phase formation in the same tetraalkyl DGAs upon changing the diluent 
+medium from the conventional n-dodecane to other n-paraffins, to address the issues associated with the 
+third phase formation behaviour of tetraalkyl DGAs in various diluents that are likely to form upon 
+irradiation. 
+ 
+Figure 2 shows the extraction behaviour of nitric acid in a solution of 0.2 M tetraalkyl DGAs in n-
+octane medium. The alkyl group of tetraalkyl DGA was varied from hexyl to dodecyl moiety. It can be 
+seen that the extraction of nitric acid in organic phase increases with increase in the concentration of 
+nitric acid in aqueous phase. Similar to those observed in n-dodecane medium, reported elsewhere [24], 
+the hexyl derivative (THDGA) and the octyl derivative (TODGA) of DGA undergoes third phase formation 
+when they were contacted with the nitric acid of concentration of 3 M and 9 M respectively, whereas no 
+third phase formation was observed in case of decyl (TDDGA) and dodecyl (TDdDGA) derivatives. Figure 
+3 shows the extraction behaviour of nitric acid in 0.2 M tetraalkyl DGA present in n-tetradecane. As 
+expected, the extraction of nitric acid increases with increase in the concentration of nitric acid in aqueous 
+phase. Comparing these extraction (Figure 3)  results with those observed in Figure 2, it is noted that the 
+initial concentration of nitric acid required for third phase formation decreased upon changing the diluent 
+from n-octane to n-tetradecane. Table 2 shows the limiting organic phase concentration (LOC) and critical 
+
+10 
+ 
+aqueous phase concentration (CAC) of nitric acid required for third phase formation in different DGA 
+systems. As expected, the limiting organic phase concentration increases with increase in the chain 
+length of alkyl group attached to DGA, whereas the limiting organic phase concentration decreased with 
+increase in the chain length of the diluent in organic phase. Similarly, the critical aqueous phase 
+concentration decreased with increase in the chain length of the diluent.  
+0
+2
+4
+6
+8
+10
+12
+14
+16
+0.1
+1
+ 
+ 
+Equilibrium concentration of 
+HNO3 in organic phase/ M
+Initial concentration of 
+HNO3 in aqueous phase/ M
+ 0.2 M THDGA/n-Octane
+ 0.2 M TODGA/n-Octane
+ 0.2 M TDDGA/n-Octane
+ 0.2 M TDdDGA/n-Octane
+Figure 2. Variation in the extraction of nitric acid in organic phase as function initial nitric acid 
+concentration in aqueous phase. Organic phase: 0.2 M alkyl DGA/n-octane, Aqueous phase: Nitric acid 
+concentration varied from 1 M to 16 M.  
+ 
+
+11 
+ 
+0
+2
+4
+6
+8
+10
+12
+14
+16
+0.1
+1
+ 
+ 
+Equilibrium concentration of 
+HNO3 in organic phase/ M
+Initial concentration of 
+HNO3 in aqueous phase/ M
+ 0.2 M THDGA/n-Tetradecane
+ 0.2 M TODGA/n-Tetradecane
+ 0.2 M TDDGA/n-Tetradecane
+ 0.2 M TDdDGA/n-Tetradecane
+Figure 3. Variation in the extraction of nitric acid in organic phase as function initial nitric acid 
+concentration in aqueous phase. Organic phase: 0.2 M alkyl DGA/n-tetradecane, Aqueous phase: Nitric 
+acid concentration varied from 1 M to 16 M.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+12 
+ 
+Table 2.  Limiting organic phase concentration (LOC) and critical aqueous phase concentration (CAC) 
+values of nitric at various organic phases. 
+ 
+Diluent  
+ 
+Ligand 
+ 
+LOC/M 
+ 
+ 
+CAC/M 
+ 
+[HNO3]initial /M for third phase 
+ 
+n-octane 
+THDGA 
+0.13 M 
+2.2 M 
+3 M 
+TODGA 
+0.50 M 
+7.8 M 
+9 M 
+TDDGA 
+- 
+- 
+No third phase at 16 M 
+TDdDGA 
+- 
+- 
+No third phase at 16 M 
+ 
+n-decane 
+THDGA 
+0.11 M 
+1.25 M 
+2 M 
+TODGA 
+0.43 M 
+6.5 M 
+7 M 
+TDDGA 
+- 
+- 
+No third phase at 16 M 
+TDdDGA 
+- 
+- 
+No third phase at 16 M 
+ 
+n-dodecane 
+THDGA 
+0.08 M 
+1.3 M 
+2 M 
+TODGA 
+0.29 M 
+4.4 M 
+5 M 
+TDDGA 
+- 
+- 
+No third phase at 16 M 
+TDdDGA 
+- 
+- 
+No third phase at 16 M 
+ 
+n-tetradecane 
+THDGA 
+0.07 M 
+1.2 M  
+2 M 
+TODGA 
+0.21 M 
+3.1 M 
+4 M 
+TDDGA 
+0.62 M 
+12.7 M 
+14 M 
+TDdDGA 
+- 
+- 
+No third phase at 16 M 
+3.2 Aggregation behavior of nitric acid in different diluents 
+ 
+Previously, the aggregate distribution of tetraalkyl DGA present in n-dodecane medium was 
+studied. It was reported that the limiting aggregate size (average aggregate size determined at limiting 
+
+13 
+ 
+organic phase concentration) for third phase increases with increase in the chain length of alkyl group 
+attached to the DGA [24]. Moreover, the aggregates size and their distribution in organic phase also 
+decreased with increase in the chain length of the alkyl group attached to the DGA at a particular 
+concentration of nitric acid. Figure 4 shows the aggregate distribution recorded after contacting organic 
+phase with 3 M nitric acid. The organic phase was composed of 0.2 M TODGA present in different 
+diluents, varied from n-octane to n-tetradecane. It can be seen that the average aggregates size and their 
+distribution in organic phase increases with increase in the chain length of the diluent, indicating that the 
+reverse micellar aggregation is favored upon increasing the chain length of the diluent.   
+0
+5
+10
+15
+20
+25
+30
+35
+40
+45
+0
+5
+10
+15
+20
+ 
+ 
+% Intensity
+Aggreagate size/nm
+ 0.2 M TODGA/n-octane+ 3 M HNO3
+ 0.2 M TODGA/n-decane+ 3 M HNO3
+ 0.2 M TODGA/n-dodecane+ 3 M HNO3
+ 0.2 M TODGA/n-tetradecane+ 3 M HNO3
+Figure 4. The aggregate size distribution of organic phase as function of organic phase. Organic phase: 
+0.2 M TODGA/n-octane or 0.2 M TODGA/n-decane or 0.2 M TODGA/n-dodecane or 0.2 M TODGA/n-
+tetradecane, Aqueous phase: 3 M HNO3. 
+
+14 
+ 
+3.3 Aggregation behavior by using Molecular Dynamic (MD) simulations 
+ 
+To understand the insights of aggregation behaviour further, the MD simulation of the organic 
+phase (single phase) containing 0.2 M TODGA present in different diluents in the presence of the 
+extracted nitric acid was performed and the snapshots of the organic phase at the end of MD simulation 
+(i.e. at equilibrium) is shown in Figure 5 (corresponding to aqueous phase equilibrium HNO3 acid 
+concentration of 1.2 M to 10 M). The number of nitric acid molecules in the system was estimated by 
+considering experimental data on transfer of nitric acid from aqueous phase to organic phase. It has been 
+reported that 0.03–0.13 M nitric acid exists in the organic phase, at 0.1 M concentration of TODGA, when 
+corresponding equilibrium aqueous phase acid concentration is in the range of 1–3.5 M [43]. Earlier 
+report suggested that for each molecule of nitric acid, four molecules of water are extracted into the 
+organic phase via hydrogen bonding between nitric acid and water molecules [44].  Therefore, in the 
+present study, the ratio of number of water molecules and nitric acid molecules in the organic phase was 
+taken to be 4:1. It can be seen from Figure 5 that the aggregation of TODGA-HNO3- H2O increases with 
+increase in the alkyl chain length of the diluent in organic phase, which are in line with the experimental 
+results discussed above.  
+ 
+TODGA in n-octane 
+ 
+TODGA in n-tetradecane 
+ 
+Figure 5. The snapshots of MD simulation of aggregates formed after equilibration with nitric acid. 
+Organic phase: 0.2 M TODGA/n-octane or 0.2 M TODGA/n-tetradecane, Aqueous phase: 3.5 M HNO3. 
+
+15 
+ 
+It is noted from Table 2 that 0.2 M TODGA in n-dodecane undergoes third phase formation when 
+the organic phase was equilibrated with 5 M nitric acid. The MD simulation of organic phase equilibrated 
+with 6 M nitric acid (i.e two phase systems) was performed and the snapshot of the system after the 
+attainment of equilibrium is shown in Figure 6.  It can be seen that the organic phase was split into two 
+phases with heavier organic phase (rich in aggregates) sandwiched between the lighter organic phase 
+(rich in diluent) and the bottom aqueous phase containing nitric acid. It is noted that the clusters 
+containing TODGA-HNO3-H2O are significantly higher in the third phase, whereas it is very less in diluent 
+rich phase and it is good agreement with results discussed above and those reported elsewhere [24, 45]. 
+In view of this, the third phase is also termed as the aggregate rich phase. This was further supplemented 
+by analyzing the density profile in Figure 7. The density reveals the acid-ligand rich phase is sandwiched 
+between water rich aqueous phase and lighter organic phase (rich in diluent). 
+ 
+ 
+Figure 6.  Snapshot of the system after the attainment of equilibrium. White: H; Red: O; Blue: N; Cyan: C. 
+The bottom side of the snapshot shows the nitric acid aqueous phase (white and red).  The top side is the 
+
+16 
+ 
+organic phase (cyan and blue). The blue and cyan are not seen in the bulk of aqueous phase indicating 
+that the organic is immiscible in aqueous phase.  However, the nitric acid (red and white) is distributed in 
+bulk of organic phase with more concentrated at the interphase existing along with TODGA (blue and 
+cyan), indicating the TODGA…(HNO3)x aggregates are large at the interphase.  Yellow circles at 
+interphase indicate the formation of acid-rich aggregates of TODGA…(HNO3)x, that is third phase 
+formation.  
+ 
+Figure 7.  Plot of density of the chemical species along the box length. The density reveals the acid-ligand 
+rich phase and the lighter organic phase (rich in diluent). 
+ 
+The variation in the average size of aggregates formed in organic phase as a function of nitric 
+acid concentration is shown in Figure 8.  The organic phase was composed of tetradecyl DGA in different 
+diluents, varied from n-octane to n-tetradecane. Obviously, the average aggregates size in all cases 
+increases with increase in the concentration of nitric acid. The MD simulation was performed with the 
+organic phase composed of 0.2  M TDDGA in n-dodecane and the results were obtained after contacting 
+the organic phase with different concentration of nitric acid varied from 1 M to 10 M. The snapshot of the 
+organic phase obtained after the establishment of equilibrium is shown Figure 9.  It can be seen that the 
+clusters TDDGA-HNO3-H2O increases with increase in the concentration of nitric acid in aqueous phase 
+as discussed above [45]. It is also noted from Figure 8 that the average size of aggregates formed in 
+0
+1
+2
+3
+4
+5
+6
+7
+0
+200
+400
+600
+800
+1000
+ 
+ 
+Density (gm/cm
+3)
+Box length (nm)
+ water
+ dodecane
+ todga
+ HNO3
+
+17 
+ 
+organic phase increases with increase in the chain length of the alkyl group present in the diluent at a 
+particular concentration of nitric acid. A similar behaviour was also observed for the 0.2 M TDdDGA in 
+different n-paraffins is shown in Figure 1S. Among the different diluents, the 0.2 M TDdDGA/n-
+tetradecane results in the formation of a third phase upon contacting the organic phase with nitric acid of 
+concentration above 16 M (Table 2).  
+0
+2
+4
+6
+8
+10
+12
+14
+16
+2
+4
+6
+8
+10
+12
+14
+16
+ 
+ 
+Average aggregate size/nm
+[HNO3]Initial/M
+ 0.2 M TDDGA/n-octane
+ 0.2 M TDDGA/n-decane
+ 0.2 M TDDGA/n-dodecane
+ 0.2 M TDDGA/n-tetra decane
+Above third
+ phase formation
+Figure 8. Variation in the average size of aggregates present in the organic phase at different initial 
+concentration of nitric acid in aqueous phase. Organic phase: 0.2 M TDDGA/n-octane or 0.2 M TDDGA/n-
+decane or 0.2 M TDDGA/n-dodecane or 0.2 M TDDGA/n-tetradecane, Aqueous phase: [HNO3] = 1 M to 
+16 M. 
+ 
+
+18 
+ 
+1.2 M HNO3 
+2 M HNO3 
+3.5 M HNO3 
+6 M HNO3 
+8 M HNO3 
+10 M HNO3 
+ 
+ 
+Figure 9. The snapshots of MD simulation of aggregates formed after equilibration with nitric acid at 
+various concentrations. Organic phase: 0.2 M TDDGA/n-dodecane, Aqueous phase: HNO3 concentration 
+varied from 1 M to 10 M. 
+3.4 Pair correlation function 
+It is quite important to discern the structural information of the liquid system under investigation. 
+In this perspective, the microstructure of liquid mixtures can be well characterized by analyzing the spatial 
+pair correlation function (PCF) which can also be complemented from X-ray or neutron scattering studies. 
+The calculated PCFs not only provide the microscopic picture of the liquid state but also assist in 
+understanding the macroscopic properties of the liquid mixtures as they are responsible for the interaction 
+among molecules in the bulk liquid phase. DGAs contain hydrophilic C=O, group which interacts with 
+HNO3 or H2O through hydrogen bonding and hydrophobic alkyl group which interacts with hydrophobic 
+
+19 
+ 
+alkane molecules. The main interest is on the PCFs of O atom of DGA and H atom of HNO3 and H of H2O 
+molecule; O atom of H2O and H atom of HNO3 as the cluster of different molecular species depends on 
+the interplay of interaction between these molecular species.  The calculated PCFs of O atom of THDGA 
+and H atom of HNO3; O atom of THDGA and H of H2O molecule; O atom of H2O and H atom of HNO3 in 
+n-octane, n decane, n-dodecane and n-tetradecane diluents are presented in Figure 10 (a-d) respectively. 
+From Figure 10a, it is seen that the peak heights of PCF of O atom of THDGA and H atom of HNO3 and 
+that of O atom of THDGA and H of H2O molecule are much higher than that of O atom of H2O and H atom 
+of HNO3 in n-octane indicating the formation of HNO3 and H2O mediated cluster. Similar is the case with 
+n-decane (Figure 10b). But the interaction of H2O and HNO3 starts increasing from n-dodecane (Figure 
+10c) to n-tetradecane (Figure 10d) significantly as revealed from the increase in the peak height of the 
+PCF of O atom of H2O and H atom of HNO3 molecule. The increased interaction among H2O and HNO3 
+molecules eventually leads to third phase formation in higher chain alkane as observed in the 
+experiments. Similar trends and characteristics in PCFs were also observed with TDDGA as displayed in 
+Figure 11. 
+
+20 
+ 
+ 
+Figure 10. Computed PCFs among atoms of different molecular species. (a) O atom of THDGA and H 
+atom of HNO3; O atom of THDGA and H of H2O molecule; O atom of H2O and H atom of HNO3 in n-
+octane (b) n- decane (c) n-dodecane and  (d) n- tetradecane. 
+ 
+0
+2
+4
+6
+8
+10
+0
+10
+20
+30
+40
+50
+ 
+ 
+g(r)
+r(A
+0)
+ O1-HA-THDGA-1.2 M-octane
+ O1-HW1-THDGA-1.2 M-octane
+ OW-HA-THDGA-1.2 M-octane
+0
+2
+4
+6
+8
+10
+0
+5
+10
+15
+20
+25
+30
+35
+ 
+ 
+g(r)
+r(A
+0)
+ O1-HA-THDGA-1.2 M-Decane
+ O1-HW1-THDGA-1.2 M-Decane
+ OW-HA-THDGA-1.2 M-Decane
+0
+2
+4
+6
+8
+10
+0
+5
+10
+15
+20
+ 
+ 
+g(r)
+r(A
+0)
+ O1-HA-THDGA-1.2 MHNO3-DD 
+ O1-HW1-THDGA-1.2 MHNO3-DD 
+ OW-HA-THDGA-1.2 MHNO3-DD 
+0
+2
+4
+6
+8
+10
+0
+10
+20
+30
+40
+50
+60
+70
+80
+90
+100
+110
+120
+ 
+ 
+g(r)
+r(A
+0)
+ O1-HA-THDGA-1.2 M-Tetradecane
+ O1-HW1-THDGA-1.2 M-Tetradecane
+ OW-HA-THDGA-1.2 M-Tetradecane
+a
+d
+c
+b
+
+21 
+ 
+ 
+Figure 11. Computed PCFs among atoms of different molecular species. (a) O atom of TDDGA and H 
+atom of HNO3; O atom of TDDGA and H of H2O molecule; O atom of H2O and H atom of HNO3 in n-
+octane (b) n- decane (c) n-dodecane and  (d) n- tetradecane 
+ 
+In view of these results, it is desirable to increase chain length of alkyl group attached to DGA 
+and decrease the chain length of the diluent to prevent third phase formation. Since, n-dodecane is used 
+as diluent for reprocessing application, due to the specific properties suitable for reprocessing as 
+discussed elsewhere; it is desirable to employ n-dodecane and not the lower homologs of n-paraffin for 
+extraction studies. However, the results also indicated that higher homologs of DGA namely tetradecyl 
+and tetradodecyl derivatives are suitable for the reprocessing due to the absence of third phase during 
+the course of solvent extraction of trivalent metal ions from nitric acid medium. Therefore, it is 
+0
+2
+4
+6
+8
+10
+0
+10
+20
+30
+40
+50
+ 
+ 
+g(r)
+r(A
+0)
+ O1-HA-TDdDGA-1.2 M-octane
+ O1-HW1-TDdDGA-1.2 M-octane
+ OW-HA-TDdDGA-1.2 M-octane
+0
+2
+4
+6
+8
+10
+0
+10
+20
+30
+40
+50
+ 
+ 
+g(r)
+r(A
+0)
+ O1-HA-TDdDGA-1.2 M-Decane
+ O1-HW1-TDdDGA-1.2 M-Decane
+ OW-HA-TDdDGA-1.2 M-Decane
+0
+2
+4
+6
+8
+10
+0
+10
+20
+30
+40
+50
+60
+70
+80
+ 
+ 
+g(r)
+r(A
+0)
+ O1-HA-TDdDGA-1.2 M-DD
+ O1-HW1-TDdDGA-1.2 M-DD
+ OW-HA-TDdDGA-1.2 M-DD
+0
+2
+4
+6
+8
+10
+0
+10
+20
+30
+40
+50
+60
+ 
+ 
+g(r)
+r(A
+0)
+ O1-HA-TDdDGA-1.2 M-Tetradecane
+ O1-HW1-TDdDGA-1.2 M-Tetradecane
+ OW-HA-TDdDGA-1.2 M-Tetradecane
+a
+d
+c
+b
+
+22 
+ 
+recommended to replace the octyl derivatives of DGA by decyl or dodecyl derivatives of DGA in n-
+dodecane medium for reprocessing applications. 
+4.0 Conclusions 
+The tetraalkyl DGA dissolved in n-dodecane can produce a range of alkanes and several 
+derivatives of DGAs in organic phase upon radiolytic degradation.  Since the degradation products can 
+influence the solubility DGAs in n-dodecane and determine the reverse micellar aggregation behavior of 
+the extracted species in organic phase, the extraction behavior of nitric acid in different DGAs dissolved in 
+various n-paraffins was studied and subjected to dynamic light scattering experiments to understand the 
+effect of radiolytic degradation on DGAs/n-DD. The results were validated with molecular dynamic (MD) 
+simulation studies on the extracted organic phase. The DGA was varied from tetrahexyl DGA to 
+tetradodecyl DGA and the n-paraffin was varied from n-octane to n-tetradecane, to represent the 
+radiolytic degradation products of DGAs and n-dodecane respectively. The extraction of nitric acid into all 
+DGAs in n-paraffins was quite similar. The extracted nitric acid increased the polarity of the organic 
+phase, facilitated the formation of newer aggregates and assisted the merger of existing aggregates. The 
+aggregates size and their distribution of DGAs in any diluent increased in the order TDdDGA < TDDGA < 
+TODGA < THDGA, which was also confirmed by MD simulation studies. As a result, the third phase 
+tendency of DGAs also increased in the order of TDdDGA < TDDGA < TODGA < THDGA.  In addition, 
+the aggregates were also interacting with n-paraffins in organic phase, which was responsible for the 
+dispersion of aggregates in n-paraffin phase. For a particular DGA, the aggregates size and their 
+distribution in organic phase increased in the order n-octane < n-decane < n-dodecane < n-tetradecane, 
+which was the order of third phase formation tendency also. To verify the aggregation behavior of DGAs 
+in n-paraffins, the MD simulations of different organic phases were performed at the given experimental 
+conditions. It was noted that the cluster size obtained after simulation showed results in line with those 
+obtained by DLS. It was observed that the cluster size obtained from MD simulation increases with 
+increase in the extraction of nitric acid in the organic phase. The size of the cluster was bigger in 
+tetrahexyl DGA and n-tetradecane containing systems at a particular nitric acid. The pair-correlation 
+calculated from MD simulation showed that the interaction between water and nitric acid in the core of the 
+
+23 
+ 
+cluster was more in the DGA with lower alkyl chain and in the n-paraffins with longer alkyl chain. 
+Therefore, the third phase formation was strongly dependent on the nature of alkyl group attached to the 
+DGA and alkyl chain of the diluent. The studies showed that higher homologs of DGAs containing 
+tetradecyl and tetradodecyl derivatives if formed upon radiolytic degradation could offer advantages in 
+minimizing the third phase formation during the course of solvent extraction.  However, the formation of 
+higher homologs of n-paraffin, more than n-dodecane was not suitable since they facilitate early third 
+phase formation.  
+ 
+ 
+
+24 
+ 
+References 
+1. Sasaki, Y.; Sugo, Y.; Suzuki, S.; Tachimori, S. The novel extractants, diglycolamides, for the 
+extraction of lanthanides and actinides in HNO3–n-dodecane system. Solvent Extr. Ion Exch. 2001, 
+19, 91-103 
+2. Sasaki, Y.; Sugo, Y.; Morita, K.; Nash, K.L. The effect of alkyl substituents on actinide and lanthanide 
+extraction by diglycolamide compounds. Solvent Extr. Ion Exch. 2015, 33, 625-641. 
+3. Ansari, S.A.; Pathak, P.N.; Mohapatra, P.K.; Manchanda, V.K.  Chemistry of diglycolamides: 
+Promising extractants for actinide partitioning. Chem. Rev. 2012, 112, 1751-1772. 
+4. Sasaki, Y.; Sugo, Y.; Suzuki, S.; Tachimori, S. The novel extractants, diglycolamides, for the 
+extraction of lanthanides and actinides in HNO3–n-dodecane system. Solvent Extr. Ion Exch. 2001, 
+19, 91-103. 
+5. Mathur, J.N.; Murali, M.S.; Nash, K.L. Actinide partitioning – a review. Solvent Extr. Ion Exch. 2001, 
+19, 357-390. 
+6. Ravi, J.; Prathibha, T;  Venkatesan, K.A.; Antony, M.P.; Srinivasan, T.G.; Rao, P.V.  Third phase 
+formation of neodymium (III) and nitric acid in unsymmetrical N,N-di-2-ethylhexyl-N′,N′-
+dioctyldiglycolamide. Sep. Purif. Technol. 2012, 85, 96-100. 
+7. Deepika, P;  Sabharwal, K.N.;  Srinivasan, T.G.;  Vasudeva Rao, P.R. Studies on the use of N, N, N′, 
+N′-tetra (2-ethylhexyl) diglycolamide (TEHDGA) for actinide partitioning II: Investigation on radiolytic 
+stability. Solvent Extr. Ion Exch. 2011, 29, 230-246. 
+8. Gujar, R.; Ansari, S.A.; Bhattacharyya, A; Mohapatra, P.K.; Kanekar, A.; Pathak, P.N.; Manchanda, 
+V.K.  Studies on the radiolytic stability of N, N, N′, N′-tetra-2-ethylhexyl diglycolamide in n-dodecane 
+solution containing different phase modifiers. J. Radioanal. Nucl. Chem. 2011, 288, 621-627. 
+9. Sharma, J.N.; Ruhela, R.; Singh, K.K.;  Kumar, M.; Janardhanan, C.; Achutan, P.V.;  Manohar, S.; 
+Wattal, P.K.; Suri, A.K. Studies on hydrolysis and radiolysis of tetra (2-ethylhexyl) diglycolamide 
+(TEHDGA)/isodecyl alcohol/n-dodecane solvent system. Radiochim. Acta. 2010, 98, 485-491. 
+10. Sugo, Y.; Sasaki, Y.; Tachimori, S. Studies on hydrolysis and radiolysis of N, N, N′, N′-tetraoctyl-3-
+oxapentane-1, 5-diamide. Radiochim. Acta. 2002, 90, 161-165. 
+
+25 
+ 
+11. Yaita, T.; Herlinger, A. W.; Thiyagarajan, P.; Jensen, M. P. Influence of extractant aggregation on the 
+extraction of trivalent f‐element cations by a tetraalkyldiglycolamide. Solvent Extr. Ion Exch. 2004, 22, 
+553-571. 
+12. Prathibha, T.; Venkatesan, K. A.; Antony, M. P. Comparison in the aggregation behaviour of amide 
+extractant systems by dynamic light scattering and ATR-FTIR spectroscopy. Colloids Surf. A. 2018, 
+538, 651-660. 
+13. Jensen, M.P.; Yaita, T.; Chiarizia, R. Reverse-micelle formation in the partitioning of trivalent f-
+element cations by biphasic systems containing a tetraalkyldiglycolamide. Langmuir. 2007, 234, 
+4765-4774. 
+14.  Gonca, E. Metallo-porphyrazines with eight [5-thiopentyl 3, 4, 5-tris (benzyloxy) benzoate] groups: 
+Synthesis, characterization, aggregation, and solubility behavior. J. Mol. Struct. 2017, 1130, 10-18. 
+15. Nave, 
+S.; 
+Modolo, 
+G.; 
+Madic, 
+C.; 
+Testard, 
+F. 
+Aggregation 
+properties 
+of 
+N,N,N′, 
+N′‐tetraoctyl‐3‐oxapentanediamide (TODGA) in n‐dodecane. Solvent Extr. Ion Exch.  2004, 22, 527. 
+16. Pathak, P. N.; Ansari, S. A.; Kumar, S., Tomar, B. S.; Manchanda, Dynamic light scattering study on 
+the aggregation behaviour of N, N, N′, N′-tetraoctyl diglycolamide (TODGA) and its correlation with 
+the extraction behaviour of metal ions. J. Colloid Interface Sci. 2010, 342, 114-118. 
+17. Swami, K.R.;  Suneesh, A.S.; Kumaresan, R.; Venkatesan, K.A.; Antony, M.P. Dynamic light 
+scattering and FTIR spectroscopic investigations on the reverse micelles produced during the 
+extraction of Nd (III) and nitric acid in tetra ethylhexyl diglycolamide. ChemistrySelect. 2017, 2, 
+11177-11186. 
+18. Campbell, E.L.;  Holfeltz, V.E.; Hall, G.B.; Nash, K.L.; Lumetta, G.J.; Levitskaia, T.G. Nitric Acid and 
+Water Extraction by T2EHDGA in n-Dodecane. Solvent Extr. Ion Exch. 2017, 35, 586-603. 
+19. Erlinger, C.; Belloni, L.; Zemb, T; Madic, C. Attractive interactions between reverse aggregates and 
+phase separation in concentrated malonamide extractant solutions. Langmuir. 1999, 15, 2290-2300. 
+20. Berthon, L.; Martinet, L.; Testard, F.; Madic, C.; Zemb, T. Solvent penetration and sterical stabilization 
+of reverse aggregates based on the DIAMEX process extracting molecules: Consequences for the 
+third phase formation. Solvent Extr. Ion Exch. 2007, 25, 545-576. 
+
+26 
+ 
+21. Deepika, P.; Sabharwal, K.N.;  Srinivasan, T.G.;  Vasudeva Rao, P.R. Studies on the use of N, N, N, 
+N-tetra(2-ethylhexyl) diglycolamide (TEHDGA) for actinide partitioning. I: Investigation on third-phase 
+formation and extraction behavior. Solvent Extr. Ion Exch. 2010, 28,184-201 
+22. Tachimori, S.; Sasaki, Y.; Suzuki, S. I. Modification of TODGA-n-dodecane solvent with a monoamide 
+for high loading of lanthanides (III) and actinides (III). Solvent Extr. Ion Exch. 2002, 20, 687. 
+23. Gujar, R.B.; Ansari, S.A.; Bhattacharyya, A.; Kanekar, A.S.; Pathak, P.N.; Mohapatra, P.K.; 
+Manchanda, V.K. Radiolytic stability of N, N, N′, N′-tetraoctyl diglycolamide (TODGA) in the presence 
+of phase modifiers dissolved in n-dodecane. Solvent Extr. Ion Exch. 2012, 30, 278-290. 
+24. Swami, K.R.; Venkatesan, K.A.; Antony, M.P. Aggregation behavior of alkyldiglycolamides in n-
+dodecane medium during the extraction of Nd (III) and nitric acid. Ind. Eng. Chem. Res. 2018, 57, 
+13490-13497. 
+25. Pinder, D. N.; Ueleni, T.; Lewis. J. A.  Comparison of diffusion coefficients obtained from ternary 
+polymer solutions using dynamic light scattering and ultra centrifugation. J. Mol. Struct. 1996, 383, 
+107-115.  
+26. Hassan, P.A.; Rana, S.; Verma, G. Making sense of Brownian motion: colloid characterization by 
+dynamic light scattering. Langmuir. 2014, 31, 3-12.  
+27. Song Y.; Dai, L. L. The shear viscosities of common water models by non-equilibrium molecular 
+dynamics simulations. Mol. Simul. 2010, 36, 560–567. 
+28. Cornell W. D.; Cieplak, P.; I.Bayly, C; Gould, I. R.; Merz, K. M.; Ferguson, D. M.; Spellmeyer, D. C.; 
+Fox, T.; Caldwell, J. W.; Kollman, P. A. A 2nd generation Force –Field for the Simulation of Proteins, 
+Nucleic-Acids and Organic Molecules. J. Am. Chem. Soc. 1995, 117, 5179 – 5197. 
+29. Becke, A.D. Density-Functional Exchange-Energy Approximation with Correct Asymptotic Behavior. 
+Phys. Rev. A. 1988, 38, 3098-3100. 
+30.  Lee, C.; Yang, W; Parr, R.G. Development of the Colle–Salvetti correlation-energy formula into a 
+functional of the electron density. Phys. Rev. B. 1988, 37, 785–789.  
+31. Vosko, S. H; Wilk, L ; Nusair,  M. Accurate spin-dependent electron liquid correlation energies for 
+local spin density calculations: a critical analysis. Can. J. Phys. 1980, 58, 1200–121. 
+
+27 
+ 
+32.  Florian, W;    Ahlrichs, R. Balanced basis sets of split valence, triple zeta valence and quadruple 
+zeta valence quality for H to Rn: Design and assessment of accuracy. Phys. Chem. Chem. Phys. 
+2005, 7, 3297-3305. 
+33. Ahlrichs, R.; Bar, M.; Haser, M.; Horn, H.; Kolmel, C. Electronic structure calculations on workstation 
+computers: The program system turbomole. Chem. Phys. Lett. 1989, 162, 165-169. 
+34. Mark, J.; Abraham, M.J.;  Gready, J. E. Optimization of parameters for molecular dynamics 
+simulation using smooth particle-mesh Ewald in GROMACS 4.5. J. Comput. Chem. 2011, 32, 2031-
+2040. 
+35. Luty, B. A.; Davis, M. E.; Tironi, I.G.; van Gunsteren, W. F. A Comparison of Particle-Particle, 
+Particle-Mesh and Ewald Methods for Calculating Electrostatic Interactions in Periodic Molecular 
+Systems. J. Mol. Simul. 1994, 14, 11-20. 
+36. Toukmaji, A.Y.; Broad, J.A.; Ewald summation techniques in perspective: a survey Computer 
+Physics Communications. Phys. Commun.1996, 95, 73-92. 
+37. Lindahl, E.; Hess, B.; van der Spoel, D. GROMACS 3.0: a package for molecular simulation and 
+trajectory analysis. J. Mol. Model. 2001, 7, 306–317. 
+38. Pronk, S.; Pall, S.; Schulz, R.;  Larsson, P.;  Bjelkmar, P.;  Apostolov, R.; Shirts, M. R.; Smith, J. C.; 
+Kasson, P. M.; van der Spoel, D.; Hess, B.; Lindahl, E. GROMACS 4.5: a high-throughput and highly 
+parallel open source molecular simulation toolkit. Bioinformatics. 2013, 29, 845-854. 
+39. van der Spoel, D.; Lindahl, E.;  Hess, B.; Groenhof, G.; Mark, A.E.; Berendsen, H.J. GROMACS: 
+Fast, Flexible, and Free. J. Comput. Chem.2005, 26, 1701−1718. 
+40. Abraham, M.; Hess, B.; van der Spoel, D.; Lindahl, E. USER MANUAL Version 5.0.7. The 
+GROMACS development teams at the Royal Institute of Technology and Uppsala University, 
+Sweden. 2015. 
+41. Berendsen, H. J. C.; Postma, J. P. M.; van Gunsteren, W. F.; DiNola, A.; Haak, J. R.  Molecular-
+Dynamics with Coupling to an External Bath. J. Chem. Phys. 1984, 81, 3684–3690 
+42. Parrinello, M; Rahman, A. Strain fluctuations and elastic constants. J. Chem. Phys. 1982, 76, 2662-
+2666. 
+
+28 
+ 
+ 
+43. Bell, K.; Geist, A.; McLachlan, F.; Modolo, G.; Taylor, R.; Wilden, A. Nitric Acid Extraction into 
+TODGA. Procedia Chem. 2012,  7, 152–159 
+44. Shamay, E.S.; Buch, V.; Parrinello, M.; Richmond, G.L. At the water’s edge: nitric acid as a weak 
+acid. J. Am. Chem. Soc. 2007, 129, 12910–12911. 
+45. Singh, M.B.; Patil, S.R.; Lohi, A.A.; Gaikar, V.G. Insight into nitric acid extraction and aggregation of 
+N,N,N’,N’-Tetraoctyl diglycolamide (TODGA) in organic solutions by molecular dynamics 
+simulation. Sep. Sci. Technol. 2018, 53, 1361-1371. 
+ 
+
+Research Highlights 
+ 
+• 
+The extraction behaviour of nitric acid in alkyldiglycolamides dissolved in n-paraffins  
+• 
+The alkyl group in diglycolamide and n-paraffins varied.  
+• 
+The aggregation behaviour of organic phase probed by dynamic light scattering 
+• 
+The aggregation behaviour was validated by MD simulation and pair correlation function 
+• 
+Diglycolamides with longer alkyl chain length does not produce aggregates  
+
+Author Contribution Statement 
+ 
+K. Rama Swami: Conceptualization, Investigation, Data Curation, Validation, Draft preparation and editing  
+K.A. Venkatesan: Conceptualization, Supervision, Writing and reviewing, Project administration 
+Pooja Sahu: Methodology, Investigation, Formal Analysis 
+Sk. Musharaf Ali: Methodology, Investigation, Formal Analysis, Data Curation, Validation, Writing and 
+reviewing 
+ 
+
+Declaration of interests 
+ 
+×The authors declare that they have no known competing financial interests or personal relationships 
+that could have appeared to influence the work reported in this paper. 
+ 
+☐The authors declare the following financial interests/personal relationships which may be considered 
+as potential competing interests:  
+ 
+ 
+ 
+ 
+ 
+NIL. 

@@ -1,0 +1,41 @@
+Accepted Manuscript
+ 
+28 
+Table 2 Masking Effect of Am and Pu for Different Hydrophilic DGA Compounds 
+Hydrophilic 
+DGA 
+D values 
+ 
+ 
+Concentration/ 
+mM 
+Am(III) 
+Do/D(Am) 
+Pu(IV)  
+Do/D(Pu) 
+None (Do) 
+0.7 
+ 
+1.9 
+ 
+1 
+mM 
+TMDGA 
+0.46 
+ 1.5 
+0.38 
+ 5.0 
+1 
+mM 
+TEDGA  
+0.20 
+ 3.5 
+0.035 
+ 54 
+1 mM TPDGA 0.26 
+ 2.7 
+0.059 
+ 32 
+Conditions: organic phase, 0.2 M TODGA/n-dodecane; aqueous phase, hydrophilic DGA in 0.24 
+M HNO3. 
+Downloaded by [University of Nebraska, Lincoln] at 06:38 19 September 2015 

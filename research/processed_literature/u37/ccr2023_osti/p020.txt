@@ -1,0 +1,111 @@
+20 
+ 
+Methylating the backbone of TODGA (Me2-TODGA), allowed Wilden et al. to study the effects of additional 
+1 
+steric interactions on interactions with outer-sphere nitrates.[106] In a [Ln(cis-Me2-TODGA)3](NO3)3 complex, 
+2 
+the HOMO is composed of only p-orbitals on oxygen atoms of outer-sphere nitrate molecules.[106] This suggests 
+3 
+that the arrangement of nitrate molecules and interactions in the outer-sphere drive stability of Ln-DGA 
+4 
+complexes. DFT calculations for [Ln(TEDGA)3](NO3)3 and [Ln(TEDGA)3]Cl3 complexes, found the repulsion 
+5 
+between either chloride or nitrate molecules and TODGA increases across the 4f period pushing the anions 
+6 
+further away from Ln3+.[59] This results from a higher charge density for the Ln-DGA complex for harder, heavy 
+7 
+Ln3+ with smaller ionic radii, where solutes are repelled. In this case, there is a larger distance between heavy 
+8 
+Ln3+ and co-extracted outer-sphere anions where the polar surfaces of either Cl- or NO3- are more exposed 
+9 
+allowing interactions with outer-sphere H2O molecules.[11,59] Brigham et al. evaluated the energies of the 
+10 
+hydrogen bonding interactions with [Ln(TEDGA)3](NO3)3 and [Ln(TEDGA)3]Cl3 complexes.[59] The authors 
+11 
+found small energies of hydrogen bonding interactions, indicating that TODGA and dodecane molecules can 
+12 
+slightly stabilize Cl- and NO3- anions, forming ion-pairing in non-polar solvents.[59] These DFT calculations 
+13 
+have shown that outer-sphere interactions not only stabilize the extracted [Ln(DGA)3]3+ complex, but are the 
+14 
+driving force for the unique Ln selectivity. 
+15 
+ 
+16 
+Further investigations into the extraction mechanism for DGAs following the Hoffmeister series compared the 
+17 
+impact of HNO3 to organic acids (e.g., citric, lactic, malonic, and tartaric). In the aqueous phase, 3 M organic 
+18 
+acids were contacted with 0.2 M TODGA/n-dodecane resulting in regression analysis of log DLn vs. log 
+19 
+[TODGA] of approximately two, suggesting 1:2 Ln:DGA coordination complexes.[76] The trend across the Ln3+ 
+20 
+was similar to that observed with HNO3 but with significantly lower distribution coefficients. This decrease in 
+21 
+distribution coefficients results from ion-pair extraction where Ln3+ were stabilized in the aqueous phase by ion-
+22 
+pairing/complexation with carboxylate groups on the organic acids.[27,76] Of all the organic acids tested, 
+23 
+malonic acid has the most promise as it has higher distribution coefficients and has a relatively linear trend from 
+24 
+La to Tb. Thus, another system was studied involving 0.2 M TODGA/n-dodecane in contact with 1 M malonic 
+25 
+acid and 0.05 M HNO3, where adding even the smallest quantity of HNO3 increases the average number of 
+26 
+TODGA per Ln3+ above three, suggesting coordination complexes with 1:3 and higher (e.g., 1:4) 
+27 
+stoichiometries.[76] From analyzing the extractability with organic acids and comparing that to the extractability 
+28 
+with strong acids, it is evident that the extraction mechanism for Ln3+ by DGAs follows the Hoffmeister series 
+29 
+where organic acids < Cl- < NO3- < FeCl4- ~ BiCl4- < ClO4-. These results suggest that the extraction mechanism 
+30 
+is dependent upon the anion’s charge-to-surface ratio or “softness” in encouraging interactions with Ln-DGA 
+31 
+complex by situating in extractant cavities and maintaining the H2O hydrogen bonding network.  
+32 
+ 
+33 
+Although there is no evidence for the co-extracted solutes (nitrate, chloride, and perchlorate anions) participating 
+34 
+within the inner-sphere of Ln, their role in outer-sphere effects via hydrogen bonding interactions plays a 
+35 
+significant role. The changes in hydration energy across the Hoffmeister series suggests that the ability for an 
+36 
+anion to either promote or inhibit hydrogen bonding interactions, directly effects the distribution ratio of Ln. 
+37 
+Therefore, interactions occurring in the outer-sphere of the Ln complex are driving the extraction of Ln by DGAs. 
+38 
+ 
+39 
+2.2.4 
+Importance of H+ in Speciation 
+40 
+ 
+41 
+In addition to determining the importance of the counter-anion in extraction and the molecular structure, the role 
+42 
+of the counter-cation, H+, was determined through comparison of acidic (HNO3) to neutral (NaNO3) media. An 
+43 
+increase in the distribution coefficients of Ln3+ in a T2EHDGA/n-dodecane system were observed for HNO3 
+44 
+when compared to NaNO3.[78] This suggests HNO3 participates and/or facilitates the formation of the extracted 
+45 
+Ln3+ T2EHDGA complex. The importance of HNO3 in the system was further supported by measuring the 
+46 
+distribution ratios of Eu3+ in the presence of either 2.5 M HNO3 or 2 M NaNO3 in contact with 0.1 M 
+47 
+T2EHDGA/n-dodecane, where a drop by more than two orders of magnitude was observed when switching the 
+48 
+counter cation from H+ in HNO3 to Na+ in NaNO3.[29] The selectivity of T2EHDGA for HNO3 instead of NaNO3 
+49 
+indicates that the solvating extractant is selective towards the nitrate source in the system and that HNO3 is vital 
+50 
+for pre-organization of the supramolecular extractant structure (presumably through hydrogen-bonding 
+51 
+associations that are not possible with Na+) involved in Eu3+ extraction.[29,44,83,85] As previously discussed, the 
+52 
+extraction mechanism appears to change after the concentration of HNO3 exceeds 1 M, as evident by the hyper-
+53 
+stoichiometric nitrate dependence for the extraction of Eu3+.[29] Increasing the system’s acidity results in more 
+54 

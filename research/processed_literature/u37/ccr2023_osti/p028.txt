@@ -1,0 +1,91 @@
+28 
+ 
+2.4.1 
+Alcohols and Ketones 
+1 
+ 
+2 
+In these DGA systems, 1-octanol is of particular interest as its long octyl chain enables solubility of DGAs in 
+3 
+addition to being a hydrogen bond donor. The ability for 1-alcohols to be a hydrogen bond donor is important in 
+4 
+DGA systems as H+ enhance Ln3+ extraction. This suggests that in the presence of 1-alcohols, there should be an 
+5 
+increase in distribution ratios. A regression analysis was performed for log DEu vs. log [TODGA] resulting in 2.48 
+6 
+TODGA molecules per Eu and an extracted 1:3 Eu:TODGA complex.[81] Similarly, the regression analysis for 
+7 
+log DEu vs. log [HNO3] resulted in two nitrate molecules per DGA. The mixture of HNO3 with NaNO3 
+8 
+maintaining a constant nitrate concentration of 3 M, resulted in zero dependence on the concentration of HNO3. 
+9 
+These results suggest that 1-octanol is not sensitive to the nitrate source and has similar DEu under both 
+10 
+conditions. This contrasts with the observation without 1-alcohol, where extraction of Ln in DGA systems is 
+11 
+sensitive to the nitrate source, as DGAs are hydrogen bond acceptors. Replacing the HNO3 with solely NaNO3, 
+12 
+resulted in a slight decrease in the number of TODGA per Eu, forming an average of a 1:2 complex. The 
+13 
+mechanism for Eu3+ extraction by TODGA/1-octanol is hypothesized to be an ion-dipole extraction, strongly 
+14 
+dependent on the ionic strength, elevating DEu at higher concentrations. The ability for Eu3+ to be highly extracted 
+15 
+by 1-octanol results from the hydrogen bond donors readily available, preventing the dependence on co-extracted 
+16 
+H+ for large distribution coefficients. Instead, larger distribution coefficients are a function of nitrate 
+17 
+concentration in the system. 
+18 
+ 
+19 
+In addition to understanding the impact of 1-octanol on the Ln-DGA extracted complex, the alkyl chain length of 
+20 
+1-alcohol has been varied with diluents from 1-pentanol to 1-decanol. For TODGA/1-alcohol in contact with 4 M 
+21 
+HNO3 resulted in little to no change across the varying 1-alcohol alkyl chain length, forming an average of 1:2 to 
+22 
+1:3 Eu:TODGA complexes.[2] A 1:2 Ln-DGA complex was observed with Nd3+ forming a similar Ln-DGA 
+23 
+speciation as Eu3+. [103] Similar results were obtained for TODGA in 2-alcohol and 2-ketone. [2] These results 
+24 
+are shown in Figure 17, where it can be observed that the Ln-DGA complexes in polar diluents have less TODGA 
+25 
+molecules involved than in n-alkane diluents, forming an average of 1:3 to 1:4 Eu:TODGA complexes. In alkane 
+26 
+diluents there was a dependence on the alkyl chain length, with the largest number of TODGA molecules per Eu 
+27 
+occurring for heptane and octane at 3.7. The number of DGAs per Ln are lower in systems with polar diluents 
+28 
+than with alkane diluents, stemming from the ability for select polar diluents to interact with the co-extracted 
+29 
+polar solutes.[2]  
+30 
+ 
+31 
+ 
+Figure 17. Average extractant numbers from the slope of log DEu
+vs. log [TODGA] for 0.02 M TODGA/diluent in contact with 4 
+M HNO3 and tracer Eu3+. The alkyl chain lengths on the diluents 
+were varied from 5-10 for each class of diluents tested. [2] 
+ 
+5
+6
+7
+8
+9
+10
+Diluent Carbon Chain Length
+2.6
+2.8
+3
+3.2
+3.4
+3.6
+3.8
+Number of TODGA per Ln
+log DEu vs. log [TODGA]
+1-alcohol
+2-alcohol
+2-ketone
+alkane

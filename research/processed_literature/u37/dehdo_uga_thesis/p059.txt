@@ -1,0 +1,30 @@
+ 
+ Chapter 1 
+ 
+25
+However, the distribution ratios of trivalent actinides are low in the DIAMEX 
+solvents, therefore, high concentration of extractant (0.5 M-1 M) needs to be employed for 
+the actinide partitioning. The use of excess concentration of extractant causes the co-
+extraction of many undesirable metal ions, and complicates the extraction and stripping 
+behavior of actinides [39,40].  
+To further increase the extraction efficiency of completely incinerable diamide based 
+extractants, a new class of extractants called diglycolamides (DGAs), with an introduction of 
+etheric oxygen between two amide groups was synthesized [41-44]. DGAs are N,N,N’,N’-
+alkyl derivatives of 3-oxapentane-1,5 diamides containing three oxygen donor atoms for 
+complexation with the metal ions, and hence act as tridentate ligands (figure 1.4). Sasaki et 
+al., [41] synthesized and studied the physico-chemical and extraction properties of various 
+DGAs. It was realized that the properties of DGAs strongly depend on the nature of alkyl 
+groups attached to amidic nitrogen atom. Among the various DGAs studied, the octyl based 
+N,N,N’,N’-tetraoctyl diglycolamide (TODGA) has shown promising nature for partitioning of 
+MAs [46-53]. Later studies on its isomer, N,N,N’,N’-tetra-2-ethylhexyl diglycolamide 
+(TEHDGA) showed that it is  also a promising extractant for MA partitioning from HLLW 
+[54-57]. Extensive studies on these DGAs proved that the DGAs aggregate in n-dodecane to 
+form reverse micelles, above 0.7 M nitric acid and enhance the extraction of trivalent f-
+elements [58-62]. Among these two symmetrical DGAs, TODGA showed higher extraction 
+affinity towards trivalent actinides over the TEHDGA [46,63]. This was explained based on 
+basicity differences and variation in the extent of aggregation [63-66]. 
+However, the diglycolamides, TODGA and TEHDGA also suffer from a few 
+limitations. Their solutions in n-dodecane form third phase during the extraction of trivalent 
+metal ions from nitric acid medium. A 0.1 M TODGA/n-dodecane solution formed third 
+phase when the Nd(III) concentration more than 8 mM in 3 M nitric acid medium with an 
+LOC of 6.4 mM [67,68]. The concentration of An(III) and Ln(III) in the HLLW varies from 

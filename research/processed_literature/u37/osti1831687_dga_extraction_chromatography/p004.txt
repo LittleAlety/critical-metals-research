@@ -1,0 +1,24 @@
+4
+iminodiacetic acid (IDA), [14] all of which have been incorporated onto varying solid supports. 
+Limitations associated with operational pH range, material regeneration, and expensive elution 
+solvents hinder the applicability of such methodology. [15] To address these constraints and 
+improve cost feasibility, DGA-impregnated resins offer a low-cost/low-maintenance solution. 
+DGAs extract lanthanides on an “anion swing” basis, where REE extraction is favored by a high 
+concentration of anions [16] and stripping by a low concentration of anions. Thus, commercially 
+available reagents such as hydrochloric acid can be utilized to reduce operational expenses. 
+Additionally, commercially available unfunctionalized porous polystyrene divinyl benzene (PS-
+DVB) resin beads can be used as the solid support substrate for the DGAs, unlike the biopolymer 
+supports referenced earlier with cross-linked chelating ligands that often requires elaborate 
+synthesis. Such advantageous factors make EXC DGA resins attractive alternatives to more 
+traditional ion-exchange alternatives.
+The DGA-EXC approach incorporates the advantages of REE selectivity without having to 
+provide for the necessity in solvent extraction to make and break liquid-liquid dispersions.  
+Problems with dispersions that are avoided include entrainment losses, slow phase 
+disengagement, crud, and third-phase formation, not to mention equipment costs for mixing and 
+settling.  One chemical feature that could be adopted from industrial solvent extraction 
+techniques is the use of fully saturated loading conditions to selectively elute and facilitate REE 
+separation, sometimes known as the "crowding effect". [17] To fully enhance the separation and 
+selectivity of this methodology and adapt it to EXC requires a further understanding of the 
+extraction stoichiometry and nature of the coordination of the DGA-REE interaction as a 
+function of loading. DGA sorbent-capacity studies have been performed, postulating that the 
+extracted metal-ligand complex can be forced to adopt a stoichiometric ratio of one mole of 

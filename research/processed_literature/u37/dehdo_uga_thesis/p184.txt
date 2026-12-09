@@ -1,0 +1,34 @@
+Chapter 5 
+150 
+ 
+concentrations. As the dissociation of the acidic extractant decreases with increase in the 
+concentration of nitric acid, the involvement of HDEHDGA for extraction also decreases. 
+ 
+Figure 5.6. Variation in the DAm(III) in a solution of HDEHDGA -0.1 M D3DODGA/n-
+dodecane with HDEHDGA concentration at 298 K. Aqueous phase: HNO3 spiked with 
+241Am tracer. Organic to aqueous phase ratio=1:1. 
+ 
+ 
+5.3.4. Extraction mechanism- Effect of D3DODGA 
+The dependence of Am(III) and Eu(III) extraction on D3DODGA was also 
+investigated at different nitric acid concentrations. The variation in the DAm(III) and DEu(III) as a 
+function of D3DODGA concentration in a solution of 0.05 M HDEHDGA- D3DODGA/n-
+dodecane is shown in figure 5.7. At 0.5 M nitric acid concentration, it is observed that the D 
+of both these metal ions increase with increase in the concentration of D3DODGA. Linear 
+regression of the extraction data yields a slope of 2, indicating the involvement of two 
+molecules of D3DODGA for extraction. In the absence of the acidic extractant, a slope of 3 
+0.01
+0.1
+1E-3
+0.01
+0.1
+1
+10
+100
+DAm(III)
+[HDEHDGA]/ M
+ 0.001 M HNO3
+ 0.01 M HNO3
+ 0.1 M HNO3
+ 0.5 M HNO3
+ 1.0 M HNO3
