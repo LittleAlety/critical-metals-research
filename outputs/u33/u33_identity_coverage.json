@@ -1,0 +1,763 @@
+{
+  "n": 93,
+  "status": {
+    "UNRESOLVED_STRUCTURAL": 93
+  },
+  "smiles": 0,
+  "paired": 70,
+  "multiRef": 11,
+  "rows": 1202,
+  "pairs": 6170,
+  "queue": [
+    {
+      "id": "ECFP_10f304e9b0f0",
+      "n_rows": 122,
+      "n_pairs": 506,
+      "n_references": 5,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_2cc4afc0a4c5",
+      "n_rows": 79,
+      "n_pairs": 483,
+      "n_references": 3,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_ec1adc5f521d",
+      "n_rows": 22,
+      "n_pairs": 112,
+      "n_references": 3,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_b4d9bf7bebe7",
+      "n_rows": 17,
+      "n_pairs": 81,
+      "n_references": 3,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_8f7d6a30323c",
+      "n_rows": 28,
+      "n_pairs": 169,
+      "n_references": 2,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_169d7fb5388a",
+      "n_rows": 15,
+      "n_pairs": 91,
+      "n_references": 2,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_d8b3227aa2cf",
+      "n_rows": 15,
+      "n_pairs": 91,
+      "n_references": 2,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_d5ee6bfc1e67",
+      "n_rows": 14,
+      "n_pairs": 78,
+      "n_references": 2,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_a7761b4b006f",
+      "n_rows": 17,
+      "n_pairs": 41,
+      "n_references": 2,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_704e8a2a4f49",
+      "n_rows": 9,
+      "n_pairs": 7,
+      "n_references": 2,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_d00d7c68ce41",
+      "n_rows": 6,
+      "n_pairs": 4,
+      "n_references": 2,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_dc2bf8764570",
+      "n_rows": 70,
+      "n_pairs": 455,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_3cef1f35f682",
+      "n_rows": 28,
+      "n_pairs": 182,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_591b13861851",
+      "n_rows": 28,
+      "n_pairs": 182,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_647ad106e181",
+      "n_rows": 28,
+      "n_pairs": 182,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_b030b0c95421",
+      "n_rows": 23,
+      "n_pairs": 127,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_30e757a34f85",
+      "n_rows": 21,
+      "n_pairs": 112,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_04db80cf2fe1",
+      "n_rows": 14,
+      "n_pairs": 91,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_187871b68fa3",
+      "n_rows": 14,
+      "n_pairs": 91,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_467d4af6a456",
+      "n_rows": 14,
+      "n_pairs": 91,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_483254d904d5",
+      "n_rows": 14,
+      "n_pairs": 91,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_4bc33c7f1ea1",
+      "n_rows": 14,
+      "n_pairs": 91,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_5327a5fa0c62",
+      "n_rows": 14,
+      "n_pairs": 91,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_55f1fea19cb6",
+      "n_rows": 14,
+      "n_pairs": 91,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_68c946332fe8",
+      "n_rows": 14,
+      "n_pairs": 91,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_6ac17aa3f15c",
+      "n_rows": 14,
+      "n_pairs": 91,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_6dc656433c34",
+      "n_rows": 14,
+      "n_pairs": 91,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_6f0ac749e830",
+      "n_rows": 14,
+      "n_pairs": 91,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_7b52f68dedd6",
+      "n_rows": 14,
+      "n_pairs": 91,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_7d2a6b0f256b",
+      "n_rows": 14,
+      "n_pairs": 91,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_7ea920421b75",
+      "n_rows": 14,
+      "n_pairs": 91,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_8a4cafe5b89e",
+      "n_rows": 14,
+      "n_pairs": 91,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_974db47a962e",
+      "n_rows": 14,
+      "n_pairs": 91,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_98a653c3ee9f",
+      "n_rows": 14,
+      "n_pairs": 91,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_9de4aacda88e",
+      "n_rows": 14,
+      "n_pairs": 91,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_b165500332ce",
+      "n_rows": 14,
+      "n_pairs": 91,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_b7d005b8c52c",
+      "n_rows": 14,
+      "n_pairs": 91,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_c2a019491cd5",
+      "n_rows": 14,
+      "n_pairs": 91,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_c344b78f8c3a",
+      "n_rows": 14,
+      "n_pairs": 91,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_c4bdaea93517",
+      "n_rows": 14,
+      "n_pairs": 91,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_d319e1e9ebc6",
+      "n_rows": 14,
+      "n_pairs": 91,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_d9a3b665a7a6",
+      "n_rows": 14,
+      "n_pairs": 91,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_dae0c1427494",
+      "n_rows": 14,
+      "n_pairs": 91,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_e32837e3cbc9",
+      "n_rows": 14,
+      "n_pairs": 91,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_ed8887c3f199",
+      "n_rows": 14,
+      "n_pairs": 91,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_f2bed72f0f3b",
+      "n_rows": 14,
+      "n_pairs": 91,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_fe8eabd1c9be",
+      "n_rows": 14,
+      "n_pairs": 91,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_e117ee569efe",
+      "n_rows": 13,
+      "n_pairs": 78,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_61e0683f847f",
+      "n_rows": 10,
+      "n_pairs": 45,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_438a8b110d3c",
+      "n_rows": 18,
+      "n_pairs": 36,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_5e2f48e08b9f",
+      "n_rows": 9,
+      "n_pairs": 36,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_9a1456964da4",
+      "n_rows": 9,
+      "n_pairs": 36,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_f8001341509a",
+      "n_rows": 18,
+      "n_pairs": 36,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_1e2d16e95cb8",
+      "n_rows": 8,
+      "n_pairs": 28,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_2e017f70d926",
+      "n_rows": 8,
+      "n_pairs": 28,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_8f5c3b0cb6fc",
+      "n_rows": 8,
+      "n_pairs": 28,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_becd5b47f834",
+      "n_rows": 8,
+      "n_pairs": 28,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_dd99c5137758",
+      "n_rows": 8,
+      "n_pairs": 28,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_17453cebc990",
+      "n_rows": 24,
+      "n_pairs": 24,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_babeac8363a4",
+      "n_rows": 7,
+      "n_pairs": 21,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_a8a7126d425d",
+      "n_rows": 10,
+      "n_pairs": 20,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_2d885ccce057",
+      "n_rows": 5,
+      "n_pairs": 10,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_3a2e8d8d77df",
+      "n_rows": 5,
+      "n_pairs": 10,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_6951d1d7c90b",
+      "n_rows": 5,
+      "n_pairs": 10,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_9f5b8309626e",
+      "n_rows": 5,
+      "n_pairs": 10,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_e227406215f0",
+      "n_rows": 5,
+      "n_pairs": 10,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_4f0f375f029f",
+      "n_rows": 4,
+      "n_pairs": 6,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_1524e400a2d5",
+      "n_rows": 3,
+      "n_pairs": 3,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_8f1c876953a9",
+      "n_rows": 3,
+      "n_pairs": 3,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_b0fe0a12d8d0",
+      "n_rows": 3,
+      "n_pairs": 3,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_03bb325de96b",
+      "n_rows": 1,
+      "n_pairs": 0,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_20919f1f7b2d",
+      "n_rows": 2,
+      "n_pairs": 0,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_2c66a13ec71f",
+      "n_rows": 1,
+      "n_pairs": 0,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_31f9e763323d",
+      "n_rows": 3,
+      "n_pairs": 0,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_433139e2c095",
+      "n_rows": 1,
+      "n_pairs": 0,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_4c3f13f76a0e",
+      "n_rows": 2,
+      "n_pairs": 0,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_5ac12dcbece2",
+      "n_rows": 1,
+      "n_pairs": 0,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_6fbd160bf180",
+      "n_rows": 1,
+      "n_pairs": 0,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_708565581ca5",
+      "n_rows": 3,
+      "n_pairs": 0,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_73892e95e6a5",
+      "n_rows": 1,
+      "n_pairs": 0,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_73bc0612b653",
+      "n_rows": 1,
+      "n_pairs": 0,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_768f9a29ea37",
+      "n_rows": 1,
+      "n_pairs": 0,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_7de3429f1a33",
+      "n_rows": 1,
+      "n_pairs": 0,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_9086a10c6b75",
+      "n_rows": 3,
+      "n_pairs": 0,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_9351a209f948",
+      "n_rows": 1,
+      "n_pairs": 0,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_a9f2bd3d156c",
+      "n_rows": 5,
+      "n_pairs": 0,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_b9610897e7ba",
+      "n_rows": 5,
+      "n_pairs": 0,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_c7eb9d4191b1",
+      "n_rows": 3,
+      "n_pairs": 0,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_dcf5e32e7277",
+      "n_rows": 1,
+      "n_pairs": 0,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_ec4a0fd79041",
+      "n_rows": 2,
+      "n_pairs": 0,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_ed80de2a4c1b",
+      "n_rows": 1,
+      "n_pairs": 0,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_ee8f3151407f",
+      "n_rows": 1,
+      "n_pairs": 0,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    },
+    {
+      "id": "ECFP_f00ad9400dff",
+      "n_rows": 3,
+      "n_pairs": 0,
+      "n_references": 1,
+      "status": "UNRESOLVED_STRUCTURAL",
+      "primary_source_status": "NOT_RECOVERED"
+    }
+  ],
+  "base": "d781c47472d72ed15d265a142965870a206598d4",
+  "input": "outputs/c214/LIGAND_IDENTITY_REGISTRY.csv",
+  "input_blob": "16c3e69a09afc6e0bf2d67e58a06d5e013f8fdc7",
+  "script_commit": "55118b208b077d52396892df1c40937911b1e8f6",
+  "verdict": "BLOCKED_PRIMARY_STRUCTURE_MAPPING",
+  "limits": "Registry census only; NOT_RECOVERED denotes no primary mapping in inspected registry, not exhaustive literature search. Pair counts are registry counts, not Nd/Dy counts or independent experiments. R06 in audit means D16, not p04 extract R06 liposome DOI."
+}
