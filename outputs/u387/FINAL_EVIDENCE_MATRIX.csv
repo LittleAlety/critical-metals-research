@@ -40,3 +40,4 @@ E-35,T5：sigma2/sigma1 = lambda*rho + O(lambda^2)，斜率恰为 1,SUPPORTED,�
 E-36,"T2'': 物理映射 Psi(z,lambda)=z+n*ln x 不是幂律/对数",SUPPORTED,有界性反证,U387_B_ANALYTICAL_COUNTEREXAMPLES.md T2'',强（PROVEN）,"这是""秩升高""逻辑闭合的必经一步"
 E-37,"保持秩1 的 f 恰好是 {仿射, 幂律, 幂律+对数}（完备性）",NOT_IDENTIFIABLE,只证了充分性,U387_B_ANALYTICAL_COUNTEREXAMPLES.md T2',—,"NOT_PROVEN：缺""乘积网格上可分+加性泛函方程连续解分类""定理"
 E-38,负载上界 z <= -ln(1 - n*lambda)（第 2 代，含全 phi 域验证）,SUPPORTED,解析 + 36 格全 phi 域实测,scripts/u387/u387_bound_phi_sweep.py；C-22,强（36/36）,前两代（n*lambda*phi 与 -ln(1-n*lambda*phi)）各仅 56% 有效
+E-39,多金属共享自由配体的竞争求解器：守恒残差 <= 1e-10，竞争使每个金属的 D 下降,SUPPORTED,600 组随机 + 对抗拒绝 + 稀释定律,src/u387/competition.py；tests/u387/test_competition.py,强,不支持异核 M-N 混合配合物；n>4 或金属数>5 直接拒绝而非外推

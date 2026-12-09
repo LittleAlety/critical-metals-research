@@ -285,11 +285,16 @@ Stamberga 是 **14×15**，秩上限 **13**。
 | 成员 | 状态 | 产出 |
 |---|---|---|
 | `u387-math` | **completed** | 21 PROVEN 定理（`U387_B_ANALYTICAL_COUNTEREXAMPLES.md`）|
+| `u387-thermo` | STREAM_CUT（**但产物已落盘**）| `src/u387/competition.py`、`tests/u387/test_competition.py`、`U387_A_COMPETITION_VALIDATION.csv`（600 组测试全 PASS）|
 | `u387-verifier` | QUOTA 限流（第 4 轮未完成）| 两轮审查（盲态 + 对抗 + 复核 V1–V4 + 修复验证）|
 | `u387-writer` | QUOTA 限流 | 统一理论状态、定理登记、失败登记 |
-| `u387-thermo` | STREAM_CUT | **无** |
-| `u387-modeler` | 未完成 | **无** |
-| `u387-data` | 已不在名册 | **无** |
+| `u387-modeler` | 未完成 | **无**（U387-F 未产出）|
+| `u387-data` | 已不在名册 | **无**（U387-E 未产出）|
+
+**★ 更正**：`u387-thermo` 虽以 STREAM_CUT 结束，但**多金属竞争求解器已完整交付**
+（`competition.py` 15.4 KB + `test_competition.py` 19.7 KB + 259 KB 验证数据）。
+Lead 已独立运行其测试：**600 组随机多金属守恒 + 对抗性拒绝 + 稀释定律，全部 PASS**。
+⇒ **U387-A 的 A4 子项实际已完成**，此前误记为"未产出"。
 
 ### 12.2 独立审查的实效（值得记录）
 
@@ -313,7 +318,9 @@ Stamberga 是 **14×15**，秩上限 **13**。
 | 库函数与公式一致性 | 60 抽样，0 不一致 |
 | 守恒残差全域扫描（20000 组） | 最坏 **9.998e-15**，0 超标 |
 | `tests/u387/test_equilibrium.py` | 全部 PASS |
+| `tests/u387/test_competition.py` | **全部 PASS**（600 组多金属守恒）|
 | 10 项必需交付物 | **10/10** |
+| 验收清单 | **39 项：34 PASS / 5 FAIL**（FAIL 均为未产出或网络问题）|
 | `SHA256SUMS` | 107 文件 |
 | 证据矩阵 | 41 条，判定词全合规 |
 
