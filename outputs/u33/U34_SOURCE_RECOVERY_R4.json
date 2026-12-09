@@ -1,0 +1,33 @@
+{
+  "status": "NO_NEW_RAW_2D_ROWS",
+  "checked": "2026-12-09",
+  "records": [
+    {
+      "doi": "10.1039/D5RA06672G",
+      "url": "https://pubs.rsc.org/en/content/articlehtml/2025/ra/d5ra06672g",
+      "finding": "Indexed data-availability section confirms equilibrium ratios at SAFE, SI contains interfacial tension and rate data. Full page unavailable via current browser search. No raw file."
+    },
+    {
+      "doi": "10.1039/D5RA06417A",
+      "url": "https://pubs.rsc.org/en/content/articlelanding/2025/ra/d5ra06417a",
+      "finding": "Indexed landing page confirms 273K SI PDF and article says SI contains equilibrium ratios. Direct landing/HTML access failed in current browser. No raw file."
+    },
+    {
+      "doi": "10.3390/min13060736",
+      "url": "https://www.mdpi.com/2075-163x/13/6/736",
+      "si": "https://www.mdpi.com/article/10.3390/min13060736/s1",
+      "finding": "Primary HTML accessible. Tables S2–S5 separately scan acid, nitrate, proton and TODGA in ionic liquid; S5 fixed 3 M HNO3, S2 fixed 0.01 M TODGA. Distinct ionic-liquid chemistry; no full factorial established. SI link inaccessible in current browser. Candidate one-dimensional independent-group evidence, not a 2D grid."
+    },
+    {
+      "doi": "10.1039/D5GC01707F",
+      "url": "https://pubs.rsc.org/en/content/articlehtml/2025/gc/d5gc01707f",
+      "finding": "Indexed Fig 2 reports three TODGA/decanoic acid eutectic formulations crossed with three acid concentrations. Composition and ligand concentration co-vary; not independent free-ligand axis. Candidate composition-by-acid data only; no extraction of raw numbers."
+    },
+    {
+      "doi": "10.1016/j.seppur.2014.03.005",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S1383586614001476",
+      "finding": "Indexed abstract only; missing page/table/figures not recovered."
+    }
+  ],
+  "admitted": 0
+}
