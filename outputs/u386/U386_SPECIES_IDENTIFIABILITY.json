@@ -1,0 +1,70 @@
+{
+  "real_data_ligand_concentrations": [
+    "0.1"
+  ],
+  "n_ligand_levels": 1,
+  "can_fit_ligand_order": false,
+  "ML2_ML3_coexistence_claimed": false,
+  "why_not": "only one ligand concentration (0.1 M); aL does not vary; K2 and K3 are not separable",
+  "synthetic_recovery": {
+    "span_1x": {
+      "K2_true": 3.0,
+      "K2_fit": -209.51589452605054,
+      "K3_true": 40.0,
+      "K3_fit": 2164.4156851608195,
+      "rel_err_K2": 70.83863150868352,
+      "rel_err_K3": 53.11039212902049,
+      "n_points": 9
+    },
+    "span_5x": {
+      "K2_true": 3.0,
+      "K2_fit": 3.009649421871289,
+      "K3_true": 40.0,
+      "K3_fit": 39.46807844246785,
+      "rel_err_K2": 0.003216473957096344,
+      "rel_err_K3": 0.01329803893830377,
+      "n_points": 9
+    },
+    "span_20x": {
+      "K2_true": 3.0,
+      "K2_fit": 2.970988512889399,
+      "K3_true": 40.0,
+      "K3_fit": 40.30694946824778,
+      "rel_err_K2": 0.009670495703533621,
+      "rel_err_K3": 0.00767373670619449,
+      "n_points": 9
+    }
+  },
+  "models": {
+    "M0": {
+      "expr": "K2*aL^2",
+      "testable": false
+    },
+    "M1": {
+      "expr": "K3*aL^3",
+      "testable": false
+    },
+    "M2": {
+      "expr": "K2*aL^2+K3*aL^3",
+      "testable": false,
+      "requirement": "at least 5-7 ligand concentration levels"
+    },
+    "M3": {
+      "expr": "with acid adduct",
+      "testable": false,
+      "blocker": "acid_loading 100% missing"
+    },
+    "M4": {
+      "expr": "with water adduct",
+      "testable": false,
+      "blocker": "water_loading 100% missing"
+    },
+    "M5": {
+      "expr": "with aggregation",
+      "testable": false,
+      "blocker": "no scattering/spectroscopy data"
+    }
+  },
+  "ligand_mass_balance_note": "At Stamberga conditions (0.1 M ligand, 0.5 mM x14 metals), metal loading consumes <2% of ligand at D~100, so L_total ~ L_free is an acceptable approximation THERE. It fails at low ligand / high metal loading.",
+  "status": "BLOCKED_INSUFFICIENT_COMPARABLE_DATA"
+}

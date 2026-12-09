@@ -1,7 +1,7 @@
 # U386-C Design Matrix Identifiability Analysis
 
 **Date**: 2026-12-09  
-**Agent**: table-extractor (U386-identifiability) · **PLAN U3.86**
+**Agent**: Agent A · PLAN U 3.2
 
 ---
 

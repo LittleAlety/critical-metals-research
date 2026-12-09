@@ -1,0 +1,42 @@
+{
+  "reviewer": "independent-auditor",
+  "model": "aiclub/deepseek-v4.1-flash",
+  "task": "independent recomputation of 5 cross-source double differences",
+  "data_files_read": [
+    "outputs/u37/U37_DISTRIBUTION_MATRIX_WIDE.csv",
+    "PLAN_C/raw/tables/mowafy2014_table1_D_transcribed.csv"
+  ],
+  "RT_kJ_per_mol": 2.478957,
+  "recomputed": {
+    "Nd-Gd": {
+      "stamberga": 3.8529,
+      "mowafy": -2.5345,
+      "sign_relation": "FLIP"
+    },
+    "Sm-Gd": {
+      "stamberga": 3.2307,
+      "mowafy": -1.8504,
+      "sign_relation": "FLIP"
+    },
+    "Eu-Gd": {
+      "stamberga": -3.0424,
+      "mowafy": -0.7068,
+      "sign_relation": "SAME"
+    },
+    "La-Lu": {
+      "stamberga": 4.6863,
+      "mowafy": -0.0354,
+      "sign_relation": "FLIP"
+    },
+    "Nd-Dy": {
+      "stamberga": 5.4797,
+      "mowafy": -1.1853,
+      "sign_relation": "FLIP"
+    }
+  },
+  "n_flip": 4,
+  "my_conclusion": "4/5 pairs show sign flip",
+  "disagreement_with_lead": "NONE",
+  "confidence": "HIGH",
+  "what_i_could_not_check": []
+}

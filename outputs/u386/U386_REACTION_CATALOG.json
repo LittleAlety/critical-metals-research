@@ -1,0 +1,110 @@
+{
+  "reactions": [
+    {
+      "reaction_id": "R1_neutral_DGA_solvation",
+      "mechanism": "中性 DGA 溶剂化（无酸共萃）",
+      "phase": "aq -> org",
+      "element_balanced": true,
+      "charge_balanced": true,
+      "lhs_charge": 0,
+      "rhs_charge": 0,
+      "element_mismatch": "",
+      "ligand_stoich": 3,
+      "status": "BALANCED",
+      "note": "M³⁺ + 3NO₃⁻ + 3L(org) ⇌ M(NO₃)₃·3L(org)。硝酸根随金属进入有机相。"
+    },
+    {
+      "reaction_id": "R2_neutral_DGA_acid_adduct",
+      "mechanism": "中性 DGA 溶剂化 + 1 个 HNO₃ 共萃",
+      "phase": "aq -> org",
+      "element_balanced": true,
+      "charge_balanced": true,
+      "lhs_charge": 0,
+      "rhs_charge": 0,
+      "element_mismatch": "",
+      "ligand_stoich": 3,
+      "status": "BALANCED",
+      "note": "在 3 M HCl/HNO₃ 高酸下常见；但本仓库 acid_loading 缺失，无法定量检验。"
+    },
+    {
+      "reaction_id": "R3_acidic_cation_exchange",
+      "mechanism": "酸性 diglycolamic acid 阳离子交换",
+      "phase": "aq -> org",
+      "element_balanced": true,
+      "charge_balanced": true,
+      "lhs_charge": 3,
+      "rhs_charge": 3,
+      "element_mismatch": "",
+      "ligand_stoich": 3,
+      "status": "BALANCED",
+      "note": "3 个 HL 释放 3 个 H⁺，配体去质子后配位。这是酸性配体的标准机理。"
+    },
+    {
+      "reaction_id": "R4_ML2_pathway",
+      "mechanism": "ML2 路径（2 配体 + 3 硝酸根）",
+      "phase": "aq -> org",
+      "element_balanced": true,
+      "charge_balanced": true,
+      "lhs_charge": 0,
+      "rhs_charge": 0,
+      "element_mismatch": "",
+      "ligand_stoich": 2,
+      "status": "BALANCED",
+      "note": "**配体计量 = 2，与 R1/R2 的 3 不同**。若真存在 ML2 物种，其条件常数与 ML3 路径**量纲不同，不可直接相减**。"
+    }
+  ],
+  "n_balanced": 4,
+  "n_total": 4,
+  "not_formulated": [
+    {
+      "mechanism": "离子对机制（ionic liquid / 阳离子萃取剂）",
+      "reason": "本仓库无任何离子对萃取剂的实验数据；且中性 DGA 的离子对路径需明确哪个离子进入有机相，现有数据无法判定。",
+      "status": "NOT_FORMULATED_NO_EVIDENCE"
+    },
+    {
+      "mechanism": "聚集/反胶束（M5）",
+      "reason": "无散射/光谱/浓度依赖数据（U386-E 已判定）。",
+      "status": "NOT_FORMULATED_NO_EVIDENCE"
+    }
+  ],
+  "ligand_stoich_mismatch": [
+    "R1/R2/R3 (n=3) vs R4 (n=2)"
+  ],
+  "standard_state": "1 M ideal in each phase (declared)",
+  "activity_coefficients_available": false,
+  "can_compute_standard_delta_G": false,
+  "reason": "No activity coefficient data. Only conditional constants K' are obtainable. Delta G standard is NOT computable.",
+  "cycle_closure": [
+    {
+      "cycle": "M³⁺ 水合自由能循环",
+      "closable": false,
+      "note": "无单独水合自由能数据"
+    },
+    {
+      "cycle": "ML3↔ML2 转化循环",
+      "closable": false,
+      "note": "L_free 不可测；配体计量不同"
+    },
+    {
+      "cycle": "HNO₃ 共萃循环",
+      "closable": false,
+      "note": "acid_loading 100% 缺失"
+    },
+    {
+      "cycle": "H₂O 共萃循环",
+      "closable": false,
+      "note": "water_loading 100% 缺失"
+    },
+    {
+      "cycle": "跨介质对照（HCl vs HNO₃）",
+      "closable": false,
+      "note": "C3：酸+稀释剂同时不同"
+    },
+    {
+      "cycle": "已配平的单一反应（R1/R2/R3）",
+      "closable": true,
+      "note": "可写条件平衡式，但无 K 的实测值"
+    }
+  ],
+  "status": "BLOCKED_INSUFFICIENT_COMPARABLE_DATA"
+}
