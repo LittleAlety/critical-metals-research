@@ -1,0 +1,326 @@
+{
+  "doi": "10.1021/acscentsci.8b00223",
+  "url": "https://s3-eu-west-1.amazonaws.com/pstorage-acs-6854636/11984150/oc8b00223_si_001.pdf",
+  "locators": [
+    "S3 Table S1",
+    "S7 Table S4",
+    "S4–S5 methods"
+  ],
+  "provenance": "PDF rendered and table screenshots inspected; byte download failed, no PDF hash; staging only. Previously unresolved in PLAN_U_2_0/week1/BALDWIN_ORTHOGONAL.md; same DOI not new independent replication.",
+  "conditions": {
+    "TODGA_M": 0.25,
+    "diluent": "n-dodecane",
+    "initial_HNO3_M": 0.001,
+    "reported_equilibrium_nitrate_M": 0.5,
+    "T_K": 294.15,
+    "OA": 1,
+    "water_method": "Karl Fischer",
+    "metal_method": "ICP-OES",
+    "reported_relative_uncertainty": 0.02,
+    "uncertainty_type": "estimated; not SE",
+    "blank_water_M": [
+      0.046,
+      0.047
+    ]
+  },
+  "schema": {
+    "M0": "initial aqueous metal M",
+    "Na0": "initial NaNO3 M",
+    "W": "measured organic water M",
+    "M": "measured organic metal M",
+    "N": "reported calculated organic nitrate M",
+    "ratio": "reported derived water per nitrate"
+  },
+  "rows": [
+    {
+      "id": "1121La005",
+      "metal": "La",
+      "M0": 0.005,
+      "Na0": 0.5,
+      "W": 0.058,
+      "M": 0.004,
+      "N": 0.012,
+      "ratio": 1.23
+    },
+    {
+      "id": "1121La015",
+      "metal": "La",
+      "M0": 0.015,
+      "Na0": 0.49,
+      "W": 0.079,
+      "M": 0.011,
+      "N": 0.034,
+      "ratio": 1.15
+    },
+    {
+      "id": "1107La04",
+      "metal": "La",
+      "M0": 0.04,
+      "Na0": 0.45,
+      "W": 0.104,
+      "M": 0.025,
+      "N": 0.074,
+      "ratio": 0.96
+    },
+    {
+      "id": "1107La09",
+      "metal": "La",
+      "M0": 0.09,
+      "Na0": 0.35,
+      "W": 0.143,
+      "M": 0.044,
+      "N": 0.132,
+      "ratio": 0.91
+    },
+    {
+      "id": "1107La15",
+      "metal": "La",
+      "M0": 0.15,
+      "Na0": 0.22,
+      "W": 0.163,
+      "M": 0.058,
+      "N": 0.175,
+      "ratio": 0.86
+    },
+    {
+      "id": "1107La28",
+      "metal": "La",
+      "M0": 0.28,
+      "Na0": 0,
+      "W": 0.173,
+      "M": 0.077,
+      "N": 0.231,
+      "ratio": 0.73
+    },
+    {
+      "id": "1121Pr005",
+      "metal": "Pr",
+      "M0": 0.005,
+      "Na0": 0.5,
+      "W": 0.059,
+      "M": 0.004,
+      "N": 0.013,
+      "ratio": 1.17
+    },
+    {
+      "id": "1121Pr015",
+      "metal": "Pr",
+      "M0": 0.015,
+      "Na0": 0.49,
+      "W": 0.087,
+      "M": 0.013,
+      "N": 0.038,
+      "ratio": 1.25
+    },
+    {
+      "id": "1107Pr03",
+      "metal": "Pr",
+      "M0": 0.03,
+      "Na0": 0.48,
+      "W": 0.118,
+      "M": 0.024,
+      "N": 0.072,
+      "ratio": 1.18
+    },
+    {
+      "id": "1107Pr06",
+      "metal": "Pr",
+      "M0": 0.06,
+      "Na0": 0.44,
+      "W": 0.168,
+      "M": 0.042,
+      "N": 0.126,
+      "ratio": 1.16
+    },
+    {
+      "id": "1107Pr09",
+      "metal": "Pr",
+      "M0": 0.09,
+      "Na0": 0.4,
+      "W": 0.193,
+      "M": 0.056,
+      "N": 0.168,
+      "ratio": 1.06
+    },
+    {
+      "id": "1107Pr14",
+      "metal": "Pr",
+      "M0": 0.14,
+      "Na0": 0.33,
+      "W": 0.215,
+      "M": 0.07,
+      "N": 0.211,
+      "ratio": 0.98
+    },
+    {
+      "id": "1107Sm007",
+      "metal": "Sm",
+      "M0": 0.007,
+      "Na0": 0.5,
+      "W": 0.071,
+      "M": 0.007,
+      "N": 0.021,
+      "ratio": 1.36
+    },
+    {
+      "id": "1107Sm014",
+      "metal": "Sm",
+      "M0": 0.014,
+      "Na0": 0.5,
+      "W": 0.101,
+      "M": 0.014,
+      "N": 0.042,
+      "ratio": 1.49
+    },
+    {
+      "id": "1107Sm02",
+      "metal": "Sm",
+      "M0": 0.02,
+      "Na0": 0.5,
+      "W": 0.128,
+      "M": 0.02,
+      "N": 0.059,
+      "ratio": 1.58
+    },
+    {
+      "id": "1114Sm027",
+      "metal": "Sm",
+      "M0": 0.027,
+      "Na0": 0.5,
+      "W": 0.161,
+      "M": 0.025,
+      "N": 0.076,
+      "ratio": 1.71
+    },
+    {
+      "id": "1109Gd005",
+      "metal": "Gd",
+      "M0": 0.005,
+      "Na0": 0.5,
+      "W": 0.067,
+      "M": 0.005,
+      "N": 0.014,
+      "ratio": 1.62
+    },
+    {
+      "id": "1109Gd01",
+      "metal": "Gd",
+      "M0": 0.01,
+      "Na0": 0.5,
+      "W": 0.089,
+      "M": 0.01,
+      "N": 0.029,
+      "ratio": 1.68
+    },
+    {
+      "id": "1109Gd015",
+      "metal": "Gd",
+      "M0": 0.015,
+      "Na0": 0.5,
+      "W": 0.114,
+      "M": 0.015,
+      "N": 0.046,
+      "ratio": 1.66
+    },
+    {
+      "id": "1114Gd019",
+      "metal": "Gd",
+      "M0": 0.019,
+      "Na0": 0.5,
+      "W": 0.137,
+      "M": 0.018,
+      "N": 0.054,
+      "ratio": 1.88
+    },
+    {
+      "id": "1114Dy005",
+      "metal": "Dy",
+      "M0": 0.005,
+      "Na0": 0.5,
+      "W": 0.067,
+      "M": 0.005,
+      "N": 0.014,
+      "ratio": 1.67
+    },
+    {
+      "id": "1114Dy009",
+      "metal": "Dy",
+      "M0": 0.009,
+      "Na0": 0.5,
+      "W": 0.085,
+      "M": 0.009,
+      "N": 0.026,
+      "ratio": 1.69
+    },
+    {
+      "id": "1114Dy014",
+      "metal": "Dy",
+      "M0": 0.014,
+      "Na0": 0.5,
+      "W": 0.107,
+      "M": 0.014,
+      "N": 0.041,
+      "ratio": 1.69
+    },
+    {
+      "id": "1114Dy018",
+      "metal": "Dy",
+      "M0": 0.018,
+      "Na0": 0.5,
+      "W": 0.13,
+      "M": 0.018,
+      "N": 0.054,
+      "ratio": 1.74
+    },
+    {
+      "id": "1216Tm005",
+      "metal": "Tm",
+      "M0": 0.005,
+      "Na0": 0.5,
+      "W": 0.068,
+      "M": 0.005,
+      "N": 0.015,
+      "ratio": 1.65
+    },
+    {
+      "id": "1216Tm009",
+      "metal": "Tm",
+      "M0": 0.009,
+      "Na0": 0.5,
+      "W": 0.085,
+      "M": 0.009,
+      "N": 0.027,
+      "ratio": 1.64
+    },
+    {
+      "id": "1216Tm012",
+      "metal": "Tm",
+      "M0": 0.012,
+      "Na0": 0.5,
+      "W": 0.099,
+      "M": 0.012,
+      "N": 0.036,
+      "ratio": 1.67
+    },
+    {
+      "id": "1216Tm014",
+      "metal": "Tm",
+      "M0": 0.014,
+      "Na0": 0.5,
+      "W": 0.109,
+      "M": 0.014,
+      "N": 0.042,
+      "ratio": 1.7
+    },
+    {
+      "id": "1216Tm016",
+      "metal": "Tm",
+      "M0": 0.016,
+      "Na0": 0.5,
+      "W": 0.119,
+      "M": 0.016,
+      "N": 0.048,
+      "ratio": 1.7
+    }
+  ]
+}
