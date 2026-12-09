@@ -44,3 +44,4 @@ E-42,最优新实验是增加配体浓度水平（非改酸/改稀释剂）,SUPP
 E-43,Stamberga 的 phase_ratio 在台账中为 UNKNOWN，φ=1 是假设,SUPPORTED,回查 U386_CONDITION_LEDGER.csv 原始字段,U387_E_DATA_GAPS.md §2 GAP-02；C-31,强,φ 敏感性：0.5→5/5、1.0→2/5、1.5→0/5 POSSIBLE
 E-44,lnK 在 Ω 中不是恒等消去，只在 λ→0 时消去,SUPPORTED,数值（差值随 λ 线性趋零）,U387_C_COUNTEREXAMPLES.md C1,强,"推翻我自己的""恒等消去""说法；Lf 依赖 K 故残留"
 E-45,PR #3 已创建（不合并 main）,SUPPORTED,GitHub API 重建提交,https://github.com/LittleAlety/critical-metals-research/pull/3,强,git push 失败，远程 1 个压缩提交 vs 本地 16 个
+E-46,"第 2 代载荷上界 B=2n[-ln(1-nλ)] 在 φ∈[1e-3,1e3]、n 含非整数、C0/LT 跨 7 个数量级下 0 违反",SUPPORTED,2058 格独立验证（P1/P2 分离 + 1维上确界和）,review/verify4/BOUND_G2_SIGNOFF.json；C-33,强,调用契约：必须在较小的 LT 处求值，否则界偏小 79.6%（已写入 docstring）

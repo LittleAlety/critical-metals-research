@@ -43,3 +43,4 @@ U387-E 数据缺口（8 项）,tables/U387_E_DATA_GAPS.csv + U387_E_DATA_GAPS.md
 U387-F 可识别性三重检验,tables/U387_F_IDENTIFIABILITY.csv,PASS,Jacobian 秩 + Fisher 条件数 + Profile likelihood,单格点严格不可分；多金属共享 n 时满秩但条件数差 100 倍
 U387-F 最优实验设计,U387_F_IDENTIFIABILITY.md §5,PASS,D-optimal，前 5 名全部 LT=1.0,★ 结论：增加配体浓度水平优先于改酸/改稀释剂
 U387-C 反例集（8 项）,U387_C_COUNTEREXAMPLES.md + tables/U387_C_COUNTEREXAMPLES.csv,PASS,C1-C8 全部数值核验（26 行数据）,含 C1 自我更正：lnK 非恒等消去
+第 2 代载荷上界第四轮独立验证,review/verify4/BOUND_G2_SIGNOFF.json,PASS,2058 格，0 违反，PASS,发现调用契约缺陷：必须在较小 LT 处求值（C-33），已写入 docstring + 回归测试

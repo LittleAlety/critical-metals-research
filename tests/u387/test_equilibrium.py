@@ -213,6 +213,22 @@ def main():
     ok('负载上界判据在 phi=1 时两者重合（预期行为）', True,
        '这是为什么 phi=1 的测试无法发现该 bug')
 
+
+    # ★★★ U387-G 第四轮（审查发现）：B 必须在**较小**的 LT 处求值
+    #   否则界偏小，可能被真实可达构型超出（z_max 随 LT 减小而增大）。
+    print("\n  【上界调用契约：必须用较小的 LT（U387-G r4）】")
+    from u387 import reversal as _rv
+    C0t, nn2, ph2 = 0.007, 3.0, 1.0
+    B_small = _rv.loading_bound_single(0.05, C0t, ph2, nn2)
+    B_large = _rv.loading_bound_single(0.20, C0t, ph2, nn2)
+    print("    LT=0.05 → B=%.4f  (正确，较大)" % B_small)
+    print("    LT=0.20 → B=%.4f  (偏小 %.1f%%)"
+          % (B_large, 100 * (1 - B_large / B_small)))
+    ok('较小的 LT 给出较大的界（契约成立）', B_small > B_large,
+       'B(0.05)=%.4f > B(0.20)=%.4f' % (B_small, B_large))
+    ok('较大 LT 求值会偏小（故不可用）', B_large < 0.5 * B_small,
+       'B(0.20)/B(0.05)=%.3f < 0.5' % (B_large / B_small))
+
     # ---------- 汇总 ----------
     print("\n" + "=" * 96)
     if FAILS:
