@@ -1,0 +1,18 @@
+# PLAN U3.86 冻结输入（U37/U38/U385）SHA256
+# 生成: 2026-12-09
+# 格式: sha256  bytes  path  # role
+
+b03e6ffd08fc011b8ec16ee8094ef0cfc212fc1912ab2027cf0ec919a901c945  1347  outputs/u37/U37_DISTRIBUTION_MATRIX_WIDE.csv  # frozen U37 matrix (wide)
+e04218cd9c737d310bf4db8ea17c4a544f5d774a6746c74c7aa4772a59503ff1  6281  outputs/u37/U37_DISTRIBUTION_MATRIX.csv  # frozen U37 matrix (long)
+1d64028ae06afecfde79798f541742f1992664a364547111a015b0eb7f097f4d  176  outputs/u37/U37_CROSS_LIGANDPAIR_CHECK.csv  # frozen U37 common-pair result
+876d430bd8078006d227598cf1d616a918b531e1947e4861ce81cf43b2fe8e5f  214  outputs/u37/U37_CROSS_SOURCE_CHECK.csv  # frozen U37 aggregate check
+302b0cb39522b5a9fd97315b234908be907620daa9c112c92c09af2aef879dfb  760  outputs/u37/U37_STATS.json  # frozen U37 stats
+3b607c2d612b54bab4d45ac680ca5f661cae5c9751575a11da1c43882b8183ba  18166  PLAN_C/raw/tables/mowafy2014_table1_D_transcribed.csv  # frozen Mowafy transcription
+35cfb5fdbc8fe348e1bf90ee328d28abcbbf47feb734ce9faf691a3d30029ed3  15199  outputs/u38/U38_RESEARCH_PLAN.md  # history U38
+abc1e77bb915dd1432e462ef2330c5840e7dd58755c0242c818aadfb042bf812  6063  outputs/u38/U381_REACTION_EQUATION_AUDIT.md  # history U381
+4275e735f283e433ebb43204b791985b73cf4fc59a08872845ba4bd8ae3cff0a  1586  outputs/u38/U382_STOICHIOMETRY_EVIDENCE.csv  # history U382
+986ec77d5d705baa529fedbb107d6869734d3e07e0fc3ce95ffc41bb81c4ee17  765  outputs/u38/U383_MIXED_SPECIES_MODEL.md  # history U383
+8b60cb6bc8d51a533c73443caea9bb4cc82637792220a4ad0ef905a705b20d7d  2180  outputs/u38/U384_IDENTIFIABILITY.md  # history U384
+e94e17d715db250b0e94e8c188d7415904610114910ff5a497fd8a77c477c208  7709  outputs/u38/U385_SOURCE_CONDITIONED_IDENTIFIABILITY.md  # history U385
+a0d66b7b8c584cd8cddaafc214393795bd34003e80ff6d3ed13d62fc07369d64  3129  outputs/u38/u383_mixed_species_model.py  # history U383 code
+3dcc9a14e7c2e78d0072faa2bde6053ff2a30512d8241814ae788ad4348a8083  1668  outputs/u38/u385_validate_u37_cross_pair.py  # history U385 code
