@@ -1,0 +1,122 @@
+{
+  "caliber_card": {
+    "question": "Does an independently published DGA positional-isomer comparison show a metal-dependent ligand effect consistent with non-separable extraction response?",
+    "data": "Published Table 1 from Liu et al., RSC Advances 2022, DOI 10.1039/D1RA07020G.",
+    "denominator": "14 lanthanides (La-Lu excluding Pm), two DGA isomers; one comparison table at 3 M HNO3.",
+    "unit": "log10(D_LI)-log10(D_LII); D is dimensionless.",
+    "method": "Calculate per-metal logD contrast, sign crossover, maximum contrast and predeclared light/middle/heavy block summaries.",
+    "exclusions": "Do not pool with Mowafy2014; L(I) curve is cited as prior work; full source-level independence not established.",
+    "decision": "External qualitative stress test only; no causal claim, pooled PCA or formal significance from printed ± values."
+  },
+  "source": {
+    "doi": "10.1039/D1RA07020G",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8978646/",
+    "table": "Table 1"
+  },
+  "denominator": {
+    "nMetals": 14,
+    "nLigands": 2,
+    "condition": "3 M HNO3; initial Ln 3 mM; 40/60 (v/v) n-octanol/kerosene; O:A=1:1; 30 min; do not assume temperature without primary-text verification"
+  },
+  "contrast_definition": "delta = log10(D_LI)-log10(D_LII)",
+  "rows": [
+    {
+      "metal": "La",
+      "delta_log10D": -0.132626
+    },
+    {
+      "metal": "Ce",
+      "delta_log10D": -0.186511
+    },
+    {
+      "metal": "Pr",
+      "delta_log10D": 0.163672
+    },
+    {
+      "metal": "Nd",
+      "delta_log10D": 0.087753
+    },
+    {
+      "metal": "Sm",
+      "delta_log10D": 0.613573
+    },
+    {
+      "metal": "Eu",
+      "delta_log10D": 0.784642
+    },
+    {
+      "metal": "Gd",
+      "delta_log10D": 1.085459
+    },
+    {
+      "metal": "Tb",
+      "delta_log10D": 0.696099
+    },
+    {
+      "metal": "Dy",
+      "delta_log10D": 0.821393
+    },
+    {
+      "metal": "Ho",
+      "delta_log10D": 0.80976
+    },
+    {
+      "metal": "Er",
+      "delta_log10D": 0.958935
+    },
+    {
+      "metal": "Tm",
+      "delta_log10D": 0.980163
+    },
+    {
+      "metal": "Yb",
+      "delta_log10D": 0.758828
+    },
+    {
+      "metal": "Lu",
+      "delta_log10D": 0.843891
+    }
+  ],
+  "sign": {
+    "positive": 12,
+    "negative": 2,
+    "first_positive": "Pr"
+  },
+  "max_absolute_contrast": {
+    "metal": "Gd",
+    "delta_log10D": 1.085459,
+    "LI_over_LII": 12.174727
+  },
+  "blocks": [
+    {
+      "name": "light_La_Nd",
+      "n": 4,
+      "mean": -0.016928,
+      "min": -0.186511,
+      "max": 0.163672
+    },
+    {
+      "name": "middle_Sm_Gd",
+      "n": 3,
+      "mean": 0.827891,
+      "min": 0.613573,
+      "max": 1.085459
+    },
+    {
+      "name": "heavy_Tb_Lu",
+      "n": 7,
+      "mean": 0.838439,
+      "min": 0.696099,
+      "max": 0.980163
+    }
+  ],
+  "local_Gd_excess_vs_Eu_Tb_midpoint": 0.345089,
+  "interpretation": "Both extractants contain the DGA ether bridge; the comparison changes the distribution of methyl/octyl substituents across the two amide nitrogens. The strong metal-dependent contrast shows that the ether bridge alone cannot specify extraction response. The crossover and large middle/heavy contrasts are compatible with ligand-geometry/coordination effects, but do not identify a unique mechanism.",
+  "limitations": [
+    "L(I) extraction data are described by the paper as obtained in previous studies; the two columns are presented under a common comparison condition but their independent experimental provenance must be traced.",
+    "The printed ± values are not assumed to be standard deviations or standard errors; propagated values are diagnostic only.",
+    "One ligand pair and one condition block do not establish a general DGA law.",
+    "Do not merge these 14-metal data with Mowafy2014 matrix or treat as a second fully independent replicate.",
+    "The source reports 1:2 or 1:3 complexes; composition may vary and is not resolved here."
+  ]
+}
