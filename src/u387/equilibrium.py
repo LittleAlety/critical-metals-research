@@ -165,8 +165,14 @@ def dilution_limit_D(K1, n1, LT):
 
 def capacity_limit_D(K1, n1, LT, C0, phi=1.0):
     """强萃取极限：若 phi*K*Lf^n >> 1，则配体容量限制。
-    Corg -> min(LT/n, C0)；D -> Corg/Caq 巨大，这里给出 Corg 的容量界。"""
-    return min(LT / float(n1), float(C0))
+
+    ★ U387-G 审查修正：原式返回 min(LT/n, C0)，**丢了 φ**。
+      正确上限是 Corg ≤ min(LT/n, C0/φ)：
+        D → ∞ 时 Corg = D·C0/(1+φD) → C0/φ，不是 C0。
+      φ=1 时两者相同，故原式"看起来对"；φ≠1 时误差可达 (φ−1)·100%。
+      实测 φ=10 时高估 566.7%。
+    """
+    return min(LT / float(n1), float(C0) / float(phi))
 
 
 # ----------------------------------------------------------------------------

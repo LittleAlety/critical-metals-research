@@ -41,19 +41,38 @@ CALIBER_CARD
 
 参数化与规范（gauge）说明
 --------------------------
-若把 μ + a_i + b_j + T_ij 的参数全部自由，则存在**精确的规范自由度**：
-μ 平移 c1、a 平移 c2、b 平移 c3 不改变任何预测。为了不把规范自由度误报成
-「不可识别」，本模块在参数化里**显式固定**规范：
+★ 这是一个曾经出错、必须讲清楚的地方（U387-F 自查发现）。
 
-    a[I-1] = 0      （最后一个金属吸收水平）
-    b[J-1] = 0      （最后一个配体身份吸收水平）
-    v1[0]  = 1      （Rank1 的 u–v 标度规范）
-    V[0:2, 0:2] = I2（Rank2 的 2×2 平面规范，要求 J ≥ 2）
+若把 μ + a_i + b_j + T_ij 的参数全部自由，则存在**精确的规范自由度**。
+对 Rank1（T = u vᵀ）共有 **5** 个：
+    (1) μ 平移                                （1 维）
+    (2) a_i 平移                              （1 维，吸收 μ 的冗余）
+    (3) b_j 平移                              （1 维，吸收 μ 的冗余）
+    (4) u_i → u_i + d·1   ⇒ d·v_j 只是列效应，可并入 b_j   （1 维）
+    (5) v_j → v_j + e·1   ⇒ e·u_i 只是行效应，可并入 a_i   （1 维）
+  再加标度 u→αu, v→v/α 已被 (4)(5) 一起吸收，需单独计 1 维。
+  ⇒ Rank1 的有效交互参数 = I + J − 3（I=6,J=4 时为 7）。
 
-因此 n_params() 返回的是**规范固定后的自由参数个数**，n_params_raw() 返回
-未固定时的朴素计数。两者之差 = 规范自由度个数（由 gauge_dim() 给出）。
-=> 报告 jac_rank 时用「自由参数」维数，jac_rank < n_params() 才是**真正的**
-   不可识别（结构性的），而不是记账问题。
+★ 第一版实现只固定了 a_last=0, b_last=0, v_0=1，漏掉了 (4)(5)，
+  于是 Jacobian 出现 2 个虚假零方向、jac_rank 比 n_params 少 2。
+  **这是记账错误，不是物理不可识别。** 修正办法：改用**正交对比基**，
+  从参数化上把 T 限制成「双中心化矩阵」，冗余自动消失：
+
+      A : I×(I-1)，列张成 1⊥，AᵀA = I，1ᵀA = 0
+      B : J×(J-1)，列张成 1⊥，BᵀB = I，1ᵀB = 0
+      Rank1:  u = A ξ,  v = B η   ⇒ T = A (ξηᵀ) Bᵀ  （自动双中心化）
+              标度规范 η_0 = 1 ⇒ 自由 (I-1) + (J-2)
+      Rank2:  U = A Ξ,  V = B H   ⇒ T = A (ΞHᵀ) Bᵀ
+              GL(2) 规范 H[0:2,:] = I2 ⇒ 自由 2(I-1) + 2(J-3)
+      （要求 I≥2, 且 Rank2 要求 J≥3）
+
+  这样 add 部分与交互部分线性正交，JᵀJ 不再有虚假近零方向，
+  条件数反映的是**真正**的信息差异，而不是记账噪声。
+
+因此：
+  n_params()          = 规范固定后的自由参数个数（用于 Jacobian 秩判据）
+  n_params_raw()      = 未固定时的朴素计数
+  gauge_dim()         = raw − 自由 = 规范自由度（Rank1: 5，Rank2: 10）
 """
 from __future__ import annotations
 
@@ -86,9 +105,10 @@ BOUNDS = {
     'mu':     (-25.0, 25.0),
     'a':      (-20.0, 20.0),
     'b':      (-20.0, 20.0),
-    'u':      (-20.0, 20.0),
-    'v':      (-20.0, 20.0),
-    'v2f':    (-20.0, 20.0),
+    'xi':     (-25.0, 25.0),
+    'eta':    (-25.0, 25.0),
+    'Xi':     (-25.0, 25.0),
+    'Hf':     (-25.0, 25.0),
     'n':      (0.20, 8.0),
     'c0':     (-25.0, 25.0),
     'alpha':  (0.0, 5.0),
@@ -96,6 +116,26 @@ BOUNDS = {
 }
 
 _EPS_LOG = -745.0          # exp(-745) 仍在双精度正规数内
+
+
+# ---------------------------------------------------------------------------
+# 正交对比基（让加性部分与交互部分严格正交 ⇒ 规范自由度自动消失）
+# ---------------------------------------------------------------------------
+def contrast_basis(n):
+    """返回 n×(n−1) 的列正交基 A，满足 AᵀA = I 且 1ᵀA = 0。
+
+    做法：Helmert 型对比矩阵再按列归一化。A 的列在 1⊥ 里张满，
+    因此 u = Aξ 与 v = Bη 的参数化**自动**双中心化，不会再出现
+    「u 整体平移」「v 整体平移」那 2 个虚假零方向。
+    """
+    if n <= 1:
+        return np.zeros((n, 0))
+    H = np.zeros((n, n - 1))
+    for k in range(n - 1):
+        H[:k + 1, k] = 1.0
+        H[k + 1, k] = -(k + 1)
+    H /= np.sqrt((H ** 2).sum(axis=0, keepdims=True))
+    return H
 
 
 # ===========================================================================
@@ -477,9 +517,13 @@ class Model(object):
     def _lnK_matrix(self, lay, vec, design):
         """lnK_ij = mu + a_i + b_{lig} + Σ_r u_{r,i} V[lig, r]（含规范固定）。
 
-        规范（见模块头）：
-          Rank1: V[:,0] = [1, v1_free...]          ⇒ J-1 自由
-          Rank2: V[0:2, 0:2] = I2, V[2:, :] 自由    ⇒ 2(J-2) 自由
+        参数化（见模块头「规范」）：
+          add:  mu (1) + a=(a_0..a_{I-2}, 0) (I-1) + b=(b_0..b_{J-2}, 0) (J-1)
+                ⇒ 与对比基 A、B 的列空间严格正交，无虚假零方向。
+          Rank1: u = A ξ (I-1)，v = B η (J-1)，η_0 = 1 固定 ⇒ 自由 (J-2)
+                 交互参数 = (I-1) + (J-2)
+          Rank2: U = A Ξ (I-1,2)，V = B H (J-1,2)，H[0:2,:] = I2 ⇒ 自由 2(J-3)
+                 交互参数 = 2(I-1) + 2(J-3)     （要求 J ≥ 3）
         """
         I, J = design.I, design.J
         mu = float(self._get(lay, vec, 'mu')[0])
@@ -490,25 +534,37 @@ class Model(object):
         r = self._rank()
         if r == 0:
             return base
+        if J < 2:
+            raise ValueError(
+                '%s: intrinsic interaction needs >= 2 ligand identities, got '
+                'J=%d. With a single ligand identity la interaction is exactly '
+                'absorbed by the ligand main effect b (structurally not '
+                'identifiable), so this design cannot identify the model.'
+                % (self.mid, J))
+        A = contrast_basis(I)                                       # (I, I-1)
+        B = contrast_basis(J)                                       # (J, J-1)
         if r == 1:
-            u1 = self._get(lay, vec, 'u1')                          # (I,)
-            V = np.empty((J, 1))
-            V[0, 0] = 1.0
-            V[1:, 0] = self._get(lay, vec, 'v1')                    # (J-1,)
-            T = u1[:, None] * V[li, 0][None, :]
+            xi = self._get(lay, vec, 'xi')                          # (I-1,)
+            eta_f = self._get(lay, vec, 'eta')                      # (J-2,)
+            eta = np.concatenate([[1.0], eta_f])                    # (J-1,)
+            u = A @ xi                                             # (I,)
+            v = B @ eta                                            # (J,)
+            T = u[:, None] * v[li][None, :]
             return base + T
         # r == 2
-        u1 = self._get(lay, vec, 'u1')                              # (I,)
-        u2 = self._get(lay, vec, 'u2')                              # (I,)
-        if J < 2:
-            raise ValueError('intrinsic Rank2 needs at least 2 ligand identities')
-        V = np.zeros((J, 2))
-        V[0, 0] = 1.0
-        V[1, 1] = 1.0
-        nvf = 2 * (J - 2)
-        if nvf > 0:
-            V[2:, :] = self._get(lay, vec, 'v2f').reshape(J - 2, 2)
-        T = u1[:, None] * V[li, 0][None, :] + u2[:, None] * V[li, 1][None, :]
+        if J < 3:
+            raise ValueError('intrinsic Rank2 needs >= 3 ligand identities')
+        Xi = self._get(lay, vec, 'Xi').reshape(I - 1, 2)            # (I-1,2)
+        nf = 2 * (J - 3)
+        H = np.zeros((J - 1, 2))
+        H[0, 0] = 1.0
+        H[1, 1] = 1.0
+        if nf > 0:
+            H[2:, :] = self._get(lay, vec, 'Hf').reshape(J - 3, 2)
+        U = A @ Xi                                                 # (I,2)
+        V = B @ H                                                  # (J,2)
+        T = (U[:, 0][:, None] * V[li, 0][None, :]
+             + U[:, 1][:, None] * V[li, 1][None, :])
         return base + T
 
     # ---- 子类需覆盖的机制开关 -------------------------------------------
@@ -558,7 +614,8 @@ class _M1(Model):
     layer = MODEL_LAYERS['M1']
 
     def _blocks(self, I, J):
-        return [('mu', 1), ('a', I - 1), ('b', J - 1), ('u1', I), ('v1', J - 1)]
+        return [('mu', 1), ('a', I - 1), ('b', J - 1),
+                ('xi', I - 1), ('eta', max(J - 2, 0))]
 
     def _blocks_raw(self, I, J):
         return [('mu', 1), ('a', I), ('b', J), ('u1', I), ('v1', J)]
@@ -577,10 +634,10 @@ class _M2(Model):
     layer = MODEL_LAYERS['M2']
 
     def _blocks(self, I, J):
-        if J < 2:
-            raise ValueError('M2 needs at least 2 ligand identities')
+        if J < 3:
+            raise ValueError('M2 needs at least 3 ligand identities')
         return [('mu', 1), ('a', I - 1), ('b', J - 1),
-                ('u1', I), ('u2', I), ('v2f', 2 * (J - 2))]
+                ('Xi', 2 * (I - 1)), ('Hf', 2 * (J - 3))]
 
     def _blocks_raw(self, I, J):
         return [('mu', 1), ('a', I), ('b', J), ('u1', I), ('u2', I),
@@ -646,7 +703,8 @@ class _M3(_EquilibriumModel):
     n_fixed = 3.0
 
     def _blocks(self, I, J):
-        return [('mu', 1), ('a', I - 1), ('b', J - 1), ('u1', I), ('v1', J - 1)]
+        return [('mu', 1), ('a', I - 1), ('b', J - 1),
+                ('xi', I - 1), ('eta', max(J - 2, 0))]
 
     def _blocks_raw(self, I, J):
         return [('mu', 1), ('a', I), ('b', J), ('u1', I), ('v1', J)]
@@ -666,8 +724,8 @@ class _M4(_EquilibriumModel):
     layer = MODEL_LAYERS['M4']
 
     def _blocks(self, I, J):
-        return [('mu', 1), ('a', I - 1), ('b', J - 1), ('u1', I), ('v1', J - 1),
-                ('n', I)]
+        return [('mu', 1), ('a', I - 1), ('b', J - 1),
+                ('xi', I - 1), ('eta', max(J - 2, 0)), ('n', I)]
 
     def _blocks_raw(self, I, J):
         return [('mu', 1), ('a', I), ('b', J), ('u1', I), ('v1', J), ('n', I)]
@@ -688,8 +746,8 @@ class _M5(_EquilibriumModel):
     layer = MODEL_LAYERS['M5']
 
     def _blocks(self, I, J):
-        return [('mu', 1), ('a', I - 1), ('b', J - 1), ('u1', I), ('v1', J - 1),
-                ('c0', 1)]
+        return [('mu', 1), ('a', I - 1), ('b', J - 1),
+                ('xi', I - 1), ('eta', max(J - 2, 0)), ('c0', 1)]
 
     def _blocks_raw(self, I, J):
         return [('mu', 1), ('a', I), ('b', J), ('u1', I), ('v1', J), ('c0', 1)]
@@ -711,10 +769,10 @@ class _M6(_EquilibriumModel):
     layer = MODEL_LAYERS['M6']
 
     def _blocks(self, I, J):
-        if J < 2:
-            raise ValueError('M6 needs at least 2 ligand identities')
+        if J < 3:
+            raise ValueError('M6 needs at least 3 ligand identities')
         return [('mu', 1), ('a', I - 1), ('b', J - 1),
-                ('u1', I), ('u2', I), ('v2f', 2 * (J - 2)), ('c0', 1)]
+                ('Xi', 2 * (I - 1)), ('Hf', 2 * (J - 3)), ('c0', 1)]
 
     def _blocks_raw(self, I, J):
         return [('mu', 1), ('a', I), ('b', J), ('u1', I), ('u2', I),
@@ -736,8 +794,8 @@ class _M7(_EquilibriumModel):
     layer = MODEL_LAYERS['M7']
 
     def _blocks(self, I, J):
-        return [('mu', 1), ('a', I - 1), ('b', J - 1), ('u1', I), ('v1', J - 1),
-                ('c0', 1), ('alpha', 1)]
+        return [('mu', 1), ('a', I - 1), ('b', J - 1),
+                ('xi', I - 1), ('eta', max(J - 2, 0)), ('c0', 1), ('alpha', 1)]
 
     def _blocks_raw(self, I, J):
         return [('mu', 1), ('a', I), ('b', J), ('u1', I), ('v1', J),
@@ -770,8 +828,9 @@ class _M8(_M7):
     layer = MODEL_LAYERS['M8']
 
     def _blocks(self, I, J):
-        return [('mu', 1), ('a', I - 1), ('b', J - 1), ('u1', I), ('v1', J - 1),
-                ('c0', 1), ('alpha', 1), ('betaH', 1)]
+        return [('mu', 1), ('a', I - 1), ('b', J - 1),
+                ('xi', I - 1), ('eta', max(J - 2, 0)), ('c0', 1),
+                ('alpha', 1), ('betaH', 1)]
 
     def _blocks_raw(self, I, J):
         return [('mu', 1), ('a', I), ('b', J), ('u1', I), ('v1', J),
@@ -856,8 +915,15 @@ def build_truth(mid, design=None, seed=20261209, loading='moderate'):
     # 金属效应：轻稀土 → 重稀土 递减（Nd 最高，Lu 最低），幅度 ~3 ln 单位
     a = np.linspace(1.2, -1.8, I)[:-1]
     b = rng.uniform(-0.6, 0.6, J - 1) if J > 1 else np.zeros(0)
-    u1 = rng.uniform(0.4, 1.4, I)
-    v1 = rng.uniform(-0.7, 0.7, J - 1) if J > 1 else np.zeros(0)
+    A = contrast_basis(I)
+    Bm = contrast_basis(J)
+    # 交互强度：在对比基坐标下给 O(1) 量级的系数
+    xi = rng.uniform(0.5, 1.5, max(I - 1, 0))
+    eta = rng.uniform(-0.8, 0.8, max(J - 2, 0)) if J > 2 else np.zeros(0)
+    if eta.size:
+        eta = eta * 0.9
+    Xi = rng.uniform(-0.9, 0.9, (max(I - 1, 0), 2)) * 0.75
+    Hf = rng.uniform(-0.8, 0.8, (max(J - 3, 0), 2)) * 0.75
     for nm, off, sz in lay:
         if nm == 'mu':
             v[off] = mu_level
@@ -865,14 +931,14 @@ def build_truth(mid, design=None, seed=20261209, loading='moderate'):
             v[off:off + sz] = a
         elif nm == 'b':
             v[off:off + sz] = b
-        elif nm == 'u1':
-            v[off:off + sz] = u1
-        elif nm == 'v1':
-            v[off:off + sz] = v1
-        elif nm == 'u2':
-            v[off:off + sz] = rng.uniform(-0.8, 0.8, I) * 0.55
-        elif nm == 'v2f':
-            v[off:off + sz] = rng.uniform(-0.7, 0.7, sz) * 0.55
+        elif nm == 'xi':
+            v[off:off + sz] = xi
+        elif nm == 'eta':
+            v[off:off + sz] = eta
+        elif nm == 'Xi':
+            v[off:off + sz] = Xi.ravel()
+        elif nm == 'Hf':
+            v[off:off + sz] = Hf.ravel()
         elif nm == 'n':
             v[off:off + sz] = rng.uniform(1.8, 3.6, sz)
         elif nm == 'c0':

@@ -57,24 +57,45 @@ def omega_loading_single(Lf_M_L1, Lf_M_L2, Lf_N_L1, Lf_N_L2, n=3.0):
 
 
 def loading_bound_single(LT, C0_max, phi, n, n_grid=400):
-    """单物种负载项的可达上界 B_loading。
+    """单物种负载项的可达上界 B_loading（★ U387-G 审查修正版）。
 
-    ★ 关键：不是取四个 Lf 的独立极值，而是**在质量守恒约束下**求
-      |Ω_loading| 的最大值。
+    ★★★ 原实现有实质性错误（审查发现，已修正）
 
-    由 Ω_loading = n·ln[(x_M2 x_N1)/(x_M1 x_N2)]，其中 x = Lf/LT ∈ (0,1]。
-    令 z_i = −ln x_i ≥ 0，则 Ω_loading = n·[(z_M1 − z_M2) + (z_N2 − z_N1)]。
-    每个 z 由该 (金属, 配体) 的负载决定：
-        z ≈ n λ φ ξ/(1+φ ξ)  （弱负载，见 U387-B 推导）
-    故 z ∈ [0, z_max]，z_max 对应 ξ→∞ 时的极限 = n·λ_max·φ。
-    最坏情形：z_M1 = z_N2 = z_max，z_M2 = z_N1 = 0 ⇒
-        |Ω_loading| ≤ n·(2 z_max) = 2 n² λ_max φ
-    其中 λ_max = C0_max/(φ LT)。
+    Ω_loading = n·[(z_M1 − z_M2) + (z_N2 − z_N1)]，z = −ln(Lf/LT) ≥ 0。
+    原实现写  z_max = n·λ·φ  并声称「每个 z 独立可达时是紧的」。
 
-    返回该界（可证明，宽松但**在每个 z 独立可达时是紧的**）。
+    **错在两处**：
+      (1) 四个 z 共用同一个 C0 与 L_T，**不可能独立取极值**；
+      (2) 该式在 nλφ → 1 时仍有限，但真实 z 在此处**发散**。
+
+    由质量守恒直接推出（单物种，x = Lf/LT）：
+        x + n·C0·K x^n/((1+φK x^n)L_T) = 1
+        ⇒ 消耗份额 ≤ n·λ·φ  ⇒  x ≥ 1 − n·λ·φ
+        ⇒ **z = −ln x ≤ −ln(1 − n·λ·φ)**   （nλφ < 1；否则无解/饱和）
+    故正确的界是
+        |Ω_loading| ≤ 2n·z_max = 2n·[−ln(1 − n·λ·φ)]
+
+    对比（n=3, φ=1）：
+        λ=0.10 : 旧 1.800  vs 真 2.140   （低估 16%）
+        λ=0.20 : 旧 3.600  vs 真 5.498   （低估 35%）
+        λ=0.33 : 旧 5.940  vs 真 27.63   （低估 4.7 倍）
+    ⇒ 旧式**不是上界**，被自身可达构型超出。凡以它得出
+      「负载不足以翻转」的结论，均须用新式复核。
+
+    参数
+    ----
+    LT : 总配体浓度
+    C0_max : 单金属最大总浓度（★ 多金属共存时应传**总金属量**）
+    phi : 相比
+    n : 化学计量数
     """
-    lam_max = C0_max / (phi * LT)
-    return float(2.0 * n * n * lam_max * phi)
+    lam_max = float(C0_max) / (float(phi) * float(LT))
+    arg = n * lam_max * phi
+    if arg >= 1.0:
+        # 饱和：配体被耗尽，z 无有限上界 ⇒ 该口径失效，返回 inf 并提示
+        return float('inf')
+    z_max = -float(np.log1p(-arg))
+    return float(2.0 * n * z_max)
 
 
 def omega_speciation_factor(lnD_a, lnD_b, kappa_denom_ln=None):

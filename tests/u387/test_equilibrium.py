@@ -155,8 +155,33 @@ def main():
     cap = eq.capacity_limit_D(Kbig, 3.0, LT, C0, phi=1.0)
     ok('Corg <= LT/n (capacity bound)', s['Corg'] <= LT / 3.0 * 1.0000001,
        'Corg=%.6e LT/n=%.6e' % (s['Corg'], LT / 3.0))
-    ok('Corg <= C0', s['Corg'] <= C0 * 1.0000001)
-    ok('capacity_limit_D == min(LT/n, C0)', abs(cap - min(LT / 3.0, C0)) < 1e-15)
+    ok('Corg <= C0/phi', s['Corg'] <= C0 / 1.0 * 1.0000001)
+    ok('capacity_limit_D == min(LT/n, C0/phi) @phi=1',
+       abs(cap - min(LT / 3.0, C0 / 1.0)) < 1e-15)
+
+    # ★ U387-G 审查补充：φ≠1 时必须含 φ（否则高估/低估）
+    #   原实现返回 min(LT/n, C0)，φ=10 时高估 566.7%。
+    #   ★ 参数必须让 **C0/φ** 才是紧约束，否则测不出差异：
+    #     取 LT 大、C0 小，使 LT/n ≫ C0/φ。
+    print("\n  【φ≠1 的容量限制（U387-G 回归，C0/φ 为紧约束）】")
+    LT2 = 10.0          # 大，使 LT/n 不约束
+    C02 = 1e-3
+    print("    LT=%.1f C0=%.0e n=3 ⇒ LT/n=%.4g" % (LT2, C02, LT2 / 3.0))
+    print("    %-6s %-14s %-14s %-12s %s"
+          % ('φ', '函数返回', '正确值 C0/φ', '相对误差', '判定'))
+    for ph in (0.1, 1.0, 10.0):
+        cap_ph = eq.capacity_limit_D(Kbig, 3.0, LT2, C02, phi=ph)
+        true_cap = min(LT2 / 3.0, C02 / ph)
+        rel = abs(cap_ph - true_cap) / true_cap
+        # 确认 C0/φ 确实是紧约束（否则该用例无鉴别力）
+        discriminating = (C02 / ph) < (LT2 / 3.0)
+        print("    %-6.2f %-14.6g %-14.6g %-12.3e %s%s"
+              % (ph, cap_ph, true_cap, rel,
+                 'ok' if rel < 1e-12 else '**FAIL**',
+                 '' if discriminating else '  (无鉴别力)'))
+        ok('capacity_limit_D 含 phi @phi=%.2f' % ph, rel < 1e-12,
+           'returned=%.6g true=%.6g' % (cap_ph, true_cap))
+        ok('该用例 C0/phi 为紧约束 @phi=%.2f' % ph, discriminating)
 
     # ---------- 汇总 ----------
     print("\n" + "=" * 96)
