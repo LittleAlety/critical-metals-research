@@ -1,0 +1,29 @@
+Chapter 2 
+33 
+ 
+Experimental 
+ 
+ 
+This chapter describes the synthesis and characterization of various diglycolamic 
+acids and unsymmetrical diglycolamides (UDGAs). The spectroscopic techniques such as 
+FT-IR, 1H & 13C-NMR and mass spectrometry used for characterization of various organic 
+compounds synthesized are presented. Experimental procedures such as liquid- liquid 
+extraction of actinides and other metal ions, third phase formation studies, methods and 
+materials employed for the analysis of radioactive and non-radioactive samples along with 
+instruments such as NaI(Tl) detector, alpha scintillation counter, gamma-spectrometer, 
+inductively coupled plasma-optically emission spectrometry (ICP-OES) etc employed for the 
+above studies have been explained in detail.  
+ 
+2.1. Chemicals and reagents 
+All the chemicals and reagents used in this study were of analytical grade and were 
+used as received unless otherwise mentioned.  
+ 
+2.1.1. Radioactive tracers 
+The radioisotopes such as (152+154)Eu, (85+89)Sr, 133Ba, and 137Cs were procured from 
+Board of Radiation and Isotope Technology, Mumbai, India. 88Y was procured from Cerca 
+Lea, France. 241Am tracer was obtained from Bhabha Atomic Research Centre, Mumbai. 233U 
+tracer was obtained from reprocessing group, Indira Gandhi Centre for Atomic Research, 
+Kalpakkam, and used after purification by solvent extraction using tri-n-butyl phosphate 
+(TBP). 
+ 
+ 

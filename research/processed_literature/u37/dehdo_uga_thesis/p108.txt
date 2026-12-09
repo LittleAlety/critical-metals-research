@@ -1,0 +1,51 @@
+Chapter 3 
+ 
+74 
+ 
+Figure 3.3. Plot of ln D against 1/T for the extraction of some trivalents from 3 M nitric 
+acid medium. Organic phase: 0.03 M DEHDODGA/n-dodecane. Organic to aqueous 
+phase ratio=1:1.  
+ 
+Table 3.5. Enthalpy change accompanied by the extraction of some trivalents in 0.03 M 
+DEHDODGA/n-dodecane, Aqueous phase:  3 M HNO3. Organic to aqueous phase 
+ratio= 1:1. 
+ 
+ 
+ 
+3.3.2. Extraction of metal ions by 0.1 M DEHDODGA/n-dodecane 
+The above studies were carried out using a 0.03 M DEHDODGA in n-dodecane. 
+However, to achieve higher throughput and higher metal loading in organic phase, the 
+extractant concentration should be more in the organic phase. Therefore, a 0.1 M 
+DEHDODGA/n-dodecane solution seems to be better option over the 0.03 M solution for the 
+trivalent metal ion extraction from HLLW. In this context, the extraction behavior of metal 
+ions that are present in HLLW was studied using 0.1 M DEHDODGA/n-dodecane as a 
+Metal ions 
+ΔHtot, kJ/mol 
+Pu(III) 
+-61.5 ± 13.2 
+Am(III) 
+-57.1 ± 6.7 
+Eu(III) 
+-69.7 ± 8.8 
+3.05
+3.10
+3.15
+3.20
+3.25
+3.30
+3.35
+3.40
+3.45
+3.50
+1
+2
+3
+4
+5
+6
+ln D
+1000/T, K
+-1
+ Am(III)
+ Eu(III)
+ Pu(III)

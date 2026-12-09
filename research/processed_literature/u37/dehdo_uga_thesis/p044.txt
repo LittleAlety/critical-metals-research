@@ -1,0 +1,30 @@
+ 
+ Chapter 1 
+ 
+10
+Thus, the ability of actinides to form strong solvation type complexes with extractants 
+such as Tri-n-butyl phosphate (TBP) resulted in the evolution of successful separation 
+schemes not only in laboratory scale but also in plant scale for the separation of actinides 
+from fission products and was exploited in PUREX process. PUREX process is a TBP based 
+solvent extraction process used for the recovery of U(VI) and Pu(IV) consisting of the 
+following steps [9]. 
+1. Initial cooling to get rid of most of the short-lived fission products such as Zr, Nb, Ru, 
+I, etc. 
+2. Decladding of the fuel, dissolution in nitric acid and adjustment of the valance state of 
+Pu to Pu(IV) making it amenable for solvent extraction.  
+3. Solvent extraction of U(VI) and Pu(IV) by 1.1 M TBP in n-dodecane. 
+4. Scrubbing of loaded organic phase once or twice with different concentration of nitric 
+acid to remove the unwanted fission products. 
+5. Partitioning of Pu(IV)  by selective reduction in organic phase to Pu(III), which goes 
+with aqueous phase and stripping of U(VI) with dilute nitric acid.  
+6. Final purification of U and Pu which is ready to use as fuel in nuclear reactors 
+7. Treatment of the solvent for its reuse in the process. 
+Thus, PUREX process not only reduces the radiotoxicity of spent nuclear fuel, but 
+also provides pure uranium and plutonium which can be used as fuel in the future reactors. 
+ 
+1.5.2.2. Waste management  
+The acidity of high-level liquid waste (HLLW) is expected to be ~ 3-4 M and contains 
+significant amounts of lanthanide fission products and transplutonium elements. The long-
+term radiotoxicity of HLLW is essentially due to the presence of long-lived minor actinides 
+(MAs) such as Np, Am, and Cm, whose half-lives are given in the table 1.1 and discussed in 
+section 1.9. Some of the fission products such as 135Cs, 137Cs, 90Sr, 99Tc, 107Pd, 93Zr, and 129I 

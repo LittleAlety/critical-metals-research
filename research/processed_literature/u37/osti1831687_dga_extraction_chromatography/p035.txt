@@ -1,0 +1,18 @@
+35
+Supporting Information
+Synthesis
+2,2'-Oxybis(N,N-divinylacetamide): To a mixture of diallylamine (32.7 g, 128 mmol, 2.2 equiv.) 
+in THF (0.3 M) was added Et3N (2.1 equiv.). The reaction mixture was cooled in an ice-water 
+bath prior to slow addition of 2,2-oxydiacetyl chloride (1 equiv.) then stirred at room temperature 
+for 2 h. The solvent was evaporated under reduced pressure. To the crude material, Et2O (~0.3 
+M) was added, the precipitate was removed by filtration through a short Celite plug and rinsed 
+with Et2O (2x). The filtrate was concentrated under reduced pressure to yield crude product (23.6 
+g) that was used in the next step without further purification. 1H NMR (400 MHz, CDCl3) 5.80-
+5.70 (m, 4H), 5.21-5.12 (m, 8H), 4.30 (s, 4H), 3.99 (d, J = 6.0 Hz, 4H), 3.89 (d, J = 5 Hz, 4H).
+Dry Resin Mass and Corresponding Slurry Volume Determination
+After resin synthesis, the slurry was placed in a 125 mL Nalgene bottle for storage. Prior to 
+aliquoting a known volume of slurry for drying, the Nalgene bottles were shaken using a Fisher 
+Scientific vortex mixer at speed 10 for 3 minutes. A .5 mL volume of slurry was then pipetted 
+into watch glasses and dried at 80oC in an oven overnight. Three resin masses were averaged for 
+each resin and utilized to determine the corresponding slurry volume for a 100mg dry resin mass. 
+Slurry volume and corresponding resin masses are shown below.

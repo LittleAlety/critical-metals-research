@@ -1,0 +1,144 @@
+10 
+ 
+of activity; however, it is commonly assumed that the organic phases are ideal, where the activity coefficient is 1. 
+1 
+This decreases the complexity of the following equations, where instead of activity of a species, concentration is 
+2 
+used.  
+3 
+ 
+4 
+The relationships obtained following pre-equilibration with HNO3 are described below with Eqn. 1-4.[79,84] 
+5 
+ 
+6 
+ 
+ + 
+ + 	
+
+ 
+ 	
+ ∙
+
+ 
+ 
+(Eqn. 1)
+ 
+ =
+	
+ ∙
+
+
+ !"
+
+
+#$%%
+&
+ 
+ 
+(Eqn. 2)
+ 
+ log
+ −2 log = 	 log
+#$%% + log  
+ 
+(Eqn. 3)
+ 
+
+#$%% = 
+,&,-,./ −
+ 
+ 
+(Eqn. 4)
+Following extraction of Ln, the equilibrium relationship is defined by Eqn. 5-7.[2] 
+7 
+ 
+8 
+ 
+0	 + 3
+ + 
+
+ 23
+ 0	
+
+
+ 
+ 
+(Eqn. 5)
+ 
+%4 =
+0	
+
+
+
+5&!0	 !"
+
+
+#$%%
+
+ 
+ 
+(Eqn. 6)
+ 
+log  =  log
+#$%% + 3 log !"
+ + log %4 
+ 
+(Eqn. 7)
+The activity coefficients for free nitrates in the aqueous phase are calculated according to the extended SIT theory 
+9 
+or other suitable methods, as given in Eqn. 8. [2] 
+10 
+ 
+11 
+ 
+log  !" = −6,
+7 + 8 9
+:, <, = + 9 !"
+:, <, = log
+= >
+>
+ 
+(Eqn. 8)
+Here 6 (charge),  (activity coefficient),  (limiting law slope), 9 (aqueous species interaction coefficient), = 
+12 
+(ionic strength), and  (molality). 
+13 
+ 
+14 
+The relationship between the number of DGA molecules per acid (pre-equilibrium) or per Ln (extraction) is then 
+15 
+determined through a linear regression analysis of Eqn. 3 and Eqn. 7, respectively. At a constant acid 
+16 
+concentration, the number of DGA molecules per Ln-DGA complex is determined from the slope, whereas the y-
+17 
+intercept represents a combination of the equilibrium constant and anion concentration. While these species are 
+18 
+customarily described as functions of concentration, accurate assessment of molecular speciation can require the 
+19 
+invocation of species activity and, consequentially, activity coefficients. This is particularly relevant for DGA 
+20 
+systems, since DGA systems deviate significantly from ideality because of the large quantities of H2O and HNO3 
+21 
+in the organic phase. 
+22 
+ 
+23 
+The large quantities of H2O and HNO3 impact interpretation of slope analysis methods for DGA systems in two 
+24 
+ways. The first is accurate assessment of molecular speciation through slope analysis methods most likely 
+25 
+requires the use of activity coefficients to describe the activity of a given species. The second is the presence of 
+26 
+significant H2O and HNO3 provides an opportunity for the formation of many DGA adducts with H2O and HNO3. 
+27 
+The variety of H2O and (HNO3)·(DGA) adduct species means the amount of [DGA]free available for complexation 
+28 
+is far below the actual amount.  This deviation from ideal systems means models that only include the 
+29 
+concentration of DGA would be accurate. As this requires additional modeling of the data, most of the papers use 
+30 
+the equations with concentration alone, which is important to consider for the results presented herein. 
+31 
+ 
+32 

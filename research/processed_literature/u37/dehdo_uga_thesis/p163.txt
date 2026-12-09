@@ -1,0 +1,33 @@
+Chapter 4 
+129 
+ 
+concentrations more than 3 M. The DEu(III) is greater than that of DAm(III) at all the acidities 
+studied as expected for the DGAs.  
+ 
+Figure 4.17. Variation in the DEu(III) and DAm(III) with equilibrium concentration of nitric 
+acid in the aqueous phase at 298 K. Organic phase: 0.1 M D3DEHDGA/n-dodecane. 
+Organic to aqueous phase ratio= 1:1. 
+ 
+4.13.2. Stoichiometry of trivalents with D3DEHDGA 
+In view of branching alkyl group on one amidic nitrogen atom and long alkyl chain 
+length on the other amidic nitrogen, it is important to know the number of molecules of 
+D3DEHDGA involved in the complex formation with An(III) and Ln(III) during the 
+extraction. Therefore, the stoichiometry of these metal ions (M(III)) with D3DEHDGA was 
+determined by using extraction data. The variation in the DAm(III) and DEu(III) with 
+D3DEHDGA concentration in organic phase is shown in figure 4.18. The slopes of the 
+straight line corresponding to Am(III) and Eu(III) are found to be 3.1 and 3.0 respectively. 
+0
+1
+2
+3
+4
+1E-3
+0.01
+0.1
+1
+10
+100
+DM(III)
+[HNO3]eq/ M
+ Eu(III)
+ Am(III)

@@ -1,0 +1,10 @@
+reaction_id,family,name,reaction_equation_fixed,element_balanced,charge_left,charge_right,charge_balanced,verdict,note
+R_DGA_1,DGA,DGA extraction with nitrate co-extraction,M³⁺(aq) + 3 L(org) + 3 NO₃⁻(aq) ⇌ ML₃·3NO₃(org),True,+0.0,+0.0,True,PASS,M3+ (+3) neutralised by 3 NO3- (-3) => net 0 both sides
+R_DGA_HL,DGA,protonation of free DGA,H⁺(aq) + L(org) ⇌ HL⁺(org)   [◀ needs charge clarification],True,+1.0,+1.0,True,PASS,as originally written (H+ + L -> HL) charge is +1 vs 0. Either L is anionic (L-) or the product is HL+. The registry must state which.
+R_D2EHPA_1,D2EHPA,"acidic extraction, monomer formalism",M³⁺(aq) + 3 HL(org) ⇌ ML₃(org) + 3 H⁺(aq),True,+3.0,+3.0,True,PASS,charge +3 vs +3; H 3 vs 3
+R_D2EHPA_2,D2EHPA,"acidic extraction, dimer formalism",M³⁺(aq) + 3/2 H₂L₂(org) ⇌ ML₃(org) + 3 H⁺(aq),True,+3.0,+3.0,True,PASS,1.5 H2L2 = 3 HL monomers
+R_D2EHPA_HL_Dimerization,D2EHPA,ligand dimerisation,2 HL(org) ⇌ H₂L₂(org),True,+0.0,+0.0,True,PASS,neutral dimerisation
+R_D2EHPA_Metal_Dependent_Stoichiometry,D2EHPA,alternative stoichiometry (as written),M³⁺ + 2 HL ⇌ ML₂ + 2 H⁺ + H₂O   [◀ UNBALANCED: must be fixed or removed],False,+3.0,+2.0,False,FAIL,charge: left M3+ = +3; right 2 H+ = +2  => +3 vs +2 (diff +1). Also H2O appears with no oxygen source on the left. REAL defect.
+R_CYCLE_DGA_D2EHPA,DGA/D2EHPA,differential exchange cycle,M³⁺(aq) + 3 L_DGA(org) + 3 HL_D2EHPA(org) ⇌ ML₃_DGA(org) + 3 HL_DGA(org) + 3 L_D2EHPA(org)   [◀ UNBALANCED: missing anion],False,+3.0,+0.0,False,FAIL,charge +3 vs 0. A genuine exchange cycle must have equal charge on both sides; the anion is missing.
+R_SAME_FAMILY_DGA,DGA,same-family reference (TYPO in original),M³⁺(aq) + 3 L(org) ⇌ ML₃³⁺(org)   [◀ corrected from M¹³⁺; product is the CATION],True,+3.0,+3.0,True,PASS,"original wrote M^13+ which is a typo for M^3+. With the typo fixed the reaction is charge-balanced (+3 vs +3). Note the product must be the CATIONIC ML3^3+, not neutral ML3."
+R_SAME_FAMILY_D2EHPA,D2EHPA,same-family reference (DUPLICATE of R_D2EHPA_1),M³⁺(aq) + 3 HL(org) ⇌ ML₃(org) + 3 H⁺(aq)   [◀ DUPLICATE of R_D2EHPA_1],True,+3.0,+3.0,True,PASS,identical to R_D2EHPA_1

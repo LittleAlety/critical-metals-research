@@ -1,0 +1,148 @@
+worthy of further study.
+4. Conclusions
+In this study, two asymmetric diglycolamides, DMDEHDGA (LI) and 
+DMD2EHDGA (LII), with branched chains were synthesized. Their 
+extraction performance for Ln(III) in a nitric acid environment was 
+studied using 40/60 (v/v) % n-octanol/kerosene as diluents. The results 
+showed that DLn initially increased and then decreased with rising nitric 
+acid concentration; it increased with higher ligand concentration; and it 
+decreased as temperature rose. The slope method indicated that both 
+ligands formed only 2:1 complexes with Ln(III). LI exhibited slightly 
+better extraction performance than LII.
+The different extraction performances were explained from a mo­
+lecular perspective by analyzing surface electrostatic potentials, Mul­
+liken charges, and soft and hard acid-base theories of the two ligands. 
+MBOs and QTAIM analysed of the [Ln-LI
+2]3+ and [Ln-LII
+2]3+ complexes 
+reveal that the bonding between the ligands and Ln(III) is primarily 
+electrostatic with some covalent character. DFT analysis also shows that 
+complexes formed by the same ligand with different Ln have greater 
+stability for heavy Ln(III), which is consistent with experimental 
+phenomena.
+These two ligands formed hexa-coordinated 2:1 complexes with Ln 
+(III) due to increased spatial resistance from the branched chain. Based 
+on extraction experiments and DFT calculations, the LI ligand with a 
+branched chain at the α-position shows better extraction performance 
+than the LII ligand, which with a branched chain at the β-position. This 
+may be due to the stronger electron-donating effect of the alkyl 
+branched chain on the O atoms and because these are only 2:1-type 
+complexes, where the alkyl branch has less impact on spatial resis­
+tance at the ligand center, enhancing extraction performance. The alkyl 
+side chains of the diglycolamides have a significant impact on their 
+extraction and coordination performance, warranting further study.
+CRediT authorship contribution statement
+Chuang Zhao: Writing – review & editing, Writing – original draft, 
+Methodology, Investigation, Formal analysis, Data curation. Hao Zhou: 
+Methodology, Investigation. Chunhui Li: Supervision, Methodology. 
+Yang Gao: Writing – review & editing, Resources, Project administra­
+tion, Methodology, Funding acquisition. Tingting Liu: Writing – review 
+& editing, Supervision. Yu Zhou: Writing – review & editing, Supervi­
+sion, Methodology. Hongguo Hou: Writing – review & editing, Super­
+vision. Meng Zhang: Supervision, Methodology. Caishan Jiao: Writing 
+– review & editing, Supervision, Methodology, Funding acquisition. 
+Qunyan Wu: Writing – review & editing, Software. Weifang Zheng: 
+Writing – review & editing, Supervision, Resources, Methodology, 
+Funding acquisition.
+Declaration of competing interest
+The authors declare that they have no known competing financial 
+interests or personal relationships that could have appeared to influence 
+the work reported in this paper.
+Appendix A. Supplementary data
+Supplementary data to this article can be found online at https://doi. 
+org/10.1016/j.net.2024.103379.
+References
+[1] Z. Gu, Z. Chai, Some thoughts on nuclear fuel reprocessing/recycling in China, 
+Prog. Chem. 23 (2011) 1263–1271.
+[2] B. Verlinden, A. Wilden, K. Van Hecke, R.J.M. Egberink, J. Huskens, W. Verboom, 
+M. Hupert, P. Weßling, A. Geist, P.J. Panak, R. Hermans, M. Verwerft, G. Modolo, 
+K. Binnemans, T. Cardinaels, Solvent optimization studies for a new EURO-GANEX 
+process with 2,2’-oxybis(N,N -di- n -decylpropanamide) (mTDDGA) and its 
+radiolysis products, Solvent Extr. Ion Exch. 41 (2023) 59–87.
+[3] C.E. Velasquez, F.B.G.L. E Estanislau, A.L. Costa, M.A.F. Veloso, C. Pereira, 
+Scenarios of nuclear energy for countries with different options of nuclear fuel 
+cycle: utilization and perspective, Prog. Nucl. Energy 136 (2021) 103747.
+[4] Y. Lu, H. Liang, Y. Zhao, S. Chen, The Progress of Improving the PUREX Abroad, 
+Foreign Nuclear News, 2020, pp. 22–25.
+[5] C. Wang, G. Yu, J. Wang, Treatment of spent radioactive organic solvents from 
+nuclear fuel reprocessing plant: advances and perspectives, Nucl. Eng. Des. 422 
+(2024) 113138.
+[6] Y. Wei, Research progress and investigation of chemical separation technology for 
+nuclear fuel reprocessing abroad, Prog. Chem. 23 (2011) 1272–1288.
+[7] S. Luo, Separation and transmutation of high-level radioactive waste, Radiat. 
+Protect. (1996) 72–75.
+[8] V.L. Vidanov, A.Yu Shadrin, L.I. Tkachenko, E.V. Kenf, P.V. Parabin, S.S. Shirokov, 
+Separation of americium and curium for transmutation in the fast neutron reactor, 
+Nucl. Eng. Des. 385 (2021) 111434.
+[9] A.V. Gelis, P. Kozak, A.T. Breshears, M.A. Brown, C. Launiere, E.L. Campbell, G. 
+B. Hall, T.G. Levitskaia, V.E. Holfeltz, G.J. Lumetta, Closing the nuclear fuel cycle 
+with a simplified minor actinide lanthanide separation process (ALSEP) and 
+additive manufacturing, Sci. Rep. 9 (2019) 12842.
+[10] Y. Liu, M. Bao, L. Wang, Y. Kang, Y. Dou, J. Qin, F. Guo, H. Hao, Z. Wang, X. Tang, 
+J. Chen, L. Wang, C. Xu, Ligand structure optimization leads to efficient acid-resist 
+Am(III)/Eu(III) separation in n-octanol, Chem. Eng. J. 485 (2024) 149730.
+[11] E.P. Horwitz, D.G. Kalina, L. Kaplan, G.W. Mason, H. Diamond, Selected alkyl 
+(phenyl)- N,N -dialkylcarbamoylmethylphosphine oxides as extractants for Am(III) 
+from nitric acid media, Separ. Sci. Technol. 17 (1982) 1261–1279.
+[12] K. Shimojo, K. Kurahashi, H. Naganawa, Extraction behavior of lanthanides using a 
+diglycolamide derivative TODGA in ionic liquids, Dalton Trans. (2008) 5083.
+[13] T. Koubský, J. Fojtíkov´a, L. Kalvoda, Radical degradation stability of ether linkage 
+in N,N,N′,N′ -tetraoctyldiglycolamide and related organic extractants: a density 
+functional study, Prog. Nucl. Energy 94 (2017) 208–215.
+[14] S. Mondal, D.K. Singh, J.N. Sharma, S. Musharaf Ali, Combined experimental and 
+theoretical insights on selectivity of rare earth elements with tetra-2-ethylhexyl 
+diglycolamide, ChemistrySelect 8 (2023) e202301842.
+[15] F. Li, A. Gong, L. Qiu, W. Zhang, J. Li, Y. Liu, Y. Liu, H. Yuan, Simultaneous 
+determination of trace rare-earth elements in simulated water samples using ICP- 
+OES with TODGA extraction/back-extraction, PLoS One 12 (2017) e0185302.
+[16] Z.-X. Zhu, Y. Sasaki, H. Suzuki, S. Suzuki, T. Kimura, Cumulative study on solvent 
+extraction of elements by N,N,N′,N′-tetraoctyl-3-oxapentanediamide (TODGA) 
+from nitric acid into n-dodecane, Anal. Chim. Acta 527 (2004) 163–168.
+[17] Y. Sasaki, Z.-X. Zhu, Y. Sugo, T. Kimura, Extraction of various metal ions from 
+nitric acid to n -dodecanen by diglycolamide (DGA) compounds, J. Nucl. Sci. 
+Technol. 44 (2007) 405–409.
+[18] N. Parvathy, K.R. Swami, T. Prathibha, K.A. Venkatesan, Antagonism in the 
+aggregation behaviour of N,N,N′,N′-tetraoctyldiglycolamide in n-dodecane upon 
+adding N,N-dioctylhydroxyacetamide during trivalent metal extraction, J. Mol. 
+Liq. 317 (2020) 113940.
+[19] K.R. Swami, K.A. Venkatesan, Unraveling the role of phase modifiers in the 
+extraction of Nd(III) from nitric acid medium in tetra-bis(2-ethylhexyl) 
+diglycolamide in n-dodecane containing long chain aliphatic alcohols, J. Mol. Liq. 
+296 (2019) 111741.
+[20] X. Peng, J. Han, G. Yuan, J. Zhao, Y. Cui, G. Sun, Separation of Pr(III) and Fe(III) by 
+unsymmetrical diglycolamides from nitric acid media, Separ. Purif. Technol. 217 
+(2019) 294–298.
+[21] G. Sun, X. Cai, J. Han, Y. Li, Y. Zhang, T. Yang, Y. Cui, Extraction of uranium 
+nitrate by novel unsymmetrical N,N’-dimethyl-N,N’-didodecyl diglycolamide, 
+J. Radioanal. Nucl. Chem. 308 (2016) 753–757.
+[22] H. Du, X. Peng, Y. Cui, G. Sun, Effect of diglycolamide ligands structure on 
+extraction performance of heavy rare earth ions, SERDJ 27 (2020) 81–89.
+[23] J. Ravi, K.A. Venkatesan, M.P. Antony, T.G. Srinivasan, P.R. Vasudeva Rao, Solvent 
+extraction behavior of trivalent metal ions in diglycolamides having same carbon 
+to oxygen ratio, Separ. Sci. Technol. 51 (2016) 32–40.
+[24] Y. Liu, Study on the Extraction Performance and Extraction Mechanism of Cis- 
+Trans Asymmetric Diglycoamide, Harbin Engineering University, 2022. Doctor.
+[25] S. Guoxin, L. Min, C. Yu, Y. Meilong, Y. Shaohong, Synthesis of N,N ′-Dimethyl- N,N 
+′-Dioctyl-3-Oxadiglycolamide and its extraction properties for lanthanides, Solvent 
+Extr. Ion Exch. 28 (2010) 482–494.
+[26] Q. Liu, J. Zhou, L. Zhu, D. Li, Y. Zhang, S. Yang, G. Tian, The complexation of U(IV) 
+ion with N, N, N′, N′-Tetraalkyl-Diglycolamide in aqueous solutions and extraction 
+systems of varying anions, Inorg. Chem. Commun. 143 (2022) 109730.
+[27] J. Han, X. Cai, G. Sun, Y. Cui, Effect of structure on extraction behavior of 
+praseodymium with a series of unsymmetrical diglycolamides from hydrochloric 
+acid, J. Serb. Chem. Soc. 83 (2018) 969–980.
+[28] Y. Liu, S. Liu, Z. Liu, C. Zhao, C. Li, Y. Zhou, C. Jiao, Y. Gao, H. He, S. Zhang, 
+A comparative study on the coordination of diglycolamide isomers with Nd(iii): 
+extraction, third phase formation, structure, and computational studies, RSC Adv. 
+11 (2021) 27969–27977.
+[29] D. Stamberga, M.R. Healy, V.S. Bryantsev, C. Albisser, Y. Karslyan, B. Reinhart, 
+A. Paulenova, M. Foster, I. Popovs, K. Lyon, B.A. Moyer, S. Jansone-Popova, 
+Structure activity relationship approach toward the improved separation of rare- 
+earth elements using diglycolamides, Inorg. Chem. 59 (2020) 17620–17630.
+[30] Z. Liu, Synthesis and Extraction Chemistry of Four Novel Unsymmetric 
+Diglycolamides, Master, Harbin Engineering University, 2022.
+[31] A. Bhattacharyya, A.S. Kanekar, R.J.M. Egberink, W. Verboom, J. Huskens, P. 
+K. Mohapatra, Unique selectivity reversal between Am 3+ and Eu 3+ ions by 
+C. Zhao et al.                                                                                                                                                                                                                                    
+Nuclear Engineering and Technology 57 (2025) 103379 
+7 

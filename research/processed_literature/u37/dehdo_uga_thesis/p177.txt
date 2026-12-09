@@ -1,0 +1,29 @@
+Chapter 5 
+143 
+ 
+the PUREX raffinate would reduce the number of cycles, making the nuclear waste 
+management easier and more economical. In this context, Wilden et al. [81] developed a 
+method based on 6,6’-bis(5,5,8,8-tetramethyl-5,6,7,8-tetrahydro-benzo[1,2,4]triazin-3-yl)-
+[2,2’]bipyridine (CyMe4-BTBP) (figure 5.1) + tetraoctyldiglycolamide (TODGA) called as 1-
+cycle SANEX (Selective ActiNide EXtraction). In this work, the authors showed the 
+feasibility of direct and selective extraction of trivalent actinides using 0.015 M CyMe4BTBP 
++ 0.005 M TODGA in hydrogenated tetrapropelene (TPH)/1-octanol (40/60 volume ratio). 
+However, the diluent used in the study, TPH/1-octanol, was not a conventional diluent, 
+n-dodecane, usually employed for reprocessing applications. Perhaps, it was employed to 
+avoid the third phase formation and to enhance hydrodynamic properties. Moreover, the 
+extraction kinetics in the 1-cycle SANEX process is quite slow. The kinetics of the extraction 
+system plays an important role in the flow-sheet design with centrifugal contactors due to the 
+short residence time [107,108]. In addition, the aqueous soluble complexing agents such as 
+oxalic acid, amino acids were added to the feed solution prior to the extraction in order to 
+suppress the extraction of undesirable metal ions such as Zr(IV), Mo(VI), Pd(II). The co-
+extraction of other metal ion such as Ag, Cd, Ni, Cu etc is significant in the proposed 1-cycle 
+SANEX solvent. Although the extraction behavior of trivalent minor actinides was studied in 
+1-cycle SANEX, the stripping behavior was not studied extensively. Rather the distribution 
+ratios of metal ions were determined under the scrubbing and stripping conditions. 
+Another approach for the separation of minor actinides/lanthanides is to extract, 
+initially, both the trivalent actinides (An(III)) and lanthanides (Ln(III)) from HLLW. Once 
+the trivalents are separated from 3-4 M nitric acid medium, prevailing in HLLW, it is easier 
+to manipulate the mutual separation of An(III) and Ln(III) present in loaded organic phase. In 
+this context, several studies have been reported in literature that combines the neutral and 
+acidic extractants to accomplish the separation [83-85]. The extraction of trivalents from 
+nitric acid medium, in such cases, was predominantly governed by the neutral extractant 

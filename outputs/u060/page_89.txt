@@ -1,0 +1,26 @@
+CERIUM-FREE, 
+YNd+Ysm 
+72 
+TOTAL AQUEOUS MOLARITY, 
+xT~0.64 
+[MOLE FRACTION OF Sm(Ce-FREE), 
+-:-:--x_s_m__ 
+· J 
+Xsm+XNd- Q9 A 
+PURE Ce, 
+DATA ADJUSTED TO CONSTANT H+ 
+Y* 
+"-
+Ce 
+""= 
+0.00 L------L---'---'---"'-----1---L.-..!.-_.J...___JL___.J 
+0.0 
+0.1 
+0.2 0.3 0.4 0.5 . 0.6 0.7 0.8 0.9 
+1.0" 
+[MOLE FRACTION OF Ce, Xcel XT] 
+A 
+Figure 15. 
+Total concentration in the organic phase for the 
+system Smc13-NdC1 3-CeC1 3-HCl-H20-l M D2EHPA-Amsco 
+at ~ ~ 0.64 M and x5m/(x5m + ~d) ~ 0.9 

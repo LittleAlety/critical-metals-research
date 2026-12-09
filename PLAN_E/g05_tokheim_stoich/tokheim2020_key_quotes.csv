@@ -1,0 +1,5 @@
+﻿topic,quote,page,relevance
+n_from_slope_method,"The slope (n) of the line fit through all twelve graphed points was 3.10 ± 0.02, which represents a 3:1 ligand to metal center ratio.",印刷 p.7,★ n 由**配体浓度扫描的线性拟合斜率**得出（非读图），12 个点（4 浓度 × 3 重复）
+stoich_verified_TODGA,An experiment was run using TODGA in 5.0% v/v 1-octanol/n-dodecane to confirm these results and the 3:1 stoichiometry was verified.,印刷 p.8,★ TODGA 的 3:1 化学计量被**独立实验确证**
+chain_length_effect,This decrease in Eu(III) extraction with increasing alkyl chain length follows the assertion by Sasaki et al. that longer alkyl chains tend to interfere with metal-ligand complexation.,印刷 p.8,★ 链长↑ ⇒ Eu 萃取↓（长链干扰金属-配体络合）
+ring_size_steric,"The 6-membered morpholinyl ring (–NC4H8O) replaces the third carbon in the piperidinyl ring with an oxygen atom, which should be less sterically hindered and lead to an increase in metal complexation strength. The opposite trend is seen to occur in the data, however, and there is a small decrease in metal extraction from the piperidinyl (2 and 5) to the morpholinyl (3 and 6) derivatives.",印刷 p.8,★ **预期与实测相反**：位阻更小的吗啉环反而 D 更低 ⇒ 作者归因于「吗啉的 Lewis 碱性氧与硝酸成氢键 ⇒ 萃取更多硝酸 ⇒ 自由配体浓度下降 ⇒ 抑制金属分配」

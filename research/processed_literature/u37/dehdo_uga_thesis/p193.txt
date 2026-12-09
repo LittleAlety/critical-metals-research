@@ -1,0 +1,29 @@
+Chapter 6 
+159 
+ 
+radiolytic stability and the nature of degradation products. The ligand decomposition yield 
+should be sufficiently low, and the nature of the decomposition products sufficiently benign, 
+that significant process efficiency is not lost with time and absorbed radiation dose. In this 
+context, it is very important to understand the radiation chemistry of a solvent proposed for 
+the extraction under biphasic, acidic conditions. 
+Although the reagents used for the actinide partitioning from HLLW exposes to α-
+radiation of actinides and β, γ-radiation of other fission products, most radiation chemistry 
+studies have been performed using γ-sources. Massive, highly charged α-particles have short 
+ranges and deposit 156 eV nm-1 for energy of 5 MeV in water [113]. This energy deposition 
+results in closely-spaced overlapping spurs, resulting in high localized concentrations of 
+reactive species, many of which undergo recombination before they can diffuse into the bulk 
+solution. The result is higher yields of molecular species and lower yields of radicals for α-
+radiation. Therefore, differences in the effects of irradiation between high and low LET 
+sources might be expected. Despite of high LET of α-radiation, it resulted in the lower yield 
+of reactive radical species than for γ-radiation in the case of CMPO and TODGA [90, 114]. 
+This was attributed to the difference in the primary process induced by α and γ rays. It is well 
+known that the activated species are formed locally at high density in a so called track 
+irradiation with high LET α-radiation and large part of these species/ions formed recombine 
+before the diffusion into bulk solution to result in the formation of extractant molecules. On 
+the other hand, low LET γ-rays the activated species are individually formed in a so called 
+spur. Thus, the radiation damage observed by α-radiation is generally less than that of γ 
+radiation. In addition, α irradiation of samples is experimentally difficult. In this context, 
+majority of the radiation chemistry studies carried out using γ radiation.  
+Even though the UDGAs studied in the present work shown the promising nature for 
+the trivalent actinide partitioning from nitric acid medium, their radiation stability has not 
+been discussed so far. The present chapter deals with the evaluation of radiation stability of 

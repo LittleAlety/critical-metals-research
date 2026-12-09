@@ -1,0 +1,43 @@
+{
+  "ref_no": "R04",
+  "doi": "10.1021/acsomega.6c07645",
+  "title": "Kinetic Control of Rare Earth Element Separation via Interfacial Solvent Extraction and Low-Gradient Magnetic Fields",
+  "year": 2026,
+  "access_level": "BLOCKED",
+  "fulltext_source": "Europe PMC fullTextXML -> 406; Europe PMC HTML -> 403; ACS Omega -> 403",
+  "fulltext_chars": 0,
+  "has_si": false,
+  "si_status": "NOT_ATTEMPTED",
+  "experiment_type": "BATCH_LLE",
+  "ligands": [
+    {"name": "D2EHPA", "composition_status": "UNKNOWN", "concentration": null, "smiles_if_given": null},
+    {"name": "P204", "composition_status": "UNKNOWN", "concentration": null, "smiles_if_given": null}
+  ],
+  "metals": ["Pr","Nd","Gd","Dy","Ho"],
+  "conditions": {
+    "temperature": null,
+    "phase_ratio": null,
+    "acid": null,
+    "pH": null,
+    "ionic_strength": null,
+    "equilibration_time": null,
+    "analytical_method": null
+  },
+  "records": [],
+  "records_count": 0,
+  "reported_form": "SF",
+  "derived_only": false,
+  "derived_note": null,
+  "figure_or_table": null,
+  "page": null,
+  "second_agent_checked": false,
+  "confidence": "LOW",
+  "uncertainty": "Full text blocked at all sources; abstract mentions 'separation factors approximately twofold higher' but no quantitative per-metal D or SF values provided.",
+  "extraction_problems": [
+    "Europe PMC fullTextXML returned 406 Not Acceptable",
+    "Europe PMC HTML returned 403 Cloudflare block",
+    "ACS Omega publisher site returned 403",
+    "Abstract only; no per-metal D values extractable"
+  ],
+  "notes": "Abstract mentions magnetic field effects on separation factors but provides no numeric D values or explicit metal-pair SFs. Cannot populate records without full text."
+}

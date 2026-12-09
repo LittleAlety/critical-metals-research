@@ -1,0 +1,7 @@
+﻿system,ligand,response_metric,response_value,arm1_C,arm2_C,delta_asymmetry,gamma_kind_differs,source
+Ravi2016,TODGA,D_Am,5.99,16,16,0.0000,0,印刷图内读数（Fig.1 左面板，3 M 处）；序位 1
+Ravi2016,TEHDGA,D_Am,0.11,16,16,0.0000,0,印刷图内读数（Fig.1 左面板，3 M 处）；序位 5
+Ravi2016,D²DHDGA,D_Am,0.7,20,12,0.2500,1,印刷图内读数（Fig.1 左面板，3 M 处）；序位 2
+Ravi2016,DEHDODGA,D_Am,1.05,16,16,0.0000,1,印刷图内读数（Fig.1 左面板，3 M 处）；序位 3
+Liu2020/22,Lᴵ,SF_Lu/La,4825.5714,9,9,0.0000,0,印刷 Table 1（Liu 2022）
+Liu2020/22,Lᴵᴵ,SF_Lu/La,509.3684,2,16,0.7778,1,印刷 Table 1（Liu 2022）

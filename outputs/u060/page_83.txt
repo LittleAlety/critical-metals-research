@@ -1,0 +1,35 @@
+66 
+Tables 6, 7 and 8 are given in Figures 10, 11 and 12 respec-
+tively. 
+The values of YT(Sm,Nd,Ce) corresponding to different 
+mole fractions of cerium in the aqueous phase were read from 
+the above graphs and plotted in Figures 13, 14 and 15 
+respectively, with the acid concentration as a parameter. 
+The 
+end-points in Figures 13, 14 and 15 at 0.0% cerium (NC 
+A = 0) 
+. 
+e, 
+were determined using the Sm-Nd mixture data. 
+From the 
+ternary system, if the mole fraction of Sm in the aqueous phase 
+is specified on a cerium-free basis, x5m/(xsm + xNd), then the 
+values of YT(Sm,Ndl can be read from Figure 5 at each acidity 
+and plotted in Figures 13, 14 and 15. 
+The above values can 
+also be calculated directly employing Equation 43. 
+However, 
+one must realize that in this relation instead of substituting 
+the mole fraction of Sm,· x5m/XT' of the ternary system, one 
+substitutes the mole fraction of Sm on a cerium-free basis, 
+x5m/(x5m + ~d). The end-points of Figures 13, 14 and 15 at 
+100% cerium (Nce,A = 1) we~e calculated using Equation 34. 
+This equation can be used, assuming that under the conditions 
+of the system. all of tne rare earths, ~(Sm,Nd,Ce), are.pure 
+cerium. 
+The indivi~ual component interact . .:j.;on effects ~Ysm·' ~YNd and 
+~Yce of the ternary system.may be obtained in an analogous 
+manner as explained in the section entitled Equilibrium of 
+SmC1 3-NdC1 3-HCl-H20-l M D2EHPA-Amsco. 
+·The partial extrac-
+tabilities in the ternary system are defined as: 

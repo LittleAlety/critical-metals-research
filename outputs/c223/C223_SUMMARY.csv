@@ -1,0 +1,8 @@
+﻿item,value
+n_structure_level,1305
+DOI_clusters,30
+R2_without_n_ether,0.1391855175918062
+R2_with_n_ether,0.15430696970597946
+delta_R2,0.015121452114173262
+n_ether_aux_R2,0.7887254354820951
+n_ether_VIF,4.733177428536377

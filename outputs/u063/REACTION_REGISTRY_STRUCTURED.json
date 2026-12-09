@@ -1,0 +1,443 @@
+{
+  "schema": "u063.reaction_registry.structured/v1",
+  "generated_by": "scripts/u063/u063_lead_structured_registry.py",
+  "note": "Structured replacement for the free-text REACTION_REGISTRY.csv. Element and charge conservation are machine-verifiable here.",
+  "species": {
+    "M3+": {
+      "charge": 3,
+      "elements": {
+        "M": 1
+      },
+      "phase": "aq"
+    },
+    "NO3-": {
+      "charge": -1,
+      "elements": {
+        "N": 1,
+        "O": 3
+      },
+      "phase": "aq"
+    },
+    "H+": {
+      "charge": 1,
+      "elements": {
+        "H": 1
+      },
+      "phase": "aq"
+    },
+    "H2O": {
+      "charge": 0,
+      "elements": {
+        "H": 2,
+        "O": 1
+      },
+      "phase": "aq"
+    },
+    "L": {
+      "charge": 0,
+      "elements": {
+        "L": 1
+      },
+      "phase": "org"
+    },
+    "HL": {
+      "charge": 0,
+      "elements": {
+        "H": 1,
+        "L": 1
+      },
+      "phase": "org"
+    },
+    "H2L2": {
+      "charge": 0,
+      "elements": {
+        "H": 2,
+        "L": 2
+      },
+      "phase": "org"
+    },
+    "ML3": {
+      "charge": 0,
+      "elements": {
+        "M": 1,
+        "L": 3
+      },
+      "phase": "org"
+    },
+    "ML2": {
+      "charge": 0,
+      "elements": {
+        "M": 1,
+        "L": 2
+      },
+      "phase": "org"
+    },
+    "ML3_3NO3": {
+      "charge": 0,
+      "elements": {
+        "M": 1,
+        "L": 3,
+        "N": 3,
+        "O": 9
+      },
+      "phase": "org"
+    },
+    "HL_cation": {
+      "charge": 1,
+      "elements": {
+        "H": 1,
+        "L": 1
+      },
+      "phase": "org"
+    },
+    "ML3_cation": {
+      "charge": 3,
+      "elements": {
+        "M": 1,
+        "L": 3
+      },
+      "phase": "org"
+    },
+    "L_DGA": {
+      "charge": 0,
+      "elements": {
+        "L_DGA": 1
+      },
+      "phase": "org"
+    },
+    "HL_DGA": {
+      "charge": 0,
+      "elements": {
+        "H": 1,
+        "L_DGA": 1
+      },
+      "phase": "org"
+    },
+    "L_D2EHPA": {
+      "charge": 0,
+      "elements": {
+        "L_D2EHPA": 1
+      },
+      "phase": "org"
+    },
+    "HL_D2EHPA": {
+      "charge": 0,
+      "elements": {
+        "H": 1,
+        "L_D2EHPA": 1
+      },
+      "phase": "org"
+    },
+    "ML3_DGA": {
+      "charge": 0,
+      "elements": {
+        "M": 1,
+        "L_DGA": 3
+      },
+      "phase": "org"
+    }
+  },
+  "reactions": [
+    {
+      "reaction_id": "R_DGA_1",
+      "family": "DGA",
+      "name": "DGA extraction with nitrate co-extraction",
+      "lhs": [
+        {
+          "species": "M3+",
+          "coeff": 1
+        },
+        {
+          "species": "NO3-",
+          "coeff": 3
+        },
+        {
+          "species": "L",
+          "coeff": 3
+        }
+      ],
+      "rhs": [
+        {
+          "species": "ML3_3NO3",
+          "coeff": 1
+        }
+      ],
+      "element_balanced": true,
+      "charge_left": 0.0,
+      "charge_right": 0.0,
+      "charge_balanced": true,
+      "verdict": "PASS",
+      "element_mismatches": [],
+      "note": "M3+ (+3) neutralised by 3 NO3- (-3) => net 0 both sides"
+    },
+    {
+      "reaction_id": "R_DGA_HL",
+      "family": "DGA",
+      "name": "protonation of free DGA",
+      "lhs": [
+        {
+          "species": "H+",
+          "coeff": 1
+        },
+        {
+          "species": "L",
+          "coeff": 1
+        }
+      ],
+      "rhs": [
+        {
+          "species": "HL_cation",
+          "coeff": 1
+        }
+      ],
+      "element_balanced": true,
+      "charge_left": 1.0,
+      "charge_right": 1.0,
+      "charge_balanced": true,
+      "verdict": "PASS",
+      "element_mismatches": [],
+      "note": "as originally written (H+ + L -> HL) charge is +1 vs 0. Either L is anionic (L-) or the product is HL+. The registry must state which."
+    },
+    {
+      "reaction_id": "R_D2EHPA_1",
+      "family": "D2EHPA",
+      "name": "acidic extraction, monomer formalism",
+      "lhs": [
+        {
+          "species": "M3+",
+          "coeff": 1
+        },
+        {
+          "species": "HL",
+          "coeff": 3
+        }
+      ],
+      "rhs": [
+        {
+          "species": "ML3",
+          "coeff": 1
+        },
+        {
+          "species": "H+",
+          "coeff": 3
+        }
+      ],
+      "element_balanced": true,
+      "charge_left": 3.0,
+      "charge_right": 3.0,
+      "charge_balanced": true,
+      "verdict": "PASS",
+      "element_mismatches": [],
+      "note": "charge +3 vs +3; H 3 vs 3"
+    },
+    {
+      "reaction_id": "R_D2EHPA_2",
+      "family": "D2EHPA",
+      "name": "acidic extraction, dimer formalism",
+      "lhs": [
+        {
+          "species": "M3+",
+          "coeff": 1
+        },
+        {
+          "species": "H2L2",
+          "coeff": 1.5
+        }
+      ],
+      "rhs": [
+        {
+          "species": "ML3",
+          "coeff": 1
+        },
+        {
+          "species": "H+",
+          "coeff": 3
+        }
+      ],
+      "element_balanced": true,
+      "charge_left": 3.0,
+      "charge_right": 3.0,
+      "charge_balanced": true,
+      "verdict": "PASS",
+      "element_mismatches": [],
+      "note": "1.5 H2L2 = 3 HL monomers"
+    },
+    {
+      "reaction_id": "R_D2EHPA_HL_Dimerization",
+      "family": "D2EHPA",
+      "name": "ligand dimerisation",
+      "lhs": [
+        {
+          "species": "HL",
+          "coeff": 2
+        }
+      ],
+      "rhs": [
+        {
+          "species": "H2L2",
+          "coeff": 1
+        }
+      ],
+      "element_balanced": true,
+      "charge_left": 0.0,
+      "charge_right": 0.0,
+      "charge_balanced": true,
+      "verdict": "PASS",
+      "element_mismatches": [],
+      "note": "neutral dimerisation"
+    },
+    {
+      "reaction_id": "R_D2EHPA_Metal_Dependent_Stoichiometry",
+      "family": "D2EHPA",
+      "name": "alternative stoichiometry (as written)",
+      "lhs": [
+        {
+          "species": "M3+",
+          "coeff": 1
+        },
+        {
+          "species": "HL",
+          "coeff": 2
+        }
+      ],
+      "rhs": [
+        {
+          "species": "ML2",
+          "coeff": 1
+        },
+        {
+          "species": "H+",
+          "coeff": 2
+        },
+        {
+          "species": "H2O",
+          "coeff": 1
+        }
+      ],
+      "element_balanced": false,
+      "charge_left": 3.0,
+      "charge_right": 2.0,
+      "charge_balanced": false,
+      "verdict": "FAIL",
+      "element_mismatches": [
+        [
+          "H",
+          2.0,
+          4.0
+        ],
+        [
+          "O",
+          0.0,
+          1.0
+        ]
+      ],
+      "note": "charge: left M3+ = +3; right 2 H+ = +2  => +3 vs +2 (diff +1). Also H2O appears with no oxygen source on the left. REAL defect."
+    },
+    {
+      "reaction_id": "R_CYCLE_DGA_D2EHPA",
+      "family": "DGA/D2EHPA",
+      "name": "differential exchange cycle",
+      "lhs": [
+        {
+          "species": "M3+",
+          "coeff": 1
+        },
+        {
+          "species": "L_DGA",
+          "coeff": 3
+        },
+        {
+          "species": "HL_D2EHPA",
+          "coeff": 3
+        }
+      ],
+      "rhs": [
+        {
+          "species": "ML3_DGA",
+          "coeff": 1
+        },
+        {
+          "species": "HL_DGA",
+          "coeff": 3
+        },
+        {
+          "species": "L_D2EHPA",
+          "coeff": 3
+        }
+      ],
+      "element_balanced": false,
+      "charge_left": 3.0,
+      "charge_right": 0.0,
+      "charge_balanced": false,
+      "verdict": "FAIL",
+      "element_mismatches": [
+        [
+          "L_DGA",
+          3.0,
+          6.0
+        ]
+      ],
+      "note": "charge +3 vs 0. A genuine exchange cycle must have equal charge on both sides; the anion is missing."
+    },
+    {
+      "reaction_id": "R_SAME_FAMILY_DGA",
+      "family": "DGA",
+      "name": "same-family reference (TYPO in original)",
+      "lhs": [
+        {
+          "species": "M3+",
+          "coeff": 1
+        },
+        {
+          "species": "L",
+          "coeff": 3
+        }
+      ],
+      "rhs": [
+        {
+          "species": "ML3_cation",
+          "coeff": 1
+        }
+      ],
+      "element_balanced": true,
+      "charge_left": 3.0,
+      "charge_right": 3.0,
+      "charge_balanced": true,
+      "verdict": "PASS",
+      "element_mismatches": [],
+      "note": "original wrote M^13+ which is a typo for M^3+. With the typo fixed the reaction is charge-balanced (+3 vs +3). Note the product must be the CATIONIC ML3^3+, not neutral ML3."
+    },
+    {
+      "reaction_id": "R_SAME_FAMILY_D2EHPA",
+      "family": "D2EHPA",
+      "name": "same-family reference (DUPLICATE of R_D2EHPA_1)",
+      "lhs": [
+        {
+          "species": "M3+",
+          "coeff": 1
+        },
+        {
+          "species": "HL",
+          "coeff": 3
+        }
+      ],
+      "rhs": [
+        {
+          "species": "ML3",
+          "coeff": 1
+        },
+        {
+          "species": "H+",
+          "coeff": 3
+        }
+      ],
+      "element_balanced": true,
+      "charge_left": 3.0,
+      "charge_right": 3.0,
+      "charge_balanced": true,
+      "verdict": "PASS",
+      "element_mismatches": [],
+      "note": "identical to R_D2EHPA_1"
+    }
+  ]
+}

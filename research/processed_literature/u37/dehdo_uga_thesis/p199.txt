@@ -1,0 +1,41 @@
+Chapter 6 
+165 
+ 
+Figure 6.3. DAm(III) as a function of absorbed dose at 298 K in various DEHDODGA 
+systems. Aqueous phase: 3 M nitric acid. Aqueous to organic phase ratio= 1:1. 
+Equilibration time= 1 hour. 
+Figure 6.4. DEu(III) as a function of absorbed dose at 298 K in various DEHDODGA 
+systems. Aqueous phase: 3 M nitric acid. Aqueous to organic phase ratio= 1:1. 
+Equilibration time= 1 hour. 
+0
+200
+400
+600
+800
+1000
+0
+100
+200
+300
+DAm(III)
+Absorbed dose/ kGy
+ 0.1 M DEHDODGA/n-dodecane irradiated
+ 0.1 M DEHDODGA-0.5 M DHOA/n-dodecane irradiated
+0
+50
+100
+150
+200
+250
+300
+100
+150
+200
+250
+300
+350
+DEu(III)
+Dose/ kGy
+ 0.1 DEHDODGA/n-dodecane solution prepared with 
+          neat DEHDODGA after irradiation
+ 0.1 M DEHDODGA-0.5 M DHOA/n-dodecane

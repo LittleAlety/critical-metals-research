@@ -1,0 +1,14 @@
+{
+  "n1_formula": "C18H36N2O3",
+  "n1_mw": 328.5,
+  "n1_pass": true,
+  "n2_rot": "all 6",
+  "n2_mw_steps": [
+    16.07,
+    16.06
+  ],
+  "n2_pass": true,
+  "n3_status": "PREVIOUSLY_VERIFIED",
+  "n4_global_baseline": 0.5073,
+  "n4_oracle": 0.7987,
+  "n4_global_pass": 

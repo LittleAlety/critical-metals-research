@@ -1,0 +1,66 @@
+Chapter 4 
+133 
+ 
+Table 4.12. The limiting organic concentration (LOC) and critical aqueous 
+concentration (CAC) of neodymium (III) during the extraction from nitric acid 
+medium by 0.1 M D3DEHDGA/n-dodecane at 298 K. Organic to aqueous phase ratio= 
+1:1.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Table 4.13. D of Am(III) and some fission products from simulated HLLW in 0.1 M 
+D3DEHDGA/n-dodecane at 298 K. [H+]SHLLW= 4 M. Organic to aqueous phase ratio = 
+1:1. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+4.15. Conclusions  
+The diglycolamide structure has been tuned to obtain the desirable properties required 
+for minor actinide partitioning from nitric acid medium. The tuning was carried out in two 
+modes, in the first mode, with only octyl groups on one amidic nitrogen atom and different 
+alkyl groups on the other nitrogen atom from hexyl to dodecyl groups. The UDGAs were 
+synthesized to derive the advantage of high D and enhanced LOC of neodymium and nitric 
+Aqueous phase 
+Initial 
+LOC 
+CAC 
+Nitric acid/ M 
+11.9 
+0.3 
+9.5 
+Nd(III) in 3 M HNO3/ 
+mM 
+295 
+24 
+225 
+Nd(III) in 4 M HNO3/ 
+mM 
+120 
+19 
+41.6 
+Nd(III) in 5 M HNO3/ 
+mM 
+40 
+17 
+11.5 
+Metal ion 
+D 
+Am(III) 
+66 
+Eu(III) 
+126 
+Sr(II) 
+0.11 
+Ba(II) 
+10-3 

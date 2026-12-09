@@ -1,0 +1,65 @@
+{
+  "phase": "U2.1.1",
+  "status": "PASS_WITH_PROCESS_DEFECT",
+  "closed_at": "2026-12-07T17:50+08:00",
+  "numbers": {
+    "dec_unique": 1432,
+    "dec_range": [
+      1,
+      1432
+    ],
+    "ledger_unique": 907,
+    "ledger_rows": 913,
+    "ledger_collisions": 6,
+    "manifest_entries": 2655
+  },
+  "required_artifacts": {
+    "found": 8,
+    "total": 8
+  },
+  "extra_artifacts": {
+    "found": 10,
+    "total": 10
+  },
+  "done": [
+    "**Git 基线审计**（本地 HEAD vs 远端、11 个未跟踪目录在远端全部存在、DECISIONS/LEDGER/PROJECT_STATE/MANIFEST 与远端逐字节一致）",
+    "**四处数字不一致修复**（10/12/27 口径、16 vs 27、README 325/236→实时值、PROJECT_STATE 的 P02 过时内容）",
+    "**MANIFEST 逐项核对**（2586 OK / 0 MISSING / 4 MISMATCH→已更新 / 0 重复，旧哈希保留）",
+    "**文献索引 13 列**（五状态互不派生已实测验证：仓库内 14 个 PDF 的 redistribution 不全 ALLOWED）",
+    "**五维独立性框架**（5/5 案例通过，含 §3.4 点名的陷阱）",
+    "**★ 发现 6 处台账编号冲突**（之前所有脚本都没发现，因为 set() 去重后编号连续）",
+    "**★ 建立 FROZEN_BASELINE.json**（可执行的比较基准）"
+  ],
+  "todo": [
+    "**验收报告被覆盖** ⇒ 应改为带时间戳的追加式（DEC-1427）",
+    "**报告引用未实测的数字** ⇒ 应要求「所有数字能用一条命令复现」（DEC-1429）",
+    "**6 处编号冲突仅止损未根治** ⇒ 需人工核对引用后重编号（DEC-1422）",
+    "**MANIFEST_REVISION_LOG 只记一次性快照** ⇒ 应增 `superseded_by` 字段（DEC-1424）",
+    "**台账无 `written_at` 字段** ⇒ 应从现在开始加（DEC-1422）"
+  ],
+  "review_versions": [
+    {
+      "round": "第 1 次",
+      "size": "3,571 字符",
+      "verdict": "PASS（8 项全过）",
+      "numbers": "DGDGA=UNCERTAIN",
+      "issue": "**已销毁，不可复核**"
+    },
+    {
+      "round": "第 2 次",
+      "size": "373 字符（现存）",
+      "verdict": "FAIL",
+      "numbers": "数字 1424/905/2648 正确",
+      "issue": "**误把时间差当系统性偏差**"
+    },
+    {
+      "round": "第 3 次（转述）",
+      "size": "—",
+      "verdict": "PASS",
+      "numbers": "称 DEC-999 / C-894",
+      "issue": "**数字与实测不符**"
+    }
+  ],
+  "frozen_baseline": "outputs/u2111/FROZEN_BASELINE.json",
+  "next_phase": "U050 与 U051 收口（不依赖 U2.1.1 的形式状态）"
+}

@@ -1,0 +1,29 @@
+Chapter 3 
+ 
+80 
+ 
+neodymium(III) are competing for extraction by DEHDODGA/n-dodecane. However, the 
+LOC of neodymium can be increased, similar to the LOC increase observed in case of HNO3, 
+by adding DHOA in organic phase. Figure 3.6 compares the LOC of neodymium(III) in the 
+presence and absence of DHOA in 0.1 M DEHDODGA/n-dodecane solution. As expected 
+the LOC increases with increase in the concentration of DHOA and decreases with increase 
+of nitric acid concentration. Addition of DHOA permits the determination of LOC of Nd(III) 
+even at the equilibrium acidity of 5–6 M. For instance, at 5 M nitric acid, the LOC of Nd(III) 
+increases from 3 mM to 5.5 mM by the addition of 0.1 M and 0.2 M DHOA respectively, in 
+0.1 M DEHDODGA in n-dodecane. This indicates that the concentration of DHOA in 0.1 M 
+DEHDODGA-DHOA-n-dodecane needs be manipulated to avoid the third phase formation 
+during the mixing of solution containing 8 g/L lanthanide (~50 mM Nd) in 4 M nitric acid. In 
+the present study the concentration of neodymium(III) and nitric acid was varied up to 
+100 mM and 5 M respectively. It was found that by adding 0.3 M of DHOA in 0.1 M 
+DEHDODGA/n-dodecane the third phase was formed when the initial concentration of 
+neodymium, [Nd(III)]ini, is 15 mM in 5 M nitric acid. Increasing the DHOA concentration to 
+0.4 M also resulted in third phase formation above 25 mM of Nd(III). However, by using 
+0.5 M DHOA in 0.1 M DEHDODGA/n-dodecane, the third was not observed at 50 mM 
+[Nd(III)]ini. Increasing the initial concentration of neodymium to 100 mM also does not result 
+in the formation of third phase. Thus, the present study suggests that it is desirable to use 
+0.5 M DHOA to avoid third phase formation during minor actinide partitioning from HLLW. 
+Based on the above results, the extraction of lanthanides (III) using 0.1 M DEHDODGA-
+0.5 M DHOA/n-dodecane from simulated high-level liquid waste corresponding to a burn-up 
+of 100 GWd/Te was studied to confirm the suitability of this proposed composition for minor 
+actinide partitioning. The composition of simulated HLLW is described in section 2.3.7. 
+ 

@@ -1,0 +1,49 @@
+{
+  "agent": "Agent F – U064 Validation",
+  "date": "2026-12-08",
+  "branches": {
+    "G64-R": {
+      "status": "BLOCKED",
+      "requires": ["G59", "G60"],
+      "blocker": "G59纠错 + G60响应均未完成",
+      "missing": [
+        "M01–M12 逐项裁决与证据 (G59)",
+        "统计检验预注册 + 共同局部支持域 (G60)",
+        "真正独立未见来源或回顾性等级明确 (G64-R)"
+      ],
+      "next_action": "等待 U059/U060 交付后重新评估"
+    },
+    "G64-E": {
+      "status": "BLOCKED",
+      "requires": ["G59", "G61"],
+      "blocker": "G59纠错 + G61差分均未完成",
+      "missing": [
+        "M01–M12 逐项裁决与证据 (G59)",
+        "物种/反应配平 + 相同参考态 + 误差来源核实 (G61)",
+        "预注册冻结 + 对照模型 (G64-E)"
+      ],
+      "next_action": "等待 U059/U061 交付后重新评估"
+    },
+    "G64-I": {
+      "status": "BLOCKED",
+      "requires": ["G59", "G62"],
+      "blocker": "G59纠错 + G62辨识均未完成",
+      "missing": [
+        "M01–M12 逐项裁决与证据 (G59)",
+        "同配体真实梯度 + 噪声模型 + 统一参数尺度 (G62)",
+        "独立分组 + 迁移框架 (G64-I)"
+      ],
+      "next_action": "等待 U059/U062 交付后重新评估"
+    }
+  },
+  "global_blockers": {
+    "G59": "所有分支共同依赖，当前 PENDING，无例外解锁路径",
+    "independent_test_sets": "当前无真正独立未见来源，仅回顾性分析",
+    "data_leakage": "Liu2020/Liu2022 DEPENDENT，不能作为独立样本"
+  },
+  "verdict_summary": {
+    "R": "BLOCKED – 等待 G59+G60",
+    "E": "BLOCKED – 等待 G59+G61",
+    "I": "BLOCKED – 等待 G59+G62"
+  }
+}

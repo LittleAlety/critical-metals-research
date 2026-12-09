@@ -1,0 +1,13 @@
+﻿ligand,ligand_full_name,branch_position,metal,slope_n,intercept_b,R2,evidence_grade,conditions,source
+Lᴵ,"N,N′-dimethyl-N,N′-di(1-ethylhexyl) diglycolamide (DMDEHDGA)",α-位支化,La,2.31,3.55,0.99,L1（图内拟合方程标注）,"40/60(v/v)% n-octanol/kerosene, [HNO3]=3 M, O:A=1:1, [L]=0.02 M, 298 K","10.1016/j.net.2024.103379 Fig.6, 印刷 p.4"
+Lᴵ,"N,N′-dimethyl-N,N′-di(1-ethylhexyl) diglycolamide (DMDEHDGA)",α-位支化,Pr,1.94,3.81,0.99,L1（图内拟合方程标注）,"40/60(v/v)% n-octanol/kerosene, [HNO3]=3 M, O:A=1:1, [L]=0.02 M, 298 K","10.1016/j.net.2024.103379 Fig.6, 印刷 p.4"
+Lᴵ,"N,N′-dimethyl-N,N′-di(1-ethylhexyl) diglycolamide (DMDEHDGA)",α-位支化,Eu,2.03,4.41,0.98,L1（图内拟合方程标注）,"40/60(v/v)% n-octanol/kerosene, [HNO3]=3 M, O:A=1:1, [L]=0.02 M, 298 K","10.1016/j.net.2024.103379 Fig.6, 印刷 p.4"
+Lᴵ,"N,N′-dimethyl-N,N′-di(1-ethylhexyl) diglycolamide (DMDEHDGA)",α-位支化,Tb,2.03,4.63,0.99,L1（图内拟合方程标注）,"40/60(v/v)% n-octanol/kerosene, [HNO3]=3 M, O:A=1:1, [L]=0.02 M, 298 K","10.1016/j.net.2024.103379 Fig.6, 印刷 p.4"
+Lᴵ,"N,N′-dimethyl-N,N′-di(1-ethylhexyl) diglycolamide (DMDEHDGA)",α-位支化,Er,2.09,4.94,0.98,L1（图内拟合方程标注）,"40/60(v/v)% n-octanol/kerosene, [HNO3]=3 M, O:A=1:1, [L]=0.02 M, 298 K","10.1016/j.net.2024.103379 Fig.6, 印刷 p.4"
+Lᴵ,"N,N′-dimethyl-N,N′-di(1-ethylhexyl) diglycolamide (DMDEHDGA)",α-位支化,Yb,2.11,5.05,0.99,L1（图内拟合方程标注）,"40/60(v/v)% n-octanol/kerosene, [HNO3]=3 M, O:A=1:1, [L]=0.02 M, 298 K","10.1016/j.net.2024.103379 Fig.6, 印刷 p.4"
+Lᴵᴵ,"N,N′-dimethyl-N,N′-di(2-ethylhexyl) diglycolamide (DMD2EHDGA)",β-位支化,La,1.76,3.08,0.98,L1（图内拟合方程标注）,"40/60(v/v)% n-octanol/kerosene, [HNO3]=3 M, O:A=1:1, [L]=0.02 M, 298 K","10.1016/j.net.2024.103379 Fig.6, 印刷 p.4"
+Lᴵᴵ,"N,N′-dimethyl-N,N′-di(2-ethylhexyl) diglycolamide (DMD2EHDGA)",β-位支化,Pr,2.01,3.69,0.97,L1（图内拟合方程标注）,"40/60(v/v)% n-octanol/kerosene, [HNO3]=3 M, O:A=1:1, [L]=0.02 M, 298 K","10.1016/j.net.2024.103379 Fig.6, 印刷 p.4"
+Lᴵᴵ,"N,N′-dimethyl-N,N′-di(2-ethylhexyl) diglycolamide (DMD2EHDGA)",β-位支化,Eu,2.04,4.39,0.99,L1（图内拟合方程标注）,"40/60(v/v)% n-octanol/kerosene, [HNO3]=3 M, O:A=1:1, [L]=0.02 M, 298 K","10.1016/j.net.2024.103379 Fig.6, 印刷 p.4"
+Lᴵᴵ,"N,N′-dimethyl-N,N′-di(2-ethylhexyl) diglycolamide (DMD2EHDGA)",β-位支化,Tb,2.01,4.55,0.98,L1（图内拟合方程标注）,"40/60(v/v)% n-octanol/kerosene, [HNO3]=3 M, O:A=1:1, [L]=0.02 M, 298 K","10.1016/j.net.2024.103379 Fig.6, 印刷 p.4"
+Lᴵᴵ,"N,N′-dimethyl-N,N′-di(2-ethylhexyl) diglycolamide (DMD2EHDGA)",β-位支化,Er,2.02,4.78,0.97,L1（图内拟合方程标注）,"40/60(v/v)% n-octanol/kerosene, [HNO3]=3 M, O:A=1:1, [L]=0.02 M, 298 K","10.1016/j.net.2024.103379 Fig.6, 印刷 p.4"
+Lᴵᴵ,"N,N′-dimethyl-N,N′-di(2-ethylhexyl) diglycolamide (DMD2EHDGA)",β-位支化,Yb,2.03,4.86,0.99,L1（图内拟合方程标注）,"40/60(v/v)% n-octanol/kerosene, [HNO3]=3 M, O:A=1:1, [L]=0.02 M, 298 K","10.1016/j.net.2024.103379 Fig.6, 印刷 p.4"

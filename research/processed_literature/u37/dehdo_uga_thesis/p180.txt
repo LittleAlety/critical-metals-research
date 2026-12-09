@@ -1,0 +1,79 @@
+Chapter 5 
+146 
+ 
+HDEHDGA/n-dodecane was studied initially. Figure 5.4 shows the extraction of Am(III) in 
+0.05 M HDEHDGA/n-dodecane as a function of equilibrium concentration of nitric acid in 
+aqueous phase. It is observed that the DAm(III) decreases with increase in the concentration of 
+nitric acid, as expected for an acidic extractant. Linear regression analysis of the extraction 
+data yields a slope of 2, which is in good agreement with the slope reported by Suneesh et al. 
+[76] for the extraction of trivalent metal ions in HDEHDGA/n-dodecane (the data at 10-3 M 
+nitric acid could not be considered for linear regression due to complete extraction of Am(III) 
+and large uncertainty in the distribution ratio values obtained). This indicates that two 
+molecules of HDEHDGA are involved in the extraction step as shown in equation 5.1. The 
+nitrate ion in equation 5.2 is included for charge neutralization. In contrast to this 
+observation, the DAm(III) in the neutral extractant, 0.1 M D3DODGA/n-dodecane, shown in 
+figure 5.4, increases with increase in the concentration of nitric acid. The mechanistic aspects 
+of Am(III) extraction in 0.1 M D3DODGA/n-dodecane was already described in chapter 4. 
+Those results showed the involvement of three molecules of D3DODGA for the extraction of 
+trivalents from nitric acid medium, as shown in equation 5.2.    
+                (5.1) 
+ 
+(5.2) 
+ 
+5.3.2. Extraction in combined extractants 
+The extraction behavior of Am(III) in 0.1 M D3DODGA-0.05 M HDEHDGA/n-
+dodecane, is also shown in figure 5.4. It is interesting to observe that the DAm(III) in combined 
+extractants, initially decreased with increase in the concentration of nitric acid, reaches a 
+minimum value at 0.1 M nitric acid followed by an increase. Below 0.1 M nitric acid, it is 
+interesting to observe that the DAm(III) in 0.1 M D3DODGA-0.05 M HDEHDGA/n-dodecane 
+are lower than those observed in 0.05 M HDEHDGA/n-dodecane. However, above 0.1 M 
+.
+aq
+H
+2
+org
+)
+-
+3
+(NO
+2
+Am(DEHDGA)
+-
+aq
+ 3
+NO
+org
+HDEHDGA
+2
+aq
+Am(III)
+
+
+
+
+
+org
+3
+DODGA)
+3
+(D
+3)
+3
+NO
+(
+Am
+-
+aq
+3
+NO
+3
+org
+DODGA
+3
+D
+3
+aq
+Am(III)
+
+
+

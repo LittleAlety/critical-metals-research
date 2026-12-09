@@ -1,0 +1,31 @@
+Chapter 2 
+55 
+ 
+27.60,27.52,27.05, 27.02, 26.90, 26.84, 26.50, 26.09, 25.52, 25.34,24.72, 23.86, 22.68, 20.81, 
+17.49, 14.11. The IR spectrum showed the transmittance bands at the following frequencies 
+(cm-1) 2924 (C-H stretching), 1651(C=O stretching), 1350(C-N stretching), 1126 (C-O 
+stretching). The molecular ion peak in the mass spectrum was fond at m/z 692.7. Yield was 
+>60 %. 
+D3DEHDGA:1H-NMR ( 500 MHz, CDCl3, TMS, 298 K) at δ 4.30 (s, 2H), -O-CH2-CO-N-, 
+4.16 (s,2H), -O-CH2-CO-N-, 3.28-3.24 (m, 4 H), -CO-N-CH2-R, 3.15-3.12(m, 4 H)-CO-N-
+CH2-R, 1.79-1.77(m, 10 H) CH3-CH2-(CH2)n-N-, 1.30-1.26 (m, 44 H) CH3-CH2-(CH2)n-CH2-
+N-, 0.89-0.87 (m, 18 H) CH3-(CH2)n-N. 13C-NMR (500 MHz, CDCl3, TMS, 298 K) δ 169.09, 
+168.47, 153.57, 77.29, 76.78, 71.03, 69.10, 68.49, 47.04, 46.93, 46.23, 45.79, 37.94, 36.68, 
+32.29, 31.90, 30.56, 30.51, 29.61, 29.54, 29.45, 29.41, 29.37, 29.33, 29.29, 28.97, 28.81, 
+27.60, 27.51, 27.04, 27.01, 26.89, 26.84, 26.09,  25.52, 25.34, 24.71, 23.78, 23.07, 22.99, 
+22.67, 14.09,14.01, 10.93. The IR spectrum showed the transmittance bands at the following 
+frequencies (cm-1) 2927 (C-H stretching), 1762(C=O stretching), 1647(C=O stretching), 
+1350(C-N stretching), 1128 (C-O stretching). The molecular ion peak in the mass spectrum 
+was found at m/z 692.7. 
+ 
+2.3.4. Extraction of nitric acid and KH determination 
+The basicity of the ligand (KH) is an important parameter that decides the extraction of 
+metal ions. The basicity of the UDGAs synthesized in the present study was determined by 
+the procedure, based on the extraction of nitric acid, is described below [43]. To determine 
+the basicity of UDGA, the extraction of nitric acid from 1 M nitric acid medium was studied 
+as a function of concentration of UDGA in n-dodecane at 298 K. The interaction of nitric 
+acid with UDGA is given by equilibrium expression 2.1. 
+       H+
+(aq)  +  NO3
+-
+(aq) +  nUDGA(org)  ⇌  HNO3.nUDGA(org)                                   (2.1)

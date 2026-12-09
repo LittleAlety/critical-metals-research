@@ -1,0 +1,56 @@
+17
+DGA Resin and Contact 
+Concentration
+Dw
+% 
+Extraction
+% DGA loading 
+based on 3:1 
+DGA:Dy Mole 
+Ratio
+% DGA loading
+Based on 2:1 
+DGA:Dy Mole 
+Ratio
+DEHPDGA 0.615 mM Dy
+134,200
+99.94%
+15.5%
+10.3%
+DEHPDGA 9.23 mM Dy 
+64.00
+44.5%
+100%
+67.1%
+TODGA 0.615 mM Dy
+91,020
+99.90%
+15.3%
+10.2%
+TODGA 9.23 mM Dy
+40.66
+31.4%
+70.1%
+46.7%
+DMDODGA 0.615 mM Dy
+1,273,000
+99.99%
+10.1%
+6.7%
+DMDODGA 9.23 mM Dy
+3,586
+97.9%
+144%
+96.2%
+Consistent with the HNO3 test results, DMDODGA was the strongest extractant among the three 
+in 3 M HCl media. TODGA and DEHPDGA performed similarly to one another, with 
+DEHPDGA achieving slightly higher extraction values. The results for the 3 M HCl testing for 
+TODGA and DEHPDGA contrasted that of the HNO3 tests discussed earlier, but were consistent 
+with solvent extraction studies, where DEHPDGA outperformed TODGA for extraction from 3 
+M HCl (Figure 2). One notable physical observation occurred during the experiment when the 
+resins and feed solutions were subjected to thorough mixing on a rotary wheel mixer. Upon 
+initial feed contact, clustered masses of resin formed. This phenomenon was not observed with 
+the HNO3 tests and may be a limitation associated with HCl. Additionally, as the mixing 
+progressed, larger masses formed, which may have inhibited optimal mass transfer and thus Dy 
+extraction. Excluding the TODGA Dw results, it could also be observed that testing performed 
+with HNO3 resulted in higher weight distribution values than those of HCl. 

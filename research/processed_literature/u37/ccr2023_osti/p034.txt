@@ -1,0 +1,83 @@
+34 
+ 
+3.2.1 
+Aggregation Properties of TODGA and T2EHDGA 
+1 
+ 
+2 
+TODGA is the preferred DGA derivative for industrial solvent extraction, hence several studies have been 
+3 
+dedicated to determining the CAC through interfacial tension techniques and understanding its speciation in the 
+4 
+organic phase. The CAC of TODGA is observed at 0.1 M TODGA/n-dodecane in contact with 2 M HNO3 and at 
+5 
+0.2 M TODGA/n-dodecane in contact with 4 M HNO3. [46,57,85,87,141] Supramolecular aggregates were 
+6 
+confirmed by the slow transition of interfacial tension approaching the CAC.[93,141] Nanostructure of the 
+7 
+organic phase results from its phase behavior determined by the physical properties of these critical points.[128] 
+8 
+The addition of HNO3 to the organic phase disrupts the extended water network inside the polar core, changing 
+9 
+the water-water and water-TODGA inter-molecular interactions.[2,51,53] These interactions result in the 
+10 
+formation of 1:1 and 1:2 DGA:HNO3 adducts, the morphology of which strongly depends on the polarity of the 
+11 
+aggregates, but is independent of TODGA concentration.[53,57,141]  
+12 
+ 
+13 
+Maintaining HNO3 concentrations initially in the aqueous phase below 1 M, TODGA forms ellipsoidal monomers 
+14 
+and dimers in n-dodecane, but increasing HNO3 to 1 M, quickly results in tetramers dominating the organic 
+15 
+phase, as evident from SANS. [15,17,85] Increasing HNO3 beyond 2 M, converts all the dimers to 
+16 
+tetramers.[57,85] Understanding the trend in diffusion coefficients in these systems can be related to interactions 
+17 
+between aggregates. The initial decrease in diffusion coefficients across varying concentrations of TODGA (0.1-
+18 
+0.3 M) in n-dodecane, suggests the presence of an attractive interaction between two tetrameric aggregates.[132] 
+19 
+Attractive inter-aggregate interactions observed between tetrameric TODGA aggregates likely arises from intra-
+20 
+aggregate VDW forces via extracted HNO3.[132] The presence of attractive interactions leads to an increase in 
+21 
+viscosity of the reverse micellar-like solution.[132] Therefore, the extractant number as a function of increasing 
+22 
+HNO3 concentration from 0-3 M was investigated using either 0.1 M TODGA/n-dodecane or 0.1 M 
+23 
+T2EHDGA/n-dodecane.  
+24 
+ 
+25 
+At a HNO3 concentration of 2 M, the power-law dependence on the small-angle neutron scattering intensity, I(q), 
+26 
+was shown to approach -1, as displayed in Figure 18.[34,49,85,141] The average diameter of the aggregates 
+27 
+maintains similar dimensions, as indicated by the scattering intensities at high q, having similar intensities across 
+28 
+varying concentrations of HNO3. Both features at high q and low q with respect to their intensities, indicate 
+29 
+transformation from globular to an elongated or ellipsoidal reverse micellar structure. As shown in Figure 18, 
+30 
+with increasing HNO3 concentration, the neutron cross section at low scattering angles increases, indicating an 
+31 
+increase in both aggregate size and number of extractant molecules per aggregate.[34] In these systems, the 
+32 
+number of extractant molecules is consistent between TODGA and T2EHDGA, except for 6 M HNO3, where a 
+33 
+decrease in extractant number is observed for T2EHDGA, due to TPF.[34] Differences in the SANS data are 
+34 
+shown in Figure 18 [34], where it is evident that the power-law dependence is higher with TODGA than 
+35 
+T2EHDGA. When 0.1 M TODGA/n-alkane is in contact with HNO3 less than 2.02 M, the organic phase is 
+36 
+dominated by spherical monomer and dimer aggregates as indicated by the power-law dependence of zero on 
+37 
+I(q). Increasing the concentration of HNO3 to 2.02 M results in the formation of elongated, potentially rod-like 
+38 
+hexameric aggregates.[49] Therefore, the aggregate structure appears dependent on the concentration of HNO3, as 
+39 
+increasing the HNO3 concentration is correlated with the formation of elongated aggregates. 
+40 

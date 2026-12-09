@@ -1,0 +1,14 @@
+﻿panel,diluent,metal,n_carbon,logD,grade,note
+d,n-dodecane,Eu,5,2.0,L1（目视读数 ±0.05）,Am 点截断
+d,n-dodecane,Eu,6,1.55,L1（目视读数 ±0.05）,Am 点截断
+d,n-dodecane,Eu,8,1.5,L1（目视读数 ±0.05）,Am 点截断
+d,n-dodecane,Eu,10,1.08,L1（目视读数 ±0.05）,
+d,n-dodecane,Am,5,2.6,L1（目视读数 ±0.05）,图框上缘截断 ⇒ 下界 ≥2.6
+d,n-dodecane,Am,6,2.6,L1（目视读数 ±0.05）,图框上缘截断 ⇒ 下界 ≥2.6
+d,n-dodecane,Am,8,2.6,L1（目视读数 ±0.05）,图框上缘截断 ⇒ 下界 ≥2.6
+d,n-dodecane,Am,10,2.2,L1（目视读数 ±0.05）,
+b,toluene,Eu,4,0.35,L1（目视读数 ±0.05）,
+b,toluene,Eu,5,-0.3,L1（目视读数 ±0.05）,
+b,toluene,Eu,6,-0.5,L1（目视读数 ±0.05）,
+b,toluene,Eu,8,-0.55,L1（目视读数 ±0.05）,
+b,toluene,Eu,10,-0.75,L1（目视读数 ±0.05）,

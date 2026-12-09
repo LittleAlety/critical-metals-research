@@ -1,0 +1,3 @@
+﻿"dataset_id","n_sources","n_sources_with_doi","doi_resolution_pct","n_experiments","n_conditions","n_measurements","n_metals","metals","logD_min","logD_max"
+"D01","640","0","0.0","191","764","764","17","Ce;Dy;Er;Eu;Gd;Ho;La;Lu;Nd;Pm;Pr;Sc;Sm;Tb;Tm;Y;Yb","-10.79","6.49"
+"D16","45","17","37.78","153","153","1202","14","Ce;Dy;Er;Eu;Gd;Ho;La;Lu;Nd;Pr;Sm;Tb;Tm;Yb","-4.0","3.593"

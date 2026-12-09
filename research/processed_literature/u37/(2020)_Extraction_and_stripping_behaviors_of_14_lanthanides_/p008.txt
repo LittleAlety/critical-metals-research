@@ -1,0 +1,124 @@
+	
+Journal of Radioanalytical and Nuclear Chemistry
+1 3
+a PUREX Raffinate Part I: batch extraction optimization studies 
+and stability tests. Solvent Extr Ion Exch 25:703–721
+	 9.	 Murakami S, Matsumiya M, Yamada T, Tsunashima K (2016) 
+Extraction of Pr(III), Nd(III), and Dy(III) from HTFSA aqueous 
+solution by TODGA/phosphonium-based ionic liquids. Solvent 
+Extr Ion Exch 34:172–187
+	10.	 Nave S, Modolo G, Madic C, Testard F (2004) Aggregation prop-
+erties of N, N, N′, N′-tetraoctyl-3-oxapentanediamide (TODGA) 
+in n-dodecane. Solvent Extr Ion Exch 22:527–551
+	11.	 Sasaki Y, Sugo Y, Suzuki S, Tachimori S (2001) The novel 
+extractants, digycolamides, for the extraction of lanthanides and 
+actinides and actinides in HNO3-n-dodcane system. Solvent Extr 
+Ion Exch 19:91–103
+	12.	 Yaita T, Herlinger AW, Thiyagarajan P, Jensen MP (2004) Influ-
+ence of extractant aggregation on the extraction of trivalent f-ele-
+ment cations by a tetraalkyldiglycolamide. Solvent Extr Ion Exch 
+22:553–571
+	13.	 Yuan H, Hong W, Zhou Y, Pu B, Gong A, Xu T, Yang Q, Li F, Qiu 
+L, Zhang W (2018) Extraction and back-extraction behaviors of 
+14 rare earth elements from sulfuric acid medium by TODGA. J 
+Rare Earths 36:642–647
+	14.	 Deepika P, Sabharwal KN, Srinivasan TG, Vasudeva Rao PR 
+(2010) Studies on the use of N, N, N´, N´-tetra(2-ethylhexyl) 
+diglycolamide (TEHDGA) for actinide partitioning. I: investiga-
+tion on third-phase formation and extraction behavior. Solvent 
+Extr Ion Exch 28:184–201
+	15.	 Deepika P, Sabharwal KN, Srinivasan TG, Vasudeva Rao PR 
+(2011) Studies on the use of N, N, N′, N′-tetra(2-ethylhexyl) digly-
+colamide (TEHDGA) for actinide partitioning II: investigation on 
+radiolytic stability. Solvent Extr Ion Exch 29:230–246
+	16.	 Cai XC, Wei B, Han JX, Li YX, Cui Y, Sun GX (2016) Solvent 
+extraction of iron(III) from hydrochloric acid solution by N, N, N′, 
+N′-tetra-2-ethylhexyldiglycolamide in different diluents. Hydro-
+metallurgy 164:1–6
+	17.	 Cui Y, Wang YQ, Pang MP, Zhang LN, Zhou HF, Dang QY, Sun 
+GX (2015) Effect of diluents on the extraction and separation of 
+Fe(III) and Cu(II) from hydrochloric acid solutions using N, N, 
+N′, N′-tetrabutyl succinamide. Hydrometallurgy 152:1–6
+	18.	 Cui Y, Yang JH, Yang GM, Xia GM, Nie Y, Sun GX (2012) Effect 
+of diluents on extraction behavior of rare earth elements with N, 
+N, N′, N′-tetrabutyl-3-oxy-glutaramide from hydrochloric acid. 
+Hydrometallurgy 121–124:16–21
+	19.	 Stephan H, Gloe K, Beger J (1991) Liquid-liquid extraction of 
+strontium with amido podands. Solvent Extr Ion Exch 9:435–458
+	20.	 Sasaki Y, Sugo Y, Morita K (2015) The effect of alkyl substitu-
+ents on actinide and lanthanide extraction by diglycolamide com-
+pounds. Solvent Extr Ion Exch 33:625–641
+	21.	 Sasaki Y, Choppin R (1996) Solvent extraction of Eu, Th, U, Np 
+and Am with N, N′-dimethyl-N, N′-dihexyl-3-oxapentanediamide 
+and its analogous compounds. Anal Sci 12:225–230
+	22.	 Rama Swami K, Venkatesan KA, Antony MP (2018) Aggrega-
+tion behavior of alkyldiglycolamides in n-dodecane medium dur-
+ing the extraction of Nd(III) and nitric acid. Ind Eng Chem Res 
+57:13490–13497
+	23.	 Sun GX, Liu M, Cui Y, Yuan ML, Yin SH (2010) Synthesis of N, 
+N′-dimethyl-N, N′-dioctyl-3-oxadiglycolamide and its extraction 
+properties for lanthanides. Solvent Extr Ion Exch 28:482–494
+	24.	 Liu YY, Gao Y, Wei Z, Zhou Y, Zhang M, Hou HG, Tian GX 
+(2018) He H (2018) Extraction behavior and third phase for-
+mation of neodymium(III) from nitric acid medium in N, 
+N′-dimethyl-N, N′-dioctyl-3-oxadiglcolamide. J Radioanal Nucl 
+Chem 318:2087–2096
+	25.	 Wei Z, Lu C, Zhou Y, Jiao CS, Zhang M, Hou HG, Gao Y, 
+Tian GX (2019) Extraction and separation performance of 
+rhenium(VII) and uranium(VI) from nitric acid medium using N, 
+N’-dimethyl-N,N’-dioctyl diglycolamide. J Radioanal Nucl Chem 
+323:875–884
+	26.	 McLachlan F, Greenough K, Geist A, McLuckie B, Modolo 
+G, Wilden A, Taylor R (2016) Nitric acid extraction into the 
+TODGA/TBP solvent. Solvent Extr Ion Exch 34:334–346
+	27.	 Ravi J, Venkatesan KA, Antony MP, Srinivasan TG, Vasudeva 
+Rao PR (2014) Feasibility of using Di-dodecyl-Di-octyl diglycola-
+mide for partitioning of minor actinides from fast reactor high-
+level liquid waste. Solvent Extr Ion Exch 32:424–436
+	28.	 Xu YB, Gao Y, Zhou Y, Fan CC, Hou HG, Zhang M (2017) 
+Extraction behavior of strontium from nitric acid medium with 
+N, N’-dimethyl-N,N’-dioctyldiglcolamide. Solvent Extr Ion Exch 
+35:507–518
+	29.	 Mowafy EA, Mohamed D (2014) Extraction behavior of triva-
+lent lanthanides from nitric acid medium by selected structurally 
+related diglycolamides as novel extractants. Sep Purif Technol 
+128:18–24
+	30.	 Mowafy EA, Mohamed D (2017) Extraction of rare earth elements 
+from nitrate solution using novel unsymmetrical diglycolamide. 
+Sep Sci Technol 52:1006–1014
+	31.	 Pitzer KS (1973) Thermodynamics of electrolytes I: theoretical 
+basis and general equations. J Phys Chem 77:268
+	32.	 Pitzer KS, Mayorga G (1973) Thermodynamics of electrolytes II: 
+activity and osmotic coefficients for strong electrolytes with one 
+or both ions univalent. J Phys Chem 77:2300–2308
+	33.	 Pitzer KS (2018) Activity Coefficients in Electrolyte Solutions. 
+CRC Press, FL, Boca Raton
+	34.	 Liu XL, Sun GX, Cai XC, Yang XF, Li YX, Sun ZM, Cui Y 
+(2015) Extraction of U(VI) with N, N, N′, N′-tetraoctyl digly-
+colamide from nitric acid solution. J Radioanal Nucl Chem 
+306:549–553
+	35.	 Mowafy EA, Mohamed D (2015) Extraction and separation of 
+Nd(III), Sm(III), Dy(III), Fe(III), Ni(II), and Cs(I) from concen-
+trated chloride solutions with N, N, N′, N′-tetra(2-ethylhexyl) 
+diglycolamide as new extractant. J Rare Earths 33:432–438
+	36.	 Mowafy EA, Aly HF (2007) Synthesis of some N, N, N′, 
+N′-tetraalkyl-3-oxa-pentane-1,5-diamide and their applications 
+in solvent extraction. Solvent Extr Ion Exch 25:205–224
+	37.	 Pathak PN, Ansari SA, Godbole SV, Dhobale AR, Manchanda VK 
+(2009) Interaction of Eu3+ with N, N, N’, N’-tetraoctyl diglycola-
+mide: a time resolved luminescence spectroscopy study. Spectro-
+chim Acta A 73:348–352
+	38.	 Sasaki Y, Masaki T, Saeki M (2007) Size selective extraction of N, 
+N, N′, N′-tetraoctyldiglycolamide and the structure of its divalent 
+metal complex. Chem Lett 36:488–489
+	39.	 Kou F, Yang SL, Qian H, Zhang LH, Beavers CM, Teat SJ, Tian 
+GX (2016) A fluorescence study on the complexation of Sm(III), 
+Eu(III) and Tb(III) with tetraalkyldiglycolamides (TRDGA) in 
+aqueous solution, in solid state, and in solvent extraction. Dalton 
+Trans 45:18484–18493
+	40.	 Kou F, Yang SL, Zhang LH, Teat SJ, Tian GX (2016) Complexa-
+tion of Ho(III) with tetraalkyl-diglycolamide in aqueous solutions 
+and a solid state compared in organic solutions of solvent extrac-
+tion. Inorg Chem Commun 71:41–44
+Publisher’s Note  Springer Nature remains neutral with regard to 
+jurisdictional claims in published maps and institutional affiliations.

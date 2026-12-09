@@ -1,0 +1,29 @@
+ 
+ Chapter 1 
+ 
+18
+Tri-n-octylamine (Alamine 336) and tri-octylmethylammonium chloride (Aliquat 
+336) are the two important basic extractants used for several applications. 
+ 
+1.8.1.3. Neutral extractants 
+Neutral extractants are reagents containing donor atoms with lone pair of electrons for 
+the solvation of neutral inorganic species. Extraction involves the formation of an addition 
+complex comprising undissociated electrically neutral salt and the extractant. The addition 
+complex thus formed is soluble in the organic phase than in the aqueous solution. Two main 
+groups of extractants in this category are organic reagents containing oxygen bonded to 
+carbon such as ethers, esters, ketones, and amides and those containing oxygen or sulphur 
+bonded to phosphorus, such as alkyl phosphates or alkyl thio phosphates etc.,[15]. Organic 
+reagents such as amides, diamides, triesters of phosphoric, phosphonic, phosphinic acids, 
+organic sulphoxides, sulfides etc., belong to the family of neutral extractants. The solvating 
+power depends strongly on the basicity of the reagent. TBP is the most widely used neutral 
+extractant. More details regarding this class of extractants are discussed in the subsequent 
+chapters.  
+ 
+1.8.1.4. Chelating extractants 
+The essential feature of chelating extractants is that they show chelation behaviour, 
+the formation of ring structures involving the extractant molecule as a ligand to the metal ion. 
+Reagents such as hydroxyoximes and diketones especially. 5,8-diethyl-7-hydroxy-6-
+dodecanone oxime (LIX 63), 2-hydroxy-5-dodecylbenzophenone oxime (LIX 64), 
+thenoyltrifluoro acetone (TTA) etc., belong to this family of extractants [15].  
+Depending upon the feed type, nature of metal ions, and process conditions different 
+types of extractants are employed at different stages of nuclear reprocessing and allied waste 

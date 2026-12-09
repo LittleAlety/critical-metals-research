@@ -1,0 +1,16 @@
+Chapter 6 
+182 
+ 
+DEHDODGA/n-dodecane increased the radiolytic damage of DEHDODGA. Though, the 
+DAm(III) decreased with increase in absorbed dose, they are sufficiently high for the 
+partitioning of trivalent minor actinides from HLLW in all the UDGAs even up to a high dose 
+of 500 kGy.  The third phase formation tendency of 0.1 M D3DEHDGA/n-dodecane and 
+0.1 M D3DODGA/n-dodecane increased with increase of absorbed dose. However, the CAC 
+values of trivalent f-element, Nd(III) are quite higher than their concentration in HLLW. The 
+efficient extraction of Am(III) was achieved by irradiated D3DEHDGA and D3DODGA from 
+the simulated HLLW of fast reactor fuel without the need of any phase modifiers indicating 
+the robust nature of these UDGAs. The quantitative recovery of Am(III) from the loaded 
+irradiated UDGAs suggesting the innocuous nature of the degradation products. Thus the 
+radiolytic degradation studies of UDGAs clearly indicated their robust and promising nature 
+for the separation of trivalent minor actinides from HLLW.  
+ 

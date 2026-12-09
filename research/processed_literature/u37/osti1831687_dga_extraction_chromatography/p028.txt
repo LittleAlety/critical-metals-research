@@ -1,0 +1,24 @@
+28
+proportionally diminish at high Dy concentration. This is in agreement with the performance of 
+the TODGA resin at higher Dy concentration, resulting in 2:1 ligand-to-metal coordination. A 
+slightly-higher-than-six inner-sphere coordination number (CN) derived from the EXAFS fitting 
+(CN = 6.8) can be interpreted as coming from the residual water occupying a vacant coordination 
+site. Perhaps even more striking is the comparison of the results for the DMDODGA resin, 
+revealing even more significant drop in the intensities of the FT-EXAFS correlation peaks at 
+higher Dy concentration. Most significantly, Dy CN in the presence of nitrate counterions 
+optimized to a value of 6.06, which is precisely what is anticipated for a complex formed with two 
+tridentate DGA ligands. A somewhat larger value of 6.9 for CN obtained in the chloride system is 
+most likely due to incomplete water removal. Assuming 2:1 ligand-to-metal coordination in both 
+HNO3 and HCl media, as observed in DMDODGA resin loading studies, more water is expected 
+to be retained in the presence of more hydrophilic Cl– counterions. Likewise, the amount of water 
+removed from the inner coordination sphere of Dy3+ is expected to be higher for DMDODGA, 
+being a stronger extractant than TODGA. DEHPDGA resin exhibits the smallest changes in the 
+FT-EXAFS peaks upon increasing Dy concentration, consistent with low Dy extraction efficiency 
+in both the nitrate and chloride systems.  
+Despite the uncertainties associated with characterization of the local structure of amorphous 
+solids, a reasonable structural model of Dy coordination at high loading emerges from the 
+combination of EXAFS and DFT modeling studies. Whenever the DGA loading based on 2:1 
+ligand-to-metal ratio is close to 100%, there is a drop in the intensities of the FT-EXAFS 
+correlation peaks indicating that on average there are less than three DGA ligands around each 
+Dy3+. In the most informative case involving extraction by the DMDODGA resin from the nitric 
+acid, the coordination number is very close to six, exactly what is expected for coordination with 

@@ -1,0 +1,42 @@
+Chapter 3 
+ 
+77 
+ 
+3.4. Third phase formation behavior of DEHDODGA 
+3.4.1. Third phase formation with nitric acid 
+Sasaki et al. [67] studied the third phase formation behaviour of various DGAs and 
+reported that the LOC and CAC values increase with increase of alkyl chain length attached 
+to amidic nitrogen atom of DGAs. DGAs extract significant amount of nitric acid and some 
+of them form third phase even with nitric acid alone. For example, 0.1 M 
+TODGA/n-dodecane and 0.2 M TEHDGA/n-dodecane form third phase when they 
+equilibrated with equal volume of 6 M and 4 M nitric acids respectively at 298 K. 
+Table 3.7. Critical aqueous concentration (CAC) of nitric acid for third phase formation 
+in DEHDODGA/n-dodecane at 298 K. Organic to aqueous phase ratio=1:1. 
+ 
+ 
+ 
+ 
+ 
+ 
+In this context, the third phase formation behaviour of DEHDODGA/n-dodecane was 
+studied with nitric acid as a function of its concentration, and results are presented in table 
+3.7. It is important to note that DEHDODGA also form third phase with nitric acid and CAC 
+of nitric acid decreases with increase in the concentration of DEHDODGA. The third phase 
+was formed at the critical aqueous nitric acid concentration of 9.5 M for 0.03 M 
+DEHDODGA/n-dodecane which decreases to the value of 4 M when the concentration of 
+DEHDODGA is 0.5 M. However, the third phase formation limits can be shifted to higher 
+CAC levels by the addition of modifiers such as N, N-dihexyloctanamide (DHOA). Table 3.8 
+shows the variation in the third phase formation behaviour of DEHDODGA-DHOA in 
+n-dodecane with initial concentration of nitric acid. It is observed that the formation of third 
+[DEHDODGA] in n-
+dodecane/ M 
+CAC of 
+[HNO3]eq/M 
+0.03 
+0.1 
+0.2 
+0.5 
+9.5 
+5.5 
+4.9 
+4.0 

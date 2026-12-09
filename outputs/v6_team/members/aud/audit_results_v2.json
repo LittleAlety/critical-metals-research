@@ -1,0 +1,29 @@
+{
+  "A01_Liu_2022": {
+    "matches": 28,
+    "total": 28,
+    "mismatches": 0,
+    "details": []
+  },
+  "A02_Structure": {
+    "is_isomers": true,
+    "same_molecule": false,
+    "same_formula": true,
+    "li_canonical": "CCCCCCCCN(C)C(=O)COCC(=O)N(C)CCCCCCCC",
+    "lii_canonical": "CCCCCCCCN(CCCCCCCC)C(=O)COCC(=O)N(C)C",
+    "formula": "C22H44N2O3"
+  },
+  "A03_Chen_2020": {
+    "matches": 44,
+    "total": 44,
+    "mismatches": 0,
+    "details": []
+  },
+  "A04_Mowafy": {
+    "matches": 24,
+    "total": 24,
+    "mismatches": 0,
+    "thdga_wins": 8,
+    "notes": "\u53ea\u6838\u5bf9 TBDGA/THDGA/TODGA \u4e09\u79cd\u914d\u4f53\uff08\u5bf9\u79f0\u6b63\u6784\u94fe\u7cfb\u5217\uff09"
+  }
+}

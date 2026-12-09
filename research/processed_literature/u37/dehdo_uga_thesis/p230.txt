@@ -1,0 +1,25 @@
+References 
+196 
+ 
+43. S.A Ansari, P.N. Pathak, V.K. Manchanda, M. Hussain, A.K. Prasad, V.S.Parmar, 
+N,N,N’N’-Tetraoctyldiglycolamide (TODGA): A promising extractant for actinide –
+partitioning from high-level waste (HLW). Solvent Extr. Ion Exch. 23 (2005) 463-479. 
+44. E.P. Horwitza, D.R. McAlistera, A.H. Bonda, R.E. Barrans, Novel Extraction of 
+Chromatographic Resins Based on Tetraalkyldiglycolamides: Characterization and 
+Potential Applications. Solvent Extr. Ion Exch. 23 (2005) 319-344. 
+45. H. Narita, T. Yaita, K.Tamura, S.Tachimori, Solvent extraction of trivalent lanthanoid 
+ions with N,N’-dimethyl-N,N’-diphenyl-3-oxapentanediamide. Radiochim. Acta. 
+81(1998) 223-226. 
+46. S.A. Ansari, P.N. Pathak, P.K. Mohapatra, V.K. Manchanda, Chemistry of 
+diglycolamides: Promising extractants for actinide partitioning. Chem.Rev.112 (2012) 
+1751-1772. 
+47. G. Modolo, H. Asp, C. Schreinemachers, H. Vijgen, Development of TODGA based 
+process for partitioning of actinides from purex raffinate part-I: Batch extraction 
+optimisation studies and stability test. Solvent Extr. Ion Exch. 25 (2007) 703 – 721. 
+48. G. Modolo, H. Asp, H. Vijgen, R. Malmbeck, D. Magnusson, C. Sorel. Demonstration 
+of a TODGA based continuous counter current extraction process for the partitioning 
+of actinides from a simulated PUREX raffinate Part-II: Centrifugal contactor runs. 
+Solvent Extr. Ion Exch. 19 (2008) 62-76. 
+49. D. Magnusson, B. Christiansen, J.P.Glatz, R. Malmeck, G.Modolo, D. S. Purroy, 
+C.Sorel, Demonstration of a TODGA based extraction process for the partitioning of 
+minor actinides from a PUREX raffinate. Solvent Extr. Ion Exch. 27(2009) 26-35. 

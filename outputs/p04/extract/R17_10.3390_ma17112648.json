@@ -1,0 +1,129 @@
+{
+ "ref_no": "R17",
+ "doi": "10.3390/ma17112648",
+ "title": "(P01 R17) MeASiDGA / EDASiDGA 对 Pr-Nd-Sm 的吸附分离",
+ "year": 2024,
+ "access_level": "OA_FULL",
+ "fulltext_source": "EuropePMC fullTextXML PMC11173636",
+ "fulltext_chars": 64395,
+ "has_si": false,
+ "si_status": "NOT_LISTED",
+ "experiment_type": "SOLID_PHASE",
+ "ligands": [
+  {
+   "name": "MeASiDGA",
+   "composition_status": "SINGLE_COMPOUND",
+   "concentration": null,
+   "smiles_if_given": null
+  },
+  {
+   "name": "EDASiDGA",
+   "composition_status": "SINGLE_COMPOUND",
+   "concentration": null,
+   "smiles_if_given": null
+  }
+ ],
+ "metals": [
+  "Pr",
+  "Nd",
+  "Sm"
+ ],
+ "conditions": {
+  "temperature": null,
+  "phase_ratio": null,
+  "acid": null,
+  "pH": "0.59 / 1.10 / 1.57 (平衡 pH)",
+  "ionic_strength": null,
+  "equilibration_time": null,
+  "analytical_method": null
+ },
+ "records": [
+  {
+   "metal": "Nd",
+   "ligand": "MeASiDGA",
+   "pH": 0.59,
+   "logD": null,
+   "D": null,
+   "SF": 2.6,
+   "SF_with": "Pr",
+   "E_pct": null,
+   "T_K": null,
+   "note": "Table 1 第 1 数据行: Nd/Pr SF"
+  },
+  {
+   "metal": "Nd",
+   "ligand": "MeASiDGA",
+   "pH": 1.1,
+   "logD": null,
+   "D": null,
+   "SF": 2.5,
+   "SF_with": "Pr",
+   "E_pct": null,
+   "T_K": null,
+   "note": "Table 1 第 2 数据行: Nd/Pr SF"
+  },
+  {
+   "metal": "Nd",
+   "ligand": "MeASiDGA",
+   "pH": 1.57,
+   "logD": null,
+   "D": null,
+   "SF": 1.9,
+   "SF_with": "Pr",
+   "E_pct": null,
+   "T_K": null,
+   "note": "Table 1 第 3 数据行: Nd/Pr SF"
+  },
+  {
+   "metal": "Nd",
+   "ligand": "EDASiDGA",
+   "pH": 0.59,
+   "logD": null,
+   "D": null,
+   "SF": 2.7,
+   "SF_with": "Pr",
+   "E_pct": null,
+   "T_K": null,
+   "note": "Table 1 第 1 数据行 (EDASiDGA 列): Nd/Pr SF"
+  },
+  {
+   "metal": "Nd",
+   "ligand": "EDASiDGA",
+   "pH": 1.1,
+   "logD": null,
+   "D": null,
+   "SF": 2.8,
+   "SF_with": "Pr",
+   "E_pct": null,
+   "T_K": null,
+   "note": "Table 1 第 2 数据行 (EDASiDGA 列): Nd/Pr SF"
+  },
+  {
+   "metal": "Nd",
+   "ligand": "EDASiDGA",
+   "pH": 1.57,
+   "logD": null,
+   "D": null,
+   "SF": 1.9,
+   "SF_with": "Pr",
+   "E_pct": null,
+   "T_K": null,
+   "note": "Table 1 第 3 数据行 (EDASiDGA 列): Nd/Pr SF"
+  }
+ ],
+ "records_count": 6,
+ "reported_form": "SF",
+ "derived_only": false,
+ "derived_note": null,
+ "figure_or_table": "Table 1",
+ "page": "",
+ "second_agent_checked": false,
+ "confidence": "MEDIUM",
+ "uncertainty": "Table 1 的 6 列 SF 中只抽了 Nd/Pr 两列 (MeASiDGA 与 EDASiDGA), Sm/Nd 与 Sm/Pr 未抽 (与本项目金属对优先级无关)",
+ "extraction_problems": [
+  "固体相吸附 (SOLID_PHASE), 其 SF 定义基于 Kd 而非液液 D",
+  "Table 2 的 SF 由稳定常数计算 (derived), 未抽",
+  "**只抽 Nd/Pr**: 因为这是本项目 hard_task 对, 且原文明确给出"
+ ],
+ "notes": "Nd/Pr SF 在 1.9–2.8 之间 —— 与 D16 严格层 Pr/Nd 中位 −0.067 (≈SF 0.86) 相比高得多, 但**两者口径不同** (固相 Kd vs 液液 D), 不可合并。"
+}

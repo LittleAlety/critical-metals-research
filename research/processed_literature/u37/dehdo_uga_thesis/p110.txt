@@ -1,0 +1,97 @@
+Chapter 3 
+ 
+76 
+ 
+Table 3.6. Variation in the D of Am(III), fission products and structural component metal ions with nitric acid concentration at 298 K. 
+Organic phase: 0.1 M DEHDODGA/n-dodecane; Aqueous phase: nitric acid. Organic to aqueous phase ratio=1:1.  
+ 
+ 
+ 
+ 
+ 
+ 
+                   
+[HNO3]/
+M 
+Am(III) Eu(III) 
+Y(III) 
+Zr(IV) 
+Pd(II) 
+Fe(III) 
+Ni(II) 
+Mo(VI) Cr(VI) Cd(II) 
+Ba(II) 
+U(VI) 
+Sr(II) 
+0.1 
+6x10-3 
+6x10-3 
+6x10-3 
+0.02 
+0.06 
+0.07 
+< 10-3 
+0.19 
+< 10-3 
+< 10-3 
+< 10-3 
+3 x 10-3 
+3.4 x 10-3 
+0.5 
+0.14 
+0.12 
+- 
+0.18 
+0.04 
+0.01 
+- 
+- 
+- 
+ 
+ 
+ 
+5 x 10-3 
+1 
+2.3 
+1.99 
+3.3 
+77 
+0.06 
+0.04 
+< 10-3 
+0.04 
+0.1 
+0.16 
+0.05 
+0.15 
+0.03 
+3 
+279 
+272 
+>300 
+>300 
+0.07 
+- 
+0.05 
+0.14 
+0.1 
+0.14 
+0.83 
+2.3 
+2.7 
+4 
+>300 
+>300 
+>300 
+>300 
+0.09 
+- 
+0.03 
+0.22 
+0.1 
+0.25 
+0.91 
+5.3 
+3.6 
+Note: Mn(II), Sb(III), Co(II), Cs(I) were found to have a D < 1 x 10-3 at all the acidities 
+ 

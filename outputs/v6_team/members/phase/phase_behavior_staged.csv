@@ -1,0 +1,8 @@
+ligand,system,third_phase_boundary,water_loading,acid_loading,source
+TODGA,0.1 M / n-dodecane + 10% 1-octanol / 1 M HNO3 / 14 Ln mixed feed,none_reported,unknown,unknown,"PAT23 patent Table 1 series 5"
+DMDODGA,0.1 M / n-dodecane + 10% 1-octanol / 1 M HNO3 / 14 Ln mixed feed,none_reported,unknown,unknown,"PAT23 patent Table 1 series 1-4"
+HDODGA,0.2 M / n-dodecane (IDA 30 vol%) / equilibrium HNO3 0.001-2.98 M / Nd 100 mM feed,none_reported,39.92 mM max (Nd loading),equilibrium HNO3 0.001-2.98 M,"DLS24 10.1039/D3NJ02840B"
+HD2DGA,0.2 M / n-dodecane (IDA 30 vol%) / equilibrium HNO3 0.001-2.98 M / Nd 100 mM feed,none_reported,36.43 mM max (Nd loading),equilibrium HNO3 0.001-2.98 M,"DLS24 10.1039/D3NJ02840B"
+TODGA,0.10 M / 30/70 n-octanol/kerosene / 3.0 M HNO3 / 1000 ppm single-metal,none_reported,unknown,unknown,"Chen 2020 (10.1016/j.ica.2020.119928) conditions"
+THDGA,0.10 M / toluene / 1.5 M HNO3 / ~5 mM Ln,none_reported,unknown,unknown,"Mowafy 2014 (10.1016/j.seppur.2014.03.005) conditions"
+T2EHGGA,0.10 M / toluene / 1.5 M HNO3 / ~5 mM Ln,unknown,unknown,unknown,"Mowafy 2014 primary transcription has no third-phase note"

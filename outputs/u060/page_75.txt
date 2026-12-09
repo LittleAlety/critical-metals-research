@@ -1,0 +1,46 @@
+58 
+organic concentration YT. 
+( 4 3) 
+Using Equations 41 and 42, b.ysm and b.yNd were calculated as a 
+function of. xsm/XT and H+. 
+The results are presented in Tables 
+4 and 5 for XT "" 0.64 M and 0.11 M respectively. 
+The predicted 
+values are also shown in Tables 4 and 5 for comparison. 
+Models for Predicting ~Ysm and b.yNd for the System 
+SmC1 3
+-~dC1 3
+-HCl-H2
+0-l M D2EHPA-Amsco 
+The individual component interaction effects b.ysm and 
+b.yNd' which were presented in Tables 4 and_ 5, are shown in 
+Figures 8 and 9 as a function of x5m;~ _and acidity. 
+In order 
+to correlate the data in Figure 8 for ~ "" 0.64 M as a function 
+of Nsm,A and H+, the following· two empirical models are 
+proposed: 
+a2 
+a3 
++ 
+b.ysm = al Nsm,A(l- Nsm,A) 
+(a 
+-
+Nsm,~) 
+a 5H 
+4 
+e 
+( 44) 
+. b2. 
+b3 
+b H+ 
+b.yNd 
+bl 
+4 
+= 
+Nsm,A(l -
+Nsm,A) 
+e 
+(45) 
+where (a1 , ••• ,a5 ) and (b1 , •.• ,b4 ) are arbitrary ponstants to 
+be evaluated em~irically. · Since the .above models are ·non-linear-
+in the parameters, ·the Gauss-Newton (14) analogy will be 

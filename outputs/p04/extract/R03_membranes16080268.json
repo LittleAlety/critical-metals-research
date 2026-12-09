@@ -1,0 +1,45 @@
+{
+  "ref_no": "R09",
+  "doi": "10.3390/membranes16080268",
+  "title": "Selective Separation of Rare Earth Elements by Nanofiltration Membranes: Mechanisms, Performance, and Perspectives",
+  "year": 2026,
+  "access_level": "BLOCKED",
+  "fulltext_source": "Europe PMC fullTextXML -> 406; Europe PMC HTML -> 403; MDPI -> redirect blocked",
+  "fulltext_chars": 0,
+  "has_si": false,
+  "si_status": "NOT_ATTEMPTED",
+  "experiment_type": "MEMBRANE",
+  "ligands": [
+    {"name": "D2EHPA", "composition_status": "UNKNOWN", "concentration": null, "smiles_if_given": null},
+    {"name": "P507", "composition_status": "UNKNOWN", "concentration": null, "smiles_if_given": null},
+    {"name": "P204", "composition_status": "UNKNOWN", "concentration": null, "smiles_if_given": null},
+    {"name": "TBP", "composition_status": "UNKNOWN", "concentration": null, "smiles_if_given": null}
+  ],
+  "metals": ["La","Ce","Pr","Nd","Sm","Eu","Gd","Tb","Dy","Ho","Er","Tm","Yb","Lu"],
+  "conditions": {
+    "temperature": null,
+    "phase_ratio": null,
+    "acid": null,
+    "pH": "5-6 (complexation nanofiltration)",
+    "ionic_strength": null,
+    "equilibration_time": null,
+    "analytical_method": null
+  },
+  "records": [],
+  "records_count": 0,
+  "reported_form": "SF",
+  "derived_only": false,
+  "derived_note": null,
+  "figure_or_table": null,
+  "page": null,
+  "second_agent_checked": false,
+  "confidence": "LOW",
+  "uncertainty": "Full text blocked; abstract mentions separation factors increase by >1 order of magnitude with complexation nanofiltration at pH 5-6, but no per-metal D values or explicit SF tables provided.",
+  "extraction_problems": [
+    "Europe PMC fullTextXML returned 406 Not Acceptable",
+    "Europe PMC HTML returned 403 Cloudflare block",
+    "MDPI redirect not followed by web_fetch",
+    "No per-metal D values extractable from abstract"
+  ],
+  "notes": "Review article on nanofiltration membranes, not solvent extraction. Mentions D2EHPA, P507, P204, TBP as extractants in membrane context. Abstract-level SF claims not quantifiable without full text."
+}

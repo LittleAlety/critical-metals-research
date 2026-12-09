@@ -1,0 +1,28 @@
+Chapter 4 
+112 
+ 
+It is also interesting to observe that the D of trivalent metal ions increases in the order 
+of their charge (z) to radius (r) ratio. Since all these metal ions are existing in trivalent state, 
+the radius (given in parenthesis) of these ions decreases in the order of Ce(III) (0.103 nm) > 
+Am(III) (0.099 nm) > Eu(III) (0.095 nm) > Y(III) (0.00093 nm). Therefore, the ratio, z/r, 
+increases in the order Ce(III) < Am(III) < Eu(III) < Y(III). The unusual extraction efficiency 
+of diglycolamides from the nitric acid medium (> 0.7 M) can be explained by the formation 
+of reverse micelles of appropriate size suitable for the trivalent f-elements as reported 
+elsewhere [59-62].  
+The other metal ions present in HLLW that exist in trivalent oxidation state are 
+Fe(III), Ru(III), Sb(III) and Rh(III), etc. The extraction behavior of these metal ions in 0.1 M 
+D3DODGA/n-dodecane is shown in figure 4.7 as a function of nitric acid concentration. It is 
+observed that their Ds are lower than 0.05 at all the acidities studied. The contrasting 
+extraction behavior observed for these metal ions as compared to the An(III) and Ln(III), 
+could be attributed to either speciation of these metal ions in nitric acid medium or due to 
+their charge to radius ratios. Since D3DODGA is a neutral ligand, it extracts only the neutral 
+species. Poor extraction of transition group elements in 0.1 M D3DODGA/n-dodecane 
+indicates that the formation of these neutral complexes in aqueous phase could be negligible 
+as compared to An(III) and Ln(III). In addition, Zhu et al. [50] reported a correlation between 
+the D of trivalent metal ions and ionic radii. The D was reported to increase from nearly 10-2 
+to ~ 103 with the increase of ionic radius from nearly 0.06 to around 0.1 nm. The Ds reached 
+a maximum at the radii of 0.0977 nm (Lu(III)). A similar correlation also holds good for the 
+present UDGA. Therefore, the lower Ds observed for Fe(III), Rh(III), Sb(III), and Ru(III) 
+could be attributed to the lower ionic radii of these metal ions (~70) than trivalent lanthanides 
+(0.090 –0.100 nm). However, the An(III) and Ln(III) having ionic radii 0.090-0.100 nm are 
+extracted quantitatively by 0.1 M D3DODGA/n-dodecane 

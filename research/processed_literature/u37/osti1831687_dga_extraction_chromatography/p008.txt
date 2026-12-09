@@ -1,0 +1,24 @@
+8
+3 M HCl, .615 mM Dy in 3 M HNO3, and 9.23 mM Dy in 3 M HNO3.  All feed solutions were 
+prepared by dissolving known masses of dysprosium oxide in concentrated acid and diluting to 
+the desired final volume with 18 MΩ nanopure water.
+Synthesis of EXC Materials.  The EXC material was synthesized using a general procedure 
+described in previous work.[18] To determine the actual mass of the resin within the slurry, three 
+known volumes of the slurry were pipetted and dried overnight at 80°C in an oven. The dry mass 
+of each sample was correlated to the slurry volume. For detailed information to determine the 
+corresponding dry resin mass to slurry volume, please see supporting information section.
+EXC Batch Equilibrium Testing.  A corresponding slurry volume, which equated to 100 mg of 
+dry resin, was placed in a 20 mL borosilicate culture tube and contacted with 6 mL of the Dy 
+containing acid solutions at the varying concentrations. Mixing of the resin with the feed solution 
+was performed by rotating the tubes at 30 rpm for 2 h at 23°C on a rotary wheel mixer. The 
+aqueous phase was then filtered using a 0.45-m polytetrafluoroethylene (PTFE) syringe filter to 
+remove any resin particles and transferred to a 20 mL scintillation vial. The aqueous sample 
+concentrations for Dy were determined using ICP by an independent analytical laboratory. On 
+the basis of the initial and final REE concentration of a measured aliquot of this aqueous phase, 
+the weight distribution ratio (Dw) of the metal ion was calculated from the following equation:
+Dw = [(A0 – Af)/Af] (V/w)
+Here, A0 and Af represent the aqueous-phase concentration (mM) before and after equilibration, 
+respectively, w is the resin mass (g), and V is the volume of the aqueous phase (mL).
+Metal ion solutions for Ln metal extraction performance were prepared from 7–70 mM in HCl and 
+HNO3 containing Ce, Dy, Er, Eu, Gd, Ho, La, Lu, Nd, Pr, Sm, Sr, Tb, Tm, and Yb. Preparation of 
+these standards and determination of Dw values were according to previously described work. [18]

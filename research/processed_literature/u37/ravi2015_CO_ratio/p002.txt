@@ -1,0 +1,107 @@
+Solvent extraction behavior of trivalent metal ions in diglycolamides having
+same carbon to oxygen ratio
+Jammu Ravi, K. A. Venkatesan, M. P. Antony, T. G. Srinivasan, and P. R. Vasudeva Rao
+Fuel Chemistry Division, Indira Gandhi Centre for Atomic Research Kalpakkam, India
+ABSTRACT
+Various diglycolamides (DGAs), N,N,N’,N’-tetraoctyl diglycolamide (TODGA), N,N-di-2-ethylhexyl-N’,N’-di-
+octyl diglycolamide (DEHDODGA), N,N,N’,N’-tetra-2-ethylhexyl diglycolamide (TEHDGA), N,N-di-decyl-
+N’,N’-di-hexyl diglycolamide (D2DHDGA), N,N-di-butyl-N’,N’-di-dodecyl diglycolamide (DBD3DGA), N,N,
+N’,N’-tetra-hexyl diglycolamide (THDGA), and N,N,N’,N’-tetradecyl diglycolamide (TDDGA) have been
+synthesized and studied for the extraction of Am(III) and Eu(III) from nitric acid medium. An attempt
+was made to understand the extraction and third phase formation behavior of trivalent metal ions in
+these DGAs. Our results revealed that despite having the same carbon to oxygen ratio in these DGAs,
+the third phase formation behavior and extractions achieved in these DGAs are significantly different.
+ARTICLE HISTORY
+Received 21 August 2014
+Accepted 19 August 2015
+KEYWORDS
+Solvent extraction; third
+phase formation;
+diglycolamide; actinide
+partitioning; diluent
+Introduction
+Partitioning of trivalent actinides from high-level liquid
+waste (HLLW) plays an important role in minimizing
+the long-term concerns of the nuclear waste (1). A wide
+variety of ligands such as octyl(phenyl)-N,N-diisobutyl-
+carbamoylmethylphosphine oxide (OФCMPO), di-iso-
+decyl-phosphoric acid (DIDPA), trialkylphosphine oxide
+(TRPO), N,N’-di-methyl-N,N’-di-butyl-2-tetradecyl mal-
+onamide (DMDBTDMA), and N,N’-di-methyl-N,N’-di-
+octylhexylethoxy
+malonamide
+(DMDOHEMA)
+have
+been studied for the separation of trivalent actinides
+from the HLLW by a solvent extraction process (2, 3).
+In the previous decade, N,N,N’,N’-alkyl- 3-oxapentane-
+1,5-diamide derivatives (simply called as diglycola-
+mides (DGAs)) received much attention owing to
+the excellent extraction behavior exhibited by these
+derivatives
+towards
+trivalent
+metal
+ions
+(4,
+5).
+Among the various DGAs studied, the octyl deriva-
+tives
+such
+as
+N,N,N’,N’-tetraoctyl
+diglycolamide
+(TODGA) and N,N,N’,N’-tetra-2-ethylhexyl diglycola-
+mide (TEHDGA) were investigated extensively for
+minor actinide partitioning (6-10). However, these
+derivatives have the limitations such as third phase
+formation during the extraction of trivalent metal ions
+from HLLW (10-15).
+The splitting of the organic phase into two phases
+during the extraction of metal ions by liquid-liquid
+extraction is known as third phase formation (16,
+17). The bottom of the organic phase rich in metal-
+solvate complex, appearing in between the aqueous
+and the upper diluent rich organic phase is referred
+to as the third phase. The occurrence of third phase
+is due to the extraction of nitric acid and metal ion
+by the organic phase leading to the formation of
+polar metal-solvate complex. Since this polar metal-
+solvate is poorly soluble in a non-polar diluent,
+n-dodecane, the metal-solvates undergo aggregation
+in n-dodecane at certain acidities and form reverse
+micelles (11, 12). The aggregation and formation of
+reverse micelles are considered to be responsible for
+third phase formation (18, 19). The splitting of
+organic phase occurs beyond a particular concentra-
+tion of metal ion is known as limiting organic con-
+centration (LOC) and the corresponding aqueous
+phase concentration of metal ion is known as critical
+aqueous concentration (CAC) (16).
+The third phase formation is a major drawback of
+industrial scale solvent extraction process. The concern
+is much more severe when the metal-solvate is com-
+posed of fissile elements that could lead to criticality
+(20). The formation of third phase during solvent
+extraction creates an inhomogeneous density and
+changes in viscosity of the organic phase leading to
+complication in the hydrodynamics of solvent extrac-
+tion processes (16, 17). Therefore, elimination of third
+phase formation is essential for the successful operation
+of solvent extraction procedures. In view of this, con-
+siderable attention has been paid to understand the
+third
+phase
+formation
+in
+diglycolamide
+systems
+(13-16).
+CONTACT K. A. Venkatesan
+kavenkat@igcar.gov.in
+Fuel Chemistry Division, Indira Gandhi Centre for Atomic Research, Kalpakkam 603 102, India.
+SEPARATION SCIENCE AND TECHNOLOGY
+2016, VOL. 51, NO. 1, 32–40
+http://dx.doi.org/10.1080/01496395.2015.1085874
+© 2016 Taylor & Francis
+Downloaded by [RMIT University] at 01:18 27 January 2016 

@@ -1,0 +1,86 @@
+	
+Journal of Radioanalytical and Nuclear Chemistry
+1 3
+lanthanides, the stripping efficiencies can only reach 35%, 
+which implies again that DMDODGA has better affinity 
+for heavy lanthanides. Figure 7 indicates that the relation-
+ship between the stripping efficiencies of La(III), Eu(III), 
+Dy(III), Tm(III) and the stripping times. It showed that the 
+stripping efficiencies of the four lanthanides can all reach 
+up 90% after three times of stripping. 
+IR spectra study on the extracted species
+The DMDODGA infrared spectrum was analyzed in our 
+previous study [32]. The infrared spectrum of the pure 
+DMDODGA and the organic phase loaded with La(III) 
+and Eu(III) complexes were analyzed, as shown Fig. 8. 
+For the organic phase containing La(NO3)3·2DMDODGA 
+and Eu(NO3)3·3DMDODGA, the coordinated C = O 
+Fig. 4   Effect of temperature on the extraction equilibrium constant of Ln(III) by DMDODGA (0.024 mol/L) in 40/60 (V/V)% 1-octanol/kero-
+sene, O:A = 1:1, [Ln(III)] = 3 mmol/L, ­[HNO3] = 3.0 molL, [DMDODGA] = 0.024 mol/L
+Table 2   The ΔH, ΔS, ΔG of Ln(III) extracted with DMDODGA in 
+40/60 (V/V)% 1-octano l/kerosene at different nitric acid concentra-
+tions
+Elements
+ΔH(kJ/mol)
+ΔS(J/mol K−1)
+ΔG(kJ/mol)
+La
+− 13.53
+− 10.91
+− 16.78
+Ce
+− 15.68
+− 17.10
+− 20.78
+Pr
+− 18.39
+− 18.42
+− 23.88
+Nd
+− 27.47
+− 34.08
+− 37.62
+Sm
+− 41.97
+− 45.38
+− 56.09
+Eu
+− 43.93
+− 46.43
+− 59.25
+Gd
+− 43.15
+− 47.03
+− 57.16
+Tb
+− 47.10
+− 46.61
+− 60.99
+Gy
+− 48.37
+− 48.23
+− 62.74
+Ho
+− 49.55
+− 47.66
+− 63.75
+Er
+− 56.13
+− 66.67
+− 76.00
+Tm
+− 55.52
+− 62.03
+− 74.01
+Yb
+− 56.42
+− 66.43
+− 76.21
+Lu
+− 57.64
+− 68.68
+− 78.11
+Fig. 5   Effect of nitric acid concentration on the stripping efficiencies 
+of La(III), Nd(III), Eu(III), Dy(III), Tm(III), O:A = 1:1
+Fig. 6   Effect of lanthanides atom number on the stripping efficiency 
+by nitric acid, O:A = 1:1, ­[HNO3] = 0.001 mol/L

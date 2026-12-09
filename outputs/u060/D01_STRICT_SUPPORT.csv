@@ -1,0 +1,5 @@
+extractant,concentrations,ph_overlap_lo,ph_overlap_hi,common_metals,verdict
+Cyanex 272,0.1;1,1.7500,2.7000,Ce;Dy;Er;Ho;Lu;Nd;Pr;Sm;Tb;Y;Yb,STRICT_PASS
+Cyanex 572,0.145;1,0.7170,0.9900,Er;Ho;Lu;Yb,STRICT_PASS
+D2EHPA,0.15;0.3,0.9800,1.2700,La;Y,STRICT_PASS
+EHEHPA,0.0236;1,0.4500,1.7700,Er;Ho;Nd;Pr;Sm;Y,STRICT_PASS

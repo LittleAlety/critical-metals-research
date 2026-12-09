@@ -1,0 +1,28 @@
+Chapter 4 
+110 
+ 
+the absence of third phase in TDdDGA system, several researchers employed a solution of 
+TODGA along with a phase modifier in n-dodecane, for the separation of trivalent actinides 
+from nitric acid medium. This was in fact due to the lower D of trivalents obtained in 
+TDdDGA/n-dodecane (< 10 at 1 M HNO3) as compared to the TODGA system [41]. It can 
+be understood from these observations that the presence of dodecyl groups on the DGA 
+prevents third phase formation. Thus, the studies on D3DODGA indicated that its properties 
+resemble with that of TODGA and of TdDGA. In view of these extraordinary properties of 
+0.1 M D3DODGA/n-dodecane was studied in detail for partitioning of actinide and the results 
+are described below.  
+ 
+4.7. Extraction studies using 0.1 M D3DODGA/n-dodecane 
+Since there was no third phase formation during the extraction of trivalent actinides 
+by 0.1 M D3DODGA/n-dodecane from high concentrated solutions, it does not require any 
+phase modifier for the extraction of trivalent actinides from nitric acid medium. When 
+D3DODGA is proposed for the separation of trivalent actinides from HLLW, it is necessary 
+to understand the co-extraction behavior of various elements of HLLW. Therefore, present 
+section reports the results on the extraction of fission products, and other metal ions that are 
+present in HLLW, in a solution of 0.1 M D3DODGA/n-dodecane. The effect of nitric acid 
+concentration on the extraction behavior of various metal ions and their mutual interference 
+were studied. It should be noted that the extractant D3DODGA was employed in the present 
+study without the presence of any phase modifier even for the simulated HLLW. 
+ 
+ 
+ 
+ 

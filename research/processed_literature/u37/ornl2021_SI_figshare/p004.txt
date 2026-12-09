@@ -1,0 +1,25 @@
+ 
+4
+Source (APS) at Argonne National Laboratory. A 13-element Ge detector (Canberra) was used to 
+detect the fluorescence signal at a sample-to-detector distance of 30 cm. The incident X-ray 
+energy was calibrated using Dy oxide foil. Three 15-minute scans were averaged for each 
+sample. The Athena and IFEFFIT 1.2.12 programs were used for XAFS data normalization, 
+background subtraction, and conventional nonlinear least-squares fitting of the experimental 
+EXAFS data. [36] Fitting of the EXAFS data was done over a range of 3.0 to 12.0Å–1 in k-space 
+and 1.0−3.4 Å in R space, except for DEHPDGA samples with high Dy loading for which due to 
+the presence of a diffraction peak in the EXAFS region the kmax value was limited to 9.5 A–1. The 
+EXAFS spectra were modeled in Athena starting from the crystallographic structure [29] of a 
+homoleptic [Tb(TMDGA)3]3+ complex (UVEJEM ref code), where TMDGA is N,N,N′,N′-
+tetramethyldiglycolamide.  EXAFS data were fitted using a four-shell Oa,Oe,Ca,Ce model with 
+distinguishable amido (Oa) and ether (Oe) oxygen atoms. Due to limited k-range and R-range 
+available for analysis and a large number of possible fitting parameters, several constraints were 
+employed: Debye-Waller factors were fixed to be the same for two oxygen types (sO) and two 
+carbon types (sC) and an overall scaling of the path lengths for the Dy–Ca and Dy–Ce interatomic 
+distances were related by a single scaling of the path length. Each model for samples with low 
+Dy loading used fixed coordination numbers consistent with a homoleptic [Dy(DGA)3]3+ 
+complex, but floated the remaining variables during the fitting. The amplitude reduction factor 
+obtained for samples with low Dy loading was fixed during the fitting for samples with high Dy 
+loading, but the coordination number was allowed to change. With these constraints, the model 
+generated physically reasonable metrics for all of the four shells and significantly improved the 
+quality of the fits in all cases compared to a three-shell O,Ca,Ce model used previously for 
+homoleptic [Eu(TODGA)3]3+ complexes. [9, 16, 32] 

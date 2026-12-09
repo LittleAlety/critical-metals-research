@@ -1,0 +1,6 @@
+﻿dataset,n_metals,n_conditions,has_feed_gradient,has_ligand_gradient,has_acid_gradient,tier,note
+"Liu2022 (RSC Adv 12, 790)",14,1,NO,NO,NO,TIER C,单条件；与 Liu2020 同组 8 人
+Flores2022 (OSTI DGA fig2),14,3,NO,YES（3 配体）,NO,TIER C,变的是配体不是进料
+"Mowafy2014 (SPT 128, 18)",8,10,NO（feed_mM 唯一值=5）,YES（10 配体）,NO,TIER B,字段最全但无进料扰动
+"DiazGomez2023/U040 (NJC 47, 4619)",14,1,NO,NO,NO,TIER C,PROBABLY_INDEPENDENT；报告 ±5%
+1970 三元 Sm/Nd/Ce (OSTI 4102449),3,多种（xCe/xSm）,**部分**（变摩尔分数，总浓度固定）,NO,YES（0.35-0.9 M）,TIER B,**UT07 验收最高 3/7**

@@ -1,0 +1,16 @@
+﻿no,abbrev,name_cn,category,arms,note,source
+1,TODGA,"N,N,N′,N′-四正辛基",对称·直链,4×n-C8,★ 编号 3 = DMDODGA = 本项目 LI 配体,10.1021/acs.inorgchem.0c02861 Fig.2
+2,TEHDGA,"N,N,N′,N′-四(2-乙基己基)",对称·支链,4×2-EH,★ 编号 3 = DMDODGA = 本项目 LI 配体,10.1021/acs.inorgchem.0c02861 Fig.2
+3,DMDODGA,"N,N′-二甲基-N,N′-二正辛基",不对称,2×Me + 2×n-C8,★ 编号 3 = DMDODGA = 本项目 LI 配体,10.1021/acs.inorgchem.0c02861 Fig.2
+4,,二取代基（含 α 位支化）,支化,,★ 编号 3 = DMDODGA = 本项目 LI 配体,10.1021/acs.inorgchem.0c02861 Fig.2
+5,,二取代基（含 β 位支化）,支化,,★ 编号 3 = DMDODGA = 本项目 LI 配体,10.1021/acs.inorgchem.0c02861 Fig.2
+6,,二取代基（β 位支化，另一变体）,支化,,★ 编号 3 = DMDODGA = 本项目 LI 配体,10.1021/acs.inorgchem.0c02861 Fig.2
+7,,二取代基,链长,,★ 编号 3 = DMDODGA = 本项目 LI 配体,10.1021/acs.inorgchem.0c02861 Fig.2
+8,,二取代基（短链 + 短链）,链长,,★ 编号 3 = DMDODGA = 本项目 LI 配体,10.1021/acs.inorgchem.0c02861 Fig.2
+9,,二取代基（一端 Me）,链长,,★ 编号 3 = DMDODGA = 本项目 LI 配体,10.1021/acs.inorgchem.0c02861 Fig.2
+10,,二取代基（长链）,链长,,★ 编号 3 = DMDODGA = 本项目 LI 配体,10.1021/acs.inorgchem.0c02861 Fig.2
+11,,二吡咯烷基（含硫醚，位点远离配位）,位点远离,,★ 编号 3 = DMDODGA = 本项目 LI 配体,10.1021/acs.inorgchem.0c02861 Fig.2
+12,,高亲脂性（长链）,高亲脂,,★ 编号 3 = DMDODGA = 本项目 LI 配体,10.1021/acs.inorgchem.0c02861 Fig.2
+13,,"高亲脂性（3,5,5-三甲基己基）",高亲脂,,★ 编号 3 = DMDODGA = 本项目 LI 配体,10.1021/acs.inorgchem.0c02861 Fig.2
+14,,高亲脂性（2 位支化）,高亲脂,,★ 编号 3 = DMDODGA = 本项目 LI 配体,10.1021/acs.inorgchem.0c02861 Fig.2
+15,,高亲脂性（4-丁基癸基）,高亲脂,,★ 编号 3 = DMDODGA = 本项目 LI 配体,10.1021/acs.inorgchem.0c02861 Fig.2

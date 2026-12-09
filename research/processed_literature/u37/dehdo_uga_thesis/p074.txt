@@ -1,0 +1,28 @@
+Chapter 2 
+40 
+ 
+detector. The NaI(Tl)-PMT integral assembly was procured from M/S Harshaw, U.S.A and 
+other electronic modules were obtained from ECIL (Electronic Corporation of India Limited), 
+Hyderabad, India. 
+ 
+2.2.4. Gamma chamber 
+An indigenous, compact, self-shielded (Gamma Chamber 5000, BRIT) gamma 
+chamber was used in the present study. The radiation field was provided by a set of stationary 
+cobalt-60 gamma sources placed in a cylindrical cage. The resin samples were placed in an 
+irradiation chamber located in the vertical drawer inside the lead flask. The volume of 
+irradiation chamber was about 5 L. The gamma chamber was calibrated using Fricke 
+dosimeter. 
+2.2.5. Rotary evaporator 
+A rotary evaporator (model R-3000 from M/s. Buchi Laboratory Technique AG, 
+Switzerland) was used for distilling off volatile solvents from the reaction mixture and from 
+fractions collected during the column chromatography.  
+2.2.6. pH meter 
+All pH measurements were made with Cyberscan 500 pH, Metrohm. The meter was 
+calibrated at 298 K with standard buffers of pH 4, 7 and 10.  
+ 
+2.2.7. Thermostatted rotary water bath shaker 
+A refrigerated water bath (PolyScience, Model-9100, USA) with a temperature 
+controlling accuracy of + 0.010 K was used for the solvent extraction experiments. A 
+JULABO (F33-HE) refrigerated circulator with a temperature controlling accuracy of 
++ 0.010 K and a heating immersion circulator with a temperature controlling accuracy of 
++ 0.010 K were also used for the experiments. 

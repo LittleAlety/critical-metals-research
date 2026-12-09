@@ -1,0 +1,11 @@
+source_id,doi,url,probe_status,http_code,accessed_at_iso,access_type,license,sha256,local_path,note
+AN2024SI,10.1039/D4GC01146E,https://pubs.rsc.org/en/content/articlehtml/2024/gc/d4gc01146e,BLOCKED,403,2026-12-03T14:58:18+08:00,HTML,RSC paywall/anti-bot,N/A,N/A,Article HTML blocked; SI file name expected d4gc01146e1.pdf; no local copy found in pack
+AN2024SI-PDF,10.1039/D4GC01146E,https://www.rsc.org/suppdata/d4/gc/d4gc01146e/d4gc01146e1.pdf,BLOCKED,404,2026-12-03T14:58:18+08:00,PDF,N/A,N/A,N/A,Standard SI path 404; alternative paths 2024/ and d4gc01146e2.pdf also 404
+LIU2020,JRNC-325-409-416,https://doi.org/10.1007/s10967-020-07187-5,BLOCKED,200,2026-12-03T14:58:18+08:00,Landing page,N/A,N/A,N/A,Landing page 200 but full PDF requires Springer login; no open-access mirror found in this round
+CHEN2020-PDF,10.1016/j.ica.2020.119928,https://www.sciencedirect.com/science/article/pii/S0020169320311928,BLOCKED,403,2026-12-03T14:58:18+08:00,HTML,N/A,N/A,N/A,Source PDF already in pack; SI direct CDN 404
+CHEN2020-SI,10.1016/j.ica.2020.119928,https://ars.els-cdn.com/content/image/1-s2.0-S0020169320311928-mmc1.pdf,BLOCKED,404,2026-12-03T14:58:18+08:00,PDF,N/A,N/A,N/A,Elsevier CDN path 404
+STAMBERGA2020,10.1021/acs.inorgchem.0c02861,https://pubs.acs.org/doi/10.1021/acs.inorgchem.0c02861,BLOCKED,403,2026-12-03T14:58:18+08:00,HTML,N/A,N/A,N/A,ACS paywall; OSTI 1720238 confirms DOE-funded open-access article but SI not at OSTI
+PATENT-US20230366059,US20230366059A1,https://patents.google.com/patent/US20230366059A1/en,BLOCKED,NETWORK,2026-12-03T14:58:18+08:00,Patent page,N/A,N/A,N/A,fetch failed (network error); Table 1 not inspected this round
+OSTI-AN2024,10.1039/D4GC01146E,https://www.osti.gov/biblio/2352801,OK,200,2026-12-03T14:58:18+08:00,Landing page,N/A,N/A,N/A,Metadata confirmed; title/authors/DOI verified; SI not hosted at OSTI
+OSTI-STAMBERGA2020,10.1021/acs.inorgchem.0c02861,https://www.osti.gov/biblio/1720238,OK,200,2026-12-03T14:58:18+08:00,Landing page,N/A,N/A,N/A,Confirmed DOE-funded open-access article; "View Accepted Manuscript (DOE)" link present but not followed this round
+LIU2020-OUCI,JRNC-325-409-416,https://ouci.dntb.gov.ua/en/works/7qwvZKKl/,BLOCKED,403,2026-12-03T14:58:18+08:00,Metadata,N/A,N/A,N/A,Ukrainian NSTL record 403

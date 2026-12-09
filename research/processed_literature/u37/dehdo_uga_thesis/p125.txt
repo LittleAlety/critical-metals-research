@@ -1,0 +1,46 @@
+Chapter 3 
+91 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Figure 3.11. Cumulative stripping of trivalent and tetravalent metal ions from the 
+loaded organic phase as a function of number of contacts at 298 K. Feed: simulated 
+HLLW spiked with HLLW. Loaded organic phase: 0.1 M DEHDODGA- 0.5 M 
+DHOA/n-dodecane. Stripping solution: 0.01 M DTPA-0.5 M citric acid at pH 3. Organic 
+to Aqueous phase ratio= 1:1. 
+ 
+In the view of such observations, several researchers proposed scrubbing of loaded 
+organic phase with complexing reagents to remove the unwanted metal ions prior to 
+stripping. In addition, some researchers even added the complexing agents such as oxalic acid 
+and ethylenediaminetetraacetic acid (EDTA) in the feed to minimize or exclude the extraction 
+of undesired metal ions during loading [49, 56]. However, these procedures generate 
+secondary waste and also it quite likely that the oxalates of certain metal ions precipitates in 
+the feed. The stripping studies indicate that it is necessary to use a complexing agent for back 
+extraction of actinides from the loaded organic phase. Diethylene triaminepentaacetic acid 
+(DTPA) is an aqueous soluble complexing agent extensively used for the recovery of 
+trivalent metal ions. The advantage of using DTPA over other reagents in the present study is 
+due to the employment of DTPA in the subsequent lanthanide-actinide (Ln-An) separation. In 
+1
+2
+3
+4
+5
+20
+40
+60
+80
+100
+120
+Cumulative recovery /%
+Number of contacts
+ Am(III)
+ Ce(III)
+ Eu(III)
+ Zr(IV)
+ Ru(III)

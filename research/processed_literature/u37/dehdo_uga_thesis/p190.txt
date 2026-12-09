@@ -1,0 +1,66 @@
+Chapter 5 
+156 
+ 
+Figure 5.8. Cumulative stripping of Am(III) and Eu(III) from loaded organic phase 
+using DTPA solution at pH 1.5. Organic to aqueous phase ratio=1:1. 
+ 
+Figure 5.9. Cumulative stripping of Am(III) and Eu(III) from the loaded organic phase 
+using 0.001 M DTPA at pH 1.5. Organic to aqueous phase ratio=1:1. 
+ 
+ 
+ 
+1
+2
+3
+4
+5
+6
+0
+20
+40
+60
+80
+100
+120
+140
+Cumulative stripping/ %
+Number of contacts
+ Am(III), 0.01 M DTPA, 0.1 M D
+3DODGA-0.05 M HDEHDGA/n-dodecane
+ Eu(III), 0.01 M DTPA, 0.1 M D
+3DODGA-0.05 M HDEHDGA/n-dodecane
+ Am(III), 0.001 M DTPA, 0.1 M D
+3DODGA-0.05 M HDEHDGA/n-dodecane
+ Eu(III), 0.001 M DTPA, 0.1 M D
+3DODGA-0.05 M HDEHDGA/n-dodecane
+ Am(III), 0.001 M DTPA, 0.1 M D
+3DODGA-0.1 M  HDEHDGA/n-dodecane
+ Eu(III), 0.001 M DTPA, 0.1 M D
+3DODGA-0.1 M  HDEHDGA/n-dodecane
+1
+2
+3
+4
+5
+6
+0
+10
+20
+30
+40
+50
+60
+70
+80
+90
+100
+Cumulative stripping/ %
+Number of contacts
+ 0.1 M HDEHDGA-0.05 M D
+3DODGA/n-dodecane
+ 0.1 M HDEHDGA-0.05 M D
+3DODGA/n-dodecane
+ 0.2 M HDEHDGA-0.05 M D
+3DODGA/n-dodecane
+ 0.2 M HDEHDGA-0.05 M D
+3DODGA/n-dodecane

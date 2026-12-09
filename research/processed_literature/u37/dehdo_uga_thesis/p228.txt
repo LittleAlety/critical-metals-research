@@ -1,0 +1,25 @@
+References 
+194 
+ 
+27. M.S.Murali, J.N. Mathur, Use of mixture of TRPO and TBP for the  partitioning of 
+actinides from high level waste solutions of PUREX origin and its comparison with 
+CMPO and other phosphorous based extractants. Solvent Extr. Ion Exch. 19 (2001) 
+61–77. 
+28. Y. Morita, J.P. Glatz, M. Kubota, L. Koch, G. Pagliosa, K. Roemer, A. Nicholl, 
+Actinide Partitioning from HLW in a continuous DIDPA extraction process by means 
+of centrifugal extractors, Solvent Extr. Ion Exch. 14 (1996) 385–400. 
+29. N.Condamines, C.Musikas, The extraction by N,N-dialkylamides. II. Extraction of 
+actinide cations. Solvent Extr. Ion Exch. 10 (1992) 69-100. 
+30. Y. Morita, M. Kubota, Extraction of neptunium with di-isodecyl phosphoric acid from 
+nitric acid solution containing hydrogen peroxide, Solvent Extr. Ion Exch. 6 (1988) 
+233. 
+31. Y. Morita, M. Kubota, Research and development on the partitioning process at 
+JAERI, J. Nucl. Sci. Technol. 24(1987) 227. 
+32. C. Musikas, Solvent extraction for the chemical separations of the 5-f elements, Inorg. 
+Chim. Acta, 140(1987) 197. 
+33. C.Cuillerdier, C. Musikas, P. Hoel, L. Nigond, X. Vitart, Malonamides as new 
+extractants for nuclear waste solutions, Sep. Sci. Technol. 26 (1991) 1229. 
+34. C.Cuillerdier, C. Musikas, L. Nigond, Diamides as actinide extractants for various 
+waste treatment, Sep. Sci. Technol. 28(1993) 155. 
+35. O. Courson, M. Lebrun, R. Malmbeck, G. Pagliosa, K. Romer, B. Satmark, J.P. Glatz, 
+Partitioning of minor actinides from HLLW using the DIAMEX process. Part 1 - 

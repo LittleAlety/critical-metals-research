@@ -1,0 +1,24 @@
+29
+two tridentate DGA ligands. Since, this is an unusually low coordination number for Ln(III) 
+involving only neutral ligands, we expect that under an abundance of water, these complexes 
+would add several inner-sphere water molecules. This assertion is supported by changes in the 
+bond distances for high and low Dy loading observed by EXAFS and DFT calculations for several 
+plausible 2:1 models with different numbers of water molecules. As can be seen from Tables 5 and 
+6, the largest contraction of the bond distances is for DMDODGA that is at most 0.03 Å for Dy–
+Oe bond lengths and Dy–Ca/e interatomic distances. Relatively minor changes in the distance 
+metrics found from the EXAFS analysis is most consistent with the initial complex containing 
+three water molecules. Here, we surmise that the changes in the inner-sphere coordination upon 
+removal of water are relatively minor, likely due to strong intermolecular forces and steric 
+constraints preventing ligands to fully relax at the coordination site. Complexes with fewer water 
+molecules are less plausible, because they would result in much larger bond distance contractions, 
+which is not supported by EXAFS.  
+Conclusions
+A study was performed to determine the extraction behavior of three distinct DGAs (DMDODGA, 
+TODGA, and DEHPDGA) impregnated on a porous polymethyl methacrylate substrate (CG 71M) 
+and their respective metal coordination under various loading conditions. Complementary liquid-
+liquid extraction results were presented to further elucidate extraction and selectivity trends across 
+the Ln series.  EXC extraction trends across the Ln series were determined along with EXC loading 
+studies using Dy in both nitric acid and hydrochloric acid media. DMDODGA exhibited the 
+strongest extraction characteristics under all conditions tested.  Lanthanides were observed to be 
+more strongly extracted from nitric acid media than hydrochloric acid media.  Extraction trends 
+indicate the following order of affinity: DMDODGA > DEHPDGA > TODGA. However, 

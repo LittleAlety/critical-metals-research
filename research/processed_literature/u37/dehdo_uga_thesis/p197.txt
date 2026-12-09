@@ -1,0 +1,36 @@
+Chapter 6 
+163 
+ 
+Figure 6.2. Variation in the DAm(III) with the absorbed dose at 298 K. Organic phase: 
+0.1 M UDGA in n-dodecane prepared by using neat irradiated UDGA. Aqueous phase: 
+4 M nitric acid spiked with 241Am tracer. Organic to aqueous phase ratio = 1:1. 
+ 
+It is interesting to compare the extraction behavior of Am(III) observed in the present 
+case with that observed in  symmetrical DGAs such as TODGA and TEHDGA. The DAm(III) 
+at 3 M nitric acid in the irradiated solvents (500 kGy), such as  0.1 M TODGA-0.5 M 
+DHOA/n-dodecane and 0.1 M TEHDGA-0.5 M DHOA/n- dodecane were reported to be  62 
+and ~12 respectively [92,93]. However the present case shows a DAm(III) of  ~12 at  absorbed 
+dose of 500 kGy. The difference could be due to the fact that irradiation studies of TODGA 
+and TEHDGA solutions were carried out in the absence of nitric acid. Figure 6.4 shows the 
+variation in DEu(III) from 3 M nitric acid with absorbed γ-dose. It is observed that the 
+extraction of Eu(III) is quite similar to that of Am(III). However, the DEu(III) values are higher 
+as compare to DAm(III) at all the doses studied. This could be due to the characteristic property 
+of the extractant DEHDODGA. A marginal reduction in the DEu(III) is observed in the 
+irradiated  DEHDODGA with increase of absorbed dose. The presence of phase modifier, 
+0
+200
+400
+600
+800
+1000
+100
+150
+200
+250
+300
+DAm(III)
+Absorbed dose/ kGy
+ D
+3DODGA
+ D
+3DEHDGA

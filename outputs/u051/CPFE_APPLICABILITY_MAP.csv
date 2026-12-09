@@ -1,0 +1,5 @@
+﻿condition,ligand_depletion,jacobian_rank,observable,verdict
+配体大量过剩（C_metal/L_T < 1e-3）,4.9e-6（U040 实测）,1（必然）,**NO**（各向同性，不携带逐金属信息）,NOT_IDENTIFIABLE
+配体近化学计量（C_metal/L_T ~ 0.1-1）,10-50%（估算，未实测）,1（必然，数学恒等式）,**可能**（耦合幅度大，但秩仍 1）,BLOCKED_BY_DATA
+有金属进料扰动数据,取决于条件,1（若数据秩>1 则否证 CPFE）,**可检验**（需 ≥k 个扰动水平）,TESTABLE_IF_DATA_EXISTS
+单条件、单配体、单酸度,4.9e-6,1,**NO**,NOT_IDENTIFIABLE

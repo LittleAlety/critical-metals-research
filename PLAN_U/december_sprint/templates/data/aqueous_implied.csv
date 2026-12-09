@@ -1,0 +1,1 @@
+record_id,source_id,experiment_id,metal,ligand_M,diluent,feed_M_aq,phase_ratio_org_aq,D_value,Caq_implied_M,Caq_implied_ppb,derivation_formula,input_record_ids,uncertainty_lower,uncertainty_upper,measurement_status,notes

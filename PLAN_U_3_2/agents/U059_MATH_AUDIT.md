@@ -1,0 +1,2 @@
+# Agent A · U059 数学纠错与封存
+读取 `protocols/MATH_CORRECTIONS.md`，核查历史提交和当前实现，逐条建立 `CORRECTION_MATRIX.csv`（old_claim, corrected_claim, assumptions, counterexample, affected_files, test, status）。先独立推导再读取生产导数，构造高低负载、酸库存、不同 θ、多态、ν=0、边界和零配体的测试。使用混合误差容差及步长收敛；有限差分重新求完整平衡。核对 M1–M3 定义、响应矩阵形状、物理状态与直接项，拒绝错误充要条件。重算受影响的灵敏度/FIM（若可复现），标注原版过时但不删除。产出 `U059_CORRECTIONS.md`、`CORRECTION_MATRIX.csv`、`MODEL_REGISTRY.json`、`REGRESSION_RESULTS.csv`、`IMPACT_REGISTER.csv`、`U059_VERDICT.json`。门禁 G59；Reviewer 独立复算至少 3 个非退化案例和所有数学反例。

@@ -1,0 +1,75 @@
+Chapter 5 
+148 
+ 
+Figure 5.4. Variation in the DAm(III) with equilibrium aqueous phase acidity at 298 K. 
+Aqueous phase: HNO3 spiked with 241Am tracer. Organic to aqueous phase ratio= 1:1. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Figure 5.5. Variation in the DEu(III) with equilibrium aqueous phase acidity at 298 K. 
+Aqueous phase: HNO3 spiked with (152+154)Eu tracer. Organic to aqueous phase ratio= 
+1:1. 
+1E-3
+0.01
+0.1
+1
+1E-4
+1E-3
+0.01
+0.1
+1
+10
+100
+1000
+10000
+100000
+slope = 2
+DEu(III)
+[HNO3]eq/M
+ 0.05 M HDEHDGA/n-dodecane
+ 0.1 M D
+3DODGA/n-dodecane
+ 0.1 M D
+3DODGA-0.05 M HDEHDGA/n-dodecane
+1E-3
+0.01
+0.1
+1
+1E-4
+1E-3
+0.01
+0.1
+1
+10
+100
+1000
+10000
+Slope = 2
+DAm(III)
+[HNO3]eq/M
+0.05 M HDEHDGA/n-dodecane
+0.1 M D
+3DODGA/n-dodecane
+0.1 M D
+3DODGA-0.05HDEHDGA/n-dodecane

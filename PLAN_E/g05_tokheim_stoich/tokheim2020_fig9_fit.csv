@@ -1,0 +1,2 @@
+﻿ligand,slope_n,slope_err,intercept_logKex,intercept_err,n_points,note
+DHpyrDGA,3.10,0.02,7.99,0.05,12,4 个配体浓度 × 3 次重复 = 12 点；斜率 n=3.10±0.02（3:1 配体:金属）

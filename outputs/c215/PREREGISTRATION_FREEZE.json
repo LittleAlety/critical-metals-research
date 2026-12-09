@@ -1,0 +1,118 @@
+{
+ "frozen_at": "2026-11-30",
+ "inputs": {
+  "datasets/raw/D16/au2c00122_si_002.xlsx": "e0e5df5a89f724969147062baa5ad89627173fafe92a8326c1c61578c096cde1",
+  "outputs/c211/PAIRS_REBUILT.csv": "9ab7e26e8f44f043c251e78ae5a99c5ba9fe9a8e833f794eb6b025b90af0e84f",
+  "outputs/c214/LIGAND_IDENTITY_REGISTRY.csv": "a9506da008804f516c4bd5e7574531254252fe0e3f7d35dedc7d2a71d51e3fdd"
+ },
+ "outputs": {
+  "outputs/c215/HYPOTHESIS_REGISTRY.csv": "05f5bb5d45b8c78561cd3d8861bfa7dc532607a6a36bcad4846d09709b148938",
+  "outputs/c215/SPLIT_MANIFEST.json": "bef0d9d31d3a326ed61114a6d4c4757fc76d8fe6dc3e9f93ceb068113ca502d6",
+  "outputs/c215/GROUP_BALANCE.csv": "0bdc5d374d7a06cfbfe11b79efdfc7592551d95fd5a19ad0f6371d446639aec7",
+  "outputs/c215/STATISTICAL_ANALYSIS_PLAN.md": "10c1196382f890cf5763d7e195933423d697ae941b80ad02698b863c3225bffe"
+ },
+ "group_sizes": {
+  "n_ecfp_classes": 93,
+  "by_group": {
+   "AMIDE_NO_ETHER": 38,
+   "OTHER": 18,
+   "AMIDE_WITH_ETHER": 32,
+   "PHOSPHORUS": 1,
+   "NONAMIDE_WITH_ETHER": 4
+  },
+  "rows_by_group": {
+   "AMIDE_NO_ETHER": 509,
+   "OTHER": 174,
+   "AMIDE_WITH_ETHER": 489,
+   "PHOSPHORUS": 10,
+   "NONAMIDE_WITH_ETHER": 20
+  }
+ },
+ "identifiability_warning": "含醚酰胺 32 类 / 无醚 38 类; 但 NumRotatableBonds 中位 24.0 vs 7.5, MolWt 中位 489.8 vs 441.5; 共有来源仅 4 个 ([5, 21, 25, 45])。⇒ H1 的因果解释力受柔性混杂限制, 预注册已把这一点写入反证标准。",
+ "identifiability_verdict": "H1_NOT_IDENTIFIABLE_WITHIN_SOURCE",
+ "identifiability_detail": {
+  "Nd/Dy": {
+   "n_amide_pairs": 55,
+   "n_sources": 18,
+   "n_sources_with_both_groups": 1,
+   "n_pairs_in_both_group_sources": 2,
+   "within_source_estimable": false
+  },
+  "Eu/Gd": {
+   "n_amide_pairs": 50,
+   "n_sources": 18,
+   "n_sources_with_both_groups": 1,
+   "n_pairs_in_both_group_sources": 2,
+   "within_source_estimable": false
+  },
+  "Sm/Eu": {
+   "n_amide_pairs": 51,
+   "n_sources": 18,
+   "n_sources_with_both_groups": 1,
+   "n_pairs_in_both_group_sources": 2,
+   "within_source_estimable": false
+  },
+  "Pr/Nd": {
+   "n_amide_pairs": 39,
+   "n_sources": 15,
+   "n_sources_with_both_groups": 1,
+   "n_pairs_in_both_group_sources": 2,
+   "within_source_estimable": false
+  },
+  "Tb/Dy": {
+   "n_amide_pairs": 44,
+   "n_sources": 16,
+   "n_sources_with_both_groups": 1,
+   "n_pairs_in_both_group_sources": 2,
+   "within_source_estimable": false
+  }
+ },
+ "version": "v2 (post-reviewer REVISE)",
+ "revised_at": "2026-11-30",
+ "revision_basis": "outputs/reviews/C215_PREREGISTRATION_REVIEW.md (REVISE)",
+ "primary_design": {
+  "reference": "5",
+  "ether_ligand_fp": "ec1adc5f521d",
+  "noether_ligand_fp": "ed8887c3f199",
+  "ether_fr_ether_count": 1.0,
+  "ether_rot": 6.0,
+  "ether_mw": 312.369,
+  "noether_fr_ether_count": 0.0,
+  "noether_rot": 4.0,
+  "noether_mw": 282.343,
+  "rot_difference": 2.0,
+  "n_metal_pairs_with_both_groups": 91,
+  "n_pairs_total_in_source": 182,
+  "independent_unit": "2 ligands (NOT 91 metal pairs)",
+  "n_metal_pairs_for_sign_test": 91
+ },
+ "single_source_candidates": [
+  {
+   "reference": "5",
+   "n_metal_pairs_with_both": 91,
+   "n_ether_ligands": 1,
+   "n_noether_ligands": 1,
+   "ether_fps": [
+    "ec1adc5f521d"
+   ],
+   "noether_fps": [
+    "ed8887c3f199"
+   ],
+   "is_clean_1v1": true
+  },
+  {
+   "reference": "25",
+   "n_metal_pairs_with_both": 3,
+   "n_ether_ligands": 1,
+   "n_noether_ligands": 1,
+   "ether_fps": [
+    "d00d7c68ce41"
+   ],
+   "noether_fps": [
+    "704e8a2a4f49"
+   ],
+   "is_clean_1v1": true
+  }
+ ],
+ "exposure_label_warning": "`fr_ether` 是 RDKit 的**醚氧原子计数**(0-6), 不是结构类型标志; 不区分桥接/侧链/环醚。任何报告必须写成「醚氧原子数」而非「醚氧类型」。"
+}

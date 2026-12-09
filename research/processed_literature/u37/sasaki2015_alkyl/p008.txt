@@ -1,0 +1,20 @@
+Accepted Manuscript
+ 
+7 
+concentration in the aqueous phase was measured by an ICP-AES (SPS 3100, Seiko Instrument) 
+or ICP-MS (SPQ 9200, Seiko Instrument) spectrometers. The metal ion concentration of the 
+organic phase was determined by subtracting the aqueous metal concentrations from initial 
+concentration. The D values, defined as the ratio of total metal concentration in the organic phase 
+vs. that in the aqueous phase, were calculated. The error for measurement of radioactivity is in 
+the range of 2–20 % (based on counting statistics for 30,000 count/30 min. for each experiment). 
+Distribution ratios were generally maintained in the range of 0.001 to 1000. A similar degree of 
+uncertainty can be considered for distribution ratios determined based on ICP-AES or ICP-MS 
+measurements. 
+Results and Discussion 
+Dissolution Test for DGA compounds 
+  Simple observation tests after mixing DGA sample in n-dodecane and the determination of 
+total organic carbon concentration in water by TOC were done. TMDGA, TDDGA, TDdDGA, 
+DMDPDGA, and TPhDGA are solids at room temperature. TEDGA, TPDGA, TBDGA, TADGA, 
+THDGA, and TODGA are viscous liquids. In general, high-molecular-weight organic compounds 
+are expected to have high melting and boiling points; thus, it is not surprising that TEDGA, 
+Downloaded by [University of Nebraska, Lincoln] at 06:38 19 September 2015 

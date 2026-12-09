@@ -1,0 +1,78 @@
+Chapter 5 
+155 
+ 
+with 60% recovery of Am(III) in aqueous phase. The batch studies thus suggests that Am(III) 
+could be back extracted quantitatively using a solution of 0.001 M DTPA at pH 1.5 from the 
+solvent phase having a composition of 0.05 M D3DODGA -0.2 M HDEHDGA/n-dodecane. 
+Moreover, mutual separation would be more efficient in a counter-current run, where the 
+stripped solution goes for contacting with the organic phase in the next stage. Since DEu(III) is 
+higher than DAm(III), it is quite likely that the stripped Eu(III) could be extracted by organic 
+phase subsequently. Therefore, it is possible to achieve the mutual separation of Am(III) and 
+Eu(III) using this stripping formulation in a mixer-settler.    
+ 
+Table 5.5. Variation in the DEu(III) and DAm(III) and the separation factor (SF= 
+DEu(III)/DAm(III)) with concentration of HDEHDGA in organic phase, and aqueous phase 
+conditions, at 298 K.   
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Aqueousphase 
+condition 
+0.1 M D3DODGA + 0.05 
+M HDEHDGA 
+0.1 M D3DODGA + 0.1 M 
+HDEHDGA 
+DEu(III) 
+DAm(III) 
+SF 
+DEu(III) 
+DAm(III) SF 
+0.01 M DTPA+ pH 3 
+0.002 
+0.0003 
+6.66 
+0.014 
+0.0018 7.8 
+0.01 M DTPA+ pH 2 
+0.02 
+0.002 
+10 
+0.18 
+0.016 
+11.3 
+0.01 M DTPA+pH 1.5 
+3.35 
+0.35 
+9.6 
+11.57 
+1.39 
+8.3 
+0.01 M DTPA+ 0.05 
+M citric acid + pH 1.5 
+2.86 
+0.32 
+8.9 
+10.4 
+1.2 
+8.9 
+0.01 M DTPA+ 0.1 M 
+citric acid + pH 1.5 
+2.87 
+0.33 
+8.9 
+9 
+1.16 
+7.6 

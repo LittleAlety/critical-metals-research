@@ -1,0 +1,4 @@
+﻿HNO3_M,D_Eu_DHpyrDGA,D_Eu_DHpipDGA,D_Eu_DHmorDGA,organic_phase,error_type,evidence_grade,source
+0.01,0.94 ± 0.01,1.02 ± 0.08,0.04 ± 0.02,0.05 M dihexyl DGA in 5% v/v 1-octanol/n-dodecane,±1σ,L2（印刷表格逐格读取）,"10.1007/s10967-020-07368-2 Table 1, 印刷 p.6"
+0.10,16 ± 2,2.53 ± 0.06,6.1 ± 0.5,0.05 M dihexyl DGA in 5% v/v 1-octanol/n-dodecane,±1σ,L2（印刷表格逐格读取）,"10.1007/s10967-020-07368-2 Table 1, 印刷 p.6"
+1.00,1000 ± 600,150 ± 10,2000 ± 1000,0.05 M dihexyl DGA in 5% v/v 1-octanol/n-dodecane,±1σ,L2（印刷表格逐格读取）,"10.1007/s10967-020-07368-2 Table 1, 印刷 p.6"

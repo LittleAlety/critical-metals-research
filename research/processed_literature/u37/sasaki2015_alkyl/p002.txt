@@ -1,0 +1,19 @@
+Accepted Manuscript
+ 
+1 
+The Effect of Alkyl Substituents on Actinide and 
+Lanthanide Extraction by Diglycolamide Compounds 
+Yuji Sasaki#,*, Yumi Sugo#, Keisuke Morita#, and Kenneth L. Nash$ 
+# Japan Atomic Energy Agency, Tokai, Ibaraki 319-1195, Japan 
+$ Washington State University, Department of Chemistry, Pullman, WA 99164-4630, USA 
+* Author for correspondence: sasaki.yuji@jaea.go.jp 
+Keywords: DGA, functional group, actinide, solvent extraction, TODGA, TEDGA, lanthanide 
+ABSTRACT 
+The effect of the alkyl substituents on amidic N atoms in diglycolamide (DGA) compounds on 
+solvent extraction has been investigated. The solubility in water and n-dodecane, lanthanide 
+loading capacity, and distribution ratios (D) of lanthanides and actinides for various DGA 
+compounds are reported. DGA derivatives with short alkyl chains, for example methyl and ethyl 
+groups, are very water soluble, while DGA derivatives with long alkyl chains, for example octyl 
+(TODGA), decyl (TDDGA), dodecyl (TDdDGA), and 2-ethylhexyl (TEHDGA) group are 
+moderately soluble in n-dodecane. DGA derivatives with phenyl substituents have very low 
+Downloaded by [University of Nebraska, Lincoln] at 06:38 19 September 2015 

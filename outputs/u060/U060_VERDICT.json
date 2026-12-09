@@ -1,0 +1,76 @@
+{
+  "package": "U060",
+  "title": "Collective response and 1970 dataset reconstruction",
+  "delivered_by": "Agent B (partial) + Lead (4 files completed)",
+  "date": "2026-12-08",
+  "gate": "G60",
+  "gate_status": "PARTIAL",
+  "source_verified": {
+    "file": "../scihub/osti_4102449_1970_ternary.pdf",
+    "outside_repo": true,
+    "bytes": 3752649,
+    "bytes_match_claim": true,
+    "pages": 133,
+    "pages_match_claim": true,
+    "sha256": "3ed242642d951e8a95e3d018217104c25b722859e3141bd2b6794408a6d51a29",
+    "quotes_verified": "2/2",
+    "verdict": "VERIFIED",
+    "note": "U057 work is NOT fabricated. File is real but sits outside the repo, so it is not in MANIFEST/SHA256SUMS."
+  },
+  "table_structure_finding": {
+    "table": "Table 8",
+    "page": 82,
+    "gives_per_metal_concentrations": true,
+    "columns": [
+      "No.",
+      "HCl",
+      "Aq: Total RE/Sm/Nd/Ce",
+      "Org: Total RE/Sm/Nd/Ce"
+    ],
+    "implication": "D_i can be computed DIRECTLY. No Y_T/beta back-calculation needed.",
+    "significance": "Better than the U3.1 task brief assumed."
+  },
+  "ocr_status": {
+    "verdict": "BLOCKED_BY_OCR",
+    "noise_tokens": 11,
+    "examples": [
+      "0.",
+      "0.\"4418",
+      "0.65.34",
+      ".o.",
+      "0717 4",
+      "0. 5.614"
+    ],
+    "failure_mode": "column misalignment accumulates once a single cell is lost",
+    "why_not_guess": "Using Total RE = Sm+Nd+Ce to fill gaps would be model-based imputation of observations, which PLAN U 3.2 forbids"
+  },
+  "design_support": {
+    "corr_lnl_lnH": -0.999675,
+    "design_condition_number": 3092.0,
+    "can_test_rank_1_from_acid_scan_only": false,
+    "verdict": "BLOCKED_BY_DESIGN",
+    "detail": "The second-minor test needs two independent directions. An acid scan provides only one because l is determined by H."
+  },
+  "power_analysis": {
+    "sigma_0.01": 0.103,
+    "sigma_0.05": 0.042,
+    "sigma_0.10": 0.037,
+    "sigma_0.30": 0.046,
+    "acceptable_threshold": 0.8,
+    "verdict": "UNDERPOWERED",
+    "note": "Power is 0.103 even at sigma=0.01, so this is NOT a precision problem."
+  },
+  "key_negative_result": "Even with PERFECT 1970 acid-scan data, M1 and M2 cannot be discriminated. Therefore manual cell-by-cell checking of Table 8 is NOT worth doing unless composition-direction data is also available.",
+  "what_1970_data_can_still_do": "Tables 6/7/8 cover different x_Sm/(x_Sm+x_Nd) (0.1/0.5/0.9). If those batches overlap at the SAME acidity and SAME total concentration, a 2D support could be constructed. This requires per-table verification, which is blocked by OCR.",
+  "cannot_unlock_G64_R": true,
+  "cannot_unlock_reason": "G64-R needs a valid 2D local support; an acid scan alone is rank-deficient by construction.",
+  "artifacts": {
+    "source_provenance": "outputs/u060/U060_SOURCE_PROVENANCE.md",
+    "ocr_attempt_and_blocker": "outputs/u060/U060_OCR_ATTEMPT_AND_BLOCKER.md",
+    "power_simulation": "outputs/u060/POWER_SIMULATION.csv",
+    "design_support": "outputs/u060/DESIGN_SUPPORT.csv",
+    "preregistration": "outputs/u060/RANK_TEST_PREREGISTRATION.md",
+    "reconstruction": "outputs/u060/RECONSTRUCTION.csv",
+    "response_matrix": "outputs/u060/RESPONSE_MATRIX.csv"
+  }
+}

@@ -1,0 +1,47 @@
+Chapter 2 
+45 
+ 
+corresponding diglycolamic acids. The structures of diglycolamic acids synthesized in the 
+present study are shown in figure 2.1. Recrystalization of these diglycolamic acids results in 
+white powder (di-octyl diglycolamic acid (DODGAA)/di-dodecyl diglycolamic acid 
+(D3DGAA) or pale yellow colored di-2-ethylhexyl diglycolamic acid (HDEHDGA)). The 
+products were then characterized by IR, NMR, and mass spectroscopic techniques. The yield 
+of the reaction was varied from > 90% to 95% depending up on the alkyl chain length 
+attached to the nitrogen atom of amine. The characterization details of the compounds are 
+given below.   
+ 
+Figure 2.1. The structure of N,N-di-alkyl diglycolamic acids. 
+DODGAA: 1H-NMR (500 MHz, CDCl3, TMS, 298 K),  0.89 (t, 6H, N-(CH2)7-CH3), 1.29, 
+1.55 (s, 24 H, -N-CH2-(CH2)6-CH3), 3.10, 3.35 (t, 4 H, -N-CH2-(CH2)6-CH3), 4.21 (s, 2H,-N-
+CO-CH2-O-), 4.38(s, 2H,-CH2-COOH), 9.34(s, 1H, -COOH). 13C-NMR (500 MHz, CDCl3, 
+TMS, 298 K) 171.93, 170.42, 77.29, 77.05, 72.63, 70.98, 46.88, 46.79, 31.75, 31.71, 29.18, 
+29.17, 29.11, 29.06, 28.62, 26.92, 26.87, 25.89, 22.59, 22.57. The 1H-NMR spectrum of 
+N
+O
+OH
+O
+O
+HDEHDGA
+N
+O
+O
+O
+O
+H
+DODGAA
+N
+O
+O
+O
+O
+H
+D
+2DGAA
+N
+O
+O
+O
+H
+O
+D
+3DGAA

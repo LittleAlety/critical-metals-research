@@ -1,0 +1,31 @@
+ 
+209 
+ 
+Abstract of the thesis 
+Development of advanced reagents and methods for the separation of actinides from 
+nitric acid medium 
+ 
+ 
+Partitioning of trivalent actinides and transmutation into stable innocuous products is 
+being considered as a viable method for the safe management of high-level liquid waste 
+(HLLW) arising from reprocessing of spent nuclear fuels.  Among the various reagents 
+studied for partitioning of trivalent actinides from HLLW by liquid-liquid extraction, 
+diglycolamides (DGAs) are emerging as promising candidates.  The DGA derivatives such as 
+tetra-octyl diglycolamide (TODGA) and tetra 2-ethylhexyl diglycolamide (TEHDGA) 
+received much attention in the recent past.  However, their low metal loading capacity 
+leading to third phase formation and co-extraction of undesirable metal ions limit their 
+application for the industrial scale separations. 
+ 
+Present work involves the synthesis of some novel unsymmetrical diglycolamides 
+(UDGAs), and their evaluation for the partitioning of minor actinides from HLLW.  The alkyl 
+group attached to the amidic nitrogen atom of UDGAs was to obtain desirable properties for 
+efficient extraction of trivalents without leading to third phase formation and poor extraction 
+of undesirable metal ions etc.  In addition, a new approach namely “Single-cycle process for 
+the Minor Actinide partitioning using completely incinerable ReagenTs(SMART)” for direct 
+separation of trivalent actinides from HLLW has been developed by using a mixture of 
+UDGA and diglycolamic acid.  Since the UDGAs are proposed for solvent extraction 
+applications of HLLW, the radiation stability of UDGAs were evaluated under process 
+conditions.  The study clearly indicated that the UDGAs reported in the present study are 
+superior candidates for process scale applications as compared to the existing diglycolamides. 
+ 
+ 

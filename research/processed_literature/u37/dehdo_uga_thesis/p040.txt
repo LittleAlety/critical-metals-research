@@ -1,0 +1,31 @@
+ 
+ Chapter 1 
+ 
+6
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Figure 1.2. Relative radiotoxicity of different components in the spent nuclear fuel from 
+a light water reactor irradiated to 41 M Wd/kg U with respect to the radiotoxicity of the 
+corresponding uranium ore [6].  
+ 
+ 
+1.5. Reprocessing of spent nuclear fuel 
+The spent nuclear fuel discharged from nuclear power reactors contain substantial 
+amounts of fertile U and fissile Pu that can be reprocessed and recycled as fuel. Reprocessing 
+and recycling of the separated U and Pu in fast reactors has been the favored strategy at the 
+back end of the fuel cycle. In comparison with direct disposal of spent nuclear fuel, 
+reprocessing and recycling provides several advantages. These include: 
+1. Better utilization of natural resource by recycling the remaining U and Pu, thus 
+reducing demands on fresh U mining and milling and ensuring a more sustainable and 
+long-term use of nuclear energy. Reprocessing and recycling in fast reactors has the 
+potential to reduce the U demand per kWh by a factor of 50-100[7]. 
+2. Long term radiotoxicity of spent nuclear fuel is reduced. This reduces the concerns for 
+the repository, and simplifies the repository design. 

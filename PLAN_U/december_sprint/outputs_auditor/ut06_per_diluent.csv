@@ -1,0 +1,11 @@
+﻿diluent,metal,logD_020,logD_040,delta_logD,bound_24,bound_23,bound_34,violate_24,violate_23,violate_34
+Hexane,Nd,2.6991,2.6946,-0.0046,0.6021,0.6209,0.9614,yes,yes,yes
+Hexane,Dy,3.0318,3.0275,-0.0043,0.6021,0.6209,0.9614,yes,yes,yes
+Cyclohexanone,Nd,2.5398,2.5489,0.0091,0.6021,0.6209,0.9614,yes,yes,yes
+Cyclohexanone,Dy,3.0080,2.9972,-0.0108,0.6021,0.6209,0.9614,yes,yes,yes
+Solvent 70,Nd,2.3213,2.5080,0.1866,0.6021,0.6209,0.9614,yes,yes,yes
+Solvent 70,Dy,2.9864,2.9777,-0.0087,0.6021,0.6209,0.9614,yes,yes,yes
+Toluene,Nd,2.0073,2.3669,0.3596,0.6021,0.6209,0.9614,yes,yes,yes
+Toluene,Dy,2.9864,2.9387,-0.0477,0.6021,0.6209,0.9614,yes,yes,yes
+1-Octanol,Nd,1.6386,1.6386,0.0000,0.6021,0.6209,0.9614,yes,yes,yes
+1-Octanol,Dy,2.1675,2.1675,0.0000,0.6021,0.6209,0.9614,yes,yes,yes

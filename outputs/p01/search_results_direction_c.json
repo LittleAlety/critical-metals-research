@@ -1,0 +1,252 @@
+{
+  "metadata": {
+    "generated_at": "2026-11-30T00:12:58+08:00",
+    "source": "Europe PMC Open API",
+    "base_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+    "total_queries": 7,
+    "total_verifications": 4
+  },
+  "searches": [
+    {
+      "query_id": "Q1",
+      "description": "AI/ML methods + lanthanide/rare earth + extraction",
+      "query": "(machine learning OR \"neural network\" OR CatBoost OR XGBoost OR \"random forest\" OR \"Gaussian process\" OR GNN OR transformer) AND (lanthanide OR \"rare earth\") AND extraction",
+      "hit_count": 1468,
+      "top_results": [
+        {
+          "id": "42741751",
+          "pmid": "42741751",
+          "pmcid": "PMC13574206",
+          "doi": "10.1039/d6ra02308h",
+          "title": "Artificial intelligence-driven magnetic property prediction and materials discovery for next-generation spintronics.",
+          "authors": "Elilarassi R, Sivanandakumar D, Nagarajan P, Ilanchezhiyan P, Venkatachalapathy VSK, Velmurugan K",
+          "journal": "RSC Adv",
+          "year": 2026,
+          "abstract": "Review on ML-driven spintronic materials research, graph neural networks, physics-informed learning.",
+          "access": "Open access"
+        },
+        {
+          "id": "42626177",
+          "pmid": "42626177",
+          "pmcid": "PMC13491890",
+          "doi": "10.1021/acsomega.6c07482",
+          "title": "Objective-Dependent Active Learning and Calibrated Uncertainty for Sample-Efficient Discovery of Rare-Earth Extractants: A Benchmark on 1,202 Experimental Distribution Coefficients with Prospective Validation.",
+          "authors": "Harish K",
+          "journal": "ACS Omega",
+          "year": 2026,
+          "abstract": "Benchmarks active learning on 1,202 experimental log D measurements for lanthanide extraction. Five findings on acquisition strategies, uncertainty calibration, and leakage-controlled splits.",
+          "access": "Open access"
+        },
+        {
+          "id": "42529780",
+          "pmid": "42529780",
+          "pmcid": "PMC13418661",
+          "doi": "10.1039/d6sc03531k",
+          "title": "Structural analysis of lanthanide-DOTAM coordination complexes and use of machine learning to rationally design materials with molecular recognition for selective rare earth recovery.",
+          "authors": "Shapiro NM, Rajapaksha H, Qu X, Mason SE, Cwiertny DM, Forbes TZ",
+          "journal": "Chem Sci",
+          "year": 2026,
+          "abstract": "Combines structural characterization, DFT, and ML to provide descriptors for selective REE binding motifs.",
+          "access": "Open access"
+        },
+        {
+          "id": "42441146",
+          "pmid": "42441146",
+          "pmcid": "PMC13335684",
+          "doi": "10.1039/d6ra00593d",
+          "title": "Luminescence properties of fluoride laser crystals: a joint prediction model based on universal atomic embedded graph neural networks and transfer learning.",
+          "authors": "Jia B, Liang J, Zhong G, Rong Z, He Z, Wu C, Wang S, Guo J, Wang Y",
+          "journal": "RSC Adv",
+          "year": 2026,
+          "abstract": "UAEGNN-TL model for predicting luminescence properties of fluoride laser crystals.",
+          "access": "Open access"
+        },
+        {
+          "id": "42479975",
+          "pmid": "42479975",
+          "doi": "10.1021/jacs.6c04301",
+          "title": "Coupling High-Throughput Density Functional Theory, Automated Experimentation, and Adaptive Experimental Design To Achieve Selective Rare-Earth Element Separations.",
+          "authors": "Augustine LJ, Wang Y, Taylor MG, Tynes M, Adelman SL, Batista ER, Kozimor SA, Lubbers N, Perez D, Yang P",
+          "journal": "JACS",
+          "year": 2026,
+          "abstract": "Couples HT-DFT, automated experimentation, and adaptive experimental design for selective REE separations.",
+          "access": "Subscription required"
+        }
+      ]
+    },
+    {
+      "query_id": "Q2",
+      "description": "Active learning + extraction/separation",
+      "query": "\"active learning\" AND (extraction OR separation)",
+      "hit_count": 6796,
+      "top_results": [
+        {
+          "id": "42626177",
+          "pmid": "42626177",
+          "pmcid": "PMC13491890",
+          "doi": "10.1021/acsomega.6c07482",
+          "title": "Objective-Dependent Active Learning and Calibrated Uncertainty for Sample-Efficient Discovery of Rare-Earth Extractants: A Benchmark on 1,202 Experimental Distribution Coefficients with Prospective Validation.",
+          "authors": "Harish K",
+          "journal": "ACS Omega",
+          "year": 2026,
+          "abstract": "Benchmarks active learning on 1,202 experimental log D measurements for lanthanide extraction.",
+          "access": "Open access"
+        },
+        {
+          "id": "43048250",
+          "pmid": "43048250",
+          "pmcid": "PMC13776602",
+          "doi": "10.1021/acsestengg.6c00533",
+          "title": "Ligand Design for REE Recovery Using Artificial Intelligence.",
+          "authors": "Zhou C, Yang Y, Valdivia JT, Yan W, Crawford C, Qiu J",
+          "journal": "ACS ES&T Eng",
+          "year": 2026,
+          "abstract": "Review on ligand design for REE recovery using AI, including ML for extraction-equilibrium modeling.",
+          "access": "Open access"
+        },
+        {
+          "id": "42620653",
+          "pmid": "42620653",
+          "pmcid": "PMC13485685",
+          "doi": "10.1038/s41524-026-02154-2",
+          "title": "PhaseTransfer: A transfer learning framework for efficient phase diagram mapping.",
+          "authors": "González-García E, Markvoort AJ, Erkamp NA, de Greef TFA",
+          "journal": "npj Comput Mater",
+          "year": 2026,
+          "abstract": "Active learning with Gaussian processes for phase diagram mapping.",
+          "access": "Open access"
+        }
+      ]
+    },
+    {
+      "query_id": "Q3",
+      "description": "Data leakage / group split / leave-one-out + chemistry + machine learning",
+      "query": "(\"data leakage\" OR \"group split\" OR \"leave-one-out\") AND chemistry AND machine learning",
+      "hit_count": 3506,
+      "top_results": [
+        {
+          "id": "42729837",
+          "pmid": "42729837",
+          "pmcid": "PMC13564009",
+          "doi": "10.1021/acsomega.6c07639",
+          "title": "Reduced-Feature Hybrid Machine Learning for Coal Ash Sintering-Temperature Prediction Using Chemistry and Physicochemical Descriptors.",
+          "authors": "Al-Otoom A",
+          "journal": "ACS Omega",
+          "year": 2026,
+          "abstract": "Uses XGBoost, Random Forest, and Gradient Boosting with LOOCV for coal ash sintering prediction.",
+          "access": "Open access"
+        },
+        {
+          "id": "42060920",
+          "pmid": "42060920",
+          "pmcid": "PMC13176815",
+          "doi": "10.2196/87728",
+          "title": "Participant-Aware Model Validation for Repeated-Measures Data: Comparative Cross-Validation Study.",
+          "authors": "Karbalaie A, Abtahi F, Häger CK",
+          "journal": "JMIR AI",
+          "year": 2026,
+          "abstract": "Evaluates participant-aware validation strategies and data leakage prevention in repeated-measures ML.",
+          "access": "Open access"
+        },
+        {
+          "id": "42816425",
+          "pmid": "42816425",
+          "doi": "10.1002/jcc.70511",
+          "title": "CAML-RNA: Commutative Algebra Machine Learning for RNA-Ligand Binding Affinity Prediction.",
+          "authors": "Arulsamy S, Krishna Y, Kumar R, Kumar V",
+          "journal": "J Comput Chem",
+          "year": 2026,
+          "abstract": "Achieves Pearson R=0.7283 under leave-one-out cross-validation.",
+          "access": "Subscription required"
+        },
+        {
+          "id": "42759370",
+          "pmid": "42759370",
+          "doi": "10.1016/j.foodchem.2026.151184",
+          "title": "Machine learning-assisted tri-mode nanozyme platform for antioxidant identification and total antioxidant capacity evaluation in food.",
+          "authors": "Zhao Y, Qin Y, Bi M, Wei Y, Mo L, Yang C, Lin W",
+          "journal": "Food Chem",
+          "year": 2026,
+          "abstract": "Uses leave-one-out cross-validation for antioxidant identification.",
+          "access": "Subscription required"
+        },
+        {
+          "id": "42587089",
+          "pmid": "42587089",
+          "pmcid": "PMC13469630",
+          "doi": "10.1038/s41598-026-65442-3",
+          "title": "Machine-learning prediction of biomass chemical composition using derivative thermogravimetric data of different biomass feedstocks.",
+          "authors": "Pattanayak S, Saha D, Loha C, Dewangan KK, Antonopoulou I",
+          "journal": "Sci Rep",
+          "year": 2026,
+          "abstract": "ML prediction of biomass chemical composition.",
+          "access": "Open access"
+        }
+      ]
+    }
+  ],
+  "verifications": [
+    {
+      "verification_id": "A",
+      "description": "MARIS dataset - rare earth extraction",
+      "query": "MARIS dataset rare earth extraction",
+      "hit_count": 36,
+      "status": "NOT_FOUND",
+      "details": "No Europe PMC records directly associate 'MARIS dataset' with rare earth extraction. Top results are unrelated (e.g., selenium homeostasis, ecological restoration). The MARIS dataset may be published in a journal not indexed by Europe PMC or may use different terminology.",
+      "evidence": "Search returned 36 hits but none mention MARIS dataset in the context of rare earth extraction."
+    },
+    {
+      "verification_id": "B",
+      "description": "R07 - Krishna Harish 2026 ACS Omega (1,202 points)",
+      "query": "10.1021/acsomega.6c07482",
+      "hit_count": 1,
+      "status": "CONFIRMED",
+      "doi": "10.1021/acsomega.6c07482",
+      "pmcid": "PMC13491890",
+      "pmid": "42626177",
+      "title": "Objective-Dependent Active Learning and Calibrated Uncertainty for Sample-Efficient Discovery of Rare-Earth Extractants: A Benchmark on 1,202 Experimental Distribution Coefficients with Prospective Validation.",
+      "authors": "Harish K",
+      "journal": "ACS Omega",
+      "year": 2026,
+      "volume": "11",
+      "issue": "32",
+      "pages": "48692-48699",
+      "pub_date": "2026-08-03",
+      "access": "Open access",
+      "abstract": "Benchmarks active learning on 1,202 experimental log D measurements for lanthanide extraction (93 ligands, 14 lanthanides, 45 literature sources), with prospective validation on four independently synthesized ligands. Five findings on acquisition strategies, uncertainty calibration, and leakage-controlled splits.",
+      "evidence": "Direct DOI lookup in Europe PMC returned exactly 1 record matching the specified DOI, PMCID, and author."
+    },
+    {
+      "verification_id": "C",
+      "description": "R08 - CatBoost 3343 points 2026 (ScienceDirect)",
+      "query": "\"Machine-learning-assisted performance prediction and elucidation of governing factors in rare-earth solvent extraction systems\"",
+      "hit_count": 0,
+      "status": "NOT_FOUND",
+      "details": "No Europe PMC records match the exact title or known keywords. The paper is likely published on ScienceDirect (Elsevier) in a journal not fully indexed by Europe PMC, or it may be very recent and not yet indexed. Broader searches for 'CatBoost rare-earth solvent extraction' (11 hits) and 'Machine-learning-assisted performance prediction rare-earth solvent extraction' (261 hits) did not surface the expected paper.",
+      "evidence": "Exact title search: 0 hits. CatBoost + rare-earth + solvent extraction: 11 hits (none match). Partial title search: 261 hits (top result is a different 2026 ACS ES&T Engineering review)."
+    },
+    {
+      "verification_id": "D",
+      "description": "R09 - CNN >3500 points 2026 J Rare Earths",
+      "query": "10.1016/j.jre.2025.09.016",
+      "hit_count": 0,
+      "status": "NOT_FOUND",
+      "details": "No Europe PMC records match the specified DOI. The Journal of Rare Earths (Elsevier) may not be fully indexed in Europe PMC, or the paper may not yet be published/indexed. Searches for 'Predicting rare earth extraction efficiency' + organophosphorus (0 hits) and 'Journal of Rare Earths 2025 CNN extraction' (0 hits) also returned no results.",
+      "evidence": "DOI lookup: 0 hits. Title keyword search: 0 hits. Journal + year + keyword search: 0 hits."
+    }
+  ],
+  "summary": {
+    "search_queries_executed": 3,
+    "verification_tasks": 4,
+    "confirmed_verifications": 1,
+    "not_found_verifications": 3,
+    "key_findings": [
+      "Europe PMC contains 1,468 records on AI/ML for lanthanide/rare earth extraction (Query 1).",
+      "Active learning + extraction/separation has 6,796 records (Query 2), but only a small subset are directly relevant to rare earth solvent extraction.",
+      "Data leakage / group split / leave-one-out + chemistry + ML has 3,506 records (Query 3).",
+      "R07 (Harish 2026 ACS Omega) is confirmed in Europe PMC with DOI 10.1021/acsomega.6c07482 and PMCID 13491890.",
+      "R08 (CatBoost paper) and R09 (CNN J Rare Earths paper) were not found in Europe PMC. This may be due to indexing lag, journal coverage limitations, or publication status.",
+      "The MARIS dataset was not found in Europe PMC under the searched terms."
+    ]
+  }
+}

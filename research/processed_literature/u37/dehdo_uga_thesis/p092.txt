@@ -1,0 +1,56 @@
+Chapter 2 
+58 
+ 
+Finland). A known amount of sample from both organic and aqueous phase was taken in 
+ultima gold AB cocktail (Perkin Elmer) for liquid scintillation counting. 
+The radioisotopes were identified by their characteristic gamma energy, as shown in 
+table 5.1. The concentration of individual metal ions such as Mo(VI), Pd(II), Ba(II), Cd(II), 
+Cr(VI), Ni(II), and Fe(III) present in aqueous phase before and after equilibration was 
+measured by inductively coupled plasma-optical emission spectroscopy (ICP-OES). Their 
+concentration in the organic phase was calculated by mass balance. The distribution ratio 
+(DM) of the metal ion was determined by using the equation 2.6. 
+ 
+(2.6) 
+where Morg and Maq are the radioactivity (or concentration) of radionuclide (or metal 
+ion) in organic and aqueous phases respectively. 
+Table 2.2. Characteristic γ-energy of various radioisotopes used for the assay. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Radioisotope 
+γ-energy 
+(keV) 
+54Mn 
+834 
+60Co 
+1173 
+95Zr 
+756 
+106Ru 
+621 
+125Sb 
+427 
+137Cs 
+661 
+144Ce 
+133 
+154Eu 
+1274 
+aq
+org
+M
+M
+D
+]
+[
+]
+[
+M 

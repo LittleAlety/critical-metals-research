@@ -1,0 +1,10 @@
+job_id,description,status,software,input_file,estimated_cores,estimated_hours,slurm_id,output_file,qc_passed,failure_reason,notes
+J001,La-TODGA M06-2X optimization,NOT_STARTED,ORCA,,8,24,,,N/A,ORCA_NOT_AVAILABLE,"Pilot calculation to verify error structure. Blocked by software availability."
+J002,Nd-TODGA M06-2X optimization,NOT_STARTED,ORCA,,8,24,,,N/A,ORCA_NOT_AVAILABLE,"Pilot calculation for error correlation analysis."
+J003,Dy-TODGA M06-2X optimization,NOT_STARTED,ORCA,,8,24,,,N/A,ORCA_NOT_AVAILABLE,"Pilot calculation for differential error."
+J004,Gd-TODGA M06-2X optimization,NOT_STARTED,ORCA,,8,24,,,N/A,ORCA_NOT_AVAILABLE,"Pilot calculation for series completeness."
+J005,Lu-TODGA M06-2X optimization,NOT_STARTED,ORCA,,8,24,,,N/A,ORCA_NOT_AVAILABLE,"Pilot calculation for end-member."
+J006,0.9508 threshold verification,COMPLETED,Python (local),scripts/verify_threshold.py,1,0.001,N/A,U061_VERIFICATION_LOG,YES,N/A,"Numerical verification of correlation threshold. No HPC needed."
+J007,Error covariance sensitivity scan,COMPLETED,Python (local),scripts/sensitivity_scan.py,1,0.01,N/A,U061_SENSITIVITY_LOG,YES,N/A,"Sensitivity analysis of differential error vs correlation."
+J008,Reaction cycle balancing,COMPLETED,Python (local),scripts/balance_cycles.py,1,0.005,N/A,REACTION_CYCLES.csv,YES,N/A,"Verification of metal exchange cycle stoichiometry."
+J009,Benchmark pair SNR analysis,COMPLETED,Python (local),scripts/analyze_snr.py,1,0.01,N/A,BENCHMARK_PAIRS.csv,YES,N/A,"Signal-to-noise ratio for experimental benchmarks."

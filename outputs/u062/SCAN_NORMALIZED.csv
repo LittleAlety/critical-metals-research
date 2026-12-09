@@ -1,0 +1,7 @@
+dataset_id,source,ligand,solvent,acid_M,temperature_C,metal_count,metals_list,perturbation_type,gradient_type,gradient_levels,can_support_identifiability,evidence_grade,data_quality,repository_path,doi
+C001,Liu2022,LI_LII,octanol/kerosene,3,25,14,"La,Ce,Pr,Nd,Sm,Eu,Gd,Tb,Dy,Ho,Er,Tm,Yb,Lu",type_5,NONE,single_condition,NO,L2,DESCRIPTIVE,PLAN_D/normalized/li_lii_table1.csv,10.1039/d2dt04190e
+C002,Flores2022,TODGA/DEHPDGA/DMDODGA,n-dodecane,3,25,14,"La,Ce,Pr,Nd,Sm,Eu,Gd,Tb,Dy,Ho,Er,Tm,Yb,Lu",type_5,NONE,single_condition,NO,L1,DESCRIPTIVE,PLAN_E/g99_osti_dga/fig2_logD.csv,10.2172/1978613
+C003,Mowafy2014,TBDGA/THDGA/TODGA,toluene,1.5,25,8,"La,Nd,Sm,Eu,Gd,Dy,Er,Lu",type_5,NONE,single_condition,NO,L2,DESCRIPTIVE,PLAN_C/raw/tables/mowafy2014_table1_D_transcribed.csv,10.1007/s10967-014-3795-z
+C004,ISU_1970,D2EHPA,mineral_spirits,0.35-0.9,25,3,"Sm,Nd,Ce",type_2,ACID,0.35-0.9M (2 levels),APPROXIMATE_ONLY,L2,EXPLORATORY,scihub/osti_4102449_1970_ternary.pdf,OSTI_4102449
+C005,DiazGomez2023,Et-Me-TDDGA,n-dodecane,7.4,25,14,"La,Ce,Pr,Nd,Sm,Eu,Gd,Tb,Dy,Ho,Er,Tm,Yb,Lu",type_5,NONE,single_condition,NO,L1,DESCRIPTIVE,PLAN_U_2_0/week6/u040_figure4_14points_VERIFIED.csv,10.1039/d2nj05663a
+C006,Cyanex272_2011,Cyanex_272,organic,VARIABLE,NA,14,"La,Ce,Pr,Nd,Sm,Eu,Gd,Tb,Dy,Ho,Er,Tm,Yb,Lu",type_4,ACID,variable_pH,NO,L4,DESCRIPTIVE,external,NA

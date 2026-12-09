@@ -1,0 +1,8 @@
+﻿abbrev,full_name,arm1,arm2,total_multiset,arm1_C,arm2_C,total_C,delta,gamma,system
+TODGA,"N,N,N′,N′-tetraoctyl",octyl+octyl,octyl+octyl,octyl×4,16,16,32,0.0000,0,Ravi2016
+THDGA,"N,N,N′,N′-tetrahexyl",hexyl+hexyl,hexyl+hexyl,hexyl×4,12,12,24,0.0000,0,Ravi2016
+TDDGA,"N,N,N′,N′-tetradecyl",tetradecyl+tetradecyl,tetradecyl+tetradecyl,tetradecyl×4,28,28,56,0.0000,0,Ravi2016
+TEHDGA,"N,N,N′,N′-tetra-2-ethylhexyl",2-ethylhexyl+2-ethylhexyl,2-ethylhexyl+2-ethylhexyl,2-ethylhexyl×4,16,16,32,0.0000,0,Ravi2016
+DEHDODGA,"N,N-di-2-ethylhexyl-N′,N′-di-octyl",2-ethylhexyl+2-ethylhexyl,octyl+octyl,2-ethylhexyl×2;octyl×2,16,16,32,0.0000,1,Ravi2016
+D²DHDGA,"N,N-di-decyl-N′,N′-di-hexyl",decyl+decyl,hexyl+hexyl,decyl×2;hexyl×2,20,12,32,0.2500,1,Ravi2016
+DBD³DGA,"N,N-di-butyl-N′,N′-di-dodecyl",butyl+butyl,dodecyl+dodecyl,butyl×2;dodecyl×2,8,24,32,0.5000,1,Ravi2016

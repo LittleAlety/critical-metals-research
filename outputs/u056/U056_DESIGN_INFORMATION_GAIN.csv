@@ -1,0 +1,7 @@
+design_id,description,rank,full_rank,logdet,info_gain_vs_baseline,achieves_full_rank
+A,Metal feed concentration (4 levels: 1uM 10uM 100uM 1mM),28,28,58.8453,3.4066,True
+B,Ligand concentration (4 levels: 0.01 0.05 0.1 0.2 M),28,28,135.8761,80.4374,True
+C,Acid variation (M2 only),14,28,0.0,0.0,False
+D,Ligand structure,28,28,135.8761,80.4374,True
+E,Organic phase composition,28,28,0.0,0.0,False
+F,Competitive metal composition (14 perturbations),14,28,-97.8931,-156.4094,False

@@ -1,0 +1,4 @@
+﻿n_states,min_singular_value,condition_number,verdict
+[2],9.651848e-01,1,identifiable
+[2, 3],1.718234e-02,55.0829,identifiable
+[2, 3, 4],4.075132e-04,2319.84,identifiable

@@ -1,0 +1,108 @@
+4624 | New J. Chem., 2023, 47, 4619–4627
+This journal is © The Royal Society of Chemistry and the Centre National de la Recherche Scientifique 2023
+product was obtained in quantitative yield and immediately
+dissolved in Et2O to be used for the synthesis of DGAs.
+(S)-2-(((S)-1-(Di-n-octylamino)-1-oxopropan-2-yl)oxy)-N,N-di-
+n-octylbutanamide (4B). A solution of diglycolyl chloride 3B
+(0.5 g, 2.44 mmol) in Et2O (20 mL) was added dropwise to a
+solution of di-n-octylamine (1.5 g, 6.1 mmol) in 0.8 mol L1
+NaOH (40 mL) at 0 1C over 30 min. The mixture was stirred at
+0 1C for 2 h, then the phases were separated. The aqueous layer
+was extracted with Et2O (3  20 mL). 10% HCl (20 mL) was
+added to the combined organic layers and the solution was
+shaken vigorously to form clumps of ammonium salts which
+were filtered oﬀ. The organic layer was washed with 10% HCl
+(2  30 mL) then filtered through a glass frit (G3) when
+necessary. A poly(4-styrenesulfonic acid) solution in water (20
+mL) was added to the organic layer. The mixture was shaken
+vigorously to form polymeric salts as an amorphous material
+floating between the layers. The organic layer was washed three
+times with water and then separated from the polymeric salt. It
+was dried over anhydrous MgSO4 and the solvent was evapo-
+rated under vacuum to aﬀord a viscous oil. The crude mixture
+was purified by flash column chromatography using n-heptane/
+AcOEt 1 : 1 as eluent to give the product as a yellowish oil in
+42% yield.
+(R)-N,N-Di-n-decyl-2-(((S)-1-(N,N-di-n-decylamino)-1-oxopro-
+pan-2-yl)oxy)butanamide (5A). A solution of diglycolyl chloride
+3A (1.5 g, 7.04 mmol) in Et2O (60 mL) was added dropwise to a
+solution of di-n-decylamine (5.24 g, 17.6 mmol) in 0.8 mol L1
+NaOH (60 mL) at 0 1C over 30 min. The mixture was stirred at
+0 1C for 2 h, then the phases were separated. The aqueous layer
+was extracted with Et2O (3  30 mL). 10% HCl (20 mL) was
+added to the combined organic phases and the solution was
+shaken vigorously to form clumps of ammonium salts, which
+were filtered oﬀ. The organic layer was washed with 10% HCl
+(2  30 mL) and then filtered through a glass frit (G3) when
+necessary. A poly(4-styrenesulfonic acid) solution in water
+(10 mL) was added to the organic layer. The mixture was shaken
+vigorously to form polymeric salts as an amorphous material
+floating between the layers. The organic layer was washed three
+times with water and then separated from the polymeric salt. It
+was dried over anhydrous MgSO4 and the solvent was evapo-
+rated under vacuum to aﬀord a viscous oil. The crude mixture
+was purified by flash column chromatography using n-heptane/
+AcOEt 1 : 1 as eluent. The product was obtained as a yellowish
+oil in 30% yield.
+(S)-N,N-Di-n-decyl-2-(((S)-1-(N,N-di-n-decylamino)-1-oxopropan-
+2-yl)oxy)butanamide (5B). A solution of diglycolyl chloride 3B
+(1.6 g, 7.5 mmol) in Et2O (50 mL) was added dropwise to a
+solution of di-n-decylamine (5.6 g, 18.8 mmol) in 0.8 mol L1
+NaOH (50 mL) at 0 1C over 30 min. Following the procedure as for
+5A gave 5B as a yellowish oil in 23% yield.
+Scheme 2 shows the corresponding structures and synthesis
+pathway scheme of the tetra n-octyl and n-decyl DGAs with
+n-propyl substituents in the backbone.
+Diethyl 2,20-oxydipentanoate (6A and 6B). A suspension of
+sodium hydride (1.5 g, 37.6 mmol) in n-hexane (10 mL) was
+stirred for 15 min, whereupon the solvent was removed using a
+pipette. Dry THF (20 mL) was added, and the suspension was
+cooled to 0 1C using an ice bath. Then, a solution of ethyl ()-2-
+hydroxyvalerate (5.0 g, 34.2 mmol) in dry THF and of ethyl 2-
+bromovalerate (7.15 g, 34.2 mmol) were added dropwise and
+sequentially. The mixture was stirred at room temperature for
+1 h and then refluxed for 3 h. The solvent was evaporated under
+reduced pressure. The crude was dissolved in water (50 mL) and
+the aqueous phase extracted with Et2O (3  50 mL). The
+combined organic layers were washed with brine (50 mL) and
+dried over anhydrous MgSO4. The solvent was evaporated in
+vacuum to obtain a yellowish liquid. It was purified by flash
+column chromatography using n-heptane/AcOEt 9 : 1 as eluent.
+Diastereomer A was obtained in 59% yield and diastereomer B
+in 11% yield.
+2,20-Oxydipentanoic acid (7A). A solution of diethyl 2,20-
+oxydipentanoate 6A (4.2 g, 15.3 mmol) and NaOH (3.4 g,
+85.7 mmol) in MeOH (80 mL) was stirred overnight. Then, the
+solvent was evaporated under reduced pressure and the white solid
+obtained was kept under high vacuum to completely remove the
+solvent. The flask was cooled using an ice bath and cold 20%
+H2SO4 (20 mL) were added dropwise. The aqueous phase was
+extracted with Et2O (3  50 mL) then the combined organic phases
+were dried over anhydrous MgSO4. The solvent was removed under
+vacuum to obtain the product in quantitative yield.
+2,20-Oxydipentanoic acid (7B). It was prepared following the
+same procedure as for 2,20-oxydipentanoic acid 7A, starting
+from diethyl 2,20-oxydipentanoate 6B (0.76 g, 3.27 mmol) and
+NaOH (0.75 g, 18.7 mmol) in MeOH (20 mL). The solvent was
+removed under reduced pressure to aﬀord the product in
+quantitative yield.
+2,20-Oxybis(N,N-di-n-octylpentanamide) (9A). A solution of
+diglycolyl chloride 8A (3.2 g, 12.5 mmol) in Et2O (90 mL) was
+added dropwise to a solution of di-n-octylamine (76 g,
+31.3 mmol) in 0.8 mol L1 NaOH (100 mL) at 0 1C over
+30 min. The mixture was stirred at 0 1C for 2 h and then the
+phases were separated. The aqueous layer was extracted with
+Et2O (3  50 mL). 10% HCl (40 mL) was added to the combined
+organic layers and the solution was shaken vigorously to form
+clumps of ammonium salts, which were filtered oﬀ. The
+organic layer was washed with 10% HCl (2  30 mL) and
+subsequently filtered through a glass frit (G3) when necessary.
+A poly(4-styrenesulfonic acid) solution in water (20 mL) was
+added to the organic layer. The mixture was shaken vigorously
+Scheme 2
+Synthesis of p-TODGA 9 and p-TDDGA 10.
+Paper
+NJC
+Open Access Article. Published on 12 January 2023. Downloaded on 1/22/2024 11:06:14 AM. 
+This article is licensed under a Creative Commons Attribution 3.0 Unported Licence.
+View Article Online

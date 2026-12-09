@@ -1,0 +1,167 @@
+{
+ "total_pairs": 5923,
+ "n_conditions_total": 917,
+ "n_conditions_pairable": 101,
+ "D01": {
+  "n": 0
+ },
+ "D16": {
+  "n": 5923,
+  "n_cond": 101,
+  "median_log_alpha": -0.0248,
+  "min_log_alpha": -6.1052,
+  "max_log_alpha": 5.9489,
+  "n_abs_ge_1": 1381,
+  "n_abs_ge_2": 522
+ },
+ "D01_APPROX": {
+  "n": 837,
+  "n_condition_keys": 116,
+  "n_correlation_groups": 5091,
+  "median_log_alpha": -0.25,
+  "n_abs_ge_1": 375,
+  "note": "D01 严格层 0 对 (每个 subgroup 内只有单一金属); 此层为 P02 所用降级键, 跨 subgroup 配对, 只作方向性参考, 不进任何严格统计。"
+ },
+ "cross_source_common_pairs": 58,
+ "cross_source_direction_agree": 46,
+ "cross_source_top_divergence": [
+  {
+   "pair": "La/Yb",
+   "n_d01": 12,
+   "n_d16": 61,
+   "median_log_alpha_d01": -5.94,
+   "median_log_alpha_d16": -0.4523,
+   "abs_diff": 5.4877,
+   "direction_agrees": true
+  },
+  {
+   "pair": "Pr/Yb",
+   "n_d01": 12,
+   "n_d16": 56,
+   "median_log_alpha_d01": -3.76,
+   "median_log_alpha_d16": -0.2825,
+   "abs_diff": 3.4775,
+   "direction_agrees": true
+  },
+  {
+   "pair": "Ho/Tm",
+   "n_d01": 4,
+   "n_d16": 57,
+   "median_log_alpha_d01": -3.26,
+   "median_log_alpha_d16": 0.0,
+   "abs_diff": 3.26,
+   "direction_agrees": true
+  },
+  {
+   "pair": "Ho/La",
+   "n_d01": 20,
+   "n_d16": 60,
+   "median_log_alpha_d01": 3.69,
+   "median_log_alpha_d16": 0.5015,
+   "abs_diff": 3.1885,
+   "direction_agrees": true
+  },
+  {
+   "pair": "Eu/La",
+   "n_d01": 16,
+   "n_d16": 89,
+   "median_log_alpha_d01": 3.25,
+   "median_log_alpha_d16": 0.2986,
+   "abs_diff": 2.9514,
+   "direction_agrees": true
+  },
+  {
+   "pair": "Eu/Yb",
+   "n_d01": 12,
+   "n_d16": 62,
+   "median_log_alpha_d01": -2.4,
+   "median_log_alpha_d16": -0.0843,
+   "abs_diff": 2.3157,
+   "direction_agrees": true
+  },
+  {
+   "pair": "Eu/Nd",
+   "n_d01": 4,
+   "n_d16": 83,
+   "median_log_alpha_d01": -2.29,
+   "median_log_alpha_d16": 0.0055,
+   "abs_diff": 2.2955,
+   "direction_agrees": false
+  },
+  {
+   "pair": "Ho/Pr",
+   "n_d01": 21,
+   "n_d16": 58,
+   "median_log_alpha_d01": 2.37,
+   "median_log_alpha_d16": 0.1427,
+   "abs_diff": 2.2273,
+   "direction_agrees": true
+  },
+  {
+   "pair": "Pr/Tb",
+   "n_d01": 4,
+   "n_d16": 61,
+   "median_log_alpha_d01": -1.994,
+   "median_log_alpha_d16": 0.03,
+   "abs_diff": 2.024,
+   "direction_agrees": false
+  },
+  {
+   "pair": "Tb/Yb",
+   "n_d01": 5,
+   "n_d16": 59,
+   "median_log_alpha_d01": -2.03,
+   "median_log_alpha_d16": -0.0101,
+   "abs_diff": 2.0199,
+   "direction_agrees": true
+  },
+  {
+   "pair": "Nd/Tb",
+   "n_d01": 4,
+   "n_d16": 64,
+   "median_log_alpha_d01": -1.994,
+   "median_log_alpha_d16": 0.0,
+   "abs_diff": 1.994,
+   "direction_agrees": true
+  },
+  {
+   "pair": "Lu/Tb",
+   "n_d01": 9,
+   "n_d16": 58,
+   "median_log_alpha_d01": 2.09,
+   "median_log_alpha_d16": 0.1461,
+   "abs_diff": 1.9439,
+   "direction_agrees": true
+  },
+  {
+   "pair": "Dy/Lu",
+   "n_d01": 11,
+   "n_d16": 65,
+   "median_log_alpha_d01": -2.02,
+   "median_log_alpha_d16": -0.1137,
+   "abs_diff": 1.9063,
+   "direction_agrees": true
+  },
+  {
+   "pair": "Ho/Lu",
+   "n_d01": 19,
+   "n_d16": 58,
+   "median_log_alpha_d01": -1.85,
+   "median_log_alpha_d16": -0.0202,
+   "abs_diff": 1.8298,
+   "direction_agrees": true
+  },
+  {
+   "pair": "Dy/Yb",
+   "n_d01": 11,
+   "n_d16": 61,
+   "median_log_alpha_d01": -1.76,
+   "median_log_alpha_d16": -0.0669,
+   "abs_diff": 1.6931,
+   "direction_agrees": true
+  }
+ ],
+ "n_abs_log_alpha_ge_1_total": 1381,
+ "n_abs_log_alpha_ge_2_total": 522,
+ "note": "两源 logα 差异大不是错误, 而是'跨源不可合并'的直接证据: 同一金属对在不同来源的介质/配体/条件下方向都可能相反。因此本表禁止跨源求平均。"
+}

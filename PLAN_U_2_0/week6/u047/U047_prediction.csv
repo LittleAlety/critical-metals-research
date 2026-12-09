@@ -1,0 +1,71 @@
+metal,model_id,pred_log10_D,notes
+La,B0,1.6358,Global mean of all training data
+La,B1,0.2185,"Inverse radius fit: a=-13.6200, b=16.0527"
+La,B2,-1.08,Direct TODGA (Flores2022) transfer
+La,B3,-0.4579,"TODGA shape + mean align (todga_mean=1.0137, train_mean=1.6358)"
+La,M1,-1.58,CPFE-inspired: TODGA - 0.5 log units (steric hindrance estimate)
+Ce,B0,1.6358,Global mean of all training data
+Ce,B1,0.4243,"Inverse radius fit: a=-13.6200, b=16.0527"
+Ce,B2,-0.408,Direct TODGA (Flores2022) transfer
+Ce,B3,0.2141,"TODGA shape + mean align (todga_mean=1.0137, train_mean=1.6358)"
+Ce,M1,-0.908,CPFE-inspired: TODGA - 0.5 log units (steric hindrance estimate)
+Pr,B0,1.6358,Global mean of all training data
+Pr,B1,0.6364,"Inverse radius fit: a=-13.6200, b=16.0527"
+Pr,B2,-0.448,Direct TODGA (Flores2022) transfer
+Pr,B3,0.1741,"TODGA shape + mean align (todga_mean=1.0137, train_mean=1.6358)"
+Pr,M1,-0.948,CPFE-inspired: TODGA - 0.5 log units (steric hindrance estimate)
+Nd,B0,1.6358,Global mean of all training data
+Nd,B1,0.8549,"Inverse radius fit: a=-13.6200, b=16.0527"
+Nd,B2,-0.043,Direct TODGA (Flores2022) transfer
+Nd,B3,0.5791,"TODGA shape + mean align (todga_mean=1.0137, train_mean=1.6358)"
+Nd,M1,-0.543,CPFE-inspired: TODGA - 0.5 log units (steric hindrance estimate)
+Sm,B0,1.6358,Global mean of all training data
+Sm,B1,1.2574,"Inverse radius fit: a=-13.6200, b=16.0527"
+Sm,B2,0.803,Direct TODGA (Flores2022) transfer
+Sm,B3,1.4251,"TODGA shape + mean align (todga_mean=1.0137, train_mean=1.6358)"
+Sm,M1,0.303,CPFE-inspired: TODGA - 0.5 log units (steric hindrance estimate)
+Eu,B0,1.6358,Global mean of all training data
+Eu,B1,1.4388,"Inverse radius fit: a=-13.6200, b=16.0527"
+Eu,B2,1.125,Direct TODGA (Flores2022) transfer
+Eu,B3,1.7471,"TODGA shape + mean align (todga_mean=1.0137, train_mean=1.6358)"
+Eu,M1,0.625,CPFE-inspired: TODGA - 0.5 log units (steric hindrance estimate)
+Gd,B0,1.6358,Global mean of all training data
+Gd,B1,1.6247,"Inverse radius fit: a=-13.6200, b=16.0527"
+Gd,B2,1.279,Direct TODGA (Flores2022) transfer
+Gd,B3,1.9011,"TODGA shape + mean align (todga_mean=1.0137, train_mean=1.6358)"
+Gd,M1,0.779,CPFE-inspired: TODGA - 0.5 log units (steric hindrance estimate)
+Tb,B0,1.6358,Global mean of all training data
+Tb,B1,1.8153,"Inverse radius fit: a=-13.6200, b=16.0527"
+Tb,B2,1.584,Direct TODGA (Flores2022) transfer
+Tb,B3,2.2061,"TODGA shape + mean align (todga_mean=1.0137, train_mean=1.6358)"
+Tb,M1,1.084,CPFE-inspired: TODGA - 0.5 log units (steric hindrance estimate)
+Dy,B0,1.6358,Global mean of all training data
+Dy,B1,2.0107,"Inverse radius fit: a=-13.6200, b=16.0527"
+Dy,B2,1.714,Direct TODGA (Flores2022) transfer
+Dy,B3,2.3361,"TODGA shape + mean align (todga_mean=1.0137, train_mean=1.6358)"
+Dy,M1,1.214,CPFE-inspired: TODGA - 0.5 log units (steric hindrance estimate)
+Ho,B0,1.6358,Global mean of all training data
+Ho,B1,2.1955,"Inverse radius fit: a=-13.6200, b=16.0527"
+Ho,B2,1.816,Direct TODGA (Flores2022) transfer
+Ho,B3,2.4381,"TODGA shape + mean align (todga_mean=1.0137, train_mean=1.6358)"
+Ho,M1,1.316,CPFE-inspired: TODGA - 0.5 log units (steric hindrance estimate)
+Er,B0,1.6358,Global mean of all training data
+Er,B1,2.3687,"Inverse radius fit: a=-13.6200, b=16.0527"
+Er,B2,1.771,Direct TODGA (Flores2022) transfer
+Er,B3,2.3931,"TODGA shape + mean align (todga_mean=1.0137, train_mean=1.6358)"
+Er,M1,1.271,CPFE-inspired: TODGA - 0.5 log units (steric hindrance estimate)
+Tm,B0,1.6358,Global mean of all training data
+Tm,B1,2.5296,"Inverse radius fit: a=-13.6200, b=16.0527"
+Tm,B2,1.948,Direct TODGA (Flores2022) transfer
+Tm,B3,2.5701,"TODGA shape + mean align (todga_mean=1.0137, train_mean=1.6358)"
+Tm,M1,1.448,CPFE-inspired: TODGA - 0.5 log units (steric hindrance estimate)
+Yb,B0,1.6358,Global mean of all training data
+Yb,B1,2.6771,"Inverse radius fit: a=-13.6200, b=16.0527"
+Yb,B2,2.014,Direct TODGA (Flores2022) transfer
+Yb,B3,2.6361,"TODGA shape + mean align (todga_mean=1.0137, train_mean=1.6358)"
+Yb,M1,1.514,CPFE-inspired: TODGA - 0.5 log units (steric hindrance estimate)
+Lu,B0,1.6358,Global mean of all training data
+Lu,B1,2.8106,"Inverse radius fit: a=-13.6200, b=16.0527"
+Lu,B2,2.117,Direct TODGA (Flores2022) transfer
+Lu,B3,2.7391,"TODGA shape + mean align (todga_mean=1.0137, train_mean=1.6358)"
+Lu,M1,1.617,CPFE-inspired: TODGA - 0.5 log units (steric hindrance estimate)

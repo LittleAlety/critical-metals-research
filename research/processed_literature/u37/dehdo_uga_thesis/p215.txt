@@ -1,0 +1,57 @@
+Chapter 6 
+181 
+ 
+Table 6.6. Third phase formation limits of UDGA as a function of absorbed dose. 
+Organic phase: 0.1 M solution of D3DODGA in n-dodecane, prepared using neat 
+irradiated D3DODGA. Aqueous phase: 4 M nitric acid. NT-No third phase. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ At very high absorbed doses of γ- radiation, the concentration of extractant is less and 
+therefore, concentration of metal-solvent complex will also be less. Since the concentration of 
+metal-solvent complexes is low, there is no third phase formation at higher absorbed doses. It 
+is important to mention here that the extractant, D3DODGA was irradiated in neat form and 
+used for 0.1 M D3DODGA/n-dodecane solution preparation. The solvent irradiated even up 
+to 1000 kGy dose, does not form third phase, when it is employed for the trivalent actinide 
+extraction from the fast reactor HLLW. 
+  
+6.7. Conclusions 
+The radiation stability of unsymmetrical diglycolamides DEHDODGA, D3DEHDGA, 
+and D3DODGA was evaluated by measuring the DAm(III) as a function of absorbed γ dose. The 
+DAm(III) decreased with increase in absorbed dose. The addition of diluent, n-dodecane, 
+accelerated radiolytic cleavage of UDGAs and seems to act as a sensitizer. The influence of 
+nitric acid on the radiolysis of UDGAs is marginal. However, the presence of nitric acid and 
+n-dodecane has not influenced the degradation of DEHDODGA to a significant extent. On 
+the other hand, the addition 
+of phase modifier, 0.5 M 
+DHOA in 
+0.1 M 
+Dose/k
+Gy 
+Nd(III) loading in irradiated 0.1 M 
+D3DODGA/n-dodecane 
+Initial 
+LOC/mM 
+CAC/mM 
+0 
+630 
+17 
+610 
+300 
+730 
+25 
+710 
+500 
+880 
+27 
+810 
+1000 
+NT 
+NT 
+NT 

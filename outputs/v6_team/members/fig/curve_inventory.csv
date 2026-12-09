@@ -1,0 +1,13 @@
+ligand,doi,n_metals,has_table,has_figure,usable_for_platform,source_location,note
+LI,10.1039/d1ra07020g,14,TRUE,TRUE,yes,audit/liu2022_table1_D_condition_aware.csv,14金属D值已有精确表格（Table 1 p.792）；H16不需要图读
+LII,10.1039/d1ra07020g,14,TRUE,TRUE,yes,audit/liu2022_table1_D_condition_aware.csv,14金属D值已有精确表格（Table 1 p.792）；H16不需要图读
+TBDGA,10.1016/j.seppur.2014.03.005,8,TRUE,TRUE,no,audit/mowafy2014_table1_D_transcribed.csv,仅8金属（La/Nd/Sm/Eu/Gd/Dy/Er/Lu）；不足以估计平台位置
+THDGA,10.1016/j.seppur.2014.03.005,8,TRUE,TRUE,no,audit/mowafy2014_table1_D_transcribed.csv,仅8金属；不足以估计平台位置
+TODGA,10.1016/j.seppur.2014.03.005,8,TRUE,TRUE,no,audit/mowafy2014_table1_D_transcribed.csv,仅8金属；不足以估计平台位置
+TDDGA,10.1016/j.seppur.2014.03.005,8,TRUE,TRUE,no,audit/mowafy2014_table1_D_transcribed.csv,仅8金属；不足以估计平台位置
+TIBDGA,10.1016/j.seppur.2014.03.005,8,TRUE,TRUE,no,audit/mowafy2014_table1_D_transcribed.csv,仅8金属；不足以估计平台位置
+T2EHDGA,10.1016/j.seppur.2014.03.005,8,TRUE,TRUE,no,audit/mowafy2014_table1_D_transcribed.csv,仅8金属；不足以估计平台位置
+DMDPhDGA,10.1016/j.seppur.2014.03.005,8,TRUE,TRUE,no,audit/mowafy2014_table1_D_transcribed.csv,仅8金属；不足以估计平台位置
+DMDODGA,10.1016/j.seppur.2014.03.005,8,TRUE,TRUE,no,audit/mowafy2014_table1_D_transcribed.csv,仅8金属；不足以估计平台位置
+DIBDODGA,10.1016/j.seppur.2014.03.005,8,TRUE,TRUE,no,audit/mowafy2014_table1_D_transcribed.csv,仅8金属；不足以估计平台位置
+D2EHDODGA,10.1016/j.seppur.2014.03.005,8,TRUE,TRUE,no,audit/mowafy2014_table1_D_transcribed.csv,仅8金属；不足以估计平台位置

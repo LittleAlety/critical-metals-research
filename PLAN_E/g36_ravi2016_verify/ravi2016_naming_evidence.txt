@@ -1,0 +1,10 @@
+Ravi 2016 命名核实证据
+
+=== 摘要 ===
+ABSTRACT Various diglycolamides (DGAs), N,N,N’,N’-tetraoctyl diglycolamide (TODGA), N,N-di-2-ethylhexyl-N’,N’-di- octyl diglycolamide (DEHDODGA), N,N,N’,N’-tetra-2-ethylhexyl diglycolamide (TEHDGA), N,N-di-decyl- N’,N’-di-hexyl diglycolamide (D2DHDGA), N,N-di-butyl-N’,N’-di-dodecyl diglycolamide (DBD3DGA), N,N, N’,N’-tetra-hexyl diglycolamide (THDGA), and N,N,N’,N’-tetradecyl diglycolamide (TDDGA) have been synthesized and studied for the extraction of Am(III) and Eu(III) from nitric acid medium. An attempt was made to understand the extraction and third phase formation behavior of trivalent metal ions in these DGAs. Our results revealed that despite having the same carbon to oxygen ratio in these DGAs, the third phase formation behavior and extractions achieved in these DGAs are significantly different. ARTICLE HISTORY Received 21 August 2014 Accepted 19 August 2015 KEYWORDS Solvent extraction; third phase formation; diglycolamide; actinide partitioning; diluent Introduction Partitioning of trivalent actinides from high-level liquid waste (HLLW) plays an important role in minimizing the long-term concerns of the nuclear waste (1). A wide variety of ligands such as octyl(phenyl)-N,N-diisobutyl- carbamoylmethylphosphine oxide (OФCMPO), di-iso- decyl-phosphoric acid (DIDPA), trialkylphosphine oxide (TRPO), N,N’-di-methyl-N,N’-di-butyl-2-tetradecyl mal- onamide (DMDBTDMA), and N,N
+
+=== 提取到的命名 ===
+  TODGA        ← N,N,N’,N’-tetraoctyl diglycolamide (TODGA)
+  TEHDGA       ← N,N,N’,N’-tetra-2-ethylhexyl diglycolamide (TEHDGA)
+  DBD3DGA      ← N,N-di-butyl-N’,N’-di-dodecyl diglycolamide (DBD3DGA)
+  TDDGA        ← N,N,N’,N’-tetradecyl diglycolamide (TDDGA)

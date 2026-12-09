@@ -1,0 +1,28 @@
+{
+  "generated_at": "2026-12-07",
+  "local_head": "61ff982 docs: critical metals research evidence base (v0.3)",
+  "remote_main": "c02c99575aca docs: critical metals research evidence base (v0.3",
+  "manifest_entries": 2590,
+  "key_files": {
+    "DECISIONS.md": {
+      "bytes": 1167717,
+      "sha256": "2e9807bbc1493782e94c37744ca7a4c6d650e55ab2cb37a19473f6d0d002aece"
+    },
+    "EVIDENCE_LEDGER.md": {
+      "bytes": 386719,
+      "sha256": "c951e9fcf5923e2d0fec50ca00945df01c0db76d00c7b67c380fdbeed95a317e"
+    },
+    "PROJECT_STATE.md": {
+      "bytes": 259537,
+      "sha256": "00a4cc873877dfe88a80e15c48ebcdc7a7a25e8dc547c8109d8b8d6e74b85d44"
+    },
+    "MANIFEST.sha256": {
+      "bytes": 273094,
+      "sha256": "649387c994f27fc8d2961b1d1744ec8d70431e02f305986f330a8ade953bb93d"
+    },
+    "PLAN_U/EVIDENCE_STANDARD.md": {
+      "bytes": 7956,
+      "sha256": "7705fe8c8b5113d68bcc149cd5603b2dfcd15afe7ddcecc5a382b23729670853"
+    }
+  }
+}

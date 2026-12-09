@@ -1,0 +1,5 @@
+test,description,expected,measured,pass,note
+thermodynamic_consistency,D scales with logK (Dy > Nd),D_Dy > D_Nd,"D_Nd=3.194, D_Dy=10.100",True,Higher logK should give higher D at same l
+mass_balance,Total metal = aq + org,< 1e-10 mol/L,3.04e-18 mol/L,True,Mass conservation from mass balance
+limiting_behavior,L_T→0: D→0; L_T↑: D↑,"D_low < 0.1, D_high > D_low","D_low=2.23e-05, D_high=26.971",True,Henry's law at low L_T
+monotonicity,D increases with L_T,All diffs > 0,min(ΔD)=9.92e-04,True,Monotonic D vs L_T

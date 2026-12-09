@@ -1,0 +1,45 @@
+{
+  "n_tables": 7,
+  "diluents_found": [
+    [
+      "n-dodecane",
+      2
+    ],
+    [
+      "toluene",
+      1
+    ],
+    [
+      "chloroform",
+      1
+    ],
+    [
+      "1-octanol",
+      5
+    ],
+    [
+      "2-octanol",
+      4
+    ],
+    [
+      "1-hexanol",
+      4
+    ],
+    [
+      "1-pentanol",
+      4
+    ],
+    [
+      "2-pentanone",
+      4
+    ],
+    [
+      "nitrobenzene",
+      1
+    ],
+    [
+      "kerosene",
+      1
+    ]
+  ]
+}

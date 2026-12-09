@@ -1,0 +1,127 @@
+This journal is © The Royal Society of Chemistry and the Centre National de la Recherche Scientifique 2023
+New J. Chem., 2023, 47, 4619–4627 | 4625
+to form polymeric salts as an amorphous material floating
+between the layers. The organic layer was washed three times
+with water and then separated from the polymeric salt. It was
+dried over anhydrous MgSO4 and the solvent was evaporated
+under vacuum to aﬀord a viscous oil. It was purified by flash
+column chromatography using n-heptane/AcOEt 8 : 2 as eluent.
+The product was obtained as a yellowish oil in 54% yield.
+2,20-Oxybis(N,N-di-n-octylpentanamide) (9B). A solution of
+diglycolyl chloride 8B (0.8 g, 3.13 mmol) in Et2O (25 mL) was
+added dropwise to a solution of di-n-octylamine (1.9 g,
+7.8 mmol) in 0.8 mol L1 NaOH (25 mL) at 0 1C over 30 min.
+The mixture was stirred at 0 1C for 2 h, whereupon the phases
+were separated. The aqueous layer was extracted three times
+(3  20 mL) with Et2O. 10% HCl (20 mL) was added to the
+combined organic phases. The rest of the procedure is identical
+to that of 9A, ultimately giving 9B as a yellowish oil in
+24% yield.
+2,20-Oxybis(N,N-di-n-decylpentanamide) (10A). A solution of
+diglycolyl chloride (1.1 g, 4.3 mmol) in Et2O (40 mL) was added
+dropwise to a solution of di-n-decylamine (3.2 g, 10.7 mmol) in
+0.8 mol L1 NaOH (40 mL) at 0 1C over 30 min. The mixture was
+stirred at 0 1C for 2 h then the phases were separated. The
+aqueous layer was extracted three times (30 mL) with Et2O. 10%
+HCl (20 mL) was added to the combined organic phases and the
+solution was shaken vigorously to form clumps of ammonium
+salts which were filtered oﬀ. The organic layer was washed with
+10% HCl (2  20 mL) then filtered through a glass frit (G3)
+when necessary. A poly(4-styrenesulfonic acid) solution in water
+(20 mL) was added to the organic layer. The mixture was shaken
+vigorously to form polymeric salts as an amorphous material
+floating between the layers. The organic layer was washed three
+times with water and then separated from the polymeric salt.
+It was dried over anhydrous MgSO4 and the solvent was
+evaporated under vacuum to aﬀord a viscous oil. It was purified
+by flash column chromatography using n-heptane/AcOEt 9 : 1 as
+eluent. The product was obtained as a yellowish oil in
+45% yield.
+2,20-Oxybis(N,N-di-n-decylpentanamide) (10B). A solution of
+diglycolyl chloride 8B (1.3 g, 5.3 mmol) in Et2O (40 mL) was
+added dropwise to a solution of di-n-decylamine (3.9 g,
+13.2 mmol) in 0.8 mol L1 NaOH (40 mL) at 0 1C over
+30 min. Following the same procedure as for 10A aﬀorded a
+viscous oil. It was purified by flash column chromatography
+using n-heptane/AcOEt 8 : 2 as eluent to give 10B as a yellowish
+oil in 50% yield.
+Solvent extraction
+Nitric acid dilutions (HNO3, Merck AG, 0.82–9.78 mol L1) were
+prepared using ultra-pure water (18.2 MO cm) which was
+obtained from an Elga Purelab Ultra water purification system.
+The radiotracers
+241Am,
+244Cm and
+152Eu were purchased
+from Isotopendienst M. Blaseg GmbH, Waldburg, Germany,
+Oak Ridge National Laboratory, Oak Ridge, USA, and Eckert &
+Ziegler Nuclitec GmbH, Braunschweig, Germany, respectively.
+239Pu tracer was used from a laboratory stock solution. The Pu
+oxidation state in the stock solution was Pu(IV) as confirmed by
+UV/Vis spectroscopy with r5% Pu(VI). The oxidation state was
+not checked during or after extraction, as the Pu concentration
+in the extraction samples was too low. Nevertheless, under the
+applied extraction conditions (high nitric acid concentrations
+and short extraction time at 22 1C) the formation of other than
+Pu(IV) oxidation states is highly unlikely.44–47 For the screening
+experiments diluted metal ion solutions (Fe, Sr, Y, Zr, Mo, Ru, Pd,
+La, Ce, Pr, Nd, Sm, Eu, Gd, Tb, Dy, Ho, Er, Tm, Yb, Lu) in HNO3
+were used with metal ion concentrations of 1  105 mol L1,
+each, to avoid loading, precipitation or 3rd phase formation. Acid
+concentration was measured by titration against 0.1 mol L1
+NaOH using a Titrando 907, purchased from Metrohm GmbH &
+Co. KG (Filderstadt, Germany). All chemicals were used without
+further purification. Organic solutions of 0.1 mol L1 DGA were
+prepared using a weighed quantity of ligand in n-dodecane (Sigma
+Aldrich).
+Procedures and analytics
+Batch solvent extraction experiments were carried out using
+equal volumes of 500 mL of each phase. The aqueous and
+organic phases were pipetted into screw-cap glass vials and
+contacted for a given time on an IKA VIBRAX VXR, IKAs-Werke
+GmbH & Co. KG (Staufen, Germany) basic automatic shaker at
+2,200 rpm and 22 1C. The temperature was controlled by a F25-
+HE thermostat, JULABO GmbH (Seelbach, Germany). After
+mixing, the samples were centrifuged with a Hettich EBA 8s
+centrifuge, Andreas Hettich GmbH & Co. KG (Tuttlingen,
+Germany), for 5 min. The phases were then separated manually
+using a fine tipped transfer micropipette. 200 mL of each phase
+were transferred into new glass vials for further measurements.
+Gamma
+measurements
+of
+241Am
+(60
+keV)
+and
+152Eu
+(122 keV) were carried out using an Eurisys EGC 35-195-R germa-
+nium coaxial N-type detector and spectra were evaluated using the
+GammaVision Software. Samples were measured directly without
+further treatment of the samples. Alpha measurements were
+carried out for 239Pu (5157 keV), 241Am (5486 keV) and 244Cm
+(5805 keV) using an Ortec/Ametek ALPHA-ENSEMBLE-8 eight
+chamber alpha measurement system equipped with PIPS detectors
+purchased from Ametek GmbH (Meerbusch, Germany). Sample
+preparation for alpha measurement was done by homogenizing a
+10 mL alpha-spectroscopy sample in 100 mL of a mixture of Zapon
+varnish and acetone (1:100 v/v). This mixture was distributed over
+a stainless-steel plate obtained from Berthold, Bad Wildbad,
+Germany. The sample was dried under a heating lamp and
+annealed into the stainless-steel plate by a gas-flame burner. For
+stable elements, Inductively Coupled Plasma Mass Spectrometry
+(ICP-MS) was applied using a PerkinElmer NexION 2000C. Aqueous
+samples were measured after dilution in 1% v/v nitric acid solution
+without further treatment. Organic samples were measured directly
+in a tenside matrix (Triton-X-100) in 1% v/v HNO3 after dilution.
+Distribution ratios (D) were calculated as the ratio of activity
+or metal ion (M) concentration in the organic phase vs. the
+activity or metal ion concentration in the aqueous phase
+([M]org/[M]aq). The separation factor (SF) between two metal
+ions was calculated as the ratio of the corresponding distribu-
+tion ratios (SFM1/M2 = DM1/DM2). Distribution ratios between
+NJC
+Paper
+Open Access Article. Published on 12 January 2023. Downloaded on 1/22/2024 11:06:14 AM. 
+This article is licensed under a Creative Commons Attribution 3.0 Unported Licence.
+View Article Online

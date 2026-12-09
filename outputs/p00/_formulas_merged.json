@@ -1,0 +1,2690 @@
+[
+ {
+  "file": "MASTER_RESEARCH_PLAN.md",
+  "line": 271,
+  "latex": "$$S=\\sum_i w_i s_i,\\qquad 0\\le s_i\\le 5,\\qquad \\sum_i w_i=1$$",
+  "src": "auditor"
+ },
+ {
+  "file": "MASTER_RESEARCH_PLAN.md",
+  "line": 271,
+  "latex": "S=\\sum_i w_i s_i,\\qquad 0\\le s_i\\le 5,\\qquad \\sum_i w_i=1",
+  "src": "lead"
+ },
+ {
+  "file": "MASTER_RESEARCH_PLAN.md",
+  "line": 412,
+  "latex": "$$D_M=\\frac{C_{M,\\mathrm{org}}}{C_{M,\\mathrm{aq}}}\\quad(\\text{平衡浓度})$$",
+  "src": "auditor"
+ },
+ {
+  "file": "MASTER_RESEARCH_PLAN.md",
+  "line": 412,
+  "latex": "D_M=\\frac{C_{M,\\mathrm{org}}}{C_{M,\\mathrm{aq}}}\\quad(\\text{平衡浓度})",
+  "src": "lead"
+ },
+ {
+  "file": "MASTER_RESEARCH_PLAN.md",
+  "line": 414,
+  "latex": "$$E_M=\\frac{D_M V_{\\mathrm{org}}}{D_M V_{\\mathrm{org}}+V_{\\mathrm{aq}}}\\times100\\%$$",
+  "src": "auditor"
+ },
+ {
+  "file": "MASTER_RESEARCH_PLAN.md",
+  "line": 414,
+  "latex": "E_M=\\frac{D_M V_{\\mathrm{org}}}{D_M V_{\\mathrm{org}}+V_{\\mathrm{aq}}}\\times100\\%",
+  "src": "lead"
+ },
+ {
+  "file": "MASTER_RESEARCH_PLAN.md",
+  "line": 416,
+  "latex": "$$\\alpha_{A/B}=\\frac{D_A}{D_B}\\quad\\Longleftrightarrow\\quad \\log\\alpha=\\log D_A-\\log D_B$$",
+  "src": "auditor"
+ },
+ {
+  "file": "MASTER_RESEARCH_PLAN.md",
+  "line": 416,
+  "latex": "\\alpha_{A/B}=\\frac{D_A}{D_B}\\quad\\Longleftrightarrow\\quad \\log\\alpha=\\log D_A-\\log D_B",
+  "src": "lead"
+ },
+ {
+  "file": "MASTER_RESEARCH_PLAN.md",
+  "line": 427,
+  "latex": "$$\\sigma_s^2=\\sigma_A^2+\\sigma_B^2-2\\operatorname{Cov}(\\log D_A,\\log D_B)$$",
+  "src": "auditor"
+ },
+ {
+  "file": "MASTER_RESEARCH_PLAN.md",
+  "line": 427,
+  "latex": "\\sigma_s^2=\\sigma_A^2+\\sigma_B^2-2\\operatorname{Cov}(\\log D_A,\\log D_B)",
+  "src": "lead"
+ },
+ {
+  "file": "MASTER_RESEARCH_PLAN.md",
+  "line": 450,
+  "latex": "$$M^{z+}+jL\\rightleftharpoons ML_j^{z-jq},\\qquad \\beta_j=\\frac{a_{ML_j}}{a_M a_L^j},\\qquad a_i=\\gamma_i\\frac{c_i}{c^\\circ}$$",
+  "src": "auditor"
+ },
+ {
+  "file": "MASTER_RESEARCH_PLAN.md",
+  "line": 450,
+  "latex": "M^{z+}+jL\\rightleftharpoons ML_j^{z-jq},\\qquad \\beta_j=\\frac{a_{ML_j}}{a_M a_L^j},\\qquad a_i=\\gamma_i\\frac{c_i}{c^\\circ}",
+  "src": "lead"
+ },
+ {
+  "file": "MASTER_RESEARCH_PLAN.md",
+  "line": 454,
+  "latex": "配体质子化（多元酸逐级解离）：$H_nL\\rightleftharpoons H^+ + H_{n-1}L^-$",
+  "src": "auditor"
+ },
+ {
+  "file": "MASTER_RESEARCH_PLAN.md",
+  "line": 454,
+  "latex": "H_nL\\rightleftharpoons H^+ + H_{n-1}L^-",
+  "src": "lead"
+ },
+ {
+  "file": "MASTER_RESEARCH_PLAN.md",
+  "line": 457,
+  "latex": "$$2HL_{\\mathrm{org}}\\rightleftharpoons (HL)_{2,\\mathrm{org}},\\qquad K_{\\mathrm{dim}}=\\frac{a_{(HL)_2}}{a_{HL}^2}$$",
+  "src": "auditor"
+ },
+ {
+  "file": "MASTER_RESEARCH_PLAN.md",
+  "line": 457,
+  "latex": "2HL_{\\mathrm{org}}\\rightleftharpoons (HL)_{2,\\mathrm{org}},\\qquad K_{\\mathrm{dim}}=\\frac{a_{(HL)_2}}{a_{HL}^2}",
+  "src": "lead"
+ },
+ {
+  "file": "MASTER_RESEARCH_PLAN.md",
+  "line": 461,
+  "latex": "$$M^{3+}_{\\mathrm{aq}}+3HL_{\\mathrm{org}}\\rightleftharpoons ML_{3,\\mathrm{org}}+3H^+_{\\mathrm{aq}}$$",
+  "src": "auditor"
+ },
+ {
+  "file": "MASTER_RESEARCH_PLAN.md",
+  "line": 461,
+  "latex": "M^{3+}_{\\mathrm{aq}}+3HL_{\\mathrm{org}}\\rightleftharpoons ML_{3,\\mathrm{org}}+3H^+_{\\mathrm{aq}}",
+  "src": "lead"
+ },
+ {
+  "file": "MASTER_RESEARCH_PLAN.md",
+  "line": 465,
+  "latex": "$$D_M=\\frac{\\sum_i c_{M,i}^{\\mathrm{org}}}{\\sum_j c_{M,j}^{\\mathrm{aq}}}$$",
+  "src": "auditor"
+ },
+ {
+  "file": "MASTER_RESEARCH_PLAN.md",
+  "line": 465,
+  "latex": "D_M=\\frac{\\sum_i c_{M,i}^{\\mathrm{org}}}{\\sum_j c_{M,j}^{\\mathrm{aq}}}",
+  "src": "lead"
+ },
+ {
+  "file": "MASTER_RESEARCH_PLAN.md",
+  "line": 467,
+  "latex": "pH 斜率分析：$\\log D \\approx \\log K_{\\mathrm{ex}}+q\\log a_{HL}+q\\,\\mathrm{pH}+\\text{修正项}$，**q 取决于实际反应**；只有在自由配体活度近恒定、主物种明确、其他平衡可忽略时，才能用斜率推计量。必须同时检查水解、聚集、多配合物、活度变化、有机相负载。",
+  "src": "auditor"
+ },
+ {
+  "file": "MASTER_RESEARCH_PLAN.md",
+  "line": 467,
+  "latex": "\\log D \\approx \\log K_{\\mathrm{ex}}+q\\log a_{HL}+q\\,\\mathrm{pH}+\\text{修正项}",
+  "src": "lead"
+ },
+ {
+  "file": "MASTER_RESEARCH_PLAN.md",
+  "line": 533,
+  "latex": "$$\\Delta G=\\Delta G_{\\mathrm{dehydration}}+\\Delta G_{\\mathrm{coordination}}+\\Delta G_{\\mathrm{reorganization}}+\\Delta G_{\\mathrm{transfer}}$$",
+  "src": "auditor"
+ },
+ {
+  "file": "MASTER_RESEARCH_PLAN.md",
+  "line": 533,
+  "latex": "\\Delta G=\\Delta G_{\\mathrm{dehydration}}+\\Delta G_{\\mathrm{coordination}}+\\Delta G_{\\mathrm{reorganization}}+\\Delta G_{\\mathrm{transfer}}",
+  "src": "lead"
+ },
+ {
+  "file": "MASTER_RESEARCH_PLAN.md",
+  "line": 561,
+  "latex": "- **Model C 物理+ML 混合**：$\\hat y=\\hat y_{\\mathrm{phys}}+f_{\\mathrm{ML}}(x_{\\mathrm{residual}})$",
+  "src": "auditor"
+ },
+ {
+  "file": "MASTER_RESEARCH_PLAN.md",
+  "line": 561,
+  "latex": "\\hat y=\\hat y_{\\mathrm{phys}}+f_{\\mathrm{ML}}(x_{\\mathrm{residual}})",
+  "src": "lead"
+ },
+ {
+  "file": "MASTER_RESEARCH_PLAN.md",
+  "line": 608,
+  "latex": "$$\\mathbf f(x)=[\\log\\alpha,\\ E_{\\mathrm{target}},\\ Q_{\\mathrm{loading}},\\ Q_{\\mathrm{stripping}},\\ Q_{\\mathrm{stability}}]$$",
+  "src": "auditor"
+ },
+ {
+  "file": "MASTER_RESEARCH_PLAN.md",
+  "line": 608,
+  "latex": "\\mathbf f(x)=[\\log\\alpha,\\ E_{\\mathrm{target}},\\ Q_{\\mathrm{loading}},\\ Q_{\\mathrm{stripping}},\\ Q_{\\mathrm{stability}}]",
+  "src": "lead"
+ },
+ {
+  "file": "MASTER_RESEARCH_PLAN.md",
+  "line": 777,
+  "latex": "$$\\alpha_{\\mathrm{Nd/Pr}}=\\frac{D_{\\mathrm{Nd}}}{D_{\\mathrm{Pr}}}$$",
+  "src": "auditor"
+ },
+ {
+  "file": "MASTER_RESEARCH_PLAN.md",
+  "line": 777,
+  "latex": "\\alpha_{\\mathrm{Nd/Pr}}=\\frac{D_{\\mathrm{Nd}}}{D_{\\mathrm{Pr}}}",
+  "src": "lead"
+ },
+ {
+  "file": "prompts/P00/PROMPT.md",
+  "line": 59,
+  "latex": "- `has_formula`：是否含数学公式（`$$` 或 LaTeX 行内）",
+  "src": "auditor"
+ },
+ {
+  "file": "prompts/P00/PROMPT.md",
+  "line": 59,
+  "latex": "` 或 LaTeX 行内） - `has_reference_list`：是否有参考文献段 - `has_worked_example`：是否有可复算的数值示例 - `duplicate_of`：与哪个文件重复（无则空） - `needs_revision`：`YES` / `NO` / `UNKNOWN` - `audit_status`：`AUDITED` / `UNAUDITED` **重点",
+  "src": "lead"
+ },
+ {
+  "file": "prompts/P00/PROMPT.md",
+  "line": 70,
+  "latex": "**枚举**所有出现在 `.md` 中的公式（`$$...$$` 与 `$...$`）。对每个公式给出：",
+  "src": "auditor"
+ },
+ {
+  "file": "prompts/P00/PROMPT.md",
+  "line": 70,
+  "latex": "...",
+  "src": "lead"
+ },
+ {
+  "file": "prompts/P02/PROMPT.md",
+  "line": 53,
+  "latex": "$$S=\\sum_i w_i s_i,\\qquad 0\\le s_i\\le 5,\\qquad \\sum_i w_i=1$$",
+  "src": "auditor"
+ },
+ {
+  "file": "prompts/P02/PROMPT.md",
+  "line": 53,
+  "latex": "S=\\sum_i w_i s_i,\\qquad 0\\le s_i\\le 5,\\qquad \\sum_i w_i=1",
+  "src": "lead"
+ },
+ {
+  "file": "prompts/P02/PROMPT.md",
+  "line": 55,
+  "latex": "**每项 $s_i$ 必须可核查**：",
+  "src": "auditor"
+ },
+ {
+  "file": "prompts/P02/PROMPT.md",
+  "line": 55,
+  "latex": "s_i",
+  "src": "lead"
+ },
+ {
+  "file": "reports/decision.md",
+  "line": 228,
+  "latex": "| 判断某对是否「近简并」（低 $\\lvert\\Delta\\log D\\rvert$）| 把 D21 的 R²=0.99 当作实验侧结论（那是计算侧）|",
+  "src": "auditor"
+ },
+ {
+  "file": "reports/decision.md",
+  "line": 228,
+  "latex": "\\lvert\\Delta\\log D\\rvert",
+  "src": "lead"
+ },
+ {
+  "file": "reports/setup.md",
+  "line": 40,
+  "latex": "| 侧车位置 | `$DSH_HOME/dsh-team-conductor/teams/<rootSessionId>.json`；本 Team 根 = `session-0a520c9c-b934-4a6c-8b15-d647844eebc0` |",
+  "src": "auditor"
+ },
+ {
+  "file": "standards/AGENT_TEAM_PROTOCOL.md",
+  "line": 36,
+  "latex": "插件侧车位于 $DSH_HOME/dsh-team-conductor/teams/<rootSessionId>.json。备份时考虑该目录与 Workspace。不得手改运行中的侧车；损坏应暂停并备份。Host 关闭不持续执行；重启后检查 Goal 是否需用户 resume。Schedule 不保证 exactly-once，任务应幂等。普通独立成员会话不保证独立权限沙箱；用实际权限配置限制项目目录和外部操作。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/01-material-balance.md",
+  "line": 7,
+  "latex": "设 $V_a,V_o$ 为平衡后相体积（L），$C_{M,a},C_{M,o}$ 为金属总分析浓度（mol/L），$n_{M,0}$ 为初始总物质的量（mol）。无其他损失时：",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/01-material-balance.md",
+  "line": 7,
+  "latex": "V_a,V_o",
+  "src": "lead"
+ },
+ {
+  "file": "theory/01-material-balance.md",
+  "line": 7,
+  "latex": "C_{M,a},C_{M,o}",
+  "src": "lead"
+ },
+ {
+  "file": "theory/01-material-balance.md",
+  "line": 7,
+  "latex": "n_{M,0}",
+  "src": "lead"
+ },
+ {
+  "file": "theory/01-material-balance.md",
+  "line": 9,
+  "latex": "$$n_{M,0}=V_aC_{M,a}+V_oC_{M,o}.$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/01-material-balance.md",
+  "line": 9,
+  "latex": "n_{M,0}=V_aC_{M,a}+V_oC_{M,o}.",
+  "src": "lead"
+ },
+ {
+  "file": "theory/01-material-balance.md",
+  "line": 13,
+  "latex": "$$R_{MB}=100\\%\\frac{V_aC_{M,a}+V_oC_{M,o}+n_{M,other}}{n_{M,0}}.$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/01-material-balance.md",
+  "line": 13,
+  "latex": "R_{MB}=100\\%\\frac{V_aC_{M,a}+V_oC_{M,o}+n_{M,other}}{n_{M,0}}.",
+  "src": "lead"
+ },
+ {
+  "file": "theory/01-material-balance.md",
+  "line": 19,
+  "latex": "$$D_M=C_{M,o}/C_{M,a},\\quad r=V_o/V_a,\\quad e_M=\\frac{D_Mr}{1+D_Mr}.$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/01-material-balance.md",
+  "line": 19,
+  "latex": "D_M=C_{M,o}/C_{M,a},\\quad r=V_o/V_a,\\quad e_M=\\frac{D_Mr}{1+D_Mr}.",
+  "src": "lead"
+ },
+ {
+  "file": "theory/01-material-balance.md",
+  "line": 21,
+  "latex": "$e$ 为0–1分数，百分数 E=100e。由守恒直接得到 $D_M=e_M/[r(1-e_M)]$、$C_{M,a}=n_{M,0}/(V_a+D_MV_o)$。仅在金属最初全在水相、无损失且使用实际平衡体积时，e 才是转移比例；若有机相已负载，应计算净转移量。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/01-material-balance.md",
+  "line": 21,
+  "latex": "为0–1分数，百分数 E=100e。由守恒直接得到",
+  "src": "lead"
+ },
+ {
+  "file": "theory/01-material-balance.md",
+  "line": 21,
+  "latex": "C_{M,a}=n_{M,0}/(V_a+D_MV_o)",
+  "src": "lead"
+ },
+ {
+  "file": "theory/01-material-balance.md",
+  "line": 25,
+  "latex": "$$\\alpha_{A/B}=D_A/D_B,\\quad s_{A/B}=\\log_{10}D_A-\\log_{10}D_B.$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/01-material-balance.md",
+  "line": 25,
+  "latex": "\\alpha_{A/B}=D_A/D_B,\\quad s_{A/B}=\\log_{10}D_A-\\log_{10}D_B.",
+  "src": "lead"
+ },
+ {
+  "file": "theory/01-material-balance.md",
+  "line": 27,
+  "latex": "固定目标 A 时允许 s 为负，交换方向时 $s_{B/A}=-s_{A/B}$。共存同条件时 $\\alpha=(C_{A,o}/C_{B,o})/(C_{A,a}/C_{B,a})$。单金属实验的同条件配对只能构造 proxy，不等于混合竞争选择性。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/01-material-balance.md",
+  "line": 27,
+  "latex": "s_{B/A}=-s_{A/B}",
+  "src": "lead"
+ },
+ {
+  "file": "theory/01-material-balance.md",
+  "line": 27,
+  "latex": "\\alpha=(C_{A,o}/C_{B,o})/(C_{A,a}/C_{B,a})",
+  "src": "lead"
+ },
+ {
+  "file": "theory/01-material-balance.md",
+  "line": 31,
+  "latex": "若仅 A、B，初始摩尔数为 $n_A,n_B$：",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/01-material-balance.md",
+  "line": 31,
+  "latex": "n_A,n_B",
+  "src": "lead"
+ },
+ {
+  "file": "theory/01-material-balance.md",
+  "line": 33,
+  "latex": "$$x_{A,o}=\\frac{n_Ae_A}{n_Ae_A+n_Be_B},\\quad F_A=\\frac{x_{A,o}}{n_A/(n_A+n_B)}.$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/01-material-balance.md",
+  "line": 33,
+  "latex": "x_{A,o}=\\frac{n_Ae_A}{n_Ae_A+n_Be_B},\\quad F_A=\\frac{x_{A,o}}{n_A/(n_A+n_B)}.",
+  "src": "lead"
+ },
+ {
+  "file": "theory/01-material-balance.md",
+  "line": 39,
+  "latex": "令 $x=\\log_{10}D$：",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/01-material-balance.md",
+  "line": 39,
+  "latex": "x=\\log_{10}D",
+  "src": "lead"
+ },
+ {
+  "file": "theory/01-material-balance.md",
+  "line": 41,
+  "latex": "$$\\frac{\\partial e}{\\partial x}=\\ln10\\,e(1-e),\\quad \\frac{\\partial x}{\\partial e}=\\frac1{\\ln10\\,e(1-e)}.$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/01-material-balance.md",
+  "line": 41,
+  "latex": "\\frac{\\partial e}{\\partial x}=\\ln10\\,e(1-e),\\quad \\frac{\\partial x}{\\partial e}=\\frac1{\\ln10\\,e(1-e)}.",
+  "src": "lead"
+ },
+ {
+  "file": "theory/01-material-balance.md",
+  "line": 47,
+  "latex": "各级 D 不变、使用新鲜有机相、第 i 级相体积比 $r_i$ 时，残留分数 $f_{a,N}=\\prod_i(1+Dr_i)^{-1}$。相同总比 $r_T$ 等分 N 级：",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/01-material-balance.md",
+  "line": 47,
+  "latex": "r_i",
+  "src": "lead"
+ },
+ {
+  "file": "theory/01-material-balance.md",
+  "line": 47,
+  "latex": "f_{a,N}=\\prod_i(1+Dr_i)^{-1}",
+  "src": "lead"
+ },
+ {
+  "file": "theory/01-material-balance.md",
+  "line": 47,
+  "latex": "r_T",
+  "src": "lead"
+ },
+ {
+  "file": "theory/01-material-balance.md",
+  "line": 49,
+  "latex": "$$f_{a,N}=(1+Dr_T/N)^{-N}\\to e^{-Dr_T}.$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/01-material-balance.md",
+  "line": 49,
+  "latex": "f_{a,N}=(1+Dr_T/N)^{-N}\\to e^{-Dr_T}.",
+  "src": "lead"
+ },
+ {
+  "file": "theory/02-thermodynamic-foundations.md",
+  "line": 7,
+  "latex": "$$\\mu_i=\\mu_i^\\circ+RT\\ln a_i,\\quad \\Delta_rG=\\sum_i\\nu_i\\mu_i=\\Delta_rG^\\circ+RT\\ln Q,\\quad Q=\\prod_i a_i^{\\nu_i}.$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/02-thermodynamic-foundations.md",
+  "line": 7,
+  "latex": "\\mu_i=\\mu_i^\\circ+RT\\ln a_i,\\quad \\Delta_rG=\\sum_i\\nu_i\\mu_i=\\Delta_rG^\\circ+RT\\ln Q,\\quad Q=\\prod_i a_i^{\\nu_i}.",
+  "src": "lead"
+ },
+ {
+  "file": "theory/02-thermodynamic-foundations.md",
+  "line": 9,
+  "latex": "产物计量数正，反应物负。活度无量纲，浓度尺度 $a_i=\\gamma_i c_i/c^\\circ$。平衡时 Q=K：",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/02-thermodynamic-foundations.md",
+  "line": 9,
+  "latex": "a_i=\\gamma_i c_i/c^\\circ",
+  "src": "lead"
+ },
+ {
+  "file": "theory/02-thermodynamic-foundations.md",
+  "line": 11,
+  "latex": "$$\\Delta_rG^\\circ=-RT\\ln K=-RT\\ln10\\log_{10}K.$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/02-thermodynamic-foundations.md",
+  "line": 11,
+  "latex": "\\Delta_rG^\\circ=-RT\\ln K=-RT\\ln10\\log_{10}K.",
+  "src": "lead"
+ },
+ {
+  "file": "theory/02-thermodynamic-foundations.md",
+  "line": 17,
+  "latex": "同一中性物种 X：$X_a\\rightleftharpoons X_o$，$K_{tr}=a_{X,o}/a_{X,a}$，$\\Delta G_{tr}^\\circ=\\mu_{X,o}^\\circ-\\mu_{X,a}^\\circ$。相同浓度标准态时 $K_{tr}=(\\gamma_o/\\gamma_a)D_X$，这里 D_X 是特定物种浓度比而非总分析金属 D。带电物种相转移涉及电化学势 $\\tilde\\mu_i=\\mu_i+z_iF\\phi$ 及单离子参考约定，优先使用电中性循环。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/02-thermodynamic-foundations.md",
+  "line": 17,
+  "latex": "X_a\\rightleftharpoons X_o",
+  "src": "lead"
+ },
+ {
+  "file": "theory/02-thermodynamic-foundations.md",
+  "line": 17,
+  "latex": "K_{tr}=a_{X,o}/a_{X,a}",
+  "src": "lead"
+ },
+ {
+  "file": "theory/02-thermodynamic-foundations.md",
+  "line": 17,
+  "latex": "\\Delta G_{tr}^\\circ=\\mu_{X,o}^\\circ-\\mu_{X,a}^\\circ",
+  "src": "lead"
+ },
+ {
+  "file": "theory/02-thermodynamic-foundations.md",
+  "line": 17,
+  "latex": "K_{tr}=(\\gamma_o/\\gamma_a)D_X",
+  "src": "lead"
+ },
+ {
+  "file": "theory/02-thermodynamic-foundations.md",
+  "line": 17,
+  "latex": "\\tilde\\mu_i=\\mu_i+z_iF\\phi",
+  "src": "lead"
+ },
+ {
+  "file": "theory/02-thermodynamic-foundations.md",
+  "line": 21,
+  "latex": "同价态、同计量简化反应：$AL_n(o)+B(a)\\rightleftharpoons BL_n(o)+A(a)$。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/02-thermodynamic-foundations.md",
+  "line": 21,
+  "latex": "AL_n(o)+B(a)\\rightleftharpoons BL_n(o)+A(a)",
+  "src": "lead"
+ },
+ {
+  "file": "theory/02-thermodynamic-foundations.md",
+  "line": 23,
+  "latex": "$$\\Delta G_{ex}^\\circ=G^\\circ(BL_n,o)+G^\\circ(A,a)-G^\\circ(AL_n,o)-G^\\circ(B,a).$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/02-thermodynamic-foundations.md",
+  "line": 23,
+  "latex": "\\Delta G_{ex}^\\circ=G^\\circ(BL_n,o)+G^\\circ(A,a)-G^\\circ(AL_n,o)-G^\\circ(B,a).",
+  "src": "lead"
+ },
+ {
+  "file": "theory/02-thermodynamic-foundations.md",
+  "line": 25,
+  "latex": "若配体、质子、阴离子计量相同且主物种与活度近似成立，$K_{ex}=K_B/K_A\\approx D_B/D_A$，故",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/02-thermodynamic-foundations.md",
+  "line": 25,
+  "latex": "K_{ex}=K_B/K_A\\approx D_B/D_A",
+  "src": "lead"
+ },
+ {
+  "file": "theory/02-thermodynamic-foundations.md",
+  "line": 27,
+  "latex": "$$\\Delta G_{ex}^\\circ\\approx RT\\ln\\alpha_{A/B}.$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/02-thermodynamic-foundations.md",
+  "line": 27,
+  "latex": "\\Delta G_{ex}^\\circ\\approx RT\\ln\\alpha_{A/B}.",
+  "src": "lead"
+ },
+ {
+  "file": "theory/02-thermodynamic-foundations.md",
+  "line": 33,
+  "latex": "$$\\Delta G_{rxn,sol}^\\circ=\\Delta G_{rxn,gas}^\\circ+\\sum_i\\nu_i\\Delta G_{solv,i}^\\circ+\\Delta G_{std}^\\circ.$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/02-thermodynamic-foundations.md",
+  "line": 33,
+  "latex": "\\Delta G_{rxn,sol}^\\circ=\\Delta G_{rxn,gas}^\\circ+\\sum_i\\nu_i\\Delta G_{solv,i}^\\circ+\\Delta G_{std}^\\circ.",
+  "src": "lead"
+ },
+ {
+  "file": "theory/02-thermodynamic-foundations.md",
+  "line": 39,
+  "latex": "$$\\Delta G^\\circ=\\Delta H^\\circ-T\\Delta S^\\circ,\\quad \\frac{d\\ln K}{dT}=\\frac{\\Delta H^\\circ}{RT^2}.$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/02-thermodynamic-foundations.md",
+  "line": 39,
+  "latex": "\\Delta G^\\circ=\\Delta H^\\circ-T\\Delta S^\\circ,\\quad \\frac{d\\ln K}{dT}=\\frac{\\Delta H^\\circ}{RT^2}.",
+  "src": "lead"
+ },
+ {
+  "file": "theory/02-thermodynamic-foundations.md",
+  "line": 41,
+  "latex": "ΔH 恒定时 $\\ln(K_2/K_1)=-\\Delta H^\\circ/R(1/T_2-1/T_1)$。条件 D 拟合通常只能得到表观焓。若 ΔCp 近似常量：$\\Delta H(T)=\\Delta H(T_0)+\\Delta C_p(T-T_0)$，$\\Delta S(T)=\\Delta S(T_0)+\\Delta C_p\\ln(T/T_0)$。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/02-thermodynamic-foundations.md",
+  "line": 41,
+  "latex": "\\ln(K_2/K_1)=-\\Delta H^\\circ/R(1/T_2-1/T_1)",
+  "src": "lead"
+ },
+ {
+  "file": "theory/02-thermodynamic-foundations.md",
+  "line": 41,
+  "latex": "\\Delta H(T)=\\Delta H(T_0)+\\Delta C_p(T-T_0)",
+  "src": "lead"
+ },
+ {
+  "file": "theory/02-thermodynamic-foundations.md",
+  "line": 41,
+  "latex": "\\Delta S(T)=\\Delta S(T_0)+\\Delta C_p\\ln(T/T_0)",
+  "src": "lead"
+ },
+ {
+  "file": "theory/03-aqueous-speciation.md",
+  "line": 7,
+  "latex": "$pH=-\\log_{10}a_{H^+}$；水活度近似1时 $K_w=a_{H^+}a_{OH^-}$。高盐及高酸时检查水活度、温度及 pH 标度；中性 pH 不总是7。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/03-aqueous-speciation.md",
+  "line": 7,
+  "latex": "pH=-\\log_{10}a_{H^+}",
+  "src": "lead"
+ },
+ {
+  "file": "theory/03-aqueous-speciation.md",
+  "line": 7,
+  "latex": "K_w=a_{H^+}a_{OH^-}",
+  "src": "lead"
+ },
+ {
+  "file": "theory/03-aqueous-speciation.md",
+  "line": 11,
+  "latex": "$H_nL$ 逐级解离常数 $K_1,...,K_n$；理想或固定离子强度浓度型常数下 $h=[H^+]/c^\\circ$，$P_j=\\prod_{i=1}^jK_i$、$P_0=1$：",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/03-aqueous-speciation.md",
+  "line": 11,
+  "latex": "H_nL",
+  "src": "lead"
+ },
+ {
+  "file": "theory/03-aqueous-speciation.md",
+  "line": 11,
+  "latex": "K_1,...,K_n",
+  "src": "lead"
+ },
+ {
+  "file": "theory/03-aqueous-speciation.md",
+  "line": 11,
+  "latex": "h=[H^+]/c^\\circ",
+  "src": "lead"
+ },
+ {
+  "file": "theory/03-aqueous-speciation.md",
+  "line": 11,
+  "latex": "P_j=\\prod_{i=1}^jK_i",
+  "src": "lead"
+ },
+ {
+  "file": "theory/03-aqueous-speciation.md",
+  "line": 11,
+  "latex": "P_0=1",
+  "src": "lead"
+ },
+ {
+  "file": "theory/03-aqueous-speciation.md",
+  "line": 13,
+  "latex": "$$f_j=\\frac{P_j h^{n-j}}{\\sum_{k=0}^nP_kh^{n-k}}.$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/03-aqueous-speciation.md",
+  "line": 13,
+  "latex": "f_j=\\frac{P_j h^{n-j}}{\\sum_{k=0}^nP_kh^{n-k}}.",
+  "src": "lead"
+ },
+ {
+  "file": "theory/03-aqueous-speciation.md",
+  "line": 15,
+  "latex": "j 为失去质子数，$\\sum f_j=1$。二元酸完全去质子化比例 $K_1K_2/(h^2+K_1h+K_1K_2)$。这是未络合配体池的分布，不是含金属配合物的总池。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/03-aqueous-speciation.md",
+  "line": 15,
+  "latex": "\\sum f_j=1",
+  "src": "lead"
+ },
+ {
+  "file": "theory/03-aqueous-speciation.md",
+  "line": 15,
+  "latex": "K_1K_2/(h^2+K_1h+K_1K_2)",
+  "src": "lead"
+ },
+ {
+  "file": "theory/03-aqueous-speciation.md",
+  "line": 19,
+  "latex": "$$K_j=\\frac{a_{ML_j}}{a_{ML_{j-1}}a_L},\\quad \\beta_j=\\prod_{i=1}^jK_i.$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/03-aqueous-speciation.md",
+  "line": 19,
+  "latex": "K_j=\\frac{a_{ML_j}}{a_{ML_{j-1}}a_L},\\quad \\beta_j=\\prod_{i=1}^jK_i.",
+  "src": "lead"
+ },
+ {
+  "file": "theory/03-aqueous-speciation.md",
+  "line": 21,
+  "latex": "固定离子强度浓度常数（浓度统一除以标准浓度）下，结合多项式 $P_M=1+\\sum_j\\beta_j l^j$：",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/03-aqueous-speciation.md",
+  "line": 21,
+  "latex": "P_M=1+\\sum_j\\beta_j l^j",
+  "src": "lead"
+ },
+ {
+  "file": "theory/03-aqueous-speciation.md",
+  "line": 23,
+  "latex": "$$f_M=1/P_M,\\quad f_{ML_j}=\\beta_jl^j/P_M,\\quad \\bar n=\\partial\\ln P_M/\\partial\\ln l=\\sum_jjf_{ML_j}.$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/03-aqueous-speciation.md",
+  "line": 23,
+  "latex": "f_M=1/P_M,\\quad f_{ML_j}=\\beta_jl^j/P_M,\\quad \\bar n=\\partial\\ln P_M/\\partial\\ln l=\\sum_jjf_{ML_j}.",
+  "src": "lead"
+ },
+ {
+  "file": "theory/03-aqueous-speciation.md",
+  "line": 29,
+  "latex": "$M^{z+}+qH_2O\\rightleftharpoons M(OH)_q^{(z-q)+}+qH^+$，水活度近似1时 $a_{M(OH)_q}/a_M=K_q^h/a_H^q$。单核、固定活度系数的浓度型副反应系数：",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/03-aqueous-speciation.md",
+  "line": 29,
+  "latex": "M^{z+}+qH_2O\\rightleftharpoons M(OH)_q^{(z-q)+}+qH^+",
+  "src": "lead"
+ },
+ {
+  "file": "theory/03-aqueous-speciation.md",
+  "line": 29,
+  "latex": "a_{M(OH)_q}/a_M=K_q^h/a_H^q",
+  "src": "lead"
+ },
+ {
+  "file": "theory/03-aqueous-speciation.md",
+  "line": 31,
+  "latex": "$$B_M=1+\\sum_qK_q^hh^{-q}+\\sum_j\\beta_{MX_j}x^j+\\cdots,\\quad f_{M,free}=1/B_M.$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/03-aqueous-speciation.md",
+  "line": 31,
+  "latex": "B_M=1+\\sum_qK_q^hh^{-q}+\\sum_j\\beta_{MX_j}x^j+\\cdots,\\quad f_{M,free}=1/B_M.",
+  "src": "lead"
+ },
+ {
+  "file": "theory/03-aqueous-speciation.md",
+  "line": 33,
+  "latex": "混合配位及聚核需要显式加入。若只考虑目标 ML，定义未形成 ML 的金属、配体分析池，$K'_{ML}=K_{ML}f_{M,free}f_{L,free}$（浓度常数定义一致）。该式不是任意多物种体系的通式。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/03-aqueous-speciation.md",
+  "line": 33,
+  "latex": "K'_{ML}=K_{ML}f_{M,free}f_{L,free}",
+  "src": "lead"
+ },
+ {
+  "file": "theory/03-aqueous-speciation.md",
+  "line": 37,
+  "latex": "A、B 与 L 形成1:1络合，浓度型 K 单位 L/mol。$[A]=A_T/(1+K_A[L])$、$[B]=B_T/(1+K_B[L])$：",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/03-aqueous-speciation.md",
+  "line": 37,
+  "latex": "[A]=A_T/(1+K_A[L])",
+  "src": "lead"
+ },
+ {
+  "file": "theory/03-aqueous-speciation.md",
+  "line": 37,
+  "latex": "[B]=B_T/(1+K_B[L])",
+  "src": "lead"
+ },
+ {
+  "file": "theory/03-aqueous-speciation.md",
+  "line": 39,
+  "latex": "$$L_T=[L]+\\frac{A_TK_A[L]}{1+K_A[L]}+\\frac{B_TK_B[L]}{1+K_B[L]}.$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/03-aqueous-speciation.md",
+  "line": 39,
+  "latex": "L_T=[L]+\\frac{A_TK_A[L]}{1+K_A[L]}+\\frac{B_TK_B[L]}{1+K_B[L]}.",
+  "src": "lead"
+ },
+ {
+  "file": "theory/03-aqueous-speciation.md",
+  "line": 41,
+  "latex": "在 [0,L_T] 二分求根，验证金属、配体质量闭合。更复杂体系联立元素守恒 $T_E=\\sum_i n_{E,i}c_i$ 与电中性 $\\sum_i z_ic_i=0$。固定 pH 时明确外部缓冲及质子库，不施加相冲突约束。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/03-aqueous-speciation.md",
+  "line": 41,
+  "latex": "T_E=\\sum_i n_{E,i}c_i",
+  "src": "lead"
+ },
+ {
+  "file": "theory/03-aqueous-speciation.md",
+  "line": 41,
+  "latex": "\\sum_i z_ic_i=0",
+  "src": "lead"
+ },
+ {
+  "file": "theory/03-aqueous-speciation.md",
+  "line": 45,
+  "latex": "质量摩尔浓度尺度（mol/kg）$I=\\frac12\\sum_i m_i z_i^2$，Debye–Hückel 极限定律 $\\log_{10}\\gamma_i=-Az_i^2\\sqrt I$，Davies 近似：",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/03-aqueous-speciation.md",
+  "line": 45,
+  "latex": "I=\\frac12\\sum_i m_i z_i^2",
+  "src": "lead"
+ },
+ {
+  "file": "theory/03-aqueous-speciation.md",
+  "line": 45,
+  "latex": "\\log_{10}\\gamma_i=-Az_i^2\\sqrt I",
+  "src": "lead"
+ },
+ {
+  "file": "theory/03-aqueous-speciation.md",
+  "line": 47,
+  "latex": "$$\\log_{10}\\gamma_i=-Az_i^2\\left(\\frac{\\sqrt I}{1+\\sqrt I}-0.3I\\right).$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/03-aqueous-speciation.md",
+  "line": 47,
+  "latex": "\\log_{10}\\gamma_i=-Az_i^2\\left(\\frac{\\sqrt I}{1+\\sqrt I}-0.3I\\right).",
+  "src": "lead"
+ },
+ {
+  "file": "theory/03-aqueous-speciation.md",
+  "line": 53,
+  "latex": "$M(OH)_z(s)\\rightleftharpoons M^{z+}+zOH^-$，$K_{sp}=a_Ma_{OH}^z$，$SI=\\log_{10}(IAP/K_{sp})$。SI>0 为过饱和，不保证即时沉淀；SI<0 相对该固相未饱和。水相浓度下降不能直接证明金属被萃取。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/03-aqueous-speciation.md",
+  "line": 53,
+  "latex": "M(OH)_z(s)\\rightleftharpoons M^{z+}+zOH^-",
+  "src": "lead"
+ },
+ {
+  "file": "theory/03-aqueous-speciation.md",
+  "line": 53,
+  "latex": "K_{sp}=a_Ma_{OH}^z",
+  "src": "lead"
+ },
+ {
+  "file": "theory/03-aqueous-speciation.md",
+  "line": 53,
+  "latex": "SI=\\log_{10}(IAP/K_{sp})",
+  "src": "lead"
+ },
+ {
+  "file": "theory/04-extraction-mechanisms.md",
+  "line": 9,
+  "latex": "$$M^{z+}_a+(z+m)HA_o\\rightleftharpoons MA_z(HA)_m{}_o+zH^+_a.$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/04-extraction-mechanisms.md",
+  "line": 9,
+  "latex": "M^{z+}_a+(z+m)HA_o\\rightleftharpoons MA_z(HA)_m{}_o+zH^+_a.",
+  "src": "lead"
+ },
+ {
+  "file": "theory/04-extraction-mechanisms.md",
+  "line": 11,
+  "latex": "水相自由金属分数 f_M 已知且活度系数近似恒定时，$D_M\\approx K_cf_M[HA]^{z+m}[H^+]^{-z}$。K_c 单位随计量变化，标准化活度 K 无量纲。m 为额外中性酸配位/缔合数，不预设为某个值；可改用平衡二聚体活度作反应物。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/04-extraction-mechanisms.md",
+  "line": 11,
+  "latex": "D_M\\approx K_cf_M[HA]^{z+m}[H^+]^{-z}",
+  "src": "lead"
+ },
+ {
+  "file": "theory/04-extraction-mechanisms.md",
+  "line": 15,
+  "latex": "$2HA\\rightleftharpoons(HA)_2$，$K_d=[(HA)_2]/[HA]^2$；忽略负载及其他聚集时，$C_T=x+2K_dx^2$，$x=[HA]$：",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/04-extraction-mechanisms.md",
+  "line": 15,
+  "latex": "2HA\\rightleftharpoons(HA)_2",
+  "src": "lead"
+ },
+ {
+  "file": "theory/04-extraction-mechanisms.md",
+  "line": 15,
+  "latex": "K_d=[(HA)_2]/[HA]^2",
+  "src": "lead"
+ },
+ {
+  "file": "theory/04-extraction-mechanisms.md",
+  "line": 15,
+  "latex": "C_T=x+2K_dx^2",
+  "src": "lead"
+ },
+ {
+  "file": "theory/04-extraction-mechanisms.md",
+  "line": 15,
+  "latex": "x=[HA]",
+  "src": "lead"
+ },
+ {
+  "file": "theory/04-extraction-mechanisms.md",
+  "line": 17,
+  "latex": "$$x=\\frac{2C_T}{1+\\sqrt{1+8K_dC_T}}.$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/04-extraction-mechanisms.md",
+  "line": 17,
+  "latex": "x=\\frac{2C_T}{1+\\sqrt{1+8K_dC_T}}.",
+  "src": "lead"
+ },
+ {
+  "file": "theory/04-extraction-mechanisms.md",
+  "line": 19,
+  "latex": "$K_d\\to0$ 时趋于 C_T；二聚占酸单元分数 $2K_dx^2/C_T$。高负载须加金属配合物消耗项。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/04-extraction-mechanisms.md",
+  "line": 19,
+  "latex": "K_d\\to0",
+  "src": "lead"
+ },
+ {
+  "file": "theory/04-extraction-mechanisms.md",
+  "line": 19,
+  "latex": "2K_dx^2/C_T",
+  "src": "lead"
+ },
+ {
+  "file": "theory/04-extraction-mechanisms.md",
+  "line": 23,
+  "latex": "$M^{z+}_a+zX^-_a+nL_o\\rightleftharpoons MX_zL_n(o)$，简化 $D_M\\approx K_cf_M[X^-]^z[L]^n$。另一类 $QX_o+[MX_{z+1}]^-_a\\rightleftharpoons Q[MX_{z+1}]_o+X^-_a$，Q⁺ 为有机阳离子。必须核实实际电荷、配位数及酸介质，不套用统一反应。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/04-extraction-mechanisms.md",
+  "line": 23,
+  "latex": "M^{z+}_a+zX^-_a+nL_o\\rightleftharpoons MX_zL_n(o)",
+  "src": "lead"
+ },
+ {
+  "file": "theory/04-extraction-mechanisms.md",
+  "line": 23,
+  "latex": "D_M\\approx K_cf_M[X^-]^z[L]^n",
+  "src": "lead"
+ },
+ {
+  "file": "theory/04-extraction-mechanisms.md",
+  "line": 23,
+  "latex": "QX_o+[MX_{z+1}]^-_a\\rightleftharpoons Q[MX_{z+1}]_o+X^-_a",
+  "src": "lead"
+ },
+ {
+  "file": "theory/04-extraction-mechanisms.md",
+  "line": 27,
+  "latex": "$$\\log D=b+\\nu_HpH+n\\log a_L.$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/04-extraction-mechanisms.md",
+  "line": 27,
+  "latex": "\\log D=b+\\nu_HpH+n\\log a_L.",
+  "src": "lead"
+ },
+ {
+  "file": "theory/04-extraction-mechanisms.md",
+  "line": 31,
+  "latex": "$$pH_{50}=(-\\log r-b-n\\log a_L)/\\nu_H.$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/04-extraction-mechanisms.md",
+  "line": 31,
+  "latex": "pH_{50}=(-\\log r-b-n\\log a_L)/\\nu_H.",
+  "src": "lead"
+ },
+ {
+  "file": "theory/04-extraction-mechanisms.md",
+  "line": 33,
+  "latex": "若两金属斜率相同 k、其他条件一致，则 $s_{A/B}=k(pH_{50,B}-pH_{50,A})$。总浓度斜率受二聚、耗竭影响；整数斜率也不唯一证明配位构型。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/04-extraction-mechanisms.md",
+  "line": 33,
+  "latex": "s_{A/B}=k(pH_{50,B}-pH_{50,A})",
+  "src": "lead"
+ },
+ {
+  "file": "theory/04-extraction-mechanisms.md",
+  "line": 37,
+  "latex": "若 $D=\\sum_jD_j$ 且 $D_j=c_j10^{\\nu_jpH}a_L^{n_j}$、其他变量固定，则",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/04-extraction-mechanisms.md",
+  "line": 37,
+  "latex": "D=\\sum_jD_j",
+  "src": "lead"
+ },
+ {
+  "file": "theory/04-extraction-mechanisms.md",
+  "line": 37,
+  "latex": "D_j=c_j10^{\\nu_jpH}a_L^{n_j}",
+  "src": "lead"
+ },
+ {
+  "file": "theory/04-extraction-mechanisms.md",
+  "line": 39,
+  "latex": "$$\\frac{d\\log D}{dpH}=\\sum_jw_j\\nu_j,\\quad w_j=D_j/D.$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/04-extraction-mechanisms.md",
+  "line": 39,
+  "latex": "\\frac{d\\log D}{dpH}=\\sum_jw_j\\nu_j,\\quad w_j=D_j/D.",
+  "src": "lead"
+ },
+ {
+  "file": "theory/04-extraction-mechanisms.md",
+  "line": 45,
+  "latex": "经验协同指标 $S=D_{mix}/(D_{L_1}+D_{L_2})$，仅在明确单剂浓度基准和同条件比较下有意义；不是通用平衡常数，S>1 不证明微观机制或更高选择性。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/04-extraction-mechanisms.md",
+  "line": 45,
+  "latex": "S=D_{mix}/(D_{L_1}+D_{L_2})",
+  "src": "lead"
+ },
+ {
+  "file": "theory/04-extraction-mechanisms.md",
+  "line": 47,
+  "latex": "$$C_{L,T}=[HA]+2[(HA)_2]+\\sum_{M,j}n_{Mj}[ML_j]_o.$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/04-extraction-mechanisms.md",
+  "line": 47,
+  "latex": "C_{L,T}=[HA]+2[(HA)_2]+\\sum_{M,j}n_{Mj}[ML_j]_o.",
+  "src": "lead"
+ },
+ {
+  "file": "theory/04-extraction-mechanisms.md",
+  "line": 49,
+  "latex": "每金属消耗 n 个酸单元时，单金属理论负载上界 $C_{M,o}\\le C_{L,T}/n$，实际可能更低。共存竞争负载使 D 改变，需要联立两相守恒。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/04-extraction-mechanisms.md",
+  "line": 49,
+  "latex": "C_{M,o}\\le C_{L,T}/n",
+  "src": "lead"
+ },
+ {
+  "file": "theory/05-coordination-hydration.md",
+  "line": 7,
+  "latex": "过渡金属常见离子近似 d 电子数 = 族序数 − 氧化态（需核对实际电子构型）。镧系 Ln³⁺ 的形式 4f 数依 La³⁺=4f⁰ 至 Lu³⁺=4f¹⁴ 增加。自旋多重度 $2S+1$，纯自旋态 $\\langle S^2\\rangle=S(S+1)$。若 n 个未成对电子平行排列，$S=n/2$，自旋-only 磁矩 $\\mu=\\sqrt{n(n+2)}\\mu_B$。镧系轨道角动量与 SOC 显著，不能套自旋-only。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/05-coordination-hydration.md",
+  "line": 7,
+  "latex": "2S+1",
+  "src": "lead"
+ },
+ {
+  "file": "theory/05-coordination-hydration.md",
+  "line": 7,
+  "latex": "\\langle S^2\\rangle=S(S+1)",
+  "src": "lead"
+ },
+ {
+  "file": "theory/05-coordination-hydration.md",
+  "line": 7,
+  "latex": "S=n/2",
+  "src": "lead"
+ },
+ {
+  "file": "theory/05-coordination-hydration.md",
+  "line": 7,
+  "latex": "\\mu=\\sqrt{n(n+2)}\\mu_B",
+  "src": "lead"
+ },
+ {
+  "file": "theory/05-coordination-hydration.md",
+  "line": 11,
+  "latex": "$$E_{CF}=(-0.4n_{t_{2g}}+0.6n_{e_g})\\Delta_o.$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/05-coordination-hydration.md",
+  "line": 11,
+  "latex": "E_{CF}=(-0.4n_{t_{2g}}+0.6n_{e_g})\\Delta_o.",
+  "src": "lead"
+ },
+ {
+  "file": "theory/05-coordination-hydration.md",
+  "line": 19,
+  "latex": "$$\\Delta G_{Born}=-\\frac{N_A z^2e^2}{8\\pi\\epsilon_0r}(1-\\epsilon_r^{-1}).$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/05-coordination-hydration.md",
+  "line": 19,
+  "latex": "\\Delta G_{Born}=-\\frac{N_A z^2e^2}{8\\pi\\epsilon_0r}(1-\\epsilon_r^{-1}).",
+  "src": "lead"
+ },
+ {
+  "file": "theory/05-coordination-hydration.md",
+  "line": 25,
+  "latex": "对中性配体 L，$[M(H_2O)_n]^{z+}+L\\rightleftharpoons[M(L)(H_2O)_{n-k}]^{z+}+kH_2O$：",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/05-coordination-hydration.md",
+  "line": 25,
+  "latex": "[M(H_2O)_n]^{z+}+L\\rightleftharpoons[M(L)(H_2O)_{n-k}]^{z+}+kH_2O",
+  "src": "lead"
+ },
+ {
+  "file": "theory/05-coordination-hydration.md",
+  "line": 27,
+  "latex": "$$\\Delta G_{sub}=G_{ML,w}+k\\mu_w-G_{M,w}-G_L.$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/05-coordination-hydration.md",
+  "line": 27,
+  "latex": "\\Delta G_{sub}=G_{ML,w}+k\\mu_w-G_{M,w}-G_L.",
+  "src": "lead"
+ },
+ {
+  "file": "theory/05-coordination-hydration.md",
+  "line": 29,
+  "latex": "水的化学势应对应水相溶剂标准态或明确的其他参考。不同电荷配体需改写质子/离子守恒；不能把脱水代价简单设为 k 倍平均水合能。对 A、B 的同计量置换，$\\Delta\\Delta G=\\Delta G_{sub,B}-\\Delta G_{sub,A}$。它只是置换步骤的选择性贡献，不等于完整液液萃取自由能。若中间步骤未达平衡，需动力学模型。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/05-coordination-hydration.md",
+  "line": 29,
+  "latex": "\\Delta\\Delta G=\\Delta G_{sub,B}-\\Delta G_{sub,A}",
+  "src": "lead"
+ },
+ {
+  "file": "theory/05-coordination-hydration.md",
+  "line": 33,
+  "latex": "在固定几何下定义碎片变形能 $E_{def,L}=E_L(R_{bound})-E_L(R_{free})$，相互作用能 $E_{int}=E_{ML}(R)-E_M(R_M)-E_L(R_L)$，则在同一电子结构定义下 $\\Delta E_{bind}=E_{int}+\\sum E_{def}$。必须指定碎片电荷、几何、方法、自旋、BSSE 处理；电荷转移导致碎片定义不唯一。这不是自由能分解，缺少熵与溶剂。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/05-coordination-hydration.md",
+  "line": 33,
+  "latex": "E_{def,L}=E_L(R_{bound})-E_L(R_{free})",
+  "src": "lead"
+ },
+ {
+  "file": "theory/05-coordination-hydration.md",
+  "line": 33,
+  "latex": "E_{int}=E_{ML}(R)-E_M(R_M)-E_L(R_L)",
+  "src": "lead"
+ },
+ {
+  "file": "theory/05-coordination-hydration.md",
+  "line": 33,
+  "latex": "\\Delta E_{bind}=E_{int}+\\sum E_{def}",
+  "src": "lead"
+ },
+ {
+  "file": "theory/05-coordination-hydration.md",
+  "line": 37,
+  "latex": "$$\\bar r=\\frac{1}{n}\\sum_i r_i,\\quad \\sigma_r=\\sqrt{\\frac1n\\sum_i(r_i-\\bar r)^2},\\quad \\theta_{ij}=\\arccos\\frac{\\mathbf r_i\\cdot\\mathbf r_j}{r_ir_j}.$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/05-coordination-hydration.md",
+  "line": 37,
+  "latex": "\\bar r=\\frac{1}{n}\\sum_i r_i,\\quad \\sigma_r=\\sqrt{\\frac1n\\sum_i(r_i-\\bar r)^2},\\quad \\theta_{ij}=\\arccos\\frac{\\mathbf r_i\\cdot\\mathbf r_j}{r_ir_j}.",
+  "src": "lead"
+ },
+ {
+  "file": "theory/05-coordination-hydration.md",
+  "line": 39,
+  "latex": "距离以 Å 表示，角用度或弧度且注明；对不同供体元素分别统计。可计算软配位数 $CN=\\sum_i[1+(r_i/r_0)^p]^{-1}$，r0、p 是模型选择并需敏感性分析。与 Shannon 半径之差可作探索性描述符，不是严格物理定律。配体空腔、齿数、供体距离、刚性、异构体布居要分别定义。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/05-coordination-hydration.md",
+  "line": 39,
+  "latex": "CN=\\sum_i[1+(r_i/r_0)^p]^{-1}",
+  "src": "lead"
+ },
+ {
+  "file": "theory/05-coordination-hydration.md",
+  "line": 43,
+  "latex": "若游离配体中仅比例 $p_{ready}$ 的构型可结合，且快速平衡、结合态定义清楚，选择该子系综的自由能代价 $\\Delta G_{prep}=-RT\\ln p_{ready}$。例如 p=0.01 在298 K 约11.4 kJ/mol；不能重复加到已充分采样的结合自由能中。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/05-coordination-hydration.md",
+  "line": 43,
+  "latex": "p_{ready}",
+  "src": "lead"
+ },
+ {
+  "file": "theory/05-coordination-hydration.md",
+  "line": 43,
+  "latex": "\\Delta G_{prep}=-RT\\ln p_{ready}",
+  "src": "lead"
+ },
+ {
+  "file": "theory/05-coordination-hydration.md",
+  "line": 47,
+  "latex": "对 $Ox+ne^-\\rightleftharpoons Red$，Nernst 方程 $E=E^\\circ-(RT/nF)\\ln(a_{Red}/a_{Ox})$；若反应涉及质子、配体或水，则反应商必须包含相应计量项。298.15 K 时每个十倍反应商变化对应约 $0.05916/n$ V。若两氧化态的副反应系数不同，形式电位随溶液组成改变。Ce(IV)/Ce(III)、Eu(III)/Eu(II) 等应先确认实际氧化还原环境，不可默认固定价态。对 Pd/Pt、Cu 等体系也需按实际络合物定义电位。电位并不直接等于萃取自由能。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/05-coordination-hydration.md",
+  "line": 47,
+  "latex": "Ox+ne^-\\rightleftharpoons Red",
+  "src": "lead"
+ },
+ {
+  "file": "theory/05-coordination-hydration.md",
+  "line": 47,
+  "latex": "E=E^\\circ-(RT/nF)\\ln(a_{Red}/a_{Ox})",
+  "src": "lead"
+ },
+ {
+  "file": "theory/05-coordination-hydration.md",
+  "line": 47,
+  "latex": "0.05916/n",
+  "src": "lead"
+ },
+ {
+  "file": "theory/06-molecular-properties.md",
+  "line": 7,
+  "latex": "对 HA 解离 $\\Delta G_a^\\circ=RT\\ln10\\,pK_a$。pKa 必须注明溶剂、温度、离子强度及实验/计算来源。辛醇水分配系数：$P=[HA]_{oct}/[HA]_w$（特定中性物种），$\\log P=\\log_{10}P$。理想且离子不进入辛醇、酸不聚集时：",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/06-molecular-properties.md",
+  "line": 7,
+  "latex": "\\Delta G_a^\\circ=RT\\ln10\\,pK_a",
+  "src": "lead"
+ },
+ {
+  "file": "theory/06-molecular-properties.md",
+  "line": 7,
+  "latex": "P=[HA]_{oct}/[HA]_w",
+  "src": "lead"
+ },
+ {
+  "file": "theory/06-molecular-properties.md",
+  "line": 7,
+  "latex": "\\log P=\\log_{10}P",
+  "src": "lead"
+ },
+ {
+  "file": "theory/06-molecular-properties.md",
+  "line": 9,
+  "latex": "$$D_{oct/w}=\\frac{P}{1+10^{pH-pK_a}},\\quad \\log D_{oct/w}=\\log P-\\log_{10}(1+10^{pH-pK_a}).$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/06-molecular-properties.md",
+  "line": 9,
+  "latex": "D_{oct/w}=\\frac{P}{1+10^{pH-pK_a}},\\quad \\log D_{oct/w}=\\log P-\\log_{10}(1+10^{pH-pK_a}).",
+  "src": "lead"
+ },
+ {
+  "file": "theory/06-molecular-properties.md",
+  "line": 11,
+  "latex": "这与金属萃取 D 完全不同。单质子碱 B 则在对应近似下 $D=P/(1+10^{pK_a(BH^+)-pH})$。对多元配体、离子对、多相聚集需显式物种模型。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/06-molecular-properties.md",
+  "line": 11,
+  "latex": "D=P/(1+10^{pK_a(BH^+)-pH})",
+  "src": "lead"
+ },
+ {
+  "file": "theory/06-molecular-properties.md",
+  "line": 15,
+  "latex": "$$S_{mol/L}=\\frac{S_{g/L}}{M_{g/mol}},\\quad \\log S=\\log_{10}(S_{mol/L}/1\\,\\mathrm{mol/L}).$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/06-molecular-properties.md",
+  "line": 15,
+  "latex": "S_{mol/L}=\\frac{S_{g/L}}{M_{g/mol}},\\quad \\log S=\\log_{10}(S_{mol/L}/1\\,\\mathrm{mol/L}).",
+  "src": "lead"
+ },
+ {
+  "file": "theory/06-molecular-properties.md",
+  "line": 17,
+  "latex": "一元酸的理想表观溶解度 $S=S_0(1+10^{pH-pK_a})$（同一中性固相控制、无盐析或其他固相）。碱对应 $S=S_0(1+10^{pK_a-pH})$。对液态萃取剂/混合相不能把该固相公式直接用于真实水相溶损。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/06-molecular-properties.md",
+  "line": 17,
+  "latex": "S=S_0(1+10^{pH-pK_a})",
+  "src": "lead"
+ },
+ {
+  "file": "theory/06-molecular-properties.md",
+  "line": 17,
+  "latex": "S=S_0(1+10^{pK_a-pH})",
+  "src": "lead"
+ },
+ {
+  "file": "theory/06-molecular-properties.md",
+  "line": 19,
+  "latex": "若已知自由萃取剂在两相总分析浓度比 $D_L$，无损耗且两相体积比 r，则水相残留比例 $1/(1+rD_L)$。需把化学降解、夹带和机械损耗分开测量。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/06-molecular-properties.md",
+  "line": 19,
+  "latex": "D_L",
+  "src": "lead"
+ },
+ {
+  "file": "theory/06-molecular-properties.md",
+  "line": 19,
+  "latex": "1/(1+rD_L)",
+  "src": "lead"
+ },
+ {
+  "file": "theory/06-molecular-properties.md",
+  "line": 23,
+  "latex": "$$\\rho=m/V,\\quad \\eta=\\tau/\\dot\\gamma,\\quad \\nu=\\eta/\\rho.$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/06-molecular-properties.md",
+  "line": 23,
+  "latex": "\\rho=m/V,\\quad \\eta=\\tau/\\dot\\gamma,\\quad \\nu=\\eta/\\rho.",
+  "src": "lead"
+ },
+ {
+  "file": "theory/06-molecular-properties.md",
+  "line": 25,
+  "latex": "动态黏度 η 单位 Pa·s，运动黏度 ν 单位 m²/s；1 mPa·s=1 cP。非牛顿流体需要剪切速率。Stokes–Einstein 模型 $D_{diff}=k_BT/(6\\pi\\eta r_h)$ 只适于连续介质、近似球形及稀溶液布朗扩散；r_h 是水动力半径而非晶体半径。D_diff 与萃取分配比 D 的符号相同但量纲不同。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/06-molecular-properties.md",
+  "line": 25,
+  "latex": "D_{diff}=k_BT/(6\\pi\\eta r_h)",
+  "src": "lead"
+ },
+ {
+  "file": "theory/06-molecular-properties.md",
+  "line": 29,
+  "latex": "$$\\boldsymbol\\mu=\\sum_iq_i\\mathbf r_i,\\quad \\mu_i^{ind}=\\sum_j\\alpha_{ij}E_j,\\quad \\bar\\alpha=\\mathrm{Tr}(\\boldsymbol\\alpha)/3.$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/06-molecular-properties.md",
+  "line": 29,
+  "latex": "\\boldsymbol\\mu=\\sum_iq_i\\mathbf r_i,\\quad \\mu_i^{ind}=\\sum_j\\alpha_{ij}E_j,\\quad \\bar\\alpha=\\mathrm{Tr}(\\boldsymbol\\alpha)/3.",
+  "src": "lead"
+ },
+ {
+  "file": "theory/06-molecular-properties.md",
+  "line": 31,
+  "latex": "偶极的点电荷形式为近似；带电体系偶极依赖原点，须统一定义。极化率 SI 与常见 Å³ 极化率体积不同，$\\alpha_{vol}=\\alpha_{SI}/(4\\pi\\epsilon_0)$。Clausius–Mossotti 理想化关系：",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/06-molecular-properties.md",
+  "line": 31,
+  "latex": "\\alpha_{vol}=\\alpha_{SI}/(4\\pi\\epsilon_0)",
+  "src": "lead"
+ },
+ {
+  "file": "theory/06-molecular-properties.md",
+  "line": 33,
+  "latex": "$$\\frac{\\epsilon_r-1}{\\epsilon_r+2}=\\frac{N\\alpha_{SI}}{3\\epsilon_0}.$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/06-molecular-properties.md",
+  "line": 33,
+  "latex": "\\frac{\\epsilon_r-1}{\\epsilon_r+2}=\\frac{N\\alpha_{SI}}{3\\epsilon_0}.",
+  "src": "lead"
+ },
+ {
+  "file": "theory/06-molecular-properties.md",
+  "line": 35,
+  "latex": "N 为数密度；永久偶极、关联和离子导电令静态介电响应复杂。不能用单分子偶极直接推断混合萃取相 ε。若无磁且透明频段，$n^2\\approx\\epsilon_r(\\omega)$，非静态值。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/06-molecular-properties.md",
+  "line": 35,
+  "latex": "n^2\\approx\\epsilon_r(\\omega)",
+  "src": "lead"
+ },
+ {
+  "file": "theory/06-molecular-properties.md",
+  "line": 39,
+  "latex": "理想混合体积近似 $V=\\sum_i n_i V_i^*$，因此 $\\rho=(\\sum n_iM_i)/V$。实际偏离用过量摩尔体积 $V^E=V_m-\\sum_i x_i V_i^*$。过量 Gibbs 能满足 $RT\\ln\\gamma_i=\\partial(nG^E)/\\partial n_i$（固定 T,P,其他 n）。对于真实混合剂必须记录组成尺度、温度和含水量。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/06-molecular-properties.md",
+  "line": 39,
+  "latex": "V=\\sum_i n_i V_i^*",
+  "src": "lead"
+ },
+ {
+  "file": "theory/06-molecular-properties.md",
+  "line": 39,
+  "latex": "\\rho=(\\sum n_iM_i)/V",
+  "src": "lead"
+ },
+ {
+  "file": "theory/06-molecular-properties.md",
+  "line": 39,
+  "latex": "V^E=V_m-\\sum_i x_i V_i^*",
+  "src": "lead"
+ },
+ {
+  "file": "theory/06-molecular-properties.md",
+  "line": 39,
+  "latex": "RT\\ln\\gamma_i=\\partial(nG^E)/\\partial n_i",
+  "src": "lead"
+ },
+ {
+  "file": "theory/06-molecular-properties.md",
+  "line": 43,
+  "latex": "二值指纹 Tanimoto $T=c/(a+b-c)$，a、b 为置位数，c 为公共置位数。必须固定指纹半径、长度、手性及标准化，T 不是物理相互作用强度。供体原子计数不等于可接近供体数；配体质子化状态、混合商品及同分异构体独立登记。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/06-molecular-properties.md",
+  "line": 43,
+  "latex": "T=c/(a+b-c)",
+  "src": "lead"
+ },
+ {
+  "file": "theory/07-quantum-chemistry.md",
+  "line": 7,
+  "latex": "Born–Oppenheimer 近似下 $\\hat H_e\\Psi=E_e\\Psi$；Kohn–Sham 方程（原子单位）",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/07-quantum-chemistry.md",
+  "line": 7,
+  "latex": "\\hat H_e\\Psi=E_e\\Psi",
+  "src": "lead"
+ },
+ {
+  "file": "theory/07-quantum-chemistry.md",
+  "line": 9,
+  "latex": "$$[-\\tfrac12\\nabla^2+v_{ext}+v_H+v_{xc}]\\phi_i=\\varepsilon_i\\phi_i,\\quad \\rho(\\mathbf r)=\\sum_i f_i|\\phi_i|^2.$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/07-quantum-chemistry.md",
+  "line": 9,
+  "latex": "[-\\tfrac12\\nabla^2+v_{ext}+v_H+v_{xc}]\\phi_i=\\varepsilon_i\\phi_i,\\quad \\rho(\\mathbf r)=\\sum_i f_i|\\phi_i|^2.",
+  "src": "lead"
+ },
+ {
+  "file": "theory/07-quantum-chemistry.md",
+  "line": 15,
+  "latex": "$$\\Delta E=\\sum_i\\nu_iE_i,\\quad G=E_{elec}+E_{ZPE}+\\Delta H_{thermal}-TS.$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/07-quantum-chemistry.md",
+  "line": 15,
+  "latex": "\\Delta E=\\sum_i\\nu_iE_i,\\quad G=E_{elec}+E_{ZPE}+\\Delta H_{thermal}-TS.",
+  "src": "lead"
+ },
+ {
+  "file": "theory/07-quantum-chemistry.md",
+  "line": 17,
+  "latex": "以软件输出定义为准，避免 ZPE 被加两次。$E_{ZPE}=\\frac12\\sum_jh\\nu_j$（每分子，乘 N_A 转每摩尔）；频率 $\\nu_j$ 为 Hz，若使用波数则 $h c\\tilde\\nu_j$。非线性 N 原子分子理想有 3N−6 个振动模式。频率确认局部极小值，柔性低频模须比较 RRHO 与 quasi-RRHO 处理。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/07-quantum-chemistry.md",
+  "line": 17,
+  "latex": "E_{ZPE}=\\frac12\\sum_jh\\nu_j",
+  "src": "lead"
+ },
+ {
+  "file": "theory/07-quantum-chemistry.md",
+  "line": 17,
+  "latex": "\\nu_j",
+  "src": "lead"
+ },
+ {
+  "file": "theory/07-quantum-chemistry.md",
+  "line": 17,
+  "latex": "h c\\tilde\\nu_j",
+  "src": "lead"
+ },
+ {
+  "file": "theory/07-quantum-chemistry.md",
+  "line": 21,
+  "latex": "$u=h\\nu/(k_BT)$，谐振子每摩尔振动熵：",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/07-quantum-chemistry.md",
+  "line": 21,
+  "latex": "u=h\\nu/(k_BT)",
+  "src": "lead"
+ },
+ {
+  "file": "theory/07-quantum-chemistry.md",
+  "line": 23,
+  "latex": "$$S_{vib}=R\\sum_j[u_j/(e^{u_j}-1)-\\ln(1-e^{-u_j})].$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/07-quantum-chemistry.md",
+  "line": 23,
+  "latex": "S_{vib}=R\\sum_j[u_j/(e^{u_j}-1)-\\ln(1-e^{-u_j})].",
+  "src": "lead"
+ },
+ {
+  "file": "theory/07-quantum-chemistry.md",
+  "line": 29,
+  "latex": "理想气体 $c=p/(RT)$，从 1 atm 到 1 mol/L，每个溶质：",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/07-quantum-chemistry.md",
+  "line": 29,
+  "latex": "c=p/(RT)",
+  "src": "lead"
+ },
+ {
+  "file": "theory/07-quantum-chemistry.md",
+  "line": 31,
+  "latex": "$$G^\\circ_{1M}-G^\\circ_{1atm}=RT\\ln(c^\\circ RT/p^\\circ).$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/07-quantum-chemistry.md",
+  "line": 31,
+  "latex": "G^\\circ_{1M}-G^\\circ_{1atm}=RT\\ln(c^\\circ RT/p^\\circ).",
+  "src": "lead"
+ },
+ {
+  "file": "theory/07-quantum-chemistry.md",
+  "line": 33,
+  "latex": "298.15 K、1 atm 时约 +7.93 kJ/mol；反应修正乘 $\\Delta\\nu=\\sum_i\\nu_i$，如 A+B→AB 为 −7.93 kJ/mol。若溶剂化模型已经包含转换，则禁止重复加。水为溶剂时使用对应化学势，而非机械加 55.5 M 修正。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/07-quantum-chemistry.md",
+  "line": 33,
+  "latex": "\\Delta\\nu=\\sum_i\\nu_i",
+  "src": "lead"
+ },
+ {
+  "file": "theory/07-quantum-chemistry.md",
+  "line": 37,
+  "latex": "$$G_{ens}=G_{min}-RT\\ln\\sum_i g_i e^{-(G_i-G_{min})/(RT)},\\quad p_i=\\frac{g_i e^{-(G_i-G_{min})/(RT)}}{\\sum_jg_j e^{-(G_j-G_{min})/(RT)}}.$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/07-quantum-chemistry.md",
+  "line": 37,
+  "latex": "G_{ens}=G_{min}-RT\\ln\\sum_i g_i e^{-(G_i-G_{min})/(RT)},\\quad p_i=\\frac{g_i e^{-(G_i-G_{min})/(RT)}}{\\sum_jg_j e^{-(G_j-G_{min})/(RT)}}.",
+  "src": "lead"
+ },
+ {
+  "file": "theory/07-quantum-chemistry.md",
+  "line": 39,
+  "latex": "$g_i$ 是未重复计数的简并度。系综仅能合并相同组成、电荷、参考态且热力学可比较的状态。不同配体数或水合数须经反应循环或固定化学势的半巨正则权重比较。两等能独立构型的自由能比单构型低 $RT\\ln2\\approx1.72$ kJ/mol（298K）。性质系综平均 $\\langle X\\rangle=\\sum p_iX_i$；不能把 logD 直接当线性可加属性。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/07-quantum-chemistry.md",
+  "line": 39,
+  "latex": "g_i",
+  "src": "lead"
+ },
+ {
+  "file": "theory/07-quantum-chemistry.md",
+  "line": 39,
+  "latex": "RT\\ln2\\approx1.72",
+  "src": "lead"
+ },
+ {
+  "file": "theory/07-quantum-chemistry.md",
+  "line": 39,
+  "latex": "\\langle X\\rangle=\\sum p_iX_i",
+  "src": "lead"
+ },
+ {
+  "file": "theory/07-quantum-chemistry.md",
+  "line": 43,
+  "latex": "Counterpoise 形式 $E_{int}^{CP}=E_{AB}^{AB}-E_A^{AB}-E_B^{AB}$，上标指使用整个复合物基组（ghost），片段保持复合物几何。对金属、不同碎片电荷和自旋须核查可比性。CP 不是所有方法必需，也不是完整基组误差的替代。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/07-quantum-chemistry.md",
+  "line": 43,
+  "latex": "E_{int}^{CP}=E_{AB}^{AB}-E_A^{AB}-E_B^{AB}",
+  "src": "lead"
+ },
+ {
+  "file": "theory/07-quantum-chemistry.md",
+  "line": 45,
+  "latex": "差分模型误差应按配对反应评估：$\\delta_i=\\Delta G_i^{high}-\\Delta G_i^{low}$，报告平均偏差、分布及方法敏感性。不同方法差值不自动等于概率标准差，尤其不能从同一差值构造自证的稳定性阈值。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/07-quantum-chemistry.md",
+  "line": 45,
+  "latex": "\\delta_i=\\Delta G_i^{high}-\\Delta G_i^{low}",
+  "src": "lead"
+ },
+ {
+  "file": "theory/07-quantum-chemistry.md",
+  "line": 49,
+  "latex": "区分标量相对论与自旋轨道耦合；4f-in-core ECP 不能用于直接解释被冻结的 4f 电子性质。开放壳层比较可行多重度及几何；$\\langle S^2\\rangle$ 只是诊断之一，不能自动选择物理基态。xTB 适合候选生成，必须用代表性 DFT/实验校验对金属、配位数和水合结构的可靠性。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/07-quantum-chemistry.md",
+  "line": 49,
+  "latex": "\\langle S^2\\rangle",
+  "src": "lead"
+ },
+ {
+  "file": "theory/08-statistical-mechanics-md.md",
+  "line": 7,
+  "latex": "NVT 正则系综 $Z=\\sum_s e^{-\\beta E_s}$，$A=-k_BT\\ln Z$，$\\beta=1/(k_BT)$。NPT 对应 Gibbs 自由能及等温等压配分函数；不能任意混用 A 和 G。若用摩尔能量则指数除以 RT。可观测量 $\\langle X\\rangle=\\sum_s p_sX_s$。采样不足时平均值不可靠。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/08-statistical-mechanics-md.md",
+  "line": 7,
+  "latex": "Z=\\sum_s e^{-\\beta E_s}",
+  "src": "lead"
+ },
+ {
+  "file": "theory/08-statistical-mechanics-md.md",
+  "line": 7,
+  "latex": "A=-k_BT\\ln Z",
+  "src": "lead"
+ },
+ {
+  "file": "theory/08-statistical-mechanics-md.md",
+  "line": 7,
+  "latex": "\\beta=1/(k_BT)",
+  "src": "lead"
+ },
+ {
+  "file": "theory/08-statistical-mechanics-md.md",
+  "line": 7,
+  "latex": "\\langle X\\rangle=\\sum_s p_sX_s",
+  "src": "lead"
+ },
+ {
+  "file": "theory/08-statistical-mechanics-md.md",
+  "line": 11,
+  "latex": "$$m_i\\ddot{\\mathbf r}_i=-\\nabla_iU,\\quad U=U_{bond}+U_{angle}+U_{torsion}+U_{nb}.$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/08-statistical-mechanics-md.md",
+  "line": 11,
+  "latex": "m_i\\ddot{\\mathbf r}_i=-\\nabla_iU,\\quad U=U_{bond}+U_{angle}+U_{torsion}+U_{nb}.",
+  "src": "lead"
+ },
+ {
+  "file": "theory/08-statistical-mechanics-md.md",
+  "line": 13,
+  "latex": "常见非键项 $4\\epsilon[(\\sigma/r)^{12}-(\\sigma/r)^6]+q_iq_j/(4\\pi\\epsilon_0r)$。多价金属力场可能过度或不足结合；非极化固定电荷模型不一定能描述配体交换。配位键合模型会限制交换反应，必须报告力场适用性。周期库仑相互作用需使用适当长程处理。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/08-statistical-mechanics-md.md",
+  "line": 13,
+  "latex": "4\\epsilon[(\\sigma/r)^{12}-(\\sigma/r)^6]+q_iq_j/(4\\pi\\epsilon_0r)",
+  "src": "lead"
+ },
+ {
+  "file": "theory/08-statistical-mechanics-md.md",
+  "line": 17,
+  "latex": "$$g_{AB}(r)=\\rho_B(r)/\\rho_B^{bulk},\\quad CN_{AB}(r_c)=4\\pi\\rho_B\\int_0^{r_c}g_{AB}(r)r^2dr.$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/08-statistical-mechanics-md.md",
+  "line": 17,
+  "latex": "g_{AB}(r)=\\rho_B(r)/\\rho_B^{bulk},\\quad CN_{AB}(r_c)=4\\pi\\rho_B\\int_0^{r_c}g_{AB}(r)r^2dr.",
+  "src": "lead"
+ },
+ {
+  "file": "theory/08-statistical-mechanics-md.md",
+  "line": 21,
+  "latex": "$$D_{diff}=\\lim_{t\\to\\infty}\\frac{\\langle|\\mathbf r(t)-\\mathbf r(0)|^2\\rangle}{6t}.$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/08-statistical-mechanics-md.md",
+  "line": 21,
+  "latex": "D_{diff}=\\lim_{t\\to\\infty}\\frac{\\langle|\\mathbf r(t)-\\mathbf r(0)|^2\\rangle}{6t}.",
+  "src": "lead"
+ },
+ {
+  "file": "theory/08-statistical-mechanics-md.md",
+  "line": 27,
+  "latex": "$$F(q)=-k_BT\\ln P(q)+C.$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/08-statistical-mechanics-md.md",
+  "line": 27,
+  "latex": "F(q)=-k_BT\\ln P(q)+C.",
+  "src": "lead"
+ },
+ {
+  "file": "theory/08-statistical-mechanics-md.md",
+  "line": 29,
+  "latex": "概率密度依赖坐标度量与 Jacobian；对于均匀稀溶液的径向对关联，$w(r)=-k_BT\\ln g(r)+C$，不能直接用未校正的径向直方图等同。Umbrella 偏置 $U_i(q)=\\tfrac12k_i(q-q_i)^2$，需用 WHAM/MBAR 等重建无偏分布。配位数、水置换、距离和构型可能需要多维坐标。PMF 势垒不自动等于反应速率。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/08-statistical-mechanics-md.md",
+  "line": 29,
+  "latex": "w(r)=-k_BT\\ln g(r)+C",
+  "src": "lead"
+ },
+ {
+  "file": "theory/08-statistical-mechanics-md.md",
+  "line": 29,
+  "latex": "U_i(q)=\\tfrac12k_i(q-q_i)^2",
+  "src": "lead"
+ },
+ {
+  "file": "theory/08-statistical-mechanics-md.md",
+  "line": 35,
+  "latex": "$$\\Delta F_{A\\to B}=-k_BT\\ln\\langle e^{-\\beta(U_B-U_A)}\\rangle_A.$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/08-statistical-mechanics-md.md",
+  "line": 35,
+  "latex": "\\Delta F_{A\\to B}=-k_BT\\ln\\langle e^{-\\beta(U_B-U_A)}\\rangle_A.",
+  "src": "lead"
+ },
+ {
+  "file": "theory/08-statistical-mechanics-md.md",
+  "line": 37,
+  "latex": "热力学积分 $\\Delta F=\\int_0^1\\langle\\partial U/\\partial\\lambda\\rangle_\\lambda d\\lambda$（NVT；NPT 对应 G）。实际常分多个 λ 窗口，BAR/MBAR 结合双向/多态数据。核查重叠、有效样本量、积分误差、独立重复；改变净电荷时需要电中性策略或有限尺寸修正，不能直接把单离子绝对溶剂化值当观测。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/08-statistical-mechanics-md.md",
+  "line": 37,
+  "latex": "\\Delta F=\\int_0^1\\langle\\partial U/\\partial\\lambda\\rangle_\\lambda d\\lambda",
+  "src": "lead"
+ },
+ {
+  "file": "theory/08-statistical-mechanics-md.md",
+  "line": 43,
+  "latex": "$$\\gamma=\\frac{L_z}{2}\\left[P_{zz}-\\frac{P_{xx}+P_{yy}}2\\right].$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/08-statistical-mechanics-md.md",
+  "line": 43,
+  "latex": "\\gamma=\\frac{L_z}{2}\\left[P_{zz}-\\frac{P_{xx}+P_{yy}}2\\right].",
+  "src": "lead"
+ },
+ {
+  "file": "theory/08-statistical-mechanics-md.md",
+  "line": 49,
+  "latex": "对均匀时间序列，$g=1+2\\sum_{k\\ge1}\\rho_k$（实际截断需说明），$N_{eff}\\approx N/g$。$SE\\approx s/\\sqrt{N_{eff}}$。不可把每个 MD 帧当独立样本。独立重复及块平均是重要检查；未平衡漂移时这些估计也可能无效。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/08-statistical-mechanics-md.md",
+  "line": 49,
+  "latex": "g=1+2\\sum_{k\\ge1}\\rho_k",
+  "src": "lead"
+ },
+ {
+  "file": "theory/08-statistical-mechanics-md.md",
+  "line": 49,
+  "latex": "N_{eff}\\approx N/g",
+  "src": "lead"
+ },
+ {
+  "file": "theory/08-statistical-mechanics-md.md",
+  "line": 49,
+  "latex": "SE\\approx s/\\sqrt{N_{eff}}",
+  "src": "lead"
+ },
+ {
+  "file": "theory/09-kinetics-transport.md",
+  "line": 7,
+  "latex": "一阶可逆模型 $A\\rightleftharpoons B$，$d[B]/dt=k_f[A]-k_b[B]$；若总量固定且同相同计量，$K_c=k_f/k_b$，松弛时间 $\\tau=(k_f+k_b)^{-1}$。该关系不可随意推广到复杂多相反应；平衡选择性大并不代表速率快。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/09-kinetics-transport.md",
+  "line": 7,
+  "latex": "A\\rightleftharpoons B",
+  "src": "lead"
+ },
+ {
+  "file": "theory/09-kinetics-transport.md",
+  "line": 7,
+  "latex": "d[B]/dt=k_f[A]-k_b[B]",
+  "src": "lead"
+ },
+ {
+  "file": "theory/09-kinetics-transport.md",
+  "line": 7,
+  "latex": "K_c=k_f/k_b",
+  "src": "lead"
+ },
+ {
+  "file": "theory/09-kinetics-transport.md",
+  "line": 7,
+  "latex": "\\tau=(k_f+k_b)^{-1}",
+  "src": "lead"
+ },
+ {
+  "file": "theory/09-kinetics-transport.md",
+  "line": 11,
+  "latex": "$$k=A\\exp(-E_a/RT),\\quad \\ln(k_2/k_1)=-\\frac{E_a}{R}(1/T_2-1/T_1).$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/09-kinetics-transport.md",
+  "line": 11,
+  "latex": "k=A\\exp(-E_a/RT),\\quad \\ln(k_2/k_1)=-\\frac{E_a}{R}(1/T_2-1/T_1).",
+  "src": "lead"
+ },
+ {
+  "file": "theory/09-kinetics-transport.md",
+  "line": 15,
+  "latex": "$$k=\\kappa\\frac{k_BT}{h}\\exp(-\\Delta G^\\ddagger/RT).$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/09-kinetics-transport.md",
+  "line": 15,
+  "latex": "k=\\kappa\\frac{k_BT}{h}\\exp(-\\Delta G^\\ddagger/RT).",
+  "src": "lead"
+ },
+ {
+  "file": "theory/09-kinetics-transport.md",
+  "line": 21,
+  "latex": "Fick 定律 $\\mathbf J=-D_{diff}\\nabla c$，J 为 mol m⁻² s⁻¹；恒定扩散系数且无对流/反应时 $\\partial c/\\partial t=D_{diff}\\nabla^2c$。特征扩散时间尺度 $t_D\\sim L^2/D_{diff}$；仅是尺度估计。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/09-kinetics-transport.md",
+  "line": 21,
+  "latex": "\\mathbf J=-D_{diff}\\nabla c",
+  "src": "lead"
+ },
+ {
+  "file": "theory/09-kinetics-transport.md",
+  "line": 21,
+  "latex": "\\partial c/\\partial t=D_{diff}\\nabla^2c",
+  "src": "lead"
+ },
+ {
+  "file": "theory/09-kinetics-transport.md",
+  "line": 21,
+  "latex": "t_D\\sim L^2/D_{diff}",
+  "src": "lead"
+ },
+ {
+  "file": "theory/09-kinetics-transport.md",
+  "line": 23,
+  "latex": "双膜模型假定界面瞬时局部平衡 $C_{o,i}=D_M C_{a,i}$、线性浓度驱动力、固定 D：",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/09-kinetics-transport.md",
+  "line": 23,
+  "latex": "C_{o,i}=D_M C_{a,i}",
+  "src": "lead"
+ },
+ {
+  "file": "theory/09-kinetics-transport.md",
+  "line": 25,
+  "latex": "$$J=k_a(C_{a,b}-C_{a,i})=k_o(C_{o,i}-C_{o,b})=K_a(C_{a,b}-C_{o,b}/D_M),$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/09-kinetics-transport.md",
+  "line": 25,
+  "latex": "J=k_a(C_{a,b}-C_{a,i})=k_o(C_{o,i}-C_{o,b})=K_a(C_{a,b}-C_{o,b}/D_M),",
+  "src": "lead"
+ },
+ {
+  "file": "theory/09-kinetics-transport.md",
+  "line": 27,
+  "latex": "$$1/K_a=1/k_a+1/(D_M k_o).$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/09-kinetics-transport.md",
+  "line": 27,
+  "latex": "1/K_a=1/k_a+1/(D_M k_o).",
+  "src": "lead"
+ },
+ {
+  "file": "theory/09-kinetics-transport.md",
+  "line": 33,
+  "latex": "固定相体积及界面面积 A，$V_a\\dot C_a=-AJ$，$V_o\\dot C_o=AJ$，得",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/09-kinetics-transport.md",
+  "line": 33,
+  "latex": "V_a\\dot C_a=-AJ",
+  "src": "lead"
+ },
+ {
+  "file": "theory/09-kinetics-transport.md",
+  "line": 33,
+  "latex": "V_o\\dot C_o=AJ",
+  "src": "lead"
+ },
+ {
+  "file": "theory/09-kinetics-transport.md",
+  "line": 35,
+  "latex": "$$C_a(t)-C_{a,eq}=(C_a(0)-C_{a,eq})e^{-t/\\tau},\\quad \\tau^{-1}=AK_a(1/V_a+1/(D_MV_o)).$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/09-kinetics-transport.md",
+  "line": 35,
+  "latex": "C_a(t)-C_{a,eq}=(C_a(0)-C_{a,eq})e^{-t/\\tau},\\quad \\tau^{-1}=AK_a(1/V_a+1/(D_MV_o)).",
+  "src": "lead"
+ },
+ {
+  "file": "theory/09-kinetics-transport.md",
+  "line": 37,
+  "latex": "若最初有机相为空且模型适用，$e(t)=e_{eq}(1-e^{-t/\\tau})$。t=3τ 时约达到平衡转移量的95%，不是所有实验的固定平衡时间。搅拌改变面积及传质系数；用时间曲线、转速、相比例变化辨别限制步骤。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/09-kinetics-transport.md",
+  "line": 37,
+  "latex": "e(t)=e_{eq}(1-e^{-t/\\tau})",
+  "src": "lead"
+ },
+ {
+  "file": "theory/09-kinetics-transport.md",
+  "line": 41,
+  "latex": "$$Re=\\rho UL/\\eta,\\quad Sc=\\eta/(\\rho D_{diff}),\\quad Sh=kL/D_{diff},\\quad Da=k_{rxn}L^2/D_{diff}.$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/09-kinetics-transport.md",
+  "line": 41,
+  "latex": "Re=\\rho UL/\\eta,\\quad Sc=\\eta/(\\rho D_{diff}),\\quad Sh=kL/D_{diff},\\quad Da=k_{rxn}L^2/D_{diff}.",
+  "src": "lead"
+ },
+ {
+  "file": "theory/10-process.md",
+  "line": 7,
+  "latex": "设水相载体流量 F、有机载体流量 S（同一摩尔/质量或体积基准），稀溶质线性平衡 $y=Kx$，x、y 为与流量基准一致的溶质浓度或比值。萃取因子 $\\mathcal E=KS/F$。N 个理想平衡级、入口有机相无溶质、流量及 K 恒定：",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/10-process.md",
+  "line": 7,
+  "latex": "y=Kx",
+  "src": "lead"
+ },
+ {
+  "file": "theory/10-process.md",
+  "line": 7,
+  "latex": "\\mathcal E=KS/F",
+  "src": "lead"
+ },
+ {
+  "file": "theory/10-process.md",
+  "line": 9,
+  "latex": "$$\\frac{x_{out}}{x_{in}}=\\frac{1}{1+\\mathcal E+\\cdots+\\mathcal E^N}=\\frac{\\mathcal E-1}{\\mathcal E^{N+1}-1}.$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/10-process.md",
+  "line": 9,
+  "latex": "\\frac{x_{out}}{x_{in}}=\\frac{1}{1+\\mathcal E+\\cdots+\\mathcal E^N}=\\frac{\\mathcal E-1}{\\mathcal E^{N+1}-1}.",
+  "src": "lead"
+ },
+ {
+  "file": "theory/10-process.md",
+  "line": 11,
+  "latex": "$\\mathcal E=1$ 时极限 $1/(N+1)$。与错流公式不同；高负载、酸耗、非线性等温线、相体积变化需逐级数值求解。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/10-process.md",
+  "line": 11,
+  "latex": "\\mathcal E=1",
+  "src": "lead"
+ },
+ {
+  "file": "theory/10-process.md",
+  "line": 11,
+  "latex": "1/(N+1)",
+  "src": "lead"
+ },
+ {
+  "file": "theory/10-process.md",
+  "line": 13,
+  "latex": "导出方式：第 j 级守恒 $F x_{j-1}+S y_{j+1}=F x_j+S y_j$，$y_j=K x_j$，边界 $x_0=x_{in}, y_{N+1}=0$；相邻浓度差构成几何序列。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/10-process.md",
+  "line": 13,
+  "latex": "F x_{j-1}+S y_{j+1}=F x_j+S y_j",
+  "src": "lead"
+ },
+ {
+  "file": "theory/10-process.md",
+  "line": 13,
+  "latex": "y_j=K x_j",
+  "src": "lead"
+ },
+ {
+  "file": "theory/10-process.md",
+  "line": 13,
+  "latex": "x_0=x_{in}, y_{N+1}=0",
+  "src": "lead"
+ },
+ {
+  "file": "theory/10-process.md",
+  "line": 17,
+  "latex": "初始金属在有机相，反萃条件下 $D_{strip}=C_o/C_a$，$r=V_o/V_a$，则水相反萃分数 $e_{strip}=1/(1+D_{strip}r)$。独立后续步骤、无再循环时 $R_{total}=e_{extract}e_{scrub,retained}e_{strip}e_{recovery}$。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/10-process.md",
+  "line": 17,
+  "latex": "D_{strip}=C_o/C_a",
+  "src": "lead"
+ },
+ {
+  "file": "theory/10-process.md",
+  "line": 17,
+  "latex": "r=V_o/V_a",
+  "src": "lead"
+ },
+ {
+  "file": "theory/10-process.md",
+  "line": 17,
+  "latex": "e_{strip}=1/(1+D_{strip}r)",
+  "src": "lead"
+ },
+ {
+  "file": "theory/10-process.md",
+  "line": 17,
+  "latex": "R_{total}=e_{extract}e_{scrub,retained}e_{strip}e_{recovery}",
+  "src": "lead"
+ },
+ {
+  "file": "theory/10-process.md",
+  "line": 19,
+  "latex": "单位金属萃取剂净耗 $m_{loss}/m_{product}$；理论酸耗与质子计量相关 $n_{H^+}=\\nu_H n_M$（按反应方向区分产酸、耗酸），实际还含中和及副反应。高 D 但 D_strip 也大可能导致流程失败。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/10-process.md",
+  "line": 19,
+  "latex": "m_{loss}/m_{product}",
+  "src": "lead"
+ },
+ {
+  "file": "theory/10-process.md",
+  "line": 19,
+  "latex": "n_{H^+}=\\nu_H n_M",
+  "src": "lead"
+ },
+ {
+  "file": "theory/10-process.md",
+  "line": 23,
+  "latex": "实验负载量 $q=n_{M,o}/V_o$（mol/L）或 $n_M/n_L$（无量纲），不得混用。Langmuir 型经验式 $q=q_{max}Kc/(1+Kc)$ 只在定义的位点和条件下适用，液液萃取不天然等价于固体表面吸附。多金属经验竞争型 $q_i=q_{max}K_i c_i/(1+\\sum_jK_jc_j)$ 需要相同位点、相同占用数等假设。使用真实等温线做级数计算优于套用未经验证模型。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/10-process.md",
+  "line": 23,
+  "latex": "q=n_{M,o}/V_o",
+  "src": "lead"
+ },
+ {
+  "file": "theory/10-process.md",
+  "line": 23,
+  "latex": "n_M/n_L",
+  "src": "lead"
+ },
+ {
+  "file": "theory/10-process.md",
+  "line": 23,
+  "latex": "q=q_{max}Kc/(1+Kc)",
+  "src": "lead"
+ },
+ {
+  "file": "theory/10-process.md",
+  "line": 23,
+  "latex": "q_i=q_{max}K_i c_i/(1+\\sum_jK_jc_j)",
+  "src": "lead"
+ },
+ {
+  "file": "theory/10-process.md",
+  "line": 27,
+  "latex": "$$G_{mix}=RT\\sum_i n_i\\ln x_i+nG^E.$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/10-process.md",
+  "line": 27,
+  "latex": "G_{mix}=RT\\sum_i n_i\\ln x_i+nG^E.",
+  "src": "lead"
+ },
+ {
+  "file": "theory/10-process.md",
+  "line": 29,
+  "latex": "二元体系摩尔混合自由能 $g(x)$，局部稳定要求 $g''(x)>0$；$g''=0$ 为旋节线（spinodal）边界，$g''<0$ 时对小涨落不稳定。两相共存需共同切线（两组分化学势同时相等）。正则溶液示例 $g/RT=x\\ln x+(1-x)\\ln(1-x)+\\chi x(1-x)$，二阶导数 $1/x+1/(1-x)-2\\chi$。这是教学模型，不是 DGA 第三相预测器；真实水/酸/金属/萃取剂/稀释剂是多元体系。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/10-process.md",
+  "line": 29,
+  "latex": "g(x)",
+  "src": "lead"
+ },
+ {
+  "file": "theory/10-process.md",
+  "line": 29,
+  "latex": "g''(x)>0",
+  "src": "lead"
+ },
+ {
+  "file": "theory/10-process.md",
+  "line": 29,
+  "latex": "g''=0",
+  "src": "lead"
+ },
+ {
+  "file": "theory/10-process.md",
+  "line": 29,
+  "latex": "g''<0",
+  "src": "lead"
+ },
+ {
+  "file": "theory/10-process.md",
+  "line": 29,
+  "latex": "g/RT=x\\ln x+(1-x)\\ln(1-x)+\\chi x(1-x)",
+  "src": "lead"
+ },
+ {
+  "file": "theory/10-process.md",
+  "line": 29,
+  "latex": "1/x+1/(1-x)-2\\chi",
+  "src": "lead"
+ },
+ {
+  "file": "theory/10-process.md",
+  "line": 33,
+  "latex": "质量强度 $PMI=m_{inputs}/m_{product}$，E-factor $=m_{waste}/m_{product}$；仅当边界一致、所有输入计入且除产品外全为废物时 PMI=E-factor+1。水、再循环溶剂和副产品的核算边界必须明确。单位产品能耗 $\\sum_j W_j/m_{product}$；成本 $\\sum c_im_i/m_{product}$ 仅为可变物料成本，不含设备/折旧/人工。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/10-process.md",
+  "line": 33,
+  "latex": "PMI=m_{inputs}/m_{product}",
+  "src": "lead"
+ },
+ {
+  "file": "theory/10-process.md",
+  "line": 33,
+  "latex": "=m_{waste}/m_{product}",
+  "src": "lead"
+ },
+ {
+  "file": "theory/10-process.md",
+  "line": 33,
+  "latex": "\\sum_j W_j/m_{product}",
+  "src": "lead"
+ },
+ {
+  "file": "theory/10-process.md",
+  "line": 33,
+  "latex": "\\sum c_im_i/m_{product}",
+  "src": "lead"
+ },
+ {
+  "file": "theory/11-statistics-uncertainty.md",
+  "line": 7,
+  "latex": "若 $y=f(\\mathbf x)$，小误差近似 $\\mathrm{Var}(y)\\approx\\nabla f^T\\Sigma\\nabla f$。特别是 $D=C_o/C_a$：",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/11-statistics-uncertainty.md",
+  "line": 7,
+  "latex": "y=f(\\mathbf x)",
+  "src": "lead"
+ },
+ {
+  "file": "theory/11-statistics-uncertainty.md",
+  "line": 7,
+  "latex": "\\mathrm{Var}(y)\\approx\\nabla f^T\\Sigma\\nabla f",
+  "src": "lead"
+ },
+ {
+  "file": "theory/11-statistics-uncertainty.md",
+  "line": 7,
+  "latex": "D=C_o/C_a",
+  "src": "lead"
+ },
+ {
+  "file": "theory/11-statistics-uncertainty.md",
+  "line": 9,
+  "latex": "$$\\mathrm{Var}(\\log_{10}D)\\approx\\frac1{(\\ln10)^2}\\left[\\frac{\\sigma_o^2}{C_o^2}+\\frac{\\sigma_a^2}{C_a^2}-2\\frac{\\mathrm{Cov}(C_o,C_a)}{C_o C_a}\\right].$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/11-statistics-uncertainty.md",
+  "line": 9,
+  "latex": "\\mathrm{Var}(\\log_{10}D)\\approx\\frac1{(\\ln10)^2}\\left[\\frac{\\sigma_o^2}{C_o^2}+\\frac{\\sigma_a^2}{C_a^2}-2\\frac{\\mathrm{Cov}(C_o,C_a)}{C_o C_a}\\right].",
+  "src": "lead"
+ },
+ {
+  "file": "theory/11-statistics-uncertainty.md",
+  "line": 15,
+  "latex": "令 $x_A=\\log D_A,x_B=\\log D_B$，$s=x_A-x_B$：",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/11-statistics-uncertainty.md",
+  "line": 15,
+  "latex": "x_A=\\log D_A,x_B=\\log D_B",
+  "src": "lead"
+ },
+ {
+  "file": "theory/11-statistics-uncertainty.md",
+  "line": 15,
+  "latex": "s=x_A-x_B",
+  "src": "lead"
+ },
+ {
+  "file": "theory/11-statistics-uncertainty.md",
+  "line": 17,
+  "latex": "$$\\sigma_s^2=\\sigma_A^2+\\sigma_B^2-2\\mathrm{Cov}(x_A,x_B).$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/11-statistics-uncertainty.md",
+  "line": 17,
+  "latex": "\\sigma_s^2=\\sigma_A^2+\\sigma_B^2-2\\mathrm{Cov}(x_A,x_B).",
+  "src": "lead"
+ },
+ {
+  "file": "theory/11-statistics-uncertainty.md",
+  "line": 19,
+  "latex": "共同实验误差可能部分抵消，也可能增加。示例 σ_A=σ_B=0.2，相关系数0.5 时 σ_s=0.2；独立时约0.283。对应自由能误差在简化交换模型下为 $RT\\ln10\\,\\sigma_s$。配对必须在同条件下形成。没有独立误差估计时只报告敏感性分析，不能用差分自身构造必然成立的阈值。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/11-statistics-uncertainty.md",
+  "line": 19,
+  "latex": "RT\\ln10\\,\\sigma_s",
+  "src": "lead"
+ },
+ {
+  "file": "theory/11-statistics-uncertainty.md",
+  "line": 23,
+  "latex": "独立同分布重复的样本均值 $\\bar x=n^{-1}\\sum x_i$，$s^2=\\sum(x_i-\\bar x)^2/(n-1)$，$SE=s/\\sqrt n$；正态近似或正态独立条件下的 t 区间 $\\bar x\\pm t_{1-\\alpha/2,n-1}SE$。实验重复、技术重复、文献记录、分子数、来源数不是同一 n。按独立原始实验/来源组进行 bootstrap 或 leave-one-source-out；少量组时区间不稳定，应报告局限。不要将模型随机种子当实验独立性。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/11-statistics-uncertainty.md",
+  "line": 23,
+  "latex": "\\bar x=n^{-1}\\sum x_i",
+  "src": "lead"
+ },
+ {
+  "file": "theory/11-statistics-uncertainty.md",
+  "line": 23,
+  "latex": "s^2=\\sum(x_i-\\bar x)^2/(n-1)",
+  "src": "lead"
+ },
+ {
+  "file": "theory/11-statistics-uncertainty.md",
+  "line": 23,
+  "latex": "SE=s/\\sqrt n",
+  "src": "lead"
+ },
+ {
+  "file": "theory/11-statistics-uncertainty.md",
+  "line": 23,
+  "latex": "\\bar x\\pm t_{1-\\alpha/2,n-1}SE",
+  "src": "lead"
+ },
+ {
+  "file": "theory/11-statistics-uncertainty.md",
+  "line": 27,
+  "latex": "若 $C_a<L_a$、$C_o$ 已测，则 $D>C_o/L_a$（忽略 C_o 误差时），是下界，不是精确值。若 $C_o<L_o$，则 D 有上界。对选择性区间 $x_A\\in[l_A,u_A],x_B\\in[l_B,u_B]$，$s\\in[l_A-u_B,u_A-l_B]$。不可用检测限的一半无条件填补；采用区间回归/删失似然，或单列并做敏感性分析。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/11-statistics-uncertainty.md",
+  "line": 27,
+  "latex": "C_a<L_a",
+  "src": "lead"
+ },
+ {
+  "file": "theory/11-statistics-uncertainty.md",
+  "line": 27,
+  "latex": "C_o",
+  "src": "lead"
+ },
+ {
+  "file": "theory/11-statistics-uncertainty.md",
+  "line": 27,
+  "latex": "D>C_o/L_a",
+  "src": "lead"
+ },
+ {
+  "file": "theory/11-statistics-uncertainty.md",
+  "line": 27,
+  "latex": "C_o<L_o",
+  "src": "lead"
+ },
+ {
+  "file": "theory/11-statistics-uncertainty.md",
+  "line": 27,
+  "latex": "x_A\\in[l_A,u_A],x_B\\in[l_B,u_B]",
+  "src": "lead"
+ },
+ {
+  "file": "theory/11-statistics-uncertainty.md",
+  "line": 27,
+  "latex": "s\\in[l_A-u_B,u_A-l_B]",
+  "src": "lead"
+ },
+ {
+  "file": "theory/11-statistics-uncertainty.md",
+  "line": 31,
+  "latex": "$$MAE=\\frac1n\\sum|y_i-\\hat y_i|,\\quad RMSE=\\sqrt{\\frac1n\\sum(y_i-\\hat y_i)^2},\\quad R^2=1-\\frac{\\sum(y_i-\\hat y_i)^2}{\\sum(y_i-\\bar y)^2}.$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/11-statistics-uncertainty.md",
+  "line": 31,
+  "latex": "MAE=\\frac1n\\sum|y_i-\\hat y_i|,\\quad RMSE=\\sqrt{\\frac1n\\sum(y_i-\\hat y_i)^2},\\quad R^2=1-\\frac{\\sum(y_i-\\hat y_i)^2}{\\sum(y_i-\\bar y)^2}.",
+  "src": "lead"
+ },
+ {
+  "file": "theory/11-statistics-uncertainty.md",
+  "line": 37,
+  "latex": "Kendall τ_b：$\\tau_b=(C-D)/\\sqrt{(C+D+T_x)(C+D+T_y)}$，C/D 为一致/反向对数，T_x/T_y 为仅一侧并列的对数；两侧均并列不计。分母为0时未定义。Top-k overlap $=|S_k^{pred}\\cap S_k^{true}|/k$；需提前指定 tie-breaking 和共同候选池。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/11-statistics-uncertainty.md",
+  "line": 37,
+  "latex": "\\tau_b=(C-D)/\\sqrt{(C+D+T_x)(C+D+T_y)}",
+  "src": "lead"
+ },
+ {
+  "file": "theory/11-statistics-uncertainty.md",
+  "line": 37,
+  "latex": "=|S_k^{pred}\\cap S_k^{true}|/k",
+  "src": "lead"
+ },
+ {
+  "file": "theory/11-statistics-uncertainty.md",
+  "line": 39,
+  "latex": "选单一候选的 regret（越大越好指标）$r=\\max_{i\\in P}y_i-y_{\\hat i}$；Top-k best-found regret $=\\max_{P}y-\\max_{S_k^{pred}}y$。真实标签只在测试池全部可用时可计算；不能把模型预测当真值。若目标为最小化则反向。不能用高 R² 推断低 regret。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/11-statistics-uncertainty.md",
+  "line": 39,
+  "latex": "r=\\max_{i\\in P}y_i-y_{\\hat i}",
+  "src": "lead"
+ },
+ {
+  "file": "theory/11-statistics-uncertainty.md",
+  "line": 39,
+  "latex": "=\\max_{P}y-\\max_{S_k^{pred}}y",
+  "src": "lead"
+ },
+ {
+  "file": "theory/11-statistics-uncertainty.md",
+  "line": 43,
+  "latex": "Split conformal：训练集拟合模型，独立校准集残差 $r_i=|y_i-\\hat y_i|$，取第 $\\lceil(n_{cal}+1)(1-\\alpha)\\rceil$ 小的残差 q（若超过 n_cal，形式上区间无界），预测区间 $[\\hat y-q,\\hat y+q]$。在交换性下提供边际覆盖，不保证每个金属、配体家族或分布外样本的条件覆盖。报告经验覆盖率 $n^{-1}\\sum\\mathbf1(y_i\\in I_i)$ 与平均区间宽度；按独立组校准需专门方案。拒判同时报告 coverage 和 risk，不能只报告保留样本精度。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/11-statistics-uncertainty.md",
+  "line": 43,
+  "latex": "r_i=|y_i-\\hat y_i|",
+  "src": "lead"
+ },
+ {
+  "file": "theory/11-statistics-uncertainty.md",
+  "line": 43,
+  "latex": "\\lceil(n_{cal}+1)(1-\\alpha)\\rceil",
+  "src": "lead"
+ },
+ {
+  "file": "theory/11-statistics-uncertainty.md",
+  "line": 43,
+  "latex": "[\\hat y-q,\\hat y+q]",
+  "src": "lead"
+ },
+ {
+  "file": "theory/11-statistics-uncertainty.md",
+  "line": 43,
+  "latex": "n^{-1}\\sum\\mathbf1(y_i\\in I_i)",
+  "src": "lead"
+ },
+ {
+  "file": "theory/12-screening-active-learning.md",
+  "line": 7,
+  "latex": "同条件下 $s_{AB}=y_A-y_B$，$s_{BA}=-s_{AB}$，$s_{AB}+s_{BC}=s_{AC}$；这里 y=logD，循环恒等式必须对应相同竞争实验条件。直接预测 s 的模型可以强制反对称，如 $f(A,B)-f(B,A)$；若要求循环一致，使用共享标量效用差结构。不同条件或不同竞争集合不要求循环一致。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/12-screening-active-learning.md",
+  "line": 7,
+  "latex": "s_{AB}=y_A-y_B",
+  "src": "lead"
+ },
+ {
+  "file": "theory/12-screening-active-learning.md",
+  "line": 7,
+  "latex": "s_{BA}=-s_{AB}",
+  "src": "lead"
+ },
+ {
+  "file": "theory/12-screening-active-learning.md",
+  "line": 7,
+  "latex": "s_{AB}+s_{BC}=s_{AC}",
+  "src": "lead"
+ },
+ {
+  "file": "theory/12-screening-active-learning.md",
+  "line": 7,
+  "latex": "f(A,B)-f(B,A)",
+  "src": "lead"
+ },
+ {
+  "file": "theory/12-screening-active-learning.md",
+  "line": 9,
+  "latex": "设计层级：条件模型 $y=f(metal,ligand,condition)$，再预测配对；物理模型 $y=y_{phys}+\\delta_{ML}$；物理模型仅在独立证据或训练内拟合下使用。拟合斜率 $y=b+\\nu_H pH+n\\log a_L$ 为简化基线，不应强制到所有化学家族。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/12-screening-active-learning.md",
+  "line": 9,
+  "latex": "y=f(metal,ligand,condition)",
+  "src": "lead"
+ },
+ {
+  "file": "theory/12-screening-active-learning.md",
+  "line": 9,
+  "latex": "y=y_{phys}+\\delta_{ML}",
+  "src": "lead"
+ },
+ {
+  "file": "theory/12-screening-active-learning.md",
+  "line": 9,
+  "latex": "y=b+\\nu_H pH+n\\log a_L",
+  "src": "lead"
+ },
+ {
+  "file": "theory/12-screening-active-learning.md",
+  "line": 13,
+  "latex": "示例 Ridge：$\\min_w\\sum_i(y_i-x_i^Tw)^2+\\lambda\\|w\\|_2^2$，特征缩放与 λ 在训练内确定。若有测量方差可用 $\\sum_i(y_i-\\hat y_i)^2/\\sigma_i^2$；异方差和相关测量需广义最小二乘，权重不能由目标误差任意生成。对多个来源可设置分层随机截距 $y_{ij}=f(x_{ij})+b_j+\\epsilon_{ij}$；新来源预测不得使用测试标签估计 b_j。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/12-screening-active-learning.md",
+  "line": 13,
+  "latex": "\\min_w\\sum_i(y_i-x_i^Tw)^2+\\lambda\\|w\\|_2^2",
+  "src": "lead"
+ },
+ {
+  "file": "theory/12-screening-active-learning.md",
+  "line": 13,
+  "latex": "\\sum_i(y_i-\\hat y_i)^2/\\sigma_i^2",
+  "src": "lead"
+ },
+ {
+  "file": "theory/12-screening-active-learning.md",
+  "line": 13,
+  "latex": "y_{ij}=f(x_{ij})+b_j+\\epsilon_{ij}",
+  "src": "lead"
+ },
+ {
+  "file": "theory/12-screening-active-learning.md",
+  "line": 17,
+  "latex": "假设零均值 GP，核矩阵 K 与独立观测噪声 $\\sigma_n^2I$，预测潜函数：",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/12-screening-active-learning.md",
+  "line": 17,
+  "latex": "\\sigma_n^2I",
+  "src": "lead"
+ },
+ {
+  "file": "theory/12-screening-active-learning.md",
+  "line": 19,
+  "latex": "$$\\mu_*=k_*^T(K+\\sigma_n^2I)^{-1}y,\\quad v_*=k_{**}-k_*^T(K+\\sigma_n^2I)^{-1}k_*.$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/12-screening-active-learning.md",
+  "line": 19,
+  "latex": "\\mu_*=k_*^T(K+\\sigma_n^2I)^{-1}y,\\quad v_*=k_{**}-k_*^T(K+\\sigma_n^2I)^{-1}k_*.",
+  "src": "lead"
+ },
+ {
+  "file": "theory/12-screening-active-learning.md",
+  "line": 21,
+  "latex": "预测新观测还需加观测噪声；实际用 Cholesky 求解避免显式逆。RBF 核 $k(x,x')=\\sigma_f^2\\exp[-\\|x-x'\\|^2/(2\\ell^2)]$，结构指纹可用适配的 Tanimoto 核。GP 不确定性依赖核与模型假设，不能自动保证 OOD 校准。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/12-screening-active-learning.md",
+  "line": 21,
+  "latex": "k(x,x')=\\sigma_f^2\\exp[-\\|x-x'\\|^2/(2\\ell^2)]",
+  "src": "lead"
+ },
+ {
+  "file": "theory/12-screening-active-learning.md",
+  "line": 25,
+  "latex": "最大化任务：UCB $a(x)=\\mu(x)+\\kappa\\sigma(x)$。Expected improvement 对高斯预测：",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/12-screening-active-learning.md",
+  "line": 25,
+  "latex": "a(x)=\\mu(x)+\\kappa\\sigma(x)",
+  "src": "lead"
+ },
+ {
+  "file": "theory/12-screening-active-learning.md",
+  "line": 27,
+  "latex": "$$EI=(\\mu-f_{best}-\\xi)\\Phi(z)+\\sigma\\phi(z),\\quad z=(\\mu-f_{best}-\\xi)/\\sigma.$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/12-screening-active-learning.md",
+  "line": 27,
+  "latex": "EI=(\\mu-f_{best}-\\xi)\\Phi(z)+\\sigma\\phi(z),\\quad z=(\\mu-f_{best}-\\xi)/\\sigma.",
+  "src": "lead"
+ },
+ {
+  "file": "theory/12-screening-active-learning.md",
+  "line": 29,
+  "latex": "$\\sigma>0$ 时成立；为零时取 $\\max(\\mu-f_{best}-\\xi,0)$。Φ/φ 为标准正态 CDF/PDF；噪声标签的 f_best 选择需审计。可探索 $EI/cost$，但不是通用最优政策。发现最优候选与降低整体误差需要不同采集目标。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/12-screening-active-learning.md",
+  "line": 29,
+  "latex": "\\sigma>0",
+  "src": "lead"
+ },
+ {
+  "file": "theory/12-screening-active-learning.md",
+  "line": 29,
+  "latex": "\\max(\\mu-f_{best}-\\xi,0)",
+  "src": "lead"
+ },
+ {
+  "file": "theory/12-screening-active-learning.md",
+  "line": 29,
+  "latex": "EI/cost",
+  "src": "lead"
+ },
+ {
+  "file": "theory/12-screening-active-learning.md",
+  "line": 33,
+  "latex": "若所有指标已变换为越大越好，候选 x 支配 y 当且仅当所有 $f_j(x)\\ge f_j(y)$ 且至少一项严格更大。Pareto 集无内部支配，但依赖候选池与不确定性。不要将缺失反萃/毒性指标设为零。可采用事先定义的约束 $D_A\\ge D_{min},D_{strip}\\le D_{max}$，再最大化 s；阈值需由工艺目标论证，而非结果后选择。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/12-screening-active-learning.md",
+  "line": 33,
+  "latex": "f_j(x)\\ge f_j(y)",
+  "src": "lead"
+ },
+ {
+  "file": "theory/12-screening-active-learning.md",
+  "line": 33,
+  "latex": "D_A\\ge D_{min},D_{strip}\\le D_{max}",
+  "src": "lead"
+ },
+ {
+  "file": "theory/12-screening-active-learning.md",
+  "line": 35,
+  "latex": "若预测 s 正态、阈值 s0，则 $P(s\\ge s_0)=1-\\Phi((s_0-\\mu_s)/\\sigma_s)$。两个约束同时满足的概率一般不等于边际概率乘积；应使用联合分布或保守界。对于未经校准的方差只能作为探索性排名。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/12-screening-active-learning.md",
+  "line": 35,
+  "latex": "P(s\\ge s_0)=1-\\Phi((s_0-\\mu_s)/\\sigma_s)",
+  "src": "lead"
+ },
+ {
+  "file": "theory/12-screening-active-learning.md",
+  "line": 39,
+  "latex": "$$y_H(x)=\\rho y_L(x)+\\delta(x)$$",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/12-screening-active-learning.md",
+  "line": 39,
+  "latex": "y_H(x)=\\rho y_L(x)+\\delta(x)",
+  "src": "lead"
+ },
+ {
+  "file": "theory/WORKED_EXAMPLES.md",
+  "line": 11,
+  "latex": "假设 logD_A=−4+2pH，logD_B=−6+3pH（不同有效斜率仅为示例）。则 $s_{A/B}=2-pH$。pH=1、2、3 时 s=1、0、−1，选择性 α=10、1、0.1。交点由 $s=0$ 求出。若实际化学计量不同，不得用简单交换自由能换算公式直接解释该反转。可证伪问题：变化是水相物种、酸交换计量、自由配体浓度还是有机相结构导致？至少两个独立条件轴和独立光谱/组成证据才能区分。参见 [T04](04-extraction-mechanisms.md)。",
+  "src": "auditor"
+ },
+ {
+  "file": "theory/WORKED_EXAMPLES.md",
+  "line": 11,
+  "latex": "s_{A/B}=2-pH",
+  "src": "lead"
+ },
+ {
+  "file": "theory/WORKED_EXAMPLES.md",
+  "line": 11,
+  "latex": "s=0",
+  "src": "lead"
+ }
+]

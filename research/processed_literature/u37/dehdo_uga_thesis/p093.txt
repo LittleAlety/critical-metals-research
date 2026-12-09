@@ -1,0 +1,78 @@
+Chapter 2 
+59 
+ 
+
+org.
+'
+Am
+UDGA
+log
+x
+logK
+D
+log
+
+
+3
+aq.
+3
+x
+org.
+Am
+'
+3
+aq.
+3
+x
+org
+aq
+3
+org.
+3
+3
+]
+[NO
+UDGA]
+[
+D
+K
+]
+[NO
+[UDGA]
+]
+[Am
+(UDGA)]
+)
+[Am(NO
+K
+
+
+
+
+
+2.3.6. Metal to ligand stoichiometry 
+Being neutral reagents, UDGAs extracts americium from nitric acid medium by the 
+reaction represented by equation 2.7.  Therefore, at constant nitrate concentration, variation 
+of log DAm with log [UDGA]org. for the extraction of Am(III) can result in a slope of x 
+according to the equation 2.10.   
+ 
+               Am+3 + 3 NO3
+- + x UDGA ⇌  Am(NO3)3.(UDGA)x                            (2.7) 
+   (2.8) 
+ 
+  (2.9) 
+ 
+Where K’ is constant at constant nitrate concentration.   
+(2.10) 
+ 
+2.3.7. Preparation of simulated HLLW 
+ 
+The simulated HLLW was prepared by the procedure described elsewhere for the 
+burn-up of 100 GWd/Te and the composition is given in table 2.3 [103]. The nitrate salt or 
+oxide of individual metal ion was dissolved in nitric acid (< 1 M) to prepare their stock 
+solutions. The concentration of metal ion in its stock solution was estimated using ICP-OES 
+and complexometric titration. Simulated HLLW was prepared by adding the appropriate 
+amount of stock solution of each metal ion together in nitric acid. The final acidity was 
+determined by standard acid-base titrations using standard NaOH and phenolphthalein 
+indicator. A potassium oxalate solution was added during the titrations to prevent 
+interferences from hydrolysable ions.  

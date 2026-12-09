@@ -1,0 +1,10 @@
+literature,metal_count,metals_list,has_full_series,source,doi_or_path,evidence,notes,independence
+Liu2022,14,"La,Ce,Pr,Nd,Sm,Eu,Gd,Tb,Dy,Ho,Er,Tm,Yb,Lu",Yes,Liu2022,10.1039/d1ra07020g,Table 2,哈尔滨工程大学高Yang团队,独立
+Flores2022,14,"Ce,Dy,Er,Eu,Gd,Ho,La,Lu,Nd,Pr,Sm,Tb,Tm,Yb",Yes,Flores2022,osti1831687_dga_extraction_chromatography,Full 14 metals,Argonne National Lab,独立
+Zhao2025,10,"Ce,Er,Eu,La,Lu,Nd,Pr,Tb,Tm,Yb",Yes,Zhao2025,scihub/zhao2025_net_branched.pdf,"La–Lu, 14 lanthanides",哈尔滨工程大学高Yang团队,同源（与Liu2022）
+Zhao2026,7,"Er,Eu,La,Lu,Nd,Pr,Yb",No,Zhao2026,scihub/zhao2026_net_dmdodga.pdf,声称14但只有7,哈尔滨工程大学高Yang团队,不合格
+Sasaki2015,7,"Er,Eu,Ho,La,Lu,Nd,Yb",No,Sasaki2015,scihub/sasaki2015_alkyl.pdf,仅7金属,Japan Atomic Energy Agency,不合格
+Gergoric2017,3,"Nd,Pr,Dy",No,Gergoric2017,已知,仅3金属,已知,已判定不合格
+Stamberga2020,10,"Er,Eu,Gd,Ho,La,Lu,Nd,Pr,Sm,Tb",No,Stamberga2020,scihub/stamberga2020_sar.pdf,lanthanide series但数据不完整,已知,已判定不合格
+Kajan2021,2,"Eu,Am",No,Kajan2021,scihub/kajan2021_fulltext.xml,仅Eu/Am,Paul Scherrer Institute,已判定不合格
+Narita2013,?,?,No,Narita2013,已知,配体固定0.1M,已知,已判定不合格

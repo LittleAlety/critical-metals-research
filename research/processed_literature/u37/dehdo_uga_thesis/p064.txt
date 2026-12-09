@@ -1,0 +1,30 @@
+ 
+ Chapter 1 
+ 
+30
+A  new process,  namely Partition of Actinides and Lanthanides with Acidic 
+extractant, Diamide, and INcinerable complexants (PALADIN)[85] process  was developed 
+by CEA, France to produce a single solvent for separating lanthanides from actinides based 
+on the reagents diamides and  HDEHP. However, in this process undesirable metal ions such 
+as Mo, Zr, Fe, Pd and to some extent Ru were also extracted due to the presence of both 
+diamide and HDEHP which make it essential to scrub the loaded organic phase for removing 
+those metal ions prior to the stripping of actinides. It was reported that tetramethylammonium 
+citrate solution was used for the scrubbing. In addition, the extractants used are also not 
+completely incinerable due to the presence of phosphorous based reagent, HDEHP. The 
+combination of neutral and acidic extractants facilitates the extraction of An(III) and Ln(III) 
+from 3-4 M nitric acid medium, and a selective stripping of An(III) into aqueous phase 
+containing DTPA by retaining the Ln(III) in organic phase.  
+ 
+1.12. Radiolytic stability of extractants 
+The solvent systems employed for the extraction of radioactive metal ions such as 
+minor actinides will be exposed to the high energy alpha, beta, and γ radiation. The Cleavage 
+of chemical bonds in the solvent results in the formation of chemically active species such as 
+free radicals and ions. Some of these species may recombine or react with other molecules 
+depending on the energy and type of radiation [86-90]. The chemically active species such as 
+free radicals, ions, and other neutral molecules which are produced as a result of interaction 
+of radiation with solvent are collectively called as degradation products. The formation and 
+presence of these degradation products alter the physico-chemical and solvent extraction 
+properties of the reagents to a significant extent [91-95]. Degradation products present in the 
+organic phase may interfere in the complex formation of extractants with the metal ions. 
+Therefore, the extraction and stripping properties of actinide metal ions may vary. Thus, the 
+degradation of solvent not only reduces the extraction efficiency, but also alters the 

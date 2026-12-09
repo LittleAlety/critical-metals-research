@@ -1,0 +1,23 @@
+{
+  "plan": "U3.2",
+  "baseline_commit": null,
+  "final_commit": null,
+  "axes": {
+    "engineering_completion": "NOT_ASSESSED",
+    "mathematical_validity": "NOT_ASSESSED",
+    "computational_verification": "NOT_ASSESSED",
+    "experimental_support": "NOT_ASSESSED",
+    "cross_family_prediction": "NOT_ASSESSED"
+  },
+  "work_packages": {
+    "U059": "PENDING",
+    "U060": "PENDING",
+    "U061": "PENDING",
+    "U062": "PENDING",
+    "U063": "PENDING",
+    "U064": "PENDING"
+  },
+  "independent_review": "PENDING",
+  "blockers": [],
+  "claims": []
+}

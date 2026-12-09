@@ -1,0 +1,27 @@
+Chapter 4 
+134 
+ 
+acid. The extraction behaviour of Am(III), Eu(III), and Sr(II) in these di-octyl-di-alkyl 
+diglycolamides in n-dodecane was studied as a function of various parameters. The extraction 
+of trivalents (Am(III) and Eu(III)) in UDGAs decreased in the order DHDODGA > 
+D2DODGA > D3DODGA. The D of trivalents in TODGA was comparable with DHDODGA. 
+However, the LOC of nitric acid and neodymium (III) increased in the order of DHDODGA 
+< TODGA < D2DODGA < D3DODGA. Among these UDGAs, D3DODGA offers several 
+advantages such as (1) high D of trivalent lanthanides and actinides from nitric acid medium 
+(>300 ~ 3-8 M HNO3) (2) low DSr(II) and thus high separation factor of americium over 
+strontium (3) high LOC and CAC of nitric acid (4) no third phase formation with neodymium 
+(III) even at the initial concentration of 600 mM from 3-4 M nitric acid medium at 298 K. 
+Therefore, the solvent 0.1 M D3DODGA/n-dodecane did not require any phase modifier. In 
+view of these, D3DODGA was studied extensively for the actinide partitioning. The 
+extraction behavior of actinides, fission products, and corrosion products was studied in a 
+solution of 0.1 M D3DODGA in n-dodecane from nitric acid as well as from fast reactor 
+high-level liquid waste. The extraction of metal ion in 0.1 M D3DODGA/n-dodecane was 
+strongly dependent on the charge to radius ratio and the distribution ratios followed the order 
+M(IV) >  M(III) >> M(VI) ~ M(II) >> M (I). Based on the Ds obtained from 3–4 M nitric 
+acid medium and simulated waste, the metal ions such as Zr(IV), Am(III), Ln(III) and Y(III) 
+could be extracted quantitatively in to 0.1 M D3DODGA/n-dodecane phase in 1–3 contacts. 
+The metal ions such as Sr(II), Pd(II), U(VI), Te(VI), Ru(III) having D between 0.1–2 could 
+also extracted in to organic phase in some contacts during counter-current extraction. The D 
+of other metal ions was negligible (~10-2). The studies revealed that the extraction behaviour 
+of various metal ions in 0.1 M D3DODGA/n-dodecane was similar to TODGA/n-dodecane 
+system. However, the exceptional difference was that D3DODGA did not require any phase 

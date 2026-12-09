@@ -1,0 +1,28 @@
+{
+  "ref_no": "B-18",
+  "doi": "10.3390/membranes15070188",
+  "title": "Third-Phase Formation in Rare Earth Element Extraction with D2EHPA: Key Factors and Impact on Liquid Membrane Extraction Performance",
+  "year": 2025,
+  "access_level": "OA_FULL",
+  "fulltext_source": "PMC12300411",
+  "fulltext_chars": 65315,
+  "has_si": true,
+  "si_status": "NOT_FETCHED",
+  "experiment_type": "MEMBRANE",
+  "ligands": [
+    {"name": "D2EHPA", "composition_status": "SINGLE_COMPOUND", "concentration": null, "smiles_if_given": null}
+  ],
+  "metals": ["La", "Ce", "Nd", "Sm", "Gd", "Tb", "Dy", "Er", "Tm", "Yb"],
+  "conditions": {"temperature": null, "phase_ratio": null, "acid": null, "pH": null, "ionic_strength": null, "equilibration_time": null, "analytical_method": null},
+  "records": [],
+  "records_count": 0,
+  "reported_form": "NONE",
+  "derived_only": false,
+  "figure_or_table": "",
+  "page": "",
+  "second_agent_checked": false,
+  "confidence": "LOW",
+  "uncertainty": "Focuses on third-phase formation and membrane extraction, not batch LLE D values",
+  "extraction_problems": ["MEMBRANE: Hollow fibre renewal liquid membrane (HFRLM) process, not batch liquid-liquid extraction", "DATA_TYPE: Third-phase formation study, not per-metal distribution coefficient", "SCOPE: Distribution coefficients mentioned but embedded in figures/images only"],
+  "notes": ""
+}

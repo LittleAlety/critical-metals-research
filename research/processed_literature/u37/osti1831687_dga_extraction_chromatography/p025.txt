@@ -1,0 +1,16 @@
+25
+the ranges of 2.369–2.375 Å and 2.50–2.54 Å, respectively. This is in excellent agreement with 
+the DFT calculations that underestimate the Dy–Oa bond lengths by 0.02–0.03 Å and yield the 
+Dy–Oe bond lengths that fall into the experimental range (Table 4). Furthermore, relative positions 
+and intensities of the first three peaks in the FT-EXAFS are similar for Dy samples with the same 
+ligands extracted from hydrochloric acid and nitric acids, signifying that chloride and nitrate 
+counterions do not participate in the inner-sphere coordination. As was suggested in the previous 
+work using TODGA as an extractant, chloride counterions assemble into a tight outer-sphere 
+aliphatic "pocket" in which they reside in equidistant positions that satisfy both attractive 
+electrostatic and repulsive steric interactions. In this work, we see enhanced features for chloride 
+compared to nitrate systems in the FT-EXAFS spectra at ~4.0 Å (r + ) with TODGA and more 
+profoundly with DMDODGA, but not so much with DEHPDGA, which is consistent with the 
+extent of steric crowding around the metal ion center. Concomitantly, there is a small, but 
+discernable difference in the Dy–Oe bond lengths that are shorter by 0.02 Å for TODGA and 
+DMDODGA in the chloride medium, likely due to repulsive interactions with nearby chloride 
+anions, but the opposite effect is found for DEHPDGA. 

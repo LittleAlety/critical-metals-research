@@ -1,0 +1,17 @@
+# U064 预注册模板（未执行）
+- Branch: R / E / I
+- Baseline commit/tree:
+- Testable hypothesis / necessary assumptions:
+- Target quantity, units, observation definition:
+- Training/validation/test source and experiment-batch separation:
+- Prior access to labels (retrospective or blind):
+- Sealed target hashes and isolation evidence:
+- Allowed inputs, feature definitions and missingness policy:
+- Model equations, parameter constraints and baselines:
+- Primary metric, effect threshold, uncertainty and multiplicity handling:
+- Shared evaluation set and coverage policy:
+- Noise model / derivative estimation / group resampling:
+- Exclusion and failure rules:
+- Reproduction command, environment, random seed:
+- Freeze timestamp, model commit, reviewer approval:
+- Unblinding rule and audit log:

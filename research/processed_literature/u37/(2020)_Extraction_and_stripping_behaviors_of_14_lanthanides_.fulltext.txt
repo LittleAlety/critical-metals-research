@@ -1,0 +1,879 @@
+===== PAGE 1 =====
+Vol.:(0123456789)
+1 3
+Journal of Radioanalytical and Nuclear Chemistry 
+https://doi.org/10.1007/s10967-020-07242-1
+Extraction and stripping behaviors of 14 lanthanides from nitric acid 
+medium by N,N’‑dimethyl‑N,N’‑dioctyl diglycolamide
+Yaoyang Liu1 · Chuang Zhao1 · Zhibin Liu1 · Yu Zhou1 · Caishan Jiao1 · Meng Zhang1 · Hongguo Hou1 · Yang Gao1   · 
+Hui He1,2 · Guoxin Tian1,2
+Received: 21 February 2020 
+© Akadémiai Kiadó, Budapest, Hungary 2020
+Abstract
+N,N’-dimethyl-N,N’-dioctyl diglycolamide (DMDODGA) in 40/60 (V/V)% 1-octanol/kerosene was used to extract 14 lan-
+thanides from nitric acid solution. The effects of the aqueous acidity, the DMDODGA concentration, and the temperature on 
+the distribution ratio of Ln(III) were investigated. The extraction equilibrium constants K and the thermodynamic parameters 
+were determined by the slope analysis method combined with Pitzer model. The IR spectra of the extracted species and pure 
+extractant were recorded and analyzed. Moreover, 0.001 mol/L nitric acid is the suitable stripping agent, and the stripping 
+efficiency of all lanthanides can reach up 90% by three times of stripping.
+Keywords  DMDODGA · Lanthanides · Solvent extraction · Stripping
+Introduction
+Efficient separation of minor actinides (MAs), fission prod-
+ucts (FPs) and other radioactive elements from the high level 
+radioactive liquid waste (HLLW) is very beneficial to the 
+final treatment and disposal of the nuclear wastes in geologi-
+cal repositories [1]. A novel class of extractants, diglycola-
+mides (DGAs), exert a tremendous fascination on hydro-
+metallurgy and HLLW separation [2–5]. DGAs comprise 
+C, H, O, N, and are environmentally-friendly extractants. 
+The structure of DGAs is shown in Fig. 1. According to the 
+alkyl substituents attached on the N atom of amide, DGAs 
+can be divided into symmetrical DGAs (R1 = R2 = R3 = R4), 
+such as N,N,N’,N’-tetraoctyl-diglycolamide (TODGA) and 
+N,N,N’,N’-tetra-2-ethylhexyl diglycolamide (TEHDGA), 
+and unsymmetric DGAs (R1 = R4, R2 = R3 or R1 = R2, 
+R3 = R4), such as N,N’-dimethyl-N,N’-dioctyl diglycolamide 
+(DMDODGA) and N,N-didodecyl-N’,N’-dioctyl diglycola-
+mide ­(D3DODGA) [6, 7]. Lanthanides are one of the main 
+constituents in HLLW. Due to their extremely high chemical 
+and physical similarity to trivalent actinides (An(III)), they 
+can be co-extracted together with An(III) from HLLW by 
+DGAs. Many publications have reported that lanthanides can 
+be effectively extracted from nitric acid medium with DGA 
+extractants, such as TODGA [8–13] and TEHDGA [14, 15]. 
+Therefore, DGAs have also become efficient extractants 
+towards lanthanides in hydrometallurgy [16–18].
+Stephen et al. first synthesized DGA compounds and stud-
+ied their extraction performance towards different metal ions 
+such as Sr(II) [19]. Sasaki et al. [20] synthesized a series of 
+DGAs with different alkyl groups attached on the amide N 
+and studied the influence of the length of alkyl substituent 
+on extraction performance of DGAs. The results showed 
+that the DGAs with shorter alkyl substituents are water-sol-
+uble, DGAs with longer alkyl groups are hydrophobic and 
+exhibit high solubility in non-polar or weak polar diluent. 
+The distribution ratio of Am(III) decreases with the increase 
+of the length of the alkyl substituents because of the steric 
+hindrance effect [21]. Rama Swami et al. [22] reported the 
+Electronic supplementary material  The online version of this 
+article (https​://doi.org/10.1007/s1096​7-020-07242​-1) contains 
+supplementary material, which is available to authorized users.
+ *	 Yang Gao 
+	
+gaoyang@hrbeu.edu.cn
+ *	 Hui He 
+	
+hehui@hrbeu.edu.cn
+1	
+Fundamental Science On Nuclear Safety and Simulation 
+Technology Laboratory, College of Nuclear Science 
+and Technology, Harbin Engineering University, Nantong 
+Street 145th, Harbin 150001, Heilongjiang Province, 
+People’s Republic of China
+2	
+China Institute of Atomic Energy, P. O. Box 275 (126), 
+Beijing 102413, People’s Republic of China
+
+===== PAGE 2 =====
+	
+Journal of Radioanalytical and Nuclear Chemistry
+1 3
+change tendency of third phase formation with the length 
+of alkyl groups of DGAs. It is indicated that DGAs with 
+longer alkyl groups are not easy to form the third phase 
+when contacting with Nd(III). Sun et al. [23] synthesized 
+DMDODGA by a five-step process, and put forward that 
+the DGAs with shorter alkyl group and longer alkyl group at 
+the same time can improve the lipophilicity of the extractant 
+while reducing the steric hindrance, the structure is benefi-
+cial to the extraction process. DMDODGA was applied to 
+the extraction of four lanthanides using chloroform as dilu-
+ent, the results showed that DMDODGA shows higher affin-
+ity toward lanthanide ions than TODGA. Our group studied 
+the extraction behavior of Nd(III), U(VI), and Re(VII) using 
+DMDODGA in n-octanol/kerosene from the nitric acid 
+medium [24, 25]. The results indicated that DMDODGA in 
+1-octnal/kerosene exhibits a better extraction ability towards 
+Nd(III) at a wide range of aqueous acidity, and research of 
+the third phase formation had carried out in corresponding 
+extraction system [24].
+In this paper, the extraction and stripping performances of 
+DMDODGA for lanthanides apart from Pm due to its natu-
+ral radioactivity, from the nitric acid aqueous system, were 
+studied in detail. The effects of nitric acid concentration, 
+DMDODGA concentration, temperature on the distribution 
+ratio of lanthanides were discussed, and the stripping agent 
+was determined. The stoichiometric numbers of complexes 
+between Ln(III) and DMDODGA, the enthalpies of extrac-
+tion, the extraction equilibrium constants were determined 
+by slope analysis method and Pitzer mode. The structures 
+of complexes of DMDODGA and La(III) and Eu(III) were 
+ensured by FT-IR.
+Experiment
+Materials
+All reagents were of analytical grade and used without fur-
+ther purification. DMDODGA was supplied by China Insti-
+tute of Atomic Energy with the purity more than 98%.
+Solvent extraction procedure
+The aqueous phase and the organic phase were preheated 
+to a specific temperature at first. All solvent extraction 
+experiments were carried out by mixing 1 mL organic phase 
+and 1 mL aqueous phase for 2 h in specific temperature, and 
+all the samples were at a constant temperature before the 
+phase separation. The equilibrium time experiments were 
+demonstrated that 2 h is sufficient for extraction equilib-
+rium. The inductively coupled plasma mass spectroscopy 
+(ICP-MS, X-II, Thermo Fisher Scientific) or inductively 
+coupled plasma atomic emission spectroscopy (ICP-AES, 
+IRIS Intrepid II XSP, Thermo Fisher Scientific) in Analysis 
+and Testing Center of Harbin Engineering University was 
+used to determine the concentrations of Ln(III) in aqueous 
+solutions. The concentration of Ln(III) in the organic phase 
+was determined by subtracting the Ln(III) concentration in 
+the raffinate from the initial aqueous Ln(III) concentration. 
+The DLn is derived from
+where subscripts aq and org denote the aqueous and organic 
+phases, respectively. [Ln3+]ini is the initial Ln(III) concen-
+tration in aqueous phase, ­[Ln3+]aq and ­[Ln3+]org represent 
+the Ln(III) concentrations in the aqueous and organic layer, 
+respectively. Vaq and Vorg denote the volumes of the aqueous 
+and the organic phases, respectively. At the same experimen-
+tal conditions, three extraction experiments were conducted, 
+and for each experiment, two aliquots of the aqueous raffi-
+nate were taken for the ICP-MS or ICP-AES measurement. 
+Therefore, each DLn in the following plots was attained by 
+averaging over 6 samples.
+Stripping experiments
+The equilibrium time experiments were demonstrated that 
+2 h is enough for stripping equilibrium. Stripping was imple-
+mented by 1 mL loaded organic and 1 mL stripping agents 
+for 2 h at 25 °C ± 1 °C in a thermostatic oscillator. ICP-MS 
+or ICP-AES was used to determine the concentrations of 
+Ln(III) in aqueous solutions. The concentration of metal ions 
+in the organic phase is obtained by subtraction. The stripping 
+efficiency of Ln(III) can be written as:
+where ­[Ln3+]*
+aq and ­[Ln3+]*
+org are the concentrations of 
+Ln(III) in the aqueous phase and initial Ln(III) concentra-
+tion in organic phase, respectively. Vaq
+* and Vorg
+* denote 
+the volumes of the aqueous phase and the organic phase in 
+stripping experiments, respectively. Similar to the DLn in 
+the extraction experiments above, stripping efficiency is the 
+average value over 6 measurement results.
+(1)
+DLn =
+[Ln3+]org
+[Ln3+]aq
+=
+Vaq([Ln3+]ini −[Ln3+]aq)
+Vorg[Ln3+]aq
+=
+[Ln3+]ini −[Ln3+]aq
+[Ln3+]aq
+(2)
+Stripping eﬃciency =
+[Ln3+]∗
+aqV∗
+aq
+[Ln3+]∗
+orgV∗
+org
+× 100% =
+[Ln3+]∗
+aq
+[Ln3+]∗
+org
+× 100%
+Fig. 1   The structure of DMDODGA
+
+===== PAGE 3 =====
+Journal of Radioanalytical and Nuclear Chemistry	
+1 3
+Infrared spectroscopy
+The IR spectra of the extracted complexes were measured by 
+the Fourier Transform Infrared Spectrometer (Spectrum 100, 
+Perkin Elmer, American). The further details were described 
+elsewhere [24].
+Results and discussion
+Effect of acid concentration on extraction of Ln(III) 
+with DMDODGA
+The extraction reaction of lanthanides with DMDODGA 
+follows the neutral extraction process [3, 16, 28], and the 
+extraction equilibrium can be described as follows:
+At 0.024 mol/L DMDODGA in 40/60 (V/V)% 1-octanol/
+kerosene, the change of DLn as a function of the ­HNO3 acid-
+ity is showed in Fig. 2. It was indicated that DLn increases 
+firstly, then gradually declines with increasing nitric acid 
+concentration, the DLn value saturates at higher ­HNO3. At 
+low nitric acid concentration, this upward trend in distribu-
+tion ratio is caused by the law of mass action and the salting 
+out effect of ­NO3
+−. As shown in Eq. (3), with the increase of 
+the aqueous acidity, the nitrate concentration also increases, 
+which prompts the extraction reaction to proceed in positive 
+direction. At high nitric acid concentration, the competition 
+effect of ­H+ plays an important role, which suppresses the 
+extraction of Ln(III) by DMDODGA [26–28]. Moreover, 
+the extractability of DMDODGA towards light lanthanides 
+is poorer than that towards heavy lanthanides at the range of 
+the studied nitric acid concentration.
+Figure 2 also indicates that the dependence of DLn on 
+the lanthanide element atomic number. It manifests that DLn 
+increases with the increase of the atomic number, which is 
+consistent with other reports [11, 18, 29, 30]. Sun et al. [23] 
+verified that the heavier lanthanide cations in chloroform 
+can be effectively extracted by DMDODGA. Compared with 
+other pure diluent systems, the n-octanol/kerosene mixed 
+diluent system can better solvate the extracted species. In 
+a 1.5 mol/L nitric acid aqueous phase system, the distribu-
+tion ratio of Nd for organic phase system of 0.024 mol/L 
+DMDODGA solved in n-octanol kerosene diluent is higher 
+than that 0.1 mol/L DMDODGA in toluene and chloroform 
+[24, 29]. Mowafy et al. [29, 30] reported the extraction abil-
+ity of Ln(III) from nitric acid medium using N,N,N’,N’-
+tetradodecyl diglycolamide (TDDGA) diluted with toluene 
+and N,N-dihexyl-N’,N’-didecyl diglycolamide ­(DHD2DGA) 
+diluted with n-dodecane, respectively, and demonstrated that 
+the extraction ability of Ln(III) is positive sequence with the 
+(3)
+Ln3+ + 3NO−
+3 + nDMDODGA ⇌Ln(NO3)3 ∙nDMDODGA
+atomic number. This behavior can be related to the hydration 
+energy of the lanthanide ions and the degree of the extractant 
+to dehydrate lanthanide ions during extraction [29].
+Effect of DMDODGA concentration on extraction 
+of Ln(III)
+To obtain the composition of the extracted species, the 
+effect of the DMDODGA concentration in 40/60 (V/V)% 
+1-octanol/kerosene on DLn was studied.
+According to Eq. (3), equilibrium constant K could be 
+expressed as:
+where [Ln(NO3)3·nDMDODGA]org and ­[DMDODGA]org are 
+the concentrations of the extracted species and free extract-
+ant in the organic phase, respectively.[Ln3+] and ­[NO3
+−] are 
+the concentrations of Ln(III) and ­NO3
+− in aqueous phase, 
+respectively. γLn
+3+, γNO3
+− and γLn(NO3)3 are the ionic activity 
+coefficients of Ln(III), ­NO3
+−, and average ionic activity coef-
+ficient of Ln(NO3)3, respectively. The correlation between 
+γLn
+3+, γNO3
+− and γLn(NO3)3 is as follows:
+(4)
+Kex =
+[Ln(NO3)3 ⋅nDMDODGA]org
+훾Ln3+훾3
+NO−
+3 [Ln3+]aq[NO−
+3 ]3
+aq[DMDODGA]n
+org
+=
+[Ln(NO3)3 ⋅nDMDODGA]org
+훾4
+Ln(NO3)3[Ln3+]aq[NO−
+3 ]3
+aq[DMDODGA]n
+org
+=
+DLn
+훾4
+Ln(NO3)3[NO−
+3 ]3
+aq[DMDODGA]n
+org
+(5)
+훾Ln3+훾3
+NO−
+3 = 훾4
+Ln(NO3)3
+Fig. 2   Effect of ­HNO3 concentration on the distribution ratios 
+of Ln(III) by DMDODGA in 40/60 (V/V)% 1-octanol/kerosene, 
+O:A = 1:1, [Ln(III)] = 3 mmol/L, [DMDODGA] = 0.024 mol/L
+
+===== PAGE 4 =====
+	
+Journal of Radioanalytical and Nuclear Chemistry
+1 3
+The average activity coefficient 훾±Ln(NO3)3 can be solved 
+by using the simplified Pitzer model in mixed electrolyte 
+solution [31–33], the equation is as follows:
+The relative parameters and calculation formulas in 
+Eq. (6) are described in Supplementary file. Some param-
+eters, such as β(0)
+MX, β(1)
+MX, need to be corrected at differ-
+ent temperatures [31]. The activity coefficients at different 
+temperatures are listed in Table 1.
+The free DMDODGA concentration ­[DMDODGA]org in 
+Eq. (3) can be obtained by:
+where ­[DMDODGA]init is the initial concentration of 
+DMDODGA, [DMDODGA·iHNO3]org is the concentration 
+of the complex of DMDODGA and ­HNO3 in the organic 
+phase, [Ln(NO3)3·nDMDODGA]org is the concentra-
+tion of the extracted specie. The complex of DMDODGA 
+with nitric acid has been proved to be DMDODGA·HNO3 
+for 3 mol/L ­HNO3 aqueous system, and the concentra-
+tion of the free ­HNO3 in the organic phase can be omit-
+ted [28]. [DMDODGA·nHNO3]org can be obtained through 
+experiments. In addition, the initial concentration of ­HNO3 
+(6)
+ln 훾±MX =1
+2|zMzX|f (I) +
+(2휈M
+휈
+)
+mX
+[
+BMX +
+(∑
+mz
+)
+CMX
+]
++
+(2휈M
+휈
+) ∑
+c
+mc
+[
+BcX +
+(∑
+mz
+)
+CcX
+]
++
+∑
+c
+mcmX
+[
+||zMzx||B
+cX + 2휈MzM
+휈
+CcX
+]
+(7)
+[DMDODGA]org = [DMDODGA]init −[DMDODGA ∙iHNO3]org
+−n[Ln(NO3)3 ∙nDMDODGA]org
+is three orders of magnitude higher than the initial metal ion 
+concentration in our studies, and [Ln(NO3)3·nDMDODGA
+]org can be omitted compared with [DMDODGA·iHNO3]org 
+in Eq. (7). Therefore, the free concentration of DMDODGA 
+could be expressed as:
+Then, the distribution ration in Eq. (4) could be written 
+as:
+Rearranging Eq. (9) in the logarithm form will give:
+According to Eq. (10), ‘n’ and extraction equilibrium 
+constant K can be obtained by the slope analysis method.
+Figure 3 shows the effect of the free DMDODGA concen-
+tration on DLn in 3 mol/L ­HNO3. It is indicated that logDLn 
+increases linearly with an increase in the logarithm of the 
+free concentration of DMDODGA. The slopes of logDLn 
+vs. ­log[DMDODGA]ini are various for different lanthanides, 
+and most slopes range from 2 to 3. The complex of La, Ce 
+and Pr with DMDODGA is Ln(NO3)3·2DMDODGA, and 
+the complex of the other lanthanides with DMDODGA is 
+Ln(NO3)3·3DMDODGA. The calculated K values accord-
+ing to the intercepts in Fig. 3 are listed in Table 1. Charge 
+density of lanthanide ion increases with decreasing ionic 
+radius, which effect stability of a lanthanide complex and 
+distribution ratio of the species in solvent extraction, so the 
+(8)
+[DMDODGA]org = [DMDODGA]init −[DMDODGAiHNO3]org
+(9)
+D = 훾4
+Ln(NO3)3Kex[NO−
+3 ]3
+aq[DMDODGA]n
+org
+(10)
+lgD = nlg[DMDODGA]org + lgKM훾4
+±Ln(NO3)3[NO−
+3 ]3
+aq
+Table 1   The stoichiometry by 
+slope analysis of lanthanides 
+extracted with DMDODGA 
+in 40/60 (V/V)% 1-octanol/
+kerosene, extraction equilibrium 
+constant at 298 K, and 
+activity coefficient at different 
+temperature
+Elements
+Stoichiometry
+T(K)
+logK (298 K)
+298
+303
+308
+313
+γLn(NO3)3
+La
+2.03
+0.95
+0.96
+0.97
+0.97
+1.95
+Ce
+2.16
+0.95
+0.96
+0.97
+0.98
+2.35
+Pr
+2.11
+0.95
+0.96
+0.97
+0.98
+2.50
+Nd
+3.09
+0.94
+0.95
+0.96
+0.97
+4.40
+Sm
+3.03
+0.95
+0.96
+0.97
+0.98
+4.87
+Eu
+2.85
+0.97
+0.97
+0.98
+0.99
+4.86
+Gd
+2.94
+0.98
+0.99
+0.99
+0.99
+4.96
+Tb
+2.86
+1.00
+1.01
+1.02
+1.02
+5.04
+Gy
+2.95
+1.02
+1.03
+1.04
+1.04
+5.32
+Ho
+3.06
+1.02
+1.03
+1.06
+1.07
+5.37
+Er
+2.91
+1.03
+1.03
+1.07
+1.08
+5.36
+Tm
+3.04
+1.04
+1.05
+1.05
+1.06
+5.61
+Yb
+2.97
+1.04
+1.05
+1.06
+1.06
+5.70
+Lu
+3.04
+1.04
+1.05
+1.05
+1.06
+5.72
+
+===== PAGE 5 =====
+Journal of Radioanalytical and Nuclear Chemistry	
+1 3
+stabilization of the complexes of heavier lanthanides with 
+DMDODGA are better than those of lighter lanthanides.
+Besides lanthanide elements themselves, the stoichio-
+metries of complexes of Ln(III) with DGAs are also closely 
+related with the nature of diluents and acid medium [34–38]. 
+Sasaki et al. [11] studied the relationship between DEu, DAm 
+and the concentration of the TODGA in different diluent 
+systems, and they found that complexes of 1:2 for metal: 
+TODGA complex are present in polar diluents, while in 
+non-polar diluents, the complexes contain three or more 
+TODGA molecules [38]. Mowafy et al. [35] studied the 
+effect of initial TEHDGA concentration in 25/75 (V/V)% 
+1-octanol/ n-dodecane on the distribution ratios of Nd(III), 
+Sm(III), and Dy(III) at 2 mol/L HCl, and the results showed 
+that Ln(III) are extracted as di-solvate (n = 2). Liu et al. [34] 
+investigated the extraction of U(VI) from 0.01 mol/L nitric 
+acid solution with TODGA, the main extracted specie is 
+­UO2(NO3)2·2TODGA, which is different from three DGA 
+molecules coordinated with U(VI) ion in 1 mol/L nitric acid.
+Effect of temperature
+In order to learn about the thermodynamic property in the 
+extraction process, the thermodynamic experiments were 
+carried out in the temperature range of 298–313 K. The 
+relationship among Gibbs energy change, enthalpy change, 
+entropy change, extraction equilibrium constant K, and tem-
+perature T was determined by Van’t Hoff equation:
+Combining with Eq. (4), the following thermodynamic 
+equation can be employed:
+(11)
+ΔG = ΔH −TΔS = −2.303RT lg K
+(12)
+lg K = lg
+D
+훾4
+Ln(NO3)3[NO−
+3 ]3
+aq[DMDODGA]n
+org
+= −
+ΔH
+2.303RT +
+ΔS
+2.303R
+where, R is the gas constant, and T denotes to the absolute 
+temperature.
+The effect of temperature on the equilibrium constant K 
+with DMDODGA in 40/60 (V/V)% 1-octanol/kerosene at 
+3.0 mol L−1 ­HNO3 is presented in Fig. 4. The results indi-
+cate that the extraction performance of metal ions decreases 
+as temperature increases, which mean the extraction pro-
+cess is exothermic. The results concur with many results 
+of the extraction of Ln(III) with various symmetrical and 
+unsymmetrical DGAs [35, 36]. The values of ΔH, ΔS, ΔG 
+determined by the slope analysis are given in Table 2. The 
+enthalpy decreases as the atomic number increases, which is 
+similar to the change trend of DLn with the atomic number. 
+Our result is similar to other reported results for the extrac-
+tion of Ln(III) with DGAs [11, 15, 16].
+Striping behaviour of Ln(III) by nitric acid
+Deionized water and various concentrations of ­HNO3 
+were applied in stripping experiments. The effect of 
+the ­HNO3 concentration on the stripping efficiencies of 
+La(III), Nd(III), Eu(III), Dy(III), Tm(III) exhibited in 
+Fig. 5. The results show that there is little difference in 
+the stripping efficiencies of La(III) and Nd(III) using dif-
+ferent stripping agents, other than 0.5 mol/L ­HNO3. As the 
+concentration of nitric acid decreases, the stripping effi-
+ciencies of Eu(III), Dy(III), Tm(III) gradually increases. 
+The stripping efficiencies of deionized water is slightly 
+lower than 0.001 mol/L nitric acid. Therefore, 0.001 mol/L 
+­HNO3 is selected as the stripping agent for the following 
+experiments.
+A range of experiments were carried out to obtain the 
+stripping efficiencies of 14 lanthanides by 0.001 mol/L 
+­HNO3, and the results are exhibited in Fig. 6. It is obvious 
+that the stripping efficient of light lanthanide elements can 
+reach more than 70% after a single stripping, but for heavy 
+Fig. 3   Effect of free DMDODGA concentration on the distribution ratios of Ln(III) by DMDODGA in 40/60 (V/V)% 1-octanol/kerosene, 
+O:A = 1:1, [Ln(III)] = 3 mmol/L, ­[HNO3] = 3 mol/L
+
+===== PAGE 6 =====
+	
+Journal of Radioanalytical and Nuclear Chemistry
+1 3
+lanthanides, the stripping efficiencies can only reach 35%, 
+which implies again that DMDODGA has better affinity 
+for heavy lanthanides. Figure 7 indicates that the relation-
+ship between the stripping efficiencies of La(III), Eu(III), 
+Dy(III), Tm(III) and the stripping times. It showed that the 
+stripping efficiencies of the four lanthanides can all reach 
+up 90% after three times of stripping. 
+IR spectra study on the extracted species
+The DMDODGA infrared spectrum was analyzed in our 
+previous study [32]. The infrared spectrum of the pure 
+DMDODGA and the organic phase loaded with La(III) 
+and Eu(III) complexes were analyzed, as shown Fig. 8. 
+For the organic phase containing La(NO3)3·2DMDODGA 
+and Eu(NO3)3·3DMDODGA, the coordinated C = O 
+Fig. 4   Effect of temperature on the extraction equilibrium constant of Ln(III) by DMDODGA (0.024 mol/L) in 40/60 (V/V)% 1-octanol/kero-
+sene, O:A = 1:1, [Ln(III)] = 3 mmol/L, ­[HNO3] = 3.0 molL, [DMDODGA] = 0.024 mol/L
+Table 2   The ΔH, ΔS, ΔG of Ln(III) extracted with DMDODGA in 
+40/60 (V/V)% 1-octano l/kerosene at different nitric acid concentra-
+tions
+Elements
+ΔH(kJ/mol)
+ΔS(J/mol K−1)
+ΔG(kJ/mol)
+La
+− 13.53
+− 10.91
+− 16.78
+Ce
+− 15.68
+− 17.10
+− 20.78
+Pr
+− 18.39
+− 18.42
+− 23.88
+Nd
+− 27.47
+− 34.08
+− 37.62
+Sm
+− 41.97
+− 45.38
+− 56.09
+Eu
+− 43.93
+− 46.43
+− 59.25
+Gd
+− 43.15
+− 47.03
+− 57.16
+Tb
+− 47.10
+− 46.61
+− 60.99
+Gy
+− 48.37
+− 48.23
+− 62.74
+Ho
+− 49.55
+− 47.66
+− 63.75
+Er
+− 56.13
+− 66.67
+− 76.00
+Tm
+− 55.52
+− 62.03
+− 74.01
+Yb
+− 56.42
+− 66.43
+− 76.21
+Lu
+− 57.64
+− 68.68
+− 78.11
+Fig. 5   Effect of nitric acid concentration on the stripping efficiencies 
+of La(III), Nd(III), Eu(III), Dy(III), Tm(III), O:A = 1:1
+Fig. 6   Effect of lanthanides atom number on the stripping efficiency 
+by nitric acid, O:A = 1:1, ­[HNO3] = 0.001 mol/L
+
+===== PAGE 7 =====
+Journal of Radioanalytical and Nuclear Chemistry	
+1 3
+absorption band is blue-shifted from the 1652 cm−1 of the 
+pure DMDODGA to 1626, 1617 cm−1, respectively. The 
+absorption bands of the ether bond are red-shifted from orig-
+inal 1121 cm−1 to 1131 cm−1. It indicates that DMDODGA 
+molecule can form tridentate complex with La(III) and 
+Eu(III) through two carbonyl groups and one ether group. 
+Kou et al. [39, 40] studied the structure of complex between 
+DMDODGA and Eu(III), and the results showed that 
+Eu(III), in the center of the complex, is surrounded by three 
+DMDODGA molecules with tridentate coordination.
+Conclusion
+The extraction and stripping performances of triva-
+lent lanthanide elements (except for Pm) form ­HNO3 by 
+DMDODGA in 40/60(v/v%) 1-octanol/kerosene were stud-
+ied. The extractability of DMDODGA increases with the 
+atomic number of lanthanides increasing. DLn increases 
+firstly, then gradually declines with increasing nitric acid 
+concentration, and saturates at higher ­HNO3. The stoichi-
+ometry of the complexes of La(III), Ce(III), Pr(III) with 
+DMDODGA is 1:2, and that of other complexes is 1:3. 
+The extraction equilibrium constant of lanthanides and 
+DMDODGA increases with the atomic number increas-
+ing; and the extraction reactions are exothermic processes. 
+0.001 mol/L ­HNO3 is the most effective stripping agent, and 
+the stripping efficiency for four lanthanides can reach 90% 
+after three times of stripping. The IR spectra of the loaded 
+organic phase further proves that DMDODGA molecule can 
+form tridentate complexes with La(III) and Eu(III) through 
+the two carbonyl groups and one ether group.
+Acknowledgements  The work was supported by Special Fund of Cen-
+tral University Basic Scientific Research Fee (GK2150260176).
+References
+	 1.	 Sood DD, Patil SK (1996) Chemistry of nuclear fuel 
+reprocessing:current status. J Radioanal Nucl Chem 203:547–573
+	 2.	 Case ME, Fox RV, Baek DL, Mincher BJ, Wai CM (2017) Extrac-
+tion behavior of selected rare earth metals from acidic chloride 
+media using tetrabutyl diglycolamide. Solvent Extr Ion Exch 
+35:496–506
+	 3.	 Xu D, Shah Z, Cui Y, Jin L, Peng X, Zhang H, Sun G (2018) 
+Recovery of rare earths from nitric acid leach solutions of phos-
+phate ores using solvent extraction with a new amide extractant 
+(TODGA). Hydrometallurgy 180:132–138
+	 4.	 Liao C, Wu S, Cheng F, Wang S, Liu Y, Zhang B, Yan C (2013) 
+Clean separation technologies of rare earth resources in China. J 
+Rare Earths 31:331–336
+	 5.	 Liu YY, Liu ZB, Zhao C, Zhou Y, Gao Y, He H (2020) Separation 
+of actinides: extraction chemistry and application of unsymmetric 
+diglycolamides. Prog Chem 32:219–229
+	 6.	 Ravi J, Venkatesan KA, Antony MP, Srinivasan TG, Vasudeva 
+Rao PR (2012) Tuning the diglycolamides for modifier-free minor 
+actinide partitioning. J Radioanal Nucl Chem 295:1283–1292
+	 7.	 Ravi J, Venkatesan KA, Antony MP, Srinivasan TG, Vasudeva 
+Rao PR (2014) Single-cycle method for partitioning of trivalent 
+actinides using completely incinerable reagents from nitric acid 
+medium. Radiochim Acta 102:599–607
+	 8.	 Modolo G, Asp H, Schreinemachers C, Vijgen H (2007) Develop-
+ment of a TODGA based process for partitioning of actinides from 
+Fig. 7   Effect of stripping times on the stripping efficiency of 
+La(III), Eu(III), Dy(III), Tm(III) by nitric acid, O:A = 1:1, 
+­[HNO3] = 0.001 mol/L
+Fig. 8   The FT-IR of extraction complex
+
+===== PAGE 8 =====
+	
+Journal of Radioanalytical and Nuclear Chemistry
+1 3
+a PUREX Raffinate Part I: batch extraction optimization studies 
+and stability tests. Solvent Extr Ion Exch 25:703–721
+	 9.	 Murakami S, Matsumiya M, Yamada T, Tsunashima K (2016) 
+Extraction of Pr(III), Nd(III), and Dy(III) from HTFSA aqueous 
+solution by TODGA/phosphonium-based ionic liquids. Solvent 
+Extr Ion Exch 34:172–187
+	10.	 Nave S, Modolo G, Madic C, Testard F (2004) Aggregation prop-
+erties of N, N, N′, N′-tetraoctyl-3-oxapentanediamide (TODGA) 
+in n-dodecane. Solvent Extr Ion Exch 22:527–551
+	11.	 Sasaki Y, Sugo Y, Suzuki S, Tachimori S (2001) The novel 
+extractants, digycolamides, for the extraction of lanthanides and 
+actinides and actinides in HNO3-n-dodcane system. Solvent Extr 
+Ion Exch 19:91–103
+	12.	 Yaita T, Herlinger AW, Thiyagarajan P, Jensen MP (2004) Influ-
+ence of extractant aggregation on the extraction of trivalent f-ele-
+ment cations by a tetraalkyldiglycolamide. Solvent Extr Ion Exch 
+22:553–571
+	13.	 Yuan H, Hong W, Zhou Y, Pu B, Gong A, Xu T, Yang Q, Li F, Qiu 
+L, Zhang W (2018) Extraction and back-extraction behaviors of 
+14 rare earth elements from sulfuric acid medium by TODGA. J 
+Rare Earths 36:642–647
+	14.	 Deepika P, Sabharwal KN, Srinivasan TG, Vasudeva Rao PR 
+(2010) Studies on the use of N, N, N´, N´-tetra(2-ethylhexyl) 
+diglycolamide (TEHDGA) for actinide partitioning. I: investiga-
+tion on third-phase formation and extraction behavior. Solvent 
+Extr Ion Exch 28:184–201
+	15.	 Deepika P, Sabharwal KN, Srinivasan TG, Vasudeva Rao PR 
+(2011) Studies on the use of N, N, N′, N′-tetra(2-ethylhexyl) digly-
+colamide (TEHDGA) for actinide partitioning II: investigation on 
+radiolytic stability. Solvent Extr Ion Exch 29:230–246
+	16.	 Cai XC, Wei B, Han JX, Li YX, Cui Y, Sun GX (2016) Solvent 
+extraction of iron(III) from hydrochloric acid solution by N, N, N′, 
+N′-tetra-2-ethylhexyldiglycolamide in different diluents. Hydro-
+metallurgy 164:1–6
+	17.	 Cui Y, Wang YQ, Pang MP, Zhang LN, Zhou HF, Dang QY, Sun 
+GX (2015) Effect of diluents on the extraction and separation of 
+Fe(III) and Cu(II) from hydrochloric acid solutions using N, N, 
+N′, N′-tetrabutyl succinamide. Hydrometallurgy 152:1–6
+	18.	 Cui Y, Yang JH, Yang GM, Xia GM, Nie Y, Sun GX (2012) Effect 
+of diluents on extraction behavior of rare earth elements with N, 
+N, N′, N′-tetrabutyl-3-oxy-glutaramide from hydrochloric acid. 
+Hydrometallurgy 121–124:16–21
+	19.	 Stephan H, Gloe K, Beger J (1991) Liquid-liquid extraction of 
+strontium with amido podands. Solvent Extr Ion Exch 9:435–458
+	20.	 Sasaki Y, Sugo Y, Morita K (2015) The effect of alkyl substitu-
+ents on actinide and lanthanide extraction by diglycolamide com-
+pounds. Solvent Extr Ion Exch 33:625–641
+	21.	 Sasaki Y, Choppin R (1996) Solvent extraction of Eu, Th, U, Np 
+and Am with N, N′-dimethyl-N, N′-dihexyl-3-oxapentanediamide 
+and its analogous compounds. Anal Sci 12:225–230
+	22.	 Rama Swami K, Venkatesan KA, Antony MP (2018) Aggrega-
+tion behavior of alkyldiglycolamides in n-dodecane medium dur-
+ing the extraction of Nd(III) and nitric acid. Ind Eng Chem Res 
+57:13490–13497
+	23.	 Sun GX, Liu M, Cui Y, Yuan ML, Yin SH (2010) Synthesis of N, 
+N′-dimethyl-N, N′-dioctyl-3-oxadiglycolamide and its extraction 
+properties for lanthanides. Solvent Extr Ion Exch 28:482–494
+	24.	 Liu YY, Gao Y, Wei Z, Zhou Y, Zhang M, Hou HG, Tian GX 
+(2018) He H (2018) Extraction behavior and third phase for-
+mation of neodymium(III) from nitric acid medium in N, 
+N′-dimethyl-N, N′-dioctyl-3-oxadiglcolamide. J Radioanal Nucl 
+Chem 318:2087–2096
+	25.	 Wei Z, Lu C, Zhou Y, Jiao CS, Zhang M, Hou HG, Gao Y, 
+Tian GX (2019) Extraction and separation performance of 
+rhenium(VII) and uranium(VI) from nitric acid medium using N, 
+N’-dimethyl-N,N’-dioctyl diglycolamide. J Radioanal Nucl Chem 
+323:875–884
+	26.	 McLachlan F, Greenough K, Geist A, McLuckie B, Modolo 
+G, Wilden A, Taylor R (2016) Nitric acid extraction into the 
+TODGA/TBP solvent. Solvent Extr Ion Exch 34:334–346
+	27.	 Ravi J, Venkatesan KA, Antony MP, Srinivasan TG, Vasudeva 
+Rao PR (2014) Feasibility of using Di-dodecyl-Di-octyl diglycola-
+mide for partitioning of minor actinides from fast reactor high-
+level liquid waste. Solvent Extr Ion Exch 32:424–436
+	28.	 Xu YB, Gao Y, Zhou Y, Fan CC, Hou HG, Zhang M (2017) 
+Extraction behavior of strontium from nitric acid medium with 
+N, N’-dimethyl-N,N’-dioctyldiglcolamide. Solvent Extr Ion Exch 
+35:507–518
+	29.	 Mowafy EA, Mohamed D (2014) Extraction behavior of triva-
+lent lanthanides from nitric acid medium by selected structurally 
+related diglycolamides as novel extractants. Sep Purif Technol 
+128:18–24
+	30.	 Mowafy EA, Mohamed D (2017) Extraction of rare earth elements 
+from nitrate solution using novel unsymmetrical diglycolamide. 
+Sep Sci Technol 52:1006–1014
+	31.	 Pitzer KS (1973) Thermodynamics of electrolytes I: theoretical 
+basis and general equations. J Phys Chem 77:268
+	32.	 Pitzer KS, Mayorga G (1973) Thermodynamics of electrolytes II: 
+activity and osmotic coefficients for strong electrolytes with one 
+or both ions univalent. J Phys Chem 77:2300–2308
+	33.	 Pitzer KS (2018) Activity Coefficients in Electrolyte Solutions. 
+CRC Press, FL, Boca Raton
+	34.	 Liu XL, Sun GX, Cai XC, Yang XF, Li YX, Sun ZM, Cui Y 
+(2015) Extraction of U(VI) with N, N, N′, N′-tetraoctyl digly-
+colamide from nitric acid solution. J Radioanal Nucl Chem 
+306:549–553
+	35.	 Mowafy EA, Mohamed D (2015) Extraction and separation of 
+Nd(III), Sm(III), Dy(III), Fe(III), Ni(II), and Cs(I) from concen-
+trated chloride solutions with N, N, N′, N′-tetra(2-ethylhexyl) 
+diglycolamide as new extractant. J Rare Earths 33:432–438
+	36.	 Mowafy EA, Aly HF (2007) Synthesis of some N, N, N′, 
+N′-tetraalkyl-3-oxa-pentane-1,5-diamide and their applications 
+in solvent extraction. Solvent Extr Ion Exch 25:205–224
+	37.	 Pathak PN, Ansari SA, Godbole SV, Dhobale AR, Manchanda VK 
+(2009) Interaction of Eu3+ with N, N, N’, N’-tetraoctyl diglycola-
+mide: a time resolved luminescence spectroscopy study. Spectro-
+chim Acta A 73:348–352
+	38.	 Sasaki Y, Masaki T, Saeki M (2007) Size selective extraction of N, 
+N, N′, N′-tetraoctyldiglycolamide and the structure of its divalent 
+metal complex. Chem Lett 36:488–489
+	39.	 Kou F, Yang SL, Qian H, Zhang LH, Beavers CM, Teat SJ, Tian 
+GX (2016) A fluorescence study on the complexation of Sm(III), 
+Eu(III) and Tb(III) with tetraalkyldiglycolamides (TRDGA) in 
+aqueous solution, in solid state, and in solvent extraction. Dalton 
+Trans 45:18484–18493
+	40.	 Kou F, Yang SL, Zhang LH, Teat SJ, Tian GX (2016) Complexa-
+tion of Ho(III) with tetraalkyl-diglycolamide in aqueous solutions 
+and a solid state compared in organic solutions of solvent extrac-
+tion. Inorg Chem Commun 71:41–44
+Publisher’s Note  Springer Nature remains neutral with regard to 
+jurisdictional claims in published maps and institutional affiliations.

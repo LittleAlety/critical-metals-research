@@ -1,0 +1,24 @@
+Chapter 6 
+164 
+ 
+further reduced the DEu(III). However, the decrease in the DEu(III) is less as compared to that 
+observed for Am(III) (figure 6.3). The influence of diluent n-dodecane on the radiolysis of 
+D3DODGA and D3DEHDGA was studied by measuring the DAm(III) in the irradiated 0.1 M 
+solutions of these UDGAs in n- dodecane. Figure 6.5 shows the variation in the DAm(III) with 
+the absorbed γ-dose. It is interesting to note that the DAm(III) was found to decrease with 
+increase of absorbed dose in these systems also. Moreover, the DAm(III) values in D3DODGA 
+and D3DEHDGA are lower when they are  irradiated along with diluent rather than in neat 
+form at a particular dose (figure 6.2 and figure 6.5). 
+This indicates that the diluent, n-dodecane enhances the radiolytic degradation of 
+D3DODGA and D3DEHDGA. A similar effect of diluent (n-dodecane) was reported in the 
+case of other DGAs also. Sugo et al.,[88,89] reported that the presence of diluent, n-dodecane 
+increases the radiolytic cleavage of TODGA due to sensitization effect, which essentially 
+arises from a charge transfer from the radical cations of n-dodecane. However, the 
+distribution ratios of 97 and 55 were observed at a high dose of 500 kGy for irradiated 0.1 M 
+D3DODGA/n-dodecane and 0.1 M D3DEHDGA/n-dodecane respectively during the 
+extraction from 4 M nitric acid medium. These values are quite high for process scale 
+separation of trivalent actinides. In addition, it is interesting to note that the DAm(III) is low in 
+the case of 0.1 M D3DEHDGA than that in 0.1 M D3DODGA at all the doses studied. This 
+may be due to the branching in alkyl groups present in D3DEHDGA. It is well- known that 
+the DGAs extract significant amount of nitric acid during the metal ion recovery from nitric 
+acid medium.  

@@ -1,0 +1,3825 @@
+{
+ "generated_by": "p00_audit.py",
+ "python": "C:\\Users\\Little Alety\\.dsh\\dsh-runtimes\\dsh-primary-runtime\\dependencies\\python\\python.exe",
+ "file_count": 263,
+ "total_bytes": 2062132,
+ "git": {
+  "blocked": [],
+  "inside_worktree": "true",
+  "remote": [
+   "origin\thttps://github.com/LittleAlety/critical-metals-research.git (fetch)",
+   "origin\thttps://github.com/LittleAlety/critical-metals-research.git (push)"
+  ],
+  "branch": "main",
+  "head": "61ff982 docs: critical metals research evidence base (v0.3)",
+  "commit_count": "1",
+  "recent20": [
+   "61ff982 docs: critical metals research evidence base (v0.3)"
+  ],
+  "branches": [
+   "* main"
+  ],
+  "dirty": [
+   " M DECISIONS.md",
+   " M EVIDENCE_LEDGER.md",
+   " M MANIFEST.sha256",
+   " M README.md",
+   "?? MASTER_RESEARCH_PLAN.md",
+   "?? datasets/audit/p00_collect.py",
+   "?? datasets/audit/push_via_api.py",
+   "?? outputs/",
+   "?? prompts/"
+  ],
+  "dirty_count": 9,
+  "tags": [],
+  "origin_main": null,
+  "head_sha": "61ff982d973222b8f2a4ea4a92d44e05d5726494",
+  "local_remote_in_sync": null
+ },
+ "docs": [
+  {
+   "path": "CHANGELOG.md",
+   "lines": 18,
+   "bytes": 2051,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "DATA_NOTICE.md",
+   "lines": 46,
+   "bytes": 2468,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "DECISIONS.md",
+   "lines": 336,
+   "bytes": 125643,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "EVIDENCE_LEDGER.md",
+   "lines": 318,
+   "bytes": 65698,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "GITHUB_INIT.md",
+   "lines": 14,
+   "bytes": 1162,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "GLOSSARY.md",
+   "lines": 32,
+   "bytes": 1962,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "MASTER_RESEARCH_PLAN.md",
+   "lines": 816,
+   "bytes": 43194,
+   "has_formula": true,
+   "has_reference_list": false,
+   "has_worked_example": true,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "PROJECT_STATE.md",
+   "lines": 93,
+   "bytes": 8493,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "README.md",
+   "lines": 59,
+   "bytes": 4470,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "RESEARCH_SCOPE.md",
+   "lines": 7,
+   "bytes": 849,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "agents/ROLE_BRIEFS.md",
+   "lines": 13,
+   "bytes": 1367,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "agents/SCHEDULE_PROMPTS.md",
+   "lines": 12,
+   "bytes": 1132,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "agents/START_PROMPT.md",
+   "lines": 34,
+   "bytes": 6573,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "chemistry/README.md",
+   "lines": 28,
+   "bytes": 1492,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "chemistry/notes/formula_readiness.md",
+   "lines": 100,
+   "bytes": 11299,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "chemistry/notes/r10_correction_audit.md",
+   "lines": 56,
+   "bytes": 3826,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "chemistry/notes/shannon_radii.md",
+   "lines": 205,
+   "bytes": 14405,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "chemistry/notes/speciation_map.md",
+   "lines": 134,
+   "bytes": 10810,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/DATASETS.md",
+   "lines": 35,
+   "bytes": 10230,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/DATA_DICTIONARY.md",
+   "lines": 27,
+   "bytes": 2572,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/CALIBER_CARD.md",
+   "lines": 67,
+   "bytes": 3219,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/D01_D02_D16_locate.md",
+   "lines": 186,
+   "bytes": 22271,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/D01_audit.md",
+   "lines": 177,
+   "bytes": 15685,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/D16_audit.md",
+   "lines": 222,
+   "bytes": 19057,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/G2_direction_A_pilot.md",
+   "lines": 124,
+   "bytes": 8092,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/G2_direction_A_prereg.md",
+   "lines": 81,
+   "bytes": 4717,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/G2_ligand_structure.md",
+   "lines": 210,
+   "bytes": 12153,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/G2_nonree_access.md",
+   "lines": 127,
+   "bytes": 8496,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/G3_condition_baseline.md",
+   "lines": 115,
+   "bytes": 7025,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/G3_confound_and_hypothesis.md",
+   "lines": 207,
+   "bytes": 11135,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/G3_leave_one_condition.md",
+   "lines": 138,
+   "bytes": 8978,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/G3_multiple_testing.md",
+   "lines": 126,
+   "bytes": 7098,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/G4_cross_condition.md",
+   "lines": 157,
+   "bytes": 9030,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/G4_data_sources.md",
+   "lines": 143,
+   "bytes": 7544,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/G4_pair_table.md",
+   "lines": 124,
+   "bytes": 6185,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/G5_d20_acid_effect.md",
+   "lines": 137,
+   "bytes": 5995,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/G5_d20_variance.md",
+   "lines": 129,
+   "bytes": 7178,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/G5_engineering_feasibility.md",
+   "lines": 131,
+   "bytes": 8643,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/G5_joint_cross_condition.md",
+   "lines": 163,
+   "bytes": 9047,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/G5_monotonicity.md",
+   "lines": 154,
+   "bytes": 8717,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/G5_r06_sensitivity.md",
+   "lines": 125,
+   "bytes": 6169,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/W10_two_axis_closure.md",
+   "lines": 165,
+   "bytes": 7427,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/W11_W15_ligand_class.md",
+   "lines": 181,
+   "bytes": 9563,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/W16_cross_class_orders.md",
+   "lines": 133,
+   "bytes": 6738,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/W17_retract_aliquat.md",
+   "lines": 165,
+   "bytes": 7993,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/W18_adjacent_pairs.md",
+   "lines": 153,
+   "bytes": 6552,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/W19_tbp_peak.md",
+   "lines": 108,
+   "bytes": 5655,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/W1_final_channel_status.md",
+   "lines": 101,
+   "bytes": 5446,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/W1_public_data_hunt.md",
+   "lines": 235,
+   "bytes": 13123,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/W20_dga_order.md",
+   "lines": 189,
+   "bytes": 8480,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/W21_donor_hypothesis.md",
+   "lines": 110,
+   "bytes": 5139,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/W22_solvent_direction.md",
+   "lines": 120,
+   "bytes": 4502,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/W23_within_paper_ligand.md",
+   "lines": 118,
+   "bytes": 5369,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/W24_two_amide_subclasses.md",
+   "lines": 152,
+   "bytes": 6891,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/W25_confound_check.md",
+   "lines": 155,
+   "bytes": 6353,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/W26_concentration.md",
+   "lines": 127,
+   "bytes": 5642,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/W27_concentration_series.md",
+   "lines": 121,
+   "bytes": 5016,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/W28_classification_validation_failed.md",
+   "lines": 165,
+   "bytes": 6615,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/W29_paper_found_dga_validated.md",
+   "lines": 143,
+   "bytes": 6285,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/W2_direction_stability.md",
+   "lines": 102,
+   "bytes": 5368,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/W2c_acid_direction.md",
+   "lines": 146,
+   "bytes": 7657,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/W30_three_classes.md",
+   "lines": 156,
+   "bytes": 7082,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/W31_five_classes.md",
+   "lines": 122,
+   "bytes": 5328,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/W32_cluster_perm.md",
+   "lines": 109,
+   "bytes": 4902,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/W33_ether_split.md",
+   "lines": 122,
+   "bytes": 5235,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/W34_hypothesis_shopping.md",
+   "lines": 145,
+   "bytes": 5323,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/W35_w33_perm.md",
+   "lines": 136,
+   "bytes": 5327,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/W36_matched_pairs.md",
+   "lines": 126,
+   "bytes": 4762,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/W37_narita_linker_control.md",
+   "lines": 140,
+   "bytes": 6332,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/W38_within_paper_pairs.md",
+   "lines": 99,
+   "bytes": 4090,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/W39_scope_check.md",
+   "lines": 112,
+   "bytes": 4228,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/W3_reject_threshold.md",
+   "lines": 99,
+   "bytes": 5054,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/W40_usability.md",
+   "lines": 156,
+   "bytes": 6014,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/W41_W42_generalization.md",
+   "lines": 149,
+   "bytes": 6627,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/W43_mechanism_probe.md",
+   "lines": 158,
+   "bytes": 6590,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/W44_literature_controlled_pairs.md",
+   "lines": 156,
+   "bytes": 8413,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/W45_odd_even_hypothesis.md",
+   "lines": 154,
+   "bytes": 6697,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/W46_parity_vs_ether.md",
+   "lines": 148,
+   "bytes": 5778,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/W47_dooda_data_blocked.md",
+   "lines": 130,
+   "bytes": 6248,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/W48_dooda_recheck.md",
+   "lines": 112,
+   "bytes": 6057,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/W49_ether_position.md",
+   "lines": 125,
+   "bytes": 5263,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/W4_cross_ligand.md",
+   "lines": 147,
+   "bytes": 6884,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/W50_true_holdout.md",
+   "lines": 146,
+   "bytes": 6093,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/W51_validation_leakage.md",
+   "lines": 110,
+   "bytes": 4298,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/W52_mw_stratification.md",
+   "lines": 135,
+   "bytes": 4711,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/W53_condition_dependence.md",
+   "lines": 138,
+   "bytes": 5731,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/W54_two_way_precision.md",
+   "lines": 141,
+   "bytes": 5952,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/W55_d24_isomer.md",
+   "lines": 174,
+   "bytes": 7216,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/W56_caliber_audit.md",
+   "lines": 118,
+   "bytes": 4757,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/W5_family_direction.md",
+   "lines": 175,
+   "bytes": 8741,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/W6_hierarchical.md",
+   "lines": 139,
+   "bytes": 7293,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/W7_cross_paper_generalization.md",
+   "lines": 139,
+   "bytes": 6621,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/W8_true_extrapolation.md",
+   "lines": 146,
+   "bytes": 6066,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/W9_threshold_sensitivity.md",
+   "lines": 126,
+   "bytes": 5654,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "datasets/audit/dedup_matrix.md",
+   "lines": 77,
+   "bytes": 6937,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "knowledge/01-extraction-basics.md",
+   "lines": 25,
+   "bytes": 1450,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "knowledge/02-distribution-selectivity.md",
+   "lines": 25,
+   "bytes": 1458,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "knowledge/03-thermodynamics.md",
+   "lines": 27,
+   "bytes": 1564,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "knowledge/04-speciation.md",
+   "lines": 27,
+   "bytes": 1615,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "knowledge/05-extractant-families.md",
+   "lines": 32,
+   "bytes": 1800,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "knowledge/06-coordination-hydration.md",
+   "lines": 27,
+   "bytes": 1614,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "knowledge/07-lanthanides.md",
+   "lines": 25,
+   "bytes": 1402,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "knowledge/08-critical-metal-pairs.md",
+   "lines": 29,
+   "bytes": 1598,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "knowledge/09-properties.md",
+   "lines": 35,
+   "bytes": 2021,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "knowledge/10-quantum-chemistry.md",
+   "lines": 27,
+   "bytes": 1827,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "knowledge/11-molecular-simulation.md",
+   "lines": 25,
+   "bytes": 1450,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "knowledge/12-experimental-methods.md",
+   "lines": 27,
+   "bytes": 1541,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "knowledge/13-data-construction.md",
+   "lines": 27,
+   "bytes": 1549,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "knowledge/14-ml-screening.md",
+   "lines": 27,
+   "bytes": 1705,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "knowledge/15-active-learning.md",
+   "lines": 27,
+   "bytes": 1557,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "knowledge/16-process-sustainability.md",
+   "lines": 25,
+   "bytes": 1224,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "knowledge/17-open-problems.md",
+   "lines": 33,
+   "bytes": 1783,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "literature/citation_matrix.md",
+   "lines": 87,
+   "bytes": 11883,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "planning/90_DAY_ROADMAP.md",
+   "lines": 16,
+   "bytes": 1974,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "planning/RESEARCH_DIRECTION_MATRIX.md",
+   "lines": 12,
+   "bytes": 1365,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "planning/TASK_QUEUE.md",
+   "lines": 47,
+   "bytes": 5930,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "prompts/P00/PROMPT.md",
+   "lines": 181,
+   "bytes": 6719,
+   "has_formula": true,
+   "has_reference_list": false,
+   "has_worked_example": true,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "prompts/P01/PROMPT.md",
+   "lines": 213,
+   "bytes": 9147,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "prompts/P02/PROMPT.md",
+   "lines": 198,
+   "bytes": 7396,
+   "has_formula": true,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "prompts/P03/PROMPT.md",
+   "lines": 271,
+   "bytes": 8693,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "references/REFERENCES.md",
+   "lines": 36,
+   "bytes": 7201,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "reports/VERDICT_SUMMARY.md",
+   "lines": 325,
+   "bytes": 16195,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "reports/W5_data_requirements.md",
+   "lines": 180,
+   "bytes": 7730,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "reports/daily/2026-11-28.md",
+   "lines": 89,
+   "bytes": 9518,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "reports/daily/2026-11-29.md",
+   "lines": 98,
+   "bytes": 11570,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "reports/decision.md",
+   "lines": 478,
+   "bytes": 26768,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "reports/gate1.md",
+   "lines": 319,
+   "bytes": 29033,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "reports/gate2.md",
+   "lines": 259,
+   "bytes": 17746,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "reports/gate3.md",
+   "lines": 240,
+   "bytes": 14414,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "reports/gate4.md",
+   "lines": 271,
+   "bytes": 16336,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "reports/lead-verification.md",
+   "lines": 62,
+   "bytes": 6190,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "reports/setup.md",
+   "lines": 74,
+   "bytes": 5927,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "reports/weekly/2026-W48.md",
+   "lines": 170,
+   "bytes": 11023,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "reviews/decision-v3.md",
+   "lines": 109,
+   "bytes": 11694,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "reviews/decision-v30.md",
+   "lines": 262,
+   "bytes": 10591,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "reviews/decision-v33.md",
+   "lines": 253,
+   "bytes": 10851,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "reviews/decision-v37.md",
+   "lines": 215,
+   "bytes": 8478,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "reviews/decision-v4.md",
+   "lines": 109,
+   "bytes": 9667,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "reviews/decision-v40.md",
+   "lines": 260,
+   "bytes": 11553,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "reviews/decision-v45.md",
+   "lines": 250,
+   "bytes": 10453,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "reviews/decision-v50.md",
+   "lines": 251,
+   "bytes": 10209,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "reviews/decision-v6.md",
+   "lines": 158,
+   "bytes": 14016,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "reviews/decision-v8.2.md",
+   "lines": 278,
+   "bytes": 14796,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "reviews/decision-v8.md",
+   "lines": 115,
+   "bytes": 10805,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "reviews/decision-v9.md",
+   "lines": 268,
+   "bytes": 10951,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "reviews/decision.md",
+   "lines": 112,
+   "bytes": 13318,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "reviews/gate1-v3.md",
+   "lines": 154,
+   "bytes": 18122,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "reviews/gate1-v4.md",
+   "lines": 57,
+   "bytes": 5839,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "reviews/gate1.md",
+   "lines": 218,
+   "bytes": 27534,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "reviews/gate2.md",
+   "lines": 85,
+   "bytes": 9551,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "reviews/gate3.md",
+   "lines": 93,
+   "bytes": 11631,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "reviews/gate4.md",
+   "lines": 96,
+   "bytes": 11032,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "standards/AGENT_TEAM_PROTOCOL.md",
+   "lines": 36,
+   "bytes": 3514,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "standards/EVIDENCE_STANDARDS.md",
+   "lines": 17,
+   "bytes": 1207,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "standards/SAFETY_AND_BUDGET.md",
+   "lines": 7,
+   "bytes": 1380,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "templates/DATA_AUDIT.md",
+   "lines": 12,
+   "bytes": 480,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "templates/HANDOFF_AND_REPORT.md",
+   "lines": 11,
+   "bytes": 470,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "templates/HYPOTHESIS_CARD.md",
+   "lines": 12,
+   "bytes": 401,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "templates/LITERATURE_NOTE.md",
+   "lines": 14,
+   "bytes": 423,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "theory/01-material-balance.md",
+   "lines": 63,
+   "bytes": 2776,
+   "has_formula": true,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "theory/02-thermodynamic-foundations.md",
+   "lines": 57,
+   "bytes": 3103,
+   "has_formula": true,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "theory/03-aqueous-speciation.md",
+   "lines": 65,
+   "bytes": 3463,
+   "has_formula": true,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "theory/04-extraction-mechanisms.md",
+   "lines": 61,
+   "bytes": 2933,
+   "has_formula": true,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "theory/05-coordination-hydration.md",
+   "lines": 59,
+   "bytes": 4399,
+   "has_formula": true,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "theory/06-molecular-properties.md",
+   "lines": 55,
+   "bytes": 3665,
+   "has_formula": true,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "theory/07-quantum-chemistry.md",
+   "lines": 61,
+   "bytes": 3953,
+   "has_formula": true,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "theory/08-statistical-mechanics-md.md",
+   "lines": 61,
+   "bytes": 3613,
+   "has_formula": true,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "theory/09-kinetics-transport.md",
+   "lines": 55,
+   "bytes": 2840,
+   "has_formula": true,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "theory/10-process.md",
+   "lines": 45,
+   "bytes": 3344,
+   "has_formula": true,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "theory/11-statistics-uncertainty.md",
+   "lines": 55,
+   "bytes": 4204,
+   "has_formula": true,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "theory/12-screening-active-learning.md",
+   "lines": 53,
+   "bytes": 3934,
+   "has_formula": true,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "theory/FORMULA_PROTOCOL.md",
+   "lines": 26,
+   "bytes": 1532,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "theory/README.md",
+   "lines": 29,
+   "bytes": 1622,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "theory/REFERENCES.md",
+   "lines": 25,
+   "bytes": 4331,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "theory/VALIDATION.md",
+   "lines": 25,
+   "bytes": 1056,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  },
+  {
+   "path": "theory/WORKED_EXAMPLES.md",
+   "lines": 39,
+   "bytes": 3409,
+   "has_formula": false,
+   "has_reference_list": false,
+   "has_worked_example": false,
+   "audit_status": "UNAUDITED"
+  }
+ ],
+ "formulas": [
+  {
+   "file": "MASTER_RESEARCH_PLAN.md",
+   "line": 271,
+   "kind": "block",
+   "latex": "S=\\sum_i w_i s_i,\\qquad 0\\le s_i\\le 5,\\qquad \\sum_i w_i=1"
+  },
+  {
+   "file": "MASTER_RESEARCH_PLAN.md",
+   "line": 412,
+   "kind": "block",
+   "latex": "D_M=\\frac{C_{M,\\mathrm{org}}}{C_{M,\\mathrm{aq}}}\\quad(\\text{平衡浓度})"
+  },
+  {
+   "file": "MASTER_RESEARCH_PLAN.md",
+   "line": 414,
+   "kind": "block",
+   "latex": "E_M=\\frac{D_M V_{\\mathrm{org}}}{D_M V_{\\mathrm{org}}+V_{\\mathrm{aq}}}\\times100\\%"
+  },
+  {
+   "file": "MASTER_RESEARCH_PLAN.md",
+   "line": 416,
+   "kind": "block",
+   "latex": "\\alpha_{A/B}=\\frac{D_A}{D_B}\\quad\\Longleftrightarrow\\quad \\log\\alpha=\\log D_A-\\log D_B"
+  },
+  {
+   "file": "MASTER_RESEARCH_PLAN.md",
+   "line": 427,
+   "kind": "block",
+   "latex": "\\sigma_s^2=\\sigma_A^2+\\sigma_B^2-2\\operatorname{Cov}(\\log D_A,\\log D_B)"
+  },
+  {
+   "file": "MASTER_RESEARCH_PLAN.md",
+   "line": 450,
+   "kind": "block",
+   "latex": "M^{z+}+jL\\rightleftharpoons ML_j^{z-jq},\\qquad \\beta_j=\\frac{a_{ML_j}}{a_M a_L^j},\\qquad a_i=\\gamma_i\\frac{c_i}{c^\\circ}"
+  },
+  {
+   "file": "MASTER_RESEARCH_PLAN.md",
+   "line": 457,
+   "kind": "block",
+   "latex": "2HL_{\\mathrm{org}}\\rightleftharpoons (HL)_{2,\\mathrm{org}},\\qquad K_{\\mathrm{dim}}=\\frac{a_{(HL)_2}}{a_{HL}^2}"
+  },
+  {
+   "file": "MASTER_RESEARCH_PLAN.md",
+   "line": 461,
+   "kind": "block",
+   "latex": "M^{3+}_{\\mathrm{aq}}+3HL_{\\mathrm{org}}\\rightleftharpoons ML_{3,\\mathrm{org}}+3H^+_{\\mathrm{aq}}"
+  },
+  {
+   "file": "MASTER_RESEARCH_PLAN.md",
+   "line": 465,
+   "kind": "block",
+   "latex": "D_M=\\frac{\\sum_i c_{M,i}^{\\mathrm{org}}}{\\sum_j c_{M,j}^{\\mathrm{aq}}}"
+  },
+  {
+   "file": "MASTER_RESEARCH_PLAN.md",
+   "line": 533,
+   "kind": "block",
+   "latex": "\\Delta G=\\Delta G_{\\mathrm{dehydration}}+\\Delta G_{\\mathrm{coordination}}+\\Delta G_{\\mathrm{reorganization}}+\\Delta G_{\\mathrm{transfer}}"
+  },
+  {
+   "file": "MASTER_RESEARCH_PLAN.md",
+   "line": 608,
+   "kind": "block",
+   "latex": "\\mathbf f(x)=[\\log\\alpha,\\ E_{\\mathrm{target}},\\ Q_{\\mathrm{loading}},\\ Q_{\\mathrm{stripping}},\\ Q_{\\mathrm{stability}}]"
+  },
+  {
+   "file": "MASTER_RESEARCH_PLAN.md",
+   "line": 777,
+   "kind": "block",
+   "latex": "\\alpha_{\\mathrm{Nd/Pr}}=\\frac{D_{\\mathrm{Nd}}}{D_{\\mathrm{Pr}}}"
+  },
+  {
+   "file": "MASTER_RESEARCH_PLAN.md",
+   "line": 454,
+   "kind": "inline",
+   "latex": "H_nL\\rightleftharpoons H^+ + H_{n-1}L^-"
+  },
+  {
+   "file": "MASTER_RESEARCH_PLAN.md",
+   "line": 467,
+   "kind": "inline",
+   "latex": "\\log D \\approx \\log K_{\\mathrm{ex}}+q\\log a_{HL}+q\\,\\mathrm{pH}+\\text{修正项}"
+  },
+  {
+   "file": "MASTER_RESEARCH_PLAN.md",
+   "line": 561,
+   "kind": "inline",
+   "latex": "\\hat y=\\hat y_{\\mathrm{phys}}+f_{\\mathrm{ML}}(x_{\\mathrm{residual}})"
+  },
+  {
+   "file": "prompts/P00/PROMPT.md",
+   "line": 59,
+   "kind": "block",
+   "latex": "` 或 LaTeX 行内） - `has_reference_list`：是否有参考文献段 - `has_worked_example`：是否有可复算的数值示例 - `duplicate_of`：与哪个文件重复（无则空） - `needs_revision`：`YES` / `NO` / `UNKNOWN` - `audit_status`：`AUDITED` / `UNAUDITED` **重点"
+  },
+  {
+   "file": "prompts/P00/PROMPT.md",
+   "line": 70,
+   "kind": "inline",
+   "latex": "..."
+  },
+  {
+   "file": "prompts/P02/PROMPT.md",
+   "line": 53,
+   "kind": "block",
+   "latex": "S=\\sum_i w_i s_i,\\qquad 0\\le s_i\\le 5,\\qquad \\sum_i w_i=1"
+  },
+  {
+   "file": "prompts/P02/PROMPT.md",
+   "line": 55,
+   "kind": "inline",
+   "latex": "s_i"
+  },
+  {
+   "file": "reports/decision.md",
+   "line": 228,
+   "kind": "inline",
+   "latex": "\\lvert\\Delta\\log D\\rvert"
+  },
+  {
+   "file": "theory/01-material-balance.md",
+   "line": 9,
+   "kind": "block",
+   "latex": "n_{M,0}=V_aC_{M,a}+V_oC_{M,o}."
+  },
+  {
+   "file": "theory/01-material-balance.md",
+   "line": 13,
+   "kind": "block",
+   "latex": "R_{MB}=100\\%\\frac{V_aC_{M,a}+V_oC_{M,o}+n_{M,other}}{n_{M,0}}."
+  },
+  {
+   "file": "theory/01-material-balance.md",
+   "line": 19,
+   "kind": "block",
+   "latex": "D_M=C_{M,o}/C_{M,a},\\quad r=V_o/V_a,\\quad e_M=\\frac{D_Mr}{1+D_Mr}."
+  },
+  {
+   "file": "theory/01-material-balance.md",
+   "line": 25,
+   "kind": "block",
+   "latex": "\\alpha_{A/B}=D_A/D_B,\\quad s_{A/B}=\\log_{10}D_A-\\log_{10}D_B."
+  },
+  {
+   "file": "theory/01-material-balance.md",
+   "line": 33,
+   "kind": "block",
+   "latex": "x_{A,o}=\\frac{n_Ae_A}{n_Ae_A+n_Be_B},\\quad F_A=\\frac{x_{A,o}}{n_A/(n_A+n_B)}."
+  },
+  {
+   "file": "theory/01-material-balance.md",
+   "line": 41,
+   "kind": "block",
+   "latex": "\\frac{\\partial e}{\\partial x}=\\ln10\\,e(1-e),\\quad \\frac{\\partial x}{\\partial e}=\\frac1{\\ln10\\,e(1-e)}."
+  },
+  {
+   "file": "theory/01-material-balance.md",
+   "line": 49,
+   "kind": "block",
+   "latex": "f_{a,N}=(1+Dr_T/N)^{-N}\\to e^{-Dr_T}."
+  },
+  {
+   "file": "theory/01-material-balance.md",
+   "line": 7,
+   "kind": "inline",
+   "latex": "V_a,V_o"
+  },
+  {
+   "file": "theory/01-material-balance.md",
+   "line": 7,
+   "kind": "inline",
+   "latex": "C_{M,a},C_{M,o}"
+  },
+  {
+   "file": "theory/01-material-balance.md",
+   "line": 7,
+   "kind": "inline",
+   "latex": "n_{M,0}"
+  },
+  {
+   "file": "theory/01-material-balance.md",
+   "line": 21,
+   "kind": "inline",
+   "latex": "为0–1分数，百分数 E=100e。由守恒直接得到"
+  },
+  {
+   "file": "theory/01-material-balance.md",
+   "line": 21,
+   "kind": "inline",
+   "latex": "C_{M,a}=n_{M,0}/(V_a+D_MV_o)"
+  },
+  {
+   "file": "theory/01-material-balance.md",
+   "line": 27,
+   "kind": "inline",
+   "latex": "s_{B/A}=-s_{A/B}"
+  },
+  {
+   "file": "theory/01-material-balance.md",
+   "line": 27,
+   "kind": "inline",
+   "latex": "\\alpha=(C_{A,o}/C_{B,o})/(C_{A,a}/C_{B,a})"
+  },
+  {
+   "file": "theory/01-material-balance.md",
+   "line": 31,
+   "kind": "inline",
+   "latex": "n_A,n_B"
+  },
+  {
+   "file": "theory/01-material-balance.md",
+   "line": 39,
+   "kind": "inline",
+   "latex": "x=\\log_{10}D"
+  },
+  {
+   "file": "theory/01-material-balance.md",
+   "line": 47,
+   "kind": "inline",
+   "latex": "r_i"
+  },
+  {
+   "file": "theory/01-material-balance.md",
+   "line": 47,
+   "kind": "inline",
+   "latex": "f_{a,N}=\\prod_i(1+Dr_i)^{-1}"
+  },
+  {
+   "file": "theory/01-material-balance.md",
+   "line": 47,
+   "kind": "inline",
+   "latex": "r_T"
+  },
+  {
+   "file": "theory/02-thermodynamic-foundations.md",
+   "line": 7,
+   "kind": "block",
+   "latex": "\\mu_i=\\mu_i^\\circ+RT\\ln a_i,\\quad \\Delta_rG=\\sum_i\\nu_i\\mu_i=\\Delta_rG^\\circ+RT\\ln Q,\\quad Q=\\prod_i a_i^{\\nu_i}."
+  },
+  {
+   "file": "theory/02-thermodynamic-foundations.md",
+   "line": 11,
+   "kind": "block",
+   "latex": "\\Delta_rG^\\circ=-RT\\ln K=-RT\\ln10\\log_{10}K."
+  },
+  {
+   "file": "theory/02-thermodynamic-foundations.md",
+   "line": 23,
+   "kind": "block",
+   "latex": "\\Delta G_{ex}^\\circ=G^\\circ(BL_n,o)+G^\\circ(A,a)-G^\\circ(AL_n,o)-G^\\circ(B,a)."
+  },
+  {
+   "file": "theory/02-thermodynamic-foundations.md",
+   "line": 27,
+   "kind": "block",
+   "latex": "\\Delta G_{ex}^\\circ\\approx RT\\ln\\alpha_{A/B}."
+  },
+  {
+   "file": "theory/02-thermodynamic-foundations.md",
+   "line": 33,
+   "kind": "block",
+   "latex": "\\Delta G_{rxn,sol}^\\circ=\\Delta G_{rxn,gas}^\\circ+\\sum_i\\nu_i\\Delta G_{solv,i}^\\circ+\\Delta G_{std}^\\circ."
+  },
+  {
+   "file": "theory/02-thermodynamic-foundations.md",
+   "line": 39,
+   "kind": "block",
+   "latex": "\\Delta G^\\circ=\\Delta H^\\circ-T\\Delta S^\\circ,\\quad \\frac{d\\ln K}{dT}=\\frac{\\Delta H^\\circ}{RT^2}."
+  },
+  {
+   "file": "theory/02-thermodynamic-foundations.md",
+   "line": 9,
+   "kind": "inline",
+   "latex": "a_i=\\gamma_i c_i/c^\\circ"
+  },
+  {
+   "file": "theory/02-thermodynamic-foundations.md",
+   "line": 17,
+   "kind": "inline",
+   "latex": "X_a\\rightleftharpoons X_o"
+  },
+  {
+   "file": "theory/02-thermodynamic-foundations.md",
+   "line": 17,
+   "kind": "inline",
+   "latex": "K_{tr}=a_{X,o}/a_{X,a}"
+  },
+  {
+   "file": "theory/02-thermodynamic-foundations.md",
+   "line": 17,
+   "kind": "inline",
+   "latex": "\\Delta G_{tr}^\\circ=\\mu_{X,o}^\\circ-\\mu_{X,a}^\\circ"
+  },
+  {
+   "file": "theory/02-thermodynamic-foundations.md",
+   "line": 17,
+   "kind": "inline",
+   "latex": "K_{tr}=(\\gamma_o/\\gamma_a)D_X"
+  },
+  {
+   "file": "theory/02-thermodynamic-foundations.md",
+   "line": 17,
+   "kind": "inline",
+   "latex": "\\tilde\\mu_i=\\mu_i+z_iF\\phi"
+  },
+  {
+   "file": "theory/02-thermodynamic-foundations.md",
+   "line": 21,
+   "kind": "inline",
+   "latex": "AL_n(o)+B(a)\\rightleftharpoons BL_n(o)+A(a)"
+  },
+  {
+   "file": "theory/02-thermodynamic-foundations.md",
+   "line": 25,
+   "kind": "inline",
+   "latex": "K_{ex}=K_B/K_A\\approx D_B/D_A"
+  },
+  {
+   "file": "theory/02-thermodynamic-foundations.md",
+   "line": 41,
+   "kind": "inline",
+   "latex": "\\ln(K_2/K_1)=-\\Delta H^\\circ/R(1/T_2-1/T_1)"
+  },
+  {
+   "file": "theory/02-thermodynamic-foundations.md",
+   "line": 41,
+   "kind": "inline",
+   "latex": "\\Delta H(T)=\\Delta H(T_0)+\\Delta C_p(T-T_0)"
+  },
+  {
+   "file": "theory/02-thermodynamic-foundations.md",
+   "line": 41,
+   "kind": "inline",
+   "latex": "\\Delta S(T)=\\Delta S(T_0)+\\Delta C_p\\ln(T/T_0)"
+  },
+  {
+   "file": "theory/03-aqueous-speciation.md",
+   "line": 13,
+   "kind": "block",
+   "latex": "f_j=\\frac{P_j h^{n-j}}{\\sum_{k=0}^nP_kh^{n-k}}."
+  },
+  {
+   "file": "theory/03-aqueous-speciation.md",
+   "line": 19,
+   "kind": "block",
+   "latex": "K_j=\\frac{a_{ML_j}}{a_{ML_{j-1}}a_L},\\quad \\beta_j=\\prod_{i=1}^jK_i."
+  },
+  {
+   "file": "theory/03-aqueous-speciation.md",
+   "line": 23,
+   "kind": "block",
+   "latex": "f_M=1/P_M,\\quad f_{ML_j}=\\beta_jl^j/P_M,\\quad \\bar n=\\partial\\ln P_M/\\partial\\ln l=\\sum_jjf_{ML_j}."
+  },
+  {
+   "file": "theory/03-aqueous-speciation.md",
+   "line": 31,
+   "kind": "block",
+   "latex": "B_M=1+\\sum_qK_q^hh^{-q}+\\sum_j\\beta_{MX_j}x^j+\\cdots,\\quad f_{M,free}=1/B_M."
+  },
+  {
+   "file": "theory/03-aqueous-speciation.md",
+   "line": 39,
+   "kind": "block",
+   "latex": "L_T=[L]+\\frac{A_TK_A[L]}{1+K_A[L]}+\\frac{B_TK_B[L]}{1+K_B[L]}."
+  },
+  {
+   "file": "theory/03-aqueous-speciation.md",
+   "line": 47,
+   "kind": "block",
+   "latex": "\\log_{10}\\gamma_i=-Az_i^2\\left(\\frac{\\sqrt I}{1+\\sqrt I}-0.3I\\right)."
+  },
+  {
+   "file": "theory/03-aqueous-speciation.md",
+   "line": 7,
+   "kind": "inline",
+   "latex": "pH=-\\log_{10}a_{H^+}"
+  },
+  {
+   "file": "theory/03-aqueous-speciation.md",
+   "line": 7,
+   "kind": "inline",
+   "latex": "K_w=a_{H^+}a_{OH^-}"
+  },
+  {
+   "file": "theory/03-aqueous-speciation.md",
+   "line": 11,
+   "kind": "inline",
+   "latex": "H_nL"
+  },
+  {
+   "file": "theory/03-aqueous-speciation.md",
+   "line": 11,
+   "kind": "inline",
+   "latex": "K_1,...,K_n"
+  },
+  {
+   "file": "theory/03-aqueous-speciation.md",
+   "line": 11,
+   "kind": "inline",
+   "latex": "h=[H^+]/c^\\circ"
+  },
+  {
+   "file": "theory/03-aqueous-speciation.md",
+   "line": 11,
+   "kind": "inline",
+   "latex": "P_j=\\prod_{i=1}^jK_i"
+  },
+  {
+   "file": "theory/03-aqueous-speciation.md",
+   "line": 11,
+   "kind": "inline",
+   "latex": "P_0=1"
+  },
+  {
+   "file": "theory/03-aqueous-speciation.md",
+   "line": 15,
+   "kind": "inline",
+   "latex": "\\sum f_j=1"
+  },
+  {
+   "file": "theory/03-aqueous-speciation.md",
+   "line": 15,
+   "kind": "inline",
+   "latex": "K_1K_2/(h^2+K_1h+K_1K_2)"
+  },
+  {
+   "file": "theory/03-aqueous-speciation.md",
+   "line": 21,
+   "kind": "inline",
+   "latex": "P_M=1+\\sum_j\\beta_j l^j"
+  },
+  {
+   "file": "theory/03-aqueous-speciation.md",
+   "line": 29,
+   "kind": "inline",
+   "latex": "M^{z+}+qH_2O\\rightleftharpoons M(OH)_q^{(z-q)+}+qH^+"
+  },
+  {
+   "file": "theory/03-aqueous-speciation.md",
+   "line": 29,
+   "kind": "inline",
+   "latex": "a_{M(OH)_q}/a_M=K_q^h/a_H^q"
+  },
+  {
+   "file": "theory/03-aqueous-speciation.md",
+   "line": 33,
+   "kind": "inline",
+   "latex": "K'_{ML}=K_{ML}f_{M,free}f_{L,free}"
+  },
+  {
+   "file": "theory/03-aqueous-speciation.md",
+   "line": 37,
+   "kind": "inline",
+   "latex": "[A]=A_T/(1+K_A[L])"
+  },
+  {
+   "file": "theory/03-aqueous-speciation.md",
+   "line": 37,
+   "kind": "inline",
+   "latex": "[B]=B_T/(1+K_B[L])"
+  },
+  {
+   "file": "theory/03-aqueous-speciation.md",
+   "line": 41,
+   "kind": "inline",
+   "latex": "T_E=\\sum_i n_{E,i}c_i"
+  },
+  {
+   "file": "theory/03-aqueous-speciation.md",
+   "line": 41,
+   "kind": "inline",
+   "latex": "\\sum_i z_ic_i=0"
+  },
+  {
+   "file": "theory/03-aqueous-speciation.md",
+   "line": 45,
+   "kind": "inline",
+   "latex": "I=\\frac12\\sum_i m_i z_i^2"
+  },
+  {
+   "file": "theory/03-aqueous-speciation.md",
+   "line": 45,
+   "kind": "inline",
+   "latex": "\\log_{10}\\gamma_i=-Az_i^2\\sqrt I"
+  },
+  {
+   "file": "theory/03-aqueous-speciation.md",
+   "line": 53,
+   "kind": "inline",
+   "latex": "M(OH)_z(s)\\rightleftharpoons M^{z+}+zOH^-"
+  },
+  {
+   "file": "theory/03-aqueous-speciation.md",
+   "line": 53,
+   "kind": "inline",
+   "latex": "K_{sp}=a_Ma_{OH}^z"
+  },
+  {
+   "file": "theory/03-aqueous-speciation.md",
+   "line": 53,
+   "kind": "inline",
+   "latex": "SI=\\log_{10}(IAP/K_{sp})"
+  },
+  {
+   "file": "theory/04-extraction-mechanisms.md",
+   "line": 9,
+   "kind": "block",
+   "latex": "M^{z+}_a+(z+m)HA_o\\rightleftharpoons MA_z(HA)_m{}_o+zH^+_a."
+  },
+  {
+   "file": "theory/04-extraction-mechanisms.md",
+   "line": 17,
+   "kind": "block",
+   "latex": "x=\\frac{2C_T}{1+\\sqrt{1+8K_dC_T}}."
+  },
+  {
+   "file": "theory/04-extraction-mechanisms.md",
+   "line": 27,
+   "kind": "block",
+   "latex": "\\log D=b+\\nu_HpH+n\\log a_L."
+  },
+  {
+   "file": "theory/04-extraction-mechanisms.md",
+   "line": 31,
+   "kind": "block",
+   "latex": "pH_{50}=(-\\log r-b-n\\log a_L)/\\nu_H."
+  },
+  {
+   "file": "theory/04-extraction-mechanisms.md",
+   "line": 39,
+   "kind": "block",
+   "latex": "\\frac{d\\log D}{dpH}=\\sum_jw_j\\nu_j,\\quad w_j=D_j/D."
+  },
+  {
+   "file": "theory/04-extraction-mechanisms.md",
+   "line": 47,
+   "kind": "block",
+   "latex": "C_{L,T}=[HA]+2[(HA)_2]+\\sum_{M,j}n_{Mj}[ML_j]_o."
+  },
+  {
+   "file": "theory/04-extraction-mechanisms.md",
+   "line": 11,
+   "kind": "inline",
+   "latex": "D_M\\approx K_cf_M[HA]^{z+m}[H^+]^{-z}"
+  },
+  {
+   "file": "theory/04-extraction-mechanisms.md",
+   "line": 15,
+   "kind": "inline",
+   "latex": "2HA\\rightleftharpoons(HA)_2"
+  },
+  {
+   "file": "theory/04-extraction-mechanisms.md",
+   "line": 15,
+   "kind": "inline",
+   "latex": "K_d=[(HA)_2]/[HA]^2"
+  },
+  {
+   "file": "theory/04-extraction-mechanisms.md",
+   "line": 15,
+   "kind": "inline",
+   "latex": "C_T=x+2K_dx^2"
+  },
+  {
+   "file": "theory/04-extraction-mechanisms.md",
+   "line": 15,
+   "kind": "inline",
+   "latex": "x=[HA]"
+  },
+  {
+   "file": "theory/04-extraction-mechanisms.md",
+   "line": 19,
+   "kind": "inline",
+   "latex": "K_d\\to0"
+  },
+  {
+   "file": "theory/04-extraction-mechanisms.md",
+   "line": 19,
+   "kind": "inline",
+   "latex": "2K_dx^2/C_T"
+  },
+  {
+   "file": "theory/04-extraction-mechanisms.md",
+   "line": 23,
+   "kind": "inline",
+   "latex": "M^{z+}_a+zX^-_a+nL_o\\rightleftharpoons MX_zL_n(o)"
+  },
+  {
+   "file": "theory/04-extraction-mechanisms.md",
+   "line": 23,
+   "kind": "inline",
+   "latex": "D_M\\approx K_cf_M[X^-]^z[L]^n"
+  },
+  {
+   "file": "theory/04-extraction-mechanisms.md",
+   "line": 23,
+   "kind": "inline",
+   "latex": "QX_o+[MX_{z+1}]^-_a\\rightleftharpoons Q[MX_{z+1}]_o+X^-_a"
+  },
+  {
+   "file": "theory/04-extraction-mechanisms.md",
+   "line": 33,
+   "kind": "inline",
+   "latex": "s_{A/B}=k(pH_{50,B}-pH_{50,A})"
+  },
+  {
+   "file": "theory/04-extraction-mechanisms.md",
+   "line": 37,
+   "kind": "inline",
+   "latex": "D=\\sum_jD_j"
+  },
+  {
+   "file": "theory/04-extraction-mechanisms.md",
+   "line": 37,
+   "kind": "inline",
+   "latex": "D_j=c_j10^{\\nu_jpH}a_L^{n_j}"
+  },
+  {
+   "file": "theory/04-extraction-mechanisms.md",
+   "line": 45,
+   "kind": "inline",
+   "latex": "S=D_{mix}/(D_{L_1}+D_{L_2})"
+  },
+  {
+   "file": "theory/04-extraction-mechanisms.md",
+   "line": 49,
+   "kind": "inline",
+   "latex": "C_{M,o}\\le C_{L,T}/n"
+  },
+  {
+   "file": "theory/05-coordination-hydration.md",
+   "line": 11,
+   "kind": "block",
+   "latex": "E_{CF}=(-0.4n_{t_{2g}}+0.6n_{e_g})\\Delta_o."
+  },
+  {
+   "file": "theory/05-coordination-hydration.md",
+   "line": 19,
+   "kind": "block",
+   "latex": "\\Delta G_{Born}=-\\frac{N_A z^2e^2}{8\\pi\\epsilon_0r}(1-\\epsilon_r^{-1})."
+  },
+  {
+   "file": "theory/05-coordination-hydration.md",
+   "line": 27,
+   "kind": "block",
+   "latex": "\\Delta G_{sub}=G_{ML,w}+k\\mu_w-G_{M,w}-G_L."
+  },
+  {
+   "file": "theory/05-coordination-hydration.md",
+   "line": 37,
+   "kind": "block",
+   "latex": "\\bar r=\\frac{1}{n}\\sum_i r_i,\\quad \\sigma_r=\\sqrt{\\frac1n\\sum_i(r_i-\\bar r)^2},\\quad \\theta_{ij}=\\arccos\\frac{\\mathbf r_i\\cdot\\mathbf r_j}{r_ir_j}."
+  },
+  {
+   "file": "theory/05-coordination-hydration.md",
+   "line": 7,
+   "kind": "inline",
+   "latex": "2S+1"
+  },
+  {
+   "file": "theory/05-coordination-hydration.md",
+   "line": 7,
+   "kind": "inline",
+   "latex": "\\langle S^2\\rangle=S(S+1)"
+  },
+  {
+   "file": "theory/05-coordination-hydration.md",
+   "line": 7,
+   "kind": "inline",
+   "latex": "S=n/2"
+  },
+  {
+   "file": "theory/05-coordination-hydration.md",
+   "line": 7,
+   "kind": "inline",
+   "latex": "\\mu=\\sqrt{n(n+2)}\\mu_B"
+  },
+  {
+   "file": "theory/05-coordination-hydration.md",
+   "line": 25,
+   "kind": "inline",
+   "latex": "[M(H_2O)_n]^{z+}+L\\rightleftharpoons[M(L)(H_2O)_{n-k}]^{z+}+kH_2O"
+  },
+  {
+   "file": "theory/05-coordination-hydration.md",
+   "line": 29,
+   "kind": "inline",
+   "latex": "\\Delta\\Delta G=\\Delta G_{sub,B}-\\Delta G_{sub,A}"
+  },
+  {
+   "file": "theory/05-coordination-hydration.md",
+   "line": 33,
+   "kind": "inline",
+   "latex": "E_{def,L}=E_L(R_{bound})-E_L(R_{free})"
+  },
+  {
+   "file": "theory/05-coordination-hydration.md",
+   "line": 33,
+   "kind": "inline",
+   "latex": "E_{int}=E_{ML}(R)-E_M(R_M)-E_L(R_L)"
+  },
+  {
+   "file": "theory/05-coordination-hydration.md",
+   "line": 33,
+   "kind": "inline",
+   "latex": "\\Delta E_{bind}=E_{int}+\\sum E_{def}"
+  },
+  {
+   "file": "theory/05-coordination-hydration.md",
+   "line": 39,
+   "kind": "inline",
+   "latex": "CN=\\sum_i[1+(r_i/r_0)^p]^{-1}"
+  },
+  {
+   "file": "theory/05-coordination-hydration.md",
+   "line": 43,
+   "kind": "inline",
+   "latex": "p_{ready}"
+  },
+  {
+   "file": "theory/05-coordination-hydration.md",
+   "line": 43,
+   "kind": "inline",
+   "latex": "\\Delta G_{prep}=-RT\\ln p_{ready}"
+  },
+  {
+   "file": "theory/05-coordination-hydration.md",
+   "line": 47,
+   "kind": "inline",
+   "latex": "Ox+ne^-\\rightleftharpoons Red"
+  },
+  {
+   "file": "theory/05-coordination-hydration.md",
+   "line": 47,
+   "kind": "inline",
+   "latex": "E=E^\\circ-(RT/nF)\\ln(a_{Red}/a_{Ox})"
+  },
+  {
+   "file": "theory/05-coordination-hydration.md",
+   "line": 47,
+   "kind": "inline",
+   "latex": "0.05916/n"
+  },
+  {
+   "file": "theory/06-molecular-properties.md",
+   "line": 9,
+   "kind": "block",
+   "latex": "D_{oct/w}=\\frac{P}{1+10^{pH-pK_a}},\\quad \\log D_{oct/w}=\\log P-\\log_{10}(1+10^{pH-pK_a})."
+  },
+  {
+   "file": "theory/06-molecular-properties.md",
+   "line": 15,
+   "kind": "block",
+   "latex": "S_{mol/L}=\\frac{S_{g/L}}{M_{g/mol}},\\quad \\log S=\\log_{10}(S_{mol/L}/1\\,\\mathrm{mol/L})."
+  },
+  {
+   "file": "theory/06-molecular-properties.md",
+   "line": 23,
+   "kind": "block",
+   "latex": "\\rho=m/V,\\quad \\eta=\\tau/\\dot\\gamma,\\quad \\nu=\\eta/\\rho."
+  },
+  {
+   "file": "theory/06-molecular-properties.md",
+   "line": 29,
+   "kind": "block",
+   "latex": "\\boldsymbol\\mu=\\sum_iq_i\\mathbf r_i,\\quad \\mu_i^{ind}=\\sum_j\\alpha_{ij}E_j,\\quad \\bar\\alpha=\\mathrm{Tr}(\\boldsymbol\\alpha)/3."
+  },
+  {
+   "file": "theory/06-molecular-properties.md",
+   "line": 33,
+   "kind": "block",
+   "latex": "\\frac{\\epsilon_r-1}{\\epsilon_r+2}=\\frac{N\\alpha_{SI}}{3\\epsilon_0}."
+  },
+  {
+   "file": "theory/06-molecular-properties.md",
+   "line": 7,
+   "kind": "inline",
+   "latex": "\\Delta G_a^\\circ=RT\\ln10\\,pK_a"
+  },
+  {
+   "file": "theory/06-molecular-properties.md",
+   "line": 7,
+   "kind": "inline",
+   "latex": "P=[HA]_{oct}/[HA]_w"
+  },
+  {
+   "file": "theory/06-molecular-properties.md",
+   "line": 7,
+   "kind": "inline",
+   "latex": "\\log P=\\log_{10}P"
+  },
+  {
+   "file": "theory/06-molecular-properties.md",
+   "line": 11,
+   "kind": "inline",
+   "latex": "D=P/(1+10^{pK_a(BH^+)-pH})"
+  },
+  {
+   "file": "theory/06-molecular-properties.md",
+   "line": 17,
+   "kind": "inline",
+   "latex": "S=S_0(1+10^{pH-pK_a})"
+  },
+  {
+   "file": "theory/06-molecular-properties.md",
+   "line": 17,
+   "kind": "inline",
+   "latex": "S=S_0(1+10^{pK_a-pH})"
+  },
+  {
+   "file": "theory/06-molecular-properties.md",
+   "line": 19,
+   "kind": "inline",
+   "latex": "D_L"
+  },
+  {
+   "file": "theory/06-molecular-properties.md",
+   "line": 19,
+   "kind": "inline",
+   "latex": "1/(1+rD_L)"
+  },
+  {
+   "file": "theory/06-molecular-properties.md",
+   "line": 25,
+   "kind": "inline",
+   "latex": "D_{diff}=k_BT/(6\\pi\\eta r_h)"
+  },
+  {
+   "file": "theory/06-molecular-properties.md",
+   "line": 31,
+   "kind": "inline",
+   "latex": "\\alpha_{vol}=\\alpha_{SI}/(4\\pi\\epsilon_0)"
+  },
+  {
+   "file": "theory/06-molecular-properties.md",
+   "line": 35,
+   "kind": "inline",
+   "latex": "n^2\\approx\\epsilon_r(\\omega)"
+  },
+  {
+   "file": "theory/06-molecular-properties.md",
+   "line": 39,
+   "kind": "inline",
+   "latex": "V=\\sum_i n_i V_i^*"
+  },
+  {
+   "file": "theory/06-molecular-properties.md",
+   "line": 39,
+   "kind": "inline",
+   "latex": "\\rho=(\\sum n_iM_i)/V"
+  },
+  {
+   "file": "theory/06-molecular-properties.md",
+   "line": 39,
+   "kind": "inline",
+   "latex": "V^E=V_m-\\sum_i x_i V_i^*"
+  },
+  {
+   "file": "theory/06-molecular-properties.md",
+   "line": 39,
+   "kind": "inline",
+   "latex": "RT\\ln\\gamma_i=\\partial(nG^E)/\\partial n_i"
+  },
+  {
+   "file": "theory/06-molecular-properties.md",
+   "line": 43,
+   "kind": "inline",
+   "latex": "T=c/(a+b-c)"
+  },
+  {
+   "file": "theory/07-quantum-chemistry.md",
+   "line": 9,
+   "kind": "block",
+   "latex": "[-\\tfrac12\\nabla^2+v_{ext}+v_H+v_{xc}]\\phi_i=\\varepsilon_i\\phi_i,\\quad \\rho(\\mathbf r)=\\sum_i f_i|\\phi_i|^2."
+  },
+  {
+   "file": "theory/07-quantum-chemistry.md",
+   "line": 15,
+   "kind": "block",
+   "latex": "\\Delta E=\\sum_i\\nu_iE_i,\\quad G=E_{elec}+E_{ZPE}+\\Delta H_{thermal}-TS."
+  },
+  {
+   "file": "theory/07-quantum-chemistry.md",
+   "line": 23,
+   "kind": "block",
+   "latex": "S_{vib}=R\\sum_j[u_j/(e^{u_j}-1)-\\ln(1-e^{-u_j})]."
+  },
+  {
+   "file": "theory/07-quantum-chemistry.md",
+   "line": 31,
+   "kind": "block",
+   "latex": "G^\\circ_{1M}-G^\\circ_{1atm}=RT\\ln(c^\\circ RT/p^\\circ)."
+  },
+  {
+   "file": "theory/07-quantum-chemistry.md",
+   "line": 37,
+   "kind": "block",
+   "latex": "G_{ens}=G_{min}-RT\\ln\\sum_i g_i e^{-(G_i-G_{min})/(RT)},\\quad p_i=\\frac{g_i e^{-(G_i-G_{min})/(RT)}}{\\sum_jg_j e^{-(G_j-G_{min})/(RT)}}."
+  },
+  {
+   "file": "theory/07-quantum-chemistry.md",
+   "line": 7,
+   "kind": "inline",
+   "latex": "\\hat H_e\\Psi=E_e\\Psi"
+  },
+  {
+   "file": "theory/07-quantum-chemistry.md",
+   "line": 17,
+   "kind": "inline",
+   "latex": "E_{ZPE}=\\frac12\\sum_jh\\nu_j"
+  },
+  {
+   "file": "theory/07-quantum-chemistry.md",
+   "line": 17,
+   "kind": "inline",
+   "latex": "\\nu_j"
+  },
+  {
+   "file": "theory/07-quantum-chemistry.md",
+   "line": 17,
+   "kind": "inline",
+   "latex": "h c\\tilde\\nu_j"
+  },
+  {
+   "file": "theory/07-quantum-chemistry.md",
+   "line": 21,
+   "kind": "inline",
+   "latex": "u=h\\nu/(k_BT)"
+  },
+  {
+   "file": "theory/07-quantum-chemistry.md",
+   "line": 29,
+   "kind": "inline",
+   "latex": "c=p/(RT)"
+  },
+  {
+   "file": "theory/07-quantum-chemistry.md",
+   "line": 33,
+   "kind": "inline",
+   "latex": "\\Delta\\nu=\\sum_i\\nu_i"
+  },
+  {
+   "file": "theory/07-quantum-chemistry.md",
+   "line": 39,
+   "kind": "inline",
+   "latex": "g_i"
+  },
+  {
+   "file": "theory/07-quantum-chemistry.md",
+   "line": 39,
+   "kind": "inline",
+   "latex": "RT\\ln2\\approx1.72"
+  },
+  {
+   "file": "theory/07-quantum-chemistry.md",
+   "line": 39,
+   "kind": "inline",
+   "latex": "\\langle X\\rangle=\\sum p_iX_i"
+  },
+  {
+   "file": "theory/07-quantum-chemistry.md",
+   "line": 43,
+   "kind": "inline",
+   "latex": "E_{int}^{CP}=E_{AB}^{AB}-E_A^{AB}-E_B^{AB}"
+  },
+  {
+   "file": "theory/07-quantum-chemistry.md",
+   "line": 45,
+   "kind": "inline",
+   "latex": "\\delta_i=\\Delta G_i^{high}-\\Delta G_i^{low}"
+  },
+  {
+   "file": "theory/07-quantum-chemistry.md",
+   "line": 49,
+   "kind": "inline",
+   "latex": "\\langle S^2\\rangle"
+  },
+  {
+   "file": "theory/08-statistical-mechanics-md.md",
+   "line": 11,
+   "kind": "block",
+   "latex": "m_i\\ddot{\\mathbf r}_i=-\\nabla_iU,\\quad U=U_{bond}+U_{angle}+U_{torsion}+U_{nb}."
+  },
+  {
+   "file": "theory/08-statistical-mechanics-md.md",
+   "line": 17,
+   "kind": "block",
+   "latex": "g_{AB}(r)=\\rho_B(r)/\\rho_B^{bulk},\\quad CN_{AB}(r_c)=4\\pi\\rho_B\\int_0^{r_c}g_{AB}(r)r^2dr."
+  },
+  {
+   "file": "theory/08-statistical-mechanics-md.md",
+   "line": 21,
+   "kind": "block",
+   "latex": "D_{diff}=\\lim_{t\\to\\infty}\\frac{\\langle|\\mathbf r(t)-\\mathbf r(0)|^2\\rangle}{6t}."
+  },
+  {
+   "file": "theory/08-statistical-mechanics-md.md",
+   "line": 27,
+   "kind": "block",
+   "latex": "F(q)=-k_BT\\ln P(q)+C."
+  },
+  {
+   "file": "theory/08-statistical-mechanics-md.md",
+   "line": 35,
+   "kind": "block",
+   "latex": "\\Delta F_{A\\to B}=-k_BT\\ln\\langle e^{-\\beta(U_B-U_A)}\\rangle_A."
+  },
+  {
+   "file": "theory/08-statistical-mechanics-md.md",
+   "line": 43,
+   "kind": "block",
+   "latex": "\\gamma=\\frac{L_z}{2}\\left[P_{zz}-\\frac{P_{xx}+P_{yy}}2\\right]."
+  },
+  {
+   "file": "theory/08-statistical-mechanics-md.md",
+   "line": 7,
+   "kind": "inline",
+   "latex": "Z=\\sum_s e^{-\\beta E_s}"
+  },
+  {
+   "file": "theory/08-statistical-mechanics-md.md",
+   "line": 7,
+   "kind": "inline",
+   "latex": "A=-k_BT\\ln Z"
+  },
+  {
+   "file": "theory/08-statistical-mechanics-md.md",
+   "line": 7,
+   "kind": "inline",
+   "latex": "\\beta=1/(k_BT)"
+  },
+  {
+   "file": "theory/08-statistical-mechanics-md.md",
+   "line": 7,
+   "kind": "inline",
+   "latex": "\\langle X\\rangle=\\sum_s p_sX_s"
+  },
+  {
+   "file": "theory/08-statistical-mechanics-md.md",
+   "line": 13,
+   "kind": "inline",
+   "latex": "4\\epsilon[(\\sigma/r)^{12}-(\\sigma/r)^6]+q_iq_j/(4\\pi\\epsilon_0r)"
+  },
+  {
+   "file": "theory/08-statistical-mechanics-md.md",
+   "line": 29,
+   "kind": "inline",
+   "latex": "w(r)=-k_BT\\ln g(r)+C"
+  },
+  {
+   "file": "theory/08-statistical-mechanics-md.md",
+   "line": 29,
+   "kind": "inline",
+   "latex": "U_i(q)=\\tfrac12k_i(q-q_i)^2"
+  },
+  {
+   "file": "theory/08-statistical-mechanics-md.md",
+   "line": 37,
+   "kind": "inline",
+   "latex": "\\Delta F=\\int_0^1\\langle\\partial U/\\partial\\lambda\\rangle_\\lambda d\\lambda"
+  },
+  {
+   "file": "theory/08-statistical-mechanics-md.md",
+   "line": 49,
+   "kind": "inline",
+   "latex": "g=1+2\\sum_{k\\ge1}\\rho_k"
+  },
+  {
+   "file": "theory/08-statistical-mechanics-md.md",
+   "line": 49,
+   "kind": "inline",
+   "latex": "N_{eff}\\approx N/g"
+  },
+  {
+   "file": "theory/08-statistical-mechanics-md.md",
+   "line": 49,
+   "kind": "inline",
+   "latex": "SE\\approx s/\\sqrt{N_{eff}}"
+  },
+  {
+   "file": "theory/09-kinetics-transport.md",
+   "line": 11,
+   "kind": "block",
+   "latex": "k=A\\exp(-E_a/RT),\\quad \\ln(k_2/k_1)=-\\frac{E_a}{R}(1/T_2-1/T_1)."
+  },
+  {
+   "file": "theory/09-kinetics-transport.md",
+   "line": 15,
+   "kind": "block",
+   "latex": "k=\\kappa\\frac{k_BT}{h}\\exp(-\\Delta G^\\ddagger/RT)."
+  },
+  {
+   "file": "theory/09-kinetics-transport.md",
+   "line": 25,
+   "kind": "block",
+   "latex": "J=k_a(C_{a,b}-C_{a,i})=k_o(C_{o,i}-C_{o,b})=K_a(C_{a,b}-C_{o,b}/D_M),"
+  },
+  {
+   "file": "theory/09-kinetics-transport.md",
+   "line": 27,
+   "kind": "block",
+   "latex": "1/K_a=1/k_a+1/(D_M k_o)."
+  },
+  {
+   "file": "theory/09-kinetics-transport.md",
+   "line": 35,
+   "kind": "block",
+   "latex": "C_a(t)-C_{a,eq}=(C_a(0)-C_{a,eq})e^{-t/\\tau},\\quad \\tau^{-1}=AK_a(1/V_a+1/(D_MV_o))."
+  },
+  {
+   "file": "theory/09-kinetics-transport.md",
+   "line": 41,
+   "kind": "block",
+   "latex": "Re=\\rho UL/\\eta,\\quad Sc=\\eta/(\\rho D_{diff}),\\quad Sh=kL/D_{diff},\\quad Da=k_{rxn}L^2/D_{diff}."
+  },
+  {
+   "file": "theory/09-kinetics-transport.md",
+   "line": 7,
+   "kind": "inline",
+   "latex": "A\\rightleftharpoons B"
+  },
+  {
+   "file": "theory/09-kinetics-transport.md",
+   "line": 7,
+   "kind": "inline",
+   "latex": "d[B]/dt=k_f[A]-k_b[B]"
+  },
+  {
+   "file": "theory/09-kinetics-transport.md",
+   "line": 7,
+   "kind": "inline",
+   "latex": "K_c=k_f/k_b"
+  },
+  {
+   "file": "theory/09-kinetics-transport.md",
+   "line": 7,
+   "kind": "inline",
+   "latex": "\\tau=(k_f+k_b)^{-1}"
+  },
+  {
+   "file": "theory/09-kinetics-transport.md",
+   "line": 21,
+   "kind": "inline",
+   "latex": "\\mathbf J=-D_{diff}\\nabla c"
+  },
+  {
+   "file": "theory/09-kinetics-transport.md",
+   "line": 21,
+   "kind": "inline",
+   "latex": "\\partial c/\\partial t=D_{diff}\\nabla^2c"
+  },
+  {
+   "file": "theory/09-kinetics-transport.md",
+   "line": 21,
+   "kind": "inline",
+   "latex": "t_D\\sim L^2/D_{diff}"
+  },
+  {
+   "file": "theory/09-kinetics-transport.md",
+   "line": 23,
+   "kind": "inline",
+   "latex": "C_{o,i}=D_M C_{a,i}"
+  },
+  {
+   "file": "theory/09-kinetics-transport.md",
+   "line": 33,
+   "kind": "inline",
+   "latex": "V_a\\dot C_a=-AJ"
+  },
+  {
+   "file": "theory/09-kinetics-transport.md",
+   "line": 33,
+   "kind": "inline",
+   "latex": "V_o\\dot C_o=AJ"
+  },
+  {
+   "file": "theory/09-kinetics-transport.md",
+   "line": 37,
+   "kind": "inline",
+   "latex": "e(t)=e_{eq}(1-e^{-t/\\tau})"
+  },
+  {
+   "file": "theory/10-process.md",
+   "line": 9,
+   "kind": "block",
+   "latex": "\\frac{x_{out}}{x_{in}}=\\frac{1}{1+\\mathcal E+\\cdots+\\mathcal E^N}=\\frac{\\mathcal E-1}{\\mathcal E^{N+1}-1}."
+  },
+  {
+   "file": "theory/10-process.md",
+   "line": 27,
+   "kind": "block",
+   "latex": "G_{mix}=RT\\sum_i n_i\\ln x_i+nG^E."
+  },
+  {
+   "file": "theory/10-process.md",
+   "line": 7,
+   "kind": "inline",
+   "latex": "y=Kx"
+  },
+  {
+   "file": "theory/10-process.md",
+   "line": 7,
+   "kind": "inline",
+   "latex": "\\mathcal E=KS/F"
+  },
+  {
+   "file": "theory/10-process.md",
+   "line": 11,
+   "kind": "inline",
+   "latex": "\\mathcal E=1"
+  },
+  {
+   "file": "theory/10-process.md",
+   "line": 11,
+   "kind": "inline",
+   "latex": "1/(N+1)"
+  },
+  {
+   "file": "theory/10-process.md",
+   "line": 13,
+   "kind": "inline",
+   "latex": "F x_{j-1}+S y_{j+1}=F x_j+S y_j"
+  },
+  {
+   "file": "theory/10-process.md",
+   "line": 13,
+   "kind": "inline",
+   "latex": "y_j=K x_j"
+  },
+  {
+   "file": "theory/10-process.md",
+   "line": 13,
+   "kind": "inline",
+   "latex": "x_0=x_{in}, y_{N+1}=0"
+  },
+  {
+   "file": "theory/10-process.md",
+   "line": 17,
+   "kind": "inline",
+   "latex": "D_{strip}=C_o/C_a"
+  },
+  {
+   "file": "theory/10-process.md",
+   "line": 17,
+   "kind": "inline",
+   "latex": "r=V_o/V_a"
+  },
+  {
+   "file": "theory/10-process.md",
+   "line": 17,
+   "kind": "inline",
+   "latex": "e_{strip}=1/(1+D_{strip}r)"
+  },
+  {
+   "file": "theory/10-process.md",
+   "line": 17,
+   "kind": "inline",
+   "latex": "R_{total}=e_{extract}e_{scrub,retained}e_{strip}e_{recovery}"
+  },
+  {
+   "file": "theory/10-process.md",
+   "line": 19,
+   "kind": "inline",
+   "latex": "m_{loss}/m_{product}"
+  },
+  {
+   "file": "theory/10-process.md",
+   "line": 19,
+   "kind": "inline",
+   "latex": "n_{H^+}=\\nu_H n_M"
+  },
+  {
+   "file": "theory/10-process.md",
+   "line": 23,
+   "kind": "inline",
+   "latex": "q=n_{M,o}/V_o"
+  },
+  {
+   "file": "theory/10-process.md",
+   "line": 23,
+   "kind": "inline",
+   "latex": "n_M/n_L"
+  },
+  {
+   "file": "theory/10-process.md",
+   "line": 23,
+   "kind": "inline",
+   "latex": "q=q_{max}Kc/(1+Kc)"
+  },
+  {
+   "file": "theory/10-process.md",
+   "line": 23,
+   "kind": "inline",
+   "latex": "q_i=q_{max}K_i c_i/(1+\\sum_jK_jc_j)"
+  },
+  {
+   "file": "theory/10-process.md",
+   "line": 29,
+   "kind": "inline",
+   "latex": "g(x)"
+  },
+  {
+   "file": "theory/10-process.md",
+   "line": 29,
+   "kind": "inline",
+   "latex": "g''(x)>0"
+  },
+  {
+   "file": "theory/10-process.md",
+   "line": 29,
+   "kind": "inline",
+   "latex": "g''=0"
+  },
+  {
+   "file": "theory/10-process.md",
+   "line": 29,
+   "kind": "inline",
+   "latex": "g''<0"
+  },
+  {
+   "file": "theory/10-process.md",
+   "line": 29,
+   "kind": "inline",
+   "latex": "g/RT=x\\ln x+(1-x)\\ln(1-x)+\\chi x(1-x)"
+  },
+  {
+   "file": "theory/10-process.md",
+   "line": 29,
+   "kind": "inline",
+   "latex": "1/x+1/(1-x)-2\\chi"
+  },
+  {
+   "file": "theory/10-process.md",
+   "line": 33,
+   "kind": "inline",
+   "latex": "PMI=m_{inputs}/m_{product}"
+  },
+  {
+   "file": "theory/10-process.md",
+   "line": 33,
+   "kind": "inline",
+   "latex": "=m_{waste}/m_{product}"
+  },
+  {
+   "file": "theory/10-process.md",
+   "line": 33,
+   "kind": "inline",
+   "latex": "\\sum_j W_j/m_{product}"
+  },
+  {
+   "file": "theory/10-process.md",
+   "line": 33,
+   "kind": "inline",
+   "latex": "\\sum c_im_i/m_{product}"
+  },
+  {
+   "file": "theory/11-statistics-uncertainty.md",
+   "line": 9,
+   "kind": "block",
+   "latex": "\\mathrm{Var}(\\log_{10}D)\\approx\\frac1{(\\ln10)^2}\\left[\\frac{\\sigma_o^2}{C_o^2}+\\frac{\\sigma_a^2}{C_a^2}-2\\frac{\\mathrm{Cov}(C_o,C_a)}{C_o C_a}\\right]."
+  },
+  {
+   "file": "theory/11-statistics-uncertainty.md",
+   "line": 17,
+   "kind": "block",
+   "latex": "\\sigma_s^2=\\sigma_A^2+\\sigma_B^2-2\\mathrm{Cov}(x_A,x_B)."
+  },
+  {
+   "file": "theory/11-statistics-uncertainty.md",
+   "line": 31,
+   "kind": "block",
+   "latex": "MAE=\\frac1n\\sum|y_i-\\hat y_i|,\\quad RMSE=\\sqrt{\\frac1n\\sum(y_i-\\hat y_i)^2},\\quad R^2=1-\\frac{\\sum(y_i-\\hat y_i)^2}{\\sum(y_i-\\bar y)^2}."
+  },
+  {
+   "file": "theory/11-statistics-uncertainty.md",
+   "line": 7,
+   "kind": "inline",
+   "latex": "y=f(\\mathbf x)"
+  },
+  {
+   "file": "theory/11-statistics-uncertainty.md",
+   "line": 7,
+   "kind": "inline",
+   "latex": "\\mathrm{Var}(y)\\approx\\nabla f^T\\Sigma\\nabla f"
+  },
+  {
+   "file": "theory/11-statistics-uncertainty.md",
+   "line": 7,
+   "kind": "inline",
+   "latex": "D=C_o/C_a"
+  },
+  {
+   "file": "theory/11-statistics-uncertainty.md",
+   "line": 15,
+   "kind": "inline",
+   "latex": "x_A=\\log D_A,x_B=\\log D_B"
+  },
+  {
+   "file": "theory/11-statistics-uncertainty.md",
+   "line": 15,
+   "kind": "inline",
+   "latex": "s=x_A-x_B"
+  },
+  {
+   "file": "theory/11-statistics-uncertainty.md",
+   "line": 19,
+   "kind": "inline",
+   "latex": "RT\\ln10\\,\\sigma_s"
+  },
+  {
+   "file": "theory/11-statistics-uncertainty.md",
+   "line": 23,
+   "kind": "inline",
+   "latex": "\\bar x=n^{-1}\\sum x_i"
+  },
+  {
+   "file": "theory/11-statistics-uncertainty.md",
+   "line": 23,
+   "kind": "inline",
+   "latex": "s^2=\\sum(x_i-\\bar x)^2/(n-1)"
+  },
+  {
+   "file": "theory/11-statistics-uncertainty.md",
+   "line": 23,
+   "kind": "inline",
+   "latex": "SE=s/\\sqrt n"
+  },
+  {
+   "file": "theory/11-statistics-uncertainty.md",
+   "line": 23,
+   "kind": "inline",
+   "latex": "\\bar x\\pm t_{1-\\alpha/2,n-1}SE"
+  },
+  {
+   "file": "theory/11-statistics-uncertainty.md",
+   "line": 27,
+   "kind": "inline",
+   "latex": "C_a<L_a"
+  },
+  {
+   "file": "theory/11-statistics-uncertainty.md",
+   "line": 27,
+   "kind": "inline",
+   "latex": "C_o"
+  },
+  {
+   "file": "theory/11-statistics-uncertainty.md",
+   "line": 27,
+   "kind": "inline",
+   "latex": "D>C_o/L_a"
+  },
+  {
+   "file": "theory/11-statistics-uncertainty.md",
+   "line": 27,
+   "kind": "inline",
+   "latex": "C_o<L_o"
+  },
+  {
+   "file": "theory/11-statistics-uncertainty.md",
+   "line": 27,
+   "kind": "inline",
+   "latex": "x_A\\in[l_A,u_A],x_B\\in[l_B,u_B]"
+  },
+  {
+   "file": "theory/11-statistics-uncertainty.md",
+   "line": 27,
+   "kind": "inline",
+   "latex": "s\\in[l_A-u_B,u_A-l_B]"
+  },
+  {
+   "file": "theory/11-statistics-uncertainty.md",
+   "line": 37,
+   "kind": "inline",
+   "latex": "\\tau_b=(C-D)/\\sqrt{(C+D+T_x)(C+D+T_y)}"
+  },
+  {
+   "file": "theory/11-statistics-uncertainty.md",
+   "line": 37,
+   "kind": "inline",
+   "latex": "=|S_k^{pred}\\cap S_k^{true}|/k"
+  },
+  {
+   "file": "theory/11-statistics-uncertainty.md",
+   "line": 39,
+   "kind": "inline",
+   "latex": "r=\\max_{i\\in P}y_i-y_{\\hat i}"
+  },
+  {
+   "file": "theory/11-statistics-uncertainty.md",
+   "line": 39,
+   "kind": "inline",
+   "latex": "=\\max_{P}y-\\max_{S_k^{pred}}y"
+  },
+  {
+   "file": "theory/11-statistics-uncertainty.md",
+   "line": 43,
+   "kind": "inline",
+   "latex": "r_i=|y_i-\\hat y_i|"
+  },
+  {
+   "file": "theory/11-statistics-uncertainty.md",
+   "line": 43,
+   "kind": "inline",
+   "latex": "\\lceil(n_{cal}+1)(1-\\alpha)\\rceil"
+  },
+  {
+   "file": "theory/11-statistics-uncertainty.md",
+   "line": 43,
+   "kind": "inline",
+   "latex": "[\\hat y-q,\\hat y+q]"
+  },
+  {
+   "file": "theory/11-statistics-uncertainty.md",
+   "line": 43,
+   "kind": "inline",
+   "latex": "n^{-1}\\sum\\mathbf1(y_i\\in I_i)"
+  },
+  {
+   "file": "theory/12-screening-active-learning.md",
+   "line": 19,
+   "kind": "block",
+   "latex": "\\mu_*=k_*^T(K+\\sigma_n^2I)^{-1}y,\\quad v_*=k_{**}-k_*^T(K+\\sigma_n^2I)^{-1}k_*."
+  },
+  {
+   "file": "theory/12-screening-active-learning.md",
+   "line": 27,
+   "kind": "block",
+   "latex": "EI=(\\mu-f_{best}-\\xi)\\Phi(z)+\\sigma\\phi(z),\\quad z=(\\mu-f_{best}-\\xi)/\\sigma."
+  },
+  {
+   "file": "theory/12-screening-active-learning.md",
+   "line": 39,
+   "kind": "block",
+   "latex": "y_H(x)=\\rho y_L(x)+\\delta(x)"
+  },
+  {
+   "file": "theory/12-screening-active-learning.md",
+   "line": 7,
+   "kind": "inline",
+   "latex": "s_{AB}=y_A-y_B"
+  },
+  {
+   "file": "theory/12-screening-active-learning.md",
+   "line": 7,
+   "kind": "inline",
+   "latex": "s_{BA}=-s_{AB}"
+  },
+  {
+   "file": "theory/12-screening-active-learning.md",
+   "line": 7,
+   "kind": "inline",
+   "latex": "s_{AB}+s_{BC}=s_{AC}"
+  },
+  {
+   "file": "theory/12-screening-active-learning.md",
+   "line": 7,
+   "kind": "inline",
+   "latex": "f(A,B)-f(B,A)"
+  },
+  {
+   "file": "theory/12-screening-active-learning.md",
+   "line": 9,
+   "kind": "inline",
+   "latex": "y=f(metal,ligand,condition)"
+  },
+  {
+   "file": "theory/12-screening-active-learning.md",
+   "line": 9,
+   "kind": "inline",
+   "latex": "y=y_{phys}+\\delta_{ML}"
+  },
+  {
+   "file": "theory/12-screening-active-learning.md",
+   "line": 9,
+   "kind": "inline",
+   "latex": "y=b+\\nu_H pH+n\\log a_L"
+  },
+  {
+   "file": "theory/12-screening-active-learning.md",
+   "line": 13,
+   "kind": "inline",
+   "latex": "\\min_w\\sum_i(y_i-x_i^Tw)^2+\\lambda\\|w\\|_2^2"
+  },
+  {
+   "file": "theory/12-screening-active-learning.md",
+   "line": 13,
+   "kind": "inline",
+   "latex": "\\sum_i(y_i-\\hat y_i)^2/\\sigma_i^2"
+  },
+  {
+   "file": "theory/12-screening-active-learning.md",
+   "line": 13,
+   "kind": "inline",
+   "latex": "y_{ij}=f(x_{ij})+b_j+\\epsilon_{ij}"
+  },
+  {
+   "file": "theory/12-screening-active-learning.md",
+   "line": 17,
+   "kind": "inline",
+   "latex": "\\sigma_n^2I"
+  },
+  {
+   "file": "theory/12-screening-active-learning.md",
+   "line": 21,
+   "kind": "inline",
+   "latex": "k(x,x')=\\sigma_f^2\\exp[-\\|x-x'\\|^2/(2\\ell^2)]"
+  },
+  {
+   "file": "theory/12-screening-active-learning.md",
+   "line": 25,
+   "kind": "inline",
+   "latex": "a(x)=\\mu(x)+\\kappa\\sigma(x)"
+  },
+  {
+   "file": "theory/12-screening-active-learning.md",
+   "line": 29,
+   "kind": "inline",
+   "latex": "\\sigma>0"
+  },
+  {
+   "file": "theory/12-screening-active-learning.md",
+   "line": 29,
+   "kind": "inline",
+   "latex": "\\max(\\mu-f_{best}-\\xi,0)"
+  },
+  {
+   "file": "theory/12-screening-active-learning.md",
+   "line": 29,
+   "kind": "inline",
+   "latex": "EI/cost"
+  },
+  {
+   "file": "theory/12-screening-active-learning.md",
+   "line": 33,
+   "kind": "inline",
+   "latex": "f_j(x)\\ge f_j(y)"
+  },
+  {
+   "file": "theory/12-screening-active-learning.md",
+   "line": 33,
+   "kind": "inline",
+   "latex": "D_A\\ge D_{min},D_{strip}\\le D_{max}"
+  },
+  {
+   "file": "theory/12-screening-active-learning.md",
+   "line": 35,
+   "kind": "inline",
+   "latex": "P(s\\ge s_0)=1-\\Phi((s_0-\\mu_s)/\\sigma_s)"
+  },
+  {
+   "file": "theory/WORKED_EXAMPLES.md",
+   "line": 11,
+   "kind": "inline",
+   "latex": "s_{A/B}=2-pH"
+  },
+  {
+   "file": "theory/WORKED_EXAMPLES.md",
+   "line": 11,
+   "kind": "inline",
+   "latex": "s=0"
+  }
+ ],
+ "data": [
+  {
+   "path": "agents/toolProbe.2026-11-27.json",
+   "bytes": 3929,
+   "format": "json",
+   "rows_or_records": "未解析",
+   "location_hint": "UNKNOWN",
+   "has_provenance": "UNKNOWN",
+   "redistributable": "UNKNOWN"
+  },
+  {
+   "path": "outputs/p00/p00_raw_data.json",
+   "bytes": 75130,
+   "format": "json",
+   "rows_or_records": "未解析",
+   "location_hint": "RAW_EXPERIMENT_OR_THIRDPARTY",
+   "has_provenance": "UNKNOWN",
+   "redistributable": "UNKNOWN"
+  }
+ ],
+ "deps": {
+  "per_file": {
+   "datasets/audit/check_w37.py": [
+    "openpyxl",
+    "os"
+   ],
+   "datasets/audit/check_w40_loro_detail.py": [
+    "openpyxl",
+    "os"
+   ],
+   "datasets/audit/check_w40_ref_dist.py": [
+    "openpyxl",
+    "os"
+   ],
+   "datasets/audit/check_w50.py": [
+    "openpyxl",
+    "os"
+   ],
+   "datasets/audit/check_w50_full.py": [
+    "openpyxl",
+    "os"
+   ],
+   "datasets/audit/d01_stats.py": [
+    "collections",
+    "csv",
+    "os",
+    "statistics",
+    "sys"
+   ],
+   "datasets/audit/d16_stats.py": [
+    "collections",
+    "csv",
+    "hashlib",
+    "itertools",
+    "openpyxl",
+    "os",
+    "statistics",
+    "sys"
+   ],
+   "datasets/audit/g2_direction_a_pilot.py": [
+    "collections",
+    "math",
+    "numpy",
+    "openpyxl",
+    "os",
+    "statistics"
+   ],
+   "datasets/audit/g2_direction_perm.py": [
+    "math",
+    "numpy",
+    "openpyxl",
+    "os"
+   ],
+   "datasets/audit/g2_direction_test.py": [
+    "collections",
+    "math",
+    "numpy",
+    "openpyxl",
+    "os",
+    "statistics"
+   ],
+   "datasets/audit/g2_direction_vs_magnitude.py": [
+    "collections",
+    "numpy",
+    "openpyxl",
+    "os",
+    "statistics"
+   ],
+   "datasets/audit/g2_ligand_confound.py": [
+    "collections",
+    "numpy",
+    "openpyxl",
+    "os",
+    "statistics"
+   ],
+   "datasets/audit/g2_ligand_loo.py": [
+    "collections",
+    "itertools",
+    "numpy",
+    "openpyxl",
+    "os",
+    "statistics",
+    "sys"
+   ],
+   "datasets/audit/g2_ligand_perm.py": [
+    "collections",
+    "numpy",
+    "openpyxl",
+    "os",
+    "statistics"
+   ],
+   "datasets/audit/g2_ligand_structure.py": [
+    "ast",
+    "collections",
+    "csv",
+    "itertools",
+    "numpy",
+    "openpyxl",
+    "os",
+    "statistics",
+    "sys"
+   ],
+   "datasets/audit/g3_condition_baseline.py": [
+    "collections",
+    "numpy",
+    "openpyxl",
+    "os",
+    "statistics"
+   ],
+   "datasets/audit/g3_effect_hypothesis.py": [
+    "collections",
+    "itertools",
+    "numpy",
+    "openpyxl",
+    "os",
+    "statistics"
+   ],
+   "datasets/audit/g3_leave_one_condition.py": [
+    "collections",
+    "numpy",
+    "openpyxl",
+    "os",
+    "statistics"
+   ],
+   "datasets/audit/g3_multiple_testing.py": [
+    "collections",
+    "math",
+    "numpy",
+    "openpyxl",
+    "os",
+    "statistics"
+   ],
+   "datasets/audit/g3_sample_size_confound.py": [
+    "collections",
+    "itertools",
+    "numpy",
+    "openpyxl",
+    "os",
+    "statistics"
+   ],
+   "datasets/audit/g4_cross_condition.py": [
+    "collections",
+    "numpy",
+    "openpyxl",
+    "os",
+    "statistics"
+   ],
+   "datasets/audit/g4_cross_condition_control.py": [
+    "collections",
+    "numpy",
+    "openpyxl",
+    "os",
+    "statistics"
+   ],
+   "datasets/audit/g4_d20_audit.py": [
+    "itertools",
+    "openpyxl",
+    "os",
+    "re",
+    "statistics"
+   ],
+   "datasets/audit/g4_pair_table.py": [
+    "collections",
+    "itertools",
+    "math",
+    "numpy",
+    "openpyxl",
+    "os",
+    "statistics"
+   ],
+   "datasets/audit/g5_d20_acid_effect.py": [
+    "collections",
+    "itertools",
+    "math",
+    "openpyxl",
+    "os",
+    "re",
+    "statistics"
+   ],
+   "datasets/audit/g5_d20_variance.py": [
+    "collections",
+    "itertools",
+    "math",
+    "openpyxl",
+    "os",
+    "re",
+    "statistics"
+   ],
+   "datasets/audit/g5_joint_cross_condition.py": [
+    "collections",
+    "numpy",
+    "openpyxl",
+    "os",
+    "statistics"
+   ],
+   "datasets/audit/g5_monotonicity.py": [
+    "collections",
+    "numpy",
+    "openpyxl",
+    "os",
+    "statistics"
+   ],
+   "datasets/audit/g5_r06_sensitivity.py": [
+    "collections",
+    "itertools",
+    "openpyxl",
+    "os",
+    "statistics"
+   ],
+   "datasets/audit/p00_collect.py": [
+    "os",
+    "pathlib",
+    "subprocess"
+   ],
+   "datasets/audit/push_via_api.py": [
+    "base64",
+    "json",
+    "os",
+    "subprocess",
+    "sys",
+    "time",
+    "urllib"
+   ],
+   "datasets/audit/ree_direction.py": [
+    "collections",
+    "json",
+    "openpyxl",
+    "os",
+    "statistics",
+    "sys"
+   ],
+   "datasets/audit/w11_extractant_direction.py": [
+    "csv",
+    "itertools",
+    "os"
+   ],
+   "datasets/audit/w12_reconcile.py": [
+    "collections",
+    "numpy",
+    "openpyxl",
+    "os",
+    "statistics"
+   ],
+   "datasets/audit/w15_ligand_class_direction.py": [
+    "itertools"
+   ],
+   "datasets/audit/w18_adjacent_pairs.py": [],
+   "datasets/audit/w19_tbp_peak.py": [],
+   "datasets/audit/w1c_time_series.py": [
+    "math",
+    "statistics"
+   ],
+   "datasets/audit/w20_dga_order.py": [],
+   "datasets/audit/w21_donor_hypothesis.py": [],
+   "datasets/audit/w22_solvent_direction.py": [
+    "collections",
+    "numpy",
+    "openpyxl",
+    "os",
+    "statistics"
+   ],
+   "datasets/audit/w23_within_paper_ligand.py": [
+    "collections",
+    "openpyxl",
+    "os",
+    "random",
+    "statistics"
+   ],
+   "datasets/audit/w24_fg_class.py": [
+    "collections",
+    "numpy",
+    "openpyxl",
+    "os",
+    "statistics"
+   ],
+   "datasets/audit/w25_confound_check.py": [
+    "collections",
+    "numpy",
+    "openpyxl",
+    "os",
+    "statistics"
+   ],
+   "datasets/audit/w26_concentration.py": [
+    "collections",
+    "openpyxl",
+    "os",
+    "statistics"
+   ],
+   "datasets/audit/w27_concentration_series.py": [
+    "collections",
+    "openpyxl",
+    "os",
+    "statistics"
+   ],
+   "datasets/audit/w2_direction_over_time.py": [
+    "itertools",
+    "math",
+    "statistics"
+   ],
+   "datasets/audit/w2b_direction_2sigma.py": [
+    "itertools",
+    "math"
+   ],
+   "datasets/audit/w2c_acid_direction.py": [
+    "itertools",
+    "math"
+   ],
+   "datasets/audit/w30_three_classes.py": [
+    "collections",
+    "math",
+    "openpyxl",
+    "os",
+    "statistics"
+   ],
+   "datasets/audit/w31_five_classes.py": [
+    "collections",
+    "math",
+    "openpyxl",
+    "os",
+    "statistics"
+   ],
+   "datasets/audit/w32_cluster_perm.py": [
+    "collections",
+    "numpy",
+    "openpyxl",
+    "os",
+    "statistics"
+   ],
+   "datasets/audit/w33_ether_split.py": [
+    "collections",
+    "numpy",
+    "openpyxl",
+    "os",
+    "statistics"
+   ],
+   "datasets/audit/w34_hypothesis_shopping.py": [
+    "collections",
+    "numpy",
+    "openpyxl",
+    "os",
+    "statistics"
+   ],
+   "datasets/audit/w35_w33_perm.py": [
+    "collections",
+    "numpy",
+    "openpyxl",
+    "os",
+    "statistics"
+   ],
+   "datasets/audit/w36_separate_ether_flex.py": [
+    "collections",
+    "math",
+    "numpy",
+    "openpyxl",
+    "os",
+    "statistics"
+   ],
+   "datasets/audit/w38_within_paper_pairs.py": [
+    "collections",
+    "itertools",
+    "math",
+    "openpyxl",
+    "os",
+    "statistics"
+   ],
+   "datasets/audit/w3_reject_threshold.py": [
+    "itertools",
+    "math",
+    "statistics"
+   ],
+   "datasets/audit/w41_loso.py": [
+    "collections",
+    "numpy",
+    "openpyxl",
+    "os",
+    "statistics"
+   ],
+   "datasets/audit/w42_similarity_strata.py": [
+    "collections",
+    "numpy",
+    "openpyxl",
+    "os",
+    "statistics"
+   ],
+   "datasets/audit/w43_mechanism_probe.py": [
+    "collections",
+    "numpy",
+    "openpyxl",
+    "os",
+    "statistics"
+   ],
+   "datasets/audit/w46_parity_vs_ether.py": [
+    "collections",
+    "numpy",
+    "openpyxl",
+    "os",
+    "statistics"
+   ],
+   "datasets/audit/w49_ether_position.py": [
+    "collections",
+    "openpyxl",
+    "os",
+    "statistics"
+   ],
+   "datasets/audit/w4_cross_ligand.py": [
+    "statistics"
+   ],
+   "datasets/audit/w53_condition_dependence.py": [
+    "collections",
+    "openpyxl",
+    "os",
+    "statistics"
+   ],
+   "datasets/audit/w56_caliber_audit.py": [
+    "json",
+    "os",
+    "re"
+   ],
+   "datasets/audit/w5_family_direction.py": [
+    "collections",
+    "itertools",
+    "openpyxl",
+    "os",
+    "statistics"
+   ],
+   "datasets/audit/w6_hierarchical.py": [
+    "collections",
+    "numpy",
+    "openpyxl",
+    "os",
+    "statistics"
+   ],
+   "datasets/audit/w7_accuracy_decomposition.py": [
+    "collections",
+    "numpy",
+    "openpyxl",
+    "os",
+    "statistics"
+   ],
+   "datasets/audit/w7b_cross_paper_perm.py": [
+    "collections",
+    "numpy",
+    "openpyxl",
+    "os",
+    "statistics"
+   ],
+   "datasets/audit/w8_true_extrapolation.py": [
+    "collections",
+    "numpy",
+    "openpyxl",
+    "os",
+    "statistics"
+   ],
+   "datasets/audit/w9_threshold_sensitivity.py": [
+    "collections",
+    "numpy",
+    "openpyxl",
+    "os",
+    "statistics"
+   ],
+   "outputs/p00/p00_audit.py": [
+    "csv",
+    "hashlib",
+    "io",
+    "json",
+    "os",
+    "re",
+    "subprocess",
+    "sys"
+   ]
+  },
+  "modules": [
+   "ast",
+   "base64",
+   "collections",
+   "csv",
+   "hashlib",
+   "io",
+   "itertools",
+   "json",
+   "math",
+   "numpy",
+   "openpyxl",
+   "os",
+   "pathlib",
+   "random",
+   "re",
+   "statistics",
+   "subprocess",
+   "sys",
+   "time",
+   "urllib"
+  ],
+  "available": {
+   "ast": true,
+   "base64": true,
+   "collections": true,
+   "csv": true,
+   "hashlib": true,
+   "io": true,
+   "itertools": true,
+   "json": true,
+   "math": true,
+   "numpy": true,
+   "openpyxl": true,
+   "os": true,
+   "pathlib": true,
+   "random": true,
+   "re": true,
+   "statistics": true,
+   "subprocess": true,
+   "sys": true,
+   "time": true,
+   "urllib": true
+  }
+ }
+}

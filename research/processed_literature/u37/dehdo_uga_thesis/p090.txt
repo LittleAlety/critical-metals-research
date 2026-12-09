@@ -1,0 +1,78 @@
+Chapter 2 
+56 
+ 
+n
+(org.free)
+(aq)
+3
+(aq)
+(org)
+3
+H
+[UDGA]
+]
+[NO
+]
+[H
+]
+nUDGA
+.
+[HNO
+K
+
+
+
+ 
+                                      
+where the subscripts (aq), and (org) denote the aqueous, and organic phases 
+respectively, and KH, the “conditional acid extraction constant” , defined as 
+(2.2) 
+ 
+ Taking logarithm, and rearranging equation 2.2, 
+log [H+](org)  –  2 log [H+](aq)  =  n log[UDGA](org. free)  + log KH                 (2.3) 
+where, [UDGA](org.free) = [UDGA]initial - [H+](org) , and [H+](org) = [HNO3.nUDGA](org). 
+The value of [H+](aq) can be obtained from the titre value (T), and dissociation constant of 
+HNO3  (Ka = 23.5) using the following equation 2.4. 
+(2.4) 
+             
+where T = {[H+](aq)+ [HNO3](aq)} in aqueous phase (i.e. dissociated, and undissociated 
+HNO3), and [H+](aq) = [NO3
+-](aq).  Thus, the equation 2.4 is modified to  
+[H+]2
+(aq)  +  Ka.[H+](aq) - Ka.T=0                                                             (2.5) 
+From equation 2.3, the plot of {log[H+](org)-2 log[H+](aq)} against log[UDGA](org.,free) 
+results in a straight line. The slope, n, gives the number of molecules of  UDGA involved in 
+the formation of an adduct with HNO3, and the intercept (log KH) gives the basicity of the 
+ligand. The KH values were determined for the UDGAs synthesized in the present work from 
+the plots {log[H+](org)-2 log[H+](aq)}against log[UDGA](org, free) at 1 M nitric acid medium.  
+Extraction of nitric acid by a solution of UDGA/n-dodecane was studied by 
+equilibrating equal volumes (1 mL) of organic phase and 1 M HNO3 for about 1 hour at 
+298 K. The amount of nitric acid extracted by organic phase was determined by titrating a 
+(aq)
+(aq)
+2
+(aq)
+3
+(aq.)
+3
+(aq)
+a
+]
+[H
+T
+]
+[H
+]
+[HNO
+]
+.[NO
+]
+[H
+K
+
+
+
+
+
+
+

@@ -1,0 +1,40 @@
+Chapter 6 
+171 
+ 
+However, DAm(III) values further reduced to below 5 in the case of D3DEHDGA with increase 
+of absorbed dose above 300 kGy. This indicates that the radiolysis of D3DEHDGA is more 
+than D3DODGA in all the cases. 
+Figure 6.9. DAm(III) as a function of absorbed dose. Organic phase: irradiated 0.1 M 
+solution of UDGA in n-dodecane. Aqueous phase: Simulated HLLW spiked with 241Am 
+tracer. 
+ 
+6.5. Stripping studies 
+One of the attractive properties of DGA class of extractants is the low D of trivalent 
+metal ions at low concentrations of nitric acid, which is desirable for the back extraction of 
+metal ions from the loaded organic phase. If the degradation products are acidic and soluble 
+in organic phase, the stripping of metal ions from loaded organic phase become tedious [114]. 
+Therefore, the DAm(III) in the degraded solvent  at low concentrations of nitric acid (~0.1 M) 
+need to be verified, for assessing the stripping behavior. In this context, the DAm(III) was 
+measured using irradiated solvent (0.1 M DEHDODGA-0.5 M DHOA/n-dodecane-3 M nitric 
+acid) from 0.1 M nitric acid medium, and the results are given in table 6.3. The DAm(III)  
+0
+200
+400
+600
+800
+1000
+0
+30
+60
+90
+120
+150
+180
+ 
+ 
+DAm(III)
+Absorbed dose/kGy
+D
+3DODGA
+ D
+3DEHDGA

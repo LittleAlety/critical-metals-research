@@ -1,0 +1,95 @@
+Chapter 6 
+160 
+ 
+three 
+UDGAs 
+namely 
+N,N-di-2-ethylhexyl-N’,N’-di-octyl-3-oxapentane-1,5-diamide 
+(DEHDODGA), 
+N,N-di-dodecyl-N’,N’-di-octyl-3-oxapentane-1,5-diamide(D3DODGA), 
+N,N-di-dodecyl-N’,N’-di-2-ethylhexyl-3-oxapentane-1,5-diamide(D3DEHDGA) 
+under 
+various process conditions. The structures of these UDGAs are given in the table 6.1. The 
+important properties of UDGAs such as extraction, stripping, third phase formation etc., were 
+examined as a function of absorbed dose of γ-radiation. 
+ 
+Table 6.1. Structures of UDGAs studied in this chapter 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+S.No. 
+Name of the diglycolamide 
+Structure 
+1. 
+N,N-di-2-ethylhexyl-N’,N’-di-
+octyl-3-oxapentane-1,5-diamide 
+or 
+di-2-ethylhexyl-di-octyl- 
+diglycolamide 
+ 
+2. 
+N,N-di-dodecyl-N’,N’-di-2-
+ethylhexyl-3-oxapentane-1,5-
+diamide 
+ 
+or 
+di-dodecyl-di-
+ethylhexyl- diglycolamide 
+ 
+3. 
+N,N-di-dodecyl-N’,N’-di-octyl-
+3-oxapentane-1,5-diamide  or 
+di-dodecyl-di-octyl- 
+diglycolamide 
+ 
+O
+N
+N
+O
+O
+H25C12
+H25C12
+C8
+1H17
+C8
+1H17
+D
+3DEHDGA
+O
+N
+N
+O
+O
+H17C8
+H17C8
+C8
+1H17
+C8
+1H17
+DEHDODGA
+O
+N
+N
+O
+O
+H25C12
+H25C12
+C8H17
+C8H17
+D
+3DODGA

@@ -1,0 +1,102 @@
+This journal is © The Royal Society of Chemistry and the Centre National de la Recherche Scientifique 2023
+New J. Chem., 2023, 47, 4619–4627 | 4623
+slope analysis confirmed a 1:3 metal:ligand ratio in accordance
+with the literature. However, the dipropyl substituted extractants
+give only low to moderate D values at high HNO3 concentrations,
+which limits their possible application. The best results in the first
+screening were achieved with the ethyl–methyl substituted extrac-
+tants, although still high HNO3 concentrations were required. For
+further investigations, both diastereomers of Et-Me-TODGA need to
+be tested at a higher extractant concentration and reduced HNO3
+concentration, including additional spectroscopic and analytical
+techniques. All the studied diastereomers here showed a preference
+for Am over Cm, which was only observed for one other diglycola-
+mide before. Although the observed Am/Cm separation factor is
+quite low here, understanding the fundamental effects causing the
+different selectivity of diglycolamides is crucial for the development
+of improved extractants and their application in solvent extraction
+processes. On the other hand, the ligands showed positive results
+for Pu(IV) extraction, which opens the possibility to use these
+ligands for separation of tetravalent ions from Ln(III) and other
+MA or in group actinide extraction processes.
+Experimental
+Reagents and solvents
+All commercially available chemicals (Sigma-Aldrich, TCI, Chem-
+Pur, VWR) used in this study were analytical reagent grade and
+were used without further purification. All air sensitive reactions
+were carried out under nitrogen atmosphere using oven-dried
+glassware. All dry solvents were prepared according to standard
+procedures and stored over 3 or 4 Å molecular sieves.
+Instrumentation and techniques
+1H NMR (Nuclear Magnetic Resonance) and 13C NMR spectra
+were recorded on a Bruker AscendeTM 400 MHz NMR spectro-
+meter (observation of 1H at 400 MHz and of 13C at 100 MHz).
+Partially deuterated solvents were used as internal standards to
+calculate the chemical shifts (d values in ppm). All 13C NMR
+spectra were performed with proton decoupling. The used
+abbreviations in these spectra are singlet (s), doublet (d), triplet
+(t), quadruplet (q), quintet (quint) and multiplet (m). IR spectra
+were recorded on an FT-IR spectrometer (Thermo Scientific
+Nicolet 6700) with a diamond ATR accessory (Thermo Optec
+Smart Orbit). Electrospray ionization (ESI) mass analyses were
+performed on a Waters micromass LCT mass spectrometer SQ
+Detector in positive mode using MeOH or CH3CN as solvents.
+To monitor the progress of reactions, aluminum sheets
+covered with silica gel 60 F-254 provided by Merck were used.
+All aluminum sheets were revealed under an ultraviolet lamp
+(l = 254 nm) or using staining reagents.
+The characterization data of the individual compounds from
+1H and 13C NMR, as well as FT-IR and ESI-MS spectrometry are
+given in the ESI.†
+Procedures
+Scheme 1 shows the corresponding structures and synthesis
+pathway of the tetra n-octyl and n-decyl DGAs with ethyl, methyl
+substituents in the backbone. During the synthesis several times
+there was treatment with acid (20% sulfuric acid and oxalyl
+chloride, the latter one generating HCl). Never any racemization
+was observed.
+Ethyl (R)-2-(((S)-1-ethoxy-1-oxopropan-2-yl)oxy)butanoate (1A)
+and ethyl (S)-2-(((S)-1-ethoxy-1-oxopropan-2-yl)oxy)butanoate (1B).
+A suspension of sodium hydride (60% in oil; 2.2 g, 55 mmol) in
+n-hexane (10 mL) was stirred for 15 min, whereupon the solvent
+was removed using a pipette. Dry THF (20 mL) was added, and the
+suspension was cooled to 0 1C using an ice bath. Then, a solution
+of ethyl (S)-lactate (5.7 mL, 50 mmol) in dry THF and of racemic
+ethyl 2-bromobutanoate (7.3 mL, 50 mmol) were added dropwise
+and sequentially. The mixture was stirred at room temperature for
+1 h and then refluxed for 3 h. After evaporation of the solvent
+under reduced pressure the crude mixture was dissolved in water
+(50 mL) and the aqueous phase extracted with Et2O (3  50 mL).
+The combined organic phases were washed with brine (50 mL)
+and dried over anhydrous MgSO4. The solvent was evaporated in
+vacuum to obtain a yellowish liquid. Purification by flash column
+chromatography using n-heptane/AcOEt 3:1 aﬀorded diastereo-
+mer 1A and diastereomer 1B in 53% and 17% yield, respectively.
+(R)-2-((S)-1-Carboxyethoxy)butanoic acid (2A). A solution of
+diester 1A (2.66 g, 11.45 mmol) and NaOH (2.6 g, 65 mmol) in
+MeOH (50 mL) was stirred overnight. Then, the solvent was
+evaporated under reduced pressure and the white solid obtained
+was kept under high vacuum to completely remove the solvent.
+The flask was cooled using an ice bath and cold 20% H2SO4 were
+added dropwise. The aqueous phase was extracted with Et2O
+(3  50 mL) whereupon the combined organic phases were dried
+over anhydrous MgSO4. The solvent was removed under vacuum
+to obtain the product in quantitative yield.
+(S)-2-((S)-1-Carboxyethoxy)butanoic acid (2B). It was pre-
+pared following the same procedure as for 2A, starting from
+diester 1B (0.76 g, 3.27 mmol) and NaOH (0.75 g, 18.7 mmol) in
+MeOH (20 mL). The solvent was removed under vacuum to
+obtain the product in quantitative yield.
+General procedure for the in situ preparation of diacyl chlorides
+3A,B and 8A,B
+To a solution of a substituted dicarboxylic acid (1 mmol)
+dissolved in pure oxalyl chloride (2 mL), DMF (some drops)
+was added. The mixture was stirred under nitrogen for 4 hours,
+whereupon the oxalyl chloride was removed under vacuum. The
+Scheme 1
+Synthesis of Et-Me-TODGA 4 and Et-Me-TDDGA 5.
+NJC
+Paper
+Open Access Article. Published on 12 January 2023. Downloaded on 1/22/2024 11:06:14 AM. 
+This article is licensed under a Creative Commons Attribution 3.0 Unported Licence.
+View Article Online

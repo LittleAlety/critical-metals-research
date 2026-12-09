@@ -1,0 +1,28 @@
+Chapter 4 
+118 
+ 
+It is observed that the D of several metal ions from SHLLW is lower when compared 
+to those obtained from 4 M nitric acid. This could be attributed to the co-extraction of other 
+metal ions present in SHLLW. However, the D obtained for Am(III) from SHLLW is 
+sufficient for its complete extraction in a couple of contacts. The distribution ratios of Mn(II), 
+Co(II), Cs(I), Sb(III) are negligible when they are extracted from 4 M nitric acid as well as 
+SHLLW. This indicates that the extraction of undesirable metal ions in 0.1 M 
+D3DODGA/n-dodecane is less and therefore, the scrubbing stages required for the removal of 
+unwanted metal ions from loaded organic phase would be less if 0.1 M D3DODGA/n-
+dodecane is employed for the counter-current extraction. Thus, the extractant, D3DODGA 
+offer several advantages over TODGA such as (1) no third phase formation during the 
+trivalent actinide partitioning from HLLW (2) complete extraction of trivalent actinides from 
+3-4 M nitric acid medium (3) quantitative recovery from the loaded organic phase in 
+minimum contacts (4) poor extraction of unwanted metal ions. Our results with fast reactor 
+(FR) simulated HLLW confirmed that the extraction of metal ions from real FR-HLLW 
+would not lead to any undesirable third phase formation. Therefore, the results established the 
+feasibility of using 0.1 M D3DODGA/n-dodecane for partitioning of minor actinides from 
+FR-HLLW without the requirement of any phase modifier. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 

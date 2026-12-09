@@ -1,0 +1,29 @@
+Chapter 7 
+185 
+ 
+(DHDODGA), N,N-di-decyl-N’,N’-di-octyl-3-oxapentane-1,5-diamide trivially called as di-
+decyl-di-octyl diglycolamide (D2DODGA), N,N-di-dodecyl-N’,N’-di-octyl-3-oxapentane-1,5-
+diamide commonly known as di-dodecyl-di-octyl diglycolamide (D3DODGA). All these 
+UDGAs were synthesized and characterized by spectroscopic techniques and were aimed at 
+obtaining the advantage of high D like TODGA and enhanced LOC for trivalent metal ions 
+(neodymium(III)) and nitric acid. The extraction behaviour of Am(III), Eu(III), and Sr(II) in 
+these di-octyl-di-alkyl DGAs in n-dodecane was studied as a function of various parameters. 
+The extraction of trivalents (Am(III) and Eu(III)) in UDGAs decreased in the order 
+DHDODGA > D2DODGA > D3DODGA. The D of trivalents in TODGA was comparable 
+with DHDODGA. However, the LOC of nitric acid and neodymium(III) increased in the 
+order of DHDODGA < TODGA < D2DODGA < D3DODGA. Among these UDGAs, 
+D3DODGA offers several advantages such as (1) high D of Ln(III) and An(III) from nitric 
+acid medium (>300 ~ 3-8 M HNO3) (2) low DSr(II) and thus high SF of americium over 
+strontium (3) high LOC and CAC of nitric acid (4) no third phase formation with neodymium 
+(III) even at the initial concentration of 600 mM from 3-4 M nitric acid medium at 298 K. 
+Therefore, the solvent 0.1 M D3DODGA/n-dodecane did not require any phase modifier. In 
+view of these, D3DODGA was studied extensively for the actinide partitioning.  
+The extraction behavior of actinides, fission products, and corrosion products was 
+studied in a solution of 0.1 M D3DODGA in n-dodecane from nitric acid medium as well as 
+from fast reactor simulated HLLW. The extraction of metal ion in 0.1 M 
+D3DODGA/n-dodecane was strongly dependent on the charge to radius ratio and the 
+distribution ratios followed the order M(IV) >  M(III) >> M(VI) ~ M(II) >> M (I). Based on 
+the distribution ratios obtained from 3–4 M nitric acid medium and from simulated waste, the 
+metal ions such as Zr(IV), Am(III), Ln(III) and Y(III) could be extracted quantitatively in to 
+0.1 M D3DODGA/n-dodecane phase in 3 contacts. The metal ions such as Sr(II), Pd(II), 
+U(VI), Te(VI), Ru(III) having D between 0.1–2 could also be extracted in to organic phase in 

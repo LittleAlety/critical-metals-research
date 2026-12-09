@@ -1,0 +1,41 @@
+{
+  "agent": "Agent 6 – Molecular-Level Parameter Bridge",
+  "work_package": "U058",
+  "status": "COMPLETE",
+  "date": "2026-12-08",
+  "deliverables": [
+    "U058_BRIDGE_FRAMEWORK.md",
+    "U058_ERROR_PROPAGATION.md",
+    "U058_STATE_VARIABLE_INTERFACE.md",
+    "U058_FEASIBILITY_AUDIT.csv",
+    "U058_VERDICT.json"
+  ],
+  "key_findings": {
+    "conversion_chain": {
+      "step1": "DFT E_elec + ZPE + thermal corrections → G_gas(T)",
+      "step2": "G_gas(T) + ΔG_solv → G_solv(T)",
+      "step3": "G_solv(T) + standard state correction (1 atm → 1 M) → G°_solv(T)",
+      "step4": "Σ ν_i G°_i → ΔG°_rxn",
+      "step5": "ΔG°_rxn → K = exp(-ΔG°/RT)"
+    },
+    "error_propagation": {
+      "recommended_method": "M06-2X/def2-TZVP + SMD",
+      "total_error_kJ_per_mol": 7.9,
+      "delta_ln_K": 3.19,
+      "can_distinguish_delta_ln_K_2": false,
+      "verdict": "NOT_COMPUTABLE",
+      "reason": "Even with M06-2X/SMD, total error is 7.9 kJ/mol → δ(ln K) = 3.19, which exceeds the ln K difference threshold of 2 required for ligand discrimination."
+    },
+    "state_variable_interface": {
+      "molecular_descriptors_count_as_state_variables": false,
+      "reason": "State variables are macroscopic intensive quantities satisfying equilibrium constraints; molecular descriptors are microscopic configurational quantities requiring statistical averaging. If all descriptors were counted, q → ∞ and rank(J) ≤ q becomes vacuous.",
+      "consistent_with_U054_U055": true
+    },
+    "standard_state_consistency": {
+      "aqueous": "1 M (hypothetical ideal solution)",
+      "organic": "1 M (hypothetical ideal solution)",
+      "consistent_with_U055": true
+    }
+  },
+  "conclusion": "Direct DFT → absolute K is NOT_COMPUTABLE for ligand screening. Relative trends (within same ligand, different metals) are conditionally feasible with experimental calibration."
+}

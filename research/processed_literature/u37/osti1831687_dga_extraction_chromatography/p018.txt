@@ -1,0 +1,21 @@
+18
+At the lower HNO3 Dy concentrations, DMDODGA achieved approximately a 30-fold increase 
+in the Dw, while DEHPDGA achieved a 13-fold increase as compared to their HCl counterpart.  
+The resin performance results obtained with HCl versus that of HNO3 differ significantly from 
+an extraction efficiency and loading perspective as well. This result is in agreement with 
+published literature that DGAs extract trivalent Ln much more strongly from nitric acid media as 
+opposed to hydrochloric acid media.
+DFT calculations. Previous [9, 16, 29, 32, 33] crystallographic studies and EXAFS measurements of 
+organic extractive solutions under low metal loading conditions are indicative of the persistence 
+of the homoleptic inner-sphere [Ln(DGA)3]3+ species across the Ln series. Striking similarity of 
+the EXAFS and the Fourier transform (FT-EXAFS) data among the three DGA ligands at low 
+Dy3+ loading (see below) strongly suggest that the same inner-sphere [Dy(DGA)3]3+ complexes 
+prevail in solid support substrates impregnated with different DGA ligands. We used the PBE-D3 
+flavor [26, 27, 28] of periodic DFT calculations to optimize [Dy(DGA)3]3+ complexes with untruncated 
+DEHPDGA, TODGA, and DMDODGA ligands, the structures of which are depicted in Figure 6. 
+Correlation lengths between the Dy3+ cation and four types of near-neighbor atoms < 3.6 Å are 
+shown in Table 3. Consistent with the EXAFS measurements, very similar bond distances with 
+amide and ether oxygen atoms are observed for all 3:1 complexes. A clear correlation between the 
+inner-sphere bond distances and extraction performance of the resins was not found, suggesting 
+that the stability of the outer-sphere ion clusters in the nonpolar environment plays a pivotal role 
+in determining ligand extraction strength. [30]

@@ -1,0 +1,31 @@
+Chapter 3 
+ 
+75 
+ 
+function of concentration of nitric acid and the results are given in table 3.6.  
+It is interesting to note that the distribution ratios of trivalent metal ions such as 
+Am(III) and Eu(III) are high during the extraction from 3-4 M nitric acid medium by 0.1 M 
+DEHDODGA/n-dodecane. In addition to these metal ions, the other undesirable fission 
+products such as Y(III), Zr(IV) also exhibited high Ds at 3-4 M nitric acid medium. Sr(II) 
+exhibiting a D ~4 at 4 M nitric acid medium is likely to be extracted completely in 3-4 
+contacts. Mo(VI) and Ba(II) extraction also increased with increase of nitric acid 
+concentration and reached a maximum of 0.2 and 0.1 respectively. The co-extraction of these 
+metal ions along with actinides indicates the possibility of complications during the recovery 
+of trivalent actinides from the loaded organic phase, and in the subsequent lanthanide-
+actinide separation step. This needs the scrubbing of loaded organic phase to improve 
+decontamination. Even though these results are quite similar to other symmetrical 
+diglycolamides, the distribution ratios of Pd(II), Cd(II), Ba(II), Sr(II), and Cr(VI)  are smaller 
+than that observed in TODGA/n-dodecane. However, this difference is marginal in most of 
+the cases. It is important to note that the extraction of Mn(II), Sb(III), Co(II) and Cs(I) is 
+insignificant at all the acidities studied. The distribution ratios of these metal ions are lower 
+than 1 x 10-3 and hence, there is practically no extraction. It is noteworthy that the extraction 
+of U(VI)  is much less when compared with trivalent metal ions. Poor extraction of U(VI) 
+could be due to the steric hindrance created by linear UO2
+2+ species during the complexation 
+with nonlinear DEHDODGA. A similar behavior is also seen in the symmetrical DGAs such 
+as TODGA and TEHDGA [9,43].  
+Thus, the distribution ratios of metal ions (DM) are strongly dependent on the 
+oxidation state and size of the metal ion. In general, the DM value decreases in the order M4+ 
+~ M3+ >> M2+ ~ MO2
+2+ >> M+, which is in good agreement with the order observed for 
+symmetrical diglycolamide, TODGA [50].  

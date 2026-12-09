@@ -1,0 +1,63 @@
+{
+  "Zhao2026": {
+    "preorganization_energy": [
+      "The pre-organization energy of a ligand refers to the energy required for the ligand molecule to adjust its own structure in order to better coordinate with a metal ion before the coordination occurs.",
+      "Therefore, studying the pre-organization energy of ligands can effectively reflect differences in coordination performance.",
+      "As can be seen from the table, as the atomic number of the lanthanide elements increases, the pre-organization energy required for complex formation decreases.",
+      "Consequently, the pre-organization energy required for complex formation decreases, making it easier to form complexes.",
+      "321 Table 2 Pre-organization energy of DMDODGA complexes with La(III), Eu(III), and Yb (III)."
+    ],
+    "preorg_definition": [
+      "The pre-organization energy of a ligand refers to the energy required for the ligand molecule to adjust its own structure in order to better coordinate with a metal ion before the coordination occurs.",
+      "Therefore, studying the pre-organization energy of ligands can effectively reflect differences in coordination performance.",
+      "Based on the structural opti­ mization results of the complexes, the pre-organization energies of free ligand molecules and those forming complexes were calculated at the gas-phase PBE0/6-311G(d)/RECP level, with the results shown in Table 2.",
+      "As can be seen from the table, as the atomic number of the lanthanide elements increases, the pre-organization energy required for complex formation decreases.",
+      "Consequently, the pre-organization energy required for complex formation decreases, making it easier to form complexes.",
+      "321 Table 2 Pre-organization energy of DMDODGA complexes with La(III), Eu(III), and Yb (III)."
+    ],
+    "deformation": [
+      "In this figure, (a), (b), and (c) represent the deformation densities under orbital interactions for TMDGA with La(III), Eu(III), and Yb(III) complexes, respectively.",
+      "(d), €, and (f) in this figure represent the deformation densities under Pauli repulsion for TMDGA with La(III), Eu(III), and Yb (III) complexes, showing that Pauli repulsion mainly occurs between the Ocarbonyl and Ln(III), where there is a noticeable decrease in electron density, indicated by the blue regions in the figure.",
+      "In contrast, in the orbital deformation density plots, this region shows an increase in electron density (green), indicating the presence of interactions between them.",
+      "Orbital deformation density and Pauli deformation density plots of complexes."
+    ],
+    "strain": [],
+    "DFT_method": [
+      "In previous studies by our research group, the structure-activity relationship of asymmetric diglycolamides with varying lengths of long alkyl chains and substituents of branched long alkyl chains was investigated through extraction experiments and quasi-relativistic density functional theory (DFT).",
+      "Computational details The Gaussian 16 software package was used to perform structural optimization and frequency analysis of the complexes formed by DMDODGA with La(III), Eu(III), and Yb(III) at the gas-phase B3LYP/6- 311G(d)/RECP level.",
+      "The structural optimization at the gas-phase B3LYP/6- 311G(d)/RECP level is shown in Fig.",
+      "The optimized structures of [Ln⋅L3]3+ at the B3LYP/6-311G(d)/RECP level of theory (cyan: C, white: H, blue: N, red: O, pink: La, green: Eu, mauve: Yb).",
+      "Kalvoda, Radical degradation stability of ether linkage in N,N,N′,N′ -tetraoctyldiglycolamide and related organic extractants: a density functional study, Prog.",
+      "Barone, Toward reliable density functional methods without adjustable parameters: the PBE0 model, J."
+    ]
+  },
+  "Ellis2020": {
+    "strain_energy": [
+      "Plots of (a) predicted aqueous-phase selectivities, ΔΔGaq (La/Ln), [kcal/mol] and (b) TMDGA ligand strain energy (shown per ligand), ΔΔEstrain (La/Ln), [kcal/mol] vs 1/r [1/Å], where r is ionic radius30 of lanthanide ions.",
+      "The nonlinear trend in selectivity is related to a nonlinear change in the ligand strain energy across the lanthanide series (Figure 5b), as will be discussed in further detail below.",
+      "On the basis of the foregoing analysis, DOODA is a ﬂexible ligand with quite small diﬀerence in the strain energy between La3+ and Lu3+ (ΔΔEstrain in Figure 7), but its ethylene-linked ether building block exhibits poor complementarity for metal complexation.",
+      "ΔΔEstrain (kcal/mol) denotes strain energy per ligand upon complexation with Gd(III)/ Lu(III) relative to complexation with La(III)."
+    ],
+    "deformation_energy": [],
+    "reorganization": [
+      "Conversely, for a ligand to be more selective for larger Ln3+, it should be rigid to yield high reorganization energy for smaller Ln and/or poorly organized for complexation with smaller metal ions.",
+      "45 The results also establish that DGA exhibits the smallest reorganization energy (the magnitude of ΔΔEstrain for each ligand is shown in Figure 7) upon complexation with Lu3+ relative to complexation with La3+, and thus, DGA is the most adaptive to the change in the metal ion radius."
+    ],
+    "definition_calc": [
+      "Metrics from the EXAFS Data Fitting Using the Three-Shell O,C,C Model CN (O,C,C) r, Å (O,C,C) σ2, Å2 (O,C,C) ΔE(0), eV Pr 9,6,6 2.",
+      "Plots of (a) predicted aqueous-phase selectivities, ΔΔGaq (La/Ln), [kcal/mol] and (b) TMDGA ligand strain energy (shown per ligand), ΔΔEstrain (La/Ln), [kcal/mol] vs 1/r [1/Å], where r is ionic radius30 of lanthanide ions.",
+      "45 The results also establish that DGA exhibits the smallest reorganization energy (the magnitude of ΔΔEstrain for each ligand is shown in Figure 7) upon complexation with Lu3+ relative to complexation with La3+, and thus, DGA is the most adaptive to the change in the metal ion radius.",
+      "Furthermore, a closer inspection of ΔΔEstrain for DGA across the Ln(III) series (Figure 5b) reveals a quadratic dependence on the ionic radius.",
+      "A steeper increase in ΔΔEstrain for smaller Ln(III) is consistent with the predicted nonlinear increase in the Ln(III) binding aﬃnity with decreasing the size of the metal ion (Figure 5a) and diminished ability of DGA to separate this group of Ln(III).",
+      "On the basis of the foregoing analysis, DOODA is a ﬂexible ligand with quite small diﬀerence in the strain energy between La3+ and Lu3+ (ΔΔEstrain in Figure 7), but its ethylene-linked ether building block exhibits poor complementarity for metal complexation."
+    ],
+    "DFT_method": [
+      "Our approach converges liquid−liquid extraction experiments with solution-phase X-ray absorption spectroscopy (XAS) and density functional theory (DFT) simulations, spanning the lanthanide series.",
+      "14 Similar structural character- istics have also been observed in density functional theory (DFT) studies, where DGAs form tridentate chelates with lanthanides,15,16 with binding energies that apparently reﬂect the general extraction trend La < Eu < Lu.",
+      "01, software package using the B3LYP20,21 density functional.",
+      "Frequency calculations at the B3LYP/LC/ 6-31+G* level were performed to ensure real vibrational modes for the minimum ground state structures and to provide zero-point energies (ZPE).",
+      "Free energies of solvation were calculated at the B3LYP/LC/6-31+G* level using the IEF-PCM (IEF)25 implicit solvation model with default settings.",
+      "Chemical bonding analysis of the [Ln(TMDGA)3]3+, Ln = La(III), Eu(III), Lu(III) complexes was performed with the natural bond orbital (NBO) method26,27 at the B3LYP/LC/6-311+G** level using NBO 6."
+    ]
+  }
+}

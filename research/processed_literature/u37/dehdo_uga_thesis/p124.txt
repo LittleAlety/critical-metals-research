@@ -1,0 +1,27 @@
+Chapter 3 
+90 
+ 
+3.8. Stripping studies 
+The success of solvent extraction process depends on the efficient extraction of the 
+desired metal ions, and quantitative back extraction in minimum contacts. Usually, dilute 
+nitric acid is employed for back extraction(stripping) of trivalent metal ions from the loaded 
+DGAs. Low D of trivalent actinides in DGAs at low nitric acid medium favours the better 
+back extraction of them. In this context, the back extraction studies from the loaded 0.1 M 
+DEHDODGA-0.5 M DHOA/n-dodecane were carried out using low concentrated nitric acid 
+solutions. In this study, the organic phase (0.1 M DEHDODGA-0.5 M DHOA/n-dodecane) 
+was loaded with desired metal ions from 4 M nitric acid medium as well as from simulated 
+HLLW. The loaded organic phase was then contacted with 0.1 M nitric acid for recovery. 
+The aqueous phase was separated, and contacted again with 0.1 M nitric acid. This procedure 
+was repeated several times until the metal ions present in organic phase were recovered 
+quantitatively. Several such experiments were performed by loading individual metal ions or 
+group of metal ions that are present in HLLW. The studies indicated that the trivalent 
+lanthanides and actinides, when extracted individually from 4 M nitric acid, it was possible to 
+recover them quantitatively in 4-5 contacts from 0.1 M DEHDODGA-0.5 M 
+DHOA/n-dodecane with 0.1 M nitric acid. Similarly, the fission products Zr(IV) and Y(III), 
+when loaded from 3-4 M nitric acid medium they could be recovered back in 4 contacts with 
+0.1 M nitric acid. However, when the organic phase was loaded from the SHLLW, a crud 
+type precipitate was observed in the second and third contact during stripping with 0.1 M 
+nitric acid. This may be due to the hydrolysis of metal ions that are present in the loaded 
+organic phase. To prevent the hydrolysis, the concentration of nitric acid in the stripping 
+solution was increased to 0.5 M in nitric acid. Even then crud type of precipitate was 
+observed in the third contact. 

@@ -1,0 +1,15 @@
+﻿metal,atomic_number,D_LI,unc_LI,D_LII,unc_LII,logD_LI,logD_LII,logD_diff_LI_minus_LII,ratio_LI_over_LII,which_larger,condition,evidence_grade,grade_note
+La,57,0.28,0.010,0.38,0.010,-0.5528,-0.4202,-0.1326,0.7368,LII,3 M HNO3; 40/60 n-octanol/kerosene; O:A=1:1; [Ln]=3 mM; [L]=0.024 M,L2,Liu2022 Table 1 逐值转录；LI 列来自 ref.16(Liu2020) 转抄
+Ce,58,1.51,0.010,2.32,0.020,0.1790,0.3655,-0.1865,0.6509,LII,3 M HNO3; 40/60 n-octanol/kerosene; O:A=1:1; [Ln]=3 mM; [L]=0.024 M,L2,Liu2022 Table 1 逐值转录；LI 列来自 ref.16(Liu2020) 转抄
+Pr,59,2.93,0.020,2.01,0.030,0.4669,0.3032,0.1637,1.4577,LI,3 M HNO3; 40/60 n-octanol/kerosene; O:A=1:1; [Ln]=3 mM; [L]=0.024 M,L2,Liu2022 Table 1 逐值转录；LI 列来自 ref.16(Liu2020) 转抄
+Nd,60,4.81,0.030,3.93,0.030,0.6821,0.5944,0.0878,1.2239,LI,3 M HNO3; 40/60 n-octanol/kerosene; O:A=1:1; [Ln]=3 mM; [L]=0.024 M,L2,Liu2022 Table 1 逐值转录；LI 列来自 ref.16(Liu2020) 转抄
+Sm,62,32.49,0.030,7.91,0.090,1.5117,0.8982,0.6136,4.1075,LI,3 M HNO3; 40/60 n-octanol/kerosene; O:A=1:1; [Ln]=3 mM; [L]=0.024 M,L2,Liu2022 Table 1 逐值转录；LI 列来自 ref.16(Liu2020) 转抄
+Eu,63,49.21,0.090,8.08,0.230,1.6921,0.9074,0.7846,6.0903,LI,3 M HNO3; 40/60 n-octanol/kerosene; O:A=1:1; [Ln]=3 mM; [L]=0.024 M,L2,Liu2022 Table 1 逐值转录；LI 列来自 ref.16(Liu2020) 转抄
+Gd,64,78.04,0.230,6.41,0.132,1.8923,0.8069,1.0855,12.1747,LI,3 M HNO3; 40/60 n-octanol/kerosene; O:A=1:1; [Ln]=3 mM; [L]=0.024 M,L2,Liu2022 Table 1 逐值转录；LI 列来自 ref.16(Liu2020) 转抄
+Tb,65,162.82,1.130,32.78,1.280,2.2117,1.5156,0.6961,4.9671,LI,3 M HNO3; 40/60 n-octanol/kerosene; O:A=1:1; [Ln]=3 mM; [L]=0.024 M,L2,Liu2022 Table 1 逐值转录；LI 列来自 ref.16(Liu2020) 转抄
+Dy,66,222.64,1.270,33.59,1.340,2.3476,1.5262,0.8214,6.6282,LI,3 M HNO3; 40/60 n-octanol/kerosene; O:A=1:1; [Ln]=3 mM; [L]=0.024 M,L2,Liu2022 Table 1 逐值转录；LI 列来自 ref.16(Liu2020) 转抄
+Ho,67,576.38,3.330,89.32,1.890,2.7607,1.9509,0.8098,6.4530,LI,3 M HNO3; 40/60 n-octanol/kerosene; O:A=1:1; [Ln]=3 mM; [L]=0.024 M,L2,Liu2022 Table 1 逐值转录；LI 列来自 ref.16(Liu2020) 转抄
+Er,68,945.35,3.890,103.91,1.230,2.9756,2.0167,0.9589,9.0978,LI,3 M HNO3; 40/60 n-octanol/kerosene; O:A=1:1; [Ln]=3 mM; [L]=0.024 M,L2,Liu2022 Table 1 逐值转录；LI 列来自 ref.16(Liu2020) 转抄
+Tm,69,975.70,9.230,102.13,2.020,2.9893,2.0092,0.9802,9.5535,LI,3 M HNO3; 40/60 n-octanol/kerosene; O:A=1:1; [Ln]=3 mM; [L]=0.024 M,L2,Liu2022 Table 1 逐值转录；LI 列来自 ref.16(Liu2020) 转抄
+Yb,70,1035.87,10.880,180.50,1.800,3.0153,2.2565,0.7588,5.7389,LI,3 M HNO3; 40/60 n-octanol/kerosene; O:A=1:1; [Ln]=3 mM; [L]=0.024 M,L2,Liu2022 Table 1 逐值转录；LI 列来自 ref.16(Liu2020) 转抄
+Lu,71,1351.16,10.270,193.56,2.240,3.1307,2.2868,0.8439,6.9806,LI,3 M HNO3; 40/60 n-octanol/kerosene; O:A=1:1; [Ln]=3 mM; [L]=0.024 M,L2,Liu2022 Table 1 逐值转录；LI 列来自 ref.16(Liu2020) 转抄

@@ -1,0 +1,61 @@
+Chapter 3 
+ 
+81 
+ 
+Table 3.9. The limiting organic concentration of neodymium(III) in 0.1 M DGA/n-
+dodecane at 303 K. 
+ 
+ 
+ 
+ 
+ 
+ 
+Figure 3.5. Variation in the LOC of neodymium(III) with concentration of 
+DEHDODGA in n-dodecane at 303 K at different concentrations of nitric acid. 
+ 
+ 
+[HNO3]/M 
+[Extractant]/M 
+LOC of Nd(III) (mM) 
+TODGA DEHDODGA 
+1 M 
+0.1 
+14 
+7.0 
+2 M 
+0.1 
+12 
+5.3 
+3 M 
+0.1 
+6.0 
+4.1 
+0.2 
+12.2 
+11.3 
+0.3 
+31.4 
+14.3 
+0.4 
+-- 
+28.9 
+0.5 
+60.0 
+33.3 
+0.1
+0.2
+0.3
+0.4
+0.5
+0
+20
+40
+60
+80
+100
+120
+LOC/ mM
+[DEHDODGA] in n-dodecane/ M
+1 M HNO3
+2 M HNO3
+3 M HNO3

@@ -1,0 +1,10 @@
+﻿layer,variable,value,unit,source,grade
+A,structure_LI_LII_selectivity,9.4736,ratio_LuLa,Table 1,L2
+A,structure_effect_on_n_span,0.2993,log_units,28 printed eqs,L2
+A,descriptors_distinguishing,2,out_of_12,PC06+D02,L2
+B,ligand_conc_n_range_LI,1.0611,n_span,printed eqs,L2
+B,ligand_conc_n_range_LII,1.3275,n_span,printed eqs,L2
+B,diluent_n_span_Kajan,0.96-1.45,n_span,Kajan 2021,L2
+B,phase_modifier_selectivity,8.0,ratio,PM24,L2
+C,n_explains_selectivity,0.3065,fraction,D05,L2
+C,descriptor_rel_change_vs_selectivity,0.0470_vs_8.4736,fraction,D02,L2

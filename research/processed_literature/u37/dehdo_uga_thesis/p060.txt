@@ -1,0 +1,30 @@
+ 
+ Chapter 1 
+ 
+26
+0.5 to 8 g/L (~50 mM) depending upon the nature of fuel type, burn–up, etc.[51]. Therefore, 
+it is necessary to add a phase modifier in 0.1 M TODGA/n-dodecane to prevent the third 
+phase formation while the extraction of trivalent metal ions from high concentrated feed such 
+as HLLW of fast reactor. However, 0.1 M TODGA/n-dodecane solution may be employed 
+for the extraction of trivalent metal ion from HLLW of PHWRs where the concentration of 
+trivalents is low. Similarly, a 0.2 M TEHDGA/n-dodecane (the recommended concentration 
+for the actinide partitioning) forms third phase when it is equilibrated with equal volume of 
+4 M nitric acid alone [57]. The limiting organic concentration (LOC) and critical aqueous 
+concentration (CAC) of trivalent metal ions are lower in TEHDGA than that of TODGA. 
+Thus, both TODGA and TEHDGA solutions in n-dodecane cannot be used for the trivalent 
+actinide separation from HLLW arising from the reprocessing of fast reactor fuel, without 
+phase-modifiers. In addition to third phase formation, the solutions of these symmetrical 
+DGAs in n-dodecane co-extract other metal ions such as Mo(VI), Sr(II), Pd(II) and Zr(IV), 
+which is undesirable due to the β, γ activity associated with these elements. This can be 
+minimized either by employing complexing agents to aqueous feed or by scrubbing the 
+loaded organic phase, which ultimately increases the waste generation. Therefore, elimination 
+of third phase formation and suppression of undesirable metal ion extraction by DGAs is an 
+important requirement.  
+In the recent past, another class of extractants, namely N,N,N’,N’-tetraalkyl-3,6-
+dioxaoctane diamide (DOODA) are being studied for actinide partitioning. These extractants 
+contain two etheric oxygen atoms in the back bone alkyl chain carrying the two amide groups 
+and thus act as tetradentate ligands [69,70]. DOODAs have shown sufficient solubility in 
+nuclear diluents, n-dodecane. Among various DOODAs studied, DOODA-C8 and 
+DOODA-C12 have shown promising features for actinide partitioning due to (1) efficient 
+extraction of actinides and (2) poor extraction of fission products. The structure of these 
+DOODAs is given in figure 1.4. Though, the LOC of Nd(III) during the extraction from 3 M 

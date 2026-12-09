@@ -1,0 +1,17 @@
+{
+  "n_pairs": 4761,
+  "n_sources": 31,
+  "n_zeros": 168,
+  "icc": 0.491923514092324,
+  "icc_claimed": 0.783,
+  "icc_pass": false,
+  "b0_mae": 0.6335420613545328,
+  "b0_mae_claimed": 0.6335,
+  "b0_pass": true,
+  "b2_mae": 0.6588195014435386,
+  "b2_mae_claimed": 0.6588,
+  "b2_pass": true,
+  "manifest_lines": 683,
+  "manifest_claimed": 682,
+  "manifest_pass": false
+}

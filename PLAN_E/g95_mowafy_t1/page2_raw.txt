@@ -1,0 +1,132 @@
+a modiﬁed efﬁcient method. These compounds were applied to the
+extraction of selected actinides, lanthanides, and alkaline earth
+metals under various conditions. The main goal of the present
+work was to establish the correlation between the structure of
+diglycolamide compounds under investigations toward lantha-
+nides. A systematic investigation of the extraction behavior of lan-
+thanides in HNO3 with TDDGA were also carried out. In addition, to
+deﬁne the inﬂuence of the individual substituents (alkyl or aryl) on
+the extraction ability of diglycolamides, we have synthesized ten
+structurally related diglycolamides (DGA), Fig. 1, and grouped into
+four series for comparison:
+(i) N,N,N0,N0-tetrabutyldiglycolamide (TBDGA), N,N,N0,N0-tetra-
+hexyldiglycolamide (THDGA), N,N,N0,N0-tetraoctyldiglycola-
+mide (TODGA), and N,N,N0,N0-tetradodeceyldiglycolamide
+(TDDGA), where (R = R0, symmetrical) the length of the linear
+carbon chain on the nitrogen atom changes;
+(ii) N,N,N0,N0-tetraisobutyldiglycolamide
+(TIBDGA)
+and
+N,N,N0,N0-tetra
+(2-ethylhexyl)
+diglycolamide
+(T2EHDGA),
+where (R = R0, symmetrical) the branched alkyl group on the
+nitrogen atom changes;
+(iii) N,N0-dimetyl-N,N0-diphenyldiglycolamide
+(DMDPhDGA),
+N,N0-dimethyl-N,N0-dioctyldiglcolamides
+(DMDODGA),
+where (R – R0, unsymmetrical) the length of the carbon chain
+on the nitrogen atom has different size, R is a small group (typ-
+ically methyl) and R0 a bigger one and change (alkyl or aryl);
+(iv) N,N0-di(isobutyl)-N,N0-dioctyldiglycolamides
+(DIBDODGA),
+N,N0-di(2-ethylhexyl)-N,N0-dioctyldiglycolamides
+(D2EHDODGA), where (R – R0, unsymmetrical), had the
+same R group (R = octyl) and various in R0 group (branched
+alkyl substituent).
+2. Experimental
+2.1. Chemicals
+All chemicals used were of analytical reagent grade purity and
+used without further puriﬁcation.
+2.2. Synthesis of diglycolamides
+The ten different diglycolamides investigated in this study were
+synthesized and puriﬁed in our laboratory by using the modiﬁed
+method (three- step method) reported in our previous work
+[29,30]. The purity of ﬁnal products was controlled by different
+tools such as elemental analysis, IR and H NMR which is found to
+be higher than 98%.
+2.3. General extraction procedure
+Prior to the extraction studies, the solvents were pre-equili-
+brated with aqueous phases containing the same nitrate concen-
+trations as the aqueous phase under study in order to prevent
+the co-extraction of HNO3, which could be occurred during the dis-
+tribution of metal ions. Liquid-liquid extractions were carried out
+by shaking equal volumes of aqueous and organic phases for about
+15 min (equilibrium) in a thermostated water bath adjusted to the
+desired temperatures (15–55 ± 0.5 C). The two phases were then
+centrifuged and assayed by taking know aliquots from the aqueous
+phase. Unless otherwise stated toluene was used as diluent for the
+ten diglycolamides used.
+In all cases aqueous feed contained 5  103 M of metal nitrate
+in HNO3 solutions. The concentration of trivalent lanthanides in
+the aqueous phases was analyzed before and after extraction by
+both atomic absorption spectrometry (AAS, Perkin Elmer-400)
+and spectrophotometry (Labmed, INC., model-UVD-2950) using
+the Arsenazo-III method [31]. The distribution ratio (D) was mea-
+sured, as the ratio between the concentration of an element in
+the organic and aqueous phases. For each sample, three aliquots
+were considered and the results were critically treated. The
+amount of metal ion in the organic phase was obtained by
+subtracting the aqueous concentration from the initial aqueous
+concentration of the investigated metal ions. For acid extraction,
+the diglycolamide solutions of concentration 0.03–0.5 M in toluene
+were equilibrated with 1 M HNO3 for 30 min. After phase separa-
+tion, the acidity in the aqueous and organic phase was determined
+as previously reported [29].
+3. Results and discussion
+The optimum conditions for the extraction of trivalent lantha-
+nides ions were established by varying the experimental parame-
+ters, such as HNO3 concentration, extractant concentration, and
+the equilibration time. Toluene was chosen as the diluent for the
+investigated diglycolamides. For all extractants no third phase
+formation was observed after extraction; good and fast phase
+separation were also attained for all the extraction experiments
+that were conducted.
+Diamides derivatives, named oxapentanediamide, diglycola-
+mides, generally expressed as (RR0–NCO–CH2)2–O, are of high
+interest due to their desirable coordination properties of oxygen
+donors to metal ions. It has been found that nitrogen or sulfur do-
+nor’s ligands have higher coordination afﬁnities for trivalent acti-
+nide compared to trivalent lanthanide ions [32–35]. Within this
+merits, diglycolamides with three oxygen donors and 2 N atoms
+might have different extraction properties for actinides and lantha-
+nides. The extraction efﬁciency of the diglycolamides is thought to
+be related to both the electro-inductive effects as well as the steric
+hindrances around the binding site. Therefore, the structure of the
+diglycolamides derivatives used in the present work has been
+chosen following their different size in nitrogen substituents.
+3.1. Inﬂuence of structure
+The nature of N substituent (R and R0 groups) plays an impor-
+tant role on the extraction ability of the diamides. The diglycola-
+mides considered were synthesized with different substituting
+groups. The use of a group such as methyl allows the minimization
+of the stereochemical hindrance around the carbonyl groups. On
+the other hand, the presence of branched alkyl groups (isobutyl,
+ethylhexyl), long chain alkyl groups (butyl, hexyl, octyl or dodecyl)
+or bulk group (phenyl) bonded to the nitrogen atoms act as elec-
+tron donating, thus giving the molecular structure a more basic
+character. This series allow a systematic determination of the role
+of structure on the extraction of lanthanide ions. The extraction of
+La(III), Nd(III), Sm(III), Eu(III), Gd(III), Dy(III), Er(III) and Lu(III) from
+1.5 M HNO3 solution by 0.1 M of the different four groups of digly-
+colamides in toluene has been studied, Table 1. Except for La(III)
+and Sm(III), the extracting power of the ﬁrst group (TBDGA,
+THDGA, TODGA, TDDGA) for the investigated trivalent lanthanides
+was found to increase slightly when increasing the carbon chain
+length R and R0 from C4H9 to C6H13 (R = R0). On the other hand,
+the extraction of the investigated trivalent lanthanides was found
+to suffer a notable decrease when increasing in the alkyl chain
+R
+N
+O
+N
+R`
+O
+O
+R`
+R
+Fig. 1. Chemical structure of diglycolamide (DGA).
+E.A. Mowafy, D. Mohamed / Separation and Puriﬁcation Technology 128 (2014) 18–24
+19

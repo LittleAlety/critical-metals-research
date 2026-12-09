@@ -1,0 +1,111 @@
+5 
+ 
+modifiers increases the complexity of the organic phase by inducing a change in speciation at the molecular and 
+1 
+supramolecular scales as their concentration is large relative to that of the extractant.[44,46,55–57] Phase 
+2 
+modifiers are commonly selected to be slightly more polar than the diluent, to increase the overall polarity of the 
+3 
+organic phase and enhance solubility of aggregates.[44]  Increasing the polarity of the organic phase increases the 
+4 
+strength of the VDW interactions pushing the LOC to higher concentrations of loading.[58,59] Phase modifiers 
+5 
+have been hypothesized to disrupt the polymer chains in the organic phase, hereby preventing TPF.[52] 
+6 
+ 
+7 
+The role of phase modifiers has previously been reported by Whittaker et al., where they hypothesized that phase 
+8 
+modifiers solubilize DGA aggregates through outer-sphere interactions.[65] There have been several studies that 
+9 
+support this hypothesis, by identifying Ln to be extracted by DGAs as a [Ln(DGA)3]X3 (X = Cl-, NO3-) 
+10 
+complex.[66] As anions are located on the outer-sphere, hydrogen bonding interactions are especially relevant to 
+11 
+DGA systems.[11] Phase modifiers, such as 1-alcohols, can interact with these Ln-DGA complexes, as their -OH 
+12 
+functional group provides hydrogen bond donor capabilities to the hydrogen bond acceptor DGA carbonyl group, 
+13 
+and their long alkyl chains allow them to be soluble in organic diluents (e.g., dodecane and kerosene). The 
+14 
+addition of phase modifiers breaks up the dimeric and tetrameric aggregates through interaction with co-extracted 
+15 
+anions, limiting the interaction between outer-sphere (DGA)·(HNO3) adducts and the extracted Ln-DGA 
+16 
+complex. While phase modifiers are generally understood to inhibit TPF due to their ability to limit interactions 
+17 
+between the outer sphere adducts and Ln-DGA complexes, the impact of phase modifiers on trans-lanthanide 
+18 
+partitioning patterns is poorly understood. Since studies have shown the coordination distance of outer sphere 
+19 
+nitrates can be correlated with trans-lanthanide partitioning trends [11] , understanding how phase modifiers 
+20 
+impact outer sphere coordination could be central in understanding the effect phase modifiers might have on 
+21 
+trans-lanthanide partitioning patterns. 
+22 
+ 
+23 
+1.4 
+Current State-of-Knowledge and Summarization 
+24 
+ 
+25 
+Previous literature has explored the use of DGAs for two purposes: Sr2+ extraction, as a replacement for 18-
+26 
+crown-6 ether from used nuclear fuel, and separation of Ln3+ from An3+ with applications to reprocessing high 
+27 
+level radioactive waste.[67] Leoncini et al. focused on the synthesis of organophosphorus, diamide, and N-
+28 
+heterocycle extractants and determining which extractants yield the best distribution ratios for separation of An 
+29 
+and Ln.[68] A previous review focused on DGA systems that selectively separated An3+ from Ln3+, with 
+30 
+particular emphasis on solvent extraction.[25] Werner et al. evaluated the design, synthesis, and distribution ratios 
+31 
+of supramolecular extractants for An/Ln separations where the most effective extractants completely surround the 
+32 
+targeted Ln or An cation.[69] Another review further probed the coordination chemistry of diglycolamides 
+33 
+attached to different scaffolds such as calix arenes, pillar arenes, C/N center tripod, benzene center tripod and 
+34 
+azacyclane for understanding the selective separation of An and Ln for high level waste reprocessing.[70] The 
+35 
+effects and roles of phase modifiers on the properties of TODGA-based process flowsheets for minor actinide 
+36 
+(i.e., Am, Np, Cm) recovery operations were summarized by Whittaker et al.[65] Applications of several DGAs to 
+37 
+the selective extraction of Np, Pu, Am, Cm from high level radioactive waste–have been accomplished with 
+38 
+various ionic liquids as diluents to prevent TPF.[71] A review by Mohapatra et al. discussed the extraction of An 
+39 
+by DGAs on tripodal ligands and calix arenes in ionic liquids.[72] 
+40 
+ 
+41 
+Throughout the past decade, DGAs have been applied to hydrometallurgical processes and intra-lanthanide 
+42 
+separations.[6,11] There are limited studies that focus on probing the structure of the organic phase in DGA f-
+43 
+element systems. In addition, it is unknown to what degree some of the diluent molecules are embedded into the 
+44 
+aggregate shell, and the morphology of the solvated complex on the chemical nature of the extractant and diluent 
+45 
+is unclear.[59,73,74] Whereas there is extensive literature on the synthesis of DGAs and distribution ratios for 
+46 
+Ln/An separations, the literature lacks a collective assessment of the speciation of Ln3+ in the organic phase. This 
+47 
+review provides new insights into the field of DGA separations, specifically with an application to intra-
+48 
+lanthanide separations. This review focuses on providing an understanding of the lanthanide extracted complex 
+49 
+through probing the effects of phase modifiers, diluents, and DGA aliphatic chain length on extraction and 
+50 
+aggregation. The effects of ionic liquids as solvents on the structures of extracted DGA complexes is not 
+51 
+discussed herein: there are already two reviews that focus on understanding the DGA systems in ionic liquid 
+52 
+media.[71,72] Therefore, the focus of this review is on extraction into alkane and polar diluents.  Additional work 
+53 
+from the Mohapatra group on attaching DGA molecules to various scaffolds[69,72] is not discussed as the focus 
+54 

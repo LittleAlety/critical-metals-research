@@ -1,0 +1,67 @@
+ 
+ 
+xxvii
+4.15 
+Variation in the LOC of nitric acid in various 0.1 M DGA/n-dodecane 
+systems with the total number of carbon atoms in the alkyl groups at 
+298 K.  Organic to aqueous phase ratio= 1:1. 
+ 
+ 
+127 
+4.16 
+The structure of D3DEHDGA 
+128 
+4.17 
+Variation in the DEu(III) and DAm(III) with equilibrium concentration of 
+nitric acid in the aqueous phase at 298 K. Organic phase: 0.1 M 
+D3DEHDGA/n-dodecane. Organic to aqueous phase ratio= 1:1. 
+ 
+129 
+4.18 
+Variation in the DAm(III) and DEu(III) with the concentration of 
+D3DEHDGA/n-dodecane at 298 K. Aqueous phase: 1 M nitric acid. 
+130 
+4.19 
+Variation in the D of some metal ions with equilibrium concentration 
+of nitric acid in the aqueous phase at 298 K. Organic phase: 0.1 M 
+D3DEHDGA/n-dodecane. Aqueous phase: Nitric acid spiked with 
+either (85+89)Sr,133Ba, 106Ru, 233U tracer. Organic to aqueous phase 
+ratio=1:1. 
+ 
+131 
+5.1 
+The structure of some extractants and aqueous complexing agent 
+138 
+5.2 
+Cumulative extraction profile for the batch studies; organic phase: 0.1 
+M HDEHP+10 wt.%/V [TBP]/n-dodecane, Aqueous phase: 0.1 M 
+CA+0.05 M DTPA at pH 3 spiked with (152+154)Eu or 241Am at 298 K. 
+ 
+141 
+5.3 
+Cumulative stripping profile for  Am(III) and Eu(III) in batch studies 
+organic phase: 0.1 M [HDEHP]+10 wt.%/V TBP in n-dodecane, 
+Aqueous phase: 0.1 M CA+0.05 M DTPA at pH 3 spiked with 
+(152+154)Eu or 241Am tracer at 298 K. 
+ 
+142 
+5.4 
+Variation in the DAm(III) with equilibrium aqueous phase acidity at 
+298 K. Aqueous phase: HNO3 spiked with 241Am tracer. Organic to 
+aqueous phase ratio= 1:1. 
+ 
+148 
+5.5 
+Variation in the DEu(III) with equilibrium aqueous phase acidity at 298 
+K. Aqueous phase: HNO3 spiked with (152+154)Eu tracer. Organic to 
+aqueous phase ratio= 1:1. 
+ 
+148 
+5.6 
+Variation in the DAm(III) in a solution of HDEHDGA-0.1 M 
+D3DODGA/n-dodecane with HDEHDGA concentration. Aqueous 
+phase: HNO3 spiked with 241Am tracer. Organic to aqueous phase 
+ratio= 1:1. 
+ 
+ 
+150 

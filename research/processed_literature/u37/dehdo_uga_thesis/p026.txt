@@ -1,0 +1,76 @@
+ 
+ 
+xxv
+ 
+3.7 
+Variation in the LOC of Nd(III) with temperature and DHOA 
+concentration.Organicphase:0.1 M DEHDODGA-DHOA/n-dodecane. 
+Organic to aqueous phase ratio=1:1. 
+ 
+83 
+3.8 
+Variation in the LOC of neodymium (III) with temperature. Organic 
+phase: 0.1 M DEHDODGA in various diluents. Aqueous phase: 1 M 
+or 3 M nitric acid with neodymium (III). 
+ 
+84 
+3.9 
+Nitric acid extraction isotherm at 298 K. Organic phase: 0.1 M 
+DEHDODGA/n-dodecane 
+or 
+0.1 
+M 
+DEHDODGA-0.5 
+M 
+DHOA/n-dodecane. Aqueous phase: varying concentration of nitric 
+acid. Organic to Aqueous phase ratio= 1:1. 
+ 
+86 
+3.10 
+Variation of log DAm with log[DEHDODGA]org from nitric acid 
+medium at 298 K. 
+ 
+89 
+3.11 
+Cumulative stripping of trivalent and tetravalent metal ions from the 
+loaded organic phase as a function of number of contacts at 298 K. 
+Feed: simulated HLLW spiked with HLLW. Loaded organic phase: 
+0.1 M DEHDODGA- 0.5 M DHOA/n-dodecane. Stripping solution: 
+0.01 M DTPA-0.5 M citric acid at pH 3. Organic to Aqueous phase 
+ratio= 1:1. 
+ 
+91 
+3.12 
+Extraction of trivalent metal ions as a function of nitric acid 
+concentration in the aqueous phase at 298 K. 
+ 
+93 
+3.13 
+Variation in the D of divalent metal ions with nitric acid concentration 
+at 298 K. Organic phase: either 0.05 M TODGA + 0.05 M 
+TEHDGA/n-dodecane or 0.1 M DEHDODGA/n-dodecane. Organic to 
+aqueous phase ratio =1:1. 
+ 
+95 
+4.1 
+Plot of (log[H+](org)-2 log[H+](aq)) vs log[DGA](free) for the extraction 
+of nitric acid by UDGAs at 298 K. Aqueous phase=1 M HNO3. 
+ 
+100 
+4.2 
+Variation in the DAm(III) with concentration of nitric acid in various 
+DGAs at 298 K. Organic phase: 0.1 M DGA/n-dodecane. Aqueous 
+phase: [HNO3] spiked with 241Am tracer. 
+ 
+101 
+ 
+4.3 
+ 
+Variation in the DEu(III) with concentration of nitric acid  in UDGAs at 
+298 K. Organic phase: 0.1 M UDGA/n-dodecane. Aqueous phase: 
+[HNO3] spiked with (152+154)Eu tracer.  Organic to aqueous phase ratio 
+=1:1. 
+ 
+ 
+ 
+102 

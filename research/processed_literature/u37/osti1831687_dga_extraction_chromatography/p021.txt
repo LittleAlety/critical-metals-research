@@ -1,0 +1,23 @@
+21
+rates, and this process might be far from complete. In essence, this methodology can provide an 
+upper bound of a number of coordinating DGA ligands or coordination number, including the 
+ligands, but excluding water molecules.       
+L3-edge EXAFS measurements were employed previously to obtain quantitative information on 
+Ln(III) coordination with TODGA, both in the solid state and in solution of aliphatic organic 
+solvents. These previous studies employed a three-shell Oa/e,Ca,Ce model to account for main 
+features in the FT-EXAFS spectrum, in which a major peak is due to amido (Oa) and ether (Oe) 
+oxygens and the minor oscillations are from the alpha and beta carbon atoms connected to amido 
+and ether oxygens, respectively. We found in the current work that the goodness of the fit can be 
+improved >60% without increasing the number of fitting parameters associated with separate 
+amido Oa and ether Oe donor contributions but imposing the same Debye-Waller factors for these 
+shells. Each model for samples with low Dy loading used fixed coordination numbers consistent 
+with a homoleptic [Dy(DGA)3]3+ complex, but floated the remaining variable, which are shown in 
+Tables 4 and 5 for extraction from 3 M HCl and 3 M HNO3, respectively. The experimental and 
+fitted Eu-L3 k3(k) EXAFS and corresponding Fourier transforms for all studied systems are 
+shown in Figures 7–9. Due to the presence of a diffraction peak for DEHPDGA resins with high 
+Dy loading, the k-range is more limited for these systems, resulting in larger uncertainties of the 
+fitting parameters. Importantly, truncating kmax from 12.0 to 9.5 Å-1 had little to no effect on the 
+fitting parameters for DEHPDGA samples with low Dy loading (Table S1), but resulting in higher 
+uncertanties. The presence of the diffraction peak suggests precipitation of a solid on the resin, and 
+since this peak was only observed for the case of 3 M HCl in Figure 3, it may explain the surprising 
+drop in affinity observed for DEHPDGA relative to TODGA.

@@ -1,0 +1,10 @@
+﻿parameterization,n_states,concentration_points,n_obs,n_par,rank,min_singular_value,condition_number
+shared,[np.float64(2.0)],单浓度 0.05 M,3,3,3,4.281233e-01,1.02
+shared,[np.float64(2.0)],5 浓度 0.01–0.4 M,15,3,3,9.513026e-01,1.03
+shared,[np.float64(2.0), np.float64(3.0)],单浓度 0.05 M,3,6,3,4.203477e-01,1.02
+shared,[np.float64(2.0), np.float64(3.0)],5 浓度 0.01–0.4 M,15,6,6,4.196044e-02,22.13
+shared,[np.float64(2.0), np.float64(3.0), np.float64(4.0)],单浓度 0.05 M,3,9,3,4.197136e-01,1.02
+shared,[np.float64(2.0), np.float64(3.0), np.float64(4.0)],5 浓度 0.01–0.4 M,15,9,9,5.889902e-03,154.89
+per_metal,[np.float64(2.0)],5浓度,15,3,3,9.501325e-01,1.03
+per_metal,[np.float64(2.0), np.float64(3.0)],5浓度,15,6,6,2.466433e-02,38.28
+per_metal,[np.float64(2.0), np.float64(3.0), np.float64(4.0)],5浓度,15,9,9,4.507331e-03,205.75

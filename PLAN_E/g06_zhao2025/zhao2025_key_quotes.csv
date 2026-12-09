@@ -1,0 +1,7 @@
+﻿topic,quote,page,relevance
+branch_position_effect,The results indicate that the Lᴵ (branched chain in the α-position) outperforms ligand Lᴵᴵ (branched chain in the β-position) in extraction performance.,印刷 p.3,★ 支链位置（α vs β）改变萃取性能 ⇒ H02「支化」的可分离性得到直接检验
+slope_is_2,"Slope analysis reveals n is approximately equal to 2, indicating a 2:1 complex formation with Ln(III).",印刷 p.4,★ 斜率 ≈ 2 ⇒ 2:1 复合物，与本项目 n(La/Ce/Pr) ≈ 2 一致
+no_aggregation_assumption,Previous studies have shown that organic phases and metal ions do not aggregate when lanthanide ions are extracted by DGA ligands.,印刷 p.4,★ 原文引用「有机相与金属离子不聚集」的既有结论 ⇒ 与 DEC-969/973 的「该前提未被独立验证」形成对照
+charge_distribution,"In Lᴵ, with an α-ethylhexyl alkyl chain, the charge distribution between the two O_amide atoms is relatively uniform. However, in Lᴵᴵ, with a β-ethylhexyl alkyl chain, it is not uniform.",印刷 p.4,★ 支链位置改变两端酰胺氧的电荷分布 ⇒ H01「两端取代基均衡」的**机制层解释**
+ESP_explanation,"the average ESP values for the O_amide atoms of the Lᴵ ligand are higher than those of the Lᴵᴵ ligand, which may partly explain why the extraction performance of Lᴵ is superior to that of Lᴵᴵ",印刷 p.4,★ 静电势差 ⇒ 支链位置的效应经由**配体极性/电荷分布**传递
+acid_dependence,"the distribution ratio of Ln(III) for both ligands increase and then decrease with rising acidity, with optimal extraction at 3-4 mol/L",印刷 p.3,★ **D 随酸度先升后降，峰值在 3–4 M** ⇒ 这是「平台/最优酸度」的直接实测证据

@@ -1,0 +1,98 @@
+xii 
+ 
+4.13.  D3DEHDGA for actinide partitioning 
+ 
+ 
+ 
+                        128 
+4.13.1. Trivalent metal ion extraction by D3DEHDGA  
+ 
+                        128 
+4.13.2. Stoichiometry of trivalents with D3DEHDGA 
+ 
+                        129 
+4.13.3. Extraction of other fission products  
+ 
+                                    130 
+4.14.  Third phase formation in D3DEHDGA 
+ 
+ 
+                                    132 
+4.15.  Conclusions   
+ 
+ 
+ 
+ 
+ 
+                                    133 
+ 
+CHAPTER 5- Development of SMART approach for the separation of actinides 
+5.1. Introduction 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+                        136 
+5.2. Ln(III)- An(III) separation by HDEHP from citric acid – nitric acid medium 
+            136     
+ 
+5.2.1. Phase Disengagement                                                                                     139 
+ 
+5.2.2. Effect of phase modifiers on the separation of Ln(III) and An(III) 
+  
+139
+ 
+5.2.3. Batch extraction and stripping studies  
+ 
+ 
+ 
+            141 
+5.3. Development of a single-cycle method for minor actinide partitioning                         142 
+5.3.1. Extraction by 0.05 M HDEHDGA/n-dodecane  
+           or 0.1 M D3DODGA/n-dodecane                                                                   145 
+5.3.2. Extraction in combined extractants 
+ 
+ 
+ 
+                        146 
+5.3.3 Extraction mechanism- Effect of HDEHDGA  
+                         
+149 
+5.3.4 Extraction mechanism- Effect of D3DODGA  
+ 
+ 
+            150 
+5.3.5. Stripping studies 
+ 
+                                                                        153 
+5.4. Conclusions 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+                        157 
+ 
+CHAPTER 6-Evaluation radiation stability of unsymmetrical diglycolamides 
+6.1. Introduction 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+            158 
+6.2. Effect of γ- radiation on the extraction of trivalent metal ions  
+                        161 
+6.3. Influence of absorbed dose on extraction of  Sr(II) 
+ 
+ 
+ 
+            167 

@@ -1,0 +1,41 @@
+dir,filename,bytes,sha256,pages,text_layer,guessed_doi,topic
+UP_scihub,"(2011) Competitive extraction of lanthanides by solvent extraction using Cyanex 272 Analysis, classification and mechanism.pdf",1155378,c28b5daac4a8446b268fa001fa2a2f9c75157e162e1063adef0affcaaa994961,9,True,,
+UP_scihub,"(2020) Extraction and stripping behaviors of 14 lanthanides from nitric acid medium by N,Nâ-dimethyl-N,Nâ-dioctyl diglycolamide.pdf",1329159,530fb3f7184d0ac1a75980761b3ee3ed343b6f6babf2345e5e8165fcdd93da99,8,True,"(14 Ln, DMDODGA)",14镧系单配体
+UP_scihub,"A comparative study on the coordination of diglycolamide isomers with Nd( scp iii scp ) extraction, third phase formation, structure, and computational studies.pdf",815873,6c7fbed81d9caf2761009c6e9abc85cb2c4db1732f23184c63fe4d0ce1b1f41a,9,True,,
+UP_scihub,AGGREGATION BEHAVIOR OF ALKYLDIGLYCOLAMIDES IN n-DODECANE MEDIUM DURING THE EXTRACTION OF Nd(III) AND NITRIC ACID.pdf,600941,d148ed3d8e43dd80d1498ff2f01c8df42ea6b40cd61a6ea9c5c6c852e598b88f,29,True,,
+UP_scihub,Experimental evidence and quantum chemical insights into extraction and third phase aggregation trends in Ce(IV) organophosphates.pdf,1475311,f29b3fe95c53b32653c657d5ac2ed2925d80302ec394902872af9c7920c4722b,29,True,,
+UP_scihub,Extraction behavior of trivalent lanthanides from nitric acid medium by selected structurally related diglycolamides as novel extractants.pdf,514818,02257dfdea533f993c577e194fdb257fa34cdf91c7f3820f2dd77939f66210fb,7,True,(structurally related),多结构相关DGA
+UP_scihub,MINIMIZING THE AGGREGATION OF DIGLYCOLAMIDE REVERSE MICELLES IN n-DODECANE PHASE BY BIS-(2-ETHYLHEXYL)PHOSPHORIC ACID REACTIVE PHASE MODIFIER.pdf,774681,fb2db2c9a24eb15fd6ae2d0e671a9715bc29f73aed0fe6e5ba41e54a97faa481,33,True,,
+UP_scihub,New unsymmetrical digycolamide ligands for trivalent actinide separation.pdf,777070,a880dcf647c6b5b40986737d27ba292b342d30c7e57f688720de7c07d756acd4,9,True,,
+UP_scihub,"Separation of neodymium from lighter rare earths using alkyl phosphonic acid, PC 88A.pdf",426198,de35c2792bcefd5b2a9dfcde867223eb47cd80a894199048b5fc5e706ee8adde,10,True,,
+UP_scihub,Solvent extraction behavior of trivalent metal ions in diglycolamides having same carbon to oxygen ratio.pdf,1175461,3ecdb49b10336e68db71df4df422f0113766e02cfe0ce77c08d21642abd579a7,10,True,(C:O ratio),同C:O比多配体
+UP_scihub,Structure Activity Relationship Approach toward the Improved Separation of Rare-Earth Elements Using Diglycolamides.pdf,3070049,d018e38c653091f9ac05fc5822e4098441af1e38bba9d4f7fd1910343f1cbad5,11,True,(SAR),结构-活性关系，多配体
+UP_scihub,Synthesis and characterization of new unsymmetrical diglycolamide extractants for lanthanide ion partitioning part oneâstraight-chain alkyl derivatives.pdf,1469169,428d1e98a9de35ea7d02f37accc9a00f5e3acfd51ee0ec49dc9973498a0f687f,12,True,,
+UP_scihub,"THE NOVEL EXTRACTANTS, DIGLYCOLAMIDES, FOR THE EXTRACTION OF LANTHANIDES AND ACTINIDES IN HNO sub 3 sub – i n i -DODECANE SYSTEM.pdf",168367,1bae239b39b22d6f2be6c182a8c71fc491f2a6f7f691f92ad03d6ffe2a679219,15,True,,
+UP_scihub,The Effect of Alkyl Substituents on Actinide and Lanthanide Extraction by Diglycolamide Compounds.pdf,18106959,e9d8cb667da83fecfa4bf10d4b84e13fc70c4fc606206f7b034f6cd24d66f12b,37,True,(alkyl),烷基取代效应
+UP_scihub,The effect of alkyl chain length attached to the diglycolamide and n-paraffin on the aggregation behaviour of diglycolamide and MD simulation of aggregates.pdf,3623394,ed01490b368dc004bdbe430dac8ecb01f8fe34a6bd3f5929170d76a102e155ff,33,True,,
+UP_scihub,Tuning the diglycolamides for modifier-free minor actinide partitioning.pdf,441818,3ef621429b0f43a54d95d9a92b79f82eeaa4d4f180e248a6a515820ab496353c,10,True,,
+UP_scihub,Unsymmetrical diglycolamide for the safe management of nuclear waste.pdf,331219,2fc577410430848ae5e5d655f674d085328514192d7c2000e877262b6e24f3dc,6,True,,
+UP_scihub,ccr2023_osti.pdf,1975341,8f6387add0075b44d2c95efa8e1ca97b9c4d4eca08f2315cfd586946548a81d0,52,True,,
+UP_scihub,chalmers520335_TODGA_SF.pdf,728299,18fd6331caf62c633d843df41d5a35994234dedaa06d180440b072521affdf5a,9,True,(TODGA SF),TODGA 分离因子
+UP_scihub,d5ra00815h_2025.pdf,1158035,b60c0b675f2643dff728693fb26bf12062862c95b7c894e60f7f670dc9fdb0c4,11,True,10.1039/D5RA00815H,候选2：不对称DGA
+UP_scihub,dehdo_uga_thesis.pdf,2900543,7af01f02e1980c9608a9236b18bc23048801a60051f2e8e770df9eb2a10fcb06,248,True,,
+UP_scihub,jstage_serdj_2013_MODGA_HNO3_HCl_H2SO4.pdf,685544,4bf76e7e9e069a4a4d83c31a298af058ecd0cde1366501866a6c08884cff365b,7,True,(MODGA),MODGA 多酸
+UP_scihub,nj2023_core_curl.pdf,5314,0ccad7789f4cee64481100cc1f992b34369353f1ba29bf8fb7cd65169c02c830,1,False,,
+UP_scihub,nj2023_portal.pdf,1454869,bead7dd0caef3703b77b812abddcab6030f0f76634f2103974a27d21063fd074,10,True,,
+UP_scihub,ornl2021_SI_figshare.pdf,297674,750f2339e7fd47a16ff22bcf3757fc6bc571d80b1d9fe7160d52cf3765142135,6,True,,
+UP_scihub,osti1831687_dga_extraction_chromatography.pdf,1494427,b1e11da6311fce2dbb169382027138236fcd21f6436ee4eb3b0b6de1d440bebd,39,True,,
+UP_scihub,osti_4102449_1970_ternary.pdf,3752649,3ed242642d951e8a95e3d018217104c25b722859e3141bd2b6794408a6d51a29,133,True,,
+UP_scihub,ravi2012_tuning.pdf,441818,3ef621429b0f43a54d95d9a92b79f82eeaa4d4f180e248a6a515820ab496353c,10,True,(tuning),配体调谐
+UP_scihub,ravi2013_unsym.pdf,1469169,428d1e98a9de35ea7d02f37accc9a00f5e3acfd51ee0ec49dc9973498a0f687f,12,True,(unsym),不对称DGA
+UP_scihub,ravi2015_CO_ratio.pdf,1175461,3ecdb49b10336e68db71df4df422f0113766e02cfe0ce77c08d21642abd579a7,10,True,(C:O ratio),同C:O比多配体
+UP_scihub,salehi2025_raremetals.pdf,1476978,70aa02b52a5fb9972e08577ade263377d2eaec758fb0d3fb5937a0a15c14af59,14,True,,
+UP_scihub,sasaki2015_alkyl.pdf,18106959,e9d8cb667da83fecfa4bf10d4b84e13fc70c4fc606206f7b034f6cd24d66f12b,37,True,(alkyl),烷基取代效应
+UP_scihub,stamberga2020_sar.pdf,3070049,d018e38c653091f9ac05fc5822e4098441af1e38bba9d4f7fd1910343f1cbad5,11,True,(SAR),结构-活性关系，多配体
+UP_scihub,strain2020_lanthanide_contraction.pdf,2287284,2dfb0053e4ac598717488f1e0b2cd5883e803885c5ea62020389382a09168eaa,9,True,(contraction),镧系收缩
+UP_scihub,swami2018_nd.pdf,600941,d148ed3d8e43dd80d1498ff2f01c8df42ea6b40cd61a6ea9c5c6c852e598b88f,29,True,(Nd),Nd 配位
+UP_scihub,zhao2025_net_branched.pdf,1778870,63c7ae46ff714ac889e40d6170be0d67b9b9ce930239fd901f4ff4bb5fe32ada,8,True,(net 2025 branched),支链DGA
+UP_scihub,zhao2026_net_dmdodga.pdf,5535679,6dda94f27c9ba31993aae5653ca3781b5931b62e0055a7e132e0fc47974900bc,8,True,10.1016/j.net.2024.103379(?),DMDODGA 硝酸体系
+UP_scihub,“Straining” to Separate the Rare Earths How the Lanthanide Contraction Impacts Chelation by Diglycolamide Ligands.pdf,2287284,2dfb0053e4ac598717488f1e0b2cd5883e803885c5ea62020389382a09168eaa,9,True,,
+scihub,10_1016_j_net_2024_103379.pdf,1168803,cb8645dba504b297e825a9a417da38ae980668871bf312ab282892b29d39d895,9,True,10.1016/j.net.2024.103379,候选1：支链DGA
+scihub,10_1016_j_net_2025_103927.pdf,411641,bae504cea7ce830bd4df3b4a70e8048fd36870c10958ebb56cd7838ca58e7f4d,11,False,10.1016/j.net.2025.103927,同刊另一篇

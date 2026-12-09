@@ -1,0 +1,31 @@
+ 
+ Chapter 1 
+ 
+14
+1.7. Third phase formation in solvent extraction 
+ 
+Third phase formation is a phenomenon of great importance and concern in the 
+reprocessing of spent nuclear fuel by solvent extraction process.  It is the splitting of organic 
+phase into two phases, with the heavier one, rich in metal–solvate (or metal complex) and 
+extractant, and the lighter phase rich in diluent [13]. Usually, it occurs due to the excess 
+loading of metal complexes into organic phase, where polar metal-solvate is no longer 
+soluble in non-polar diluent such as n-dodecane.  The concentration of metal ion in the 
+organic phase above which third phase formation take places is called the limiting organic 
+concentration (LOC) and the corresponding aqueous phase concentration of metal ion is 
+known as critical aqueous concentration (CAC). The occurrence of third phase formation 
+during the solvent extraction can be explained briefly as follows.  
+Generally the hydrophilic parts of extractant are compatible enough to be soluble in 
+non-polar diluents such as n-dodecane. During the extraction of metal ions from aqueous 
+phase, the polar parts of the extractant molecule involve in complexation with metal ions to 
+result in the formation of polar metal-solvate complexes which in turn, rise in the polarity 
+difference between extractant and diluent. It is observed that above a particular concentration 
+of metal ion (LOC) in the organic phase, the polarity differences between polar metal-solvate 
+complexes and non-polar diluent molecules increases to an extent that the polar metal-
+solvates are no longer soluble in diluent. Therefore, it results in the splitting of organic phase 
+into two. Often third phase formation can be explained by the formation of reverse micelles 
+of extractant metal complexes in non-polar diluents. It is believed that the splitting is 
+essentially due to higher attractive interactions among polar metal-solvates than that of metal-
+solvate and diluent. Formation of a third phase creates inhomogeneous density and viscosity 
+in organic phase and complicates the mixing of organic and aqueous phases.  Accumulation 
+of fissile materials such as Pu in the third phase can cause criticality hazard. To avoid these 
+complications it is desirable to operate the solvent extraction process much below the limit 

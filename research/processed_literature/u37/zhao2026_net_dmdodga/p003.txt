@@ -1,0 +1,88 @@
+fluorescence spectrometer. The Eu(III) CH3OH solution (0.1 mmol/L) 
+was titrated with a CH3OH solution of 1 mmol/L DMDODGA (with each 
+titration adding 0.02 ml). The emission spectrum was acquired in the 
+wavelength range of 560–720 nm, with an excitation wavelength of 394 
+nm.
+2.6. Computational details
+The Gaussian 16 software package was used to perform structural 
+optimization and frequency analysis of the complexes formed by 
+DMDODGA with La(III), Eu(III), and Yb(III) at the gas-phase B3LYP/6- 
+311G(d)/RECP level. The energy and charge calculations of the com­
+plexes were carried out using the PBE0 functional under the same con­
+ditions [ [42–44] 01, [45,46]]. For Ln(III), a quasi-relativistic effective 
+core potential (RECP) ECP28MWB was employed, combined with the 
+corresponding valence basis set ECP28MWB-SEG, while the H, C, N, and 
+O atoms were described using the 6-311G(d) basis set [47–51]. The 
+structures, coordination modes, and bonding properties of the com­
+plexes were explored using Multiwfn [52–59].
+3. Results and discussion
+3.1. NMR analysis
+NMR spectroscopy is a sensitive and efficient method for analyzing 
+the structures of organic ligands and complexes. Fig. 3 and Fig. S2
+present the 1H NMR titration spectra of DMDODGA with La(III), Eu(III), 
+and Yb(III) forming complexes, ranging from 0.5 to 5.0 ppm. The 
+spectrum at M/L = 0 corresponds to DMDODGA in CD3OD. From Fig. 3., 
+it can be observed that as the M/L value increases from 0.0 to 0.3, the 
+NMR peaks of the free ligand gradually disappear. At M/L = 0.3, new 
+characteristic peaks appear, which can be attributed to the complex, and 
+these characteristic peaks do not change further with increasing metal 
+ion concentration, indicating that DMDODGA forms a stable 3:1 com­
+plex with Eu(III). Fig. S2(a) and (b) show the 1H NMR titration plots of 
+DMDODGA with La(III) and Yb(III). Previous studies on the extraction 
+performance of DMDODGA for Ln(III) revealed the order of distribution 
+ratios as DYb(III) ≫ DEu(III) ≫ DLa(III) [60]. Therefore, different phenomena 
+occurred in the 1H NMR spectra of the three complexes during the 
+titration process. Due to its poorer extraction performance for La, more 
+details are provided in the 1H NMR titration spectrum of DMDODGA 
+with La(III). The peaks marked as H in the figure shift to higher chemical 
+shifts with increasing La(III) concentration, indicating that coordination 
+reactions occur between DMDODGA and La(III). La(III) resides in a 
+cavity composed of one Oether and two Ocarbonyl. The M/L value of the 
+complex reaches nearly maximum displacement between 0.2 and 0.4, 
+suggesting the formation of a 3:1 type complex. As the concentration of 
+La(NO3)3 continues to increase, the NMR peaks of the free ligand remain 
+almost unchanged, indicating the formation of a stable complex. In 
+contrast, the binding energy between DMDODGA and Yb(III) is stronger, 
+resulting in rapid changes in NMR signals. The characteristic peaks of 
+the free ligand completely disappear in the 1H NMR titration spectrum, 
+showing fewer details, but it can still be seen that the ligand forms a 3:1 
+complex with Yb(III).
+3.2. ESI-MS analysis
+The species of the complexes were then investigated by electrospray 
+mass spectrometry. Fig. 4 shows the mass spectra of the complexes of 
+DMDODGA with La(III), Eu(III), and Yb(III). The peak at m/z = 385 
+corresponds to [DMDODGA⋅H]+, while m/z = 668, 672, and 685 
+correspond to [La⋅L3⋅NO3]2+, [Eu⋅L3⋅NO3]2+, and [Yb⋅L3⋅NO3]2+, 
+respectively. Additionally, species formed by DMDODGA with residual 
+Na+ from the instrument background are also present. Thus, it can be 
+concluded that the three metal ions primarily form 3:1 complexes with 
+DMDODGA, consistent with the NMR titration results. However, in the 
+previous extraction experiments, it was found through the slope method 
+that DMDODGA forms a 2:1 complex with La. This may be due to the 
+formation of complexes with various structures in the extraction system. 
+However, during the preparation of the complex for ESI-MS testing, the 
+complex transformed into a more stable 3:1 complex over time.
+3.3. Luminescence emission spectroscopy analysis
+To further analyze the coordination behavior of Ln(III) with 
+DMDODGA, the luminescence spectrum of Eu(III) with DMDODGA was 
+studied due to its better optical performance. Fig. 5 shows the spectrum 
+of the DMDODGA-Eu(III) complex in methanol at 298K.
+The 595 nm in the emission spectrum corresponds to the 5D0-7F1 
+electronic transition, 617 nm and 621 nm correspond to the 5D0-7F2 
+electronic transition, and 687 nm and 695 nm correspond to the 5D0-7F4 
+transition. Among them, the 5D0-7F1 transition is a magnetic dipole 
+transition, which is relatively insensitive to changes in the coordination 
+environment. The 5D0-7F2 electronic transition is an electric dipole 
+transition considered as a “hypersensitive” transition, easily influenced 
+by the nature of the ligand and the local symmetry of the Eu(III) com­
+plex. As can be seen from Fig. 5 (a), the splitting of the 5D0-7F2 transition 
+peak indicates that the complex has poor symmetry and uneven distri­
+bution of the electron cloud around Eu(III), causing energy level split­
+ting of Eu(III). The splitting of the 5D0-7F4 transition peak further 
+confirms the poor symmetry of the complex. Fig. 5. (b) shows the 
+Fig. 3. 1H NMR titration spectra of DMDODGA with Eu(NO3)3 in CD3OD.
+Fig. 4. ESI-MS spectra of the DMDODGA with La(III), Eu(III), Yb 
+(III) complexes.
+C. Zhao et al.                                                                                                                                                                                                                                    
+Nuclear Engineering and Technology 58 (2026) 103927 
+3 

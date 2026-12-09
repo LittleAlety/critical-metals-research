@@ -1,0 +1,13 @@
+test,status,error
+M01_mediated_rank,PASS,
+M02_rank1_isotropic,PASS,
+M03_crossover,PASS,
+M04_ratio_criterion,PASS,
+M05_RLH_computable,PASS,
+M06_var_mean,PASS,
+M07_full_derivative,PASS,
+M08_pseudo_det,PASS,
+M09_example_param,PASS,
+M10_error_interpretation,PASS,
+M11_symbol_conflict,PASS,
+M12_u047_cpfe,PASS,

@@ -1,0 +1,98 @@
+26 
+ 
+Figure 15. Trends across the Ln series for various asymmetrical 
+DGAs in both HNO3 and HCl. [23,26,39] 
+ 
+ 
+1 
+Although the number of DGAs per Ln is similar among the several systems analyzed, it is also important to gain a 
+2 
+better understanding of their various interactions through FT-IR. In particular, two such systems used the 
+3 
+DMDODGA with two unique isomers, where there are conjugation and induction effects that exist specifically in 
+4 
+the amide group simultaneously, with strong nitrogen conjugation weakening the C=O bond.[47] Conjugation 
+5 
+effects arise from interactions between orbitals in a σ-bond (C-H or C-C) with those in a π-bond (C=O or 
+6 
+C=N).[115] In contrast, inductive effects refer to dipole induced interactions due to the different 
+7 
+electronegativities of the oxygen atom and nitrogen atoms in the amide.[116] These effects create the charge 
+8 
+distributions of either Nδ+-C=Oδ- or Nδ--C=Oδ+. The weakening degree of two C=O bonds is different due to the 
+9 
+difference in induction between groups, creating a clear split in the C=O stretch.[47] The authors claim that 
+10 
+asymmetric DGAs have tridentate coordination through two C=O groups and one C-O-C group, [47] however 
+11 
+this is a difficult conclusion to make from purely FT-IR data, as the C-O-C stretch is merely the response of the 
+12 
+DGA backbone to the change in the C=O stretch. To make the claim that these asymmetric DGAs are in fact 
+13 
+tridentate, additional studies are recommended, particularly EXAFS. It should be noted that EXAFS has yet to be 
+14 
+done on these systems in the presence of a phase modifier, thereby making it difficult to hypothesize the actual 
+15 
+solution structure. Further evaluation regarding the O-N-O symmetric and asymmetric stretches are required 
+16 
+before making assumptions as to whether nitrates are located in the inner or outer-sphere. 
+17 
+ 
+18 
+The similar data shown in Figure 15, for both the HNO3 and HCl systems suggests that the counter-anions likely 
+19 
+are located in the outer-sphere, as chlorides are unlikely to coordinate to Ln under these conditions. Asymmetrical 
+20 
+DGAs have previously been studied predominantly in HCl media for applications to hydrometallurgy, with a 
+21 
+focus on heavy Ln3+. Both DiPrDODGA and DPrDODGA have similar distribution coefficients to TODGA, 
+22 
+which the authors attribute the extraction trend with increasing alkyl chain length to its increase in oleophilicity 
+23 
+and increase in steric crowding.[26] However, the authors overlooked the structure of the extractant impacting 
+24 
+extraction of Ln3+. Amongst these select DGAs, it was found that the extraction of lanthanides by both 
+25 
+DiPrDODGA and DPrDODGA are independent of Ln3+ concentration, as is true for TODGA.[26] This suggests 
+26 
+the absence of polynuclear Ln-DGA complexes. For each DGA a different concentration of HCl was used, and 
+27 
+the authors did not clarify as to why the concentration of HCl was not kept constant.[26] The variability in HCl 
+28 
+concentrations prevents conclusive comparisons between systems from being made.  
+29 
+ 
+30 
+Although EXAFS has not yet been completed in the presence of phase modifiers, solid state and solution EXAFS 
+31 
+studies of the nitrate and chloride salts of Er3+ complexes with DMDPhDGA reveal differences in the 
+32 
+La
+Ce
+Pr
+Nd
+Pm
+Sm
+Eu
+Gd
+Tb
+Dy
+Ho
+Er
+Tm
+Yb
+Lu
+1.5
+2
+2.5
+3
+3.5
+4
+4.5
+Number of DGAs per Ln
+log DLn vs. log [DGA]
+Liu - DMDODGA/kerosene (40 vol% 1-octanol) - 3 M HNO3
+Liu - asym. DMDODGA/kerosene (40 vol% 1-octanol) - 3 M HNO3
+Du - DPrDODGA/octane (10 vol% 1-octanol) - 0.4 M HCl
+Du - DiPrDODGA/octane (10 vol% 1-octanol) - 0.1 M HCl
+Mowafy - DiBDDdDGA/dodecane (25 vol% 1-octanol) - 2 M HCl

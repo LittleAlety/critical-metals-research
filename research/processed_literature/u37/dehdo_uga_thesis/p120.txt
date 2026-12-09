@@ -1,0 +1,46 @@
+Chapter 3 
+ 
+86 
+ 
+Figure 3.9. Nitric acid extraction isotherm at 298 K. Organic phase: 0.1 M 
+DEHDODGA/n-dodecane or 0.1 M DEHDODGA-0.5 M DHOA/n-dodecane. Aqueous 
+phase: varying concentration of nitric acid. Organic to Aqueous phase ratio= 1:1. 
+ 
+3.6. Effect of phase modifier on the extraction of metal ions 
+Since the solvent composition is optimized to 0.1 M DEHDODGA-0.5 M DHOA in 
+n-dodecane for partitioning of minor actinides from HLLW, the extraction behavior of 
+various metal ions was studied in this solvent, and the results are shown in table 3.10. It is 
+interesting to note that the D of trivalent lanthanides and actinides are greater than 300 above 
+4M nitric acid media. Comparing table 3.6 and table 3.10, one can notice that the distribution 
+ratios of Am(III), Eu(III), Y(III), and Zr(IV) decrease with the addition of 0.5 M DHOA to 
+0.1 M DEHDODGA/n-dodecane. A similar behavior was also reported in the symmetrical 
+diglycolamide, TODGA. This could be attributed to the breakage of reverse micelles of DGA 
+aggregates in the presence of DHOA [68]. However, the magnitude of D observed for these 
+metal ions are quite high for complete extraction in 1-2 contacts from 3-4 M nitric acid 
+medium. It is also observed that the distribution of other metal ions is lowered in the presence 
+0.0
+0.5
+1.0
+1.5
+2.0
+2.5
+3.0
+3.5
+4.0
+4.5
+5.0
+5.5
+0.0
+0.1
+0.2
+0.3
+0.4
+0.5
+0.6
+Above this, third phase forms
+[H
++]org/ M
+[H
++]aq/ M
+ 0.1 M DEHDODGA/n-dodecane
+ 0.1 M DEHDODGA-0.5 M DHOA/n-dodecane

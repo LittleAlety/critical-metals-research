@@ -1,0 +1,95 @@
+22
+Table 4.  Metrics from the Dy L3-edge EXAFS data fitting using the four-shell Oa,Oe,Ca,Ce model 
+for homoleptic [Dy(DGA)n]3+ complexes extracted from 3 M HCl.a   
+DEHPDGA
+TODGA
+DMDODGA
+Parameters
+low Dy3+
+high Dy3+
+low Dy3+
+high Dy3+
+low Dy3+
+high Dy3+
+CN (Oa+Oe)
+So2
+E(0), eV
+r(Eu-Oa), Å
+r(Eu-Oe), Å
+r(Eu-Ca), Å
+r(Eu-Ce), Å
+O, Å2
+C, Å2
+9.0(6)
+1.171(76)
+8.6(10)
+2.375(10)
+2.53(3)
+3.25(3)
+3.44(3)
+0.0040(17)
+0.0047(28)
+8.2(8)
+1.171(109)
+8.4(15)
+2.373(12)
+2.52(5)
+3.23(4)
+3.42(4)
+0.0037(33)
+0.0025(37)
+9.0(7)
+1.231(90)
+8.5(9)
+2.374(8)
+2.50(3)
+3.26(2)
+3.45(2)
+0.0056(21)
+0.0037(26)
+9.0(6)
+1.231(78)
+8.9(6)
+2.365(8)
+2.48(2)
+3.27(2)
+3.47(2)
+0.0048(10)
+0.0056(21)
+9.0(6)
+1.225(79)
+8.8(7)
+2.374(8)
+2.52(2)
+3.27(2)
+3.46(2)
+0.0047(13)
+0.0033(22)
+6.9(4)
+1.225(79)
+9.0(8)
+2.370(8)
+2.51(2)
+3.24(2)
+3.44(3)
+0.0045(13)
+0.0071(31)
+a The coordination numbers for Oa, Oe, Ca, and Ce were fixed at 6, 3, 6, and 6 for samples at low 
+Dy3+ loading (615 mM). Coordination numbers at high (9.23 mM) Dy3+ loading were obtained 
+assuming the same amplitude reduction factors, So2, at low and high Dy3+ loading. Fitting of the 
+EXAFS data for DEHPDGA was done over a range of 3 to 9.5 Å
+−1 and for TODGA and 
+DMDODGA over a range of 3 to 12.0 Å
+−1.
+Table 5.  Metrics from the Dy L3-edge EXAFS data fitting using the four-shell Oa,Oe,Ca,Ce model 
+for homoleptic [Dy(DGA)n]3+ complexes extracted from 3 M HNO3.a    
+DEHPDGA
+TODGA
+DMDODGA
+Parameters
+low Dy3+
+high Dy3+
+low Dy3+
+high Dy3+
+low Dy3+
+high Dy3+

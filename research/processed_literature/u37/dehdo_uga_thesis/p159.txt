@@ -1,0 +1,73 @@
+Chapter 4 
+125 
+ 
+Figure 4.14. Variation in the DSr(II)with concentration of nitric acid in the aqueous phase 
+in various 0.1 M UDGA/n-dodecane solutions at 298 K. Organic to aqueous phase 
+ratio=1:1. 
+ 
+ 
+Table 4.10. Separation factor of Am(III) over Sr(II) achieved with the use of 0.1 M 
+UDGA/n-dodecane as a function of equilibrium nitric acid concentration at 298 K. 
+Organic to aqueous phase ratio=1:1. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+HNO3/ 
+M 
+SF(DAm(III)/DSr(II)) 
+DBD3DGA D3DHDGA D3DODGA D2D3DGA 
+0.1 
+12.5 
+33.3 
+100 
+1.3 
+0.5 
+64.5 
+- 
+26 
+23 
+1 
+161 
+233 
+12.5 
+27.5 
+3 
+863 
+1000 
+177.5 
+830 
+4 
+1304 
+1034 
+231 
+984 
+0
+1
+2
+3
+4
+0
+1
+2
+3
+4
+DSr(II)
+[HNO3]eq/ M
+ TODGA
+ D
+3DODGA
+ D
+3DHDGA
+ DBD
+3DGA
+ D
+2D
+3DGA

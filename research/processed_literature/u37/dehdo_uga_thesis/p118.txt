@@ -1,0 +1,40 @@
+Chapter 3 
+ 
+84 
+ 
+Figure 3.8.  Variation in the LOC of neodymium (III) with temperature. Organic phase: 
+0.1 M DEHDODGA in various diluents. Aqueous phase: 1 M or 3 M nitric acid with 
+neodymium (III). 
+ 
+3.4.4. Effect of diluent on third phase formation 
+It was reported that the nature of diluent shows significant influence on the third 
+phase formation behavior. In this context, the third phase formation behavior of 
+DEHDODGA was studied in various diluents such as decane, dodecane and tetradecane at 
+different temperatures. The effect of the diluent nature on the LOC of Nd(III) in 0.1 M 
+DEHDODGA is shown in figure 3.8. It is observed that LOC values decrease with increase in 
+alkyl chain length of diluent. Suresh et al. [12] observed a similar trend in the LOC of Th(IV)  
+in various trialkylphosphate extractants. Studies by Nave et al. [59] indicated the formation 
+of tetrameric reverse micelles in TODGA in n-dodecane systems at different nitric acid 
+concentrations.The loading capacities of the solvent depends not only on the aqueous phase 
+acidity and temperature but also on the molecular size of the diluent[24]. The decrease in 
+285
+290
+295
+300
+305
+310
+315
+320
+3
+6
+9
+12
+15
+18
+21
+LOC of Nd(III)/ mM
+Temperature/ K
+ decane, 3 M nitric acid
+ dodecane, 3 M nitric acid
+ decane, 1 M nitric acid
+ tetradecane, 1 M nitric acid

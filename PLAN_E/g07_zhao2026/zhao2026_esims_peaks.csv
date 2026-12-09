@@ -1,0 +1,4 @@
+﻿element,free_ligand_mz,free_ligand_assignment,complex_mz,complex_assignment,na_mz,na_assignment,evidence_grade,note
+La,385,[DMDODGA-H]+,668,[La-L3-NO3]2+,791,[Na-L3]+,L1（图内峰位标注）,★ 1:3 复合物（ESI-MS 直接测定）
+Eu,385,[L-H]+,672,[Eu-L3-NO3]2+,791,[Na-L3]+,L1（图内峰位标注）,★ 1:3 复合物（ESI-MS 直接测定）
+Yb,385,[L-H]+,685,[Yb-L3-NO3]2+,791,[Na-L3]+,L1（图内峰位标注）,★ 1:3 复合物（ESI-MS 直接测定）

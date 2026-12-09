@@ -1,0 +1,126 @@
+longer alkyl chains, such as N,N-di(2-ethylhexyl)-N′,N′-di(octyl) digly­
+colamide, N,N-di(decyl)-N′,N′-di(hexyl) diglycolamide, and N,N-di 
+(dodecyl)-N′,N′-di(butyl) diglycolamide. They found that although these 
+compounds have the same carbon-to-oxygen ratio, their extraction 
+performance and ability to inhibit third-phase formation vary signifi­
+cantly due to differences in the structure of the alkyl substituents. Sun 
+Guoxin and others [24–30] found that asymmetric diglycolamides with 
+both long and short alkyl chains can maintain good lipophilicity while 
+reducing steric hindrance, exhibiting better performance in inhibiting 
+the formation of a third phase. The extraction performance for trivalent 
+lanthanides and actinides is also still satisfactory. Ligands of this type 
+are also a research focus in this field. In the previous study, the research 
+group synthesized a series of asymmetric diglycolamides with methyl as 
+the short alkyl chain and n-octyl, n-decyl, and n-dodecyl as long alkyl 
+chains. They explored the structure-activity relationship of these 
+different long alkyl chains by measuring the distribution ratio [28,30]. 
+N, N′-dimethyl-N, N′-dioctyl diglycolamide (DMDODGA) with a long 
+n-octyl alkyl chain was found to have the best extraction performance on 
+Ln (III). The structure-activity relationship was analyzed using distri­
+bution ratio measurements and quasi-relativistic density functional 
+theory (DFT) [24].
+Previous studies mainly focused on the chain length of the alkyl 
+chains of diglycolamide, with relatively few studies related to branched 
+alkyl chains [29,31]. In this study, we synthesized two asymmetric 
+diglycolamides with branched chains using a two-step method [25]: N, 
+N′,-dimethyl-N,N′- di(1-ethylhexyl) diglycolamide (DMDEHDGA, LI), 
+and N,N′,-dimethyl-N,N′-di(2-ethylhexyl) diglycolamide (DMD2EHDGA, 
+LII). Extraction experiments of Ln(III) (La, Pr, Eu, Tb, Er, Yb) with these 
+two ligands were conducted to compare their extraction properties. The 
+coordination properties and complex structures of the ligands were 
+analyzed using software like Gaussian 16 and Multiwfn. The 
+structure-activity relationship of the two ligands was examined through 
+a combination of experimental and theoretical calculations. The 
+research results provide a theoretical basis for designing and synthe­
+sizing ligands with other specific functions.
+2. Experimental and methods
+2.1. Synthesis
+Fig. 2 illustrates the synthetic routes of the ligands. The secondary 
+amine was synthesized by reacting the corresponding brominated 
+alkane with methylamine in a hydrothermal reactor, while diacetyl 
+chloride was produced from diglycolic acid and sulfoxide chloride. 
+Diglycolamide was obtained by stirring diacetyl chloride with the pre­
+pared secondary amine at a 1:2.5 ratio for 2 h at temperatures below 
+278 K. The product underwent an overnight reaction at room temper­
+ature, followed by purification through rotary evaporation, filtration, 
+washing, and vacuum drying to yield the final target product. It was 
+characterized using HPLC and showed a purity greater than 95 %. The 
+yield was about 60 %.
+The structures of the target products N,N′,-dimethyl-N,N′-di(1-eth­
+ylhexyl) diglycolamide (DMDEHDGA, LI), and N,N′,-dimethyl-N,N′-di(2- 
+ethylhexyl) diglycolamide (DMD2EHDGA, LII) are shown in Fig. 3. LI 1H 
+NMR (CDCl3) δ: 0.86 (m, 6H, CH3
+1−ethylhexyl), 1.46 (m, 10H, 
+CH2
+1−ethylhexyl), 2.77 (t, 3H, CH3
+dimethyl), 3.50, 4.53 (dq, 1H, 
+CH1−ethylhexyl), 4.38, 4.36 (d, 2H, CH2
+amide). LII 1H NMR (CDCl3) δ: 0.90 
+(m, 6H, CH3
+1−ethylhexyl), 1.28 (m, 8H, CH2
+1−ethylhexyl), 1.65 (q, 1H, 
+CH1−ethylhexyl), 2.95 (t, 3H, CH3
+dimethyl), 3.24 (m, 2H, CH1−ethylhexyl), 4.34 
+(s, 2H, CH2
+amide).
+2.2. Solvent extraction
+The concentration of the Ln(NO3)3⋅6H2O aqueous phase was set to 3 
+mmol/L, with the aqueous phase made by diluting the concentrated 
+mother liquor of Ln(NO3)3⋅6H2O with varying concentrations of nitric 
+acid. The organic phase was prepared using corresponding ligands in a 
+40/60 (v/v)% n-octanol/kerosene diluent, where n-octanol acts as a 
+phase modifier to prevent third-phase formation during extraction. Prior 
+to the extraction experiments, the organic phase was thoroughly con­
+tacted with 3 mol/L nitric acid to eliminate its influence on the extrac­
+tion results. The extraction experiments were conducted in a mixer with 
+equal volumes of the two phases and an extraction time of 30 min. It was 
+observed that equilibrium was reached at around 20 min, so the 
+extraction time was set to 30 min. Afterward, the phases were separated 
+by centrifugation at 3000 rpm for 5 min. The aqueous phase was then 
+removed, diluted, and analyzed for metal ion concentration using ICP- 
+MS.
+The Ln (III) concentration in the organic phase was calculated by 
+subtracting its concentration in the aqueous phase from that in the initial 
+aqueous phase. The distribution ratio DLn is defined by equation (1): 
+DLn =
+[
+Ln3+]
+org
+[
+Ln3+]
+aq
+=
+Vaq
+( [
+Ln3+]
+ini −
+[
+Ln3+]
+aq
+)
+Vorg
+[
+Ln3+]
+aq
+=
+[
+Ln3+]
+ini −
+[
+Ln3+]
+aq
+[
+Ln3+]
+aq
+(1) 
+The subscripts aq and org represent the aqueous and organic phases, 
+respectively. [Ln3+]ini is the initial Ln(III) concentration in the aqueous 
+phase, while [Ln3+]aq and [Ln3+]org are the Ln(III) concentrations in the 
+Fig. 1. The structure of diglycolamides.(R1=R2 = R3=R4, it is called symmetric 
+diglycolamides; when different substituents exist, it is called asymmetric 
+diglycolamides).
+Fig. 2. The synthesis route of diglycolamides.
+Fig. 3. The structure of DMDEHDGA and DMD2EHDGA.
+C. Zhao et al.                                                                                                                                                                                                                                    
+Nuclear Engineering and Technology 57 (2025) 103379 
+2 

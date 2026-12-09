@@ -1,0 +1,20 @@
+Accepted Manuscript
+ 
+14 
+Extractability of carbamoyl phosphine oxide (CMPO) and diphosphine dioxide (DPDO) has been 
+reported to increase because of their phenyl substituents, which have a unique aryl effect.[38] 
+Because these phenyl group of phosphine oxides have conjugated double bonds with P=O, these 
+double bonds are more stable than a C–C single bond. However, the position of phenyl and 
+carbonyl C=O groups in DGA derivatives (–CO–N–ph) is different from that of a conjugated 
+double bond. The functional group, C=O, is less stable in aromatic amide derivatives of DGA 
+because of the electron-withdrawing effect of phenyl groups. 
+  Figure 7 also indicates that the D values decreased gradually with the number of carbon atoms in 
+the alkyl chain. The D values for a smaller number of carbon atoms (3–6) decrease more 
+noticeably than those for large numbers of carbon atoms (6–12). It is possible that the decrease in 
+D values could correlate with steric hindrance; such an effect would likely be more significant in 
+extractants with short carbon chains. The effect of carbon chain length on extractability, especially 
+for mono- and diamides, have been studied.[16,39–41] The results in the present work are in 
+general agreement with those reported previously.   
+ 
+ 
+Downloaded by [University of Nebraska, Lincoln] at 06:38 19 September 2015 

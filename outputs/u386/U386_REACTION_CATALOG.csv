@@ -1,0 +1,5 @@
+reaction_id,mechanism,phase,element_balanced,charge_balanced,lhs_charge,rhs_charge,element_mismatch,ligand_stoich,status,note
+R1_neutral_DGA_solvation,中性 DGA 溶剂化（无酸共萃）,aq -> org,True,True,0,0,,3,BALANCED,M³⁺ + 3NO₃⁻ + 3L(org) ⇌ M(NO₃)₃·3L(org)。硝酸根随金属进入有机相。
+R2_neutral_DGA_acid_adduct,中性 DGA 溶剂化 + 1 个 HNO₃ 共萃,aq -> org,True,True,0,0,,3,BALANCED,在 3 M HCl/HNO₃ 高酸下常见；但本仓库 acid_loading 缺失，无法定量检验。
+R3_acidic_cation_exchange,酸性 diglycolamic acid 阳离子交换,aq -> org,True,True,3,3,,3,BALANCED,3 个 HL 释放 3 个 H⁺，配体去质子后配位。这是酸性配体的标准机理。
+R4_ML2_pathway,ML2 路径（2 配体 + 3 硝酸根）,aq -> org,True,True,0,0,,2,BALANCED,**配体计量 = 2，与 R1/R2 的 3 不同**。若真存在 ML2 物种，其条件常数与 ML3 路径**量纲不同，不可直接相减**。

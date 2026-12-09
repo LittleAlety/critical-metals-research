@@ -1,0 +1,24 @@
+20
+formed at excess concentration of Ln is an important question. To corroborate our EXAFS 
+analysis, as detailed below, DFT calculations were performed for complexes with 2:1 ligand-to-
+metal ratio containing three, two, and no water molecules. The number of coordinating water 
+molecules in Ln aqua ions changes continuously from nine to eight across the Ln series. [34, 35]  It 
+is expected that a similar trend in coordination number will persist for complexes with two neutral 
+DGA ligands, though it is hard to determine the exact number of water molecules or reliable free 
+energy differences between the extractant complexes formed with DGA resins and variable 
+number of water molecules. Exemplified for DMDODGA, Table 5 shows by how much the 
+average computed bond and interatomic distances shorten by replacing one ligand with three water 
+molecules and decreasing the number of water molecules in the primary coordination shell. The 
+validity of these structural models will be assessed by comparing the changes in the near-neighbor 
+atom distances between 3:1 and 2:1 DGA-to-Dy complexes to the metrics obtained by EXAFS at 
+low and high Dy loading.
+EXAFS analysis. EXAFS spectroscopy is one of the few techniques that can directly probe metal 
+ion coordination structure in complex environments with no long-range order. However, being a 
+local-structure probe method, EXAFS has only weak sensitivity to the back-scattering atoms 
+located in the outer coordination shell. Consequently, the choice of either three tridentate DGA 
+ligand or two DGA ligands and three water molecules in the primary shell is not expected to 
+significantly impact the EXAFS metrics and result in unambiguous discrimination between these 
+two cases. Therefore, it was decided to dry resin samples overnight at 80oC to remove some water 
+that might reside in the primary shell, which would have a larger effect on the metrics for 
+coordination number and bond distances obtained from EXAFS fitting. One drawback of this 
+approach is that resin samples with different affinity for water will be losing water at different 

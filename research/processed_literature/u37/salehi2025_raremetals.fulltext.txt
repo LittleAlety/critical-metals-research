@@ -1,0 +1,1536 @@
+ORIGINAL ARTICLE
+Solvent extraction systems for selective isolation of light rare
+earth elements with high selectivity for Sm and La
+Hossein Salehi*
+, Samane Marouﬁ, Rasoul Khayyam Nekouei,
+Veena Sahajwalla
+Received: 5 June 2024 / Revised: 9 August 2024 / Accepted: 13 August 2024
+ The Author(s) 2025, corrected publication 2025
+Abstract This study details a comprehensive approach
+focusing on the effective separation of light rare earth
+elements (REEs) via solvent extraction technique. A stock
+solution containing lanthanum, cerium, neodymium, pra-
+seodymium, and samarium was prepared by dissolving
+their pure mixed oxide (reclaimed from spent Ni-MH
+batteries) in a diluted HCl solution. Key extractants,
+including
+bis
+(2,4,4-trimethylpentyl)
+phosphinic
+acid
+(Cyanex 272), Cyanex 572, trialkylphosphine oxide (Cya-
+nex 923), and 2-ethylhexylphosphonic acid mono-2-ethyl-
+hexyl ester (PC 88A), along with tributyl phosphate (TBP)
+as a phase modiﬁer, were utilized to form organic systems.
+The extraction behavior and separability of these systems
+at various pH levels as well as their extraction mechanisms
+were investigated. The results demonstrated a direct rela-
+tionship between the extraction trend and the experimental
+pH value, with enhanced selectivity when TBP was added.
+Notably, Nd and Pr exhibited similar extraction behaviors,
+with minor deviations from Ce, making their separation
+difﬁcult to achieve. Sm extraction followed a distinct trend,
+allowing for its separation from other elements at pH B 2.
+In contrast, La exhibited a low afﬁnity for coordination
+with extractants when pH was B 3.5, facilitating the sep-
+aration of other elements from La, which could then be
+isolated in the rafﬁnate. Among the studied organic sys-
+tems, combinations of Cyanex 572 and PC 88A with TBP
+demonstrated superior performance in element separation.
+Optimum separation factors were calculated with bCe/La =
+12, bNd/La = 87, bPr/La = 127, and bSm/La = 3191 for the
+former, and bSm/Ce = 54, bSm/Nd = 20, and bSm/Pr = 14 for
+the latter. These ﬁndings provide valuable insights for
+selecting extraction systems and designing experiments for
+the effective solvent extraction separation of light REEs
+from their mixture.
+Keywords Solvent extraction; Rare earth elements;
+Individual separation; Ni-MH batteries; Extraction
+mechanism
+1 Introduction
+The demand for critical minerals required for clean energy
+is projected to increase signiﬁcantly, potentially reaching
+up to 3.5 times its current level by 2030, among which rare-
+earth elements (REEs) have received increasing traction
+[1].
+REEs
+have
+become
+indispensable
+for
+driving
+advancements across diverse technological frontiers. Their
+unique properties make their role vital in electronics, clean
+energy, lighting, defense, and healthcare industries [2]. The
+leading end uses of REEs are in magnets, catalysts, pol-
+ishing materials, ceramics and glass, batteries, phosphors,
+and metallurgical applications, which indicate the impor-
+tance of REEs in strategic industries [3]. According to the
+U.S. Geological Survey, the estimated global mine pro-
+duction of REE in 2023 increased by 16.7% to 350 kt of
+REE oxide (REO) equivalent, compared to the 2022 value
+of 300 kt [4]. The most recent data on the global recycling
+rate of REEs indicate that despite the criticality of these
+elements and the intensive environmental impact associ-
+ated with their mining, only less than 2% of REEs are
+Supplementary Information The online version contains
+supplementary material available at https://doi.org/10.1007/s12598-
+024-03019-7.
+H. Salehi*, S. Marouﬁ, R. Khayyam Nekouei, V. Sahajwalla
+Centre for Sustainable Materials Research and Technology,
+School of Materials Science and Engineering, SMaRT@UNSW,
+UNSW Sydney, Sydney, NSW 2052, Australia
+e-mail: h.salehi@unsw.edu.au
+1
+Rare Met. (2025) 44(3):2071–2084
+https://doi.org/10.1007/s12598-024-03019-7
+RARE METALS
+
+currently recycled, which is dramatically low compared to
+the recycling rate of iron and steel (90%) [5, 6]. This
+highlights the importance of developing efﬁcient recycling
+technologies to unlock REEs from end-of-life products and
+reduce the reliance on primary mining [7]. According to
+the latest data available, the market size of REEs recycling
+in 2022 was US$ 286.9 M, which is predicted to reach US$
+649.1 M in 2031, with pyrometallurgical technology seg-
+ment dominating the market [8].
+While the extraction and recovery of REEs stand as the
+primary economic challenge in their production, the indi-
+vidual separation of these elements to yield pure products
+constitutes a signiﬁcant scientiﬁc bottleneck in their pro-
+duction cycle. This is due to the frequent coexistence of
+REEs in both primary and secondary resources, presenting
+a formidable challenge for separation owing to their
+remarkably similar chemical properties and closely mat-
+ched ionic radii. For catalysts and ceramics, the application
+of individual REEs is often deemed unnecessary, poten-
+tially owing to the relatively lower sensitivity of these
+applications to raw material purity, or in some cases, due to
+the beneﬁts derived from the combined properties of
+multiple REEs. However, high-tech applications and the
+demand for new materials necessitate REE raw materials of
+high purity. This implies that mixed REE concentrates
+must undergo separation processes to obtain pure individ-
+ual REE compounds before they can be utilized in such
+applications [9]. Nevertheless, achieving high-purity indi-
+vidual products from mixed REE concentrates through
+simple fractional crystallization or precipitation presents
+signiﬁcant challenges [10, 11]. The authors conducted a
+thorough analysis and discussion of various hydrometal-
+lurgical techniques for the separation of REEs in their
+recent review paper [2]. Among these separation methods,
+solvent extraction is widely recognized and extensively
+used as the most effective, efﬁcient, and economically
+viable method for separating adjacent REEs into highly
+pure individual element products [12, 13]. The process
+relies on the selective partitioning of metal ions from an
+aqueous solution into an immiscible phase containing
+extractant molecules and a solvent (typically organic sub-
+stances). Metal ions form hydrophobic complexes with the
+extractant, and subsequently transfer from the aqueous
+phase to the non-aqueous phase [14]. Solvent extraction is
+widely recognized as a suitable commercial technology for
+separating REEs due to its capability to handle large vol-
+umes of diluted pregnant solutions effectively [15]. Studies
+have shown that solvent extraction can effectively turn
+Acid Mine Drainage into a commercially viable feedstock
+for rare-earth production [16]. Furthermore, the develop-
+ment of innovative approaches and sequential step-leach-
+ing processes has advanced the ﬁeld of REE extraction,
+making solvent extraction a key component in the recovery
+and separation of REEs from complex aqueous feedstock
+solutions [17, 18].
+La, Ce, Nd, Pr, and Sm are classiﬁed as light REEs
+(LREEs), with critical applications in diverse technological
+sectors including clean energy, consumer electronics, oil
+reﬁning, and nuclear technology [19]. Due to their closely
+similar electronic conﬁgurations, these elements share
+signiﬁcant overlap in their chemical properties, posing a
+challenge for their separation. While cerium may exhibit
+either 3 or 4 valence states, the remaining LREEs typically
+exist in a 3-valence state under standard conditions. The
+stability of extracted species for REE ions sharing the same
+valence is determined by their ionic radii [12]. The gradual
+decrease in ionic radii from lanthanum to lutetium, known
+as lanthanide contraction, leads to slight variations in
+basicity, facilitating the separation of individual REEs
+from mixtures. Basicity refers to an element’s capacity to
+accept a proton (H?) to form a stable compound with
+predictions regarding complex formation tendencies, sol-
+ubility, and hydrolysis of the elements being made based
+on these basicity variations [20]. Building upon these
+theories, various studies have highlighted the effectiveness
+of solvent extraction in separating adjacent REEs and have
+introduced several techniques to improve this process [21].
+These strategies are primarily devised based on differences
+in the afﬁnity of REE ions to form complexes with dif-
+ferent aqueous species, extractants, or both. These differ-
+ences stem from variations in thermodynamic stability,
+hydrophobicity, or the extraction electrochemistry of dis-
+tinct REE complexes [2].
+Organophosphorus extractants ﬁnd wide-ranging appli-
+cations in the recovery and separation of REEs, owing to
+their high selectivity and chemical stability. Researchers
+have explored various auxiliary approaches in conjunction
+with these extractants, including saponiﬁcation with alkali
+salts, selective scrubbing from the loaded organic phase,
+mixing
+different
+extractants
+(synergism)
+[22],
+and
+employing complexing or buffering agents. Dzulqornain
+et al. [23] investigated the effectiveness of di-(2-ethyl-
+hexyl) phosphoric acid (D2EHPA), 2-ethylhexylphospho-
+nic acid mono-2-ethylhexyl ester (PC 88A), Cyanex 572,
+and bis (2,4,4-trimethylpentyl) phosphinic acid (Cyanex
+272) in separating La, Pr, and Nd in a solution and
+examined various parameters including saponiﬁcation of
+the extractant and scrubbing elements from the loaded
+organic phase. Through a multistage solvent extraction
+process, they achieved almost complete separation of
+didymium (Nd and Pr) using Cyanex 572, with most of La
+remaining in the rafﬁnate. Additionally, they successfully
+scrubbed La, which was co-extracted with didymium, from
+the loaded organic phase using a dilute HCl solution,
+thereby obtaining highly pure didymium and La solutions.
+Jha et al. [24] demonstrated the separation of Nd and Ce
+1
+Rare Met. (2025) 44(3):2071–2084
+2072
+H. Salehi et al.
+
+from La using PC 88A, adjusting pH and extractant con-
+centration in the organic phase to achieve separation fac-
+tors of 12 and 56 for Nd/La and Ce/La, respectively.
+Similarly, Gomes et al. [25] utilized the same extractant to
+separate didymium and La from a solution treated with
+lactic acid. Efﬁcient separation was accomplished through
+9 extraction stages and 7 scrubbing stages using a synthetic
+didymium solution. They noted that the presence of lactic
+acid in the solution could enhance the extraction efﬁciency
+of the elements and the loading capacity of the organic
+phase. Dashti et al. [26] examined the synergistic effect
+between Cyanex 572 and tributyl phosphate (TBP) in
+separating various light and heavy REEs within the pH
+range of 0.25–2.00. Their ﬁndings suggested poor out-
+comes when utilizing a mixture of extractants for both
+group and individual separation of the elements, with
+similar trends observed for the individual extractants. Scal
+et al. [27]. investigated the impact of saponiﬁcation on
+D2EHPA, PC 88A, and Cyanex 272, as well as the addition
+of lactic acid as a complexing agent in the separation of
+didymium and La. Their ﬁndings revealed that condition-
+ing the solution with lactic acid to enhance didymium-La
+separation might be a preferable alternative to saponiﬁca-
+tion of D2EHPA and PC 88A, achieving a separation factor
+of 13.7. However, saponiﬁcation proved to yield better
+results for Cyanex 272 compared to lactic acid treatment,
+resulting in a separation factor of 10.9. Research on
+scrubbing organic phases loaded with LREEs also high-
+lights the potential of this approach for the selective
+removal of elements. Published data examples include the
+use of pure Nd solutions to remove Pr from loaded PC 88A
+with didymium [28, 29], and scrubbing La from loaded
+Cyanex 272 with La and didymium using a pure Nd
+solution [30]. While this method has been proven effective
+in selectively purifying loaded organic phases, it involves
+employing a pure solution of one of the loaded elements
+which may result in undesired co-scrubbing of other ele-
+ments present in the organic phase.
+This study systematically assesses the efﬁcacy and
+extraction dynamics of eight solvent extraction systems
+made by ﬁve organophosphorus compounds, Cyanex 272,
+Cyanex 572, trialkylphosphine oxide (Cyanex 923), and PC
+88A, alongside TBP as a phase modiﬁer, for the purpose of
+individual separation of La, Ce, Nd, Pr, and Sm from an
+acidic leachate solution derived from a pure REO product
+recovered from Ni-MH batteries. The solvent extraction
+separation of the elements using individual extractants was
+thoroughly investigated, and the outcomes were compared
+with those obtained when TBP was incorporated with the
+extractants as the organic phase modiﬁer. The inﬂuence of
+pH on the extraction behavior and separability of the
+organic systems was extensively explored through two sets
+of experiments conducted at varying and constant pH
+levels of the aqueous phase. The acquired data serve as a
+robust reference for assessing the performance, effective-
+ness, and extraction mechanism of some of the most
+prominent organophosphorus extractants in the REE sep-
+aration industry. To date, saponiﬁcation of the extractant
+[12, 27] and the addition of buffering and complexing
+agents [27, 31–33] to the aqueous phase have been the most
+reported methods for pH control during solvent extraction.
+However, the gradual adjustment of pH through the
+incremental addition of a basic solution has received lim-
+ited attention due to instrumental challenges, which is
+introduced and thoroughly investigated herein. These
+ﬁndings offer insights into selecting extraction systems
+aimed at achieving the efﬁcient solvent extraction separa-
+tion of LREEs from their mixtures.
+2 Experimental
+2.1 Materials and instrumentation
+Ammonia solution, kerosene, and TBP were procured from
+Merck, and hydrochloric acid was obtained from Chem
+Supply (Australia). Cyanex 272, Cyanex 572, and Cyanex
+923 were supplied by Solvay (Australia), and PC 88A was
+sourced from DAIHACHI Chemical Industry Co., Ltd.
+(Japan). Solution pH was monitored using a Horiba
+LAQUA F-74 digital pH meter (Japan) equipped with a
+moveable sleeve electrode (Sleeve ToupH Glass). The raw
+material was characterized using a FEI Nova NanoSEM
+450 FE-SEM, and the chemical composition of the aque-
+ous solutions was analyzed using ICP-OES (Optima7000
+and Avio, PerkinElmer, USA) and Multiquad ICP-MS
+(Nexion5000, PerkinElmer, USA).
+2.2 Solvent extraction
+The stock solution utilized in all experiments was prepared
+by dissolving a puriﬁed sample of REEs mixed oxides
+(REO), as detailed in our prior research [34], in a 1 M HCl
+solution. The chemical composition of both the REO and
+the stock solution is provided in Table 1, with the scanning
+electron microscopy (SEM) micrograph and energy dis-
+persive spectroscopy (EDS) analysis of the REO sample
+provided in Fig. S1. Experiments were conducted using
+two distinct methods: one involving variations in pH and
+the other maintaining a constant pH of the solution (as
+explained in subsequent sections). Equal volumes of
+organic and aqueous phases (O/A = 1) were mixed at room
+temperature (25 C) for 30 min using a magnet stirrer.
+Subsequently, the mixture was transferred to a separatory
+funnel for phase separation, which was conducted for
+10 min. The extraction efﬁciency of the elements for each
+1
+Rare Met. (2025) 44(3):2071–2084
+Solvent extraction systems for selective isolation
+2073
+
+experiment was determined by calculating the difference
+between the concentrations of elements in the stock solu-
+tion and the rafﬁnate.
+The fundamental formulas utilized in solvent extraction
+processes are delineated in Eqs. (1–3), wherein M repre-
+sents the metal ion species.
+Distribution ratio : DM ¼
+½MOrganic
+½MAqueous
+ð1Þ
+Separation factor : bM1=M2 ¼ DM1
+DM2
+ð2Þ
+Extraction efficiency : %EM
+¼
+DM:Vorg
+Vaq
+1 þ ðDM:Vorg
+Vaq Þ
+ 100
+¼
+Vorg¼Vaq
+DM
+1 þ DM
+ 100
+ð3Þ
+Table 1 Chemical composition of utilized REO sample and prepared stock solution
+La
+Ce
+Sm
+Nd
+Pr
+Ni
+Co
+Mn
+Element oxide in REO sample (wt%)
+49.82
+17.98
+16.09
+13.36
+2.54
+0.18
+0.01
+0.01
+Element in stock solution (ppm)
+886
+305
+289
+239
+45
+3
+\ 1
+\ 1
+Table 2 Physical and chemical properties of organic extractants employed in this study [2]
+Name
+Density
+(gcm-3)
+Solubility in water
+at 25 C (mgL-1)
+Molar
+weight
+(gmol-1)
+Viscosity at
+25 C (cp)
+Primary
+extraction
+mechanism
+Molecular structure
+Cyanex
+272
+0.92
+16
+290
+142
+Cation
+exchange
+Cyanex
+923
+0.88
+10
+348
+40
+Solvation
+Cyanex
+572
+0.94
+NA
+310
+\ 50
+Chelation
+[40]
+PC 88A
+0.95
+46
+306
+35
+Cation
+exchange
+TBP
+0.97
+400
+266
+3.5
+Solvation
+1
+Rare Met. (2025) 44(3):2071–2084
+2074
+H. Salehi et al.
+
+Table 2 outlines the physical and chemical properties of
+the organic extractants employed in this study. Cyanex
+272, Cyanex 572, and Cyanex 923 which are part of the
+Cyanex series developed by Solvay, were speciﬁcally
+designed to facilitate the effective separation of various
+metals for the industry. PC 88A, produced by various
+companies, ﬁnds widespread use in the extraction and
+separation
+of
+non-ferrous
+metals,
+particularly
+REEs
+[24, 27, 33, 35–37]. TBP, manufactured by multiple
+companies, serves as either the primary extractant or an
+organic phase modiﬁer in the solvent extraction of metallic
+species [22, 26]. Cyanex 272 and PC 88A predominantly
+function through cation exchange mechanisms, rendering
+them suitable for selectively extracting cations, while TBP
+and Cyanex 923 exhibit solvation mechanism, enabling
+coordination with neutral molecules. Cyanex 572, tailored
+for the extraction and puriﬁcation of REEs, relies mainly
+on chelation for its extraction mechanism. The solubility of
+the
+extractant
+in
+water
+is
+crucial
+for
+ensuring
+the
+sustainability
+of
+the
+extraction
+process,
+with
+lower
+solubility
+values
+preferred
+to
+minimize
+the
+risk
+of
+extractant loss and aqueous phase contamination with
+organic substances. The selected organics exhibit varying
+solubility, ranging from 10 mgL-1 for Cyanex 923 to
+400 mgL-1 for TBP. Additionally, the viscosity of the
+organic phase is a key physical parameter affecting the
+separation of organic and aqueous phases, with more
+viscous systems requiring longer durations for phase
+separation.
+The addition of TBP to the organic phase enhances its
+polarity, facilitating interaction between the metal solvate
+and diluent. The reason for this modiﬁcation is believed to
+be due to the increase in the solubility of the metal solvate
+complex through solvation [38]. TBP serves as a protective
+agent for the main extractant, mitigating the formation of a
+third phase [39, 40]. Moreover, it can exhibit a buffering
+effect by coordinating with the acid in the solution,
+reducing the release of H? from the extractant during the
+process. Table 3 presents the organic phase systems made
+to study the separation of La, Ce, Nd, Pr, and Sm from the
+stock solution. O1, O3, O5, and O7 were prepared by
+diluting the extractants with kerosene. To minimize third-
+phase formation and improve REE separation, modiﬁed
+phases were created by mixing TBP with the main
+extractant diluted in kerosene, resulting in the O2, O4, O6,
+and O8 systems.
+2.2.1 Extraction under varying pH conditions
+The ﬁrst series of solvent extraction experiments aimed to
+assess the behavior of organic systems in separating REEs,
+allowing the pH of the aqueous phase to change freely
+throughout the extraction process (pHinitial = pHequilib-
+rium). Five samples were drawn from the stock solution,
+each adjusted to pH levels of 1.0, 1.5, 2.0, 3.5, and 5.0
+using ammonia and HCl solutions. The phases were mixed
+on the stirrer followed by separation in a separatory funnel.
+The equilibrium pH of the aqueous phases was recorded,
+and the efﬁciency of element extraction was evaluated
+through ICP-MS analysis of the solutions. Table S1 outli-
+nes
+the
+experimental
+design
+for
+the
+varying
+pH
+experiments.
+2.2.2 Extraction under constant pH conditions
+The second series of experiments was designed based on
+the outcomes of the ﬁrst series to examine the separability
+of REEs at a constant solution pH (pHinitial = pHequilibrium).
+Given the unsatisfactory performance of Cyanex 923 in the
+ﬁrst series of experiments, O5 and O6 were excluded from
+the constant pH experiments. Since standard pH meter
+electrodes are ineffective for pH measurement in organic
+media, a moveable sleeve electrode was utilized, offering
+stable readings throughout the solvent extraction process.
+During the experiments, the electrode remained immersed
+in the aqueous/organic mixture to monitor pH while being
+adjusted using ammonia. The resulting aqueous solutions
+were analyzed after phase separation to determine the
+extraction efﬁciency of the elements. The experimental
+design is provided in Table S2.
+3 Results and discussion
+3.1 Extraction under varying pH conditions
+Figure 1 illustrates the extraction isotherms of La, Ce, Nd,
+Pr, and Sm across the pH range of 1.0 to 5.0 for the organic
+systems containing the main extractant only. With the
+Table 3 Organic phase systems employed in solvent extraction
+experiments for this study
+Code
+Organic phase system (diluted in kerosene)
+1.0 M
+Cyanex
+272
+1.0 M
+Cyanex
+572
+1.0 M
+Cyanex
+923
+1.0 M
+PC 88A
+1.0 M
+TBP
+O1
+*
+O2
+*
+*
+O3
+*
+O4
+*
+*
+O5
+*
+O6
+*
+*
+O7
+*
+O8
+*
+*
+1
+Rare Met. (2025) 44(3):2071–2084
+Solvent extraction systems for selective isolation
+2075
+
+exception of the results for Cyanex 923, a noticeable
+upward trend in extraction efﬁciency for all elements is
+evident as the pH value increases.
+The results suggest that Nd and Pr exhibit similar
+extraction behaviors due to their closely aligned chemical
+properties. The notable disparity in extraction efﬁciency
+between Sm and other elements can be attributed to lan-
+thanide contraction [41], which results in Sm(III) having a
+smaller ionic radius compared to other REE cations,
+thereby increasing the density of charge in the Sm cation
+and enhancing its extraction yield by cation exchangers.
+Similarly, this phenomenon explains the lower extraction
+efﬁciency for lighter elements, with La exhibiting the
+lowest efﬁciency. These ﬁndings provide a foundation for
+the selective separation of La and Sm from the rest of the
+elements by adjusting experimental conditions such as the
+composition of the extraction system and the pH of the
+solution.
+The successful application of Cyanex 923 in the solvent
+extraction of REEs at high chloride concentrations has
+been previously documented in the literature [42, 43].
+However, in this study, the extractant exhibited poor
+performance in REE extraction across all pH values
+(1.0–5.0). This could be attributed to its low afﬁnity for
+complexation with chloride ions at the concentration levels
+of the aqueous phase in this work. As the focus of this
+research does not involve increasing chloride concentra-
+tions, the O5 and O6 systems were excluded from the
+constant pH experiments.
+In certain experiments, a delayed separation between the
+organic and aqueous phases (e.g., O3@pHi = 1) was
+observed, or the texture of the organic phase tended to alter
+after extraction completion, making it susceptible to the
+formation of a third phase (e.g., O1@all pH values).
+Hence, in the following stage of experiments, TBP was
+added to the organic systems to enhance the separation
+between the organic and aqueous phases, and to prevent the
+formation of a third phase, improving the selectivity of the
+extractants. The outcomes of these experiments are illus-
+trated in Fig. 2.
+According to the result, although the overall extraction
+yield for most systems showed a slight decrease, there was
+an improvement in selectivity toward Sm. The decrease in
+efﬁciency was particularly notable for La, resulting in
+Fig. 1 Extraction efﬁciency of La, Ce, Nd, Pr, and Sm following solvent extraction at varying pH levels for organic systems containing
+main extractant only: a O1, b O3, c O5, and d O7
+1
+Rare Met. (2025) 44(3):2071–2084
+2076
+H. Salehi et al.
+
+minimizing its extraction to a signiﬁcant extent, allowing
+for its isolation from the other elements. Hence, the optimal
+condition for Sm separation was attained by maximizing
+Sm extraction while minimizing the co-extraction of other
+elements, which was achieved at pHi = 1 for O3, O4, and
+O8 systems. In contrast, the optimal separation for La
+occurred when its extraction was minimized, facilitating
+the separation of other elements while retaining La in the
+rafﬁnate.
+The equilibrium pH of the aqueous phase following each
+experiment is illustrated in Fig. 3a, with speciﬁc values
+provided in Table S3. The measured pH values were uti-
+lized to calculate the equilibrium concentration of H?
+([H?
+eq]) in the solutions. The difference between the initial
+and equilibrium concentrations of H? (D[H?]) is repre-
+sented in Fig. 3b, serving as an indicator for the overall
+extraction yield achieved by different organic systems. The
+results depicted show a notable correlation between the pH
+variation data and the extraction yields depicted in Figs. 1
+and 2. The most signiﬁcant drops in pH values were
+observed in experiments with the highest overall extraction
+efﬁciency of the elements. Among the organic systems,
+those employing Cyanex 572 and PC 88A, with the order
+of O7 [ O3 [ O8 [ O4, exhibited the highest overall
+efﬁciencies for all the elements across nearly all pH values,
+resulting in the highest total amount of H? released in their
+corresponding aqueous phases.
+The extraction of trivalent REEs by organic cation
+exchangers under low and high acidity conditions can be
+described by Eq. (4) and Eq. (5), respectively [12]. In these
+equations, the extractant (HA) exists as a dimer in the
+organic phase, denoted as (HA)2. As illustrated in Fig. 3,
+the average release of H? from O1, O2, O3, O4, O7, and
+O8 into the aqueous solutions increased when pH C 1.5 as
+compared to pH = 1.0. This suggests a greater degree of
+reaction advancement according to Eq. (4) at lower solu-
+tion acidities, resulting in higher extraction yields for their
+respective experiments and the predominance of the
+cationic extraction mechanism. High concentrations of acid
+trigger the activation of the solvation mechanism repre-
+sented by Eq. (5), which entails the formation of a neutral
+coordination system between RE(III) and the chloride
+anion extracted by the extractant. Additionally, the average
+release of H? is lower for TBP-inclusive systems compared
+to their counterparts containing only the main extractant.
+This is primarily attributed to the reduced uptake of REEs
+Fig. 2 Extraction efﬁciency of La, Ce, Nd, Pr, and Sm following solvent extraction at varying pH levels for organic systems containing
+extractant and TBP: a O2, b O4, c O6, and d O8
+1
+Rare Met. (2025) 44(3):2071–2084
+Solvent extraction systems for selective isolation
+2077
+
+by the organic system, resulting in a lower release of
+hydrogen into the solution. Equation (6) describes the
+mechanism of REE extraction when both TBP and the
+primary extractant are involved in the reaction [12].
+Another potential reaction occurring during extraction
+could be between RE(III) and TBP, leading to the activa-
+tion of a solvation mechanism. This reaction involves the
+complexation of chloride anion, RE(III), and TBP, as
+shown in Eq. (7), which could offer an additional expla-
+nation for the slight pH changes observed during extraction
+in TBP-inclusive systems [2].
+RE3þ þ 3ðHAÞ2 ¼ RE  A3ðHAÞ3 þ 3Hþ
+ð4Þ
+RE3þ þ 3Cl þ ðHAÞ2 ¼ RECl3  ðHAÞ2
+ð5Þ
+RE3þ þ 3ðHAÞ2 þ TBP ¼ RE  A3ðHAÞ3  TBP þ 3Hþ
+ð6Þ
+RE3þ þ 3Cl þ 3TBP  RE(ClÞ3  3TBP
+ð7Þ
+Both O5 and O6 exhibited similar behaviors, indicating
+that Cyanex 923 was unsuitable for REE separation under
+the
+experimental
+conditions
+applied.
+As
+a
+neutral
+extractant, Cyanex 923 functions similarly to TBP in
+extracting metallic ions from acidic media (Eq. (7)) by
+forming a neutral complex between RE(III) and the
+chloride anion, while also involving hydrogen ion, as
+shown in Eq. (8) [43], where A can represent the chloride
+anion in the stock solution. The negative value of D[H?]
+for O5 and O6 conﬁrms acid extraction by Cyanex 923,
+leading to an elevation in the pH value.
+REnþ þ xHþ þ ðn þ xÞA
+þ bCX923  HxREAn þ xCX923b
+ð8Þ
+3.2 Extraction under constant pH conditions
+The results from the extraction conducted at a constant pH,
+as illustrated in Fig. 4, demonstrate higher overall efﬁ-
+ciencies achieved by all organic systems for each element
+compared to the varying pH results. While a comparison
+between Figs. 1 and 2 with Fig. 4 reveals no signiﬁcant
+improvement in the selectivity of the organic systems, a
+clear trend of increasing efﬁciency with rising pHeq is
+observed across all systems, with nearly complete extrac-
+tion of all elements when pHeq C 3.5. Furthermore, the
+incorporation of TBP into the organic systems resulted in
+reduced extraction efﬁciency for all elements, mirroring
+the results obtained with varying pH, while also leading to
+a degradation in selectivity in some cases, particularly for
+Fig. 3 a Variation of equilibrium pH of aqueous phases following solvent extraction experiments; b analysis of changes in [H]? after
+solvent extraction at varying pH levels
+1
+Rare Met. (2025) 44(3):2071–2084
+2078
+H. Salehi et al.
+
+O4 and O8 at pHeq = 2, as well as concerning La at
+pHeq [ 2 across all systems.
+As per Eq. (4) and Eq. (6), with each mole of RE(III)
+extracted by the organic phase, 3 mol of H? are liberated
+into the aqueous solution. The equilibrium constants (Keq)
+for Eq. (4) and Eq. (6) are represented by Eq. (9) and
+Eq. (10), respectively. The introduction of ammonia solu-
+tion into the organic-aqueous mixture serves to neutralize
+the released H? ions, thereby shifting the equilibrium
+position to the right to reestablish equilibrium according to
+Le Chatelier’s principle. This phenomenon resulted in a
+higher extraction efﬁciency for all elements in the second
+series of experiments. The impact was less pronounced for
+systems containing TBP, likely due to the activation of the
+solvation mechanism described by Eq. (7), which does not
+involve the release of H? during extraction.
+KeqðEq: 4Þ ¼ ½Hþ3  ½RE  A3ðHAÞ3
+½RE3þ  ½ðHAÞ23
+ð9Þ
+KeqðEq: 6Þ ¼ ½Hþ3  ½RE  A3ðHAÞ3  TBP
+½RE3þ  ½ðHAÞ23  ½TBP
+ð10Þ
+The analysis of the extraction data reveals that the
+addition of TBP to Cyanex 272 enhanced the effective
+separation
+of
+elements,
+particularly
+improving
+the
+separation of Sm from other LREEs at pHeq = 2.0.
+Additionally,
+TBP
+facilitated
+Sm-La
+separation
+by
+Cyanex 572 and PC 88A at pHeq = 1.5, compared to O3
+and O7, respectively. However, when pHeq C 3.5, all
+organic
+systems
+exhibited
+poor
+performance
+or
+no
+selectivity in separation due to maximized extraction
+efﬁciencies. The error bars in Figs. 1 and 2 indicate
+relatively reliable results across the experiments, with
+analytical errors being the main source of uncertainty. For
+constant pH experiments, the uncertainty was minimal for
+pHeq C 3.5 due to the near-complete extraction of all
+elements. However, for pHeq B 2, the results displayed a
+relatively
+higher
+level
+of
+uncertainty
+attributed
+to
+challenging
+conditions
+in
+controlling
+pH
+at
+higher
+acidities, including slower pH meter response and lower
+accuracy of measured values, leading to operational errors.
+Furthermore, the kinetics of extraction showed a direct
+relationship with pH change, making it easier to maintain
+pH for lower acidities due to faster pH stabilization.
+Conversely, at higher levels of acidity, this stabilization
+period was extended due to a slower extraction rate.
+Fig. 4 Extraction efﬁciency of La, Ce, Nd, Pr, and Sm following solvent extraction at constant pH of solution with different organic
+systems of a O1, b O2, c O3, d O4, e O7, and f O8
+1
+Rare Met. (2025) 44(3):2071–2084
+Solvent extraction systems for selective isolation
+2079
+
+3.3 Comparative analysis of results
+Table 4 presents the calculated separation factors under
+optimal conditions for the separation of La, Ce, Nd, Pr, and
+Sm. These data were cross-referenced with the extraction
+isotherms to determine which elements could be more
+readily separated under each experimental condition. The
+table provides insights into the effectiveness of the various
+solvent extraction approaches employed in this study and
+offers avenues for process improvement.
+In the context of this work, the optimal condition for
+selectively separating an element/a group of elements over
+another element/group of elements is achieved when the
+extraction efﬁciency of the ﬁrst group is maximized while
+that of the second group is minimized. This state is termed
+as ‘‘effective separation’’ in this study. Although altering
+the experimental conditions in order to selectively affect
+the uptake of certain elements can enhance the separation
+factors, the number of stages needed for complete separa-
+tion is a determining factor, from sustainability and eco-
+nomic perspectives. Therefore, effective separation is
+achieved by maximizing the separation factor while
+simultaneously minimizing the number of stages needed
+for the complete separation. For the effective separation of
+La from the other LREEs, the O4 system at pHi = 3.5
+exhibited superior performance compared to other systems.
+This was attributed to its relatively higher extraction of Ce,
+Nd, Pr, and Sm (47%, 66%, 75%, and 98%, respectively),
+with nearly 2% co-extraction of La. Regarding Sm sepa-
+ration from the other LREEs, optimal results were observed
+Table 4 Separation factor values obtained under optimal conditions for separation of LREEs, along with corresponding elements
+potentially separable under each condition. Organic systems: O1: 1.0 M Cyanex 272; O2: 1.0 M Cyanex 272 ? 1.0 M TBP; O3: 1.0 M
+Cyanex 572; O4: 1.0 M Cyanex 572 ? 1.0 M TBP; O7: 1.0 M PC 88A; O8: 1.0 M PC 88A ? 1.0 M TBP
+System
+pH
+bCe/La
+bNd/La
+bPr/La
+bSm/La
+bSm/Ce
+bSm/Nd
+bSm/Pr
+Potentially separable element(s)
+O1
+pHi = 1.5
+10
+22
+22
+302
+29
+14
+14
+Sm from La, Ce, Nd, Pr
+O1
+pHi = 2.0
+50
+71
+68
+739
+15
+10
+11
+Sm from La
+O1
+pHi = 3.5
+48
+109
+171
+1768
+37
+16
+10
+Sm from La
+La from Nd, Pr
+O2
+pHi = 2.0
+6
+17
+24
+242
+40
+14
+10
+Sm from La, Ce, Nd, Pr
+O2
+pHi = 3.5
+15
+38
+69
+683
+44
+18
+10
+Sm from La
+O2
+pHi = 5.0
+13
+26
+45
+442
+33
+17
+10
+Sm from La
+O3
+pHi = 1.0
+9
+25
+16
+320
+35
+13
+20
+Sm from La, Ce, Nd, Pr
+O4
+pHi = 1.0
+1
+29
+1
+550
+550
+19
+681
+Sm from La, Ce, Nd, Pr
+O4
+pHi = 1.5
+46
+133
+107
+3191
+69
+24
+30
+Sm from La, Ce, Nd, Pr
+O4
+pHi = 2.0
+29
+89
+65
+1354
+46
+15
+21
+Sm from La
+La from Nd, Pr
+O4
+pHi = 3.5
+39
+87
+127
+1729
+45
+20
+14
+Sm from La
+La from Ce, Nd, Pr
+O8
+pHi = 1.0
+33
+114
+88
+1797
+54
+16
+20
+Sm from La, Ce, Nd, Pr
+O8
+pHi = 1.5
+16
+39
+34
+943
+61
+24
+28
+Sm from La
+La from Nd, Pr
+O1
+pHeq = 2.0
+14
+36
+33
+466
+33
+13
+14
+Sm from La
+O2
+pHeq = 2.0
+8
+21
+23
+408
+50
+19
+17
+Sm from La, Ce, Nd, Pr
+O3
+pHeq = 1.0
+37
+97
+194
+1220
+33
+13
+6
+Sm from La
+O3
+pHeq = 1.5
+7
+15
+16
+307
+44
+20
+19
+Sm from La
+La from Nd, Pr
+O4
+pHeq = 1.0
+1
+6
+97
+664
+664
+110
+7
+Sm from La, Ce
+O4
+pHeq = 1.5
+40
+115
+130
+2589
+65
+23
+20
+Sm from La, Ce
+O4
+pHeq = 2.0
+12
+39
+26
+657
+53
+17
+25
+Sm from La
+La from Nd, Pr
+O7
+pHeq = 1.0
+5
+10
+8
+191
+38
+18
+21
+Sm from La
+O8
+pHeq = 1.0
+7
+48
+128
+829
+117
+17
+6
+Sm from La, Ce
+O8
+pHeq = 1.5
+11
+27
+26
+573
+52
+22
+22
+Sm from La
+La from Nd, Pr
+1
+Rare Met. (2025) 44(3):2071–2084
+2080
+H. Salehi et al.
+
+Fig. 5 Visual representation of separation factors values obtained under optimal conditions for separation of LREEs. Organic
+systems: O1: 1.0 M Cyanex 272; O2: 1.0 M Cyanex 272 ? 1.0 M TBP; O3: 1.0 M Cyanex 572; O4: 1.0 M Cyanex 572 ? 1.0 M TBP;
+O7: 1.0 M PC 88A; O8: 1.0 M PC 88A ? 1.0 M TBP
+Table 5 Comparison of solvent extraction separation results for LREEs by organophosphorus extractants between literature ﬁndings
+and outcomes of this study
+Extraction system
+Best separation results achieved
+Refs.
+Cyanex 572
+bPr/La = 13.4, bNd/La = 21.6, bNd/Pr = 1.6
+[23]
+PC 88A
+bCe/La = 56.3, bNd/La = 12.1
+[24]
+Cyanex 572 ? TBP
+bPr/Sm = 3.02, bNd/Sm = 3.01
+[26]
+Sec-octylphenoxy acetic acid (CA12) ? bis(2,4,4-
+trimethylpentyl) dithiophosphinic acid (Cyanex
+301)
+bLa/Ce = 0.19, bLa/Pr = 0.3, bLa/Nd = 0.13, bLa/Sm = 0.47, bCe/
+Pr = 1.62, bCe/Nd = 0.7, bCe/Sm = 2.52, bPr/Nd = 0.43, bPr/Sm = 1.56,
+bNd/Sm = 3.62
+[46]
+Aliquat 336 ? PC 88A
+bLa/Ce = 2.03, bLa/Pr = 2.62, bLa/Nd = 24.9, bLa/Sm = 117, bCe/
+Pr = 1.29, bCe/Nd = 12.3, bCe/Sm = 57.7, bPr/Nd = 9.53, bPr/
+Sm = 44.7, bNd/Sm = 4.7
+[47]
+Cyanex 572
+bCe/La = 1.53, bPr/Ce = 0.91, bNd/Pr = 0.51, bSm/Nd = 2.59
+[36]
+PC 88A
+bCe/La = 2.21, bPr/Ce = 0.63, bNd/Pr = 1.06, bSm/Nd = 2.22
+PC 88A ? Cyanex 272
+bPr/Ce = 2.1, bNd/Pr = 1.59, bSm/Nd = 12.5
+[48]
+D2EHPA
+bCe/La = 4.5, bPr/La = 13.9, bNd/La = 14.4, bSm/La = 42.1
+[35]
+PC 88A
+bCe/La = 7.3, bPr/La = 13.5, bNd/La = 15.0, bSm/La = 149.8
+Cyanex 272
+bNd/Pr = 5.1, bDidymium/La [ 100
+[49]
+PC 88A
+bNd/Pr = 13, bPr/La = 39
+[33]
+8-Hydorquinoline ? PC 88 A
+bNd/Pr = 7.03, bNd/La = 16
+[50]
+Cyanex 301
+bLa/Ce = 1.04, bCe/Nd = 1.65, bCe/Pr = 1.62, bLa/Pr = 1.06, bPr/
+Nd = 1.62, bLa/Nd = 1.72
+[46]
+PC 88 A
+bPr/La = 13.7
+[27]
+D2EHPA ? Cyanex 272
+bDidymium/La = 14.4
+[51]
+Cyanex 572 ? TBP
+bCe/La = 12, bNd/La = 87, bPr/La = 127, bSm/La = 3191
+This
+work
+PC 88A ? TBP
+bSm/Ce = 54, bSm/Nd = 20, bSm/Pr = 14
+1
+Rare Met. (2025) 44(3):2071–2084
+Solvent extraction systems for selective isolation
+2081
+
+at pH = 1.0 for both varying and constant pH experiments.
+However, the most efﬁcient separation occurred with the
+O8 system at pHi = 1.0, achieving a 64% extraction efﬁ-
+ciency for Sm while keeping the extraction of other ele-
+ments below 10%.
+Nd and Pr exhibited nearly identical extraction behav-
+iors in all experiments. However, due to their close ionic
+radii to Ce, effective separation of these elements was not
+feasible in this study. Alternatively, the oxidation of Ce(III)
+to Ce(IV), followed by its separation as Ce(OH)4 precipi-
+tate, can be implemented as an effective method for sep-
+arating Ce from other LREEs [44, 45]. Figure 5 provides a
+visual representation of the separation factors detailed in
+Table 4 to facilitate comparison. The visualization depicts
+the highest separation factor for bSm/La, succeeded by bNd/
+La, bPr/La, and bSm/Ce. The relatively lower separation fac-
+tors for bCe/La, bSm/Nd, and bSm/Pr can be attributed to the
+small differences in the extraction efﬁciency of these ele-
+ments, which arise from their closely similar ionic radii.
+Regarding the most effective separations achieved between
+pairs of elements, the following conclusions can be drawn:
+O4 at pHi = 1.5 for Sm/La, O4 at pHeq = 2.0 for Ce/La, O4
+at pHi = 3.5 for didymium/La, and O8 at pHi = 1.0 for
+Sm/didymium
+and
+Sm/Ce.
+Table
+5
+[23, 24, 26, 27, 33, 35, 36, 46–51] presents data from the
+literature on the separation of LREEs to facilitate better
+comparison with the results obtained in this study.
+4 Conclusion
+This study compared the performance of Cyanex 272,
+Cyanex 572, Cyanex 923, and PC 88A, both individually
+and in conjunction with TBP as the organic phase modiﬁer,
+for the individual separation of La, Ce, Nd, Pr, and Sm
+from a chloride solution. The results demonstrated the
+potential of Cyanex 272 and Cyanex 572 for effectively
+separating Sm from other LREEs when used alone in
+organic phases, under varying pH of the aqueous solution.
+However, the addition of TBP to the organic systems was
+essential for achieving effective separation of the elements,
+with superior results obtained for the 1 M Cyanex
+572 ? 1 M TBP (O4) and 1 M PC 88A ? 1 M TBP (O8)
+systems. For effective separation of La from Ce, Nd, Pr,
+and Sm in their mixture solution, the O4 system at pH =
+3.5 exhibited outstanding performance with extraction
+efﬁciencies of 47%, 66%, 75%, and 98% for each element,
+respectively, and minimal co-extraction of La at around
+2%. Regarding Sm separation from the other LREEs, the
+most effective separation was achieved using the O8 sys-
+tem at pH = 1.0, with a 64% extraction efﬁciency for Sm
+and less than 10% for the other elements. Nd and Pr
+exhibited almost identical extraction behaviors across all
+experiments. However, due to their closely similar ionic
+radii to Ce, effective separation of these elements was
+unattainable in this study. Cyanex 923 and its combination
+with TBP yielded poor results, attributed to the dependency
+of Cyanex 923 on high chloride concentration solutions.
+The most effective separations between pairs of elements
+were achieved with the O4 system at pHi = 1.5 for Sm/La,
+O4 at pHeq = 2.0 for Ce/La, O4 at pHi = 3.5 for didymium/
+La, and O8 at pHi = 1.0 for Sm/didymium and Sm/Ce.
+Acknowledgements This research received support from the
+Australian Research Council’s Industrial Transformation Research
+Hub funding scheme (project IH190100009). The authors extend their
+gratitude to Solvay Australia for their assistance in providing Cyanex
+272, Cyanex 572, and Cyanex 923 products. Special appreciation is
+also extended to the Solid State & Elemental Analysis Unit at Mark
+Wainwright Analytical Centre (UNSW, Sydney) for their valuable
+technical support, particularly to Ms. Rabeya Akter and Ms. Khorshed
+Chinu.
+Author contributions Hossein Salehi was involved in the con-
+ceptualization, methodology, investigation, data curation, validation,
+writing—original draft, visualization, and software. Samane Marouﬁ
+contributed to the conceptualization, writing—review and editing,
+supervision, and project administration. Rasoul Khayyam Nekouei
+performed the methodology, validation, writing—review and editing.
+Veena Sahajwalla participated in writing—reviewing and editing,
+supervision, and funding acquisition.
+Funding Open Access funding enabled and organized by CAUL and
+its Member Institutions.
+Open Access
+This article is licensed under a Creative Commons
+Attribution 4.0 International License, which permits use, sharing,
+adaptation, distribution and reproduction in any medium or format, as
+long as you give appropriate credit to the original author(s) and the
+source, provide a link to the Creative Commons licence, and indicate
+if changes were made. The images or other third party material in this
+article are included in the article’s Creative Commons licence, unless
+indicated otherwise in a credit line to the material. If material is not
+included in the article’s Creative Commons licence and your intended
+use is not permitted by statutory regulation or exceeds the permitted
+use, you will need to obtain permission directly from the copyright
+holder. To view a copy of this licence, visit http://creativecommons.
+org/licenses/by/4.0/.
+References
+[1] International Energy Agency (IEA). Critical Minerals Market
+Review 2023. Paris: International Energy Agency (IEA); 2023.
+[2] Salehi H, MarouﬁS, Mofarah SS, Nekouei RK, Sahajwalla V.
+Recovery of rare earth metals from Ni-MH batteries: a com-
+prehensive review. Renew Sustain Energy Rev. 2023;178:
+113248. https://doi.org/10.1016/j.rser.2023.113248.
+[3] Blengini GA, Latunussa CE, Eynard U, Matos CTd, Wittmer D,
+Georgitzikis K, Pavel C, Carrara S, Mancini L, Unguru M,
+Blagoeva D, Mathieux F, Pennington D. Study on the EU’s list
+of critical raw materials (2020). Final Report: Publications
+Ofﬁce of the European Union; 2020. https://doi.org/10.2873/
+11619.
+1
+Rare Met. (2025) 44(3):2071–2084
+2082
+H. Salehi et al.
+
+[4] U.S. Geological Survey. Mineral commodity summaries 2024.
+Reston, VA: U.S. Geological Survey; 2024. 212. https://doi.org/
+10.3133/mcs2024.
+[5] Tan Q, Li J. Chapter 15 - Rare earth metal recovery from typical
+e-waste. In: Waste Electrical and Electronic Equipment (WEEE)
+Handbook (Second Edition). Edited by Goodship V, Stevels A,
+Huisman J. United Kingdom: Woodhead Publishing; 2019. 393.
+https://doi.org/10.1016/B978-0-08-102158-3.00015-X.
+[6] Patil AB, Paetzel V, Struis RPWJ, Ludwig C. Separation and
+recycling potential of rare earth elements from energy systems:
+feed and economic viability review. Separations. 2022;9:56.
+https://doi.org/10.3390/separations9030056.
+[7] Nekouei RK, MarouﬁS, Salehi H, Sahajwalla V. Chemical
+isolation of rare earth elements (as pure rare earth oxides) from
+Nd-Fe-B magnets and Ni-MH batteries. J Environ Chem Eng.
+2024;12:112596. https://doi.org/10.1016/j.jece.2024.112596.
+[8] Rare earth metals recycling market size, share, growth and scope
+analysis to 2031. InsightAce Analytic; 2023. p. 180.
+[9] Yu Y, Song J, Zhang Z, Yang W, Pan W, Jian S, Hu J, Luo Q.
+Efﬁcient recovery of phosphate by La-MOFs: an excellent
+adsorption performance and mechanism. Progress Nat Sci Mater
+Int. 2023;33:854. https://doi.org/10.1016/j.pnsc.2023.12.014.
+[10] Huang WF, Wu H, Li XD, Ou JC, Huang XL. Anti-adsorption
+mechanism of ion-adsorption type rare earth tailings. Rare Met.
+2023;42(4):1420. https://doi.org/10.1007/s12598-018-1018-x.
+[11] He XF, Yin XP, Ding YJ, Shi ZS, Zhao BH, Zheng HD, Jian JX,
+Zhang SG, Chang CC. Slag design and optimization for iron
+capturing platinum group metals from alumina-based spent
+catalysts. Rare Met. 2023;42(6):2093. https://doi.org/10.1007/
+s12598-023-02262-8.
+[12] Qi D. Hydrometallurgy of rare earths: extraction and separation:
+Elsevier; 2018. https://doi.org/10.1016/C2016-0-05328-7.
+[13] Salehi H, Khani S, Adeli M, Aboutalebi MR. Multistage
+hydrometallurgical process for enhanced recovery and individ-
+ual separation of Nd and Pr from NdFeB magnet scrap. Mineral
+Process Extr Metall. 2024;133(1-2):33. https://doi.org/10.1177/
+25726641241233219.
+[14] Traore M, Gong A, Wang Y, Qiu L, Bai Y, Zhao W, Liu Y,
+Chen Y, Liu Y, Wu H, Li S, You Y. Research progress of rare
+earth separation methods and technologies. J Rare Earths. 2023;
+41:182. https://doi.org/10.1016/j.jre.2022.04.009.
+[15] Battsengel A, Batnasan A, Haga K, Shibayama A. Selective
+separation of light and heavy rare earth elements from the
+pregnant leach solution of apatite ore with D2EHPA. J Minerals
+Mater
+Charact
+Eng.
+2018;06:517.
+https://doi.org/10.4236/
+jmmce.2018.65037.
+[16] Ren P. Recovery of rare earth elements (REEs) from coal mine
+drainage sludge leachate. West Virginia University; 2019.
+https://doi.org/10.33915/etd.7454.
+[17] Dong Z, Mattocks JA, Deblonde GJP, Hu D, Jiao Y, Cotruvo Jr
+JA, Park DM. Bridging hydrometallurgy and biochemistry: a
+protein-based process for recovery and separation of rare earth
+elements. ACS Cent Sci. 2021;7:1798. https://doi.org/10.1021/
+acscentsci.1c00724.
+[18] Fritz AG, Tarka TJ, Mauter MS. Technoeconomic assessment of
+a sequential step-leaching process for rare earth element
+extraction from acid mine drainage precipitates. ACS Sustain
+Chem
+Eng.
+2021;9:9308.
+https://doi.org/10.1021/
+acssuschemeng.1c02069.
+[19] European Commission Directorate-General for Internal Market,
+Industry, Entrepreneurship SMEs Grohol, M Veeh, C. Study on
+the critical raw materials for the EU 2023 – Final report:
+Publications Ofﬁce of the European Union; 2023. https://doi.org/
+10.2873/725585.
+[20] Abhilash, Akcil A. Critical and rare earth elements: recovery
+from secondary resources. Boca Raton, FL: CRC Press; 2019.
+https://doi.org/10.1201/9780429023545.
+[21] Chen Z, Li Z, Chen J, Kallem P, Banat F, Qiu H. Recent
+advances in selective separation technologies of rare earth ele-
+ments: a review. J Environ Chem Eng. 2022;10:107104. https://
+doi.org/10.1016/j.jece.2021.107104.
+[22] Salehi H, Tavakoli H, Aboutalebi MR, Samim HR. Recovery of
+molybdenum and rhenium in scrub liquors of fumes and dusts
+from
+roasting
+molybdenite
+concentrates.
+Hydrometallurgy.
+2019;185:142. https://doi.org/10.1016/j.hydromet.2019.02.004.
+[23] Dzulqornain AM, Cueva-Sola AB, Chung KW, Lee JY, Jyothi
+RK. Strategy for possible separation of light rare earth elements
+(La, Ce, Pr, Nd) from synthetic chloride solutions by oxidative
+precipitation, solvent extraction and stripping. Hydrometallurgy.
+2024;224:106242.
+https://doi.org/10.1016/j.hydromet.2023.
+106242.
+[24] Jha M, Choubey P, Dinkar O, Panda R, Jyothi R, Yoo K, Park I.
+Recovery of rare earth metals (REMs) from nickel metal hydride
+batteries of electric vehicles. Minerals. 2021;12:34. https://doi.
+org/10.3390/min12010034.
+[25] Gomes
+RdC,
+Yokoyama
+L,
+Vera
+YM.
+Study
+of
+lan-
+thanum-didymium separation by solvent extraction from a liquor
+conditioned with lactic acid. Minerals Eng. 2021;170:107021.
+https://doi.org/10.1016/j.mineng.2021.107021.
+[26] Dashti S, Sadri F, Shakibania S, Rashchi F, Ghahreman A.
+Separation and solvent extraction of rare earth elements (Pr, Nd,
+Sm, Eu, Tb, and Er) using TBP and Cyanex 572 from a chloride
+medium. Minerals Eng. 2021;161:106694. https://doi.org/10.
+1016/j.mineng.2020.106694.
+[27] Scal MLW, Seruff LA, Vera YM. Study of the separation of
+didymium
+from
+lanthanum
+using
+liquid-liquid
+extraction:
+Comparison between saponiﬁcation of the extractant and use of
+lactic acid. Minerals Eng. 2020;148. https://doi.org/10.1016/j.
+mineng.2020.106200.
+[28] Banda R, Jeon HS, Lee MS. Separation of Nd from mixed
+chloride solutions with Pr by extraction with saponiﬁed PC 88A
+and scrubbing. J Ind Eng Chem. 2015;21:436. https://doi.org/10.
+1016/j.jiec.2014.03.002.
+[29] Lyon KL, Utgikar VP, Greenhalgh MR. Dynamic modeling for
+the separation of rare earth elements using solvent extraction:
+predicting separation performance using laboratory equilibrium
+data. Ind Eng Chem Res. 2017;56:1048. https://doi.org/10.1021/
+acs.iecr.6b04009.
+[30] Banda R, Jeon HS, Lee MS. Solvent extraction separation of La
+from chloride solution containing Pr and Nd with Cyanex 272.
+Hydrometallurgy. 2012;121–124:74. https://doi.org/10.1016/j.
+hydromet.2012.04.003.
+[31] Thiele NA, Fiszbein DJ, Woods JJ, Wilson JJ. Tuning the sep-
+aration of light lanthanides using a reverse-size selective aque-
+ous complexant. Inorg Chem. 2020;59:16522. https://doi.org/10.
+1021/acs.inorgchem.0c02413.
+[32] Sui N, Huang K. Separation of rare earths using solvent
+extraction consisting of three phases. Hydrometallurgy. 2019;
+188:112. https://doi.org/10.1016/j.hydromet.2019.06.012.
+[33] De Carvalho Gomes R, Seruff LA, Scal MLW, Vera YM. The
+inﬂuence of lactic acid concentration on the separation of light
+rare Earth elements by continuous liquid–liquid extraction with
+2-ethylhexyl phosphonic acid mono-2-ethylhexyl ester. Metall
+Mater Trans B. 2018;49:460. https://doi.org/10.1007/s11663-
+017-1124-4.
+[34] Salehi H, Nekouei RK, MarouﬁS, Sahajwalla V. Sustainable
+recovery of rare earth elements from Ni-MH batteries: ﬂux-free
+thermal isolation and Subsequent hydrometallurgical reﬁnement.
+Mater Today Sustain. 2024;27:100849. https://doi.org/10.1016/j.
+mtsust.2024.100849.
+1
+Rare Met. (2025) 44(3):2071–2084
+Solvent extraction systems for selective isolation
+2083
+
+[35] Acharya S, Mishra S, Misra PK. Studies on extraction and
+separation of La(III) with DEHPA and PC88A in petroﬁn.
+Hydrometallurgy.
+2015;156:12.
+https://doi.org/10.1016/j.
+hydromet.2015.05.005.
+[36] Wang Y, Li F, Zhao Z, Dong Y, Sun X. The novel extraction
+process based on CYANEX 572 for separating heavy rare
+earths from ion-adsorbed deposit. Sep Purif Technol. 2015;151:
+303. https://doi.org/10.1016/j.seppur.2015.07.063.
+[37] He H, Xu F, Li Q, Dong P, Zheng J, Wu C, He Z, Qu J, Xu Z,
+Chi R, Wu M. Separation of hafnium from zirconium in HNO3
+solution by solvent extraction with Cyanex 572. Hydrometal-
+lurgy.
+2021;202:105600.
+https://doi.org/10.1016/j.hydromet.
+2021.105600.
+[38] Kedari CS, Coll T, Fortuny A, Sastre A. Third phase formation
+in the solvent extraction system Ir(IV)—Cyanex 923. Solvent
+Extr
+Ion
+Exch.
+2005;23:545.
+https://doi.org/10.1081/SEI-
+200068505.
+[39] Swami KR, Venkatesan KA, Antony MP. Role of phase modi-
+ﬁers in controlling the third-phase formation during the solvent
+extraction of trivalent actinides. Solvent Extr Ion Exch. 2019;37:
+500. https://doi.org/10.1080/07366299.2019.1695560.
+[40] Berthon L, Paquet A, Saint-Louis G, Guilbaud P. How phase
+modiﬁers disrupt third-phase formation in solvent extraction
+solutions. Solvent Extr Ion Exch. 2021;39:204. https://doi.org/
+10.1080/07366299.2020.1831782.
+[41] Balaram V. Rare earth elements: a review of applications,
+occurrence, exploration, analysis, recycling, and environmental
+impact. Geosci Front. 2019;10:1285. https://doi.org/10.1016/j.
+gsf.2018.12.005.
+[42] Petranikova M, Herdzik-Koniecko I, Steenari BM, Ekberg C.
+Hydrometallurgical processes for recovery of valuable and
+critical metals from spent car NiMH batteries optimized in a
+pilot plant scale. Hydrometallurgy. 2017;171:128. https://doi.
+org/10.1016/j.hydromet.2017.05.006.
+[43] Larsson K, Ekberg C, Ødegaard-Jensen A. Using Cyanex 923
+for selective extraction in a high concentration chloride medium
+on nickel metal hydride battery waste. Hydrometallurgy. 2012;
+129-130:35. https://doi.org/10.1016/j.hydromet.2012.08.011.
+[44] McNeice J, Kim R, Ghahreman A. Oxidative precipitation of
+cerium in acidic chloride solutions: Part II – oxidation in a
+mixed REE system. Hydrometallurgy. 2020;194. https://doi.org/
+10.1016/j.hydromet.2020.105331.
+[45] McNeice J, Kim R, Ghahreman A. Oxidative precipitation of
+cerium in acidic chloride solutions: part I – Fundamentals and
+thermodynamics. Hydrometallurgy. 2019;184:140. https://doi.
+org/10.1016/j.hydromet.2018.12.018.
+[46] Jia Q, Tong S, Li Z, Zhou W, Li H, Meng S. Solvent extraction
+of rare earth elements with mixtures of sec-octylphenoxy acetic
+acid and bis(2,4,4-trimethylpentyl) dithiophosphinic acid. Sep
+Purif Technol. 2009;64:345. https://doi.org/10.1016/j.seppur.
+2008.10.024.
+[47] Guo L, Chen J, Shen L, Zhang J, Zhang D, Deng Y. Highly
+selective extraction and separation of rare earths (III) using
+bifunctional ionic liquid extractant. ACS Sustain Chem Eng.
+2014;2:1968. https://doi.org/10.1021/sc400541b.
+[48] Quinn JE, Soldenhoff KH, Stevens GW, Lengkeek NA. Solvent
+extraction of rare earth elements using phosphonic/phosphinic
+acid mixtures. Hydrometallurgy. 2015;157:298. https://doi.org/
+10.1016/j.hydromet.2015.09.005.
+[49] Kashi E, Habibpour R, Gorzin H, Maleki A. Solvent extraction
+and separation of light rare earth elements (La, Pr and Nd) in the
+presence of lactic acid as a complexing agent by Cyanex 272 in
+kerosene and the effect of citric acid, acetic acid and Titriplex III
+as auxiliary agents. J Rare Earths. 2018;36:317. https://doi.org/
+10.1016/j.jre.2017.09.016.
+[50] Liu Y, Jeon HS, Lee MS. Separation of Pr and Nd from La in
+chloride solution by extraction with a mixture of Cyanex 272
+and Alamine 336. Met Mater Int. 2015;21:944. https://doi.org/
+10.1007/s12540-015-5113-3.
+[51] Naeem AT, Kashi E, Salehi MA, Habibpour R. Extraction and
+separation of La(III), Pr(III) and Nd(III) using binary mixture of
+D2EHPA with Cyanex272, TOPO, and TBP extractants. Metall
+Res & Technol. 2018;115:612. https://doi.org/10.1051/metal/
+2018043.
+1
+Rare Met. (2025) 44(3):2071–2084
+2084
+H. Salehi et al.

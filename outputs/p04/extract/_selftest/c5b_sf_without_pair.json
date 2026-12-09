@@ -1,0 +1,58 @@
+{
+ "ref_no": "R01",
+ "doi": "10.1234/selftest",
+ "title": "Synthetic self-test case",
+ "year": 2026,
+ "access_level": "OA_FULL",
+ "fulltext_source": "synthetic",
+ "fulltext_chars": 1000,
+ "has_si": false,
+ "si_status": "NOT_LISTED",
+ "experiment_type": "BATCH_LLE",
+ "ligands": [
+  {
+   "name": "D2EHPA",
+   "composition_status": "ISOMER_MIXTURE",
+   "concentration": "1 M",
+   "smiles_if_given": null
+  }
+ ],
+ "metals": [
+  "Ce",
+  "Nd"
+ ],
+ "conditions": {
+  "temperature": null,
+  "phase_ratio": "1:1",
+  "acid": "HCl 1 M",
+  "pH": "0.5-2.5",
+  "ionic_strength": null,
+  "equilibration_time": null,
+  "analytical_method": null
+ },
+ "records": [
+  {
+   "metal": "Ce",
+   "ligand": "D2EHPA",
+   "pH": 0.57,
+   "logD": null,
+   "D": null,
+   "SF": 27,
+   "SF_with": null,
+   "E_pct": null,
+   "T_K": null,
+   "note": "Table 2"
+  }
+ ],
+ "records_count": 1,
+ "reported_form": "logD",
+ "derived_only": false,
+ "derived_note": null,
+ "figure_or_table": "Table 2",
+ "page": "p.7",
+ "second_agent_checked": false,
+ "confidence": "HIGH",
+ "uncertainty": "synthetic",
+ "extraction_problems": [],
+ "notes": "selftest"
+}

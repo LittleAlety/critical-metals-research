@@ -1,0 +1,29 @@
+{
+  "J": [
+    [
+      -12.923536234499267,
+      -13.780786886075092,
+      13.806205347854927
+    ],
+    [
+      -12.923536234499267,
+      -13.780786884964868,
+      13.806205347854927
+    ]
+  ],
+  "J_shape": [
+    2,
+    3
+  ],
+  "singular_values": [
+    33.091968273152716,
+    6.344615287938022e-10
+  ],
+  "rank_numerical": 1,
+  "sigma2_over_sigma1": 1.9172674274214644e-11,
+  "minor_01": -1.4347989463203703e-08,
+  "structure": "J = g \u2297 h^T (outer product)",
+  "physical_interpretation": "All metals couple through shared free ligand a_L",
+  "verdict": "RANK_1_CONFIRMED",
+  "note": "Rank 1 is mathematical consequence of shared a_L"
+}

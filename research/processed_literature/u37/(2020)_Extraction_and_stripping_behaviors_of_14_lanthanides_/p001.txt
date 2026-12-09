@@ -1,0 +1,74 @@
+Vol.:(0123456789)
+1 3
+Journal of Radioanalytical and Nuclear Chemistry 
+https://doi.org/10.1007/s10967-020-07242-1
+Extraction and stripping behaviors of 14 lanthanides from nitric acid 
+medium by N,N’‑dimethyl‑N,N’‑dioctyl diglycolamide
+Yaoyang Liu1 · Chuang Zhao1 · Zhibin Liu1 · Yu Zhou1 · Caishan Jiao1 · Meng Zhang1 · Hongguo Hou1 · Yang Gao1   · 
+Hui He1,2 · Guoxin Tian1,2
+Received: 21 February 2020 
+© Akadémiai Kiadó, Budapest, Hungary 2020
+Abstract
+N,N’-dimethyl-N,N’-dioctyl diglycolamide (DMDODGA) in 40/60 (V/V)% 1-octanol/kerosene was used to extract 14 lan-
+thanides from nitric acid solution. The effects of the aqueous acidity, the DMDODGA concentration, and the temperature on 
+the distribution ratio of Ln(III) were investigated. The extraction equilibrium constants K and the thermodynamic parameters 
+were determined by the slope analysis method combined with Pitzer model. The IR spectra of the extracted species and pure 
+extractant were recorded and analyzed. Moreover, 0.001 mol/L nitric acid is the suitable stripping agent, and the stripping 
+efficiency of all lanthanides can reach up 90% by three times of stripping.
+Keywords  DMDODGA · Lanthanides · Solvent extraction · Stripping
+Introduction
+Efficient separation of minor actinides (MAs), fission prod-
+ucts (FPs) and other radioactive elements from the high level 
+radioactive liquid waste (HLLW) is very beneficial to the 
+final treatment and disposal of the nuclear wastes in geologi-
+cal repositories [1]. A novel class of extractants, diglycola-
+mides (DGAs), exert a tremendous fascination on hydro-
+metallurgy and HLLW separation [2–5]. DGAs comprise 
+C, H, O, N, and are environmentally-friendly extractants. 
+The structure of DGAs is shown in Fig. 1. According to the 
+alkyl substituents attached on the N atom of amide, DGAs 
+can be divided into symmetrical DGAs (R1 = R2 = R3 = R4), 
+such as N,N,N’,N’-tetraoctyl-diglycolamide (TODGA) and 
+N,N,N’,N’-tetra-2-ethylhexyl diglycolamide (TEHDGA), 
+and unsymmetric DGAs (R1 = R4, R2 = R3 or R1 = R2, 
+R3 = R4), such as N,N’-dimethyl-N,N’-dioctyl diglycolamide 
+(DMDODGA) and N,N-didodecyl-N’,N’-dioctyl diglycola-
+mide ­(D3DODGA) [6, 7]. Lanthanides are one of the main 
+constituents in HLLW. Due to their extremely high chemical 
+and physical similarity to trivalent actinides (An(III)), they 
+can be co-extracted together with An(III) from HLLW by 
+DGAs. Many publications have reported that lanthanides can 
+be effectively extracted from nitric acid medium with DGA 
+extractants, such as TODGA [8–13] and TEHDGA [14, 15]. 
+Therefore, DGAs have also become efficient extractants 
+towards lanthanides in hydrometallurgy [16–18].
+Stephen et al. first synthesized DGA compounds and stud-
+ied their extraction performance towards different metal ions 
+such as Sr(II) [19]. Sasaki et al. [20] synthesized a series of 
+DGAs with different alkyl groups attached on the amide N 
+and studied the influence of the length of alkyl substituent 
+on extraction performance of DGAs. The results showed 
+that the DGAs with shorter alkyl substituents are water-sol-
+uble, DGAs with longer alkyl groups are hydrophobic and 
+exhibit high solubility in non-polar or weak polar diluent. 
+The distribution ratio of Am(III) decreases with the increase 
+of the length of the alkyl substituents because of the steric 
+hindrance effect [21]. Rama Swami et al. [22] reported the 
+Electronic supplementary material  The online version of this 
+article (https​://doi.org/10.1007/s1096​7-020-07242​-1) contains 
+supplementary material, which is available to authorized users.
+ *	 Yang Gao 
+	
+gaoyang@hrbeu.edu.cn
+ *	 Hui He 
+	
+hehui@hrbeu.edu.cn
+1	
+Fundamental Science On Nuclear Safety and Simulation 
+Technology Laboratory, College of Nuclear Science 
+and Technology, Harbin Engineering University, Nantong 
+Street 145th, Harbin 150001, Heilongjiang Province, 
+People’s Republic of China
+2	
+China Institute of Atomic Energy, P. O. Box 275 (126), 
+Beijing 102413, People’s Republic of China

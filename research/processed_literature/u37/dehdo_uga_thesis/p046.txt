@@ -1,0 +1,30 @@
+ 
+ Chapter 1 
+ 
+12
+as the ratio of its concentration in the organic phase ([M]org) to that in the aqueous phase 
+([M]aq) at equilibrium as shown in equation 1.1. 
+DM = [M]org / [M]aq                                                          (1.1) 
+The distribution ratio of solute is constant for given pair of liquids at constant 
+temperature. In metal recovery operations, the valuable component is a metal ion or metal 
+complex contained in aqueous solution. This aqueous solution is mixed with an immiscible 
+organic phase containing the active extractant. The extractant transfers metal ion from 
+aqueous phase into organic phase by a series of chemical reactions. The organic phase loaded 
+with the solute is then transferred to the stripping section and is mixed with stripping aqueous 
+solution containing a suitable reagent that provides the driving force required to strip (back 
+extract) the solute. The “stripped organic” is called lean organic phase and is recycled back to 
+extraction and the aqueous phase containing metal now goes to final metal recovery.  
+At the front end of nuclear fuel cycle, solvent extraction process is usually employed 
+for the recovery of U and Th in the pure form from various primary and secondary sources. 
+Solvent extraction plays an important role even in the reprocessing of spent nuclear fuel and 
+allied waste management at the backend of nuclear fuel cycle. Most of the extractants used 
+for the separation of valuable materials in solvent extraction are high viscous organic 
+substances. In most of the solvent extraction processes, extractants are dissolved in a non-
+reactive second organic medium in which they are completely miscible, is called as diluent. 
+The physical properties of the extractant are modified by diluting the extractant with diluents. 
+The addition of diluent confers appropriate hydrodynamic properties on the resultant solvent, 
+and reduces the extracting power, and hence improves the selectivity. Several advantages 
+such as improved mass transfer, improved phase separation, decreased solubility into the 
+aqueous phase and vice versa are obtained as a result of the addition of diluent. Sometimes, 
+other components such as phase modifiers and synergists are also added to alter 
+physicochemical characteristics and to increase extraction. The mixture of extractant with 

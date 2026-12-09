@@ -1,0 +1,132 @@
+43 
+ 
+complex and (DGA)(HNO3) adducts or inhibit them by solvation of the 
+Ln-DGA complex 
+Diluents with a high dielectric constant can solvate Ln-DGA complexes 
+and have D(Ln) that are independent of H+ concentration but are 
+dependent on NO3- 
+[81] 
+Importance of H+ 
+H+ enable hydrogen bonding networks to form, allowing Ln-DGA 
+complexes to interact with (DGA)(HNO3) adducts 
+[57,78] 
+In neutral media, nitrates can coordinate either monodentate or bidentate to 
+Ln  
+[29,34,81] 
+Aggregates 
+Morphologies of DGA aggregates are consistent with elongated sphere, 
+ellipsoids, rod-like, or short cylinders 
+[85] 
+A change in morphology of DGA aggregates requires H+
+[57,85,94]
+β-branching on T2EHDGA results in smaller aggregates than with 
+TODGA 
+[34,114] 
+The lower number of T2EHDGA molecules involved in an extracted Ln-
+DGA complex might not solely result from the β-branching steric 
+interactions, but from the larger scale organic phase microstructure 
+[24,34] 
+ 
+1 
+Although several pieces of the puzzle regarding the coordination chemistry are in place, the literature still lacks 
+2 
+both spectroscopic and scattering data across the Ln series. This is instrumental in evaluating the trends in 
+3 
+extracted Ln3+ complexes across the series. There are many opportunities for advancement of understanding 
+4 
+organic phase properties, especially by use of different techniques, such as (ultra-low-shear) rheometry, 
+5 
+viscometry, densitometry, refractometry, electrochemistry, XPCS, calorimetry, vapor pressure osmometry, cryo-
+6 
+TEM with freeze-fracture capabilities. Future efforts would benefit from application of such approaches across 
+7 
+the lanthanide series to understand Ln-DGA organic phase complexation in a more systematic fashion.   
+8 
+AUTHOR INFORMATION 
+Corresponding Authors 
+Jenifer C. Shafer – E-mail: jshafer@mines.edu 
+Funding Sources 
+The authors were supported by the Department of Energy Basic Energy Science program (DE-SC0022217) for this work. 
+ACKNOWLEDGMENT  
+We thank our Colorado School of Mines colleague Dr. Mark R. Antonio for providing critical comments, perspectives, and insights. 
+ABBREVIATIONS 
+CAC 
+critical aggregate concentration 
+LOC 
+limited organic concentration 
+D 
+distribution coefficient 
+MD 
+molecular dynamic 
+DGA
+diglycolamide
+NMR
+nuclear magnetic resonance
+DHOA 
+dihexyl octanamide 
+SANS 
+small angle neutron scattering 
+DiPrDODGA 
+diisopropyl dioctyl diglycolamide 
+SAXS 
+small angle X-ray scattering 
+DLS
+dynamic light scattering
+SWAXS
+small and wide angle X-ray scattering
+DMDODGA 
+dimethyl dioctyl diglycolamide 
+T2EHDGA 
+tetra (2-ethylhexyl) diglycolamide 
+DMDOHEMA
+dimethyl dioctyl hexylethoxymalonamide
+TBDGA
+tetrabutyl diglycolamide
+DMDPhDGA 
+dimethyl diphenyl diglycolamide 
+TDdDGA 
+tetradodecyl diglycolamide 
+DPrDODGA
+dipropyl dioctyl diglycolamide
+TDDGA
+tetradecyl diglycolamide
+ESI-MS 
+electrospray ionization mass spectrometry 
+TEDGA 
+tetraethyl diglycolamide 
+EXAFS
+extended X-ray absorbance fine structure
+THDGA
+tetrahexyl diglycolamide
+Formal n-1 
+1,1,2,2,8,8,9,9-octafluor-4,6-dioxanonane 
+TMAN 
+Tetramethyl ammonium nitrate 
+FS-13 
+phenyltrifluoromethyl sulfone 
+TMDGA 
+tetramethyl diglycolamide 
+FT-IR
+fourier transform - infrared spectroscopy
+TODGA
+tetraoctyl diglycolamide
+FWHM 
+full width at half maximum 
+TPDGA 
+tetrapentyl diglycolamide 
+GIFT
+Generalized Indirect Fourier Transformation
+TPF
+third phase formation
+LAS 
+limited aggregate size 
+TRLFS 
+time resolved laser-induced fluoresence spectroscopy 
+LLE 
+Liquid-liquid extraction 
+TiBDGA 
+tetra (iso-butyl) diglycolamide 
+Ln 
+lanthanide 
+VDW 
+Van der Waals 

@@ -1,0 +1,14 @@
+test_id,description,expected,got,passed,detail
+R1,rank(nu ⊗ b),1,1,True,outer product of two vectors
+R1-neg,rank(外积 + 一般秩1项) 应 > 1,>1,2,True,counterexample: adding an independent outer product breaks rank 1
+R2,rank(ν⊗a + m⊗b) 一般情形,2,2,True,two independent outer products
+R2-deg,"M2 退化（m=cν, b=a/c）应 rank 1",1,1,True,degenerate M2: the two outer products are collinear
+R2-neg,M2 + 独立第三项 应 > 2,>2,3,True,counterexample: a third independent direction violates rank<=2
+R3,rank(三项外积),3,3,True,three independent outer products
+R3-neg,M3 + 独立第四项 应 > 3,>3,4,True,counterexample: a fourth direction violates rank<=3
+B-M1,rank(J_M1) ≤ 1,True,True,True,genuine matrix rank computed
+B-M2,rank(J_M2) ≤ 2,True,True,True,genuine matrix rank computed
+B-M3,rank(J_M3) ≤ 3,True,True,True,genuine matrix rank computed
+B-M1-bad,rank(J_M1) ≤ 0（应 False）,False,False,True,counterexample: using too small q must FAIL
+B-M2-bad,rank(J_M2) ≤ 1（应 False）,False,False,True,counterexample: using too small q must FAIL
+B-M3-bad,rank(J_M3) ≤ 2（应 False）,False,False,True,counterexample: using too small q must FAIL

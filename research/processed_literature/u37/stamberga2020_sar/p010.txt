@@ -1,0 +1,138 @@
+Bruce A. Moyer −Chemical Sciences Division, Oak Ridge
+National Laboratory, Oak Ridge, Tennessee 37831, United
+States;
+orcid.org/0000-0001-7484-6277
+Complete contact information is available at:
+https://pubs.acs.org/10.1021/acs.inorgchem.0c02861
+Author Contributions
+†The manuscript was written through contributions of all
+authors. All authors have given approval to the ﬁnal version of
+the manuscript. These authors contributed equally.
+Notes
+The authors declare no competing ﬁnancial interest.
+■ACKNOWLEDGMENTS
+This research was supported by the Critical Materials Institute,
+an Energy Innovation Hub funded by the U.S. DOE, Oﬃce of
+Energy Eﬃciency and Renewable Energy, Advanced Manu-
+facturing Oﬃce. We thank The Advanced Photon Source
+Sector 12BM-B at Argonne National Laboratory, which is
+supported by the U.S. DOE, Oﬃce of Science, Oﬃce of Basic
+Energy Sciences, Scientiﬁc User Facilities Division, under
+Contract DE-AC02-06CH11357. This research used resources
+of the National Energy Research Scientiﬁc Computing Center,
+a U.S. DOE of Science User Facility operated under Contract
+DE-AC02-05CH11231. This manuscript has been authored by
+UT-Battelle, LLC, under Contract DE-AC05-00OR22725 with
+the U.S. DOE.
+■REFERENCES
+(1) Graedel, T. E., van der Voet, E., Eds. Linkages of Sustainability;
+MIT Press: Cambridge, MA, 2010.
+(2) National Academies of Sciences, Engineering, and Medicine. A
+Research Agenda for Transforming Separation Science; The National
+Academies Press: Washington, DC, 2019.
+(3) Cheisson, T.; Schelter, E. J. Rare earth elements: Mendeleev’s
+bane, modern marvels. Science 2019, 363 (6426), 489.
+(4) Sholl, D. S.; Lively, R. P. Seven chemical separations to change
+the world. Nature 2016, 532, 435.
+(5) Critical Materials Strategy; Report DOE/PI-0009; U.S. Depart-
+ment of Energy: Washington, DC, 2011; https://www.energy.gov/
+policy/downloads/2011-critical-materials-strategy, accessed May 15,
+2020.
+(6) Fröhlich, P.; Lorenz, T.; Martin, G.; Brett, B.; Bertau, M.
+Valuable MetalsRecovery Processes, Current Trends, and Recycling
+Strategies. Angew. Chem., Int. Ed. 2017, 56, 2544.
+(7) Nassar, N. T.; Du, X.; Graedel, T. E. Criticality of the Rare Earth
+Elements. J. Ind. Ecol. 2015, 19 (6), 1044.
+(8) Izatt, R. M.; Izatt, S. R.; Bruening, R. L.; Izatt, N. E.; Moyer, B.
+A. Challenges to achievement of metal sustainability in our high-tech
+society. Chem. Soc. Rev. 2014, 43 (8), 2451.
+(9) Špadina, M.; Bohinc, K.; Zemb, T.; Dufrêche, J.-F. Synergistic
+Solvent Extraction Is Driven by Entropy. ACS Nano 2019, 13 (12),
+13745.
+(10) Gupta, C. K.; Krishnamurthy, N. Extractive Metallurgy of Rare
+Earths; CRC Press: Boca Raton, FL, 2005.
+(11) Lyon, K.; Greenhalgh, M.; Herbst, R. S.; Garn, T.; Welty, A.;
+Soderstrome, M. D.; Jakovljevic, B. Enhanced Separation of Rare
+Earth Elements. International Mineral Processing Congress, September
+2016.
+(12) Wilson, A. M.; Bailey, P. J.; Tasker, P. A.; Turkington, J. R.;
+Grant, R. A.; Love, J. B. Solvent extraction: the coordination
+chemistry behind extractive metallurgy. Chem. Soc. Rev. 2014, 43 (1),
+123.
+(13) He, Y.; Guo, S.; Chen, K.; Li, S.; Zhang, L.; Yin, S. Sustainable
+Green Production: A Review of Recent Development on Rare Earths
+Extraction and Separation Using Microreactors. ACS Sustainable
+Chem. Eng. 2019, 7, 17616.
+(14) Xie, F.; Zhang, T. A.; Dreisinger, D.; Doyle, F. A critical review
+on solvent extraction of rare earths from aqueous solutions. Miner.
+Eng. 2014, 56, 10.
+(15) Lee, M.-S.; Lee, J.-Y.; Kim, J.-S.; Lee, G.-S. Solvent extraction of
+neodymium ions from hydrochloric acid solution using PC88A and
+saponified PC88A. Sep. Purif. Technol. 2005, 46 (1), 72.
+(16) Tachimori, S.; Morita, Y. Overview of Solvent Extraction
+Chemistry for Reprocessing. In Ion Exchange and Solvent Extraction;
+Moyer, B. A., Ed.; CRC Press: Boca Raton, FL, 2010; Vol. 19, pp 1−
+65.
+(17) Ansari, S. A.; Pathak, P.; Mohapatra, P. K.; Manchanda, V. K.
+Chemistry of Diglycolamides: Promising Extractants for Actinide
+Partitioning. Chem. Rev. 2012, 112, 1751.
+(18) Whittaker, D.; Geist, A.; Modolo, G.; Taylor, R.; Sarsfield, M.;
+Wilden, A. Applications of Diglycolamide Based Solvent Extraction
+Processes in Spent Nuclear Fuel Reprocessing, Part 1: TODGA.
+Solvent Extr. Ion Exch. 2018, 36 (3), 223.
+(19) Gujar, R. B.; Ansari, S. A.; Murali, M. S.; Mohapatra, P. K.;
+Manchanda, V. K. Comparative Evaluation of Two Substituted
+Diglycolamide Extractants for “Actinide Partitioning. J. Radioanal.
+Nucl. Chem. 2010, 284 (2), 377.
+(20) Leoncini, A.; Huskens, J.; Verboom, W. Ligands for f-element
+extraction used in the nuclear fuel cycle. Chem. Soc. Rev. 2017, 46
+(23), 7229.
+(21) Sasaki, Y.; Sugo, Y.; Suzuki, S.; Tachimori, S. The Novel
+Extractants, Diglycolamides, for the Extraction of Lanthanides and
+Actinides in HNO3−n-Dodecane System. Solvent Extr. Ion Exch.
+2001, 19, 91.
+(22) Sasaki, Y.; Sugo, Y.; Morita, K.; Nash, K. L. The Effect of Alkyl
+Substituents on Actinide and Lanthanide Extraction by Diglycolamide
+Compounds. Solvent Extr. Ion Exch. 2015, 33, 625.
+(23) Sasaki, Y.; Choppin, R. Solvent Extraction of Eu, Th, U, Np and
+Am with N,N′-Dimethyl-N,N′-dihexyl-3-oxapentanediamide and Its
+Analogous Compounds. Anal. Sci. 1996, 12 (2), 225.
+(24) Ellis, R. J.; Brigham, D. M.; Delmau, L.; Ivanov, A. S.; Williams,
+N. J.; Vo, M. N.; Reinhart, B.; Moyer, B. A.; Bryantsev, V. S.
+Straining” to Separate the Rare Earths: How the Lanthanide
+Contraction Impacts Chelation by Diglycolamide Ligands. Inorg.
+Chem. 2017, 56 (3), 1152.
+(25) Mowafy, E. A.; Mohamed, D. Extraction Behavior of Trivalent
+Lanthanides from Nitric Acid Medium by Selected Structurally
+Related Diglycolamides as Novel Extractants. Sep. Purif. Technol.
+2014, 128, 18.
+(26) Liu, Y.; Gao, Y.; Wei, Z.; Zhou, Y.; Zhang, M.; Hou, H.; Tian,
+G.; He, H. Extraction Behavior and Third Phase Formation of
+Neodymium(III) from Nitric Acid Medium in N,N′-Dimethyl-N,N′-
+Dioctyl-3-Oxadiglcolamide. J. Radioanal. Nucl. Chem. 2018, 318 (3),
+2087.
+(27) Lange, S.; Wilden, A.; Modolo, G.; Sadowski, F.; Gerdes, M.;
+Bosbach, D. Direct Selective Extraction of Trivalent Americium from
+PUREX Raffinate Using a Combination of CyMe4BTPhen and
+TEDGAA Feasibility Study. Solvent Extr. Ion Exch. 2017, 35 (3),
+161.
+(28) Panja, S.; Mohapatra, P. K.; Tripathi, S. C.; Dhekane, G. D.;
+Gandhi, P. M.; Janardan, P. Liquid - Liquid Extraction and Pertraction
+of Eu(III) from Nitric Acid Medium Using Several Substituted
+Diglycolamide Extractants. Sep. Sci. Technol. 2013, 48 (14), 2179.
+(29) Ravi, J.; Prathibha, T.; Venkatesan, K. A.; Antony, M. P.;
+Srinivasan, T. G.; Vasudeva Rao, P. R. Third Phase Formation of
+Neodymium (III) and Nitric Acid in Unsymmetrical N,N-Di-2-
+Ethylhexyl-N′,N′-Dioctyldiglycolamide. Sep. Purif. Technol. 2012, 85,
+96.
+(30) Zhang, Y. J.; Cui, Y.; Hu, Y. F.; Sun, G. Extraction of Gd(III)
+with N,N,N′,N′-tetrabutyl-3-oxa-diglycolamide in different diluents.
+Chinese J. Inorg. Chem. 2010, 26, 663.
+(31) Baldwin, A. G.; Ivanov, A. S.; Williams, N. J.; Ellis, R. J.; Moyer,
+B. A.; Bryantsev, V. S.; Shafer, J. C. Outer-Sphere Water Clusters
+Inorganic Chemistry
+pubs.acs.org/IC
+Article
+https://dx.doi.org/10.1021/acs.inorgchem.0c02861
+Inorg. Chem. XXXX, XXX, XXX−XXX
+J

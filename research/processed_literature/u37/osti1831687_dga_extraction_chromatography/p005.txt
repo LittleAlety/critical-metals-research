@@ -1,0 +1,23 @@
+5
+trivalent Ln to two moles of DGA ligand. [18] Such a stoichiometry was achieved with high Ln 
+loading using an aqueous excess of approximately 3 times the stoichiometric amount of the 
+extractant present, based on the initial assumption that DGAs coordinate to trivalent Ln at a 3:1 
+ligand-to-metal stoichiometric relationship. This result suggests that under varying loading 
+conditions, the stoichiometry and coordination chemistry of Ln complexation in the same system 
+can change from the aforementioned DGA:Ln mole ratio of 3–4 observed in liquid-liquid 
+extraction studies to 2:1 at much higher forced loading. 
+The objective of the present research aims to determine how Ln loading affects the coordination 
+chemistry, stoichiometry, and selectivity associated with the metal–ligand complex for DGA–
+EXC in an effort to fully optimize EXC methodology. Three DGAs were evaluated for this study 
+as shown in Figure 1.: N,N,N’,N’-tetra-(1-octyl)-3-oxapentane-1,5-diamide (TODGA), N,N′-
+dimethyl-N,N′-dioctyl-3-oxapentane-1,5-diamide (DMDODGA), and 2,2'-oxybis(1-(3-(((2-
+ethylhexyl)thio)methyl)-4-methylpyrrolidin-1-yl)ethan-1-one) (DEHPDGA). These choices 
+follow our earlier EXC work [18] using TODGA and DMDODGA, extending the study with 
+Extended X-Ray Absorption Fine Structure (EXAFS) spectroscopy and adding a novel DGA 
+bearing cyclized amides with likely consequences of steric effects on Ln binding. 
+Characterization of ligand and resin performance was conducted through a series of liquid-liquid 
+and EXC distribution experiments spanning the Ln series to compare selectivity patterns. 
+Choosing Dy for more focused studies, owing to its position at the onset of the plateau in affinity 
+across the Ln series and also to its critical importance in magnets, EXAFS and density functional 
+theory (DFT) calculations were pursued to further elucidate the metal coordination environment 
+and its impacts on Ln extraction and selectivity. 

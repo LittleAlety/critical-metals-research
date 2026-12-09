@@ -1,0 +1,53 @@
+Chapter 4 
+108 
+ 
+amount of metal ion extracted into D3DODGA/n-dodecane from high concentrated solutions 
+of Nd(III) (> 600mM) without leading to any third phase formation. However, 0.1 M 
+D2DODGA/n-dodecane also forms third phase during the partitioning of trivalent actinides 
+from HLLW. Therefore, 0.1 M D2DODGA/n-dodecane also demands the addition of phase 
+modifier to avoid third phase formation during the trivalent metal ion extraction from HLLW. 
+However, 0.1 M D3DODGA did not form third phase during the extraction from a 4 M nitric 
+acid medium containing 600 mM of Nd(III) (more than ten times higher concentration of than 
+that of HLLW).  
+Table 4.5. Third phase formation behavior in nitric acid extraction in various DGAs at 
+298 K. Organic phase: 0.1 M DGA in n-dodecane. Aqueous phase: Nitric acid. Organic 
+to aqueous phase ratio=1:1. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+It is interesting to observe from table 4.6 that the third phase in 0.1 M 
+D3DODGA/n-dodecane occurs only when the initial concentration of neodymium reaches 
+105 mM in 5 M HNO3. The LOC and CAC of neodymium (III) are 24 mM and 69.5 mM 
+respectively at 5 M HNO3. The metal to ligand ratio (Nd: UDGA) observed at this LOC 
+corresponds to ~1:4. At the nitric acid concentrations lower than 5 M, there was no third 
+phase formation in 0.1 M D3DODGA/n-dodecane even when the initial concentration of 
+neodymium increased to 500 mM. Under these conditions, the neodymium(III) concentration 
+in organic phase is ~ 31 mM. It was found that D3DODGA forms a 3:1 complex with Am(III) 
+during the extraction from 1 M nitric acid (see section 4.4). Therefore, a 0.1 M 
+DGA 
+[HNO3]ini/ 
+M 
+LOC/ 
+M 
+CAC/ 
+M 
+DHDODGA 
+4 
+0.08 
+3.2 
+TODGA 
+6 
+0.18 
+5.1 
+D2DODGA 
+7 
+0.20 
+5.6 
+D3DODGA 
+12 
+0.28 
+9.3 

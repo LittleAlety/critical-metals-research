@@ -1,0 +1,79 @@
+ 
+ Chapter 1 
+ 
+21
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Figure 1.3. Depiction of the advantage of P&T strategy over direct disposal of HLLW in 
+minimizing the radiotoxicity [17]. 
+ 
+Table 1.1. Half lives(Y) of actinides due to natural decay and by fission with fast 
+neutrons. The fission half-life was calculated using the relation τ ½ = 2/ (σ, Φ) where σ 
+and Φ are the fission cross section and the neutron flux respectively. The cross section 
+data is based on the JEF 2. 2 data file. The values used for a fission spectrum were taken 
+from JEF report 14, NEA/OECD1994. The neutron flux was assumed to be 5 x 10 15 cm-
+2 s-1[18].  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Actinide 
+t1/2 
+(natural decay)  
+τ1/2  
+(transmutation) 
+237Np 
+2.14x 106 
+2.46 
+238Pu 
+88 
+1.61 
+239Pu 
+2 x 104 
+1.76 
+240Pu 
+6 x 103 
+2.35 
+241Pu 
+14 
+1.95 
+242Pu 
+4 x 105 
+2.83 
+241Am 
+433 
+2.40 
+242mAm 
+152 
+1.72 
+243Am 
+7 x 103 
+2.89 
+242Cm 
+0.44 
+1.93 
+243Cm 
+30 
+1.46 
+244Cm 
+18 
+1.97 
+245Cm 
+8 x 103 
+1.60 

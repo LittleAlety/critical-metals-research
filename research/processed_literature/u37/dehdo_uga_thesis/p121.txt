@@ -1,0 +1,26 @@
+Chapter 3 
+ 
+87 
+ 
+of DHOA, which is desirable for the minimization of other fission products extraction to 
+organic phase. However, the Ds of Pd(II), Ni(II) increase in the presence of DHOA. It is 
+interesting to note that the D of metal ions decrease in the order of M4+ > M3+ >> M2+ ~ 
+MO2
+2+ >> M+ in this case also. The distribution ratios of Mn(II), Co(II), Sb(II), Cs(I) are 
+negligible in both 0.1 M DEHDODGA/n-dodecane and 0.1 M DEHDODGA-0.5 M 
+DHOA/n-dodecane solvent systems. The extraction of Ru(III), Sr(II), and Mo(VI) is less in 
+the present system as compared to the symmetrical diglycolamides such as TODGA and 
+TEHDGA [50,56]. Consequently, the scrubbing stages required for the removal of these 
+unwanted metal ions from the loaded organic phase would be less if DEHDODGA is 
+employed for the counter-current extraction. Poor extraction of fission products and corrosion 
+products in the unsymmetrical diglycolamide, DEHDODGA, would minimize the generation 
+of secondary waste during the scrubbing of loaded organic phase.  
+The extraction behavior of these metal ions observed above was studied individually 
+from nitric acid medium, and it may be altered when the extraction was carried out from the 
+mixture of several metal ions. Therefore, the extraction behavior of Am(III) and some fission 
+products was studied from simulated HLLW by the modified solvent. Table 3.11 compares 
+the extraction behavior of metal ions from 4 M nitric acid medium with that from simulated 
+HLLW. It is observed that the extraction of these metal ions is lower in case of simulated 
+HLLW than that from 4 M nitric acid medium. This could be due to the competitive 
+extraction of other metal ions. However, the DAm(III) is sufficient for its complete extraction 
+even from simulated HLLW in a few contacts.  

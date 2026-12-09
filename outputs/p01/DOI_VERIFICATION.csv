@@ -1,0 +1,63 @@
+source,id,doi,crossref_code,title,verdict,detail
+MATRIX,P001,10.1021/acsomega.6c07482,200,"Objective-Dependent
+Active Learning and Calibrated
+Uncertainty for Sample-Efficient Discov",EXISTS_CONFIRMED,crossref:200
+MATRIX,P002,10.1021/jacsau.2c00122,200,Advancing Rare-Earth Separation by Machine Learning,EXISTS_CONFIRMED,crossref:200
+MATRIX,P003,10.1021/jacs.6c04301,200,"Coupling High-Throughput
+Density Functional Theory,
+Automated Experimentation, and Adaptiv",EXISTS_CONFIRMED,crossref:200
+MATRIX,P004,10.1021/acsestengg.6c00533,200,"Ligand Design
+for REE Recovery Using Artificial Intelligence",EXISTS_CONFIRMED,crossref:200
+MATRIX,P005,10.1039/d6sc03531k,200,Structural analysis of lanthanide–DOTAM coordination complexes and use of machine learning,EXISTS_CONFIRMED,crossref:200
+MATRIX,P006,10.1039/d6ra02308h,200,Artificial intelligence-driven magnetic property prediction and materials discovery for ne,EXISTS_CONFIRMED,crossref:200
+MATRIX,P007,10.2147/ijn.s624000,200,"Advances in the Rational Design, Mechanisms, and Applications of Lanthanide Nanoparticles ",EXISTS_CONFIRMED,crossref:200
+MATRIX,P008,10.1021/acsomega.6c07639,200,"Reduced-Feature
+Hybrid Machine Learning for Coal Ash
+Sintering-Temperature Prediction Usin",EXISTS_CONFIRMED,crossref:200
+MATRIX,P009,10.2196/87728,200,Participant-Aware Model Validation for Repeated-Measures Data: Comparative Cross-Validatio,EXISTS_CONFIRMED,crossref:200
+MATRIX,P010,10.1039/d6sc05188j,200,Recent progress in boron nanoclusters: from borophene to boron buckminsterfullerene,EXISTS_CONFIRMED,crossref:200
+MATRIX,P011,10.1002/minf.70064,200,CoordBind‐XAI: Predicting Metal–Ligand Binding Strength and Coordination Sites From SMILES,EXISTS_CONFIRMED,crossref:200
+MATRIX,P012,10.1039/d6ra03903k,200,"Metal–organic frameworks (MOFs) for nonlinear optical properties: design principles, DFT i",EXISTS_CONFIRMED,crossref:200
+MATRIX,P013,10.1038/s41598-025-29887-2,200,Experimental and theoretical insight into the complexation of tetra secondary butyl diglyc,EXISTS_CONFIRMED,crossref:200
+MATRIX,P014,10.1021/acs.iecr.5c04482,200,Unveiling the Constraints of COSMO-SAC for PEG-Water Liquid–Liquid Equilibrium Prediction,EXISTS_CONFIRMED,crossref:200
+MATRIX,P015,10.1039/d6ra05129d,200,COSMOSol: efficient solvent screening for polymer additives with open-source COSMO-SAC,EXISTS_CONFIRMED,crossref:200
+MATRIX,P016,10.1021/acs.jctc.3c01162,200,Modeling Lanthanide Ions in Solution: A Versatile Force Field in Aqueous and Organic Solve,EXISTS_CONFIRMED,crossref:200
+MATRIX,P017,10.1039/d4sc05061d,200,Metadynamics investigation of lanthanide solvation free energy landscapes and insights int,EXISTS_CONFIRMED,crossref:200
+MATRIX,P018,10.1021/acs.inorgchem.6c05141,200,"Ligand Local
+Rigidity as a Quantitative Descriptor
+of Lanthanide Size Selectivity",EXISTS_CONFIRMED,crossref:200
+MATRIX,P019,10.1021/acs.jpca.5c03506,200,Tuning Lanthanide Binding with Phenanthroline-Based Diamides via Electron-Donating and Ele,EXISTS_CONFIRMED,crossref:200
+MATRIX,P020,10.1039/d6cp00202a,200,"First water-to-ligand substitution dictates Co
+                    <sup>2+</sup>
+         ",EXISTS_CONFIRMED,crossref:200
+MATRIX,P021,10.1039/C3CS60275C,200,Solvent extraction: the coordination chemistry behind extractive metallurgy,EXISTS_CONFIRMED,crossref:200
+MATRIX,P022,10.1016/j.mineng.2013.10.021,200,A critical review on solvent extraction of rare earths from aqueous solutions,EXISTS_CONFIRMED,crossref:200
+MATRIX,P023,10.1021/acs.jpca.7b01444,200,Extraction Behaviors of Heavy Rare Earths with Organophosphoric Extractants: The Contribut,EXISTS_CONFIRMED,crossref:200
+MATRIX,P024,10.1021/jacsau.4c00770,200,On the Importance of Configuration Search to the Predictivity of Lanthanide Selectivity,EXISTS_CONFIRMED,crossref:200
+MATRIX,P025,10.1351/pac199365112373,200,Nomenclature for liquid-liquid distribution (solvent extraction) (IUPAC Recommendations 19,EXISTS_CONFIRMED,crossref:200
+MATRIX,P026,10.1039/C2CC37874D,200,Exploiting outer-sphere interactions to enhance metal recovery by solvent extraction,EXISTS_CONFIRMED,crossref:200
+MATRIX,P027,10.1107/S0567739476001551,200,Revised effective ionic radii and systematic studies of interatomic distances in halides a,EXISTS_CONFIRMED,crossref:200
+MATRIX,P028,10.1021/acs.jctc.8b01176,200,"GFN2-xTB─An Accurate and Broadly Parametrized
+Self-Consistent Tight-Binding Quantum Chemic",EXISTS_CONFIRMED,crossref:200
+MATRIX,P029,10.1021/acs.jcim.0c01041,200,"tmQM Dataset─Quantum Geometries and Properties
+of 86k Transition Metal Complexes",EXISTS_CONFIRMED,crossref:200
+MATRIX,P030,10.1038/s41597-019-0151-1,200,"AqSolDB, a curated reference set of aqueous solubility and 2D descriptors for a diverse se",EXISTS_CONFIRMED,crossref:200
+MATRIX,P031,10.3390/membranes16080268,200,"Selective Separation of Rare Earth Elements by Nanofiltration Membranes: Mechanisms, Perfo",EXISTS_CONFIRMED,crossref:200
+MATRIX,P032,10.1039/d6ra02765b,200,"Revealing the selectivity source of di-2-ethylhexyl-phosphoric acid for trivalent Gd, Tb, ",EXISTS_CONFIRMED,crossref:200
+MATRIX,P033,10.1021/acs.langmuir.6c00081,200,Tailoring Phosphonic Acid-Functionalized Nanofibers via Facile Fabrication for Enhanced Yb,EXISTS_CONFIRMED,crossref:200
+MATRIX,P034,10.1080/07366299.2026.2720200,200,"Third-Phase Formation in Diglycolamides Systems: Extraction and Coordination Chemistry, Co",EXISTS_CONFIRMED,crossref:200
+MATRIX,P035,10.1021/acs.jcim.6c01281,200,tmQM-RDF Data Set: A Knowledge Graph Representing Transition Metal Complexes,EXISTS_CONFIRMED,crossref:200
+MATRIX,P036,10.17632/v2ntys72b6.1,404,,EXISTS_CONFIRMED,crossref:404 doi.org:200
+MATRIX,P037,10.1016/j.jre.2025.09.016,200,Predicting rare earth extraction efficiency with organophosphorus ligands: A data-driven m,EXISTS_CONFIRMED,crossref:200
+DATABASE,row1,10.1021/acsomega.6c06153,200,"Recovery and Separation
+of Rare Earth Elements and
+Iron from Columbite Hydrometallurgical ",EXISTS_CONFIRMED,crossref:200
+DATABASE,row3,10.1038/s41467-026-49406-5,404,,NOT_FOUND,crossref:404 doi.org:404
+DATABASE,row4,10.1021/acs.jpclett.6c01140,200,The Organic Phase Drives Metal Complex Dehydration at Liquid–Liquid Interfaces through Hyd,EXISTS_CONFIRMED,crossref:200
+DATABASE,row5,10.1021/acs.iecr.5c02137,200,"Recent Advances
+in Rare Earth Element Recovery: Liquid–Liquid
+Extraction and Magnetophoret",EXISTS_CONFIRMED,crossref:200
+DATABASE,row6,10.1021/acsomega.6c02287,200,"Microchannel Coiled
+Flow Inverter as a Novel Microfluidic
+Device for Extraction of Rare Ea",EXISTS_CONFIRMED,crossref:200
+DATABASE,row10,10.3389/fbioe.2026.1920659,200,Towards precision bio(hydro)metallurgy: tailored biological systems for rare earth element,EXISTS_CONFIRMED,crossref:200

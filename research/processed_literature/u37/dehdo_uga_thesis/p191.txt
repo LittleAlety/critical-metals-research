@@ -1,0 +1,25 @@
+Chapter 5 
+157 
+ 
+5.4. Conclusions 
+Separation of actinides from lanthanides was studied from citric acid -nitric acid 
+medium. The method involves the use of 0.1 M HDEHP-TBP(10 wt.%/V) in n-dodecane as 
+organic phase that gives as separation factor of 7 from pH 3 solution. Though the SF 
+achieved with the present aqueous phase is only moderate, separation of Am(III) from 
+lanthanides could be achieved with the use of multistage mixer-settler. A new approach, 
+SMART, developed in the present study employed completely incinerable reagents, 
+diglycolamide and diglycolamic acid compatible with n-dodecane, for the separation of 
+trivalent actinides from nitric acid medium. The desirable properties of D3DODGA and 
+HDEHDGA were exploited to examine the feasibility of using these extractants together for a 
+single-cycle separation of minor actinides from HLLW. Extraction behavior of these metal 
+ions in 0.1 M D3DODGA-0.05 M HDEHDGA/n-dodecane was compared with individual 
+solvents, namely 0.1 M D3DODGA/n-dodecane and 0.05 M HDEHDGA/n-dodecane. 
+Synergistic extraction of Am(III) and Eu(III) observed in 0.1 M D3DODGA-0.05 M 
+HDEHDGA/n-dodecane at nitric acid concentrations above 0.1 M, was due to the 
+involvement of both HDEHDGA and D3DODGA for extraction. The dependence of Am(III) 
+and Eu(III) on HDEHDGA concentration decreased and that on D3DODGA increased with 
+increase in the concentration of nitric acid in aqueous phase. The present SMART approach 
+revealed that by using 0.05 M D3DODGA-0.2 M HDEHDGA/n-dodecane as solvent, and 
+0.001M DTPA at pH 1.5 as aqueous formulation, it is possible to separate Am(III) from 
+HLLW in a single-processing cycle. However, more studies with simulated and actual waste 
+in a mixer-settler are needed to establish the robustness of the present approach. 

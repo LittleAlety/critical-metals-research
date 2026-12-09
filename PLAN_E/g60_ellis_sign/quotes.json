@@ -1,0 +1,30 @@
+{
+  "strain_definition": [
+    "Plots of (a) predicted aqueous-phase selectivities, ΔΔGaq (La/Ln), [kcal/mol] and (b) TMDGA ligand strain energy (shown per ligand), ΔΔEstrain (La/Ln), [kcal/mol] vs 1/r [1/Å], where r is ionic radius30 of lanthanide ions.",
+    "45 The results also establish that DGA exhibits the smallest reorganization energy (the magnitude of ΔΔEstrain for each ligand is shown in Figure 7) upon complexation with Lu3+ relative to complexation with La3+, and thus, DGA is the most adaptive to the change in the metal ion radius.",
+    "Furthermore, a closer inspection of ΔΔEstrain for DGA across the Ln(III) series (Figure 5b) reveals a quadratic dependence on the ionic radius.",
+    "A steeper increase in ΔΔEstrain for smaller Ln(III) is consistent with the predicted nonlinear increase in the Ln(III) binding aﬃnity with decreasing the size of the metal ion (Figure 5a) and diminished ability of DGA to separate this group of Ln(III).",
+    "On the basis of the foregoing analysis, DOODA is a ﬂexible ligand with quite small diﬀerence in the strain energy between La3+ and Lu3+ (ΔΔEstrain in Figure 7), but its ethylene-linked ether building block exhibits poor complementarity for metal complexation.",
+    "ΔΔEstrain (kcal/mol) denotes strain energy per ligand upon complexation with Gd(III)/ Lu(III) relative to complexation with La(III)."
+  ],
+  "strain_numeric": [
+    "Plots of (a) predicted aqueous-phase selectivities, ΔΔGaq (La/Ln), [kcal/mol] and (b) TMDGA ligand strain energy (shown per ligand), ΔΔEstrain (La/Ln), [kcal/mol] vs 1/r [1/Å], where r is ionic radius30 of lanthanide ions.",
+    "ΔΔEstrain (kcal/mol) denotes strain energy per ligand upon complexation with Gd(III)/ Lu(III) relative to complexation with La(III)."
+  ],
+  "strain_quadratic": [
+    "Furthermore, a closer inspection of ΔΔEstrain for DGA across the Ln(III) series (Figure 5b) reveals a quadratic dependence on the ionic radius."
+  ],
+  "strain_increase": [
+    "A steeper increase in ΔΔEstrain for smaller Ln(III) is consistent with the predicted nonlinear increase in the Ln(III) binding aﬃnity with decreasing the size of the metal ion (Figure 5a) and diminished ability of DGA to separate this group of Ln(III)."
+  ],
+  "figure5b": [
+    "The nonlinear trend in selectivity is related to a nonlinear change in the ligand strain energy across the lanthanide series (Figure 5b), as will be discussed in further detail below.",
+    "Furthermore, a closer inspection of ΔΔEstrain for DGA across the Ln(III) series (Figure 5b) reveals a quadratic dependence on the ionic radius."
+  ],
+  "figure7_doo": [
+    "46 The structures of the La3+, Gd 3+, and Lu3+ complexes (only one ligand is shown for clarity) along with the vectors representing the direction of the ideal metal position with respect to each donor are depicted in Figure 7.",
+    "45 The results also establish that DGA exhibits the smallest reorganization energy (the magnitude of ΔΔEstrain for each ligand is shown in Figure 7) upon complexation with Lu3+ relative to complexation with La3+, and thus, DGA is the most adaptive to the change in the metal ion radius.",
+    "On the basis of the foregoing analysis, DOODA is a ﬂexible ligand with quite small diﬀerence in the strain energy between La3+ and Lu3+ (ΔΔEstrain in Figure 7), but its ethylene-linked ether building block exhibits poor complementarity for metal complexation."
+  ],
+  "binding_affinity": []
+}

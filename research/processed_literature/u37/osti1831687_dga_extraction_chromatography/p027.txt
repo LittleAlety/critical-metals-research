@@ -1,0 +1,12 @@
+27
+Figure 9. Dy L3-edge k3c(k) EXAFS data (a,c) and the corresponding Fourier transforms (b,d) of 
+dry DEHPDGA resin used to extract Dy from 3 M HCl (a,b) and 3 M HNO3 (c,d). In all panels, 
+the experimental data are shown as continuous lines and the fits to the k3(k) EXAFS as well as 
+the Fourier transforms of the fits are shown as dashed lines. Low and high Dy loading data are 
+marked as LL and HL and shown in blue and red color, respectively.
+The effect of increasing the Dy loading on coordination chemistry of extracted complexes is 
+evident by the comparison of the heights (areas) of the main peaks in the FT-EXAFS plots shown 
+in the right panels of Figures 7–9. It can be seen that increasing Dy loading in 3 M HCl has almost 
+no effect on the main features in the FT-EXAFS spectrum, which is consistent with no change in 
+3:1 ligand-to-metal stoichiometry. In contrast, in 3 M HNO3 the main peak and two more 
+oscillations at 2.8–3.2 Å (r + ) corresponding to Dy–Ca and D–Ce correlation distances 

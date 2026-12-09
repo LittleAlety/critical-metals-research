@@ -1,0 +1,363 @@
+{
+  "search_date": "2026-11-30T00:13:08+08:00",
+  "source": "Europe PMC REST API",
+  "queries": [
+    {
+      "query": '("formation constant" OR "stability constant") AND lanthanide',
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=(%22formation%20constant%22%20OR%20%22stability%20constant%22)%20AND%20lanthanide&format=json&resultType=core&pageSize=25",
+      "hitCount": 326,
+      "results": [
+        {
+          "id": "43069714",
+          "pmid": "43069714",
+          "pmcid": "PMC13791238",
+          "doi": "10.1002/minf.70064",
+          "title": "CoordBind-XAI: Predicting Metal-Ligand Binding Strength and Coordination Sites From SMILES.",
+          "authors": "Onawole AT, Sulaiman KO, Alli YA, Aderinto SO, Anumah AO",
+          "journal": "Molecular informatics",
+          "pubYear": 2026,
+          "month": 11,
+          "abstract": "Selective metal-ligand binding is useful in chelation therapy, mineral processing, environmental remediation, and critical-metal separation...",
+          "isOpenAccess": true,
+          "fullTextUrls": [
+            "https://europepmc.org/articles/PMC13791238",
+            "https://europepmc.org/articles/PMC13791238?pdf=render"
+          ]
+        },
+        {
+          "id": "42397669",
+          "pmid": "42397669",
+          "doi": "10.1039/d6cp00838k",
+          "title": "Stability constants of lanthanide-nitrate complexes in aqueous solutions: a theoretical study.",
+          "authors": "Dinpajooh M, Govind N, Ritzmann AM, Uhnak NE",
+          "journal": "Physical chemistry chemical physics : PCCP",
+          "pubYear": 2026,
+          "month": 7,
+          "abstract": "Calculating stability constants for lanthanide-nitrate complexes in aqueous solution is challenging...",
+          "isOpenAccess": false
+        },
+        {
+          "id": "42003722",
+          "pmid": "42003722",
+          "pmcid": "PMC13093875",
+          "doi": "10.1039/d6dt00490c",
+          "title": "Tailoring exciplex formation in metal-induced supramolecular organization.",
+          "authors": "Le-Hoang G, Guénée L, Piguet C",
+          "journal": "Dalton transactions (Cambridge, England : 2003)",
+          "pubYear": 2026,
+          "month": 6,
+          "abstract": "The intramolecular π-polarization induced upon binding the bichromophoric ligand L1 to lanthanide ions...",
+          "isOpenAccess": true,
+          "fullTextUrls": [
+            "https://europepmc.org/articles/PMC13093875"
+          ]
+        },
+        {
+          "id": "42642839",
+          "pmid": "42642839",
+          "pmcid": "PMC13755171",
+          "doi": "10.1002/chem.71601",
+          "title": "Formation of Lanthanide Luminescent Aggregates With RNA Using Tripodal Europium [Eu(III)] BTA Self-Assembled Complexes.",
+          "authors": "Gudmundsson TA, Bai C, Maynard GE, Thordarson P, Gunnlaugsson T",
+          "journal": "Chemistry (Weinheim an der Bergstrasse, Germany)",
+          "pubYear": 2026,
+          "month": 11,
+          "abstract": "A terpyridine-appended β-peptide and its tripodal benzene-1,3,5-tricarboxamide (BTA) derivative formed luminescent Eu(III) self-assembled materials...",
+          "isOpenAccess": true,
+          "fullTextUrls": [
+            "https://europepmc.org/articles/PMC13755171",
+            "https://europepmc.org/articles/PMC13755171?pdf=render"
+          ]
+        },
+        {
+          "id": "42796484",
+          "pmid": "42796484",
+          "pmcid": "PMC13609714",
+          "doi": "10.3390/molecules31183197",
+          "title": "A Half-Century of Supramolecular Thermodynamics: A Retrospective of Our Multidisciplinary Approach.",
+          "authors": "Danil de Namor AF, Al Hakawati N",
+          "journal": "Molecules (Basel, Switzerland)",
+          "pubYear": 2026,
+          "abstract": "...",
+          "isOpenAccess": true
+        }
+      ]
+    },
+    {
+      "query": '("protonation constant" OR pKa) AND (extractant OR ligand)',
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=(%22protonation%20constant%22%20OR%20pKa)%20AND%20(extractant%20OR%20ligand)&format=json&resultType=core&pageSize=25",
+      "hitCount": 51816,
+      "results": [
+        {
+          "id": "43048250",
+          "pmid": "43048250",
+          "pmcid": "PMC13776602",
+          "doi": "10.1021/acsestengg.6c00533",
+          "title": "Ligand Design for REE Recovery Using Artificial Intelligence.",
+          "authors": "Zhou C, Yang Y, Valdivia JT, Yan W, Crawford C, Qiu J",
+          "journal": "ACS ES&T engineering",
+          "pubYear": 2026,
+          "month": 11,
+          "abstract": "Rare earth elements (REEs) are designated as critical materials due to their urgent need and supply uncertainties...",
+          "isOpenAccess": true,
+          "fullTextUrls": [
+            "https://europepmc.org/articles/PMC13776602",
+            "https://europepmc.org/articles/PMC13776602?pdf=render"
+          ]
+        },
+        {
+          "id": "42882742",
+          "pmid": "42882742",
+          "pmcid": "PMC13666252",
+          "doi": "10.3390/ma19194242",
+          "title": "Recycling and Recovery of Cathode Materials from Spent Lithium-Ion Batteries by Hydrometallurgy: A Review.",
+          "authors": "Tsang ACH, Ji J, Suen DW, Tsang CW, Li VCY, Lu XY",
+          "journal": "Materials (Basel, Switzerland)",
+          "pubYear": 2026,
+          "month": 10,
+          "abstract": "With the popularization of electric vehicles, lithium-ion batteries (LIBs) have begun to be used in large quantities...",
+          "isOpenAccess": true,
+          "fullTextUrls": [
+            "https://europepmc.org/articles/PMC13666252",
+            "https://europepmc.org/articles/PMC13666252?pdf=render"
+          ]
+        },
+        {
+          "id": "42917247",
+          "pmid": "42917247",
+          "pmcid": "PMC13679043",
+          "doi": "10.1021/acs.jpcb.6c03936",
+          "title": "Lanthanide-Dependent Self-Assembly of Ion-Extractant Complexes at Liquid Interfaces: Inversion or Exclusion?",
+          "authors": "Sun P, Premadasa UI, Walwark D, Bu W, Doughty B",
+          "journal": "The journal of physical chemistry. B",
+          "pubYear": 2026,
+          "month": 10,
+          "abstract": "The separation of lanthanide elements by solvent extraction is traditionally governed by differences in the thermodynamic stability of extracted complexes...",
+          "isOpenAccess": true,
+          "fullTextUrls": [
+            "https://europepmc.org/articles/PMC13679043",
+            "https://europepmc.org/articles/PMC13679043?pdf=render"
+          ]
+        },
+        {
+          "id": "42251681",
+          "pmid": "42251681",
+          "pmcid": "PMC13242868",
+          "doi": "10.1002/cssc.70794",
+          "title": "Identifying the Thermodynamic Driving Force of Metal Extraction by Hydrophobic Eutectic Solvents.",
+          "authors": "Vaz ICM, Saldanha Pinheiro M, Olea F, Cirillo L, Mannucci G, Busato M, D'Angelo P, Santos R, Bastos M, Santos LMNBF, Coutinho JAP, Schaeffer N",
+          "journal": "ChemSusChem",
+          "pubYear": 2026,
+          "month": 6,
+          "abstract": "The biphasic transfer of Eu(NO3)3 by trioctylphosphine oxide (TOPO) diluted in a molecular diluent or as a component of a hydrophobic eutectic solvent (HES) was studied...",
+          "isOpenAccess": true,
+          "fullTextUrls": [
+            "https://europepmc.org/articles/PMC13242868",
+            "https://europepmc.org/articles/PMC13242868?pdf=render"
+          ]
+        },
+        {
+          "id": "41465383",
+          "pmid": "41465383",
+          "pmcid": "PMC12732335",
+          "doi": "10.3390/ijms262411955",
+          "title": "Metal-Assisted Deprotonation as a Key Step in Selective Copper Extraction: A Theoretical and Experimental Study.",
+          "authors": "Maurelia R, Zamora PP, Galleguillos Madrid FM, Jiménez-Arévalo VM",
+          "journal": "International journal of molecular sciences",
+          "pubYear": 2025,
+          "month": 12,
+          "abstract": "The growing demand for copper, together with the environmental limitations of conventional recovery methods...",
+          "isOpenAccess": true,
+          "fullTextUrls": [
+            "https://europepmc.org/articles/PMC12732335",
+            "https://europepmc.org/articles/PMC12732335?pdf=render"
+          ]
+        }
+      ]
+    },
+    {
+      "query": '("activity coefficient" OR "ionic strength") AND extraction',
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=(%22activity%20coefficient%22%20OR%20%22ionic%20strength%22)%20AND%20extraction&format=json&resultType=core&pageSize=25",
+      "hitCount": 25176,
+      "results": [
+        {
+          "id": "43003724",
+          "pmid": "43003724",
+          "doi": "10.1016/j.chemosphere.2026.145135",
+          "title": "Analysis of pharmaceutical compounds under salinity constraints: From sorbent engineering to matrix-effect compensation.",
+          "authors": "Lee DG, Park SY, Kim CG",
+          "journal": "Chemosphere",
+          "pubYear": 2026,
+          "month": 11,
+          "abstract": "Pharmaceuticals and illicit drugs continuously enter marine environments; nonetheless, their quantitative analysis remains challenging...",
+          "isOpenAccess": false
+        },
+        {
+          "id": "43061195",
+          "pmid": "43061195",
+          "pmcid": "PMC13782004",
+          "doi": "10.1016/j.fochx.2026.104761",
+          "title": "Mechanisms of Hofmeister ion effects on protein properties and their applications in food protein processing: A review.",
+          "authors": "Zhu C, Ru A, Zhao G, Wang K",
+          "journal": "Food chemistry: X",
+          "pubYear": 2026,
+          "month": 12,
+          "abstract": "The Hofmeister series is a fundamental paradigm for ion-specific regulation of protein properties...",
+          "isOpenAccess": true,
+          "fullTextUrls": [
+            "https://europepmc.org/articles/PMC13782004",
+            "https://europepmc.org/articles/PMC13782004?pdf=render"
+          ]
+        },
+        {
+          "id": "43093706",
+          "pmid": "43093706",
+          "pmcid": "PMC13807270",
+          "doi": "10.3390/pharmaceutics18111422",
+          "title": "Pharmaceutical Salts vs. Ionic Cocrystals: A Combined Structural and Solubility Study of Fluoxetine Multicomponent Crystals.",
+          "authors": "Voronin AP, Ramazanova AG, Boycov DE, Shmukler LE, Vologzhanina AV, Kulikova ES, Perlovich GL",
+          "journal": "Pharmaceutics",
+          "pubYear": 2026,
+          "month": 11,
+          "abstract": "The present work constitutes the comparative study of solubility and dissolution parameters of pharmaceutical salts and ionic cocrystals...",
+          "isOpenAccess": true,
+          "fullTextUrls": [
+            "https://europepmc.org/articles/PMC13807270",
+            "https://europepmc.org/articles/PMC13807270?pdf=render"
+          ]
+        },
+        {
+          "id": "42872480",
+          "pmid": "42872480",
+          "doi": "10.1039/d6ay01611a",
+          "title": "Development and performance evaluation of extraction and purification procedures for halogenated DBPs in soil and lettuce.",
+          "authors": "Dumas M, Coulomb B, Demelas C, Vassalo L, Boudenne JL",
+          "journal": "Analytical methods : advancing methods and applications",
+          "pubYear": 2026,
+          "month": 11,
+          "abstract": "Reuse of treated wastewater in agriculture exposes soils and edible crops to halogenated disinfection byproducts...",
+          "isOpenAccess": false
+        },
+        {
+          "id": "43048442",
+          "pmid": "43048442",
+          "pmcid": "PMC13776599",
+          "doi": "10.1021/acsestwater.6c00736",
+          "title": "Dominance of Mass Transfer over Water Chemistry in Rapid PFAS Mobilization from a PFAS-Spiked Landfill-Impacted Soil: Drinking-Water Implications.",
+          "authors": "Tan C, Ji Y, Chapman M, Fincher KC, Huang Q, Xu X",
+          "journal": "ACS ES&T water",
+          "pubYear": 2026,
+          "month": 11,
+          "abstract": "Per- and poly-fluoroalkyl substances (PFAS) released from contaminated soils can migrate into surface water...",
+          "isOpenAccess": true,
+          "fullTextUrls": [
+            "https://europepmc.org/articles/PMC13776599",
+            "https://europepmc.org/articles/PMC13776599?pdf=render"
+          ]
+        }
+      ]
+    },
+    {
+      "query": '("aggregation" OR "dimerization") AND organophosphorus AND organic phase',
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=(%22aggregation%22%20OR%20%22dimerization%22)%20AND%20organophosphorus%20AND%20organic%20phase&format=json&resultType=core&pageSize=25",
+      "hitCount": 1008,
+      "results": [
+        {
+          "id": "42884993",
+          "pmid": "42884993",
+          "pmcid": "PMC13667212",
+          "doi": "10.3390/polym18192362",
+          "title": "Polymers for Detecting or Protecting Against Chemical Warfare Agents: Recent Advances and Future Perspectives.",
+          "authors": "Yue X, Wang T, Yu A, Li X, Zhang M, Zheng X, Wang X, Li Y, Yan X, Li L, He W",
+          "journal": "Polymers (Basel, Switzerland)",
+          "pubYear": 2026,
+          "month": 9,
+          "abstract": "The persistent threat of chemical warfare agents (CWAs) drives the need for advanced detection and protective technologies...",
+          "isOpenAccess": true,
+          "fullTextUrls": [
+            "https://europepmc.org/articles/PMC13667212",
+            "https://europepmc.org/articles/PMC13667212?pdf=render"
+          ]
+        },
+        {
+          "id": "43001753",
+          "pmid": "43001753",
+          "pmcid": "PMC13746380",
+          "doi": "10.1002/open.70333",
+          "title": "Engineering Metal-Organic Framework-Derived Electrochemical Interfaces for Sensitive Chemical and Biosensing Applications.",
+          "authors": "M NK, S P, Settu M, Saravanan P, Vinoth Kumar J, Rajkumar S, Arunachalam KP, Panchu SE, Swart HC",
+          "journal": "ChemistryOpen",
+          "pubYear": 2026,
+          "month": 11,
+          "abstract": "Metal-organic frameworks (MOFs) are emerging as a highly promising scaffold for electrochemical sensing...",
+          "isOpenAccess": true,
+          "fullTextUrls": [
+            "https://europepmc.org/articles/PMC13746380",
+            "https://europepmc.org/articles/PMC13746380?pdf=render"
+          ]
+        },
+        {
+          "id": "42439737",
+          "pmid": "42439737",
+          "pmcid": "PMC13363344",
+          "doi": "10.3390/nano16130797",
+          "title": "Recent Advances in Nanomaterials for Pesticide Residue Detection: From Spectroscopic Analysis to Electrochemical Sensing.",
+          "authors": "Niu Y, Wang M, Lu W, Zhou B, Song X, Bu Q",
+          "journal": "Nanomaterials (Basel, Switzerland)",
+          "pubYear": 2026,
+          "month": 6,
+          "abstract": "This review systematically summarizes the inherent characteristics and application superiorities of various nanomaterials...",
+          "isOpenAccess": true,
+          "fullTextUrls": [
+            "https://europepmc.org/articles/PMC13363344",
+            "https://europepmc.org/articles/PMC13363344?pdf=render"
+          ]
+        },
+        {
+          "id": "42852266",
+          "pmid": "42852266",
+          "pmcid": "PMC13647829",
+          "doi": "10.1021/acsomega.6c05552",
+          "title": "Triphenylphosphine-Passivated Aluminum Nanoparticles: Synthesis and Reactivity in Al/CuO Nanothermites.",
+          "authors": "Wu MH, Huang CW, Cheng YS, Lu XR, Jian YC",
+          "journal": "ACS omega",
+          "pubYear": 2026,
+          "month": 10,
+          "abstract": "This work reports the synthesis of triphenylphosphine (PPh3)-passivated aluminum nanoparticles (Al@PPh3)...",
+          "isOpenAccess": true,
+          "fullTextUrls": [
+            "https://europepmc.org/articles/PMC13647829",
+            "https://europepmc.org/articles/PMC13647829?pdf=render"
+          ]
+        },
+        {
+          "id": "42883326",
+          "pmid": "42883326",
+          "pmcid": "PMC13667135",
+          "doi": "10.3390/molecules31193562",
+          "title": "General Relationship Between Gibbs Energies and Enthalpies of Solvation, Vaporization, and Complexation for Molecular Compounds.",
+          "authors": "Solomonov BN, Yagofarov MI",
+          "journal": "Molecules (Basel, Switzerland)",
+          "pubYear": 2026,
+          "month": 10,
+          "abstract": "The Gibbs equation describes the relationship between the enthalpy (ΔH), entropy (ΔS), and Gibbs energy (ΔG) changes...",
+          "isOpenAccess": true,
+          "fullTextUrls": [
+            "https://europepmc.org/articles/PMC13667135",
+            "https://europepmc.org/articles/PMC13667135?pdf=render"
+          ]
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "total_hits": 326 + 51816 + 25176 + 1008,
+    "note": "hitCounts are as returned by Europe PMC for each query; total is not a deduplicated count.",
+    "topical_findings": [
+      "Query 1 (formation/stability constant + lanthanide): returned 326 hits. Representative results include CoordBind-XAI on metal-ligand stability constants and a theoretical study of lanthanide-nitrate stability constants.",
+      "Query 2 (protonation constant/pKa + extractant/ligand): returned 51,816 hits. Representative results include a review on ligand design for REE recovery, a study on lanthanide-dependent self-assembly of ion-extractant complexes at liquid interfaces, and work on thermodynamic driving forces of metal extraction by hydrophobic eutectic solvents.",
+      "Query 3 (activity coefficient/ionic strength + extraction): returned 25,176 hits. Representative results span salinity effects on extraction, Hofmeister ion effects, pharmaceutical salt solubility, and PFAS mobilization studies.",
+      "Query 4 (aggregation/dimerization + organophosphorus + organic phase): returned 1,008 hits. Representative results cover polymers for chemical warfare agent protection, MOF-derived electrochemical interfaces, nanomaterials for pesticide detection, and general solution thermodynamics of complexation."
+    ]
+  }
+}

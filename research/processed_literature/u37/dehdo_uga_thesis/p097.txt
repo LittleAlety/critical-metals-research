@@ -1,0 +1,30 @@
+Chapter 3 
+ 
+63 
+ 
+DEHDODGA for minor actinide partitioning 
+ 
+3.1. Introduction  
+PUREX process is being adapted worldwide, for the recovery of uranium, and  
+plutonium from the spent nuclear fuel. It basically consists of solvent extraction of U(VI), 
+and  Pu(IV) from nitric acid medium by a solution of 1.1 M tri-n-butylphosphate (TBP) in 
+n-dodecane [15]. The raffinate rejected after extraction is known as high-level liquid waste 
+(HLLW), which contains significant amounts of lanthanides, other fission products, and 
+transplutonium elements. Since these lanthanides, and actinides (example 241Am), exist in 
+trivalent state in HLLW, they are inextractable by TBP during PUREX process. These 
+trivalent α-emitting actinides, existing in small concentration levels; need to be separated 
+from HLLW for the management, and safe disposal of HLLW. In this context, partitioning, 
+and transmutation (P&T) strategy is being considered in several countries for managing 
+HLLW [16].  
+Partitioning of minor actinides is generally carried out by using reagents such as 
+carbamoylorganophoshorous compounds (TRUEX process) [20-23], trialkylphosphine oxides 
+(TRPO process) [24-26], diisodecylphosphoric acid (DIDPA) [28-30], and diamides 
+(DIAMEX process) [34-38] etc. Recently, diglycolamides (DGA) are emerging as superior 
+candidates for the separation of trivalents from high-level liquid waste [40]. Introduction of 
+an etheric oxygen between the two amide groups, as in DGAs, increases the extraction of 
+minor actinides due to enhanced tridentate complex formation with trivalents [45]. Sasaki et 
+al.[41] studied physico-chemical and extraction properties of DGAs as a function of alkyl 
+chain length attached to the amidic nitrogen atom of DGA. The solubility of DGAs in 
+aqueous phase decreased and that in organic diluents (such as n-hexane and n-dodecane) 
+increased with increase of alkyl chain length. When the number of carbon atoms in the alkyl 
+chain was eight or more, the solubility of DGA in aqueous phase was quite low and that in 

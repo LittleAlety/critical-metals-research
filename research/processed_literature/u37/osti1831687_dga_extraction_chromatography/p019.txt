@@ -1,0 +1,49 @@
+19
+Figure 6. Structures of the homoleptic [Dy(DGA)3]3+ complexes optimized in the gas phase. Bond 
+distances to Dy3+ are shown as thin dashed lines. 
+Table 3. Average bond and interatomic distance (Å) in DGA-Dy complexes optimized in the gas 
+phase.a
+Complex
+Dy–Oa
+Dy–Oe
+Dy–Ca
+Dy–Ce
+Dy–Owater
+[Dy(DEHPDGA)3]3+
+[Dy(TODGA)3]3+
+[Dy(DMDODGA)3]3+
+[Dy(DMDODGA)2(H2O)3]3+
+[Dy(DMDODGA)2(H2O)2]3+
+[Dy(DMDODGA)2]3+
+2.346
+2.341
+2.354
+2.320
+2.297
+2.216
+2.534
+2.529
+2.519
+2.476
+2.449
+2.413
+3.282
+3.297
+3.302
+3.269
+3.247
+3.190
+3.513
+3.515
+3.510
+3.468
+3.443
+3.407
+2.526
+2.420
+a Subscripts indicate amide (a), ether (e), or water (water) oxygen atoms.
+While the stoichiometry and coordination of extracted complexes at stoichiometric (3:1) and lower 
+ratio of trivalent Ln with DGA ligands is now better understood, the composition of the complexes 
+[Dy(DEHPDGA)3]3+
+[Dy(TODGA)3]3+
+[Dy(DMDODGA)3]3+

@@ -1,0 +1,195 @@
+{
+ "ref_no": "R13",
+ "doi": "10.1039/d4ra08474h",
+ "title": "(P01 R13) [P66614][Cy272] 离子液体分离 NdFeB 浸出液",
+ "year": 2025,
+ "access_level": "OA_FULL",
+ "fulltext_source": "EuropePMC fullTextXML PMC11726182",
+ "fulltext_chars": 101080,
+ "has_si": false,
+ "si_status": "NOT_LISTED",
+ "experiment_type": "BATCH_LLE",
+ "ligands": [
+  {
+   "name": "[P66614][Cy272] (Cyanex 272 基离子液体)",
+   "composition_status": "PROPRIETARY_BLEND",
+   "concentration": "0.01 mol/L (SF 表) / 0.1-1 mol/L (HCl 萃取表)",
+   "smiles_if_given": null
+  }
+ ],
+ "metals": [
+  "Nd",
+  "Pr",
+  "Dy"
+ ],
+ "conditions": {
+  "temperature": null,
+  "phase_ratio": null,
+  "acid": "HCl",
+  "pH": "0.42 / 1.14 / 2.03 / 3.17 / 4.02",
+  "ionic_strength": null,
+  "equilibration_time": null,
+  "analytical_method": null
+ },
+ "records": [
+  {
+   "metal": "Dy",
+   "ligand": "[P66614][Cy272]",
+   "pH": 0.42,
+   "logD": null,
+   "D": null,
+   "SF": 1.83,
+   "SF_with": "Pr",
+   "E_pct": null,
+   "T_K": null,
+   "note": "Table 5 第 1 行: Dy/Pr 分离因子 1.83"
+  },
+  {
+   "metal": "Dy",
+   "ligand": "[P66614][Cy272]",
+   "pH": 1.14,
+   "logD": null,
+   "D": null,
+   "SF": 3.87,
+   "SF_with": "Pr",
+   "E_pct": null,
+   "T_K": null,
+   "note": "Table 5 第 2 行: Dy/Pr 分离因子 3.87"
+  },
+  {
+   "metal": "Dy",
+   "ligand": "[P66614][Cy272]",
+   "pH": 2.03,
+   "logD": null,
+   "D": null,
+   "SF": 18.55,
+   "SF_with": "Pr",
+   "E_pct": null,
+   "T_K": null,
+   "note": "Table 5 第 3 行: Dy/Pr 分离因子 18.55 (全文最大值)"
+  },
+  {
+   "metal": "Dy",
+   "ligand": "[P66614][Cy272]",
+   "pH": 3.17,
+   "logD": null,
+   "D": null,
+   "SF": 7.35,
+   "SF_with": "Pr",
+   "E_pct": null,
+   "T_K": null,
+   "note": "Table 5 第 4 行: Dy/Pr 分离因子 7.35"
+  },
+  {
+   "metal": "Dy",
+   "ligand": "[P66614][Cy272]",
+   "pH": 4.02,
+   "logD": null,
+   "D": null,
+   "SF": 7.91,
+   "SF_with": "Pr",
+   "E_pct": null,
+   "T_K": null,
+   "note": "Table 5 第 5 行: Dy/Pr 分离因子 7.91"
+  },
+  {
+   "metal": "Dy",
+   "ligand": "[P66614][Cy272]",
+   "pH": 0.42,
+   "logD": null,
+   "D": null,
+   "SF": 1.63,
+   "SF_with": "Nd",
+   "E_pct": null,
+   "T_K": null,
+   "note": "Table 5 第 1 行: Dy/Nd 分离因子 1.63"
+  },
+  {
+   "metal": "Dy",
+   "ligand": "[P66614][Cy272]",
+   "pH": 2.03,
+   "logD": null,
+   "D": null,
+   "SF": 15.52,
+   "SF_with": "Nd",
+   "E_pct": null,
+   "T_K": null,
+   "note": "Table 5 第 3 行: Dy/Nd 分离因子 15.52"
+  },
+  {
+   "metal": "Nd",
+   "ligand": "[P66614][Cy272]",
+   "pH": 0.42,
+   "logD": null,
+   "D": null,
+   "SF": 1.12,
+   "SF_with": "Pr",
+   "E_pct": null,
+   "T_K": null,
+   "note": "Table 5 第 1 行: Nd/Pr 分离因子 1.12"
+  },
+  {
+   "metal": "Nd",
+   "ligand": "[P66614][Cy272]",
+   "pH": 1.14,
+   "logD": null,
+   "D": null,
+   "SF": 1.25,
+   "SF_with": "Pr",
+   "E_pct": null,
+   "T_K": null,
+   "note": "Table 5 第 2 行: Nd/Pr 分离因子 1.25"
+  },
+  {
+   "metal": "Nd",
+   "ligand": "[P66614][Cy272]",
+   "pH": 2.03,
+   "logD": null,
+   "D": null,
+   "SF": 1.2,
+   "SF_with": "Pr",
+   "E_pct": null,
+   "T_K": null,
+   "note": "Table 5 第 3 行: Nd/Pr 分离因子 1.20"
+  },
+  {
+   "metal": "Nd",
+   "ligand": "[P66614][Cy272]",
+   "pH": 3.17,
+   "logD": null,
+   "D": null,
+   "SF": 1.07,
+   "SF_with": "Pr",
+   "E_pct": null,
+   "T_K": null,
+   "note": "Table 5 第 4 行: Nd/Pr 分离因子 1.07"
+  },
+  {
+   "metal": "Nd",
+   "ligand": "[P66614][Cy272]",
+   "pH": 4.02,
+   "logD": null,
+   "D": null,
+   "SF": 1.08,
+   "SF_with": "Pr",
+   "E_pct": null,
+   "T_K": null,
+   "note": "Table 5 第 5 行: Nd/Pr 分离因子 1.08"
+  }
+ ],
+ "records_count": 12,
+ "reported_form": "SF",
+ "derived_only": false,
+ "derived_note": null,
+ "figure_or_table": "Table 5 (SF); Table 4 (HCl 萃取 %E)",
+ "page": "",
+ "second_agent_checked": false,
+ "confidence": "MEDIUM",
+ "uncertainty": "SF 值可定位到 Table 5 具体行, 但 **XML 压平后表头只剩两格** (『Sl. no. | Initial pH |  |  | 』), 三个 SF 列与 Dy/Pr、Dy/Nd、Nd/Pr 的对应关系是根据 caption 列名顺序 + 数值单调性推断的, 存在列序错位的风险",
+ "extraction_problems": [
+  "**列序风险**: Table 5 表头在 XML 中丢失了三个列名, 只能按 caption 的 'Dy/Pr, Dy/Nd, and Nd/Pr' 顺序对应",
+  "只有 SF, 无逐金属 D ⇒ 不能反推 D (SF=D_A/D_B 需已知其一)",
+  "Table 4 的 %E 是 HCl 萃取率(不是金属萃取率), 不能当金属 E%"
+ ],
+ "notes": "**这是 22 篇里唯一能抽出可定位 SF 的论文**, 且恰好覆盖本项目关心的 Dy/Pr、Dy/Nd、Nd/Pr 三对。pH 2.03 时 Dy/Pr=18.55 是本项目见到的最大 实测 SF 之一。**但列序未获 XML 结构保证, 必须人工回原文核对后才能用于建模。**"
+}

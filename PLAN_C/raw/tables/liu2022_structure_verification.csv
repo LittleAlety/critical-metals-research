@@ -1,0 +1,3 @@
+ligand,input_SMILES,canonical_SMILES_RDKit,molecular_formula,MolWt,heavy_atom_count,TPSA,MolLogP,rotatable_bonds,BertzCT,BalabanJ,custom_N_substitution_pattern_asymmetry_flag,structure_evidence
+LI,CN(CCCCCCCC)C(=O)COCC(=O)N(C)CCCCCCCC,CCCCCCCCN(C)C(=O)COCC(=O)N(C)CCCCCCCC,C22H44N2O3,384.605,27,49.85,4.6408,18,340.5693906323773,3.6801718297262167,0,"Figure 1(b), PDF p.2 / printed p.791; connectivity visually checked"
+LII,CN(C)C(=O)COCC(=O)N(CCCCCCCC)CCCCCCCC,CCCCCCCCN(CCCCCCCC)C(=O)COCC(=O)N(C)C,C22H44N2O3,384.605,27,49.85,4.6408,18,356.56939063237735,4.183222957607258,1,"Figure 1(c), PDF p.2 / printed p.791; connectivity visually checked"

@@ -1,0 +1,73 @@
+8 
+ 
+ 
+1 
+ 
+Figure 4. FT-IR of the organic phase following extraction of 0.1 M to 3 M HNO3 by 
+T2EHDGA/n-dodecane, where (a) is the frequency associated with the NO3- and C-O-C 
+stretches and (b) corresponds to the C=O window. Black line indicates solvent before contact 
+with aqueous phase, gray lines indicate increasing HNO3 concentration, and red line indicates 
+3 M HNO3. Figure obtained from Campbell et al. [78]   
+ 
+In dodecane and aliphatic diluents solvent extraction and spectroscopic investigations of both linear and branched 
+2 
+DGAs report a mixture of 1:1 and 1:2 (DGA)·(HNO3) adducts. Through modeling the equilibria of HNO3 
+3 
+extracted by TODGA, Bell et al. demonstrate that there are more (DGA)·(HNO3) adducts in the organic phase 
+4 
+than previously described via solvent extraction and spectroscopy.[79] A model with the best fit for experimental 
+5 
+solvent extraction data was achieved when 1:1, 2:1, 1:2, 1:3, and 1:4 (DGA)·(HNO3) adducts were used. The 
+6 
+importance of forming these adducts creates extensive hydrogen bonding networks facilitating an increase in 
+7 
+polar solutes. For these extended networks to take place, this requires an aqueous phase concentration of HNO3 
+8 
+greater than 0.7 M, which is important particularly for Ln studies. Understanding interactions between DGAs and 
+9 
+polar solutes in various industrially relevant solvents, like alkanes, provides a basis on which to optimize solvent 
+10 
+conditions. 
+11 
+ 
+12 
+To provide a better understanding of differences in DGA:HNO3 adduct formation, various DGAs were 
+13 
+considered. DGA derivatives implemented in this study involved the straight chain tetrabutyl diglycolamide 
+14 
+(TBDGA), tetrahexyl diglycolamide (THDGA), and TODGA, in addition to the branched T2EHDGA. A slope 
+15 
+analysis for log D(HNO3) vs. log [DGA] yields the average number of extracted HNO3 molecules per DGA. This 
+16 
+slope analysis was performed varying concentrations of DGA/kerosene with 30 vol% 1-octanol in contact with 3 
+17 
+M HNO3. For each of the DGAs, one HNO3 molecule was extracted per molecule of DGA.[28,80]  This study 
+18 
+suggests the formation of a 1:1 (DGA)·(HNO3) adduct, which deviates from the previously discussed experiments 
+19 
+where evidence of a 1:2 DGA:HNO3 adduct was found. The decrease in 1:2 DGA:HNO3 adduct formation results 
+20 
+from the presence of 1-octanol which acts as a hydrogen bond donor, where 1-octanol and DGA interact with 
+21 
+each other via hydrogen bonding. This increases the interaction between the solvent and DGA, thereby reducing 
+22 
+the interaction of HNO3 and DGA. These results suggest that if the solvent is made of molecules that act as 
+23 
+hydrogen bond donors, there will be a decrease in HNO3 associated with a DGA adduct. 
+24 
+ 
+25 
+The importance of the solvent on adduct formation was further observed via solvent extraction methods by Sasaki 
+26 
+et al., as shown in Table 1.[81] Several diluents (1-octanol, dichloroethane, chloroform, toluene, and dodecane) 
+27 
+were explored for 0.1 M TODGA in contact with 3 M HNO3, to identify the various (DGA)·(HNO3) adducts 
+28 
+present. The trend in these select diluents for number of DGA molecules per HNO3 molecules is as follows: 1-
+29 
+octanol ~ dichloroethane > chloroform > toluene > dodecane. Interestingly, this trend closely resembles the trend 
+30 
+in dielectric constants which is, dichloroethane > 1-octanol > chloroform > toluene > dodecane. These results 
+31 
+suggest a change in mechanism between diluents with high dielectric constants (1-octanol and dichloroethane) 
+32 

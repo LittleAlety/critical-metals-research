@@ -1,0 +1,43 @@
+Chapter 6 
+170 
+ 
+ 
+Figure 6.8. DSr(II) as a function of absorbed dose at 298 K in 0.1 M UDGA/n-dodecane 
+systems. Aqueous phase: 4 M nitric acid spiked with (85+89)Sr tracer. Aqueous to organic 
+phase ratio: 1:1. Equilibration time: 1 hour. 
+ 
+ 
+6.4. Extraction from simulated HLLW 
+The extraction behavior of trivalent metal ion, Am(III), has been studied in irradiated 
+0.1M  D3DODGA/n-dodecane and 0.1 M D3DEHDGA/n-dodecane from simulated HLLW 
+(SHLLW) as a function of absorbed dose and the results are shown in figure 6.9. It is 
+interesting to compare the extraction behavior of Am(III) from nitric acid and HLLW. The  
+DAm(III) values are lower when the extraction was carried out from SHLLW than from 4 M 
+nitric acid medium. This may be due to the competition from several other metal ions present 
+in SHLLW for the extraction. The DAm(III) are ~10 for the extraction from SHLLW by 
+D3DODGA irradiated to 1000 kGy. However, a D of only 0.2 was observed when the 
+D3DODGA was irradiated along with diluents to the same dose. Similarly a D of ~5 was 
+observed when D3DEHDGA was irradiated along with the diluent at a dosage of 300 kGy. 
+0
+200
+400
+600
+800
+1000
+-0.2
+0.0
+0.2
+0.4
+0.6
+0.8
+1.0
+1.2
+1.4
+ 
+ 
+DSr(II)
+Absorbed dose/kGy
+ D
+3DODGA
+ D
+3DEHDGA

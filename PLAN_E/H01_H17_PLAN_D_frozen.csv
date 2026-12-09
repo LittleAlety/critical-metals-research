@@ -1,0 +1,18 @@
+﻿id,historical_definition,latest_reported_status,new_data_required,gate
+H01,两端酰胺取代基分布均衡有利重稀土选择性,PENDING,matched N substitution arrangements; conformers,No upgrade from this package; access failure separate from identifiability
+H02,支化越靠近酰胺氮，重稀土选择性抑制越强,NOT_IDENTIFIABLE,matched branching position and chain length,No upgrade from this package; access failure separate from identifiability
+H03,亲脂性偏向整体强度，局部位阻偏向选择性曲线,PENDING,experimental solubility and local steric geometry,No upgrade from this package; access failure separate from identifiability
+H04,正构链长存在最优区间而非无条件单调,PENDING,additional matched chain length series,No upgrade from this package; access failure separate from identifiability
+H05,配位预组织构象占比优于单最低能构象,PARTIAL_DESCRIPTIVE,conformer ensembles and independent spectral evidence,No upgrade from this package; access failure separate from identifiability
+H06,镧系收缩结合增益与配位应变竞争,PENDING,deformation energies and comparable complex geometry,No upgrade from this package; access failure separate from identifiability
+H07,取代基移动选择性平台位置,NOT_IDENTIFIABLE,matched full curves with uncertainties,No upgrade from this package; access failure separate from identifiability
+H08,1:2/1:3物种竞争导致浓度依赖选择性,SUPPORTED_WEAK,"spectral speciation, apparent slopes, PE00",No upgrade from this package; access failure separate from identifiability
+H09,Eu/Gd局部方向反转与配位构型或物种变化有关,NOT_IDENTIFIABLE,independent repeat and uncertainty near SF=1,No upgrade from this package; access failure separate from identifiability
+H10,共萃取水与重端选择性平台相关,PENDING,total organic water vs inner sphere water,No upgrade from this package; access failure separate from identifiability
+H11,阴离子外配位差异调节支化效应,NOT_IDENTIFIABLE,anion activity and outer-sphere structure,No upgrade from this package; access failure separate from identifiability
+H12,聚集程度与萃取性能非单调相关,NOT_IDENTIFIABLE,DLS/SAXS with same-condition extraction data,No upgrade from this package; access failure separate from identifiability
+H13,水相竞争与进料依赖：改变水相络合剂/金属进料可改变相对选择性；结构效应必须分相解释,PENDING,feed composition and competitive speciation,No upgrade from this package; access failure separate from identifiability
+H14,检测限和第三相造成表观高选择性：异常高D或平台可能部分来自检测限/第三相而非本征平衡,PENDING,detection limits and third-phase boundaries,No upgrade from this package; access failure separate from identifiability
+H15,取代基效应依赖改变类型：支化距离、分布不均衡和链长不是同一结构变量，效应可能非单调,SUPPORTED_WEAK,matched structure operation contrasts,No upgrade from this package; access failure separate from identifiability
+H16,配体结构决定镧系选择性曲线的交叉位置,PENDING,crossover interval in independent isomer pairs,No upgrade from this package; access failure separate from identifiability
+H17,配体溶解度与有机相聚集调节表观萃取选择性,NOT_IDENTIFIABLE,direct solubility and paired aggregation,No upgrade from this package; access failure separate from identifiability

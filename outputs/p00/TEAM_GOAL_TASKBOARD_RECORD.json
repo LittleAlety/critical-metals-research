@@ -1,0 +1,64 @@
+{
+ "recorded_at": "2026-12-01T02:47:00+08:00",
+ "recorded_by": "lead",
+ "purpose": "满足 v2.1 zip 阶段 0 验收：团队/Goal/任务板实际状态记录",
+ "how_to_verify": "team_overview / team_task_list / get_goal（DSH 插件实时接口）",
+ "team": {
+  "engine": "session",
+  "plugin": "dsh-team-conductor 1.8.2",
+  "members": [
+   {
+    "name": "lead",
+    "role": "lead",
+    "note": "root agent"
+   },
+   {
+    "name": "reviewer",
+    "alias": "rev",
+    "model": "aiclub/deepseek-v4.1-flash",
+    "description": "独立审校人：复核判定书与证据，抓过度结论、口径错误、样本不足"
+   },
+   {
+    "name": "auditor",
+    "alias": "aud",
+    "model": "aiclub/deepseek-v4.1-flash",
+    "description": "P00 仓库审计执行人：Git/知识库/公式/数据/依赖审计"
+   },
+   {
+    "name": "litscout",
+    "alias": "lit",
+    "model": "aiclub/deepseek-v4.1-flash",
+    "description": "P01 文献与创新性审计执行人"
+   },
+   {
+    "name": "doe",
+    "alias": "doe",
+    "model": "aiclub/deepseek-v4.1-flash",
+    "description": "C218 DOE 提案撰写：实验矩阵/盲化随机化/数据模板/成本安全评估"
+   }
+  ],
+  "capacity_max": null,
+  "capacity_note": "session 引擎无成员名额上限（capacity.max = null）"
+ },
+ "goal": {
+  "id": "goal-096ee9f5-f318-4f1f-9229-5770d9b4b673",
+  "objective": "自行推进进度,根据zip内容进行，但同意你进行在向目前zip对应目标的过程中实施少量的修正和少量的自主裁决权利，agent team非lead成员使用aiclub-deepseekv4.1flash，lead尽量少干活",
+  "phase": "active",
+  "rounds_started": 77,
+  "max_goal_rounds": 256,
+  "activation": "armed"
+ },
+ "task_board": {
+  "note": "本项目的任务板条目已全部结清；曾有一条 t8『WP3: P1/P2 自由分子与固定连续介质 redox 计算』属另一项目（owner wp3-redox-production），本项目未触碰",
+  "open_tasks_this_project": 0,
+  "historical": [
+   {
+    "id": "t17",
+    "title": "P00 仓库审计与基线冻结",
+    "final_status": "done",
+    "note": "2026-11-30 由 Lead 批准（revision 3 → 4）；此前长时间停在 review 导致 reviewer 显示 awaiting-review"
+   }
+  ]
+ },
+ "known_drift_note": "成员模型曾多次漂移（aiclub ↔ whu/deepseek-flash ↔ deepseek-account/deepseek-flash），因 team_member_edit(action=model) 会同时保存全局默认模型。每轮以 team_overview 实测为准；本记录中 4 名成员的模型为最近一次核查（2026-12-01 01:18）的值。"
+}

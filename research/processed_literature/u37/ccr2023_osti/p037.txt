@@ -1,0 +1,73 @@
+37 
+ 
+Although this trend established where increasing the concentration of HNO3 increases the number of different 
+1 
+aggregates present in solution with a more drastic change occurring for the shorter DGAs (THDGA, TODGA, 
+2 
+T2EHDGA) than the longer DGAs (TDDGA and TDdDGA). The various n-mers that are present for the shorter 
+3 
+DGAs also form larger aggregates. This correlates to a larger number of DGAs per Ln as previously discussed via 
+4 
+solvent extraction, which suggests that the supramolecular aggregate structure in the organic phase is related to 
+5 
+molecular structure of the extracted Ln species.  
+6 
+ 
+7 
+3.2.3 
+Impacts of H+ source and Na+ on Aggregation 
+8 
+ 
+9 
+Inter-aggregate attractive interactions resulting from acid extraction are dependent on the nature of the acid 
+10 
+extracted. [54,93] The trend in solvent extraction for different strong acids is mirrored in aggregate sizes, where 
+11 
+larger aggregates form in the presence of HClO4 under similar acid concentrations. This study supports previous 
+12 
+literature in the case of HNO3, where a dramatic increase in aggregate size occurs when the concentration of 
+13 
+HNO3 exceeds 0.5 M.[85] In contrast to both HClO4 and HNO3, extraction of Ln3+ using HCl increases based on 
+14 
+an exponential curve, with a slight increase in aggregate size with increasing acid concentration.[85] The system 
+15 
+involving HCl has the smallest aggregate size and is below the critical size of 2 nm for tetrameric aggregate 
+16 
+formation, indicating the presence of only monomers and dimers.[85] Average aggregate sizes for TODGA/n-
+17 
+dodecane in contact with either HCl, HNO3, or HClO4 are shown in Figure 20. [57]  
+18 
+ 
+19 
+Figure 20. Aggregate sizes for 0.1 M TODGA/n-
+dodecane in contact with either HCl, HNO3, or 
+HClO4. Shapes denote the acid, HCl (square), 
+HNO3 (circle), HClO4 (triangle). Figure obtained 
+from Pathak et al.[57] 
+ 
+Aggregate nucleation occurs under lower acid concentrations when solutes have increased polarizability, 
+20 
+particularly for mono-acids.[54] The aggregation numbers are also dependent on the pKa of the acid, where 
+21 
+stronger acids form larger aggregates.[54] Particularly for HClO4, the aggregates are less diffusive thus appearing 
+22 
+larger than aggregates formed in the presence of HNO3.[54] The potential for the extracted acid to disrupt the 
+23 
+extensive hydrogen bonding network with both H2O molecules and DGAs occurs in the following order, HClO4 < 
+24 
+HNO3 < HCl. This trend in aggregate sizes is consistent with the trend observed for D values, further supporting 
+25 
+the importance of the correlation between supramolecular aggregates and molecular structure. It follows that the 
+26 
+surface to charge density of the anion and ability to interact with polar solutes, as evident in the Hoffmeister 
+27 
+series and supported by solvent extraction also follows this trend. Therefore, the nature of the counter-ions is 
+28 
+relevant to the structure of the aggregates in the organic phase. 
+29 
+ 
+30 
+The importance of using an acid (HNO3) instead of a salt (NaNO3) was further supported via SANS, where 
+31 
+increasing the concentration of NaNO3 in the presence of 0.01 M HNO3 did not change the scattering data.[34] 
+32 

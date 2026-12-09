@@ -1,0 +1,95 @@
+[21] Y. Sasaki, G.R. Choppin, Extraction and mutual separation of actinide(III), (IV),
+(V) and (VI) ions by N,N0-dimethyl-N,N0-dihexyl-3-oxapentanediamide and
+thenoyltriﬂuoroacetone, J. Radioanal. Nucl. Chem. 246 (1997) 267–273.
+[22] Y. Sasaki, G.R. Choppin, Extraction of Np(V) by N,N0-dimethyl-N,N0-dihexyl-3-
+oxapentanediamide, Radiochim. Acta 180 (1998) 85–88.
+[23] H. Narita, T. Yaita, K. Tamura, S. Tachimori, Solvent extraction of trivalent
+lanthanide
+ions
+with
+N,N0-dimethyl-N,N0-diphenyl-3-oxapentanediamide,
+Radiochim. Acta 81 (1998) 223.
+[24] H. Narita, S. Tachimori, Study on the extraction of trivalent lanthanide ions
+with
+N,N0-dimethyl-N,N0-Diphenyl-malonamid
+and
+diglycolamide,
+J.
+Radioanal. Nucl. Chem. 239 (1999) 381–384.
+[25] P.N. Pathak, S.A. Ansari, S. Kumar, B.S. Tomar, V.K. Manchanda, Dynamic light
+scattering
+study
+on
+the
+aggregation
+behavior
+of
+N,N,N0,N0-
+tetraoctyldiglycolamide (TODGA) and its correlation with the extraction
+behavior on metal ions, J. Colloid Interface Sci. 234 (2010) 114–118.
+[26] S. Nave, G. Modolo, C. Madic, F. Testard, Aggregation properties of N,N,N0,N0-
+Tetraoctyl-3-oxapentanediamide (TODGA) in n-dodecane, Solvent Extr. Ion
+Exch. 22 (2004) 527–551.
+[27] T. Yaita, A.W. Herlinger, P. Thiyagarajan, M.P. Jensen, Inﬂuence of extractant
+aggregation
+on
+the
+extraction
+of
+trivalent
+f-element
+cations
+by
+a
+tetraalkyldiglycolamide, Solvent Extr. Ion Exch. 22 (2004) 553–571.
+[28] S.A. Ansari, P.N. Pathak, V.K. Manchanda, M. Husain, A.K. Prasad, V.S. Parmar,
+N,N,N0,N0-Tetraoctyl diglycolamide (TODGA): a promising extractant for
+actinide- partitioning from high-level waste (HLW), Solvent Extr. Ion Exch.
+23 (2005) 463–479.
+[29] E.A. Mowafy, H.F. Aly, Synthesis of some N,N,N0,N0-tetraalkyl-3-oxa-pentane-
+1,5-diamide and their applications in solvent extraction, Solvent Extr. Ion
+Exch. 25 (2007) 205–224.
+[30] E.A. Mowafy, I.M. El-Naggar, Design and development of powerful structurally
+tailored extractants for application to partitioning process, J. Rad. Res. Appl.
+Sci. 1 (2008) 135–148.
+[31] Z.
+Marezenko,
+Rare
+earth
+elements
+(Lanthanides
+and
+Yttrium),
+in:
+Spectrophotometric Determination of Elements, John Wiley and Sons Inc,
+NY, 1986, pp. 438–447. Chap. 41.
+[32] E.A. Mowafy, H.F. Aly, Extraction behaviors of trivalent lanthanides from
+nitrate medium by selected substituted malonamides, Solvent Extr. Ion Exch.
+24 (2006) 677–692.
+[33] E.A. Mowafy, Application of N,N0-dimethyl-N,N0-di(4-Chlorophenyl) tetradecyl
+malonamide for the selective recovery of iron(III) from concentrated chloride
+solutions, Solvent Extr. Ion Exch. 25 (2007) 1–17.
+[34] K.L. Nash, Separation chemistry for lanthanides and trivalent actinides, in: K.A.
+Gschneidner Jr. et al. (Eds.), Hand Book on the Physics and Chemistry of Rare
+Earth, Lanthanides/Actinides: Chemistry, vol. 18, Elseveier Science, 1994, pp.
+197–283. chapter 121.
+[35] S.A. Ansari, P.K. Mohapatra, D.R. Raut, V.C. Adya, S.K. Thulasidas, V.K.
+Manchanda, Separation of Am(III) and trivalent lanthanides from simulated
+high-level waste using a hollow ﬁber-supported liquid membrane, Sep. Purif.
+Technol. 63 (2008) 239–242.
+[36] J. Clayden, N. Greeves, S. Warren, P. Wothers, Organic Chemistry, Oxford
+University Press, New York, 2001.
+[37] Y.Sh. Wang, G.X. Sun, B.R. Bao, N,N,N0,N0-Tetrabutyl-malonamide as a new
+extractant for extraction of nitric acid and uranium(VI) in toluene, J. Radioanal.
+Nucl. Chem. 214 (1996) 67–76.
+[38] L. Nigond, C. Musikas, C. Cuillerdier, Extraction by N,N,N0,N0-tetraalkyl-2-
+alkylpropane-1,3-diamides. I. H2O, HNO3 and HClO4, Solvent Extr. Ion Exch. 12
+(1994) 261–296.
+[39] H. Suzuki, Y. Sasaki, Y. Sugo, A. Apichaibukol, T. Kimura, Extraction and
+separation of Am(III) and Sr(III) by N,N,N0,N0-tetraoctyl-3-oxapentanediamide
+(TODGA), Radiochim. Acta 92 (2004) 463–466.
+[40] H. Narita, T. Yaita. S. Tachimori, Extraction behavior for trivalent lanthanides
+with amides and EXAFS study of their complex, in: proceeding of the
+international solvent extraction conference (ISEC’99), 1999.
+24
+E.A. Mowafy, D. Mohamed / Separation and Puriﬁcation Technology 128 (2014) 18–24

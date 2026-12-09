@@ -1,0 +1,170 @@
+Fig. 8. It was found the DLn(III) decrease with increasing tempera-
+ture. These results indicate that the extraction of La(III), Nd(III),
+and Eu(III) from the aqueous phase to the organic phase is an exo-
+thermic process. To estimate the enthalpy change, DH, the follow-
+ing thermodynamic relation was used.
+D log DM=Dð1=TÞ ¼ DH=  2:303R
+ð4Þ
+The values of enthalpy change, obtained for the extraction of La(III),
+Nd(III),
+and
+Eu(III)
+are
+22 ± 2.8,
+23.8 ± 3.1
+and
+24.2 ± 2.8 kJ mol1, respectively, suggesting that the extraction
+process is enthalpy favored. These results are of the same behaviors
+as those obtained for other diamides [3,29].
+4. Conclusions
+ The present ﬁndings offer an insight about the extraction
+behavior of trivalent lanthanides with a designed series of
+ten synthesized diglycolamides.
+ The extraction of Ln(III) were found to suffer noticeable
+decrease with the increase in the linear alkyl chain length n-
+butyl to n-octyl and/or n-dodecyl.
+ The extraction of Ln(III) with DGA appears to be less sensitive
+to the changes in the linear alkyl chain from C8H17 to C12H25
+compared to C4H9. In general, the DLn(III) values signiﬁcantly
+decrease as the symmetrical linear alkyl chains of DGA
+increase through the series C4H9 > C6H13 > C8H17  C12H25.
+ The aryl (phenyl) substituent in DMDPhDGA was found to
+cause a marked increase in extraction ability for Ln(III) com-
+pared with the alkyl chains (C8H17) in DMDODGA. The extrac-
+tion of Ln(III) is also affected by the branching of the alkyl
+group compared with the corresponding diglycolamides. In
+general, the decrease in complexing ability of DGA with long
+alkyl chains and/or branched chains can be explained by steric
+hindrance caused by bulky substituents.
+ La(III), Nd(III), Eu(III), Dy(III) and Lu(III) extraction with
+TDDGA from nitric acid medium showed a sharp increase as
+the nitric acid concentration increase till about 2 M HNO3,
+The order of extractability of the investigated Ln(III) is
+La(III) < Nd(III) < Eu(III) Dy(III) < Lu(III) all over the studied
+nitric acid concentration. This result was also obtained by
+investigating the relationship between DLn(III) with their
+atomic number (lanthanides pattern) from the 1.5 M HNO3
+using TODGA or TDDGA.
+ The main extracted species of La(III), Nd(III), and Eu(III) from
+1 M HNO3 by TDDGA are La(TDDGA)4 (NO3)3 Nd(TDDGA)4
+(NO3)3, and Eu(TDDGA)4 (NO3)3, respectively.
+ The extraction of La(III), Nd(III), and Eu(III) from the aqueous
+phase to the organic phase is an exothermic process.
+Acknowledgments
+The authors wish to express their sincere gratitude to Mr. J.
+Humaida (Lecture of Chemistry-Chemistry Department, Hail Uni-
+versity) as well as the Research Laboratories Center (Faculty of Sci-
+ence, Hail University, KSA) for their technical and analysis
+assistance.
+References
+[1] D.S. Purroy, P. Baron, B. Christiansen, J.P. Glatz, C. Madic, R. Malmbeck, G.
+Modolo, First demonstration of a centrifugal solvent extraction process for
+minor actinides from concentrated spent fuel solution, Sep. Puri. Technol. 45
+(2005) 157–162.
+[2] Yinglin Shen, Xiaowen Tan, Long Wang, Wu Wangsuo, Extraction of the uranyl
+ion from the aqueous phase into an ionic liquid by diglycolamide, Sep. Puri.
+Technol. 78 (2011) 298–302.
+[3] E.A. Mowafy, H.F. Aly, Extraction behaviors of Nd(III), Eu(III), La(III), Am(III),
+and U(VI) with some substituted malonamides from nitrate medium, Solvent
+Extr. Ion Exch. 20 (2002) 177–194.
+[4] M.Yu. Alyapyshev, V.A. Baban, L.I. Tkachenko, I.I. Eliseev, A.V. Didenko, M.L.
+Petrov, Dependence of extraction properties of 2,6-dicarbxypyridine diamides
+on extractant structure, Solvent Extr. Ion Exch. 29 (2011) 619–636.
+[5] E.A. Mowafy, Evaluation of selectivity and radiolysis behavior of some
+promising isonicotinamides and dipicolinamides as extractants, Radiochim.
+Acta 95 (2007) 539–545.
+[6] K.L. Nash, Virtues and vices of reagents for actinide partitioning in the 21st
+century, in: K.C. Sole, P.M. Cole, J.S. Preston, D.J. Robinson (Eds.), ISEC’02,
+Proceedings of the International Solvent Extraction Conference, Cape Town,
+South Africa, March 18–21, 2002, Chris van Ransburg Publications Ltd,
+Melville, 2002, pp. 1110–1117.
+[7] Sun Guoxin, Liu Min, Cui Yu, Yuan Meilong, Yin Shaohong, Synthesis of N,N0-
+dimethyl-N,N0-dioctyl-3-oxadiglycolamide and its extraction properties for
+lanthanides, Solvent Extr. Ion Exch. 28 (2010) 482–494.
+[8] G. Thiollet, C. Musikas, Synthesis and use of the amides extractants, Solvent
+Extr. Ion Exch. 7 (1989) 813–827.
+[9] Jammu Ravi, T. Prathibha, K.A. Venkatesan, M.P. Antony, T.G. Srinivasan, P.R.
+Vasudeva Rao, Third phase formation of neodymium (III) and nitric acid in
+unsymmetrical
+N,N-di-2-ethylhexyl-N0,N0-dioctyldiglycolamide,
+Sep.
+Purif.
+Technol. 85 (2012) 96–100.
+[10] V.K. Manchanda, P.N. Pathak, Amides and diamides as promising extractants in
+the back end of the nuclear fuel cycle: an overview, Sep. Purif. Technol. 35
+(2004) 85–103.
+[11] G.J. Lumetta, B.K. McNamara, B.M. Rapko, Coordination of lanthanide nitrates
+with N,N,N0,N0-tetramethylsuccinamide, Inorg. Chem. 38 (1999) 4585–4592.
+[12] S.A. El-Reefy, E.A. Mowafy, M.M. Abdel-Badei, H.F. Aly, Extraction of uranium
+and selected ﬁssion products from nitric acid medium by certain diamides,
+Radiochim. Acta 77 (1997) 195–206.
+[13] Y.
+Sasaki,
+Y.
+Sugo,
+S.
+Suzuki,
+S.
+Tachimori,
+The
+novel
+extractants,
+diglycolamides, for the extraction of lanthanides and actinides in HNO3-n-
+dodecane system, Solvent Extr. Ion Exch. 19 (2001) 91–103.
+[14] S.A. Ansari, D.R. Prabhu, R.B. Gujar, A.S. Kanekar, B. Rajeswari, M.J. Kulkarni,
+M.S. Murali, Y. Babu, V. Natarajan, S. Rajeswari, A. Suresh, R. Manivannan, M.P.
+Antony, T.G. Srinivasan, V.K. Manchanda, Counter-current extraction of
+uranium and lanthanides from simulated high-level waste using N,N,N0,N0-
+tetraoctyl diglycolamide, Sep. Purif. Technol. 66 (2009) 118–124.
+[15] L. Spjuth, J.O. Liljenzin, M.I. Hudson, M.G.B. Drew, P.B. Iveson, C. Madic,
+Comparison
+of
+extraction
+behavior
+and
+basicity
+of
+some
+substituted
+malonamides, Solvent Extr. Ion Exch. 18 (2000) 1–23.
+[16] E.A. Mowafy, H.F. Aly, Extraction of actinides and selected ﬁssion products
+from nitric acid medium using long chain monoamides, Solvent Extr. Ion Exch.
+19 (2001) 629–641.
+[17] E.A. Mowafy, The effect of previous gamma irradiation on the extraction of
+U(VI), Th(IV), Zr(IV), Eu(III) and Am(III) by certain amides, Radioanal. Nucl.
+Chem. 260 (2004).
+[18] C. Madic, M.J. Hudson, High-level liquid waste partitioning by means of
+completely
+incinnerable
+extractants,
+in:
+European
+commission,
+nuclear
+science and technology. EUR 118038 EN (1998).
+[19] L. Nigond, C. Musikas, C. Cuillerdier, Extraction by N,N,N0,N0-tetra-alkyl-2-alkyl
+propane-1,3-diamides. II. U(VI) and Pu(IV), Solvent Extr. Ion Exch. 12 (1994)
+297–323.
+[20] S. Panja, P.K. Mohapatra, S.C. Tripathi, P.M. Gandhi, P. Janardan, A highly
+efﬁcient solvent system containing TODGA in room temperature ionic liquids
+for actinide extraction, Sep. Purif. Technol. 96 (21) (2012) 289–295.
+3.0
+3.1
+3.2
+3.3
+3.4
+3.5
+3.6
+0.03
+0.1
+1
+7
+DLn (III)
+1/T (K-1)
+ La(III)
+ Nd(III)
+ Eu(III)
+Fig. 8. Extraction of La(III), Nd(III), and Eu(III) with TDDGA in toluene at different
+temperatures, [HNO3] = 1 M.
+E.A. Mowafy, D. Mohamed / Separation and Puriﬁcation Technology 128 (2014) 18–24
+23

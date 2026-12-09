@@ -1,0 +1,6 @@
+﻿abbrev,total_C,total_H,arm1_C,arm2_C,asymmetry_degree,arm1,arm2,same_formula_group
+TODGA,64,136,32,32,0,octyl + octyl + octyl + octyl,octyl + octyl + octyl + octyl,TODGA;D²DHDGA;DEHDODGA;TEHDGA
+D²DHDGA,64,136,32,32,0,decyl + decyl + hexyl + hexyl,decyl + decyl + hexyl + hexyl,TODGA;D²DHDGA;DEHDODGA;TEHDGA
+DEHDODGA,64,136,32,32,0,2-ethylhexyl + 2-ethylhexyl + octyl + octyl,2-ethylhexyl + 2-ethylhexyl + octyl + octyl,TODGA;D²DHDGA;DEHDODGA;TEHDGA
+DBD³DGA,104,216,52,52,0,butyl + butyl + docosyl + docosyl,butyl + butyl + docosyl + docosyl,DBD³DGA
+TEHDGA,64,136,32,32,0,2-ethylhexyl + 2-ethylhexyl + 2-ethylhexyl + 2-ethylhexyl,2-ethylhexyl + 2-ethylhexyl + 2-ethylhexyl + 2-ethylhexyl,TODGA;D²DHDGA;DEHDODGA;TEHDGA

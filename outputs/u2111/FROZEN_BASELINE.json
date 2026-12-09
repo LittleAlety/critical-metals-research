@@ -1,0 +1,22 @@
+{
+  "frozen_at": "2026-12-07T17:45+08:00",
+  "purpose": "U2.1.1 合并裁决的基线；后续任何「独立重算」必须对着这些 SHA 进行",
+  "files": {
+    "DECISIONS.md": {
+      "bytes": 1217861,
+      "sha256": "7aedcc19e7720276ba44f8802b396def2610e2ae926715a92459d4e20c576c6c"
+    },
+    "EVIDENCE_LEDGER.md": {
+      "bytes": 412583,
+      "sha256": "8ecc30b92b293852c3644706448ab3164f26bada44068a56403279780b64495c"
+    },
+    "MANIFEST.sha256": {
+      "bytes": 279399,
+      "sha256": "38e8b0976cd952cd468861907b980c0d99cba5a57b952b99eb16387bfbe2c708"
+    },
+    "PROJECT_STATE.md": {
+      "bytes": 275807,
+      "sha256": "6dfe436308dbaa7ae2ca379e93c50294023e633a1cac3fa19ce28d440efbbdfd"
+    }
+  }
+}

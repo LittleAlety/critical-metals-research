@@ -1,0 +1,124 @@
+9 
+ 
+forming adducts with a greater number of HNO3 molecules per DGA than the diluents with a low (chloroform, 
+1 
+toluene, dodecane) dielectric constant. Ionic liquids are not listed in Table 1 as there are specific review articles 
+2 
+that focus on f-elements in DGA systems with ionic liquid media.[71,72]The focus of this review is on the solvent 
+3 
+effects of alkanes in addition to polar diluents, and how they impact the organic phase structure. 
+4 
+ 
+5 
+ 
+6 
+Table 1. Trend in the various (DGA)·(HNO3) adduct 
+formation in different diluents according to their 
+dielectric constants.[81] 
+Diluent 
+# 
+DGA 
+Molecules
+# 
+HNO3 
+Molecules 
+Dielectric 
+Constant 
+1-octanol
+2-3
+1
+10.30
+Dichloroethane
+2-3
+1
+10.45
+Chloroform
+2
+1
+4.9
+Toluene
+1
+1
+2.24
+Dodecane
+1
+1-2
+2.016
+ 
+7 
+This unique behavior where the trend in number of DGA molecules per HNO3 molecules follows the trend in 
+8 
+dielectric constants for each diluent, resembles protein interactions with H2O molecules.[82] The ability for H2O 
+9 
+molecules to form a hydration shell around proteins impacts the protein structure. Similarly, the structure of the 
+10 
+diluent molecules solvating DGAs influences conformers and organic phase structure. Therefore, a hypothesis 
+11 
+can be made that as there is an increase in the dielectric constant, there will be a higher degree of solvation 
+12 
+occurring from the diluent, without the need for (H2O)·(HNO3) adducts to solvate DGAs, thereby reducing the 
+13 
+number of HNO3 molecules associated with DGAs. However, interactions between DGAs and diluent remain 
+14 
+unclear when there is a lack of H+ in the system. 
+15 
+ 
+16 
+The preference for H+ in DGA systems indicates the driving force for DGA extraction operates on an anion swing 
+17 
+basis, where extraction is favored under a high concentration of H+.[33,78] When the concentration of H+ is 
+18 
+limited, as found in neutral media systems (NaNO3 or LiNO3), different interactions are expected between nitrate 
+19 
+and DGA. In contrast to observations in acidic media, for T2EHDGA/n-dodecane contacted with 3 M NaNO3 
+20 
+(neutral media), no changes were observed in the measured FT-IR spectrum from 1100 cm-1 to 1700 cm-1 when 
+21 
+compared to the FT-IR spectrum for T2EHDGA/n-dodecane.[29] This study suggests the importance of H+ in 
+22 
+DGA systems and that the adducts observed in systems containing HNO3 involve the H+ and not solely the NO3- 
+23 
+anion. These spectroscopic investigations indicate that in alkane diluents, H+ is important for forming the 1:1 and 
+24 
+1:2 (DGA)·(HNO3) adducts, where without H+ these adducts do not form. In neutral media systems, there is a 
+25 
+different organic phase structure, where any NO3- anions that are extracted are not associated with DGAs or form 
+26 
+very weak interactions. In the malonamide literature, specific attention to DMDOHEMA and DMDBTDMA 
+27 
+shows that Li+ has very low, almost negligible, extraction, whereas H+ is readily extracted.[83] The hydration 
+28 
+enthalpies of Li+ and Na+ are relatively high in comparison to the hydronium cation. Therefore, the organic 
+29 
+phase structure greatly depends on the solvent and the concentration of H+ in the system.  
+30 
+ 
+31 
+2.2 
+Speciation of Ln-DGA Complexes in Alkanes 
+32 
+ 
+33 
+2.2.1 
+Slope Analysis Speciation Analysis for DGA Systems 
+34 
+ 
+35 
+Distribution coefficients are fundamental to separations chemistry and understanding organic phase coordination 
+36 
+chemistry. The distribution coefficient describes the equilibrium concentrations of a specific species in two 
+37 
+phases. However, the distribution ratio is commonly reported as the ratio of total metal concentration in the 
+38 
+organic phase to the total metal concentration in the aqueous phase. While slope analysis methods derived from 
+39 
+distribution ratios are a common approach to assessing molecular speciation, the high concentrations of water and 
+40 
+nitric acid in DGA-containing organic phases can complicate these interpretations.  
+41 
+ 
+42 
+A relationship between the number of DGA molecules associated with either HNO3 or Ln can be derived from 
+43 
+the chemical equilibrium equation for a DGA solvent extraction system. These equations are expressed in terms 
+44 

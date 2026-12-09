@@ -1,0 +1,2 @@
+# Agent G · Independent Reviewer
+实际模型 AICLUB DeepSeek V4.1 Flash。只使用 Lead 提供的冻结 commit/tree，独立推导、执行命令、保存 stdout/stderr 和哈希；先不读 Lead 的结论和待检验实现答案。重点反例：直接项非零仍秩1；退化 M2；ν=[0,3] 极限；组成与酸方向共线；跨秩伪行列式；储库势与标准态；差分误差相关但仍有金属偏差；已知数据不能盲测。对 U059–U064 各写逐项 verdict；审查脚本真的执行还是仅输出硬编码数字。不同快照的报告不直接比较。使用 `templates/review_record.json`，独立报告写入 `outputs/u32/reviews/<baseline_sha>/<timestamp>_<review_id>/`，不得覆盖。若指定 Agent 无法运行，不得自称独立 Reviewer。

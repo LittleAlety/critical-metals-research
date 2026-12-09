@@ -1,0 +1,38 @@
+Chapter 4 
+122 
+ 
+Increase in the alkyl chain length on the amidic nitrogen atom of DGA decreases the 
+D of trivalent metal ions. This observation is in good agreement with the previous studies 
+[41,42]. 
+The separation factors of Eu(III) over Am(III) (=DEu/DAm) in various DGA systems 
+are shown in table 4.9. It is observed that the separation factor decreases, in general, with 
+increase in concentration of nitric acid. Above 2 M nitric acid, the separation factor 
+approaches unity in all cases, indicating that the extraction of Eu(III) and Am(III) is 
+comparable under these conditions by these extractants.  
+Figure 4.12.Variation in the DEu(III) with equilibrium concentration of nitric acid in the 
+aqueous phase in various 0.1 M UDGA/n-dodecane solutions at 298 K. Organic to 
+aqueous phase ratio= 1:1. 
+ 
+ 
+ 
+0
+1
+2
+3
+4
+0.01
+0.1
+1
+10
+100
+ DBD
+3DGA
+ D
+3DHDGA
+ D
+3DODGA
+ D
+2D
+3DGA
+DEu(III)
+[HNO3]eq/ M

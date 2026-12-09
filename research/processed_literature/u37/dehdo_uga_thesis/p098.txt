@@ -1,0 +1,29 @@
+Chapter 3 
+ 
+64 
+ 
+n-dodecane, was high. Their study also revealed that the distribution ratio (D) of Am(III) and 
+Eu(III) decrease with increase in the  alkyl chain length on amidic nitrogen atom. Thus, the 
+physico-chemical and extraction properties of DGAs are strongly dependent on the nature of 
+alkyl groups attached to the amidic nitrogen atom. Based on those studies, the octyl 
+derivative, N,N,N’,N’-tetraoctyl diglycolamide (TODGA) was proposed as the promising 
+reagent for the trivalent actinide separation from nitric acid medium. Later studies have 
+shown that its isomer, N,N,N’,N’-tetra-2-ethylhexyl diglycolamide (TEHDGA) was also a 
+potential candidate for the partitioning of trivalent actinides [55-57]. The extensive studies 
+using these reagents, confirmed their capability for the extraction of trivalent actinides 
+(An(III)) and lanthanide (Ln(III)) from nitric acid medium [40-57]. 
+Even though, TEHDGA is a promising candidate for minor actinide partitioning, the 
+DAm(III) in TEHDGA/n-dodecane is lower than TODGA/n-dodecane under similar 
+conditions[26]. Therefore, most of the data generated with TEHDGA use 0.2 M solution, 
+while TODGA is employed as 0.1 M solution. In addition, early formation of third phase in 
+0.2 M TEHDGA/n-dodecane (occurs at 3.9 M HNO3) with nitric acid demands the 
+requirement of organic phase modifiers, in significant concentration[57]. Recently, 
+Magnusson et al. [49] demonstrated a TODGA based extraction process for partitioning of 
+minor actinides from a genuine PUREX raffinate in a centrifugal contactor and reported that 
+significant amount of strontium was extracted by TODGA, and required more stages of 
+scrubbing. On the other hand, TEHDGA is reported to have more selectivity towards the 
+extraction of trivalent metal ions over the other metal ions [52]. Higher extraction of 
+strontium, and other elements in TODGA was attributed to the higher basicity (KH) of the 
+TODGA/n-dodecane (KH = 4.1 [53]) as compared to TEHDGA (KH = 0.19 [64]). Arisaka et 
+al.[65] reported the KH of TODGA/n-dodecane as 0.38. Mowafy et al. [42] reported the KH 
+value of 0.27 for TODGA/benzene.  

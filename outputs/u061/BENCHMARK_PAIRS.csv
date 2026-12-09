@@ -1,0 +1,2 @@
+pair_id,metal_i,metal_j,ligand,source,conditions_match,status,note
+—,—,—,—,—,—,BLOCKED_BY_DATA,仓库内不存在同条件同方法的实验K与计算K配对

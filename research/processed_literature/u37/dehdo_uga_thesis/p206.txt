@@ -1,0 +1,52 @@
+Chapter 6 
+172 
+ 
+values are not affected much with the increase of  absorbed dose. This indicates the absence 
+of any acidic degradation products in organic phase, which are quite likely to hold the metal 
+ions.  
+Table 6.4. Variation in the DAm(III) with absorbed dose of γ-radiation at 298 K. Organic 
+phase: irradiated solution of 0.1 M DEHDODGA-0.5 M DHOA/n-dodecane. Aqueous 
+phase: 0.1 M nitric acid spiked with 241Am tracer. Organic to aqueous phase ratio=1:1. 
+Equilibration time = 1 hour.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Figure 6.10. Percentage cumulative stripping of Am(III) from the solutions in n-
+dodecane made by irradiated neat DEHDODGA. Loaded organic phase : Irradiated 
+DEHDODGA. Stripping solution: 0.01 M DTPA-0.5 M citric acid at pH 3. Aqueous to 
+organic phase ratio= 1:1. 
+ 
+Dose/ kGy 
+DAm(III) 
+0 
+< 1 x 10-3 
+50 
+< 1 x 10-2 
+300 
+< 1 x 10-2 
+500 
+< 1 x 10-2 
+1.0
+1.5
+2.0
+2.5
+3.0
+3.5
+4.0
+97
+98
+99
+100
+101
+% cumulative stripping
+Number of stripping contacts
+ 50   kGy
+ 100  kGy
+ 300  kGy
+ 500  kGy
+ 1000 kGy

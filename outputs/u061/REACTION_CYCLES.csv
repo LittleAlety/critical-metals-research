@@ -1,0 +1,4 @@
+cycle_id,reaction,stoichiometry,lnK_ex_expression,pure_metal_difference,note
+DGA_exchange,M1(NO3)3.Ln(org) + M2(aq) <=> M2(NO3)3.Ln(org) + M1(aq),n,lnK_ex = lnK1 - lnK2,YES,same n => L and NO3 cancel; pure metal difference
+DGA_exchange_different_n,M1Ln1(org) + M2(aq) + (n2-n1)L <=> M2Ln2(org) + M1(aq),"n1,n2",lnK_ex = lnK1-lnK2+(n2-n1)ln a_L,NO,depends on ligand activity; NOT pure metal difference
+D2EHPA_exchange,M1(HA2)3(org) + M2(aq) + 3H(aq) <=> M2(HA2)3(org) + M1(aq) + 3H(aq),3 dimers,lnK_ex = lnK1 - lnK2,YES,"protons cancel; but reaction differs from DGA, not cross-comparable"

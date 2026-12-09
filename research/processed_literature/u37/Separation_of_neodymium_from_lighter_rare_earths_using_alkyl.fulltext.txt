@@ -1,0 +1,675 @@
+Hydrometallurgy, 34 (1993) 99-108 
+99 
+Elsevier Science Publishers B.V., Amsterdam 
+Separation of neodymium from lighter rare earths 
+using alkyl phosphonic acid, PC 88A 
+N.V. Thakur, D.V. Jayawant, N.S. Iyer and K.S. Koppiker 
+Uranium and Rare Earths Extraction Division, Bhabha Atomic Research Centre, Trombay, 
+Bombay 400085, India 
+(Received May 9, 1992; revised version accepted November 8, 1992) 
+ABSTRACT 
+Separation of Nd as a high grade product ( > 96% Nd203) from a mixture containing all the lighter 
+rare earth elements (LREE), especially Pr, is a very difficult task. An attempt has been made in this 
+paper to develop a solvent extraction process for the production of magnet grade Nd203 by using 20% 
+saponified alkyl phosphonic acid, PC 88A, as an extractant. 
+The basic experimental data on the distribution of rare earth elements (REE) against initial aqueous 
+acidity (D vs Hi) at varying initial metal concentrations have been determined and utilised to derive 
+the mathematical models for the extraction behaviour ofLa, Ce, Pr, Nd and Sm. A computer program 
+has been developed in FORTRAN tO calculate the individual rare earth concentrations in both aqueous 
+and solvent phases. These data are further utilised to evaluate the process parameters such as the 
+phase ratio, acidity of feed and scrub solution, etc., for a given number of extraction and scrubbing 
+stages, to obtain 97% pure Nd203 at an overall recovery exceeding 85%. The computed parameters 
+have been utilised for running counter-current extraction trials using mixer-settlers and over 5 kg of 
+Nd203 (97%) have been produced at > 85% recovery. This paper summarises the basic approach and 
+the experimental data for process optimisation. 
+INTRODUCTION 
+Di-(2-ethylhexyl) phosphoric acid (DEHPA) and 2-ethylhexyl 2-ethyl- 
+hexyl phosphonic acid (PC 88A) are used for the separation of rare earth 
+elements (REE). These extractants are liquid cation exchangers. However, 
+the acid liberated during the process, due to metal extraction, adversely af- 
+fects the metal extraction. This problem can be circumvented by saponifying 
+these solvents with NaOH. However, partial saponification is preferred, to 
+avoid problems such as gel formation and the solubility of saponified solvent 
+in the aqueous phase. PC 88A is preferred as an extractant for the separation 
+of REE due to the high separation factors (B) between any two adjacent REE 
+compared to DEHPA. Among the REE, separation of Nd from Pr is difficult 
+due to the low B value. A systematic study has been carried out by us on the 
+separation of Nd from a mixture of lighter rare earth elements (LREE) (La, 
+Ce, Pr, Nd and Sm) in HC1 medium using 1.0 MPC 88A in kerosene (mainly 
+paraffinic and naphthenic hydrocarbon in the C 10-C 14 range) containing 
+5% (v/v) isodecanol, after 20% saponification with NaOH. 
+0304-386X/93/$06.00 © 1993 Elsevier Science Publishers B.V. All rights reserved. 
+
+100 
+N.V. THAKUR ET AL. 
+MECHANISM OF EXTRACTION 
+The common practice of extraction of REE using a large excess of PC 88A, 
+can be expressed as: 
+M 3+ + 3 (HG)2 ~M (HG2) 3 + 3H + 
+( 1 ) 
+where: M 3+ =a trivalent REE ion; (HG)2=a dimer molecule of PC 88A in 
+kerosene; and M (HG2)3 = the REE complex with PC 88A in the organic phase. 
+When partially neutralised PC 88A is used for REE extraction, it is assumed 
+that the Na ÷ ions are first replaced by REE ions in preference to H ÷ ions. 
+Thus the acidity of the solution remains under control and extraction of REE 
+is improved. The distribution coefficient (D) of the REE depends on the ini- 
+tial acidity (Hi) and the initial metal concentration (Ci); provided the ex- 
+tractant concentration (HG)2 is constant, which is normally the case as it is 
+present in a much greater concentration than the metal ion concentration. 
+Hence, an empirical mathematical equation relating D to Hi and Ci would 
+prove useful. 
+DETERMINATION OF SEPARATION FACTORS (S) 
+The S values for various REE pairs for the PC 88A system are available in 
+the literature [ 1 ]. However, these values need confirmation. For this pur- 
+pose, D values of various pairs of REE should be determined using solutions 
+containing both elements of the pair. The S value for each pair should then 
+be calculated as the ratio D1/D2, where D1 and D2 are the distribution coef- 
+ficients of metals 1 and 2, respectively, and D1 > D2. Using this procedure, 
+the S value for Nd-Pr was determined as 1.64. This value is not in agreement 
+with the value ( 1.17 ) reported by Sato [ 1 ]. The S value reported in this study 
+for the PC 88A-kerosene system for Nd-Pr was found to be independent of 
+the equilibrium acidity and metal concentration, as expected, and hence it 
+was considered to be constant in the counter-current extraction process de- 
+veloped for Nd recovery. The S value ( 1.64) for Nd-Pr is considerably higher 
+than the DEHPA system (S= 1.35 ) reported by Pierce and Peck [2 ] and hence 
+PC 88A is a better extractant for the separation of Nd from Pr. 
+The S values for the pairs Nd-La, Nd-Ce and Sm-Nd determined for the 
+HC1Oa-DEHPA system by Pierce and Peck are considered to be valid in HC1 
+medium, because chloride forms weak complexes with REE and the differ- 
+ence in the stabilities of chloride complexes among the REE are very small. 
+The values of Pierce and Peck have been checked for various pairs of the REE 
+in this laboratory even in HC1 medium and were found to be reproducible. 
+On the contrary, the values of REE reported by Sato [ 1 ] for DEHPA are very 
+different from those reported by Pierce and Peck. Moreover, some of the S 
+values of pairs of heavy REE for the PC 88A system have been checked in our 
+
+SEPARATION OF NEODYMIUM FROM LIGHTER RARE EARTH ELEMENTS 
+101 
+laboratory and they were found to be different from Sato's values; hence, Sa- 
+to's values were not considered. The S values for the pairs Nd-La, Nd-Ce 
+and Sm-Nd for PC 88A are considered to be the same as those of the DEHPA 
+system reported by Pierce and Peck, as these values are sufficiently high and 
+slight deviation will not much affect the metal concentrations in organic and 
+aqueous phases in a counter-current extraction system. 
+EXTRACTION DATA 
+For deriving the empirical relation between D, Hi and Ci it is necessary to 
+generate a large volume of data for each individual REE. The data D and Hi 
+were experimentally determined for Nd at concentrations of 0.05, 0. l, 0.2 
+and 0.3 Mat a constant organic/aqueous (O/A) phase ratio (R) of 1.0, using 
+20% saponified PC 88A ( 1.0 M) in kerosene with 5% (v/v) isodecanol as a 
+phase modifier. The Hi values were corrected using the expression: 
+Hi = Hi (expt) -R × 0.2 
+(2) 
+The data obtained are recorded in Table 1. 
+It can be seen from Table 1 that some of the Hi values are negative. The 
+negative acidity concept has been developed to account for the degree of sa- 
+ponification, for example, when 1.0 M PC 88A is neutralised by 20% and the 
+initial acidity of the solution for extraction is 0.1 M, then the acid is totally 
+consumed for the partial acidification of the 20% saponified solvent (PC 88A) 
+when O/A= 1 and 10% of the solvent still remains saponified. So -0.1 MHi 
+means the solvent saponified is 10%, provided the phase ratio is 1.0. Similar 
+data (D vs Hi) for La, Ce, Pr and Sm, were computed (Table 2 ) theoretically 
+using the data of Table 1 and the following relationship reported by Thakur 
+[3]: 
+TABLE 1 
+Distribution coefficient (D) and corrected initial acidity (Hi) for various Nd concentrations 
+Nd (M) 
+0.05 
+0.10 
+0.20 
+0.30 
+Hi (M) 
+D 
+Hi (M) 
+D 
+Hi (M) 
+D 
+Hi (M) 
+D 
+- 0.10 
+7.50 
+- 0.20 
+3.39 
+- 0.20 
+0.67 
+- 0.20 
+0.39 
+-0.05 
+2.00 
+-0.15 
+1.65 
+-0.15 
+0.52 
+-0.15 
+0.30 
+0.00 
+0.89 
+-0.10 
+1.02 
+-0.10 
+0.37 
+-0.10 
+0.23 
+0.20 
+0.05 
+0.00 
+0.36 
+0.00 
+0.18 
+0.00 
+0.12 
+0.20 
+0.03 
+0.20 
+0.03 
+0.20 
+0.02 
+Organic phase: 20% saponified PC 88A in kerosene with 5% isodecanol; phase ratio (O/A) = 1. 
+
+102 
+N.V. THAKUR ET AL. 
+TABLE 2 
+Derived data of distribution coefficient (D) and initial acidity (Hi) from the experimentally deter- 
+mined data for Nd given in Table 1, for various concentrations of rare earths 
+Rare 
+Concentration 
+earth 
+0.05M 
+0.10M 
+0.20M 
+0.30M 
+H i (M) 
+D 
+Hi (M) 
+D 
+H i (M) 
+D 
+Hi (M) 
+D 
+La 
+-0.116 
+7.50 
+-0.22 
+3.39 
+-0.22 
+0.67 
+-0.225 
+0.39 
+-0.075 
+2.00 
+-0.17 
+1.65 
+-0.17 
+0.52 
+-0.180 
+0.30 
+-0.036 
+0.89 
+-0.13 
+1.02 
+-0.13 
+0.37 
+-0.135 
+0.23 
+0.095 
+0.05 
+-0.04 
+0.36 
+-0.05 
+0.18 
+-0.049 
+0.12 
+0.09 
+0.03 
+0.006 
+0.03 
+0.089 
+0.02 
+Ce 
+-0.109 
+7.50 
+-0.209 
+3.39 
+-0.212 
+0.67 
+-0.215 
+0.39 
+-0.065 
+2.00 
+-0.161 
+1.65 
+-0.166 
+0.52 
+-0.167 
+0.30 
+-0.021 
+0.89 
+-0.115 
+1.02 
+-0.118 
+0.37 
+-0.120 
+0.23 
+0.139 
+0.05 
+-0.023 
+0.36 
+-0.027 
+0.18 
+-0.028 
+0.12 
+0.139 
+0.03 
+0.137 
+0.03 
+0.136 
+0.02 
+Pr 
+-0.105 
+7.50 
+-0.210 
+3.39 
+-0.206 
+0.67 
+-0.207 
+0.39 
+-0.057 
+2.00 
+-0.155 
+1.65 
+-0.160 
+0.52 
+-0.159 
+0.30 
+-0.011 
+0.89 
+-0.108 
+1.02 
+-0.109 
+0.37 
+-0.110 
+0.23 
+0.169 
+0.05 
+-0.012 
+0.36 
+-0.014 
+0.18 
+-0.015 
+0.12 
+0.168 
+0.03 
+0.167 
+0.03 
+0.167 
+0.02 
+Sm 
+-0.071 
+7.50 
+-0.170 
+3.39 
+-0.163 
+0.67 
+-0.155 
+0.39 
+-0.005 
+2.00 
+-0.120 
+1.65 
+-0.100 
+0.52 
+-0.097 
+0.30 
+0.062 
+0.89 
+-0.054 
+1.02 
+-0.043 
+0.37 
+-0.039 
+0.23 
+0.385 
+0.05 
+0.069 
+0.36 
+0.082 
+0.18 
+0.087 
+0.12 
+0.388 
+0.03 
+0.394 
+0.03 
+0.395 
+0.02 
+20% saponified PC 88A in kerosene with 5% (v/v) isodecanol; phase ratio (O/A) = 1. 
+[H1 ]i-~-Zx ( 1 -S 1/3) 
+[n2]i- 
+$1/3 
+(3) 
+where [H~ ]i = the corrected initial acidity of the Nd solution and [/-/2 ]i= the 
+derived initial acidity of another REE of interest (La, Ce, Pr) at which 
+BNd ~--- Bother REE" 
+z_3xCixD~xR 3xC~xDzxR 
+- 
+(3) 
+DIX(R+I) 
+D2x(R+I) 
+where Ci is the initial concentration of metal for which D would be the same 
+for both elements; that is, D~ =D2; 
+S is the separation factor = 8.42 for Nd-La 
+=2.83 for Nd-Ce 
+= 1.64 for Nd-Pr 
+=6.58 for Sm-Nd 
+
+SEPARATION OF NEODYMIUM FROM LIGHTER RARE EARTH ELEMENTS 
+103 
+Data for Sm were computed using the same equation but in this equation 
+[H1 ]i is the derived initial acidity of the Sm solution and [H2]i is the cor- 
+rected initial acidity of the Nd solution. 
+DERIVATION OF MATHEMATICAL MODELS 
+The data Hi and D, obtained for the various REE at Ci (0.05, 0.1, 0.2 and 
+0.3 M) were curve fitted to the following equation using the least-square 
+method: 
+D=Ax exp( B×Hi) 
+(4) 
+where A and B are arbitrary constants, which are dependant upon the metal, 
+Ci and Hi. The values of A and B (Table 3) obtained for the fitted curves 
+showed a significant dependence on Ci. Hence, the data on A versus Ci and B 
+versus Ci were once again fitted to the following general equations: 
+A=A1 xC A2 
+(5) 
+B=B1xC~ 2 
+(6) 
+TABLE 3 
+Curve fitting parameters of Eqs. (4), ( 5 ) and (6) for various rare earth elements 
+Metal 
+Ci (M) 
+A 
+B 
+AI 
+A2 
+BI 
+B2 
+La 
+0.05 
+0.323 
+-26.220 
+0.0186 
+-0.940 
+-4.190 
+-0.587 
+0.10 
+0.148 
+- 14.880 
+0.20 
+0.092 
+-9.870 
+0.30 
+0.056 
+-9.420 
+Ce 
+0.05 
+0.669 
+- 19.910 
+0.0162 
+- 1.204 
+-4.440 
+-0.489 
+0.10 
+0.216 
+-13.270 
+0.20 
+0.113 
+-9.199 
+0.30 
+0.074 
+-8.499 
+Pr 
+0.05 
+0.862 
+- 18.050 
+0.0173 
+- 1.260 
+-4.277 
+-0.471 
+0.10 
+0.266 
+- 12.380 
+0.20 
+0.132 
+-8.610 
+0.30 
+0.086 
+-7.970 
+Nd 
+0.05 
+1.080 
+- 16.380 
+0.0189 
+- 1.310 
+-4.110 
+-0.454 
+0.10 
+0.324 
+-11.530 
+0.20 
+0.154 
+- 8.050 
+0.30 
+0.099 
+-7.470 
+Sm 
+0.05 
+2.365 
+- 10.590 
+0.0280 
+- 1.446 
+- 3.220 
+-0.396 
+0.10 
+0.698 
+-8.174 
+0.20 
+0.286 
+-5.786 
+0.30 
+0.176 
+-5.380 
+
+104 
+N.V. THAKUR ET AL. 
+TABLE 4 
+Mathematical models for the extraction behaviour of LREE (La, Ce, Pr, Nd and Sm) using 20% 
+Saponified PC 88A (1.0 M) in kerosene with 5% (v/v) isodecanol 
+D(La) = 0.0186 X Ci-°94 x exp( -4.19 X Ci-°SaTxHi) 
+D(Ce) =0.0162 X Ci-12°4 × exp( - 4.44 X Ci-°489 X Hi) 
+D(Pr) =0.0173 X Ci-126× exp( -4.277 xCi -°'47t XHi) 
+D(Nd) = 0.0189 ×Ci -1"31Xexp( -4.11 X Ci-°454 xni) 
+D (Sm) = 0.028 × Ci- 1.446 X exp ( - 3.22 × Ci-°-3964 X H i ) 
+where A 1, A2, B1 and B2 are arbitrary constants (Table 3 ), which depend on 
+the particular metal. 
+Substituting the values of A and B from Eqs. (5) and (6) in Eq. (4) we get 
+the overall general equation: 
+D=A1 X C A2 × exp(B1 X Ci B2 xOi) 
+(7) 
+Equation (7) is the general mathematical model derived for the extraction 
+behaviour of REE under the experimental conditions. The mathematical 
+models derived for La, Ce, Pr, Nd and Sm, based on the data generated, are 
+given in Table 4. These models were used in a computer program for simula- 
+tion studies on the separation of Nd from a mixture of La, Ce, Pr, Nd and 
+Sm. 
+DISTRIBUTION OF INDIVIDUAL REE FROM A MIXTURE OF LREE 
+To calculate the distribution of individual REE in two phases from LREE, 
+the following approach was adopted. The Ci of an individual REE was as- 
+sumed to be equal to the total REE concentration; for example, if the molar 
+concentrations of La, Ce, Pr, Nd and Sm are al, a2, a3, a4 and a5, respec- 
+tively, in the feed in any compartment, then the concentration of each of the 
+elements 
+is 
+assumed 
+to 
+be 
+the 
+sum 
+of all 
+the 
+concentrations 
+(a 1 + a2 + a3 + a4 + a5 ). The distribution of individual element in the sol- 
+vent phase is then calculated as follows: 
+By using the mathematical model of a particular element (La/Ce/Pr/Nd/ 
+Sm) the D value can be calculated for that element for the total concentration 
+(Ci = a I + a2 + a3 + a4 + a5 ), from which the concentration of the particular 
+metal ion in the organic phase for this Ci can be evaluated. This concentration 
+in the organic phase is then fractionated in the mole fraction of that individ- 
+ual REE as in the feed. 
+
+SEPARATION OF NEODYMIUM FROM LIGHTER RARE EARTH ELEMENTS 
+105 
+TABLE 5 
+Optimised parameters for purity of Nd203 > 95% at a recovery of > 80% for the specified feed 
+composition 
+Feed composition 
+0.374 M LaC13 
+0.001 M CeCI3 
+0.064 M PrC13 
+0.200 M NdC13 
+0.001 M SmCI3 
+0.010 MHCI 
+No. of stages 
+extraction: 4 
+scrubbing: 20 
+Solution flows 
+Feed soln.: 1 vol. 
+Scrub soln.: 2 vol. 
+Solvent: 6.4 vol. 
+Scrub composition 
+Nd: 0.1 M 
+HCI: 0.2 M 
+Mixer capacity: 50 ml 
+Contact time: 1 min 
+TABLE 6 
+Counter-current mixer-settler trials: composition of the extract and the raffinate at equilibrium using 
+the conditions mentioned in Table 5 
+Experimental 
+Theoretical 
+Recovery of Nd 
+Purity of Nd with 
+(experimental) 
+respect to Pr 
+(%) 
+(%) 
+Extract 
+La 
+0.0010 
+0.001 
+Pr 
+0.0034 
+0.003 
+Nd 
+0.0675 
+0.060 
+Raf~nate 
+La 
+0.125 
+0.125 
+Pr 
+0.013 
+0.015 
+Nd 
+0.011 
+0.004 
+84 
+95.1 
+
+106 
+N.V. THAKUR ET AL. 
+TABLE 7 
+Operating data and results of bench scale trials using mixer-settlers (500 ml capacity mixer) for the 
+recovery of 970/0 pure Nd203 
+Feed composition 
+0.360 M LaCI3, 0.470 M CeCI3, 0.065 M PrCI3 
+0.223 M NdC13, 0.002 M SmCI3, 0.01 M HCI 
+Optimised parameters 
+Scrub composition: 
+NdC13 in scrub: 0.11 M 
+HCI in scrub: 0.30 M 
+Strip composition: 
+HCI: 1.0 M 
+Solution flows (l/h) 
+Feed: 3 
+Scrub: 6 
+Solvent: 24 
+Strip: 5 
+No. of stages 
+Extraction: 6 
+Scrubbing: 18 
+Stripping: 6 
+Recovery of Nd203 
+Predicted: 87.0 % 
+Obtained: 87.5% 
+Purity of Nd203 
+Predicted: 97.0% 
+Obtained: 97.0% 
+Total volume of feed processed= 3051 
+Total REO= 188 g/l 
+Quantity of Nd203 produced = I 0 kg 
+COMPUTER PROGRAM 
+A program was written in FORTRAN, incorporating the mathematical models 
+given in Table 4. Provision was made in the program for calculating the con- 
+centrations of each of the LREE present in the solvent and aqueous phases at 
+any phase ratio, even though the data have been collected for only one phase 
+ratio, and to correct the acidity at various stages of counter-current extrac- 
+tions, to take into account the changes in the degree of neutralisation of PC 
+88A as a result of metal and acid extraction. 
+
+SEPARATION OF NEODYMIUM FROM LIGHTER RARE EARTH ELEMENTS 
+107 
+PROCESS DEVELOPMENT FOR SEPARATION AND RECOVERY OF Nd 
+The computer program was utilised to optimise the process parameters to 
+obtain a Nd rich fraction assaying 97% pure Nd203 with a recovery of > 86%. 
+It may, however, be noted that any Sm present in solution would be prefer- 
+entially extracted, which can be removed by preferential stripping of Nd from 
+the loaded solvent. The parameters optimised for the feed mainly containing 
+La, Pr and Nd are given in Table 5 and the experimentally verified results 
+using these conditions are recorded in Table 6. 
+BENCH SCALE TRIALS 
+Bench scale trials were conducted using the raffinate solution produced at 
+the HERO plant of Indian Rare Earths Ltd. at Alwaye, India. This is the main 
+raffinate from the plant having different feed composition from that reported 
+in Table 5. This naturally required modifications in process parameters to 
+obtain > 97% pure Nd203. The modified parameters obtained using the com- 
+puter program for this feed composition are given in Table 7. With these 
+modified parameters Nd203 product (in kilogram quantities) of > 97% pu- 
+rity could be obtained with > 87% recovery from the bench scale operations. 
+The loaded extract, containing > 97% pure Nd, was stripped in six stages us- 
+ing 1 M HC1. Part of the stripped product was diluted and, after acidity ad- 
+justment, was utilised for scrubbing. Based on this work a plant for the pro- 
+duction of > 97% pure Nd203 is being set up at Alwaye, India, by Indian Rare 
+Earths Ltd. to produce 150 t of Nd203 per year. 
+CONCLUSION 
+The process of solvent extraction using PC 88A is feasible on an industrial 
+scale for the separation of 97% pure Nd with a recovery of 87%. The param- 
+eters, such as number of extraction and scrubbing stages, the acidity of the 
+feed and the scrub, concentration of Nd in the scrub, etc., can be pre-deter- 
+mined by taking into consideration the feed composition. The saponification 
+of the solvent PC 88A certainly helps in improving the recovery of the Nd 
+product. The success of the process clearly indicates that the assumptions made 
+in developing the computer program are reasonably good. 
+ACKNOWLEDGEMENT 
+The authors wish to thank Shri S. Sen, Director, Chemical Engineering 
+Group, Bhabha Atomic Research Centre, for his keen interest in the devel- 
+opment of this process. 
+
+108 
+N.V. THAKUR ET AL. 
+REFERENCES 
+1 
+Sato, T., Liquid-liquid extraction of rare-earth elements from aqueous acid solutions by 
+acid organophosphorus compounds. HydrometaUurgy, 22 ( 1989 ): 121-140. 
+2 
+Pierce, T.B. and Peck, P.F., Analyst, 88 ( 1963): 217-221. 
+3 
+Thakur, N.V., Derivation of distribution data for rare earth solvent extraction system; acidic 
+extractant-LnCl3-HCl system. Divisional Research Report, Uranium and Rare Earths Ex- 
+traction Division/90/2 (1990). 

@@ -1,0 +1,39 @@
+{
+  "M06": {
+    "item": "M06",
+    "limit_value": 3.0,
+    "claimed_by_lead": 3.0,
+    "claimed_by_agent_a": 3.0,
+    "verdict": "CONFIRMED",
+    "note": "Limit is 3*(1-w2) -> 3, not 0"
+  },
+  "M01": {
+    "item": "M01",
+    "verdict": "CONFIRMED_WITH_CAVEAT",
+    "note": "Forward direction holds, but reverse does not. \"iff\" should be \"if\""
+  },
+  "M04": {
+    "item": "M04",
+    "verdict": "CONFIRMED",
+    "note": "M2 can degenerate to rank 1 under proportional sensitivities"
+  },
+  "M08": {
+    "item": "M08",
+    "verdict": "CONFIRMED",
+    "note": "Pseudo-determinants not comparable across different ranks"
+  },
+  "rho_star": {
+    "item": "rho_star",
+    "calculated": -49226.24027,
+    "expected": 0.9508,
+    "match": false,
+    "verdict": "FAIL"
+  },
+  "gradient_ratio": {
+    "item": "gradient_ratio",
+    "low_loading_ratio": 454448.0348469559,
+    "high_loading_ratio": 93.83724499487809,
+    "verdict": "PARTIALLY_CONFIRMED",
+    "note": "Ratio varies with loading; exact 5288-3.1e8 claim needs Lead script verification"
+  }
+}

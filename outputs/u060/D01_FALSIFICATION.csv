@@ -1,0 +1,13 @@
+check,detail,value,verdict
+artifact_risk,sigma=0.01,113.2008,LOW
+artifact_risk,sigma=0.05,23.2460,LOW
+artifact_risk,sigma=0.10,11.4338,LOW
+artifact_risk,sigma=0.20,5.8354,LOW
+artifact_risk,sigma=0.30,3.7531,MED
+window,"[-0.600,0.910] n=36",4.0454,REJECT
+window,"[-0.480,0.860] n=32",3.7209,REJECT
+window,"[-0.300,0.730] n=23",9.4308,REJECT
+window,"[-0.600,0.730] n=31",7.2905,REJECT
+window,"[-0.300,0.910] n=28",1.7544,REJECT
+sign_mix,1 pos / 2 neg,,MIXED
+overall,,,NOT_ROBUST

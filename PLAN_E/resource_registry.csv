@@ -1,0 +1,19 @@
+﻿task,resource,url,access_state,local_data_state,hypotheses,next_gate
+PE-G01,SAFE API,https://github.com/SeparationML/safe-db-api,README read; API key required,no query,H01-H17,read-only experiments + simulations; do not leak key
+PE-G02,SAFE-MolGen DGA workbook,https://github.com/BaosenZ/SAFE-MolGen-LLM/blob/main/s0_prepData/s0a_prepData_Ln/dataset_DGA/output_db_Ln_DGA.xlsx,"binary read via GitHub, XML parsed, 3113 data rows, 17 fields",7 sample rows only; full binary transfer failed,H01-H17,blob 0fcdf3b9194edfb1d195090bb35be22f02724c72; compare all rows
+PE-G03,BigSolDB,https://github.com/Cemich/BigSolDB,README read; DOI 10.5281/zenodo.6984601,not downloaded,H03;H17,exact InChIKey match; check dataset version and units
+PE-G03,BigSolDB 2.0,https://zenodo.org/records/15094979,previously located candidate; version/file not reopened,not downloaded,H03;H17,"verify version, licence, file and units"
+PE-G04,FreeSolv v0.52,https://github.com/MobleyLab/FreeSolv/blob/master/database.txt,643 data rows plus 3 headers read; selected 9 reference rows,9 non-DGA references,H03;H05;H17,blob 6c6dbf5d27e646db5a540288ece636f9c915f363; default uncertainty flag
+PE-G04,Solv@TUM,https://github.com/hille721/solvatum,README read; data path solvatum/data/solvatum.sdf,not downloaded,H03;H17,exact solute and solvent match; phase standard states
+PE-G04,SolProp_ML,https://github.com/fhvermei/SolProp_ML,historical lead; not reopened,not downloaded,H03;H17,"predictions only, not experimental labels"
+PE-G05,NMRBank,https://github.com/eat-sugar/NMRExtractor,historical lead; not reopened,not downloaded,H01;H05;H08,"free ligand vs complex, nucleus, reference, solvent"
+PE-G05,NMRexp,https://zenodo.org/records/17296666,historical lead; not reopened,not downloaded,H01;H05;H08,match exact structure and original DOI
+PE-G06,Baldwin 2018,https://doi.org/10.1021/acscentsci.8b00223,historical SI lead; not reopened,not downloaded,H10;H11;H12;H17,coordinate provenance and hydration conditions
+PE-G06,Outer-sphere clusters,https://doi.org/10.1021/jacs.7b07318,historical SI lead; not reopened,not downloaded,H06;H08;H11,verify chemical system; do not infer DGA relevance
+PE-G06,An 2024 SI,https://www.rsc.org/suppdata/d4/gc/d4gc01146e/d4gc01146e1.pdf,historical transcription candidates; no new image audit,pending,H02;H11;H15,recover S14–S20 directly; compare with historical archive
+PE-G07,Architector,https://github.com/lanl/Architector,historical lead; no new execution,not run,H05;H06;H08,candidate metal structures; validate charge and spin
+PE-G07,CREST,https://github.com/crest-lab/crest,historical lead; no new execution,not run,H01;H05,conformer sampling; validate f-block methods
+PE-G07,Morfeus,https://github.com/digital-chemistry-laboratory/morfeus,historical lead; no new execution,not run,H01;H02;H03;H15,local steric metrics; fix radii and geometry
+PE-G07,pytim,https://github.com/Marcello-Sega/pytim,historical lead; no new execution,not run,H10;H12;H17,requires actual trajectory and interface definitions
+PE-G08,Confidence-guided REE,https://github.com/Kallyelish/Confidence-guided-Discovery-Loop-for-REE,README previously read; round1/2/3 XLSX paths,not downloaded,H13;H15,"different endpoint, process only; no DGA direct labels"
+PE-G08,logD active-learning benchmark,https://github.com/krishnatheaverage/logd-active-learning-benchmark,GitHub README returned 404,blocked,method,avoid duplicate Liu2022 JACS Au benchmark

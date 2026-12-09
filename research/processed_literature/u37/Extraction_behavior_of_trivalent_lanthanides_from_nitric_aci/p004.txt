@@ -1,0 +1,132 @@
+the basic nature of C@O group, diglycolamides were found to ex-
+tract nitric acid into the organic phase. The extraction of nitric acid
+by TDDGA diluted with toluene was investigated at the initial con-
+centration of 1 M HNO3 at 25 ± 0.5 C, Fig. 2. The general equilib-
+rium for HNO3 extraction by TDDGA is as follows:
+Hþ þ NO
+3 þ nTDDGAðoÞ ¼ HNO3  nTDDGA
+ð1Þ
+The equilibrium constant (KH) for the above equation can be written
+as:
+KH ¼
+½HNO3  nTDDGAðoÞ
+½Hþaq½NO
+3 aq½TDDGAn
+o
+ð2Þ
+where square brackets indicate molar concentration and the sub-
+scripts ‘aq’ and ‘o’ refer to the aqueous and organic phase,
+respectively.
+In Eq. (2), the activity coefﬁcient of different species was negli-
+gible in the used concentration range [3,29,37]. Rearranging Eq. (2)
+in the logarithm form will give;
+Log½HþðoÞ  2log½Hþaq ¼ logKH þ nlog½TDDGAðoÞ
+ð3Þ
+where [H+]aq = [NO3
+]aq and [HNO3.nTDDGA](o) instead of [H+]o be-
+cause the ionic form is certainly not the more probable form in or-
+ganic diluents. The plot of log[H+](o)–2log[H+]aq vs. Log[TDDGA](o),
+Fig. 2, shows a linear relation between the variables with a slope va-
+lue of 1.10.
+The obtained result indicates that the main extracted species is
+HNO3.TDDGA. The calculated value of KH was found to be
+0.29 ± 0.06. These results are of the same order of magnitude to
+those obtained with TODGA in benzene under the same extraction
+conditions [29]. Ansari et al. [28] reported a higher value of 4.10 for
+KH of TODGA in n-dodecane, which can be related to the interaction
+of n-dodecane with TODGA with subsequent decrease in acid
+extraction efﬁciency. Nigond et al. [38] pointed out the formation
+of different HNO3 – diamide adducts (under different extraction
+conditions) for other diamide.
+3.3. Extraction of Ln(III) from nitric acid medium
+The variation of the distribution ratio of La(III), Nd(III), Eu(III),
+Dy(III) and Lu(III) with TDDGA in toluene as a function of nitric acid
+concentration is shown in Fig. 3. It was found that the extraction of
+the investigated Ln(III) showed a sharp increase in the distribution
+ratio for nitric acid concentration below 2 M HNO3, followed by a
+slight increase with increased nitric acid concentration up to 5 M
+HNO3.
+The extraction trend of the investigated Ln(III) all over the nitric
+acid concentration studied is Lu(III) > Dy(III) > Eu(III) > Nd(III) >
+La(III). These results are in agreement with those reported previ-
+ously [29], for the extraction of La(III), Nd(III), and Eu(III) by TODGA
+diluted in benzene. Yaita et al. [27] showed that, when the equilib-
+rium concentration of nitric acid in the aqueous phase is less than
+0.7, TODGA in n-octane or n-heptane exists as a mixture of
+monomers and dimers. As the aqueous phase acidity is increased,
+the TODGA molecules form high aggregates containing up to an
+average of seven molecules of extractant. These ﬁndings can be
+explained by the sharp increase in the extraction of Ln(III) ions with
+nitric acid concentration by using TDDGA. The formation of larger
+TDDGA aggregates take place over the same range of aqueous acidity
+where the extraction of trivalent lanthanides cations display a
+hyper-stoichiometry with the sixth power nitric acid dependency
+[26,27,29].
+The relationship between the distribution ratios, DLn(III), of the
+trivalent lanthanides with TODGA or TDDGA in n-dodecane from
+1.5 M HNO3 solution and their atomic numbers (lanthanide pat-
+tern) are given in Fig. 4.
+It was found that, the distribution ratio of the trivalent lantha-
+nides increases with the increase in the atomic number, which op-
+poses the trend obtained by other diamides [30]. This trend can be
+related to the hydration energy of the Ln(III) ions and the degree of
+the basicity of the extractant to dehydrate Ln(III) ion during extrac-
+tion [3,15]. The obtained results are in agreement with those pre-
+viously reported for the extraction of lanthanides using N,N0-
+dimethyl-N,N0-diphenyldiglycolamides
+in
+chloroform
+system
+[23,30], and directly opposes those reported for the extraction of
+Ln(III) from nitrate solutions with malonamides by the present
+author [32].
+Attempts were made to ascertain the nature of extracted com-
+plex species by determining the distribution ratios of La(III),
+Nd(III), and Eu(III) in different nitric acid molarities as a function
+of TDDGA concentration diluted in toluene. The composition of
+the extracted species was determined from the graph of log DLn(III)
+vs. log[TDDGA] at 1, 3, or 5 M HNO3, as shown in Figs. 5–7. These
+relations showed a linear relation with different slopes given in Ta-
+ble 2. This is consistent with the general observation for the extrac-
+tion of some Ln(III) ions reported for similar extraction system by
+the present author using other diglycolamides [29], and different
+-1.0
+-0.8
+-0.6
+-0.4
+-0.2
+0.0
+0.2
+-1.6
+-1.4
+-1.2
+-1.0
+-0.8
+-0.6
+-0.4
+log[H](0)-2log[H]aq
+log [TDDGA]
+Fig. 2. Extraction of 1 M nitric acid with different molarities of TDDGA at
+25 ± 0.5 C.
+0
+1
+2
+3
+4
+5
+6
+0.01
+0.1
+1
+10
+DLn (III)
+[HNO3 ]Initial ,(M)
+ La(III)
+ Nd(III)
+ Eu(III)
+ Dy(III)
+ Lu(III)
+Fig. 3. Extraction behavior of Ln(III) from different molarities of nitric acid solutions
+with 0.1 M TDDGA in toluene at 25 ± 0.5 C.
+E.A. Mowafy, D. Mohamed / Separation and Puriﬁcation Technology 128 (2014) 18–24
+21

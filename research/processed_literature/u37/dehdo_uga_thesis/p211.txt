@@ -1,0 +1,35 @@
+Chapter 6 
+177 
+ 
+Figure 6.14. Cumulative stripping of Am(III) as a function of number of contacts at 
+298 K. Loaded organic phase : 0.1 M solution of irradiated D3DEHDGA  in n-dodecane. 
+Stripping solution: 0.1 M nitric acid. 
+ 
+Even though, the difference in the back extraction of Am(III) at a specific absorbed 
+dose is marginal, the stripping of Am(III) increases with increase of absorbed dose. Figure 
+6.14 shows the cumulative stripping of Am(III) from the solution of 0.1 M 
+D3DEHDGA/n-dodecane. The extractant was irradiated together with n-dodecane in this 
+case. The cumulative stripping of Am(III) increases with number of contacts of stripping 
+formulation, in all cases. However, it is interesting to note that back extraction of Am(III) is 
+more when irradiated to higher dose levels. A similar stripping behavior was also observed 
+when the extractant was irradiated with equal volume of 4 M nitric acid (figure 6.15). 
+1
+2
+3
+4
+5
+50
+60
+70
+80
+90
+100
+ 
+ 
+Cumulative stripping %
+Number of contacts
+ kGy50
+ kGy500
+ kGy20
+ kGy100
+ kGy300

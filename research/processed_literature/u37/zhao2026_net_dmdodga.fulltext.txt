@@ -1,0 +1,777 @@
+===== PAGE 1 =====
+Original Article
+Study on the structure and coordination properties of Ln (III) complexes of 
+asymmetric diglycolamide DMDODGA
+Chuang Zhao a,b, Jiale Song a,b, Chunhui Li a,b, Yang Gao a,b,*, Tingting Liu a,b,  
+Yu Zhou a,b, Hongguo Hou a,b, Meng Zhang a,b, Caishan Jiao a,b, Qunyan Wu d, Weifang Zheng a,c
+a College of Nuclear Science and Technology Harbin Engineering University, Harbin, 150001, PR China
+b Heilongjiang Provincial Key Laboratory of Nuclear Chemical Engineering and Radiochemistry, Harbin, 150001, PR China
+c Department of Radiochemistry, China Institute of Atomic Energy, Beijing, 102413, PR China
+d Laboratory of Nuclear Energy Chemistry, Institute of High Energy Physics, Chinese Academy of Sciences, Beijing, 100049, PR China
+A R T I C L E I N F O
+Keywords:
+Lanthanides
+Diglycolamide
+Nuclear fuel cycle
+Coordination
+DFT
+A B S T R A C T
+The partitioning and transmutation technology (P&T) is an important methods for the safety, efficiency and 
+sustainable development of nuclear energy. The extraction separation method is a research hotspot in the aspect 
+of “separation”. The diglycolamides have shown good extraction performance and selectivity to trivalent lan­
+thanides/actinides, and have been widely studied in this aspect. In this paper, N, N′-dimethyl-N, N′-dioctyl 
+diglycolamide (DMDODGA) was synthesized and the complexes were characterized by 1H NMR titration, 
+Luminescence emission spectroscopy and other spectroscopic methods. The stable structure of the complexes in 
+the gas phase were obtained through DFT. The interaction and coordination properties between the ligand and 
+Ln(III) were analyzed by means of IGMH, EDA and ETS-NOCV methods. The results show that lanthanides with 
+DMDODGA mainly form 1:3 complexes, and the coordination mode is electrostatic interaction with some 
+covalency. For light lanthanides, the interaction mainly occurs between the 5d orbitals of the lanthanide and the 
+2p orbitals of O in DMDODGA, while for heavy lanthanides, it mainly involves the 4f orbitals of the lanthanide 
+and the 2p orbitals of O. The coordination covalency between DMDODGA and heavy lanthanides is stronger, so 
+the complexes of DMDODGA with heavy lanthanides is more stable.
+1. Introduction
+Rare earth elements (REEs) are a group of 17 elements, including 15 
+lanthanides as well as scandium (Sc) and yttrium (Y). They can be 
+divided into light rare earth elements (La-Pm) and heavy rare earth el­
+ements (Eu-Lu, Sc, and Y) based on the filling state of electrons in the 4f 
+subshell [1,2]. They are widely used in many fields [3–5]. In addition, 
+lanthanides are also significant in the field of spent fuel reprocessing [6,
+7]. The separation and transmutation (P&T) technology is considered 
+the most effective method for clean and efficient processing of spent 
+fuel. Separation refers to the process of separating recyclable nuclides 
+(such as U, Pu, etc.) from long-lived fission products and minor actinides 
+through physical, chemical, or biological methods, while transmutation 
+involves transforming long-lived, highly radioactive nuclides into 
+short-lived or stable nuclides using accelerators or fast reactors [8–11]. 
+Solvent extraction is a key step in the separation process and is of great 
+importance to the treatment of nuclear fuel cycles [12,13]. In recent 
+decades, various countries have been developing relevant separation 
+processes for the lanthanide/actinide hydro-method separation, such as 
+the TRPO process [14], DIAMEX process [15], GANEX process [16], 
+ALSEP process [9], i-SANEX process [6], EURO-GANEX process, etc. 
+[13]. The extractants used in each process are different, thus having 
+their own advantages and disadvantages in different directions.
+The research history of diglycolamides ligands can be traced back to 
+the 1980s when Ammann and Kirsh et al. [17,18] synthesized 
+open-chain polydentate complexes with two ether bonds in the main 
+chain and containing amide groups, and studied their extraction per­
+formance for ions such as Mg(II) and Ca(II). In 1991, Stephan et al. [19] 
+used diglycolic acid as a reactant to synthesize a series of diglycola­
+mides, including asymmetric diglycolamides, and investigated their 
+extraction performance for metal ions such as Sr(II). As the research 
+progresses further, such ligands have gradually become a research hot­
+spot in the field of radionuclide separation. The characteristics of this 
+type of ligand include: Diglycolamides are tridentate ligands containing 
+* Corresponding author. College of Nuclear Science and Technology Harbin Engineering University, Harbin, 150001, PR China.
+E-mail address: gaoyang@hrbeu.edu.cn (Y. Gao). 
+Contents lists available at ScienceDirect
+Nuclear Engineering and Technology
+journal homepage: www.elsevier.com/locate/net
+https://doi.org/10.1016/j.net.2025.103927
+Received 22 March 2025; Received in revised form 21 July 2025; Accepted 17 September 2025  
+Nuclear Engineering and Technology 58 (2026) 103927 
+Available online 20 September 2025 
+1738-5733/© 2025 Korean Nuclear Society, Published by Elsevier Korea LLC. All rights are reserved, including those for text and data mining, AI training, and 
+similar technologies. This is an open access article under the CC BY-NC-ND license ( http://creativecommons.org/licenses/by-nc-nd/4.0/ ). 
+
+===== PAGE 2 =====
+only C, H, O, and N atoms, with three O atoms in each ligand molecule 
+available for coordination. Compared to structurally similar malona­
+mides, diglycolamides have an Oether between two carbonyl groups, 
+which increases the flexibility of the ligand structure and adds coordi­
+nation sites, enhancing their coordination performance [20–22]. Be­
+sides, the N atom of diglycolamides can be linked with other functional 
+groups (such as alkyl chains, phenyl group, etc.), which can change the 
+physicochemical properties of the ligand so that it can have more 
+application scenarios. Therefore, diglycolamides have been widely 
+studied in the field of extraction and separation of radionuclides [23]. 
+Currently, the most studied diglycolamides are mainly divided into two 
+categories: one is symmetric diglycolamide with four identical func­
+tional groups attached to the N atom, and the other is asymmetric 
+diglycolamide containing different substituents [24], as shown in Fig. 1. 
+Symmetric diglycolamides represented by N,N,N′,N′-tetrakis(octyl) 
+diglycolamide (TODGA) and N,N,N′,N′-tetrakis(2-ethylhexyl) diglyco­
+lamide (T2EHDGA) have been extensively studied for their extraction 
+performance on lanthanides [25–29]. However, symmetric diglycola­
+mides containing longer alkyl chains tend to form a third phase during 
+the extraction process, which affects extraction efficiency and the safety 
+of spent fuel reprocessing [30,31].
+Asymmetric diglycolamides containing different functional groups 
+can adapt to various extraction environments by altering the functional 
+groups, thereby reducing the impact of third-phase formation on 
+extraction behavior. Ravi [32] synthesized a series of asymmetric 
+diglycolamides with the same C/O ratio but different functional group 
+structures. They found that although these ligands had the same C/O 
+ratio, their extraction performance and ability to suppress third-phase 
+formation varied. Sun Guoxin[33–35] et al. discovered that replacing 
+two long alkyl chains with shorter alkyl chains in asymmetric diglyco­
+lamides could suppress third-phase formation while maintaining excel­
+lent extraction performance. In previous studies by our research group, 
+the structure-activity relationship of asymmetric diglycolamides with 
+varying lengths of long alkyl chains and substituents of branched long 
+alkyl chains was investigated through extraction experiments and 
+quasi-relativistic density functional theory (DFT). Among them, N, 
+N′-dimethyl-N, N′-dioctyl diglycolamide (DMDODGA) showed good 
+performance in terms of extraction performance and suppression of 
+third-phase formation [36–39]. In summary, researchers in various 
+countries have conducted extensive research on the extraction perfor­
+mance of such ligands. However, the coordination chemical behavior of 
+diglycolamides with Ln(III) has not been thoroughly studied, especially 
+regarding the structural characteristics of the complexes, which is 
+crucial for designing and synthesizing diglycolamides with better 
+selectivity [40,41].
+As is well-known, the special structure of 4f electron shell and 
+lanthanide contraction of lanthanides lead to the similar physical and 
+chemical properties of lanthanides ions, which results in the difficult 
+separation. Therefore, this paper focuses on the in-depth study of the 
+coordination form of the complex formed by DMDODGA and Ln(III) 
+through nuclear magnetic resonance (NMR) spectroscopy, electrospray 
+ionization mass spectrometry (ESI-MS), fluorescence spectroscopy and 
+DFT calculations. This work enriches the research on the complex 
+structure and coordination properties of diglycolamides with lantha­
+nides, and provides some new directions for designing and synthesizing 
+novel ligands.
+2. Methods
+2.1. Materials
+The trivalent lanthanide nitrates La(NO3)⋅6H2O, Eu(NO3)⋅6H2O, Yb 
+(NO3)⋅5H2O, anhydrous methanol, and deuterated methanol used for 
+complex research are all analytical grade. The N-methyloctylamine, 
+diglycolic acid, thionyl chloride, triethylamine, benzene, pyridine, 
+NaOH, HNO3, petroleum ether, etc. used in the synthesis experiments 
+are all analytical grade. All aqueous solutions were prepared using ultra- 
+pure water with a resistivity of 18 MΩ cm (at 25 ◦C).
+2.2. Synthesis
+Fig. 2 shows the synthetic scheme of DMDODGA. Based on the 
+method by Sun26 et al., diglycolyl chloride was first synthesized from 
+diglycolic acid and thionyl chloride under the addition of an acid- 
+binding agent. Under the given conditions, DMDODGA was synthe­
+sized by the overnight reaction of N-methyloctylamine with diglycolyl 
+chloride, followed by purification through acid washing, alkali washing, 
+and water washing, and finally overnight vacuum drying to obtain the 
+product. The purity was determined to be greater than 95 % by HPLC, 
+with a yield of approximately 60 %. The NMR results of DMDODGA are 
+shown in Fig. S1.
+2.3. NMR analysis
+The NMR analysis of the ligand was performed with CDCl3 as the 
+solvent, and its 1H NMR spectrum was collected on a Bruker Ascend 400 
+MHz (Germany). For the NMR titration analysis, CD3OD was used as the 
+solvent to dissolve La(NO3)⋅6H2O, Eu(NO3)⋅6H2O, Yb(NO3)⋅5H2O, and 
+DMDODGA, preparing the corresponding solutions. A 0.5 mL solution of 
+DMDODGA in CD3OD (0.01 mol/L) was added to the NMR tube to 
+obtain the corresponding 1H NMR spectrum. Subsequently, CD3OD so­
+lutions of La(III) (0.1 mol/L), Eu(III), and Yb(III) (0.025 mol/L) were 
+titrated into the tube respectively. After each drop was added, the 
+mixture was thoroughly mixed before testing, continuing until no 
+further changes occurred in the 1H NMR spectrum.
+2.4. ESI-MS methods
+Weigh a certain amount of DMDODGA, use CH3OH as the solvent to 
+prepare a 0.05 mol/L ligand solution. Weigh a certain amount of La 
+(NO3)⋅6H2O, Eu(NO3)⋅6H2O, and Yb(NO3)⋅5H2O, use CH3OH as the 
+solvent to prepare a 0.01 mol/L lanthanide ion nitrate solution. Mix the 
+ligand solution with the three lanthanide ion nitrate solutions in a vol­
+ume ratio of 1:1, dilute, and then test using an Agilent 1290-6545XT 
+(USA).
+2.5. Luminescence titration
+The emission spectrum of Eu(III) in a CH3OH solution (0.1 mmol/L) 
+was obtained using a British Edinburgh FLS1000 steady-state/transient 
+Fig. 1. Diglycolamides structure.
+Fig. 2. The synthesis route of DMDODGA.
+C. Zhao et al.                                                                                                                                                                                                                                    
+Nuclear Engineering and Technology 58 (2026) 103927 
+2 
+
+===== PAGE 3 =====
+fluorescence spectrometer. The Eu(III) CH3OH solution (0.1 mmol/L) 
+was titrated with a CH3OH solution of 1 mmol/L DMDODGA (with each 
+titration adding 0.02 ml). The emission spectrum was acquired in the 
+wavelength range of 560–720 nm, with an excitation wavelength of 394 
+nm.
+2.6. Computational details
+The Gaussian 16 software package was used to perform structural 
+optimization and frequency analysis of the complexes formed by 
+DMDODGA with La(III), Eu(III), and Yb(III) at the gas-phase B3LYP/6- 
+311G(d)/RECP level. The energy and charge calculations of the com­
+plexes were carried out using the PBE0 functional under the same con­
+ditions [ [42–44] 01, [45,46]]. For Ln(III), a quasi-relativistic effective 
+core potential (RECP) ECP28MWB was employed, combined with the 
+corresponding valence basis set ECP28MWB-SEG, while the H, C, N, and 
+O atoms were described using the 6-311G(d) basis set [47–51]. The 
+structures, coordination modes, and bonding properties of the com­
+plexes were explored using Multiwfn [52–59].
+3. Results and discussion
+3.1. NMR analysis
+NMR spectroscopy is a sensitive and efficient method for analyzing 
+the structures of organic ligands and complexes. Fig. 3 and Fig. S2
+present the 1H NMR titration spectra of DMDODGA with La(III), Eu(III), 
+and Yb(III) forming complexes, ranging from 0.5 to 5.0 ppm. The 
+spectrum at M/L = 0 corresponds to DMDODGA in CD3OD. From Fig. 3., 
+it can be observed that as the M/L value increases from 0.0 to 0.3, the 
+NMR peaks of the free ligand gradually disappear. At M/L = 0.3, new 
+characteristic peaks appear, which can be attributed to the complex, and 
+these characteristic peaks do not change further with increasing metal 
+ion concentration, indicating that DMDODGA forms a stable 3:1 com­
+plex with Eu(III). Fig. S2(a) and (b) show the 1H NMR titration plots of 
+DMDODGA with La(III) and Yb(III). Previous studies on the extraction 
+performance of DMDODGA for Ln(III) revealed the order of distribution 
+ratios as DYb(III) ≫ DEu(III) ≫ DLa(III) [60]. Therefore, different phenomena 
+occurred in the 1H NMR spectra of the three complexes during the 
+titration process. Due to its poorer extraction performance for La, more 
+details are provided in the 1H NMR titration spectrum of DMDODGA 
+with La(III). The peaks marked as H in the figure shift to higher chemical 
+shifts with increasing La(III) concentration, indicating that coordination 
+reactions occur between DMDODGA and La(III). La(III) resides in a 
+cavity composed of one Oether and two Ocarbonyl. The M/L value of the 
+complex reaches nearly maximum displacement between 0.2 and 0.4, 
+suggesting the formation of a 3:1 type complex. As the concentration of 
+La(NO3)3 continues to increase, the NMR peaks of the free ligand remain 
+almost unchanged, indicating the formation of a stable complex. In 
+contrast, the binding energy between DMDODGA and Yb(III) is stronger, 
+resulting in rapid changes in NMR signals. The characteristic peaks of 
+the free ligand completely disappear in the 1H NMR titration spectrum, 
+showing fewer details, but it can still be seen that the ligand forms a 3:1 
+complex with Yb(III).
+3.2. ESI-MS analysis
+The species of the complexes were then investigated by electrospray 
+mass spectrometry. Fig. 4 shows the mass spectra of the complexes of 
+DMDODGA with La(III), Eu(III), and Yb(III). The peak at m/z = 385 
+corresponds to [DMDODGA⋅H]+, while m/z = 668, 672, and 685 
+correspond to [La⋅L3⋅NO3]2+, [Eu⋅L3⋅NO3]2+, and [Yb⋅L3⋅NO3]2+, 
+respectively. Additionally, species formed by DMDODGA with residual 
+Na+ from the instrument background are also present. Thus, it can be 
+concluded that the three metal ions primarily form 3:1 complexes with 
+DMDODGA, consistent with the NMR titration results. However, in the 
+previous extraction experiments, it was found through the slope method 
+that DMDODGA forms a 2:1 complex with La. This may be due to the 
+formation of complexes with various structures in the extraction system. 
+However, during the preparation of the complex for ESI-MS testing, the 
+complex transformed into a more stable 3:1 complex over time.
+3.3. Luminescence emission spectroscopy analysis
+To further analyze the coordination behavior of Ln(III) with 
+DMDODGA, the luminescence spectrum of Eu(III) with DMDODGA was 
+studied due to its better optical performance. Fig. 5 shows the spectrum 
+of the DMDODGA-Eu(III) complex in methanol at 298K.
+The 595 nm in the emission spectrum corresponds to the 5D0-7F1 
+electronic transition, 617 nm and 621 nm correspond to the 5D0-7F2 
+electronic transition, and 687 nm and 695 nm correspond to the 5D0-7F4 
+transition. Among them, the 5D0-7F1 transition is a magnetic dipole 
+transition, which is relatively insensitive to changes in the coordination 
+environment. The 5D0-7F2 electronic transition is an electric dipole 
+transition considered as a “hypersensitive” transition, easily influenced 
+by the nature of the ligand and the local symmetry of the Eu(III) com­
+plex. As can be seen from Fig. 5 (a), the splitting of the 5D0-7F2 transition 
+peak indicates that the complex has poor symmetry and uneven distri­
+bution of the electron cloud around Eu(III), causing energy level split­
+ting of Eu(III). The splitting of the 5D0-7F4 transition peak further 
+confirms the poor symmetry of the complex. Fig. 5. (b) shows the 
+Fig. 3. 1H NMR titration spectra of DMDODGA with Eu(NO3)3 in CD3OD.
+Fig. 4. ESI-MS spectra of the DMDODGA with La(III), Eu(III), Yb 
+(III) complexes.
+C. Zhao et al.                                                                                                                                                                                                                                    
+Nuclear Engineering and Technology 58 (2026) 103927 
+3 
+
+===== PAGE 4 =====
+emission intensity ratio of I (5D0-7F2)/I (5D0-7F1). As the ligand con­
+centration gradually increases, the ratio also gradually increases, indi­
+cating that the coordination ability is gradually enhanced. The 
+integrated area value of the 5D0-7F2 transition peak being larger than 
+that of the 5D0-7F1 transition peak suggests a certain degree of covalency 
+between DMDODGA and Eu(III).
+3.4. DFT calculations
+Based on the results of ESI-MS and 1H NMR, a model was constructed 
+for the formation of 3:1 complexes between DMDODGA and La(III), Eu 
+(III), and Yb(III). The structural optimization at the gas-phase B3LYP/6- 
+311G(d)/RECP level is shown in Fig. 6.
+The results of bond lengths and MBOs are shown in Table 1. As can be 
+seen from the table, the bond lengths of the heavy lanthanide complexes 
+are shorter and the values of MBOs are larger, indicating that the 
+complexes formed by heavy lanthanides and DMDODGA are more sta­
+ble. The bond lengths of Oether are longer than those of Ocarbonyl, and the 
+values of MBOs are smaller, suggesting that coordination in the ligand is 
+mainly through Ocarbonyl. Moreover, the MBOs values ranging from 
+0.100 to 0.321 indicate a weak covalent interaction between DMDODGA 
+and Ln(III).
+The pre-organization energy of a ligand refers to the energy required 
+for the ligand molecule to adjust its own structure in order to better 
+coordinate with a metal ion before the coordination occurs. Therefore, 
+studying the pre-organization energy of ligands can effectively reflect 
+differences in coordination performance. Based on the structural opti­
+mization results of the complexes, the pre-organization energies of free 
+ligand molecules and those forming complexes were calculated at the 
+gas-phase PBE0/6-311G(d)/RECP level, with the results shown in 
+Table 2. As can be seen from the table, as the atomic number of the 
+lanthanide elements increases, the pre-organization energy required for 
+complex formation decreases. This is due to the lanthanide contraction 
+effect: as the atomic number increases, the ionic radius decreases, the 
+electron cloud contracts, and the charge density increases, meaning that 
+significant conformational adjustments of the ligand are not necessary 
+during coordination. Consequently, the pre-organization energy 
+required for complex formation decreases, making it easier to form 
+complexes.
+There are certain interactions between the ligands and metal ions in 
+Fig. 5. (a) Luminescence emission spectroscopic titration of Eu (III) complex with DMDODGA; (b) The emission intensity ratio of I (5D0-7F2)/I (5D0-7F1).
+Fig. 6. The optimized structures of [Ln⋅L3]3+ at the B3LYP/6-311G(d)/RECP level of theory (cyan: C, white: H, blue: N, red: O, pink: La, green: Eu, mauve: Yb).
+Table 1 
+Average Ln(III)-O bond lengths (Å) of the [Ln L3]3+ complexes at the B3LYB/6- 
+311G(d)/RECP level of theory in the gas phase.
+Bonds
+Bond Length (Å)
+Average (Å)
+MBOs
+Average
+Oether-La
+2.724
+2.579
+0.100
+0.242
+Ocarbonyl 1-La
+2.507
+0.315
+Ocarbonyl 2-La
+2.507
+0.315
+Oether-Eu
+2.548
+2.447
+0.113
+0.247
+Ocarbonyl 1-Eu
+2.399
+0.318
+Ocarbonyl 2-Eu
+2.393
+0.318
+Oether-Yb
+2.464
+2.366
+0.120
+0.254
+Ocarbonyl 1-Yb
+2.314
+0.321
+Ocarbonyl 2-Yb
+2.318
+0.321
+Table 2 
+Pre-organization energy of DMDODGA complexes with La(III), Eu(III), and Yb 
+(III).
+Elements
+free ligand (a. 
+u.)
+n
+Pre-org ligands (a. 
+u.)
+Pre-org energy (kJ/ 
+mol)
+La
+−1200.448
+3
+−3601.199
+381.784
+Eu
+−1200.448
+3
+−3601.200
+378.659
+Yb
+−1200.448
+3
+−3601.206
+364.189
+C. Zhao et al.                                                                                                                                                                                                                                    
+Nuclear Engineering and Technology 58 (2026) 103927 
+4 
+
+===== PAGE 5 =====
+the complex molecule, and it is of great significance for analyzing the 
+coordination properties of the complex to quickly and intuitively un­
+derstand the nature and strength of the interactions within the system. 
+Using Multiwfn to perform an interaction region indicator (IRI) analysis 
+on the optimized structure from the previous section (Fig. 7), the red 
+regions in the figure represent significant repulsive interactions, green 
+represents van der Waals (vdW) interactions, and blue represents sig­
+nificant attractive interactions. The bonding within the ligand molecules 
+shows significant attraction, while there is notable repulsion between 
+the O atoms of the ligand molecules. There is some attraction between O 
+and Ln(III), and vdW attraction exist between the ligand molecules 
+themselves. However, the visualized interactions in the figure do not 
+intuitively show the differences in interactions when DMDODGA co­
+ordinates with lanthanide elements. Therefore, other methods are still 
+needed for more detailed analysis.
+When analyzing the bonding patterns of complexes, greater attention 
+is paid to intermolecular interactions within the complex. This paper 
+uses the Independent Gradient Model based on Hirshfeld partitioning 
+(IGMH) method, artificially dividing the complex into two frag­
+ments—ligand and metal ion—for analyzing inter-fragment in­
+teractions. The results are shown in Fig. 8 The intermolecular 
+interactions in the figure are mainly concentrated between the O atoms 
+in the ligand and Ln(III), showing a strong attractive weak interaction, 
+namely electrostatic interaction. Additionally, there is some vdW 
+interaction present outside the region of electrostatic interaction, but its 
+strength is much weaker than that of the electrostatic interaction.
+The density of states (DOS) is a function with energy as its variable, 
+and the PDOS figure allows for the analysis of orbital properties within 
+different energy ranges. Fig. 9 presents the partial density of states 
+(PDOS) figures for the 2p orbitals of Oether and Ocarbonyl in the ligands of 
+complexes, as well as the 4f and 5d orbitals of La(III), Eu(III), and Yb 
+(III), treated as separate fragments. The results indicate that the 2p or­
+bitals of O are located at lower energy levels and exhibit a positive 
+phase, characteristic of bonding orbital interactions. The waveform of 
+the PDOS figures of the O 2p orbital in the three complexes are similar, 
+indicating that the coordination environment is almost the same. Near 
+the energy level of O 2p orbital, the contributions from the 4f and 5d 
+orbitals of La(III) are minimal, indicating their negligible contribution to 
+the molecular orbitals in this region. In contrast, the 4f orbitals of Eu(III) 
+and Yb(III) show varying degrees of contribution, implying that in these 
+two complexes, bonding is primarily facilitated by the 4f orbitals. 
+Notably, the peak of the 4f orbital for Yb(III) is higher than that for Eu 
+(III), signifying a greater contribution from the 4f orbital of Yb(III) in the 
+complex, which suggests enhanced stability of the complex.
+As previously known from the QTAIM analysis of the DMDODGA and 
+Ln(III) complexes, the interaction between them is an electrostatic 
+interaction with a certain degree of covalency [61]. However, no further 
+analysis was conducted on the proportion of covalent and electrostatic 
+contributions. In this paper, the [Ln⋅L3]3+ complexes were analyzed 
+using Energy Decomposition Analysis (EDA). The total binding energy 
+consists of four components: electrostatic interactions, Pauli repulsion, 
+dispersion interactions, and orbital interactions. Orbital interactions 
+arise from the energy changes due to the mixing of occupied and un­
+occupied orbitals, serving as an indication of covalency in the interac­
+tion. The calculated results are shown in Table 3. The results indicate 
+that the total binding energy of heavy lanthanide complexes is more 
+negative (−705.48 > −724.81 > −757.79 kcal/mol), suggesting that 
+these complexes exhibit higher stability. Steric interactions are deter­
+mined by both electrostatic interactions and Pauli repulsion. Electro­
+static interactions promote the formation of complexes between Ln(III) 
+and ligands, while Pauli repulsion hinders complex formation. The sum 
+of these two components represents the strength of steric interactions, 
+indicating the tendency for ligands to form complexes with Ln(III) under 
+steric effects. The results show that although EPauli(Yb) = 240.50 
+kcal/mol > EPauli(Eu) = 238.26 kcal/mol > EPauli(Eu) = 203.13 kcal/­
+mol, the strength of electrostatic interactions compensates well for the 
+effect of Pauli repulsion, making the steric interactions of heavy 
+lanthanide complexes stronger than those of light lanthanides. This 
+suggests that complexes formed by heavy lanthanides and DMDODGA 
+have greater stability. In terms of orbital interactions, the energy of the 
+Yb(III) complex is −373.20 kcal/mol, showing stronger orbital inter­
+action compared to lighter lanthanide complexes. This implies that the 
+O-Ln(III) bonds in heavy lanthanide complexes have a higher degree of 
+covalency. Overall, DMDODGA is more likely to form complexes with 
+heavy lanthanides.
+To more intuitively analyze the orbital composition, orbital in­
+teractions, and the magnitude of Pauli repulsion in these complexes, the 
+Extended Transition State - Natural Orbitals for Chemical Valence (ETS- 
+NOCV) method was used to analyze the complexes. To simplify the 
+analysis, the TMDGA complexes were used as a substitute for the 
+DMDODGA complexes at the same level of structural optimization, with 
+results shown in Fig. 10 and Fig. S3. In this figure, (a), (b), and (c) 
+represent the deformation densities under orbital interactions for 
+TMDGA with La(III), Eu(III), and Yb(III) complexes, respectively. It can 
+be seen that the Eu(III) and Yb(III) complexes primarily involve in­
+teractions between the 4f orbitals and the O 2p orbitals, while for La(III), 
+the interaction is mainly between the 5d orbitals and the O 2p orbitals 
+(Fig. S3). The strength of the orbital interactions increases with the 
+atomic number. (d), €, and (f) in this figure represent the deformation 
+densities under Pauli repulsion for TMDGA with La(III), Eu(III), and Yb 
+(III) complexes, showing that Pauli repulsion mainly occurs between the 
+Ocarbonyl and Ln(III), where there is a noticeable decrease in electron 
+density, indicated by the blue regions in the figure. In contrast, in the 
+orbital deformation density plots, this region shows an increase in 
+electron density (green), indicating the presence of interactions between 
+them.
+In summary, despite the relatively large Pauli repulsion between O 
+and Ln(III) in heavy lanthanide complexes, the ionic radius of heavy 
+lanthanides is smaller and they possess more effective charge due to the 
+lanthanide contraction effect, resulting in stronger electrostatic 
+Fig. 7. Isosurface diagrams of local IRI analysis of [Ln⋅L3]3+ complexes (isovalue = 1.4).
+C. Zhao et al.                                                                                                                                                                                                                                    
+Nuclear Engineering and Technology 58 (2026) 103927 
+5 
+
+===== PAGE 6 =====
+interactions. Moreover, the orbital interaction between the 4f orbitals of 
+heavy lanthanides and the O 2p orbitals in the ligand is stronger than 
+that between the 5d orbitals of light lanthanides and the O 2p orbitals in 
+the ligand, indicating a higher degree of covalency in bonding. There­
+fore, complexes of heavy lanthanides are more stable.
+4. Conclusions
+In this paper, the asymmetric diglycolamide DMDODGA was syn­
+thesized, and the complexes formed by DMDODGA with La(III), Eu(III), 
+and Yb(III) were analyzed using spectroscopy and DFT. 1H NMR and ESI- 
+MS analyses showed that DMDODGA mainly formed 3:1 complexes with 
+Ln(III), and the interaction between heavy lanthanides and ligand was 
+stronger, resulting in the disappearance of 1H NMR peaks of free ligands. 
+Luminescence emission spectroscopy analysis results suggested that the 
+symmetry of the complex formed by the ligand and Ln(III) was not high. 
+The I(5D0-7F2)/I(5D0-7F1) of the Eu(III) complex increases with the in­
+crease of ligand concentration, indicating a certain covalency in the 
+interaction between the ligand and Eu(III), which is consistent with the 
+conclusions from previous studies.
+The DFT method was used to analyze the coordination sites and the 
+composition of coordination orbitals. The analysis of bond lengths and 
+MBOs values shows that the bond lengths of the complexes of heavy 
+lanthanide elements are shorter, the MBOs values are larger, the com­
+plexes are more stable, and the main coordination in the ligands is 
+Ocarbonyl. The coordination mode involves electrostatic interactions with 
+a certain degree of covalency. EDA and ETS-NOCV methods were 
+employed to analyze the TMDGA-Ln(III) complexes to explain their 
+composition. The results indicate that La(III) mainly forms complexes 
+through the 5d orbital interacting with the O 2p orbital, while Eu(III) 
+and Yb(III) predominantly form complexes via the 4f orbital interacting 
+with the O 2p orbital. Although the Pauli repulsion in heavy lanthanide 
+complexes is stronger, as the atomic number increases, the lanthanide 
+ion radius decreases, the effective charge increases, and the electrostatic 
+interaction becomes stronger, with its increase outweighing the strength 
+of Pauli repulsion. Consequently, the geometric interactions in heavy 
+lanthanide complexes are stronger, leading to greater stability. Orbital 
+interactions represent the covalency of the coordination bonds, and the 
+orbital interaction values for heavy lanthanides are larger, indicating 
+stronger covalency, which further enhances the stability of heavy 
+lanthanide complexes. This is consistent with the results of the extrac­
+tion experiments conducted earlier.
+This study investigates the complexation of diglycolamide with 
+lanthanide elements through a combination of spectroscopic studies and 
+theoretical calculations. It expands the depth of coordination research 
+on related complexes, contributes to the understanding of the coordi­
+nation characteristics of lanthanide complexes, and provides a data 
+foundation and theoretical support for the selection, design, and syn­
+thesis of novel ligands based on lanthanide/actinide separation 
+processes.
+Fig. 8. Isosurface diagrams of local IGMH analysis of [Ln⋅L3]3+ complexes (isovalue = 0.01).
+Fig. 9. The PDOS of the metal f/d orbitals and the Ocarbonyl/Oether 2p orbitals of 
+the ligands in the complexes.
+C. Zhao et al.                                                                                                                                                                                                                                    
+Nuclear Engineering and Technology 58 (2026) 103927 
+6 
+
+===== PAGE 7 =====
+CRediT authorship contribution statement
+Chuang Zhao: Writing – review & editing, Writing – original draft, 
+Methodology, Investigation, Formal analysis, Data curation. Jiale Song: 
+Methodology, Investigation. Chunhui Li: Validation, Supervision, 
+Methodology. Yang Gao: Writing – review & editing, Supervision, Re­
+sources, Project administration, Funding acquisition, Conceptualization. 
+Tingting Liu: Methodology. Yu Zhou: Resources, Methodology. Hon­
+gguo Hou: Supervision. Meng Zhang: Supervision, Resources. Caishan 
+Jiao: Supervision, Resources. Qunyan Wu: Software. Weifang Zheng: 
+Supervision, Methodology, Investigation.
+Declaration of competing interest
+The authors declare that they have no known competing financial 
+interests or personal relationships that could have appeared to influence 
+the work reported in this paper.
+Acknowledgements
+Natural Science Foundation of Heilongjiang Province (NO. 
+LH2022E037).
+Appendix A. Supplementary data
+Supplementary data to this article can be found online at https://doi. 
+org/10.1016/j.net.2025.103927.
+References
+[1] F. Bunus¸, R. Dumitrescu, Simultaneous extraction of rare earth elements and 
+uranium from phosphoric acid, Hydrometallurgy 28 (3) (1992) 331–338.
+[2] Y. Nakamura, Y. Tsumura, Y. Tonogai, et al., Differences in behavior among the 
+chlorides of seven rare earth elements administered intravenously to rats, Toxicol. 
+Sci. 37 (2) (1997) 106–116.
+[3] K. Kondo, M. Umetsu, M. Matsumoto, Adsorption characteristics of gadolinium and 
+dysprosium with microcapsules containing an extractant, J. Water Proc. Eng. 7 
+(2015) 237–243.
+[4] Q. Chen, Unfolding the extraction and coordination behaviors of trivalent 
+lanthanides by two novel cyclohexyl o-oxydiamides ligands, Separ. Purif. Technol. 
+318 (2023) 123876.
+Table 3 
+Energy decomposition analysis of the interactions (in kcal/mol) between fragments Ln(III) and DMDODGA in [Ln⋅L3]3+ complexes.
+Complexes
+Steric interaction
+Orbital interaction
+Dispersion interaction
+Total bonding energy
+Electrostatic
+Pauli
+Sum
+[La⋅L3]3+
+−540.41
+203.13
+−337.28
+−324.73
+−43.47
+−705.48
+[Eu⋅L3]3+
+−584.06
+238.26
+−345.80
+−359.79
+−44.61
+−724.81
+[Yb⋅L3]3+
+−613.05
+240.50
+−372.55
+−373.20
+−52.20
+−757.79
+Fig. 10. Orbital deformation density and Pauli deformation density plots of complexes.
+C. Zhao et al.                                                                                                                                                                                                                                    
+Nuclear Engineering and Technology 58 (2026) 103927 
+7 
+
+===== PAGE 8 =====
+[5] X. Hu, B. Sun, C. Wang, et al., Impacts of China’s exports decline in rare earth 
+primary materials from a trade network-based perspective, Resour. Policy 81 
+(2023) 103321.
+[6] D. Whittaker, M. Sarsfield, R. Taylor, et al., Process flowsheet test of the i-SANEX 
+process with CHON-compliant ligands in aqueous and organic phases, Prog. Nucl. 
+Energy 166 (2023) 104956.
+[7] B. Sadhu, V. Mishra, The coordination chemistry of lanthanide and actinide metal 
+ions with hydroxypyridinone-based decorporation agents: orbital and density 
+based analyses, Dalton Trans. 47 (46) (2018) 16603–16615.
+[8] C. Wang, G. Yu, J. Wang, Treatment of spent radioactive organic solvents from 
+nuclear fuel reprocessing plant: advances and perspectives, Nucl. Eng. Des. 422 
+(2024) 113138.
+[9] A.V. Gelis, P. Kozak, A.T. Breshears, et al., Closing the nuclear fuel cycle with a 
+simplified minor actinide lanthanide separation process (ALSEP) and additive 
+manufacturing, Sci. Rep. 9 (1) (2019) 12842.
+[10] S. Luo, Separation and transmutation of high-level radioactive waste, Radiat. 
+Protect. (1) (1996) 72–75.
+[11] V.L. Vidanov, A Yu Shadrin, L.I. Tkachenko, et al., Separation of americium and 
+curium for transmutation in the fast neutron reactor, Nucl. Eng. Des. 385 (2021) 
+111434.
+[12] A.V. Gelis, G.F. Vandegrift, A. Bakel, et al., Extraction behaviour of actinides and 
+lanthanides in TALSPEAK, TRUEX and NPEX processes of UREX+, Radiochim. Acta 
+97 (4–5) (2009) 231–232.
+[13] B. Verlinden, A. Wilden, K. Van Hecke, et al., Solvent optimization studies for a 
+new EURO-GANEX process with 2,2’-oxybis(N,N -di- n -decylpropanamide) 
+(mTDDGA) and its radiolysis products, Solvent Extr. Ion Exch. 41 (1) (2023) 
+59–87.
+[14] M. Wei, X. Liu, J. Chen, Agents and processes design for transuranium elements 
+back extraction in TRPO process, J. Radioanal. Nucl. Chem. 291 (3) (2012) 
+717–723.
+[15] G. Modolo, H. Vijgen, D. Serrano-Purroy, et al., DIAMEX counter-current extraction 
+process for recovery of trivalent actinides from simulated high active concentrate, 
+Separ. Sci. Technol. 42 (3) (2007) 439–452.
+[16] I. S´anchez-García, H. Gal´an, J.M. Perlado, et al., Stability studies of GANEX system 
+under different irradiation conditions, EPJ. Nuclear Sci. Technol. 5 (2019) 19.
+[17] N.N.L. Kirsch, R.J.J. Funck, W. Simon, Extraktion von alkali- und 
+erdalkalimetallpikraten aus w¨asserigen l¨osungen in methylenchlorid durch 
+ungeladene azyklische ionophoren. Quantitative interpretation, Helv. Chim. Acta 
+61 (6) (1978) 2019–2039.
+[18] D. Ammann, E. Pretsch, W. Simon, Darstellung von neutralen, lipophilen liganden 
+für membranelektroden mit selektivit¨at für erdalkali-ionen, Helv. Chim. Acta 56 
+(5) (1973) 1780–1787.
+[19] H. Stephan, K. Gloe, J. Beger, et al., Liquid-liquid extraction of strontium with 
+amido podands, Solvent Extr. Ion Exch. 9 (3) (1991) 435–458.
+[20] E.P. Horwitz, D.G. Kalina, L. Kaplan, et al., Selected alkyl(phenyl)- N,N 
+-dialkylcarbamoylmethylphosphine oxides as extractants for Am(III) from nitric 
+acid media, Separ. Sci. Technol. 17 (10) (1982) 1261–1279.
+[21] K. Shimojo, K. Kurahashi, H. Naganawa, Extraction behavior of lanthanides using a 
+diglycolamide derivative TODGA in ionic liquids, Dalton Trans. (37) (2008) 5083.
+[22] L. Xu, N. Pu, T. Sun, et al., Complexation of Pu(vi) with N , N , N ′, N ′-tetramethyl- 
+3-oxa-glutar-amide (TMOGA) and related ligands: optical properties and 
+coordination modes, Dalton Trans. 47 (42) (2018) 15246–15253.
+[23] Y. Liu, Z. Liu, C. Zhao, et al., Separation of actinides: extraction chemistry and 
+application of unsymmetric diglycolamides, Prog. Chem. 32 (Z1) (2020) 219–229.
+[24] Y. Liu, M. Bao, L. Wang, et al., Ligand structure optimization leads to efficient acid- 
+resist Am(III)/Eu(III) separation in n-octanol, Chem. Eng. J. 485 (2024) 149730.
+[25] T. Koubský, J. Fojtíkov´a, L. Kalvoda, Radical degradation stability of ether linkage 
+in N,N,N′,N′ -tetraoctyldiglycolamide and related organic extractants: a density 
+functional study, Prog. Nucl. Energy 94 (2017) 208–215.
+[26] S. Mondal, D.K. Singh, J.N. Sharma, et al., Combined experimental and theoretical 
+insights on selectivity of rare Earth elements with Tetra-2-ethylhexyl 
+diglycolamide, ChemistrySelect 8 (33) (2023) e202301842.
+[27] F. Li, A. Gong, L. Qiu, et al., Simultaneous determination of trace rare-earth 
+elements in simulated water samples using ICP-OES with TODGA extraction/back- 
+extraction, PLoS One 12 (9) (2017) e0185302.
+[28] Z.-X. Zhu, Y. Sasaki, H. Suzuki, et al., Cumulative study on solvent extraction of 
+elements by N,N,N′,N′-tetraoctyl-3-oxapentanediamide (TODGA) from nitric acid 
+into n-dodecane, Anal. Chim. Acta 527 (2) (2004) 163–168.
+[29] Y. Sasaki, Z.-X. Zhu, Y. Sugo, et al., Extraction of various metal ions from nitric acid 
+to n -dodecanen by diglycolamide (DGA) compounds, J. Nucl. Sci. Technol. 44 (3) 
+(2007) 405–409.
+[30] N. Parvathy, K.R. Swami, T. Prathibha, et al., Antagonism in the aggregation 
+behaviour of N,N,N′,N′-tetraoctyldiglycolamide in n-dodecane upon adding N,N- 
+dioctylhydroxyacetamide during trivalent metal extraction, J. Mol. Liq. 317 (2020) 
+113940.
+[31] K.R. Swami, K.A. Venkatesan, Unraveling the role of phase modifiers in the 
+extraction of Nd(III) from nitric acid medium in tetra-bis(2-ethylhexyl) 
+diglycolamide in n-dodecane containing long chain aliphatic alcohols, J. Mol. Liq. 
+296 (2019) 111741.
+[32] J. Ravi, K.A. Venkatesan, M.P. Antony, et al., Solvent extraction behavior of 
+trivalent metal ions in diglycolamides having same carbon to oxygen ratio, Separ. 
+Sci. Technol. 51 (1) (2016) 32–40.
+[33] S. Guoxin, L. Min, C. Yu, et al., Synthesis of N,N ′-dimethyl- N,N ′-dioctyl-3- 
+oxadiglycolamide and its extraction properties for lanthanides, Solvent Extr. Ion 
+Exch. 28 (4) (2010) 482–494.
+[34] J. Han, X. Cai, G. Sun, et al., Effect of structure on extraction behavior of 
+praseodymium with a series of unsymmetrical diglycolamides from hydrochloric 
+acid, J. Serb. Chem. Soc. 83 (9) (2018) 969–980.
+[35] D. Stamberga, M.R. Healy, V.S. Bryantsev, et al., Structure activity relationship 
+approach toward the improved separation of rare-earth elements using 
+diglycolamides, Inorg. Chem. 59 (23) (2020) 17620–17630.
+[36] Y. Liu, S. Liu, Z. Liu, et al., A comparative study on the coordination of 
+diglycolamide isomers with Nd(iii): extraction, third phase formation, structure, 
+and computational studies, RSC Adv. 11 (45) (2021) 27969–27977.
+[37] Z. Liu, Synthesis and Extraction Chemistry of Four Novel Unsymmetric 
+diglycolamides[D], Harbin Engineering University, 2022.
+[38] Y. Liu, Study on the Extraction Performance and Extraction Mechanism of cis-trans 
+Asymmetric Diglycoamide[D], Harbin Engineering University, 2022.
+[39] C. Zhao, H. Zhou, C. Li, et al., Experimental and theoretical study of lanthanides 
+extraction by diglycolamides with branched chains, Nucl. Eng. Technol. 57 (5) 
+(2025) 103379.
+[40] Q. Liu, J. Zhou, L. Zhu, et al., Extraction of actinides including neptunyl (V) by 
+asymmetrical N,N ’-dimethyl- N,N ’-dioctyl-diglycolamide in comparison with 
+symmetrical N,N,N ’, N ’-tetraoctyl-diglycolamide—sterically structural insight 
+into actinide separations, Solvent Extr. Ion Exch. 38 (5) (2020) 485–495.
+[41] X. Yang, L. Chen, D. Fang, et al., Am(III)/eu(III) extraction and separation with N- 
+heterocyclic-derived unsymmetric amide-triazine extractants, Ind. Eng. Chem. Res. 
+64 (12) (2025) 6692–6703.
+[42] J.P. Perdew, Erratum: density-functional approximation for the correlation energy 
+of the inhomogeneous electron gas, Phys. Rev. B 34 (10) (1986), 7406-7406.
+[43] C. Adamo, V. Barone, Toward reliable density functional methods without 
+adjustable parameters: the PBE0 model, J. Chem. Phys. 110 (13) (1999) 
+6158–6170.
+[44] M.J. Frisch, G. Trucks, H.B. Schlegel, Gaussian 16 Revision B. 01[M], Gaussian Inc, 
+Wallingford CT, 2016.
+[45] R. Nityananda, P. Hohenberg, W. Kohn, Inhomogeneous electron gas, Resonance 
+22 (8) (2017) 809–811.
+[46] A.S. Kanekar, A. Bhattacharyya, P.K. Mohapatra, Ligand structure and diluent 
+nature in defining improved Am 3+ and Cm 3+ separation using diglycolamides: a 
+combined solvent extraction and DFT study, Dalton Trans. 10 (2024) 1039. 
+D3DT03261B.
+[47] W. Küchle, M. Dolg, H. Stoll, et al., Energy-adjusted pseudopotentials for the 
+actinides. Parameter sets and test calculations for thorium and thorium monoxide, 
+J. Chem. Phys. 100 (10) (1994) 7535–7542.
+[48] X. Cao, M. Dolg, Segmented contraction scheme for small-core lanthanide 
+pseudopotential basis sets, J. Mol. Struct.: THEOCHEM 581 (1–3) (2002) 139–147.
+[49] X. Cao, New basis sets for lanthanide and actinide energy-consistent small-core 
+pseudopotentials, J. Chin. Chem. Soc. 50 (3B) (2003) 665–676.
+[50] C. Lee, W. Yang, R.G. Parr, Development of the colle-salvetti correlation-energy 
+formula into a functional of the electron density, Phys. Rev. B 37 (2) (1988) 
+785–789.
+[51] A.D. Becke, Densityfunctional thermochemistry. III. The role of exact exchange, 
+J. Chem. Phys. (1993) 98.
+[52] A.J. Bridgeman, G. Cavigliasso, L.R. Ireland, et al., The mayer bond order as a tool 
+in inorganic chemistry, J. Chem. Soc., Dalton Trans. (14) (2001) 2095–2108.
+[53] R.F.W. Bader, A quantum theory of molecular structure and its applications, Chem. 
+Rev. 91 (5) (1991) 893–928.
+[54] R.F.W. Bader, A bond path: a universal indicator of bonded interactions, J. Phys. 
+Chem. A 102 (37) (1998) 7314–7323.
+[55] T. Lu, F. Chen, Multiwfn: a multifunctional wavefunction analyzer, J. Comput. 
+Chem. 33 (5) (2012) 580–592.
+[56] H.-B. Zhao, M. Zheng, G. Schreckenbach, et al., Could new U(ii) complexes be 
+accessible via tuning hybrid heterocalix[4]arene? A theoretical study of redox and 
+structural properties, Dalton Trans. 47 (7) (2018) 2148–2151.
+[57] M.P. Mitoraj, A. Michalak, T. Ziegler, A combined charge and energy 
+decomposition scheme for bond analysis, J. Chem. Theor. Comput. 5 (4) (2009) 
+962–975.
+[58] M. Xiao, T. Lu, Generalized charge decomposition analysis (GCDA) method, J. Adv. 
+Phys. Chem. 4 (4) (2015) 111–124.
+[59] T. Lu, Q. Chen, Simple, efficient, and universal energy decomposition analysis 
+method based on dispersion-corrected density functional theory, J. Phys. Chem. A 
+127 (33) (2023) 7023–7035.
+[60] Y. Liu, C. Zhao, Z. Liu, et al., Extraction and stripping behaviors of 14 lanthanides 
+from nitric acid medium by N,N’-dimethyl-N,N’-dioctyl diglycolamide, 
+J. Radioanal. Nucl. Chem. 325 (2) (2020) 409–416.
+[61] Y. Liu, C. Zhao, Z. Liu, et al., Study on the extraction of lanthanides by isomeric 
+diglycolamide extractants: an experimental and theoretical study, RSC Adv. 12 (2) 
+(2022) 790–797.
+C. Zhao et al.                                                                                                                                                                                                                                    
+Nuclear Engineering and Technology 58 (2026) 103927 
+8 

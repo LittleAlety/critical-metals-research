@@ -1,0 +1,30 @@
+Chapter 7 
+189 
+ 
+7.5. Scope for the future studies 
+ 
+The UDGAs DEHDODGA and D3DODGA were studied extensively for the 
+extraction of actinides, lanthanides, other fission products, and corrosion products from citric 
+acid medium as well as from fast reactor fuel simulated HLLW. However, the other UDGAs 
+were examined only for the extraction of limited number of metal ions. The extraction 
+behavior of other metal ions which are likely to be present in HLLW need to be studied in 
+other UDGAs also. The studies using UDGAs in the present work clearly indicated that the 
+extraction efficiency, and third phase formation tendency of DGAs decreases with increase in 
+alkyl chain length attached to amidic nitrogen atom. A similar behavior was also reported in 
+symmetrical DGAs by other researchers. Though, the high extraction efficiency of DGAs was 
+attributed to aggregation to form reverse-micelles in the nitric acid medium (>0.7 M), a 
+systematic understanding of the influence of alkyl group on aggregation behavior is not 
+reported. Therefore, the study on the variation of aggregation behavior of DGAs with alkyl 
+chain length attached to amidic nitrogen atoms can be carried out to improve the 
+understanding.  
+Even though, the distribution ratio of An(III) and Ln(III) was quite low at lower nitric 
+acid media (0.1 M) in DGAs, practically the stripping was not successful from the 
+DEHDODGA-DHOA/n-dodecane phase when it was loaded with Am(III) from fast reactor 
+HLLW. There was a crud formation during the back extraction even by using 0.5 M nitric 
+acid solution. A similar observation was also made in the case of TODGA. The undesirable 
+crud formation during the stripping, and factors influencing on it need to be understood 
+clearly.   
+The SMART approach developed in the present study considered Am(III) and Eu(III) 
+as the actinide and lanthanide representatives respectively. However, the HLLW consists 
+several other lanthanides of which lighter lanthanides such as La(III) resembles Am(III) more 
+and may contaminate the Am(III) product to a significant extent. In this context, future 

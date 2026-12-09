@@ -1,0 +1,20 @@
+Accepted Manuscript
+ 
+2 
+solubility in both aqueous and organic solvents, which suggests that these compounds will not be 
+suitable for solvent extraction applications in the HNO3/n-dodecane systems. The lanthanide 
+loading capacities of DGA extractants correlate with their alkyl chain lengths according to the 
+following order: TDdDGA > TDDGA > TODGA > TEHDGA. The branched-alkyl-chain DGA 
+derivative (TEHDGA) exhibits both lower D and loading capacity than TODGA. The results of 
+masking-effect and solubility tests indicate that TEDGA is the best actinide masking agent among 
+the water-soluble DGA derivatives tested. Actinide and lanthanide extractions using ten DGA 
+compounds in six diluents (nitrobenzene, 1,2-dichloroethane, 1-octanol, chloroform, toluene, and 
+n-dodecane) are also reported; it was observed that lipophilic DGA derivatives with shorter alkyl 
+chains show higher D values. 
+Introduction 
+  Diglycolamide (DGA) derivatives, a promising class of extractants for the recovery of minor 
+actinides from HNO3, were introduced by H. Stephan and co-workers in 1991.[1,2] When toluene 
+was used as a diluent, N,N’-dimethyl-N,N’-dihexyl(DMDH)-DGA achieved high distribution 
+ratios for divalent and trivalent metals for extraction from HCl media. Choppin and co-workers 
+reported on the extraction of lanthanides (Ln) and actinides (An) using DMDHDGA as an adduct 
+Downloaded by [University of Nebraska, Lincoln] at 06:38 19 September 2015 

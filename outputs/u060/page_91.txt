@@ -1,0 +1,26 @@
+74 
+TOTAL AQ. MOLARITY-.. 0.64 
+[MOLE FRACTION OF Sm(Ce-FREE), 
+Xsm 
+·o~l 
+Xsm+ XNd 
+• J A 
+[H+•o.~~A 
+o[.MOLARITY OF Sm, Ysm] 0 
+o(MOLARITY OF Nd, YNd) 0 
+<>(.MOLARITY OF Ce, Yce] 0 
+6[TOTAL MOLARITY, YT=Ysm+YNd+Yee)o 
+--- IDEAL BEHAVIOR, 
+NO INTERACTION 
+0.2 . 
+0. 4 
+0.6 
+0.8 
+1.0 
+[MOLE FRACTION OF Ce, Xce I X'D A . 
+Figure 16. 
+Organic concentrations for the system SrnC1 3-
+NdC13-cecl3-Hcl-H20-l M D2EHPA-Arnsco at 
++ 
+. 
+H = 0.5 M, XT"' 0.64 M and x5rn/(xsm +~d) "-' 0.5 

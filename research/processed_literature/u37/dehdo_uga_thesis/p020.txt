@@ -1,0 +1,44 @@
+Synopsis 
+xix 
+ 
+modified solvent was examined. The conditions needed for the quantitative recovery of 
+trivalents 
+from 
+the 
+loaded 
+organic 
+phase 
+were 
+optimized 
+with 
+the 
+use 
+of 
+diethylenetriaminepentaacetic acid (DTPA)-citric acid at pH 3 to facilitate the mutual 
+separation of lanthanides-actinides in the subsequent step. In addition, the basicity constant, 
+the stoichiometry of Am(III)–DEHDODGA by slope analysis of extraction data, and  the 
+enthalpy change accompanied by the extraction of Eu(III), Pu(III), and  Am(III) were 
+determined. The extraction behavior of metal ions, third phase formation behavior of Nd(III) 
+etc., were studied in 0.05 M TODGA + 0.05 M TEHDGA/n-dodecane and the results are 
+discussed in this chapter. 
+Chapter 4 describes the tuning of DGA structure. This chapter consists of two parts. 
+The first part deals with the studies on UDGAs containing octyl group on one amidic 
+nitrogen atom and the alkyl group on the other nitrogen atom was varied. Several UDGAs 
+such as N,N-dihexyl-N’,N’-dioctyl-3-oxapentane-1,5-diamide (DHDODGA), N,N-didecyl-
+N’,N’-dioctyl-3-oxapentane-1,5-diamide (D2DODGA),  N,N-didodecyl-N’,N’-dioctyl-3-
+oxapentane-1,5-diamide (D3DODGA) were evaluated for the extraction of Am(III), Eu(III), 
+Sr(II) from nitric acid medium, and third phase formation behaviour during the extraction of 
+Nd(III). These studies indicated the presence of dodecyl groups on amidic nitrogen atom of 
+DGA prevents third phase formation during the trivalent extraction. Based on those 
+observations, second part of tuning has been carried out by studying several dodecyl group 
+containing 
+UDGAs 
+such 
+as 
+N,N-di-butyl-N’,N’-di-dodecyl-3-oxapentane-1,5-diamide 
+(DBD3DGA), N,N-di-dodecyl-N’,N’-di-hexyl-3-oxapentane-1,5-diamide (D3DHDGA), N,N-
+di-decyl-N’,N’-di-dodecyl-3-oxapentane-1,5-diamide (D2D3DGA), and N,N-di-dodecyl-
+N’,N’-di-2-ethylhexyl-3-oxapentane-1,5-diamide trivially known as di-dodecyl-di-ethylhexyl 
+diglycolamide (D3DEHDGA). All these UDGAs were evaluated for the trivalent actinide and 
+lanthanide extraction from nitric acid medium and for the third phase formation tendency 
+during the extraction. The results are intercompared and correlated to their structure. 

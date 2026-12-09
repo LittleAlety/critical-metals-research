@@ -1,0 +1,39 @@
+Chapter 3 
+ 
+67 
+ 
+0.2 M) respectively. Therefore, the amount of nitric acid extracted into organic phase was 
+estimated below those limits. 
+Figure 3.1. Nitric acid extraction isotherm of DEHDODGA/n-dodecane at 298 K. 
+Basicity of DEHDODGA was determined by the procedure described in section 2.3.4. 
+The extraction of nitric acid into organic phase was monitored by equilibrating various 
+concentrated solutions of DEHDODGA in n-dodecane with 1 M nitric acid at a constant 
+temperature, 298 K. Figure 3.2 shows the variation in {log[H+](org)– 2 log [H+](aq)} with 
+log[DEHDODGA](org.free). Slope of the straight line obtained in the plot, n, gives the number 
+of molecules of DEHDODGA involved in the formation of an adduct with HNO3, and the 
+intercept (log KH) gives the conditional acid extraction constant or basicity of the ligand. 
+From the intercept, KH was determined to be 0.24. Deepika et al. [64] reported a KH of 0.19 
+for TEHDGA/n-dodecane and Makoto Arisaka et al. [65] reported a KH value of 0.38 for 
+0
+1
+2
+3
+4
+5
+6
+7
+8
+0.00
+0.03
+0.06
+0.09
+0.12
+0.15
+0.18
+0.21
+above this 3rd phase is formed
+[HNO3]org/M
+[HNO3]aq/M
+ 0.03 M DEHDODGA/n-dodecane
+ 0.1 M DEHDODGA/n-dodecane
+ 0.2 M DEHDODGA/n-dodecane

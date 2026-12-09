@@ -1,0 +1,83 @@
+22 
+ 
+singular isosbestic point at 735 nm. Increasing the absorbance of the hypersensitive band results in increasing the 
+1 
+number of coordinating ligands, accompanied by a decrease in the metal-to-ligand bond distance. Regarding the 
+2 
+system containing 3 M HNO3, a decrease in the hypersensitive band and an increase in the non-hypersensitive 
+3 
+band, indicates a loss of symmetry following Nd3+ extraction while decreasing the number of coordinated ligands. 
+4 
+ 
+5 
+Figure 13. UV-Visible spectrophotometric titrations for 0.1 M 
+T2EHDGA/n-dodecane in contact with 15 mM Nd(NO3)3 in 3 M 
+NaNO3 and equilibrated with either H2O (A, B) or 3 M HNO3 (C, 
+D). Figure obtained from Campbell et al. [29] 
+ 
+ 
+6 
+Systems that can achieve a larger number of DGAs per Ln are typically more selective (have a higher distribution 
+7 
+ratio) for Ln. It was previously discussed that the shorter linear DGAs (TBDGA, THDGA), which can achieve a 
+8 
+1:4 Ln:DGA ratio, form a pre-organized structure with DGAs through a hydrogen bonding network. When a 
+9 
+system is H+ starved, this hydrogen bonding network is restricted thus preventing the pre-organized structure 
+10 
+selective for Ln3+, therefore reducing the distribution ratio of Ln and the number of DGAs per Ln. Further 
+11 
+proving that the extensive hydrogen bonding networks are vital for the structures that result in high distribution 
+12 
+ratios of Ln. 
+13 
+ 
+14 
+2.3 
+Impact of Phase Modifiers on Ln-DGA Speciation 
+15 
+ 
+16 
+Maintaining the chemical properties of aliphatic diluents while preventing TPF is desired for applying intra-
+17 
+lanthanide separations via DGAs to industry. A focus of recent investigations involves introducing phase 
+18 
+modifiers into the DGA/n-alkane system to increase polarity of solvent.[65] As the solvent is a homogeneous 
+19 
+fluid, extraction properties and viscosity of the solvent can be tuned by using aliphatic alcohols as phase 
+20 
+modifiers.[94] Effective phase modifiers have high interfacial tension so they cannot escape to the aqueous phase. 
+21 
+Three classes of phase modifiers, 1-alcohols, organophosphorus compounds (TBP), and amides (including 
+22 
+Wavelength (nm)
+720 730 740 750 760 770
+720 730 740 750 760 770
+560
+570
+580
+590
+600
+570
+580
+590
+600
+0.00
+0.05
+0.10
+0.15
+0.20
+0.25
+0.05
+0.10
+0.15
+0.20
+0.25
+0.00
+560
+Absorbance
+Absorbance
+A
+B
+D
+C

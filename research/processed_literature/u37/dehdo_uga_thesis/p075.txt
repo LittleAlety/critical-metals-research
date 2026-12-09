@@ -1,0 +1,28 @@
+Chapter 2 
+41 
+ 
+2.2.8. FT-IR spectrometer  
+A BOMEM MB-100 FT-IR spectrometer with a range of 4000-650 cm-1 with a 
+resolution of 4 cm-1 was used for the measurement of IR spectra. The samples to be scanned 
+were sandwiched between two zinc-selenide windows. The sample compartment was purged 
+with nitrogen for a sufficient period prior to scan. For solid sample analysis, a thin pellet of 
+sample was prepared in dry KBr salt and recorded. 
+ 
+2.2.9. Spectrophotometer 
+UV-VIS-NIR spectrophotometer (Shimadzu model UV-3600) was used for 
+absorbance measurements. 
+ 
+2.2.10. Mass spectrometer [Time-of- Flight mass spectra (TOF-MS)] 
+A home built reflectron time of flight mass spectrometer was used for the mass 
+analysis. Nicotinic acid was used as a matrix and a fourth harmonic of Nd-YAG laser 
+(266 nm) was used for the desorption/ionization. Fine graphite powder mixed uniformly as 
+the matrix for the mass analysis of organic compounds to enhance the absorption of 
+laser [97]. 
+ 
+2.2.11. NMR spectrometer  
+A Brucker Avance III 500 MHz (AV 500) multi nuclei solution nmr spectrometer was 
+used the structure analysis of synthesized diglycolamic acids and diglycolamides. CDCl3 was 
+used as the solvent. 
+2.2.12. Inductively coupled plasma-optical emission spectrometer 
+Ultima C spectroanalyser (Jobin Yvon, France) equipped with Inductively Coupled 
+Plasma excitation source was used for several non-radioactive elemental analysis. The 

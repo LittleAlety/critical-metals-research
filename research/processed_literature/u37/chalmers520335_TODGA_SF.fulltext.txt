@@ -1,0 +1,931 @@
+Characterization and Leaching of Neodymium Magnet Waste and Solvent
+Extraction of the Rare-Earth Elements Using TODGA
+Downloaded from: https://research.chalmers.se, 2026-12-04 07:12 UTC
+Citation for the original published paper (version of record):
+Gergoric, M., Ekberg, C., Foreman, M. et al (2017). Characterization and Leaching of Neodymium
+Magnet Waste and Solvent Extraction of the
+Rare-Earth Elements Using TODGA. Journal of Sustainable Metallurgy, 3(3): 638-645.
+http://dx.doi.org/10.1007/s40831-017-0122-8
+N.B. When citing this work, cite the original published paper.
+research.chalmers.se offers the possibility of retrieving research publications produced at Chalmers University of Technology. It
+covers all kind of research output: articles, dissertations, conference papers, reports etc. since 2004. research.chalmers.se is
+administrated and maintained by Chalmers Library
+(article starts on next page)
+
+RESEARCH ARTICLE
+Characterization and Leaching of Neodymium Magnet Waste
+and Solvent Extraction of the Rare-Earth Elements Using
+TODGA
+Marino Gergoric1
+• Christian Ekberg1 • Mark R. St J. Foreman1 •
+Britt-Marie Steenari1 • Teodora Retegan1
+Published online: 25 April 2017
+ The Author(s) 2017. This article is an open access publication
+Abstract The rare-earth elements (REEs) are considered
+as some of the most critical elements in the EU and the
+USA today. E-scrap, such as end-of-life neodymium
+magnets, could be a viable secondary source for the
+recovery of these elements. Neodymium magnets (NdFeB)
+consist of considerable amounts of Nd, Dy, Pr, and some
+other REEs, depending on the speciﬁc application. Apart
+from REEs, neodymium magnets are made up of around
+60% iron, which can pose a challenge in their recycling.
+For example, iron can be dissolved along with other ele-
+ments during leaching or co-extracted during solvent
+extraction. In this work, extraction of REEs with TODGA
+(tetraoctyl-diglycolamide) from a real leachate, obtained
+by neodymium magnet powder dissolution in nitric acid,
+was studied. The goal was to selectively extract the REEs
+from other elements in the solution. TODGA was used as
+the extracting agent due to its selective extraction proper-
+ties for REEs and other f-block elements. The inﬂuence of
+the diluent on the overall extraction and the selectivity of
+the extraction was studied in order to determine application
+feasibility of future processes. To this end, experiments
+using Solvent 70 (hydrocarbons C11–C14, B0.5 wt%
+aromatics), hexane, toluene, cyclohexanone and 1-octanol
+as the diluents were performed. TODGA has shown good
+selectivity between REEs and other elements in solution
+under almost all conditions, reaching the highest distribu-
+tion ratios of REEs in the aliphatic diluents, while the
+distribution ratios of other non-REEs reach a mere value of
+0.1. An exception was cyclohexanone, which has the
+ability to extract small amounts of ions itself. The highest
+separation factors between Dy and the light REEs (Nd and
+Pr) were observed with a 0.01 M solution of TODGA in
+Solvent 70. REEs, as group, were extracted with 0.1 M
+solutions of TODGA in all diluents except for cyclohex-
+anone, which led to extraction of Al and B at amounts
+greater than 10%. Stripping with over 98% efﬁciency was
+achieved using MQ water in one step.
+Keywords Rare-earths  Neodymium magnets 
+Recycling  Solvent extraction  TODGA
+Introduction
+Rare-earth elements (REEs) have become of great impor-
+tance to today’s society by virtue of their being vital
+components in many areas of advancement. Due to their
+unique properties, they have been used in magnetism,
+spectroscopy, catalysis, and other areas of human endea-
+vor. In particular, they have been used to create permanent
+magnet alloys (NdFeB—neodymium magnets and SmCo—
+samarium cobalt permanent magnets). They are also used
+in processes such as petroleum reﬁning. Over the past
+couple of decades, around 95% of the world’s demand for
+REEs was provided by China, which led to increased prices
+and supply risk after the global ﬁnancial crisis of 2011 [1].
+They are, up to this day, classiﬁed as the elements with the
+highest supply risk within the EU [2], with the heavy REE
+elements being at highest supply risk. Taking this into
+consideration, the idea of recycling REEs out of the
+existing end-of-life products gained popularity, especially
+in the EU and the United States. Some of these sources are
+The contributing editor for this article was T. Hirato.
+& Marino Gergoric
+marino@chalmers.se
+1
+Nuclear Chemistry and Industrial Materials Recycling,
+Chemistry and Chemical Engineering, Chalmers University
+of Technology, 412 96 Go¨teborg, Sweden
+123
+J. Sustain. Metall. (2017) 3:638–645
+DOI 10.1007/s40831-017-0122-8
+
+the electric, electronic, and other waste materials such as
+permanent magnets (NdFeB—neodymium magnets and
+SmCo—samarium
+cobalt
+permanent
+magnets),
+lamp
+phosphors, and NiMH batteries [3]. NdFeB permanent
+magnets are currently used in hard disk drives (HDDs),
+motors in hybrid cars, wind turbines, and MRI machines,
+among others. Their consumption has increased dramati-
+cally in recent decades [4]. Recycling can help reduce
+ﬂuctuations of prices by reducing the potential
+for
+monopolies, even if recycling cannot totally replace the
+supply of REEs from mines. Less than 1% of the REEs
+were recycled by 2011 [1], and no data have been provided
+on the development of new large-scale processes. The
+scarcity of data on the quantity of REE materials from
+magnets in the waste streams and the fate of the magnets
+after shredding has handicapped the development of REE
+recycling processes [5]. One route by which the REEs can
+be recovered from magnets is hydrometallurgical in nature.
+Ideally, in the recycling process, selective dissolution of
+the rare-earths (and the valuable boron), except iron, would
+occur. It was shown that this was not easily achievable,
+since unwanted elements (for instance nickel and copper
+from the protective coating of the magnets) went into the
+solution when the magnets were leached with nitric acid
+[1]. Therefore, the present study was focused on the
+selective extraction of the REEs from the leachate obtained
+from the liquor obtained by digesting the NdFeB magnet
+waste using nitric acid. Various diluents used together with
+the selected extractant, TODGA (tetraoctyl-diglycolamide)
+(Fig. 1), were tested to study their effects on the extraction
+and the possible effects on selectivity of the extraction in
+order to achieve a pure REEs stream for further repro-
+cessing, and to see if it is possible to achieve any selectivity
+between the heavy Dy and the light Nd and Pr.
+Background
+To date, a number of extracting agents have been devel-
+oped,
+such
+as
+di-(2-ethylhexyl)
+phosphoric
+acid
+(D2EHPA), 2-ethylhexylphosphoric acid mono (2-ethyl-
+hexyl) ester (P507), tri-n-butylphosphate (TBP), Cya-
+nex923 (a mixture of straight chain alkylated phosphine
+oxides), di-(1-methylheptyl) methyl phosphate (P350), and
+amines and carboxylic acids (CA100). These have been
+widely utilized in industry for the solvent extraction sep-
+aration of REEs [6]. The extracting agents mentioned have
+some disadvantages, such as poor selectivity, poor strip-
+ping of the metals from the organic phase, and a low rate of
+extraction. Moreover, few of the rare-earth extraction
+agents currently used in industry follow the CHON prin-
+ciple, meaning it is not possible to incinerate them without
+either the production of ash or acidic gases (nitrogen oxides
+are ignored) [7]. A promising extractant that complies with
+the CHNO principle and could be used for the extraction of
+REEs out of the leachate formed from NdFeB magnet
+waste is TODGA (N, N, N0, N0-tetraoctyl-diglycolamide).
+This molecule has previously shown good extraction
+properties of lanthanides and actinides when extracted
+from highly acidic solutions [8, 9]. It has also been found
+that the loading capacity of 0.1 M TODGA-n-dodecane is
+0.008 M Nd(III) with an aqueous phase of 3 M HNO3 [8].
+An especially interesting fact for this research is the very
+low distribution ratios (\10-2) of Fe(III) and Al(III) which
+were observed during extractions with 0.1 TODGA in
+n-dodecane from 2.9 M nitric acid, since aluminum and
+iron are expected to be present in the leachate produced [9].
+In 2015 at the Oak Ridge National Laboratory, Tennessee,
+a process with membrane solvent extraction was conducted
+comparing the extraction of REEs from a neodymium
+magnet leachate with Cyanex 923 and TODGA. With
+TODGA, Nd, Dy, and Pr were selectively recovered with
+no co-extraction of non-REEs such as Fe and B [10].
+Various organic diluents such as aliphatic/aromatic
+hydrocarbons, ketones, and high alcohols are used as media
+for dissolving the extractant. The interaction efﬁciency of
+organic diluents is mainly based on their polarity and
+hydrogen bonding afﬁnity. They have a signiﬁcant effect
+on extraction efﬁciency by providing solvation through
+hydrogen
+bonding
+and
+speciﬁc
+interaction
+with
+the
+extractable complexes. Their interactions can increase the
+hydrophobicity of the extractable complexes and become
+more stable in the organic phase, which results ultimately
+in the enhancement of extraction. Due to the important role
+of organic diluents in the extraction processes, studies on
+the aspects of their equilibrium data, kinetics of extraction
+behavior, and thermodynamic models are fundamentally
+required in order to develop and design extraction systems
+[11]. In this work, various organic diluents were used to
+dilute TODGA. The aim of this work was to achieve good
+selectivity between the REEs and other exogenes in the
+leachate, and to examine the inﬂuence of diluents on
+selectivity of the REEs from one another. After extraction,
+stripping was performed to achieve a pure stream con-
+taining only the REEs.
+Fig. 1 Structure of tetraoctyl-diglycolamide (TODGA)
+J. Sustain. Metall. (2017) 3:638–645
+639
+123
+
+Theory
+In liquid–liquid extraction, two completely or almost
+immiscible phases are used, usually an organic and an
+aqueous phase. An organic phase consists of the extracting
+agent, which is the main extracting ligand forming the
+complex with the metal ion from the aqueous solution, a
+diluent, in which the extracting agent is dissolved possibly
+with a modiﬁer, which helps improve the organic phase and
+its properties. The aqueous phase is the phase of interest
+since it contains the metals that have to be extracted. The
+extraction is achieved by vigorous mixing of the two
+phases. The most important values that are monitored in
+solvent extraction are the distribution ratio (D) and sepa-
+ration factor (a). These were determined using Eqs. 1 and
+2, respectively:
+DA ¼
+A
+½ org
+A
+½ aq
+;
+ð1Þ
+aA=B ¼ DA
+DB
+;
+ð2Þ
+where [A]org and [A]aq are the equilibrium concentrations
+of the metal of interest in all its existing species in the
+organic and aqueous phase, respectively. DA and DB are the
+distribution ratios of the two metals compared [10].
+If the only reactions occurring were those shown in
+Eq. 3, which is commonly known extraction by the sol-
+vation mechanism then the slope can then be calculated
+from Eq. 4, where m represents the number of ligand
+molecules used in the formation of the complex:
+Mnþ þ nNO
+3 þ mL !
+ MðNO3ÞnLm
+Kex ¼
+MðNO3ÞnLm
+h
+i
+Mnþ
+½
+ NO
+3
+
+n L
+½ m
+ð3Þ
+log D ¼ mlog L
+½  þ nlog NO
+3
+
+
+þ log Kex
+D ¼
+M NO3
+ð
+ÞnLm
+
+
+
+
+Mnþ
+½
+
+ð4Þ
+Experimental
+Determination of the Composition of the Magnet
+Material
+The hydrogen-decrepitated neodymium magnet material
+was received from the University of Birmingham in pow-
+der form (particle size 50–100 lm). The composition of the
+hydrogen decrepitated neodymium magnet material was
+determined after total dissolution in aqua regia at 80 ± 1
+C. Experiments were done in triplicates.
+Aqua regia was prepared by mixing concentrated nitric
+(70%, ACS reagent, Sigma Aldrich) and hydrochloric
+acid (37%, ACS reagent, Sigma Aldrich) in the volume
+ratio
+of
+1:3.
+Approximately
+1 g
+of
+the
+hydrogen
+decrepitated material was completely dissolved in 10 mL
+aqua regia, 10% w/V ratio. The samples were treated for
+1 h on a heating plate. The samples obtained were left to
+cool for 2 h and then ﬁltered through polypropylene ﬁlters
+(0.45 lm VWR). The samples were further diluted with
+0.5 M HNO3 (65%, suprapur, Merck) for measurement
+with ICP-OES (ppm scale). No residues were observed on
+the ﬁlter.
+Preparation of the Leachate
+The leachate of the NdFeB powder was prepared by dis-
+solving roughly 1 g of the powder in 50 mL of 4 M HNO3
+(70%, ACS reagent, Sigma Aldrich). The powder leaching
+was carried out for 24 h at a temperature of 25 ± 1 C on a
+magnetic stirrer. The leaching experiments were done in
+triplicates in polypropylene bottles secured with lids.
+Residues were noticed at the bottom of the vial after the
+leaching experiment. The residue was ﬁltered through a
+polypropylene ﬁlter (0.45 lm, VWR) and further dissolved
+in aqua regia at 80 ± 1 C for 1 h on a heating plate. The
+dissolved residue was then diluted with 0.5 M HNO3 (65%,
+suprapur, Merck), and the solution content was deter-
+mined by ICP-OES. This showed that only Ni was present
+in the residue, the element used in the coating of the
+magnet. The ﬁltered leachate was also further diluted with
+0.5 M HNO3 (65%, suprapur, Merck) and analyzed with
+ICP-OES.
+Model Solution Testing
+A preliminary experiment was carried out with the model
+solution representing the leachate. The model solution was
+prepared from standard solutions of Nd, Dy, and Fe (LGC
+Standards, 1000 mgL-1). The model solution contained
+21.49 mM Fe, 3.46 mM Nd, and 0.62 mM Dy in 0.1, 1, 2,
+3, 4, 5, 6 M HNO3, to test the effects of nitric acid con-
+centration on solvent extraction. The concentration of the
+nitric acid in the aqueous solution was determined by
+titrating with NaOH (0.1 M NaOH, FIXANAL). The
+aqueous phases were brought into contact with 0.1 M
+TODGA ([97% synthesized at Chalmers University of
+Technology and 2.0 g obtained by Karsruher KIT) in
+Solvent 70 (hydrocarbons C11–C14, B0.5 wt% aromatics,
+Statoil, Sweden). The organic-to-aqueous phase ratio was
+H = 1. The vials were shaken for 50 min, which was
+enough to achieve equilibrium [9] at a temperature of
+25 ± 1 C using a shaking machine (IKA Vibrax VXR
+640
+J. Sustain. Metall. (2017) 3:638–645
+123
+
+Basic) with an adjacent thermostatic bath. The shaking
+speed was 1750 vibrations per minute. The phases were
+taken in 3.5-mL glass vials (46 9 13 9 0.8 mm) with
+polypropylene lids. All the experiments were done in
+triplicates and were centrifuged at a rotation speed of
+2000 rpm for 1 min before sampling. The sampled aqueous
+solution was diluted with 0.5 M HNO3 and analyzed using
+ICP-OES.
+Effects of TODGA and the Diluent Concentrations
+on Solvent Extraction
+The ﬁltered leachate obtained was diluted with 3 M HNO3
+to achieve 4000 mgL-1 of the totally dissolved powder in
+the solution, and was used in the solvent extraction
+experiments. The concentration of HNO3 after dilution was
+determined by titration with NaOH (0.1 M NaOH, FIX-
+ANAL) and was determined to be 3.1 M. The concentra-
+tions of TODGA used were 0.01, 0.05, 0.1, 0.2, and 0.4 M.
+Solvent 70, hexane (95%, anhydrous, Sigma Aldrich),
+toluene (99.8%, anhydrous, Sigma Aldrich), cyclohex-
+anone (C99%, ACS reagent, Sigma Aldrich), and 1-octanol
+(C99%, ACS reagent, Sigma Aldrich) were used as dilu-
+ents for determining the optimal extraction conditions. All
+the organic phases were pre-equilibrated with an equal
+amount of 3.1 M HNO3. Pre-equilibration was done in
+order to minimize the phase ratio change, since some
+diluents are soluble in water. Pre-equilibration was also
+done to minimize the effects of other species in the solu-
+tion, i.e., in extractants that extract acids [12]. The phases
+were taken in 3.5 mL glass vials and were shaken using a
+shaking machine with an adjacent thermostatic bath.
+Shaking speed was 1750 vibrations per minute. All the
+vials were shaken for 50 min to assure equilibrium during
+the extraction experiments. The experiments were per-
+formed in triplicates and the uncertainties were expressed
+as ±1 r. All the extraction experiments were performed at
+a temperature of 25 ± 1 C. In all the experiments carried
+out, the organic-to-aqueous volume ratio was H = 1.
+Before sampling, the vials were centrifuged at a rotation
+speed of 2000 rpm for 1 min. The sampled aqueous solu-
+tions were diluted with 0.5 M HNO3 and analyzed using
+ICP-OES. The distribution ratios were calculated as mass
+balance, the concentration of the elements in the aqueous
+solution before and after the extraction.
+Stripping
+Stripping (back-extraction) was performed using 0.01,
+0.1 M HNO3 (70%, ACS reagent, Sigma Aldrich), and MQ
+water as aqueous phases. The organic phases after extrac-
+tion were separated from the metal-depleted aqueous pha-
+ses. The volume of 5 mL of each of the organic phases after
+extraction were put in contact with the stripping aqueous
+phases for over 20 min in 20 mL shaking vials. The loaded
+organic phases used for stripping were 0.01 M TODGA in
+Solvent 70 and 0.1 M TODGA in hexane after extraction.
+A temperature of 25 ± 1 C was used as well as H = 1.
+All the stripping experiments were done in triplicates. The
+sampled aqueous phases were diluted with 0.5 M HNO3
+and measured using ICP-OES. Since the HNO3 acid
+extracted by TODGA was expected to be stripped back into
+the aqueous solution, the equilibrium concentration of
+HNO3 in the strip solution was determined by titration with
+NaOH (0.1 M, FIXANAL).
+Results and Discussion
+Determination of the Composition of the Magnet
+Material
+The results of the total dissolution analysis are shown in
+Table 1. The sum is lower than 100% (around 95–97%)
+which is either due to a combination of experimental errors
+and our inability to measure elements such as O and N,
+which also make up a certain percentage of the composi-
+tion of the NdFeB magnet. The results were in accordance
+with the literature values of the percentage of elements
+present in the neodymium magnet [13].
+Model Solution Testing
+A model solution containing 21.49 mM Fe, 3.46 mM Nd,
+and 0.62 mM Dy in different nitric acid concentrations was
+Table 1 The composition of
+the obtained material with ele-
+ments shown in mass
+percentages
+Element
+Mass %
+Al
+0.95 ± 0.16
+B
+1.00 ± 0.02
+Co
+1.42 ± 0.07
+Cu
+0.22 ± 0.05
+Dy
+1.08 ± 0.27
+Fe
+61.09 ± 1.04
+Mn
+0.15 ± 0.01
+Nd
+25.38 ± 0.66
+Ni
+2.03 ± 0.23
+Pr
+2.62 ± 0.17
+Si
+0.02 ± 0.02
+The material was totally dis-
+solved in aqua regia and diluted
+with 0.5 M HNO3. The mea-
+surements were performed with
+ICP-OES iCAP 6500, Thermo
+Fisher (ppm scale)
+J. Sustain. Metall. (2017) 3:638–645
+641
+123
+
+tested. The concentrations of nitric acid employed were
+0.1, 1, 2, 3, 4, 5, and 6 M. The results are shown in Fig. 1.
+It can be observed from Fig. 2 that little extraction is
+obtained at 0.1 M HNO3. When nitric acid concentration
+was increased to 1 M, the distribution ratios for Nd and Dy
+increased dramatically, while the distribution ratios of Fe
+remained
+low.
+When
+the
+HNO3
+concentration
+was
+increased to 2 M, the equilibrium distribution ratio values
+were reached for Nd and Dy, and these remained unchan-
+ged with subsequent increases in NO3
+- concentration. The
+distribution ratios for Fe remained low throughout the
+whole range of nitric acid concentrations and did not
+exceed 0.4. Thus, extraction with TODGA was further
+carried out at nitric acid concentrations of around 3 M to
+ensure enough NO3
+- counter ions for the efﬁcient forma-
+tion of the complex in the organic phase. From Eq. 3, it is
+clear that increasing the NO3
+- concentration shifts the
+equilibrium to the right.
+Effects of TODGA Concentration and Diluents
+on Solvent Extraction
+The effect of diluent on extraction of the elements from a
+3 M HNO3 solution was investigated. The diluents used
+were Solvent 70, hexane, toluene, cyclohexanone, and
+1-octanol. The concentrations of the extracting agent
+TODGA were 0.01, 0.05, 0.1, 0.2, and 0.4 M in the listed
+diluents.
+It can be observed from Fig. 3 that the distribution ratios
+for Nd, Pr, and Dy increase with the TODGA concentration.
+Distribution ratios of the REEs increased with the concen-
+tration of TODGA in all the diluents, reaching values up to
+1000 at the highest TODGA concentrations. The efﬁciency
+of the diluents decreases in the following order: hexane [
+cyclohexanone [ Solvent 70 [ toluene [ 1-octanol. It can
+be concluded that the distribution ratios for extractable
+species decrease with the polarity of the diluents, with the
+exception of cyclohexanone, which has an active oxygen
+donor atom that has the ability to form complexes soluble in
+the organic phase [14]. This, most probably, led to higher
+distribution ratios in this particular diluent. TODGA showed
+high selectivity of extraction of the REEs. It was observed
+that the distribution ratios for the heavy REE Dy were higher
+than those for the light REEs, which can be attributed to
+higher charge density of the heavy REEs due to smaller ionic
+radii, which facilitates the complex formation. The very high
+distribution ratios for REEs can be attributed to the strong
+oxygen donor atoms in the TODGA molecule. Since the
+concentration of the magnet waste in the investigated lea-
+chate was around 4000 mgL-1, at lower TODGA concen-
+tration saturation of the organic phase occurred. This fact did
+not allow to perform a slope analysis which can only be done
+when the metal concentration is negligible compared to the
+TODGA concentration.
+The distribution ratios of other elements in the leachate
+reached values less than 0.1. The highest distribution ratios
+were registered for B and Al in cyclohexanone, and
+reached 0.5. The higher D values could be attributed to the
+ability of cyclohexanone to extract these ions out of the
+solution by itself [15]. The greatest advantage of TODGA
+in hydrometallurgical recycling of the NdFeB magnets is
+the very limited extraction of Fe by TODGA ligands, the
+element making the majority of the material, from nitric
+acid solutions. In a study by Zhu et al. [9], it was shown
+that divalent ions with ionic radii smaller than 80 pm and
+trivalent ions with ionic radii smaller than 70 pm show
+very weak extraction with TODGA in n-dodecane, which is
+in accordance with this study. The ionic radius thus plays a
+role in solvent extraction with TODGA, with REEs having
+larger ionic radii being prioritized in the extraction process.
+0.01
+0.1
+1
+10
+100
+1000
+10000
+0
+1
+2
+3
+4
+5
+6
+D
+[HNO3] / mol/L
+Nd
+Dy
+Fe
+Fig. 2 The dependence of the
+distribution ratios of Fe, Nd, and
+Dy in 0.1 M TODGA in Solvent
+70 on initial HNO3
+concentrations of 0.1, 1, 2, 3, 4,
+5, and 6 M in the aqueous
+phase. The temperature was
+kept at 25 ± 1 C and the
+organic-to-aqueous phase ratio
+was 1:1
+642
+J. Sustain. Metall. (2017) 3:638–645
+123
+
+-2.5
+-1.5
+-0.5
+0.5
+1.5
+2.5
+3.5
+4.5
+-2.5
+-2.0
+-1.5
+-1.0
+-0.5
+0.0
+log D
+log [TODGA] / mol/L
+Nd
+Hexane
+Solvent 70
+Cyclohexanone
+1-Octanol
+Toluene
+-1.5
+-1.0
+-0.5
+0.0
+0.5
+1.0
+1.5
+2.0
+2.5
+3.0
+3.5
+-2.5
+-2.0
+-1.5
+-1.0
+-0.5
+0.0
+log D
+log [TODGA] / mol/L
+Pr
+Hexane
+Solvent 70
+Cyclohexanone
+1-Octanol
+Toluene
+0.0
+0.5
+1.0
+1.5
+2.0
+2.5
+3.0
+3.5
+-2.5
+-2.0
+-1.5
+-1.0
+-0.5
+0.0
+log D
+log [TODGA] / mol/L
+Dy
+Hexane
+Solvent 70
+Cyclohexanone
+1-Octanol
+Toluene
+(a)
+(b)
+(c)
+Fig. 3 The dependence of the
+distribution ratios of Dy, Nd,
+and Pr after extraction on
+TODGA concentration Solvent
+70, hexane, 1-octanol,
+cyclohexanone, and toluene.
+The organic-to-aqueous phase
+ratio was kept at 1:1 and the
+temperature at 25 ± 1 C. The
+aqueous phase used was
+4000 mgL-1 of the magnet
+leached in 3 M HNO3
+J. Sustain. Metall. (2017) 3:638–645
+643
+123
+
+Separation Factors
+In the REE recovery process, special attention is given to
+the separation factors from which the number of stages
+needed to separate two elements can be deduced. The
+separation factors between the REEs and other elements
+were not calculated because none of the distribution ratios
+of the elements except the REEs reached a value above
+0.1 (except for cyclohexanone). The focus was on the
+extraction of the REEs from each other. The separation
+factors between Dy (HREE) and Nd and Pr (LREE) were
+calculated, since Nd and Pr showed similar distribution
+ratios and Dy showed higher distribution ratios. The
+separation factors are shown in Table 2. The highest
+separation factors between Dy and the light REE were
+reached in 0.01 M TODGA in Solvent 70, at which
+concentration Dy was extracted selectively from other
+elements and the light REE. Very good separation
+between Dy and other elements is reached at 0.01 M
+TODGA in hexane and 1-octanol, but values as high as
+14 are reached in other diluents as well. This can be
+explained with the fact that at low TODGA concentra-
+tions, it is now an ion exchange mechanism that is gov-
+erning the extraction, where Dy substitutes for Nd in the
+organic phase.
+A general conclusion would be as follows:
+(1)
+Very good separation factors for Dy are reached at at
+0.01 M TODGA Solvent 70.
+(2)
+REEs are extracted selectively and completely as a
+group at 0.1 M TODGA in all the diluents.
+Stripping
+Stripping was conducted with 0.01, 0.1 M HNO3, and MQ
+water. The organic phases chosen for stripping were
+0.01 M TODGA in Solvent 70 after extraction for the
+recovery of Dy that was selectively extracted from the
+leachate, and 0.1 M TODGA in hexane where Nd, Pr, and
+Dy were extracted as a group. The organic phase after
+extraction was put in contact with an equal amount of the
+aqueous phase during 20 min by manual shaking at room
+temperature 25 ± 1 C. The results of the stripping are
+shown as % metal stripped (Tables 3, 4).
+The stripping of the metals out of the organic phase after
+solvent extraction is crucial for the recovery of the metals
+of interest. Since TODGA is extracted at higher nitric acid
+concentrations due to high nitric counter-ion concentration,
+it is expected that the stripping will be achievable with less
+acidic media, or even MQ water. Stripping was therefore
+conducted with 0.01, 0.1 M HNO3, and MQ water. The
+recovery of the REEs reached almost 100% in MQ water
+for Nd, Pr, and Dy, while 0.1 M HNO3 performed very
+Table 2 Separation factor for the REEs and other elements extracted
+with 0.01, 0.05 and 0.1 M TODGA in Solvent 70, hexane, 1-octanol,
+cyclohexanone, and toluene
+c(TODGA)/M
+SFDy/Nd
+SFDy/Pr
+SOLVENT 70
+0.01
+39.0 ± 1.1
+51.7 ± 2.1
+0.05
+6.2 ± 0.6
+9.0 ± 0.7
+0.1
+4.8 ± 0.4
+5.0 ± 0.3
+0.2
+4.4 ± 0.6
+5.0 ± 0.2
+0.4
+2.5 ± 0.4
+2.7 ± 0.3
+HEXANE
+0.01
+30.8 ± 0.5
+37.7 ± 0.3
+0.05
+9.2 ± 0.2
+10.4 ± 0.7
+0.1
+3.6 ± 0.5
+4.2 ± 0.6
+0.2
+1.4 ± 0.1
+1.5 ± 0.3
+0.4
+1.5 ± 0.2
+1.6 ± 0.3
+CYCLOHEXANONE
+0.01
+14.4 ± 0.6
+14.2 ± 0.7
+0.05
+11.8 ± 0.3
+7.3 ± 0.9
+0.1
+12.1 ± 0.6
+4.9 ± 0.5
+0.2
+3.8 ± 0.5
+1.8 ± 0.6
+0.4
+1.8 ± 0.2
+1.4 ± 0.4
+1-OCTANOL
+0.01
+30.0 ± 1.5
+26.3 ± 0.9
+0.05
+11.7 ± 0.3
+12.9 ± 0.6
+0.1
+4.2 ± 0.5
+3.9 ± 0.1
+0.2
+2.5 ± 0.3
+2.6 ± 0.2
+0.4
+2.5 ± 0.4
+2.3 ± 0.2
+TOLUENE
+0.01
+14.0 ± 0.7
+13.2 ± 0.4
+0.05
+18.4 ± 0.3
+20.0 ± 0.8
+0.1
+14.2 ± 0.2
+15.8 ± 0.6
+0.2
+7.4 ± 0.4
+7.7 ± 0.1
+0.4
+2.2 ± 0.2
+2.3 ± 0.6
+The organic-to-aqueous phase ratio was kept at 1:1 and the temper-
+ature at 25 ± 1 C. The aqueous phase used was 4000 mgL-1 of the
+magnet leached in 3 M HNO3
+Table 3 Stripping of Dy out of 0.01 M TODGA in Solvent 70 with
+0.01 M, 0.1 M HNO3, and MQ water after shaking for 50 min
+Stripping aq phase
+Dy stripping efﬁciency/%
+MQ water
+97.1 ± 0.9
+0.01 M HNO3
+91.3 ± 0.8
+0.1 M HNO3
+56.2 ± 1.3
+A:O kept at 1:1 for 20 min by manual shaking at room temperature
+25 ± 1 C
+The organic phase after extraction was put in contact with an equal
+amount of the aqueous phase during 20 min by manual shaking at
+room temperature 25 ± 1 C
+644
+J. Sustain. Metall. (2017) 3:638–645
+123
+
+poorly, with only 50% of metals stripped. Incomplete
+recovery was achieved with 0.01 M HNO3. It was shown
+that only MQ water with no NO3
+- counter-ions was
+enough to break the complex from the organic phase and
+achieve high stripping efﬁciency. A signiﬁcant drop in the
+pH value 1 and less was observed after the stripping
+experiment. This indicates that the HNO3 extracted during
+the solvent extraction with TODGA was back-extracted
+into the stripping agent. No precipitation was observed in
+the aqueous phase after stripping.
+Conclusions
+Neodymium magnets are composed of iron, neodymium,
+cobalt, dysprosium, and various other trace metals. This
+study was focused on selective extraction of REEs from
+other elements to achieve the best recovery possible. It was
+found that the concentration of nitric acid should be higher
+than 2 M for achieving highest distribution ratios for REEs.
+As expected, the distribution ratios of the REEs increased
+with the concentration of TODGA in all the diluents. The
+highest separation factors for Dy were achieved using
+0.01 M TODGA in Solvent 70. REEs were extracted
+selectively as a group using 0.1 M TODGA in all the
+diluents, with the other elements not exceeding distribution
+ratios over 0.1 except for cyclohexanone, where the dis-
+tribution ratios reached as high as 0.5. The stripping of
+these elements out of the organic phase was efﬁcient using
+MQ water.
+Acknowledgements This research received funding from the Euro-
+pean Community’s Seventh Framework Programme ([FP7/2007-
+2013]) under Grant agreement no. 607411 (MC-ITN EREAN:
+European Rare Earth Magnet Recycling Network). This publication
+reﬂects only the views of the authors, exempting the Community from
+any liability. Project website: http://www.erean.eu.
+Open Access This article is distributed under the terms of the
+Creative Commons Attribution 4.0 International License (http://crea
+tivecommons.org/licenses/by/4.0/), which permits unrestricted use,
+distribution, and reproduction in any medium, provided you give
+appropriate credit to the original author(s) and the source, provide a
+link to the Creative Commons license, and indicate if changes were
+made.
+References
+1. Binnemans K, Jones PT, Blanpain B, Van Gerven T, Yang Y,
+Walton A, Buchert M (2013) Recycling of rare earths: a critical
+review. J Clean Prod 51:1–22
+2. European Commission (2014) Critical raw materials for the EU,
+Report of the Ad hoc Working Group on deﬁning critical raw
+materials
+3. Basualto C, Valenzuela F, Molina L, Munoz JP, Fuentes E, Sapag
+J (2013) Study of the solvent extraction of the lighter lanthanide
+metal ions by means of organophosphorus extractants. J Chil
+Chem Soc 58:1785–1789
+4. Hiroaki O, Nakamura R (2014) Recovery of neodymium from an
+iron–neodymium solution using phosphoric acid. J Environ Chem
+Eng 2:1186–1190
+5. Bandara HMD, Darcy JW, Apelian D, Emmert MH (2014) Value
+analysis of neodymium content in shredder feed: toward enabling
+the feasibility of rare earth magnet recycling. Environ Sci
+Technol 48:6553–6560
+6. Shen Y, Li W, Wu J, Li S, Luo H, Dai S, Wu W (2014) Solvent
+extraction of lanthanides and yttrium from aqueous solution with
+methylimidazole in an ionic liquid. Dalton Trans 43:10023–10032
+7. Mincher B (2015) Radiation chemistry in the reprocessing and
+recycling of spent nuclear fuels. In: Taylor R (ed) Reprocessing and
+recycling of spent nuclear fuel. Elsevier, Cambridge, pp 191–213
+8. Tachimori S, Sasaki Y, Suzuki S (2002) Modiﬁcation of TODGA-
+n-dodecane solvent with a monoamide for high loading of lan-
+thanides(iii) and actinides(iii). Solvent Extr Ion Exch 20:687–699
+9. Zhu ZX, Sasaki Y, Suzuki H, Suzuki S, Kimura T (2004)
+Cumulative study on solvent extraction of elements by N, N, N0,
+N0-tetraoctyl-3-oxapentanediamide (TODGA) from nitric acid
+into n-dodecane. Anal Chim Acta 527:163–168
+10. Kim D, Powell LE, Delmau LH, Peterson ES, Herchenroeder J,
+Bhave RR (2015) Selective extraction of rare earth elements from
+permanent magnet scraps with membrane solvent extraction.
+Environ Sci Technol 49:9452–9459
+11. Wongsawa T, Sunsandee N, Lothongkum AW, Pancharoen U, Pha-
+tanasri S (2015) The role of organic diluents in the aspects of equi-
+librium, kinetics and thermodynamic model for silver ion extraction
+using an extractant D2EHPA. Fluid Phase Equilib 388:22–30
+12. Rice NM, Irving HMNH, Leonard MA (1993) Nomenclature for
+liquid-liquid distribution (solvent extraction) (IUPAC recom-
+mendations 1993). Pure Appl Chem 65:2373–2396
+13. Tunsu C, Petranikova M, Gergoric´ M, Ekberg C, Retegan T
+(2015) Reclaiming rare earth elements from end-of-life products:
+a review of the perspectives for urban mining using hydromet-
+allurgical unit operations. Hydrometallurgy 156:239–258
+14. Marcus Y (2004) Principles of Solubility and Solutions. In: Rydberg
+J, Cox M, Musicas C, Choppin GR (eds) Solvent extraction princi-
+ples and practise, 2nd edn. Marcel Dekker, New York, pp 27–81
+15. Yang J, Retegan T, Ekberg C (2013) Indium recovery from dis-
+carded LCD panel glass by solvent extraction. Hydrometallurgy
+137:68–77
+Table 4 Stripping of Nd, Pr,
+and Dy out of 0.1 M TODGA in
+hexane with 0.01, 0.1 M HNO3,
+and MQ water after shaking for
+50 min
+Stripping aq phase
+Dy stripping efﬁciency/%
+Nd stripping efﬁciency
+Pr stripping efﬁciency
+MQ water
+96.1 ± 0.9
+97.2 ± 0.8
+97.0 ± 1.2
+0.01 M HNO3
+91.3 ± 0.8
+89.1 ± 1.3
+91.6 ± 0.9
+0.1 M HNO3
+56.2 ± 1.3
+49.2 ± 0.9
+48. 2 ± 0.9
+A:O kept at 1:1 for 20 min by manual shaking at room temperature 25 ± 1 C
+The organic phase after extraction was put in contact with an equal amount of the aqueous phase during
+20 min by manual shaking at room temperature 25 ± 1 C
+J. Sustain. Metall. (2017) 3:638–645
+645
+123

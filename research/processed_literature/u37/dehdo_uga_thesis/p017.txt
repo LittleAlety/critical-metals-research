@@ -1,0 +1,28 @@
+Synopsis 
+xvi 
+ 
+tend to concentrate in these phases and this will lead to an unacceptable non-uniform heat 
+distribution in the transmutation fuel matrix under irradiation. In view of these, the complete 
+separation of Ln(III) from An(III) is very important prior to the actinide transmutation [5].  
+For the co-extraction of trivalent An(III) and Ln(III) from HLLW, several processes 
+were developed in various countries. For example, TRUEX (TRans-Uranic element 
+EXtraction) process in USA, DIAMEX (DIAmide EXtraction) in France, DIDPA (Di-Iso 
+Decyl Phosphoric Acid) in Japan and TRPO (Trialkyl Phosphine oxide) in China etc, [6,7]. 
+Later Japanese developed a new class of extractants namely, diglycolamdies (DGAs), which 
+are being widely studied for the partitioning of An(III) due to the several advantages they 
+offer over the other reagents [8]. Among various DGAs studied so far, N,N,N’,N’ -tetra-octyl 
+diglycolamide (TODGA) and N,N,N’,N’-tetra-2-ethylhexyl diglycolamide (TEHDGA) 
+received much attention [8].  
+The reagents proposed for the co-extraction of An(III) and Ln(III) from HLLW suffer 
+from certain limitations such as i)  third phase formation during extraction ii) co-extraction of 
+other metal ions present in HLLW such as Zr(IV), Mo(VI), Sr(II), Pd(II) along with the 
+trivalent actinides. To overcome these issues, additional process such as scrubbing, addition 
+of complexing agents to the feed etc., need to be carried out during the separation of 
+actinides, this ultimately increases the waste generation. Apart from this, a two cycle 
+separation of actinides from HLLW is associated with generation of secondary waste and 
+high cost effects.  
+In view of these limitations, the development of advanced reagents and simplified 
+process for actinide partitioning from HLLW are desirable. The present work involves the 
+synthesis of various DGA class of extractants and their evaluation for trivalent actinides 
+separation from nitric acid medium. This study also consists of identification of advanced 
+DGAs which do not form third phase during the trivalent metal ion extraction from fast 

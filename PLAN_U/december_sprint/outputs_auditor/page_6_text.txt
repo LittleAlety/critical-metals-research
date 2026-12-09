@@ -1,0 +1,109 @@
+tested. The concentrations of nitric acid employed were
+0.1, 1, 2, 3, 4, 5, and 6 M. The results are shown in Fig. 1.
+It can be observed from Fig. 2 that little extraction is
+obtained at 0.1 M HNO3. When nitric acid concentration
+was increased to 1 M, the distribution ratios for Nd and Dy
+increased dramatically, while the distribution ratios of Fe
+remained
+low.
+When
+the
+HNO3
+concentration
+was
+increased to 2 M, the equilibrium distribution ratio values
+were reached for Nd and Dy, and these remained unchan-
+ged with subsequent increases in NO3
+- concentration. The
+distribution ratios for Fe remained low throughout the
+whole range of nitric acid concentrations and did not
+exceed 0.4. Thus, extraction with TODGA was further
+carried out at nitric acid concentrations of around 3 M to
+ensure enough NO3
+- counter ions for the efﬁcient forma-
+tion of the complex in the organic phase. From Eq. 3, it is
+clear that increasing the NO3
+- concentration shifts the
+equilibrium to the right.
+Effects of TODGA Concentration and Diluents
+on Solvent Extraction
+The effect of diluent on extraction of the elements from a
+3 M HNO3 solution was investigated. The diluents used
+were Solvent 70, hexane, toluene, cyclohexanone, and
+1-octanol. The concentrations of the extracting agent
+TODGA were 0.01, 0.05, 0.1, 0.2, and 0.4 M in the listed
+diluents.
+It can be observed from Fig. 3 that the distribution ratios
+for Nd, Pr, and Dy increase with the TODGA concentration.
+Distribution ratios of the REEs increased with the concen-
+tration of TODGA in all the diluents, reaching values up to
+1000 at the highest TODGA concentrations. The efﬁciency
+of the diluents decreases in the following order: hexane [
+cyclohexanone [ Solvent 70 [ toluene [ 1-octanol. It can
+be concluded that the distribution ratios for extractable
+species decrease with the polarity of the diluents, with the
+exception of cyclohexanone, which has an active oxygen
+donor atom that has the ability to form complexes soluble in
+the organic phase [14]. This, most probably, led to higher
+distribution ratios in this particular diluent. TODGA showed
+high selectivity of extraction of the REEs. It was observed
+that the distribution ratios for the heavy REE Dy were higher
+than those for the light REEs, which can be attributed to
+higher charge density of the heavy REEs due to smaller ionic
+radii, which facilitates the complex formation. The very high
+distribution ratios for REEs can be attributed to the strong
+oxygen donor atoms in the TODGA molecule. Since the
+concentration of the magnet waste in the investigated lea-
+chate was around 4000 mgL-1, at lower TODGA concen-
+tration saturation of the organic phase occurred. This fact did
+not allow to perform a slope analysis which can only be done
+when the metal concentration is negligible compared to the
+TODGA concentration.
+The distribution ratios of other elements in the leachate
+reached values less than 0.1. The highest distribution ratios
+were registered for B and Al in cyclohexanone, and
+reached 0.5. The higher D values could be attributed to the
+ability of cyclohexanone to extract these ions out of the
+solution by itself [15]. The greatest advantage of TODGA
+in hydrometallurgical recycling of the NdFeB magnets is
+the very limited extraction of Fe by TODGA ligands, the
+element making the majority of the material, from nitric
+acid solutions. In a study by Zhu et al. [9], it was shown
+that divalent ions with ionic radii smaller than 80 pm and
+trivalent ions with ionic radii smaller than 70 pm show
+very weak extraction with TODGA in n-dodecane, which is
+in accordance with this study. The ionic radius thus plays a
+role in solvent extraction with TODGA, with REEs having
+larger ionic radii being prioritized in the extraction process.
+0.01
+0.1
+1
+10
+100
+1000
+10000
+0
+1
+2
+3
+4
+5
+6
+D
+[HNO3] / mol/L
+Nd
+Dy
+Fe
+Fig. 2 The dependence of the
+distribution ratios of Fe, Nd, and
+Dy in 0.1 M TODGA in Solvent
+70 on initial HNO3
+concentrations of 0.1, 1, 2, 3, 4,
+5, and 6 M in the aqueous
+phase. The temperature was
+kept at 25 ± 1 C and the
+organic-to-aqueous phase ratio
+was 1:1
+642
+J. Sustain. Metall. (2017) 3:638–645
+123

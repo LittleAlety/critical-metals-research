@@ -1,0 +1,85 @@
+51 
+ 
+[124] H. Wu, Contribution to the chemistry of phosphomolybdic acids, phosphotungstic acids, and allied 
+substances, 
+J. Biol. 
+Chem. 
+43 
+(1920) 
+189–220. 
+https://doi.org/https://doi.org/10.1016/S0021-
+9258(18)86325-6. 
+[125] R.J. Ellis, Critical exponents for solvent extraction resolved using SAXS, J. Phys. Chem. B. 118 (2014) 
+315–322. https://doi.org/10.1021/jp408078v. 
+[126] D. Sheyfer, Q. Zhang, J. Lal, T. Loeffler, E.M. Dufresne, A.R. Sandy, S. Narayanan, S.K.R.S. 
+Sankaranarayanan, R. Szczygiel, P. Maj, L. Soderholm, M.R. Antonio, G.B. Stephenson, Nanoscale 
+critical phenomena in a complex fluid studied by X-ray photon correlation spectroscopy, Phys. Rev. Lett. 
+125 (2020). https://doi.org/10.1103/PhysRevLett.125.125504. 
+[127] D. Sheyfer, M.J. Servis, Q. Zhang, J. Lal, T. Loeffler, E.M. Dufresne, A.R. Sandy, S. Narayanan, S.K.R.S. 
+Sankaranarayanan, R. Szczygiel, P. Maj, L. Soderholm, M.R. Antonio, G.B. Stephenson, Advancing 
+chemical separations: Unraveling the structure and dynamics of phase splitting in liquid–liquid extraction, 
+J. Phys. Chem. B. 126 (2022) 2420–2429. https://doi.org/10.1021/acs.jpcb.1c09996. 
+[128] M.J. Servis, S. Nayak, S. Seifert, The pervasive impact of critical fluctuations in liquid–liquid extraction 
+organic phases, J. Chem. Phys. 155 (2021) 244506. https://doi.org/10.1063/5.0074995. 
+[129] M.R. Antonio, R. Chiarizia, B. Gannaz, L. Berthon, N. Zorz, C. Hill, G. Cote, Aggregation in solvent 
+extraction systems containing a malonamide, a dialkylphosphoric acid and their mixtures, Sep. Sci. 
+Technol. 43 (2008) 2572–2605. https://doi.org/10.1080/01496390802121537. 
+[130] R. Poirot, X. le Goff, O. Diat, D. Bourgeois, D. Meyer, Metal recognition driven by weak interactions: A 
+case 
+study 
+in 
+solvent 
+extraction, 
+ChemPhysChem. 
+(2016) 
+2112–2117. 
+https://doi.org/10.1002/cphc.201600305. 
+[131] H.B. Bohidar, M. Behboudnia, Characterization of reverse micelles by dynamic light scattering, Colloids 
+Surf., A . 178 (2001) 313–323. https://doi.org/10.1016/S0927-7757(00)00736-6. 
+[132] R. Ganguly, J.N. Sharma, N. Choudhury, TODGA based w/o microemulsion in dodecane: An insight into 
+the micellar aggregation characteristics by dynamic light scattering and viscometry, J. Colloid Interface 
+Sci. 355 (2011) 458–463. https://doi.org/10.1016/j.jcis.2010.12.039. 
+[133] N. Kumari, P.N. Pathak, Dynamic light scattering studies on the aggregation behavior of tributyl 
+phosphate and straight chain dialkyl amides during thorium extraction, J. Ind. Eng. Chem. 20 (2014) 
+1382–1387. https://doi.org/10.1016/j.jiec.2013.07.022. 
+[134] P.A. Hassan, S. Rana, G. Verma, Making sense of Brownian motion: Colloid characterization by dynamic 
+light scattering, Langmuir. 31 (2015) 3–12. https://doi.org/10.1021/la501789z. 
+[135] Ch. Venkateswara Rao, A. Rout, K.A. Venkatesan, Probing the absence of third phase formation during 
+the extraction of trivalent metal ions in an ionic liquid medium, New J. Chem. 43 (2019) 5099–5108. 
+https://doi.org/10.1039/C8NJ06267F. 
+[136] O. Glatter, G. Fritz, H. Lindner, J. Brunner-Popela, R. Mittelbach, R. Strey, S.U. Egelhaaf, Nonionic 
+micelles near the critical point: Micellar growth and attractive interaction, Langmuir. 16 (2000) 8692–
+8701. https://doi.org/10.1021/la000315s. 
+[137] T.S. Grimes, M.P. Jensen, L. Debeer-Schmidt, K. Littrell, K.L. Nash, Small-angle neutron scattering study 
+of organic-phase aggregation in the TALSPEAK process, J. Phys. Chem. B. 116 (2012) 13722–13730. 
+https://doi.org/10.1021/jp306451d. 
+[138] H. Schnablegger, Y. Singh, The SAXS Guide, 3rd ed., Anton Paar GmbH, 2013. 
+[139] C.D. Putnam, M. Hammel, G.L. Hura, J.A. Tainer, X-ray solution scattering (SAXS) combined with 
+crystallography and computation: Defining accurate macromolecular structures, conformations and 
+assemblies 
+in 
+solution, 
+Q. 
+Rev. 
+Biophys. 
+40 
+(2007) 
+191–285. 
+https://doi.org/10.1017/S0033583507004635. 
+[140] S.H. Chen, Small-angle neutron-scattering studies of the structure and interaction in micellar and 
+microemulsion 
+systems, 
+Annu. 
+Rev. 
+Phys. 
+Chem. 
+37 
+(1986) 
+351–399. 
+https://doi.org/10.1146/annurev.pc.37.100186.002031. 
+[141] S. Nave, G. Modolo, C. Madic, F. Testard, Aggregation properties of N,N,N1,N1 - Tetraoctyl-3-
+oxapentanediamide (TODGA) in n-dodecane, Solvent Extr. Ion Exch. 22 (2004) 527–551. 
+https://doi.org/10.1081/SEI-120039721. 
+[142] A. Guinier, G. Fournet, C.B. Walker, Scattering of X-rays, Wiley, New York, 1955. 
+[143] R.J. Baxter, Percus – Yevick equation for hard spheres with surface adhesion, J. Chem. Phys. 40 (2003) 
+2770–2774. https://doi.org/10.1063/1.1670482. 

@@ -1,0 +1,113 @@
+authors [24,26]. They found that the variation in the slope obtained
+for different metal ions extracted from different nitric acid concen-
+trations can be related to the interactions of the extractants with
+nitric acid as well as the diluents. Nave et al. [26] suggested that
+TODGA in n-dodecane forms small aggregates in the diluents
+containing polar core containing water and the extracted ions
+and surrounded by approximately four extracted molecules. There-
+fore, when the initial nitric acid content is increased, the size of
+aggregates increases as more water and ions are extracted and
+interpartical interaction increases.
+From dilute nitric acid solution, 1 M HNO3, where the activity
+coefﬁcient is almost unity and neglecting the aggregation of the
+TDDGA, the slopes obtained in Table 2 can be taken as stioichio-
+metric numbers of the extracted species. So, we can propose that
+the main extracted species of La(III), Nd(III), and Eu(III) from 1 M
+HNO3 by TDDGA are La(TDDGA)4(NO3)3, Nd(TDDGA)4(NO3)3, and
+Eu(TDDGA)4(NO3)3. These main extracted species were reported
+for other diglycolamides extraction system [9,25,39]. Mowafy
+and Aly [29] reported that the main extracted species of Am(III)
+and Eu(III) from 1 M HNO3 with TODGA were Am(TODGA)4(NO3)3,
+and Eu(TODGA)4(NO3)3. Sasaki et al. [13,21,22] suggested that
+three or four diglycolamid molecules were coordinated for triva-
+lent ion by slope analysis. Narita et al. [23,24,40] proved that the
+tridentate coordination of the diglycolamide to the lanthanides is
+not only in solid form but also in solution form by XRD and EXAFS
+studies.
+The effect of temperature on the extraction equilibrium of
+La(III), Nd(III), and Eu(III) at 3 M HNO3 with TDDGA in toluene
+was studied at different temperatures (15–55 C), and shown in
+0.04
+0.1
+0.5
+0.1
+1
+10
+70
+DNd (III)
+[TDDGA], M
+1M HNO3
+3M HNO3
+5M HNO3
+Fig. 6. Dependence of Nd(III) extraction at different HNO3 molarities on TDDGA
+concentration in toluene at 25 ± 0.5 C, [HNO3] = 1, 3 or 5 M.
+0.04
+0.1
+0.5
+0.09
+0.1
+1
+10
+60
+DLa (III)
+[TDDGA], M
+1M HNO3
+3M HNO3
+5M HNO3
+Fig. 5. Dependence of La(III) extraction at different HNO3 molarities on TDDGA
+concentration in toluene at 25 ± 0.5 C, [HNO3] = 1, 3 or 5 M.
+0.04
+0.1
+0.5
+0.1
+1
+10
+20
+DEu (III)
+[TDDGA]initial, (M)
+ 1M HNO3
+ 3M HNO3
+ 5M HNO3
+Fig. 7. Dependence of Eu(III) extraction at different HNO3 molarities on TDDGA
+concentration in toluene at 25 ± 0.5 C, [HNO3] = 1, 3 or 5 M.
+56
+58
+60
+62
+64
+66
+68
+70
+72
+10
+100
+1000
+DLn (III)
+Atomic number
+ TDDGA
+ TODGA
+Fig. 4. Distribution ratio of Ln(III) ions as a function of their atomic number.
+Organic phase is 0.12 M TODGA or 0.1 M TDDGA in n-dodecane; aqueous phase is
+1.5 M HNO3.
+Table 2
+Slope analysis values of La(III), Nd(III), and Eu(III) extracted with TDDGA in toluene at
+different HNO3 concentrations.
+Trivalent lanthanides
+HNO3, M
+1
+3
+5
+La(III)
+3.75
+3.56
+3.34
+Nd(III)
+3.90
+3.63
+3.20
+Eu(III)
+3.80
+3.60
+3.30
+22
+E.A. Mowafy, D. Mohamed / Separation and Puriﬁcation Technology 128 (2014) 18–24

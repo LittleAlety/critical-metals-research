@@ -1,0 +1,1090 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article xml:lang="EN" article-type="research-article" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">ACS Omega</journal-id><journal-id journal-id-type="iso-abbrev">ACS Omega</journal-id><journal-id journal-id-type="pmc-domain-id">3686</journal-id><journal-id journal-id-type="pmc-domain">acsomega</journal-id><journal-id journal-id-type="nlm-id">101691658</journal-id><journal-id journal-id-type="publisher-id">ao</journal-id><journal-title-group><journal-title>ACS Omega</journal-title></journal-title-group><issn pub-type="epub">2470-1343</issn><?publisher_abbrev acs?><publisher><publisher-name>American Chemical Society</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC11635462</article-id><article-id pub-id-type="pmcid-ver">PMC11635462.1</article-id><article-id pub-id-type="pmcaid">11635462</article-id><article-id pub-id-type="pmcaiid">11635462</article-id><article-id pub-id-type="pmid">39676934</article-id><article-id pub-id-type="doi">10.1021/acsomega.4c06426</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group><subject>Article</subject></subj-group></article-categories><title-group><article-title>Improving Americium/Curium
+Separation Factors in the
+AmSel Process through Symmetry Lowering of the Diglycolamide Extractant</article-title></title-group><contrib-group><contrib contrib-type="author" id="ath1"><contrib-id contrib-id-type="orcid" authenticated="true">https://orcid.org/0000-0002-7842-1409</contrib-id><name name-style="western"><surname>Kolesar</surname><given-names initials="F">Filip</given-names></name><xref rid="aff1" ref-type="aff">†</xref><xref rid="aff2" ref-type="aff">‡</xref></contrib><contrib contrib-type="author" corresp="yes" id="ath2"><contrib-id contrib-id-type="orcid" authenticated="true">https://orcid.org/0000-0002-7100-192X</contrib-id><name name-style="western"><surname>Van Hecke</surname><given-names initials="K">Karen</given-names></name><xref rid="cor1" ref-type="other">*</xref><xref rid="aff1" ref-type="aff">†</xref></contrib><contrib contrib-type="author" id="ath3"><name name-style="western"><surname>Verguts</surname><given-names initials="K">Ken</given-names></name><xref rid="aff1" ref-type="aff">†</xref></contrib><contrib contrib-type="author" id="ath4"><contrib-id contrib-id-type="orcid" authenticated="true">https://orcid.org/0000-0002-4373-0228</contrib-id><name name-style="western"><surname>Marie</surname><given-names initials="C">Cécile</given-names></name><xref rid="aff3" ref-type="aff">§</xref></contrib><contrib contrib-type="author" id="ath5"><contrib-id contrib-id-type="orcid" authenticated="true">https://orcid.org/0000-0003-3474-8474</contrib-id><name name-style="western"><surname>Berthon</surname><given-names initials="L">Laurence</given-names></name><xref rid="aff3" ref-type="aff">§</xref></contrib><contrib contrib-type="author" id="ath6"><contrib-id contrib-id-type="orcid" authenticated="true">https://orcid.org/0000-0003-4768-3606</contrib-id><name name-style="western"><surname>Binnemans</surname><given-names initials="K">Koen</given-names></name><xref rid="aff2" ref-type="aff">‡</xref></contrib><contrib contrib-type="author" id="ath7"><contrib-id contrib-id-type="orcid" authenticated="true">https://orcid.org/0000-0002-2695-1002</contrib-id><name name-style="western"><surname>Cardinaels</surname><given-names initials="T">Thomas</given-names></name><xref rid="aff1" ref-type="aff">†</xref><xref rid="aff2" ref-type="aff">‡</xref></contrib><aff id="aff1"><label>†</label>Institute
+for Nuclear Energy Technology, <institution>Belgian Nuclear
+Research Center (SCK CEN)</institution>, Boeretang 200, 2400 Mol, <country>Belgium</country></aff><aff id="aff2"><label>‡</label>Department
+of Chemistry, <institution>KU Leuven</institution>, Celestijnenlaan 200F, P.O. Box 2404, 3001 Leuven, <country>Belgium</country></aff><aff id="aff3"><label>§</label>CEA,
+DES, ISEC, DMRC, <institution>University of Montpellier</institution>, Marcoule, F-30207 Bagnols-sur-Cèze, <country>France</country></aff></contrib-group><author-notes><corresp id="cor1"><label>*</label>Email: <email>karen.van.hecke@sckcen.be</email>.</corresp></author-notes><pub-date pub-type="epub"><day>26</day><month>11</month><year>2024</year></pub-date><pub-date pub-type="collection"><day>10</day><month>12</month><year>2024</year></pub-date><volume>9</volume><issue>49</issue><issue-id pub-id-type="pmc-issue-id">476908</issue-id><fpage>48336</fpage><lpage>48349</lpage><history><date date-type="received"><day>11</day><month>07</month><year>2024</year></date><date date-type="accepted"><day>08</day><month>11</month><year>2024</year></date><date date-type="rev-recd"><day>06</day><month>11</month><year>2024</year></date></history><pub-history><event event-type="pmc-release"><date><day>26</day><month>11</month><year>2024</year></date></event><event event-type="pmc-live"><date><day>13</day><month>12</month><year>2024</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2024-12-17 16:25:16.470"><day>17</day><month>12</month><year>2024</year></date></event></pub-history><permissions><copyright-statement>© 2024 The Authors. Published by American Chemical Society</copyright-statement><copyright-year>2024</copyright-year><copyright-holder>The Authors</copyright-holder><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbyncndlicense">https://creativecommons.org/licenses/by-nc-nd/4.0/</ali:license_ref><license-p>Permits non-commercial access and re-use, provided that author attribution and integrity are maintained; but does not permit creation of adaptations or other derivative works (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by-nc-nd/4.0/">https://creativecommons.org/licenses/by-nc-nd/4.0/</ext-link>).</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="ao4c06426.pdf"><?pdf-name ao4c06426.pdf?><?pdf-size 2944676?><?pdf-md5 20a70a55a3cdd0cd80aa6da08073b103?><?pdf-image-server-status NEVER_LOAD?><?pdf-cloudpmc-urn urn:app:fe85/11635462/20a70a55a3cd/ao4c06426.pdf?></self-uri><abstract><p content-type="toc-graphic"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="ab-tgr1" position="float" orientation="portrait" xlink:href="ao4c06426_0013.jpg"><?image-name ao4c06426_0013.jpg?><?image-size 68784?><?image-md5 674ef3c0dc198a99f2b831f297814eda?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 492?><?image-original-width 992?><?image-scaled-height 328?><?image-scaled-width 661?><?image-cloudpmc-urn urn:cdn:blobs/fe85/11635462/674ef3c0dc19/ao4c06426_0013.jpg?><?thumb-name ao4c06426_0013.gif?><?thumb-size 13255?><?thumb-md5 33f414bae9183e5d703dcd0ddb2db767?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 161?><?thumb-cloudpmc-urn urn:cdn:blobs/fe85/11635462/33f414bae918/ao4c06426_0013.gif?></graphic></p><p>Partitioning and transmutation are important strategies
+for closing
+the nuclear fuel cycle. The diglycolamide extractant TODGA has played
+a major role in the development of solvent extraction processes for
+nuclear fuel reprocessing due to its good extraction performance,
+its hydrolytic and radiolytic stability, and its compliance with the
+CHON principle. However, due to drawbacks such as the tendency to
+form a third phase during extraction if no phase modifiers are used,
+continued research on diglycolamide-type extractants has led to the
+development of diglycolamides with decreased symmetry. In this study,
+it is shown that the recently developed diglycolamide, <italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>-diisopropyl-<italic toggle="yes">N</italic>′,<italic toggle="yes">N</italic>′-didodecyldiglycolamide (iPDdDGA), is a potential
+alternative to TODGA with improved separation between Am and Cm or
+the Ln. Using the AmSel system as a reference, the extraction kinetics,
+influence of the acid concentration, influence of the iPDdDGA concentration,
+and influence of temperature were evaluated. Slope analysis indicates
+similar average stoichiometries for iPDdDGA and TODGA complexes, but
+the extraction efficiency of iPDdDGA is orders of magnitude higher.
+The feasibility of selective americium stripping in combination with
+the hydrophilic sulfonated bis-triazinyl bipyridine SO<sub>3</sub>-Ph-BTBP complexant was demonstrated. Selective stripping of americium
+was found to be possible, and the use of iPDdDGA gave an unexpected
+improvement in Am/Cm separation, with SF<sub>Cm/Am</sub> values of
+up to 3.0. This represents a small but significant improvement compared
+to the 2.5 value typically found for TODGA, and it demonstrates the
+potential of this solvent extraction system to improve existing processes
+based on diglycolamide-type extractants.</p></abstract><funding-group><award-group><funding-source><institution-wrap><institution>FPS Economy</institution><institution-id institution-id-type="doi">NA</institution-id></institution-wrap></funding-source><award-id>NA</award-id></award-group></funding-group><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC-ND</meta-value></custom-meta><custom-meta><meta-name>document-id-old-9</meta-name><meta-value>ao4c06426</meta-value></custom-meta><custom-meta><meta-name>document-id-new-14</meta-name><meta-value>ao4c06426</meta-value></custom-meta><custom-meta><meta-name>ccc-price</meta-name><meta-value/></custom-meta></custom-meta-group></article-meta></front><body><sec id="sec1"><title>Introduction</title><p>Nuclear energy has become vital for world
+electricity supply, but
+dealing with the spent nuclear fuel is challenging. Particularly,
+the generation of long-lived minor actinides, which dominate long-term
+radiotoxicity and heat generation, poses a problem for the storage
+of spent nuclear fuel. In theory, implementation of a partitioning
+and transmutation (P&amp;T) strategy could reduce the time necessary
+for spent nuclear fuel to reach the radiotoxicity level of uranium
+ore from 250,000 years to less than 300 years.<sup><xref ref-type="bibr" rid="ref1">1</xref></sup> Additionally, the decrease in heat generation by performing full
+P&amp;T of uranium, plutonium, and the minor actinides could significantly
+decrease the footprint and construction cost of deep geological repositories.<sup><xref ref-type="bibr" rid="ref2">2</xref></sup> After removal of plutonium, uranium, and possibly
+neptunium from dissolved spent nuclear fuel, by the Plutonium Uranium
+Reduction EXtraction (PUREX) process, the leftover is a highly active
+raffinate comprising primarily the fission products and the minor
+actinides americium and curium.<sup><xref ref-type="bibr" rid="ref3">3</xref></sup> Further
+partitioning steps for the remaining minor actinides are still under
+development, with a particular focus on ensuring that the process
+is compliant with the CHON principle. Molecules that consist exclusively
+of carbon, hydrogen, oxygen, and nitrogen are preferred as extractants
+as they are completely incinerable, which minimizes the amount of
+solid waste left at the end of the partitioning process.<sup><xref ref-type="bibr" rid="ref4">4</xref></sup></p><p>A class of extractants called diglycolamides
+(DGAs) has attracted
+strong interest due to their superior properties compared to the previously
+studied extractants. These DGAs were originally developed by Sasaki
+et al.,<sup><xref ref-type="bibr" rid="ref5">5</xref></sup> who synthesized and tested a series
+of extractants. These DGAs had varying alkyl chains attached to the
+nitrogen atoms of the central molecular framework, ranging in length
+from <italic toggle="yes">n</italic>-propyl to <italic toggle="yes">n</italic>-decyl. Of the
+tested DGAs, <italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>′,<italic toggle="yes">N</italic>′-tetraoctyl-3-oxapentanediamide
+(TODGA) was found to be the most promising one, with good solubility
+in organic diluents while also yielding high distribution ratios for
+extraction of trivalent lanthanides and actinides.<sup><xref ref-type="bibr" rid="ref6">6</xref>−<xref ref-type="bibr" rid="ref8">8</xref></sup> Moreover, TODGA
+shows excellent hydrolytic and radiolytic stability.<sup><xref ref-type="bibr" rid="ref9">9</xref>−<xref ref-type="bibr" rid="ref14">14</xref></sup> Although TODGA has the tendency for third-phase formation, this
+third-phase formation can be prevented by adding <italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>-dihexyl octanamide (DHOA), tributyl phosphate
+(TBP), or 1-octanol as a modifier.<sup><xref ref-type="bibr" rid="ref7">7</xref>,<xref ref-type="bibr" rid="ref15">15</xref>,<xref ref-type="bibr" rid="ref16">16</xref></sup> However, a recurrent issue of TODGA is the coextraction
+of certain fission and corrosion products, among which are Zr, Mo,
+Pd, Sr, and Ru. To prevent this coextraction, the use of masking agents
+is required. A combination of oxalic acid and <italic toggle="yes">N</italic>-(2-hydroxyethyl)ethylenediamine-<italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>′,<italic toggle="yes">N</italic>′-triacetic
+acid (HEDTA), to prevent coextraction of Zr and Pd, respectively,
+has been demonstrated for both the DIAMEX<sup><xref ref-type="bibr" rid="ref17">17</xref></sup> and TODGA-TBP process.<sup><xref ref-type="bibr" rid="ref10">10</xref></sup> Alternatively, <italic toggle="yes">trans</italic>-1,2-diaminocyclohexane-<italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>′,<italic toggle="yes">N</italic>′-tetraacetic
+acid (CDTA) was also shown to be highly effective in suppressing both
+Zr and Pd coextraction for these two processes and was successfully
+demonstrated in combination with oxalic acid for the TODGA–octanol
+system.<sup><xref ref-type="bibr" rid="ref18">18</xref>,<xref ref-type="bibr" rid="ref19">19</xref></sup> The branched structural isomer <italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>′,<italic toggle="yes">N</italic>′-tetra-2-ethylhexyldiglycolamide (TEHDGA) is also promising
+for minor actinide partitioning. Fission product coextraction is decreased
+compared to TODGA due to its lower basicity, but it also shows lower
+extraction efficiencies for the trivalent actinides and lanthanides
+and a greater tendency for third-phase formation.<sup><xref ref-type="bibr" rid="ref20">20</xref></sup></p><p>A subclass of DGAs, containing two different alkyl
+(R, R′)
+groups on the opposing amidic nitrogen atoms, has been called “unsymmetrical”
+diglycolamides (UDGAs), although it must be noted that, strictly speaking,
+these DGAs are not unsymmetrical since their central frame has one
+mirror plane. Two types of UDGAs can be discerned: Type 1 UDGAs contain
+two identical alkyl chains on each nitrogen atom, but the two nitrogen
+atoms bear different alkyl chains.<sup><xref ref-type="bibr" rid="ref21">21</xref></sup> A
+general structure of this type is shown in <xref rid="tbl1" ref-type="other">Table <xref rid="tbl1" ref-type="other">1</xref></xref>. Type 2 UDGAs comprise two different alkyl
+chains on each nitrogen atom, but each of the two nitrogen atoms bears
+the same two alkyl chains. In order to avoid confusion, the following
+introduction will mainly focus on the literature of the Type 1 UDGAs,
+as this is the type to which the extractant studied in this work belongs.
+An overview of these DGA extractants can be found in <xref rid="tbl1" ref-type="other">Table <xref rid="tbl1" ref-type="other">1</xref></xref>. These were first synthesized
+and tested by Ravi et al. by combining the alkyl groups of both TEHDGA
+(2-ethylhexyl) and TODGA (octyl) to obtain <italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>-di-2-ethylhexyl-<italic toggle="yes">N</italic>′,<italic toggle="yes">N</italic>′-dioctyldiglycolamide (EHODGA), in an attempt to retain the
+beneficial properties of both DGAs.<sup><xref ref-type="bibr" rid="ref22">22</xref></sup> The
+combined EHODGA DGA showed Am extraction and third-phase behavior
+that was improved compared to TEHDGA but poorer than what was found
+for TODGA. Similarly to TODGA, EHODGA was found to completely extract
+Zr(IV) and Y(III) alongside the Ln(III) and An(III), but the distribution
+ratios of other fission products such as Sr(II), Cr(IV), Mo(VI), Pd(II),
+Ru(III), Ba(II), and Cd(II) were found to be much lower when extracted
+with EHODGA.<sup><xref ref-type="bibr" rid="ref23">23</xref></sup> Ln(III) and An(III) could
+be stripped from a loaded EHODGA organic with a 0.1 mol·L<sup>–1</sup> HNO<sub>3</sub> solution, although a crud-type precipitate
+was formed when the organic phase was loaded from a simulated high-level
+liquid waste solution, possibly due to fission product costripping.
+This necessitated the use of complexing agents. A stripping solution
+containing DTPA and citric acid at pH 3 was able to strip the Ln(III)
+and An(III) without crud formation.<sup><xref ref-type="bibr" rid="ref23">23</xref></sup></p><table-wrap id="tbl1" position="float" orientation="portrait"><label>Table 1</label><caption><title>Overview of DGAs with Varying Alkyl
+Chains</title></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="GRAPHIC-d14e326-autogenerated" position="float" orientation="portrait" xlink:href="ao4c06426_0012.jpg"><?image-name ao4c06426_0012.jpg?><?image-size 21979?><?image-md5 6e88e10e9ad0975a980b27b10464ec33?><?image-image-server-status NEVER_LOAD?><?image-original-height 293?><?image-original-width 750?><?image-scaled-height 293?><?image-scaled-width 750?><?image-cloudpmc-urn urn:cdn:blobs/fe85/11635462/6e88e10e9ad0/ao4c06426_0012.jpg?><?thumb-name ao4c06426_0012.gif?><?thumb-size 2778?><?thumb-md5 a15ec1ef28cdbf58ec53b1d7e9764225?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 78?><?thumb-scaled-width 200?><?thumb-cloudpmc-urn urn:cdn:blobs/fe85/11635462/a15ec1ef28cd/ao4c06426_0012.gif?></graphic><table frame="hsides" rules="groups" border="0"><colgroup span="1"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/></colgroup><thead><tr><th style="border:none;" align="center" colspan="1" rowspan="1">R<sub>1</sub></th><th style="border:none;" align="center" colspan="1" rowspan="1">R<sub>2</sub></th><th style="border:none;" align="center" colspan="1" rowspan="1">abbreviation<xref rid="t1fn1" ref-type="table-fn">a</xref></th><th style="border:none;" align="center" colspan="1" rowspan="1">name</th><th style="border:none;" align="center" colspan="1" rowspan="1">references</th></tr></thead><tbody><tr><td style="border:none;" align="left" colspan="1" rowspan="1">pyrrolidinyl</td><td style="border:none;" align="left" colspan="1" rowspan="1">octyl</td><td style="border:none;" align="left" colspan="1" rowspan="1">pyrODGA</td><td style="border:none;" align="left" colspan="1" rowspan="1"><italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>-pyrrolidinyl-<italic toggle="yes">N</italic>′,<italic toggle="yes">N</italic>′-dioctyldiglycolamide</td><td style="border:none;" align="left" colspan="1" rowspan="1">Tokheim<sup><xref ref-type="bibr" rid="ref28">28</xref></sup></td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">piperidinyl</td><td style="border:none;" align="left" colspan="1" rowspan="1">octyl</td><td style="border:none;" align="left" colspan="1" rowspan="1">pipODGA</td><td style="border:none;" align="left" colspan="1" rowspan="1"><italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>-piperidinyl-<italic toggle="yes">N</italic>′,<italic toggle="yes">N</italic>′-dioctyldiglycolamide</td><td style="border:none;" align="left" colspan="1" rowspan="1">Tokheim<sup><xref ref-type="bibr" rid="ref28">28</xref></sup></td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">morpholinyl</td><td style="border:none;" align="left" colspan="1" rowspan="1">octyl</td><td style="border:none;" align="left" colspan="1" rowspan="1">morODGA</td><td style="border:none;" align="left" colspan="1" rowspan="1"><italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>-morpholinyl-<italic toggle="yes">N</italic>′,<italic toggle="yes">N</italic>′-dioctyldiglycolamide</td><td style="border:none;" align="left" colspan="1" rowspan="1">Tokheim<sup><xref ref-type="bibr" rid="ref28">28</xref></sup></td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">methyl</td><td style="border:none;" align="left" colspan="1" rowspan="1">octyl</td><td style="border:none;" align="left" colspan="1" rowspan="1">MODGA</td><td style="border:none;" align="left" colspan="1" rowspan="1"><italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>-dimethyl-<italic toggle="yes">N</italic>′,<italic toggle="yes">N</italic>′-dioctyldiglycolamide</td><td style="border:none;" align="left" colspan="1" rowspan="1">Stamberga,<sup><xref ref-type="bibr" rid="ref29">29</xref></sup> Liu<sup><xref ref-type="bibr" rid="ref30">30</xref></sup></td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">hexyl</td><td style="border:none;" align="left" colspan="1" rowspan="1">octyl</td><td style="border:none;" align="left" colspan="1" rowspan="1">HODGA</td><td style="border:none;" align="left" colspan="1" rowspan="1"><italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>-dihexyl-<italic toggle="yes">N</italic>′,<italic toggle="yes">N</italic>′-dioctyldiglycolamide</td><td style="border:none;" align="left" colspan="1" rowspan="1">Ravi<sup><xref ref-type="bibr" rid="ref24">24</xref></sup></td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">2-ethylhexyl</td><td style="border:none;" align="left" colspan="1" rowspan="1">octyl</td><td style="border:none;" align="left" colspan="1" rowspan="1">EHODGA</td><td style="border:none;" align="left" colspan="1" rowspan="1"><italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>-di-2-ethylhexyl-<italic toggle="yes">N</italic>′,<italic toggle="yes">N</italic>′-dioctyldiglycolamide</td><td style="border:none;" align="left" colspan="1" rowspan="1">Ravi<sup><xref ref-type="bibr" rid="ref22">22</xref>,<xref ref-type="bibr" rid="ref28">28</xref></sup></td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">hexyl</td><td style="border:none;" align="left" colspan="1" rowspan="1">decyl</td><td style="border:none;" align="left" colspan="1" rowspan="1">HDDGA</td><td style="border:none;" align="left" colspan="1" rowspan="1"><italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>-dihexyl-<italic toggle="yes">N</italic>′,<italic toggle="yes">N</italic>′-didecyldiglycolamide</td><td style="border:none;" align="left" colspan="1" rowspan="1">Ravi,<sup><xref ref-type="bibr" rid="ref31">31</xref></sup> Mowafy<sup><xref ref-type="bibr" rid="ref28">28</xref>,<xref ref-type="bibr" rid="ref32">32</xref></sup></td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">octyl</td><td style="border:none;" align="left" colspan="1" rowspan="1">decyl</td><td style="border:none;" align="left" colspan="1" rowspan="1">ODDGA</td><td style="border:none;" align="left" colspan="1" rowspan="1"><italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>-dioctyl-<italic toggle="yes">N</italic>′,<italic toggle="yes">N</italic>′-didecyldiglycolamide</td><td style="border:none;" align="left" colspan="1" rowspan="1">Ravi<sup><xref ref-type="bibr" rid="ref24">24</xref>,<xref ref-type="bibr" rid="ref28">28</xref></sup></td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">ethyl</td><td style="border:none;" align="left" colspan="1" rowspan="1">dodecyl</td><td style="border:none;" align="left" colspan="1" rowspan="1">EDdDGA</td><td style="border:none;" align="left" colspan="1" rowspan="1"><italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>-diethyl-<italic toggle="yes">N</italic>′,<italic toggle="yes">N</italic>′-didodecyldiglycolamide</td><td style="border:none;" align="left" colspan="1" rowspan="1">Mossand<sup><xref ref-type="bibr" rid="ref21">21</xref>,<xref ref-type="bibr" rid="ref32">32</xref></sup></td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">isopropyl</td><td style="border:none;" align="left" colspan="1" rowspan="1">dodecyl</td><td style="border:none;" align="left" colspan="1" rowspan="1">iPDdDGA</td><td style="border:none;" align="left" colspan="1" rowspan="1"><italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>-diisopropyl-<italic toggle="yes">N</italic>′,<italic toggle="yes">N</italic>′-didodecyldiglycolamide</td><td style="border:none;" align="left" colspan="1" rowspan="1">Mossand<sup><xref ref-type="bibr" rid="ref21">21</xref></sup></td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">pyrrolidinyl</td><td style="border:none;" align="left" colspan="1" rowspan="1">dodecyl</td><td style="border:none;" align="left" colspan="1" rowspan="1">PyrrDdDGA</td><td style="border:none;" align="left" colspan="1" rowspan="1"><italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>-pyrrolidinyl-<italic toggle="yes">N</italic>′,<italic toggle="yes">N</italic>′-didodecyldiglycolamide</td><td style="border:none;" align="left" colspan="1" rowspan="1">Mossand<sup><xref ref-type="bibr" rid="ref21">21</xref></sup></td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">butyl</td><td style="border:none;" align="left" colspan="1" rowspan="1">dodecyl</td><td style="border:none;" align="left" colspan="1" rowspan="1">BDdDGA</td><td style="border:none;" align="left" colspan="1" rowspan="1"><italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>-dibutyl-<italic toggle="yes">N</italic>′,<italic toggle="yes">N</italic>′-didodecyldiglycolamide</td><td style="border:none;" align="left" colspan="1" rowspan="1">Ravi<sup><xref ref-type="bibr" rid="ref31">31</xref>,<xref ref-type="bibr" rid="ref33">33</xref></sup></td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">hexyl</td><td style="border:none;" align="left" colspan="1" rowspan="1">dodecyl</td><td style="border:none;" align="left" colspan="1" rowspan="1">HDdDGA</td><td style="border:none;" align="left" colspan="1" rowspan="1"><italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>-dihexyl-<italic toggle="yes">N</italic>′,<italic toggle="yes">N</italic>′-didodecyldiglycolamide</td><td style="border:none;" align="left" colspan="1" rowspan="1">Ravi<sup><xref ref-type="bibr" rid="ref33">33</xref></sup></td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">2-ethylhexyl</td><td style="border:none;" align="left" colspan="1" rowspan="1">dodecyl</td><td style="border:none;" align="left" colspan="1" rowspan="1">EHDdDGA</td><td style="border:none;" align="left" colspan="1" rowspan="1"><italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>-di-2-ethylhexyl-<italic toggle="yes">N</italic>′,<italic toggle="yes">N</italic>′-didodecyldiglycolamide</td><td style="border:none;" align="left" colspan="1" rowspan="1">Ravi<sup><xref ref-type="bibr" rid="ref34">34</xref></sup></td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">octyl</td><td style="border:none;" align="left" colspan="1" rowspan="1">dodecyl</td><td style="border:none;" align="left" colspan="1" rowspan="1">ODdDGA</td><td style="border:none;" align="left" colspan="1" rowspan="1"><italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>-dioctyl-<italic toggle="yes">N</italic>′,<italic toggle="yes">N</italic>′-didodecyldiglycolamide</td><td style="border:none;" align="left" colspan="1" rowspan="1">Ravi<sup><xref ref-type="bibr" rid="ref24">24</xref>,<xref ref-type="bibr" rid="ref33">33</xref></sup></td></tr><tr><td style="border:none;" align="left" colspan="1" rowspan="1">decyl</td><td style="border:none;" align="left" colspan="1" rowspan="1">dodecyl</td><td style="border:none;" align="left" colspan="1" rowspan="1">DDdDGA</td><td style="border:none;" align="left" colspan="1" rowspan="1"><italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>-didecyl-<italic toggle="yes">N</italic>′,<italic toggle="yes">N</italic>′-didodecldiglycolamide</td><td style="border:none;" align="left" colspan="1" rowspan="1">Ravi<sup><xref ref-type="bibr" rid="ref33">33</xref></sup></td></tr></tbody></table><table-wrap-foot><fn id="t1fn1"><label>a</label><p>Different abbreviations for these
+molecules might be found in the referenced literature. To avoid confusion,
+a single, consistent naming system was used throughout this work,
+where the smaller/branched alkyl chain is mentioned first.</p></fn></table-wrap-foot></table-wrap><p>In further studies, several DGAs with varying alkyl
+chains were
+synthesized and tested for minor actinide partitioning. One of these
+studies concerns the synthesis of <italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>-dihexyl-<italic toggle="yes">N</italic>′,<italic toggle="yes">N</italic>′-dioctyldiglycolamide
+(HODGA), <italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>-dioctyl-<italic toggle="yes">N</italic>′,<italic toggle="yes">N</italic>′-didecyldiglycolamide (ODDGA),
+and <italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>-dioctyl-<italic toggle="yes">N</italic>′,<italic toggle="yes">N</italic>′-didodecyldiglycolamide (ODdDGA)
+and their comparison with TODGA.<sup><xref ref-type="bibr" rid="ref24">24</xref></sup> Longer
+alkyl chains gave lower distribution ratios, as already reported by
+Sasaki for DGAs with four identical alkyl chains, and this is likely
+due to increased steric hindrance.<sup><xref ref-type="bibr" rid="ref5">5</xref></sup> Longer
+alkyl chain lengths also correlate with higher limiting organic concentrations
+(LOCs) for nitric acid, <italic toggle="yes">i.e.</italic>, the maximum concentration
+of nitric acid that can be loaded in the organic phase without third-phase
+formation. At 0.1 mol·L<sup>–1</sup> DGA, HODGA was shown
+to form a third phase at trace levels of Nd(III) in 3 mol·L<sup>–1</sup> HNO<sub>3</sub> solution, ODdDGA did not form a third
+phase until 105 mmol·L<sup>–1</sup> of Nd(III) in 5 mol·L<sup>–1</sup> HNO<sub>3</sub> was used.<sup><xref ref-type="bibr" rid="ref24">24</xref></sup> Third-phase formation is caused by poor solubility of polar acid–extractant
+or metal–extractant complexes in apolar diluents, such as <italic toggle="yes">n</italic>-dodecane, and is influenced by the C/O ratio in the molecular
+structure, as well as by the alkyl chain length, branching, and position
+of the branching in the extractant molecule.<sup><xref ref-type="bibr" rid="ref25">25</xref>−<xref ref-type="bibr" rid="ref27">27</xref></sup> However, elongating
+the DGA alkyl chains increases steric hindrance and lowers extraction
+efficiencies.<sup><xref ref-type="bibr" rid="ref35">35</xref></sup> Ravi et al. showed an alternative
+approach by decreasing the alkyl chain length on one side of the DGA
+and increasing the chain length on the other side to prevent third-phase
+formation while preserving a high extraction efficiency.<sup><xref ref-type="bibr" rid="ref31">31</xref></sup> This was demonstrated by synthesizing a series
+of DGA extractants with fixed dodecyl groups on one side and varying
+alkyl groups on the other side.<sup><xref ref-type="bibr" rid="ref33">33</xref></sup> Of these
+extractants, none showed third-phase formation when contacted with
+HNO<sub>3</sub> solutions up to 10 mol·L<sup>-1</sup>, showing
+that attaching dodecyl chains on one side of the DGA is an effective
+approach to preventing third-phase formation. Due to its ability to
+efficiently extract lanthanides and actinides from nitric acid medium
+without forming a third phase, ODdDGA was further investigated as
+a potential candidate for a modifier-free extraction system. Tests
+of modifier-free ODdDGA (0.1 mol·L<sup>–1</sup>) extractions
+from a simulated HLLW showed extraction behavior similar to that of
+TODGA-based solvents where <italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>-dihexyl-octanamide
+was used as a phase modifier. These tests showed quantitative extraction
+of Am(III), Ln(III), Y(III), and Zr(IV); low extraction of Sr(II),
+Pd(II), and Ru(III); marginal extraction of Ba(II), Ni(II), Mo(IV),
+and Fe(III); and negligible extraction of Co(II), Sb(II), Mn(II),
+and Cs(I).<sup><xref ref-type="bibr" rid="ref36">36</xref></sup> Based on ODdDGA, the “Single-cycle
+method for partitioning of Minor Actinide using completely incinerable
+ReagenTs” (SMART) system was developed.<sup><xref ref-type="bibr" rid="ref37">37</xref></sup> This system is able to separate Am(III) from HLLW in a
+single processing cycle using a solvent of 0.05 mol·L<sup>–1</sup> ODdDGA in <italic toggle="yes">n</italic>-dodecane, to which was added 0.2 mol·L<sup>–1</sup><italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>-di-2-ethylhexyldiglycolamic
+acid (HDEHDGA) to improve the An–Ln separation. The stripping
+solution consisted of 0.001 mol·L<sup>–1</sup> diethylenetriaminepentaacetic
+acid (DTPA) at pH 1.5.</p><p>Further indications that steric hindrance
+has a significant influence
+on extraction efficiencies were found in experiments with <italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>-di-2-ethylhexyl-<italic toggle="yes">N</italic>′,<italic toggle="yes">N</italic>′-didodecyldiglycolamide (EHDdDGA).<sup><xref ref-type="bibr" rid="ref34">34</xref></sup> The determined <italic toggle="yes">D</italic><sub>Am(III)</sub> values
+were lower than those for EHODGA and TODGA but higher than those for
+TEHDGA, and this can be explained by the degree of steric hindrance.
+Distribution ratios for Sr(II) were also found to be lower than those
+for EHODGA and TODGA and even lower than those for TEHDGA. Both ODdDGA
+and EHDdDGA were tested for their radiolytic stability to determine
+the influence of radiation on their extraction properties.<sup><xref ref-type="bibr" rid="ref38">38</xref>,<xref ref-type="bibr" rid="ref39">39</xref></sup> The DGAs were irradiated under static conditions, neat, dissolved
+in <italic toggle="yes">n</italic>-dodecane, or dissolved in <italic toggle="yes">n</italic>-dodecane after contact with 4 mol·L<sup>–1</sup> HNO<sub>3</sub>. Both DGAs showed decreasing distribution ratios for Am(III)
+with an increase in absorbed doses, similarly to what was found for
+TODGA. For an absorbed dose of 500 kGy, ODdDGA in <italic toggle="yes">n</italic>-dodecane showed a <italic toggle="yes">D</italic><sub>Am(III)</sub> of 97, TODGA
+showed a <italic toggle="yes">D</italic><sub>Am(III)</sub> of 62, and EHDdDGA showed
+a <italic toggle="yes">D</italic><sub>Am(III)</sub> of 55. Stripping of Am(III)
+with 0.1 mol·L<sup>–1</sup> of HNO<sub>3</sub> was quantitative
+for both DGAs, showing that degradation products do not interfere
+with the stripping of Am. Overall, assuming the implementation of
+an appropriate solvent management strategy, both extractants were
+shown to be robust enough to be used for Am extraction from HLLW.</p><p>Although many DGAs with varying alkyl chains have already been
+synthesized and tested for An(III) and Ln(III) extraction, only a
+few of these were tested for selective Am(III) separation. Chapron
+synthesized a series of short-chained DGAs and evaluated them for
+their applicability in Am/Cm separation processes.<sup><xref ref-type="bibr" rid="ref40">40</xref></sup> Comparison of <italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>′,<italic toggle="yes">N</italic>′-tetra-<italic toggle="yes">n</italic>-butyldiglycolamide (T<italic toggle="yes">n</italic>BDGA), <italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>′,<italic toggle="yes">N</italic>′-tetra-<italic toggle="yes">iso</italic>-butyldiglycolamide (T<italic toggle="yes">i</italic>BDGA), and <italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>′,<italic toggle="yes">N</italic>′-tetra-<italic toggle="yes">sec</italic>-butyldiglycolamide (T<italic toggle="yes">s</italic>BDGA) showed a decrease in
+Cm/Am selectivity when the branching and therefore steric hindrance
+increased. All of the extractants showed improved distribution ratios
+for the lanthanides when compared to TODGA, but while T<italic toggle="yes">n</italic>BDGA and T<italic toggle="yes">i</italic>BDGA showed some selectivity toward the
+heavier lanthanides, the selectivity of T<italic toggle="yes">s</italic>PDGA was
+poor.<sup><xref ref-type="bibr" rid="ref41">41</xref></sup> The DGAs <italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>′-dimethyl-<italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>′-di-<italic toggle="yes">n</italic>-propyldiglycolamide (MPDGA) and <italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>′-dimethyl-<italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>′-di-<italic toggle="yes">iso</italic>-propyldiglycolamide
+(M<italic toggle="yes">i</italic>PDGA) showed a similar trend of lower selectivity
+with increasing steric hindrance, although both performed worse than
+TEDGA.<sup><xref ref-type="bibr" rid="ref40">40</xref></sup> In a separate study, the DGAs <italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>-diethyl-<italic toggle="yes">N</italic>′,<italic toggle="yes">N</italic>′-didodecyldiglycolamide (EDdDGA), <italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>-diisopropyl-<italic toggle="yes">N</italic>′,<italic toggle="yes">N</italic>′-didodecyldiglycolamide (iPDdDGA), and <italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>-pyrrolidinyl-<italic toggle="yes">N</italic>′,<italic toggle="yes">N</italic>′-didodecyldiglycolamide (PyrrDdDGA) (see <xref rid="fig1" ref-type="fig">Figure <xref rid="fig1" ref-type="fig">1</xref></xref>) were synthesized<sup><xref ref-type="bibr" rid="ref21">21</xref></sup> and tested<sup><xref ref-type="bibr" rid="ref42">42</xref></sup> for
+selective americium partitioning. EDdDGA and iPDdDGA showed significantly
+higher distribution ratios for Ln(III) extraction than did TODGA,
+while PyrrDdDGA had poorer Ln(III) extraction. However, all three
+DGAs showed high distribution ratios for both Am(III) and Cm(III).
+Stripping from an organic phase containing 0.1 mol·L<sup>–1</sup> DGA dissolved in TPH (tetrapropylene hydrogenated, an industrial
+apolar solvent which is a mixture of various alkanes) + 10%<sub>Vol</sub> 1-octanol with 2.5 mmol·L<sup>–1</sup><italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>′<italic toggle="yes">N</italic>′-tetrakis[(6-carboxypyridin-2-yl)methyl]ethylenediamine
+(TPAEN) in 0.1 mol·L<sup>–1</sup> HNO<sub>3</sub> resulted
+in distribution ratios that were too high for efficient americium
+stripping from EDdDGA or PyrrDdDGA. iPDdDGA, on the other hand, showed
+promising results for this system, with data suggesting an unexpected
+improvement in the Am/Cm separation factor. This improvement in the
+separation factor could make iPDdDGA an interesting alternative for
+TODGA, with the potential to improve Am selectivity in processes currently
+using TODGA as an extractant. However, experimental data on the extractant
+behavior are lacking at the moment.</p><fig id="fig1" position="float" orientation="portrait"><label>Figure 1</label><caption><p>Structures of DGAs synthesized by Mossand:
+(a) EDdDGA, (b) iPDdDGA,
+and (c) PyrrDdDGA.<sup><xref ref-type="bibr" rid="ref21">21</xref></sup></p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr1" position="float" orientation="portrait" xlink:href="ao4c06426_0001.jpg"><?image-name ao4c06426_0001.jpg?><?image-size 73406?><?image-md5 97a21f8ce9ca21b83058a965d77859f3?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 1716?><?image-original-width 1984?><?image-scaled-height 686?><?image-scaled-width 793?><?image-cloudpmc-urn urn:cdn:blobs/fe85/11635462/97a21f8ce9ca/ao4c06426_0001.jpg?><?thumb-name ao4c06426_0001.gif?><?thumb-size 10244?><?thumb-md5 5893f32a90662951e786af5ec0009b0a?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 86?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/fe85/11635462/5893f32a9066/ao4c06426_0001.gif?></graphic></fig><p>In this work, the AmSel (Americium Selective extraction)
+process
+developed by Wagner et al. was chosen as a reference system.<sup><xref ref-type="bibr" rid="ref43">43</xref></sup> This process consists of two stages: an initial
+extraction stage during which Am(III), Cm(III), and the Ln(III) are
+coextracted to the organic phase, followed by a stripping stage where
+Am(III) is selectively stripped. These two stages are schematically
+represented in <xref rid="fig2" ref-type="fig">Figure <xref rid="fig2" ref-type="fig">2</xref></xref>. During the extraction stage, TODGA is used to achieve the extraction,
+and the selective stripping of Am is achieved with the hydrophilic
+bis-triazinyl bipyridine 3,3′,3″,3‴-([2,2′-bipyridine]-6,6′-diylbis(1,2,4-triazine-3,5,6-triyl))tetrabenzenesulfonate
+(SO<sub>3</sub>-Ph-BTBP) ligand. The separation is achieved through
+reverse selectivity of the two complexing agents, as the hard O donor
+atoms of TODGA prefer to bind the trivalent lanthanide ions, whereas
+the softer N-donor atoms of BTBP prefer to bind to the trivalent actinide
+ions. Separation of Am(III) from Cm(III) is possible due to a slight
+difference in ionic radii. The main benefits of this process are its
+performance in acidic conditions and its capability of extracting
+Am(III) without the need of additional buffers, ligands, or salting
+out agents that might complicate the process. However, the process
+is hampered by a low, but still workable, Cm(III)/Am(III) separation
+factor of ca. 2.5, as well as the presence of sulfur that complicates
+waste treatment. This work aims to thoroughly examine iPDdDGA as a
+selective extractant for Am with regards to Cm and the lanthanides
+and evaluate its usability within the AmSel system. To assess the
+properties of iPDdDGA, it was used instead of TODGA in combination
+with SO<sub>3</sub>-Ph-BTBP. The influence of various factors on both
+extraction and stripping steps was evaluated. The behavior of the
+fission products and a study of the third-phase formation are outside
+the scope of this study but remain important topics of research to
+ensure the viability of iPDdDGA as a replacement for TODGA.</p><fig id="fig2" position="float" orientation="portrait"><label>Figure 2</label><caption><p>Simplified
+scheme of the AmSel process.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr2" position="float" orientation="portrait" xlink:href="ao4c06426_0002.jpg"><?image-name ao4c06426_0002.jpg?><?image-size 66070?><?image-md5 20b70b4a8f612d822e4b0339febe9a04?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 556?><?image-original-width 1334?><?image-scaled-height 278?><?image-scaled-width 667?><?image-cloudpmc-urn urn:cdn:blobs/fe85/11635462/20b70b4a8f61/ao4c06426_0002.jpg?><?thumb-name ao4c06426_0002.gif?><?thumb-size 12846?><?thumb-md5 94074bae199d8dedad0fc4bcf54e3f32?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 191?><?thumb-cloudpmc-urn urn:cdn:blobs/fe85/11635462/94074bae199d/ao4c06426_0002.gif?></graphic></fig></sec><sec id="sec2"><title>Experimental Section</title><sec id="sec2.1"><title>Chemicals</title><p>HNO<sub>3</sub> solutions were prepared by
+diluting 69% trace metal grade HNO<sub>3</sub>, acquired from Fischer
+Chemicals (Seastar Chemicals Inc.), with Milli-Q grade water. Y(NO<sub>3</sub>)<sub>3</sub>·6H<sub>2</sub>O (purity 99.9%), Ce(NO<sub>3</sub>)<sub>3</sub>·6H<sub>2</sub>O (purity 99.9%), Pr(NO<sub>3</sub>)<sub>3</sub>·6H<sub>2</sub>O (purity 99.9%), Nd(NO<sub>3</sub>)<sub>3</sub>·6H<sub>2</sub>O (purity 99.9%), and Sm(NO<sub>3</sub>)<sub>3</sub>·6H<sub>2</sub>O (purity 99.9%) were obtained
+from Strem Chemicals (Kehl, Germany). La(NO<sub>3</sub>)<sub>3</sub>·6H<sub>2</sub>O (purity 99.0%) was procured from Fluka (Seelze,
+Germany). Eu(NO<sub>3</sub>)<sub>3</sub>·6H<sub>2</sub>O (purity
+99.99%) and Gd(NO<sub>3</sub>)<sub>3</sub>·6H<sub>2</sub>O (purity
+99.9%) were acquired from Alfa Aesar GmbH (Karlsruhe, Germany). Dy(NO<sub>3</sub>)<sub>3</sub>·6H<sub>2</sub>O (purity 99.9%) and Yb(NO<sub>3</sub>)<sub>3</sub>·5H<sub>2</sub>O (purity 99.9%) were obtained
+from Sigma-Aldrich (Steinheim, Germany). First, a solution containing
+10<sup>–2</sup> mol·L<sup>–1</sup> Ln(III) was
+prepared by dissolving weighed amounts of each salt in 0.1 mol·L<sup>–1</sup> HNO<sub>3</sub> solution. This solution was then
+diluted 1:100 to obtain a stock solution containing 10<sup>–4</sup> mol·L<sup>–1</sup> of each lanthanide (10<sup>–3</sup> mol·L<sup>–1</sup> total concentration) at the targeted
+HNO<sub>3</sub> concentration. The HNO<sub>3</sub> concentration was
+then verified by titration with 0.05 mol·L<sup>–1</sup> NaOH in a MT Titrator Excellence T5 autotitrator. Yb(III) was added
+as a representative ion to study the behavior of heavier lanthanides.</p><p>The new DGA extractant, iPDdDGA (min 99% purity by HPLC), was synthesized
+by DIVERCHIM CDMO according to a previously described method.<sup><xref ref-type="bibr" rid="ref21">21</xref></sup> ReagentPlus grade <italic toggle="yes">n</italic>-dodecane
+and ACS grade 1-octanol were obtained from Sigma-Aldrich (Steinheim,
+Germany). SO<sub>3</sub>-Ph-BTBP in free acid form (min 98% purity
+by HPLC) and TODGA (min 99% purity by HPLC) were purchased from Technocomm
+Ltd. (Edinburgh, UK).</p><p>Organic phases were prepared by dissolving
+a weighed amount of
+DGA in a diluent consisting of 10%<sub>Vol</sub> 1-octanol in <italic toggle="yes">n</italic>-dodecane. 1-Octanol was added as a phase modifier to prevent
+third-phase formation, a known phenomenon for DGA extraction at elevated
+HNO<sub>3</sub> concentrations.<sup><xref ref-type="bibr" rid="ref44">44</xref></sup> A higher
+modifier concentration was chosen to ensure no third-phase formation
+occurs during the experiment, as LOC data on iPDdDGA extractions was
+unknown. Stripping solutions were prepared by dissolving a weighed
+amount of SO<sub>3</sub>-Ph-BTBP in HNO<sub>3</sub> solution.</p><p><sup>152</sup>Eu tracer (radionuclide purity &gt;99%) and <sup>244</sup>Cm tracer (radionuclide purity &gt;99.9%) dissolved in 1 mol·L<sup>–1</sup> HNO<sub>3</sub> solution were obtained from Eckert
+and Ziegler Nuclitec GmbH (Braunschweig, Germany), and <sup>241</sup>Am radiotracer in 1 mol·L<sup>–1</sup> HNO<sub>3</sub> solution (radionuclide purity &gt;99%) was available from the legacy
+stocks of SCK CEN. Stock solutions were spiked with ca. 3 kBq/mL of
+radiotracer before extraction experiments. Due to the hazards associated
+with radioactivity, these tracers must be handled with care in facilities
+designed to safely handle such materials.</p></sec></sec><sec id="sec3"><title>Methods</title><p>Extractions were performed by combining equal
+parts of aqueous
+and organic phases (A/O = 1) in a 4 mL glass vial and shaking them
+in a TMS-200 Thermoshaker at 1900 rpm. Extractions were typically
+performed with an aqueous Ln(III) stock solution containing radiotracers
+in 3 mol·L<sup>–1</sup> HNO<sub>3</sub> and an organic
+solution consisting of 0.1 mol·L<sup>–1</sup> iPDdDGA
+dissolved in 10%<sub>Vol</sub> 1-octanol in <italic toggle="yes">n</italic>-dodecane,
+which has been twice pre-equilibrated with the relevant concentration
+of HNO<sub>3</sub>. When stripping was performed, a loaded organic
+phase was typically in contact with an aqueous solution of 2.5 mmol·L<sup>–1</sup> SO<sub>3</sub>-Ph-BTBP in 0.1 mol·L<sup>–1</sup> HNO<sub>3</sub>. Unless stated otherwise, the samples were shaken
+for 15 min at a fixed temperature of 20 °C controlled by an RC10
+VWR digital chiller. Prior to shaking, the vial caps were wrapped
+in Parafilm laboratory film to prevent any leaks during shaking. After
+shaking, the phases were separated by centrifuging the samples for
+3 min at 4000 rpm in a Medifuge centrifuge. When the two phases were
+fully separated, they were pipetted into separate vials with Eppendorf
+Research Plus pipettes.</p><p>A select number of extractions were
+performed twice: once with
+the addition of radiotracers and once without. Radioactive samples
+were analyzed by γ and α spectroscopy, and nonradioactive
+samples were analyzed with ICP–MS. γ spectroscopy was
+used to determine <sup>241</sup>Am and <sup>152</sup>Eu activities,
+and α spectroscopy was used to determine <sup>241</sup>Am and <sup>244</sup>Cm activities. ICP–MS was used to measure the concentrations
+of the Ln(III). HNO<sub>3</sub> concentrations were determined through
+potentiometric titration of inactive samples diluted in Milli-Q water
+with 0.05 mol·L<sup>–1</sup> NaOH in a MT Titrator Excellence
+T5 autotitrator. Organic phases were titrated with the addition of
+an equal volume of a 10% Triton-X solution.</p><p>The distribution
+ratio (<italic toggle="yes">D</italic>) of an element was calculated
+as the ratio between its (activity) concentration in the organic phase
+and its (activity) concentration in the aqueous phase. Except for
+kinetic experiments, distribution ratios were calculated at equilibrium.
+The formula is represented in <xref rid="eq1" ref-type="disp-formula">eq <xref rid="eq1" ref-type="disp-formula">1</xref></xref>.<disp-formula id="eq1"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" orientation="portrait" xlink:href="ao4c06426_m001.jpg"><?image-name ao4c06426_m001.jpg?><?image-size 1417?><?image-md5 3ba57a22b750aef64ab6a59bc126ab1b?><?image-image-server-status NEVER_LOAD?><?image-original-height 38?><?image-original-width 71?><?image-scaled-height 38?><?image-scaled-width 71?><?image-cloudpmc-urn urn:cdn:blobs/fe85/11635462/3ba57a22b750/ao4c06426_m001.jpg?><?thumb-name ao4c06426_m001.gif?><?thumb-size 3425?><?thumb-md5 6cefc84f90dfc90f622dae4bd9dd9db3?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 149?><?thumb-cloudpmc-urn urn:cdn:blobs/fe85/11635462/6cefc84f90df/ao4c06426_m001.gif?></graphic><label>1</label></disp-formula></p><p>For the stripping experiments, samples
+were analyzed with ICP–MS.
+As the strong extraction properties of iPDdDGA prevented back-extractions
+from the organic phase, leading to poor mass balances, only aqueous
+phases were measured. The organic concentrations were then calculated
+from the initial concentration ([M]<sub>aq,init</sub>), the equilibrium
+concentration in the aqueous phase after extraction ([M]<sub>aq,eq,extr</sub>) and the equilibrium concentration in the aqueous phase after stripping
+([M]<sub>aq,eq,strip</sub>). The formula for the distribution ratio
+for phases with equal volumes is shown in <xref rid="eq2" ref-type="disp-formula">eq <xref rid="eq2" ref-type="disp-formula">2</xref></xref>. As the loaded organic phase was always prepared
+by extraction from 3 mol·L<sup>–1</sup> HNO<sub>3</sub>, and extraction is quantitative for all of the measured elements
+at this concentration, [M]<sub>aq,eq,extr</sub> was below the limit
+of detection and was negligible.<disp-formula id="eq2"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" orientation="portrait" xlink:href="ao4c06426_m002.jpg"><?image-name ao4c06426_m002.jpg?><?image-size 3216?><?image-md5 926591cc6c76c4ac0942dba76e3e3ce1?><?image-image-server-status NEVER_LOAD?><?image-original-height 39?><?image-original-width 229?><?image-scaled-height 39?><?image-scaled-width 229?><?image-cloudpmc-urn urn:cdn:blobs/fe85/11635462/926591cc6c76/ao4c06426_m002.jpg?><?thumb-name ao4c06426_m002.gif?><?thumb-size 2466?><?thumb-md5 7fae7e4992551f81457d7e9ff41844c2?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 34?><?thumb-scaled-width 200?><?thumb-cloudpmc-urn urn:cdn:blobs/fe85/11635462/7fae7e499255/ao4c06426_m002.gif?></graphic><label>2</label></disp-formula></p><p>The separation factor between the two
+elements was calculated as
+the ratio of their distribution ratios. To obtain a value larger than
+1, the higher distribution ratio was always taken as the numerator.
+The separation factor between Cm and Am was always calculated with
+α spectroscopy data, and the separation factor between Eu and
+Am was always calculated with γ spectroscopy data. The formula
+is represented in <xref rid="eq3" ref-type="disp-formula">eq <xref rid="eq3" ref-type="disp-formula">3</xref></xref><disp-formula id="eq3"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" orientation="portrait" xlink:href="ao4c06426_m003.jpg"><?image-name ao4c06426_m003.jpg?><?image-size 1038?><?image-md5 1bc0c0f42a82a2d233a3857e365741d0?><?image-image-server-status NEVER_LOAD?><?image-original-height 37?><?image-original-width 54?><?image-scaled-height 37?><?image-scaled-width 54?><?image-cloudpmc-urn urn:cdn:blobs/fe85/11635462/1bc0c0f42a82/ao4c06426_m003.jpg?><?thumb-name ao4c06426_m003.gif?><?thumb-size 455?><?thumb-md5 89c3eaa799a7dba5b49721441b84d0b5?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 37?><?thumb-scaled-width 54?><?thumb-cloudpmc-urn urn:cdn:blobs/fe85/11635462/89c3eaa799a7/ao4c06426_m003.gif?></graphic><label>3</label></disp-formula></p><sec id="sec3.1"><title>Inductively Coupled Plasma Mass Spectrometry</title><p>Nonradioactive
+aqueous samples were analyzed using ICP–MS. The samples were
+measured with a Thermo Fisher Scientific X2 series II instrument.
+Samples were diluted 1:100 with a 2% HNO<sub>3</sub> solution. The
+maximum uncertainty on the measurements is 6% (2σ).</p></sec><sec id="sec3.2"><title>γ Spectroscopy</title><p>Active samples were analyzed by
+using γ spectroscopy to determine the distribution of <sup>241</sup>Am and <sup>152</sup>Eu. Both aqueous and organic phases were analyzed.
+Equal volumes of sample solution were pipetted into preweighed vials
+and weighed afterward to determine the net mass of the samples. The
+samples were analyzed with a Canberra high-performance germanium detector
+(model: GC2520) equipped with a DSA-1000 multichannel analyzer. The
+data was interpreted with Genie2000 software. The samples were measured
+until the <sup>241</sup>Am peak (at 59.5 keV) and <sup>152</sup>Eu
+peak (at 121.8 keV) showed at least 10,000 counts. When this is the
+case, the relative counting uncertainty of the corrected net peak
+area is below 1%.<sup><xref ref-type="bibr" rid="ref45">45</xref></sup> Samples that showed
+very low activity were measured overnight. The activities were used
+to confirm that the deviation on the activity balance was within 8%.</p></sec><sec id="sec3.3"><title>α Spectroscopy</title><p>Active samples were analyzed using
+α spectroscopy to determine the distribution of <sup>241</sup>Am and <sup>244</sup>Cm. Both aqueous and organic phases were analyzed.
+Thin-layer α samples were prepared on C-1S stainless steel planchets
+with a diameter of 20 mm acquired from GA-MA and Associates, Inc.,
+Florida, USA. Samples with high activity or SO<sub>3</sub>-Ph-BTBP
+concentration were diluted prior to sample preparation. Aqueous samples
+were diluted with a 1 mol·L<sup>–1</sup> HNO<sub>3</sub> solution, and organic samples were diluted with <italic toggle="yes">n</italic>-dodecane. 10 μL of aqueous phase or 2 μL of organic
+phase was pipetted onto the planchets. The exact mass of the sample
+was determined by weighing the planchets before and after pipetting.
+For aqueous samples, after the sample was deposited on the planchet,
+1 drop of 1 mol·L<sup>–1</sup> HNO<sub>3</sub> solution
+and 1 drop of 25% NH<sub>4</sub>NO<sub>3</sub> solution were added
+to obtain a more uniform spreading of the sample on the planchet.
+Afterward, the deposited liquid was evaporated under an infrared lamp
+and burned with a gas torch to fix the samples. The planchets were
+measured using a Canberra Alpha Analyst spectrometer equipped with
+passivated implanted planar silicon (PIPS) detectors. The data was
+interpreted with Canberra Apex Alpha software. The area under <sup>241</sup>Am peaks (at 5.485 MeV) and <sup>244</sup>Cm peaks (at 5.805
+MeV) was measured and used to determine their activities in the samples.</p></sec></sec><sec id="sec4"><title>Results and Discussion</title><sec id="sec4.1"><title>Kinetics of Extraction</title><p>To investigate the kinetics
+of An(III) and Ln(III) extraction with iPDdDGA, a number of identical
+samples were shaken for various periods of time. All samples contained
+an organic phase consisting of 0.1 or 0.005 mol·L<sup>–1</sup> iPDdDGA dissolved in 10%<sub>Vol</sub> 1-octanol in <italic toggle="yes">n</italic>-dodecane and an aqueous phase consisting of Ln(III) stock solution
++ radiotracer in 3 mol·L<sup>–1</sup> HNO<sub>3</sub>.
+The samples were shaken for 5, 10, 30, or 60 min at 1900 rpm, after
+which the phases were separated and analyzed. A concentration of 0.1
+mol·L<sup>–1</sup> of iPDdDGA was initially chosen to
+enable comparison with literature data on extractions with DGAs. With
+an iPDdDGA concentration of 0.1 mol·L<sup>–1</sup>, very
+fast extraction kinetics and very efficient extraction were observed.
+After only 2 min of shaking at 1900 rpm, activities in the aqueous
+phases fell below the limit of detection, indicating distribution
+ratios of at least 1000. Therefore, the experiment was repeated with
+a lower iPDdDGA concentration of 0.005 mol·L<sup>–1</sup>, and the results are presented in <xref rid="fig3" ref-type="fig">Figure <xref rid="fig3" ref-type="fig">3</xref></xref>.</p><fig id="fig3" position="float" orientation="portrait"><label>Figure 3</label><caption><p>Distribution ratios as a function of mixing
+time with iPDdDGA.
+Aq: 10<sup>–3</sup> mol·L<sup>–1</sup> Ln + 3 kBq/mL <sup>152</sup>Eu, <sup>241</sup>Am, and <sup>244</sup>Cm radiotracers
+in 3 mol·L<sup>–1</sup> HNO<sub>3</sub>. Org: 0.005 mol·L<sup>–1</sup> iPDdDGA dissolved in 10%<sub>Vol</sub> 1-octanol
+in <italic toggle="yes">n</italic>-dodecane, 2× pre-equilibrated with 3 mol·L<sup>–1</sup> HNO<sub>3</sub>. A/O: 1, 1900 rpm, 20 °C.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr3" position="float" orientation="portrait" xlink:href="ao4c06426_0003.jpg"><?image-name ao4c06426_0003.jpg?><?image-size 74459?><?image-md5 ea711d6f0cf022427176c56a85559ab2?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 702?><?image-original-width 918?><?image-scaled-height 468?><?image-scaled-width 612?><?image-cloudpmc-urn urn:cdn:blobs/fe85/11635462/ea711d6f0cf0/ao4c06426_0003.jpg?><?thumb-name ao4c06426_0003.gif?><?thumb-size 12956?><?thumb-md5 3fb4a128222a9f9bbf37be55856ff1b4?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 104?><?thumb-cloudpmc-urn urn:cdn:blobs/fe85/11635462/3fb4a128222a/ao4c06426_0003.gif?></graphic></fig><p>When the extraction was performed with 0.005 mol·L<sup>–1</sup> of iPDdDGA, equilibrium is attained within 5 min
+of shaking for
+Am, Cm, and Eu. This is a shaking time similar to what was found sufficient
+to reach equilibrium with TODGA and TEHDGA, although these studies
+were performed with significantly higher concentrations (0.1 mol·L<sup>–1</sup>) of DGA and no phase modifier.<sup><xref ref-type="bibr" rid="ref46">46</xref>,<xref ref-type="bibr" rid="ref47">47</xref></sup> The viscosity of the organic solvent, which increases with higher
+extractant and phase modifier concentrations, must also be taken into
+account as this can affect the extraction kinetics.<sup><xref ref-type="bibr" rid="ref48">48</xref></sup> Separation factors show stable values in the 1.7–1.8
+range after an initial increase, an improvement of the 1.6 factor
+reported for TODGA, despite the lower DGA concentration used in this
+extraction.<sup><xref ref-type="bibr" rid="ref43">43</xref>,<xref ref-type="bibr" rid="ref49">49</xref>,<xref ref-type="bibr" rid="ref50">50</xref></sup> To ensure equilibrium was reached in subsequent experiments, a shaking
+time of 15 min was used. Nevertheless, extractions with 0.1 mol·L<sup>–1</sup> showed kinetics sufficiently fast for the use of
+iPDdDGA in a continuous process.</p></sec><sec id="sec4.2"><title>Extraction of HNO<sub>3</sub> by iPDdDGA</title><p>DGAs are known
+to extract HNO<sub>3</sub>, especially at higher nitric acid concentrations,
+and this is a result of the presence of the basic C=O groups.<sup><xref ref-type="bibr" rid="ref51">51</xref></sup> The extraction of nitric acid by DGAs can be
+described as an equilibrium reaction, which is represented in <xref rid="sch1" ref-type="scheme">Scheme <xref rid="sch1" ref-type="scheme">1</xref></xref>. This shows that
+the amount of extracted HNO<sub>3</sub> depends on both the initial
+HNO<sub>3</sub> and DGA concentrations. As stripping is usually performed
+at lower HNO<sub>3</sub> concentrations than extraction, the equilibrium
+shifts toward the left of the equation, and part of the extracted
+HNO<sub>3</sub> is stripped alongside the metal species. This can
+alter stripping conditions and have an impact on the distribution
+ratio of stripped metals, usually requiring the addition of acid scrubbing
+steps prior to metal stripping when the process is scaled up. As separation
+of americium from curium is typically only feasible in a small window
+of carefully selected variables, it is very important to understand
+the behavior of nitric acid. By using slope analysis, both Ansari
+et al. and Mowafy et al. observed the presence of 1:1 HNO<sub>3</sub>·TODGA adducts, although at higher nitric acid concentration,
+2:1 adducts are observed.<sup><xref ref-type="bibr" rid="ref6">6</xref>,<xref ref-type="bibr" rid="ref7">7</xref>,<xref ref-type="bibr" rid="ref51">51</xref>,<xref ref-type="bibr" rid="ref52">52</xref></sup> The formation of 1:1 adducts
+was also found for the DGAs with varying alkyl chain lengths.<sup><xref ref-type="bibr" rid="ref22">22</xref>,<xref ref-type="bibr" rid="ref24">24</xref>,<xref ref-type="bibr" rid="ref32">32</xref></sup> The influence of the phase modifier
+on the extraction of HNO<sub>3</sub> should also not be underestimated.
+To prevent third-phase formation in this study, a solvent is used
+that contains 10%<sub>Vol</sub> of 1-octanol in addition to <italic toggle="yes">n</italic>-dodecane. Higher alcohols (R–OH) such as 1-hexanol,
+1-octanol, and 1-decanol were found to extract a significant amount
+of nitric acid, even without the addition of other extractants.<sup><xref ref-type="bibr" rid="ref53">53</xref></sup> Most often, HNO<sub>3</sub> is not extracted
+as a pure DGA or 1-octanol adduct but as a mixed complex.<sup><xref ref-type="bibr" rid="ref52">52</xref></sup> Synergistic effects may therefore cause a higher
+uptake of nitric acid than would be expected from the extraction behavior
+of DGAs or 1-octanol individually. The mechanism of acid extraction
+by DGAs was shown not to be molecular. Instead, DGAs like TODGA are
+organized into so-called reverse-phase micelles, whereby an aqueous
+core, with or without HNO<sub>3</sub>, is surrounded by the basic
+C=O groups of the DGAs, while the hydrophobic alkyl chains
+are pointed outward.<sup><xref ref-type="bibr" rid="ref44">44</xref>,<xref ref-type="bibr" rid="ref54">54</xref></sup> This aggregation was found to
+be driven by the water and acid extraction. Particularly, the formation
+of tetrameric TODGA aggregates in aliphatic solvents at HNO<sub>3</sub> concentrations higher than 1 mol·L<sup>–1</sup> was
+found to greatly promote extraction of trivalent metal ions, such
+as Ln<sup>3+</sup> and An<sup>3+</sup>.</p><fig id="sch1" position="float" orientation="portrait"><label>Scheme 1</label><caption><title>Chemical Equilibria
+of DGA–HNO<sub>3</sub> Complexes</title></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr4" position="float" orientation="portrait" xlink:href="ao4c06426_0016.jpg"><?image-name ao4c06426_0016.jpg?><?image-size 24564?><?image-md5 8937538e6a6b3f111e90029ebc02fb01?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 359?><?image-original-width 2400?><?image-scaled-height 116?><?image-scaled-width 773?><?image-cloudpmc-urn urn:cdn:blobs/fe85/11635462/8937538e6a6b/ao4c06426_0016.jpg?><?thumb-name ao4c06426_0016.gif?><?thumb-size 2879?><?thumb-md5 86dffb55acb11f98a4824dfc6ff7a87a?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 30?><?thumb-scaled-width 200?><?thumb-cloudpmc-urn urn:cdn:blobs/fe85/11635462/86dffb55acb1/ao4c06426_0016.gif?></graphic></fig><p>In order to evaluate the extraction of nitric
+acid by iPDdDGA,
+a series of extractions were performed with aqueous phases containing
+between 1 and 6 mol·L<sup>–1</sup> of nitric acid. Organic
+phases consisted of 0.1 mol·L<sup>–1</sup> of iPDdDGA
+dissolved in 10%<sub>Vol</sub> 1-octanol in <italic toggle="yes">n</italic>-dodecane.
+As no data was found in the literature for extraction of nitric acid
+with TODGA at these conditions, the experiment was also repeated with
+TODGA. After equilibration, the nitric acid concentrations in both
+aqueous and organic phases were measured by potentiometric titration.
+The equilibrium concentrations of nitric acid in the organic phase
+as a function of the equilibrium concentration in the aqueous phase
+are presented in <xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>.</p><fig id="fig4" position="float" orientation="portrait"><label>Figure 4</label><caption><p>HNO<sub>3</sub> extraction by iPDdDGA and TODGA. Aq: 10<sup>–4</sup> mol·L<sup>–1</sup> Ln in <italic toggle="yes">x</italic> mol·L<sup>–1</sup> HNO<sub>3</sub>. Org: 0.1 mol·L<sup>–1</sup> iPDdDGA or TODGA dissolved in 0, 5, or 10%<sub>Vol</sub> 1-octanol
+in <italic toggle="yes">n</italic>-dodecane. A/O: 1, 1900 rpm, <italic toggle="yes">T</italic>: 20 °C, shaking time: 15 min.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr5" position="float" orientation="portrait" xlink:href="ao4c06426_0004.jpg"><?image-name ao4c06426_0004.jpg?><?image-size 81141?><?image-md5 867f426789c3ef83347712a919839956?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 756?><?image-original-width 918?><?image-scaled-height 504?><?image-scaled-width 612?><?image-cloudpmc-urn urn:cdn:blobs/fe85/11635462/867f426789c3/ao4c06426_0004.jpg?><?thumb-name ao4c06426_0004.gif?><?thumb-size 14377?><?thumb-md5 7dd2c64bb98603a68d0e4fdd81d7a624?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 82?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/fe85/11635462/7dd2c64bb986/ao4c06426_0004.gif?></graphic></fig><p>iPDdDGA extracts a significant amount of HNO<sub>3</sub> to the
+organic phase. At a starting concentration of 6 mol·L<sup>–1</sup> of nitric acid, the highest acidity tested, more than 0.33 mol·L<sup>–1</sup> of HNO<sub>3</sub> is extracted to the organic phase.
+Between initial aqueous concentrations of 2 and 6 mol·L<sup>–1</sup>, the extracted concentration follows a linear trend, with ca. 5%
+of the initial concentration of nitric acid being extracted into the
+organic phase. A similar acid uptake is observed when extractions
+are performed with 0.1 mol·L<sup>–1</sup> TODGA instead
+of 0.1 mol·L<sup>–1</sup> iPDdDGA, and the concentration
+of 1-octanol is kept the same.</p><p>As observed in <xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>, the increase in 1-octanol
+concentration induces an increase
+in nitric acid extraction, confirming a trend already observed in
+literature.<sup><xref ref-type="bibr" rid="ref52">52</xref>,<xref ref-type="bibr" rid="ref53">53</xref>,<xref ref-type="bibr" rid="ref55">55</xref></sup> Nitric acid in the organic phase can significantly impact subsequent
+extraction steps and should therefore be limited as much as possible.
+Although some amount of phase modifier is required with most DGAs
+to prevent third-phase formation, this concentration should be optimized
+and kept as low as is practicably achievable. An optimization of the
+organic phase was, however, outside the scope of this study, and 10%<sub>Vol</sub> was chosen to ensure no third phase formation would occur
+at any point during the extraction experiments.</p><p>The acid uptake
+has not yet been tested for many DGAs with varying
+alkyl chains. Ravi et al. have evaluated the nitric acid extraction
+properties of EHODGA dissolved in <italic toggle="yes">n</italic>-dodecane.<sup><xref ref-type="bibr" rid="ref22">22</xref></sup> They found an extraction of nitric acid similar
+to that found for TODGA for an initial HNO<sub>3</sub> concentration
+up to 4 mol·L<sup>–1</sup>. Higher concentrations resulted
+in third-phase formation, a phenomenon also observed for TODGA at
+similar concentrations. TEHDGA shows a nitric acid uptake similar
+to that of EHODGA and TODGA at these conditions.<sup><xref ref-type="bibr" rid="ref56">56</xref></sup> This observation, combined with the findings for iPDdDGA,
+seems to imply that as long as the total number of carbons in the
+alkyl chains remains more or less constant, the structure or length
+of the individual alkyl chains attached to the DGA skeleton does not
+have a significant influence on the uptake of nitric acid during solvent
+extractions. Rather, it appears the extraction is mainly ruled by
+the basicity of the carbonyl functions and is increased by the addition
+of phase modifier when alcohols are used for this purpose.</p></sec><sec id="sec4.3"><title>Influence of HNO<sub>3</sub> Concentration on Extraction</title><p>The HNO<sub>3</sub> concentration is an important factor that influences
+the distribution ratios of extracted metal ions.<sup><xref ref-type="bibr" rid="ref5">5</xref></sup> This is explained by the solvation mechanism which describes
+the complex formation of metal ions with DGAs, as shown in <xref rid="sch2" ref-type="scheme">Scheme <xref rid="sch2" ref-type="scheme">2</xref></xref>.<sup><xref ref-type="bibr" rid="ref47">47</xref></sup> Furthermore, complexes with one or two additional HNO<sub>3</sub> molecules can be formed.<sup><xref ref-type="bibr" rid="ref57">57</xref></sup> Higher
+nitrate concentrations were shown to increase the extraction efficiency
+of DGA-type extractants.<sup><xref ref-type="bibr" rid="ref5">5</xref></sup> Both TODGA and
+TEHDGA were shown to yield higher distribution ratios for Am(III)
+when extractions were performed at higher HNO<sub>3</sub> concentrations.<sup><xref ref-type="bibr" rid="ref20">20</xref>,<xref ref-type="bibr" rid="ref47">47</xref></sup> Similar behavior was observed for DGAs with varying alkyl chain
+lengths.<sup><xref ref-type="bibr" rid="ref22">22</xref>,<xref ref-type="bibr" rid="ref31">31</xref></sup> This was explained by the promotion of the
+formation of tetrameric TODGA aggregates at higher acid concentrations,
+which show high affinity for complexation with trivalent lanthanide
+and actinide ions.<sup><xref ref-type="bibr" rid="ref44">44</xref>,<xref ref-type="bibr" rid="ref54">54</xref></sup></p><fig id="sch2" position="float" orientation="portrait"><label>Scheme 2</label><caption><title>Chemical Equilibria
+of M–DGA Complexes</title></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr6" position="float" orientation="portrait" xlink:href="ao4c06426_0017.jpg"><?image-name ao4c06426_0017.jpg?><?image-size 20947?><?image-md5 cef3f289717f42674e36581b6bf25835?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 284?><?image-original-width 2400?><?image-scaled-height 92?><?image-scaled-width 773?><?image-cloudpmc-urn urn:cdn:blobs/fe85/11635462/cef3f289717f/ao4c06426_0017.jpg?><?thumb-name ao4c06426_0017.gif?><?thumb-size 2479?><?thumb-md5 b1b38e425324c922fb687abc9d4b543a?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 24?><?thumb-scaled-width 200?><?thumb-cloudpmc-urn urn:cdn:blobs/fe85/11635462/b1b38e425324/ao4c06426_0017.gif?></graphic></fig><p>The influence of the nitric acid concentration
+on the extraction
+efficiency of iPDdDGA was investigated by extracting from a series
+of spiked solutions with <sup>241</sup>Am, <sup>244</sup>Cm, and <sup>152</sup>Eu and with nitric acid concentrations between 0.25 and
+3 mol·L<sup>–1</sup>. Initially, an iPDdDGA concentration
+of 0.1 mol·L<sup>–1</sup> was used, with the results presented
+in <xref rid="fig5" ref-type="fig">Figure <xref rid="fig5" ref-type="fig">5</xref></xref> (open symbols,
+dashed line) showing very high distribution ratios (<italic toggle="yes">D</italic> &gt; 100), even at the lowest tested HNO<sub>3</sub> concentration.
+The extraction was repeated with an iPDdDGA concentration of 0.005
+mol·L<sup>–1</sup>, with the results also presented in <xref rid="fig5" ref-type="fig">Figure <xref rid="fig5" ref-type="fig">5</xref></xref> (closed symbols,
+full line).</p><fig id="fig5" position="float" orientation="portrait"><label>Figure 5</label><caption><p>Influence of HNO<sub>3</sub> on iPDdDGA extraction. Aq: 10<sup>–3</sup> mol·L<sup>–1</sup> Ln(III) + 3 kBq/mL <sup>152</sup>Eu, <sup>241</sup>Am, and <sup>244</sup>Cm radiotracers
+in <italic toggle="yes">x</italic> mol·L<sup>–1</sup> HNO<sub>3</sub>. Org: 0.1 mol·L<sup>–1</sup> (open symbols, dashed line)
+or 0.005 mol·L<sup>–1</sup> (closed symbols, full line)
+iPDdDGA dissolved in 10%<sub>Vol</sub> 1-octanol in <italic toggle="yes">n</italic>-dodecane, 2× pre-equilibrated with <italic toggle="yes">x</italic> mol·L<sup>–1</sup> HNO<sub>3</sub>. A/O: 1, 1900 rpm, <italic toggle="yes">T</italic>: 20 °C, shaking time: 15 min.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr7" position="float" orientation="portrait" xlink:href="ao4c06426_0005.jpg"><?image-name ao4c06426_0005.jpg?><?image-size 90142?><?image-md5 80e1e46b9b3322f60d7c9ae36ab66c7f?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 760?><?image-original-width 992?><?image-scaled-height 506?><?image-scaled-width 661?><?image-cloudpmc-urn urn:cdn:blobs/fe85/11635462/80e1e46b9b33/ao4c06426_0005.jpg?><?thumb-name ao4c06426_0005.gif?><?thumb-size 13984?><?thumb-md5 2ee8dec218a065530ec47189c2a6805b?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 104?><?thumb-cloudpmc-urn urn:cdn:blobs/fe85/11635462/2ee8dec218a0/ao4c06426_0005.gif?></graphic></fig><p>When extractions are performed with 0.1 mol·L<sup>–1</sup> iPDdDGA, Eu(III) shows distribution ratios higher
+than 1000 all
+along the acidity range. Distribution ratios of Am(III) and Cm(III)
+can be measured up to a nitric acid concentration of 0.75 mol·L<sup>–1</sup>, and then they become too high to be measured (<italic toggle="yes">D</italic> &gt; 1000). When the data is compared with extractions
+with
+TODGA in similar conditions, distribution ratios for Am(III), Cm(III),
+and Eu(III) obtained for iPDdDGA are at least 1 order of magnitude
+higher.<sup><xref ref-type="bibr" rid="ref57">57</xref></sup> For 0.1 mol·L<sup>–1</sup> iPDdDGA, SF<sub>Cm/Am</sub> values of around 1.9 were observed,
+a significant increase to the 1.6 value reported for TODGA.</p><p>For extractions performed with 0.005 mol·L<sup>–1</sup> of iPDdDGA, measurements were within the detection limits all along
+the nitric acid concentration range (between 0.25 and 3 mol·L<sup>–1</sup>). Even at such a low DGA concentration, distribution
+ratios higher than 1 can be observed (at HNO<sub>3</sub> concentrations
+of 1 mol·L<sup>–1</sup> or higher for Eu and HNO<sub>3</sub> concentrations of 2 mol·L<sup>–1</sup> or higher for
+Am and Cm). At a lower iPDdDGA concentration, lower separation factors
+for Cm/Am separation are observed, with values varying between 1.4
+and 1.6. In the literature, it has already been observed that increasing
+the branching or chain length of the alkyl groups attached to the
+nitrogen atoms of DGA extractants resulted in lower distribution ratios.
+This observation can be explained by the increase in steric hindrance
+favorable to coordination of trivalent lanthanides or actinides.<sup><xref ref-type="bibr" rid="ref58">58</xref></sup> This behavior was also observed for other DGAs
+with varying alkyl chains. Ravi et al. found decreasing distribution
+ratios for both Am(III) and Eu(III) when the length of the two alkyl
+chains on one side of the DGA is increased while maintaining two octyl
+groups on the other side (ODdDGA &lt; ODDGA &lt; TODGA ≈ HODGA).<sup><xref ref-type="bibr" rid="ref24">24</xref></sup> This trend is similar to what was observed for
+DGAs with four identical alkyl chains. By comparing isomeric DGAs
+with the same carbon-to-oxygen ratio, Ravi also found that the extraction
+behavior was predominantly controlled by the longer alkyl chains,
+resulting in a decrease in distribution ratios when the alkyl chains
+were shortened on one side and elongated on the other side.<sup><xref ref-type="bibr" rid="ref31">31</xref></sup> In contrast to their findings, the extraction
+behavior of iPDdDGA does not seem to be determined by the dodecyl
+chains, as distribution ratios are orders of magnitude higher than
+those measured for TODGA. Very high distribution ratios were likewise
+observed for EDdDGA and PDdDGA, DGAs that are similar in structure
+to iPDdDGA and also contain dodecyl chains.<sup><xref ref-type="bibr" rid="ref42">42</xref></sup> This behavior corresponds more to DGA extractants with short alkyl
+chains and seems to imply that if the alkyl chains on one side of
+the DGA are shortened sufficiently, then these will determine the
+extraction strength rather than the longer alkyl chains on the other
+side of the DGA. A possible reason for the different behavior of these
+DGAs with shorter alkyl chains and the ones tested by Ravi et al.
+is the difference in carbon-to-oxygen ratio, as iPDdDGA, PDdDGA, and
+EDdDGA contain fewer carbon atoms than the DGAs tested previously.
+Changing the C/O ratio affects the aggregation behavior of the DGAs
+and, with it, the metal extraction behavior. New DGAs that bridge
+the alkyl chain gap between the extractants tested in this study and
+the study by Ravi et al. would have to be investigated to provide
+a conclusive answer to this divergence of extraction properties.</p></sec><sec id="sec4.4"><title>Influence of iPDdDGA Concentration on Extraction</title><p>The
+solvation mechanism with DGAs is a complexation reaction that can
+be represented with <xref rid="sch2" ref-type="scheme">Scheme <xref rid="sch2" ref-type="scheme">2</xref></xref>.<sup><xref ref-type="bibr" rid="ref47">47</xref></sup> This is a simplified formula
+that ignores the presence of phase modifier and the aggregation properties
+of DGAs but illustrates the influence of the acid and ligand concentration.
+The reaction shows that apart from the nitrate concentration, the
+concentration of the extractant molecule is an important factor influencing
+the extraction process. For such an extraction mechanism, the equilibrium
+constant, <italic toggle="yes">K</italic><sub>ex</sub>, and the distribution ratio
+for M<sup>3+</sup>, <italic toggle="yes">D</italic><sub>M</sub>, can be expressed
+by <xref rid="eq4" ref-type="disp-formula">eqs <xref rid="eq4" ref-type="disp-formula">4</xref></xref> and <xref rid="eq5" ref-type="disp-formula">5</xref>, respectively. The combination of both equations
+and their conversion to the logarithmic form then yields <xref rid="eq6" ref-type="disp-formula">eq <xref rid="eq6" ref-type="disp-formula">6</xref></xref>. According to this equation, the
+stoichiometry of the formed complex can be determined by plotting
+the logarithm of the distribution ratio (log(<italic toggle="yes">D</italic><sub>M</sub>)) as a function of the logarithm of the free ligand concentration
+(log([DGA]<sub>org,free</sub>)), and the resulting slope gives the
+stoichiometric number <italic toggle="yes">m</italic>. For this equation to be
+valid, the nitrate concentration in the aqueous phase must remain
+constant, and the free ligand concentration instead of the initial
+ligand concentration in the organic phase must be used. The nitrate
+concentration was kept constant by pre-equilibrating the organic phase
+twice to limit coextraction during the extraction experiment. The
+free ligand concentration was estimated by calculating the concentration
+of extracted metal and assuming a 1:3 M–DGA stoichiometry that
+is typical for DGAs.<sup><xref ref-type="bibr" rid="ref46">46</xref></sup> The stoichiometry
+was confirmed afterward (see <xref rid="fig6" ref-type="fig">Figure <xref rid="fig6" ref-type="fig">6</xref></xref>). It is important to note here that complexes formed
+between iPDdDGA and 1-octanol or nitric acid were not taken into account,
+as the formation of mixed species makes it difficult to estimate their
+influence on the free ligand concentration. This means that the calculated
+free ligand concentrations are higher than the actual concentrations.
+However, as it was found previously that extracted acid varies linearly
+with the DGA concentration, the impact on the slopes should be limited,
+allowing for the slope analysis to be used as an estimation of the
+stoichiometry.<sup><xref ref-type="bibr" rid="ref52">52</xref></sup> Nevertheless, the slope
+will only be an approximation of the true stoichiometry and cannot
+be a replacement for more accurate speciation techniques.<disp-formula id="eq4"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" orientation="portrait" xlink:href="ao4c06426_m004.jpg"><?image-name ao4c06426_m004.jpg?><?image-size 3792?><?image-md5 637e7cbba3e21c9ae3b7898cdb88462b?><?image-image-server-status NEVER_LOAD?><?image-original-height 39?><?image-original-width 199?><?image-scaled-height 39?><?image-scaled-width 199?><?image-cloudpmc-urn urn:cdn:blobs/fe85/11635462/637e7cbba3e2/ao4c06426_m004.jpg?><?thumb-name ao4c06426_m004.gif?><?thumb-size 1495?><?thumb-md5 7e6d5a60b881256027a457e45f516d7b?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 39?><?thumb-scaled-width 199?><?thumb-cloudpmc-urn urn:cdn:blobs/fe85/11635462/7e6d5a60b881/ao4c06426_m004.gif?></graphic><label>4</label></disp-formula><disp-formula id="eq5"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" orientation="portrait" xlink:href="ao4c06426_m005.jpg"><?image-name ao4c06426_m005.jpg?><?image-size 2467?><?image-md5 60b0d24b50f59a4937c25e956597c8ab?><?image-image-server-status NEVER_LOAD?><?image-original-height 39?><?image-original-width 150?><?image-scaled-height 39?><?image-scaled-width 150?><?image-cloudpmc-urn urn:cdn:blobs/fe85/11635462/60b0d24b50f5/ao4c06426_m005.jpg?><?thumb-name ao4c06426_m005.gif?><?thumb-size 1033?><?thumb-md5 57d6a1d896cdf939d978494871389216?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 39?><?thumb-scaled-width 150?><?thumb-cloudpmc-urn urn:cdn:blobs/fe85/11635462/57d6a1d896cd/ao4c06426_m005.gif?></graphic><label>5</label></disp-formula><disp-formula id="eq6"><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" orientation="portrait" xlink:href="ao4c06426_m006.jpg"><?image-name ao4c06426_m006.jpg?><?image-size 3505?><?image-md5 4e0bcb6ed91a2bf7404184b25c620fbc?><?image-image-server-status NEVER_LOAD?><?image-original-height 18?><?image-original-width 301?><?image-scaled-height 18?><?image-scaled-width 301?><?image-cloudpmc-urn urn:cdn:blobs/fe85/11635462/4e0bcb6ed91a/ao4c06426_m006.jpg?><?thumb-name ao4c06426_m006.gif?><?thumb-size 1975?><?thumb-md5 1076129f5b1075cc1e9df9282a20b059?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 12?><?thumb-scaled-width 200?><?thumb-cloudpmc-urn urn:cdn:blobs/fe85/11635462/1076129f5b10/ao4c06426_m006.gif?></graphic><label>6</label></disp-formula></p><fig id="fig6" position="float" orientation="portrait"><label>Figure 6</label><caption><p>Slope analysis of iPDdDGA extraction. Aq: 10<sup>–3</sup> mol·L<sup>–1</sup> Ln + 3 kBq/mL <sup>152</sup>Eu, <sup>241</sup>Am, and <sup>244</sup>Cm radiotracers
+in 3 mol·L<sup>–1</sup> HNO<sub>3</sub>. Org: <italic toggle="yes">x</italic> mol·L<sup>–1</sup> iPDdDGA dissolved in 10%<sub>Vol</sub> 1-octanol
+in <italic toggle="yes">n</italic>-dodecane, 2× pre-equilibrated with 3 mol·L<sup>–1</sup> HNO<sub>3</sub>. A/O: 1, 1900 rpm, <italic toggle="yes">T</italic>: 20 °C, shaking time: 15 min.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr8" position="float" orientation="portrait" xlink:href="ao4c06426_0006.jpg"><?image-name ao4c06426_0006.jpg?><?image-size 87945?><?image-md5 c4233604ff1136dae0a7891e79996e0f?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 726?><?image-original-width 918?><?image-scaled-height 484?><?image-scaled-width 612?><?image-cloudpmc-urn urn:cdn:blobs/fe85/11635462/c4233604ff11/ao4c06426_0006.jpg?><?thumb-name ao4c06426_0006.gif?><?thumb-size 14327?><?thumb-md5 e1b9cc2ab42f652a5f6b5ec9cb5a342a?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 101?><?thumb-cloudpmc-urn urn:cdn:blobs/fe85/11635462/e1b9cc2ab42f/ao4c06426_0006.gif?></graphic></fig><p>Extractions were performed with 0.003, 0.005, 0.0075,
+0.015, 0.025,
+and 0.05 mol·L<sup>–1</sup> iPDdDGA in the organic phase
+and 3 mol·L<sup>–1</sup> HNO<sub>3</sub> in the aqueous
+phase. The logarithms of the distribution ratios, log(<italic toggle="yes">D</italic><sub>M</sub>), were plotted against the logarithms of the estimated
+free DGA concentration, log([DGA]<sub>org</sub>), and the slopes were
+determined by linear regression. The results are listed in <xref rid="fig6" ref-type="fig">Figure <xref rid="fig6" ref-type="fig">6</xref></xref>.</p><p>Slopes of
+around 3 were obtained for Am(III) (γ: 2.93; α:
+2.95), Cm(III) (α: 3.05), and Eu(III) (γ: 3.00). Good
+correspondence was observed between γ and α results for
+Am(III). Separation factors for Cm/Am show a continuous increase,
+going from 1.4 for 0.003 mol·L<sup>–1</sup> iPDdDGA to
+2.0 for 0.05 mol·L<sup>–1</sup> iPDdDGA. This implies
+even higher separation factors might be observed for 0.2 mol·L<sup>–1</sup> DGA, the concentration for which SF<sub>Cm/Am</sub> 1.6 is reported for TODGA, but this could not be confirmed experimentally
+due to the high distribution ratios.<sup><xref ref-type="bibr" rid="ref43">43</xref>,<xref ref-type="bibr" rid="ref49">49</xref>,<xref ref-type="bibr" rid="ref50">50</xref></sup> An overview of the literature is presented in the
+Supporting Information (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acsomega.4c06426/suppl_file/ao4c06426_si_001.pdf">Table S1</ext-link>), where
+the results of slope analyses with various DGAs are summarized. Previous
+studies have shown slopes of 3.75 and 3.72 for extraction of Am(III)
+with TODGA dissolved in aliphatic diluents from 1 mol·L<sup>–1</sup> nitric acid solutions.<sup><xref ref-type="bibr" rid="ref5">5</xref>,<xref ref-type="bibr" rid="ref47">47</xref></sup> Wilden et al., however,
+obtained a slope of 2.73 for Am(III) and a slope of 2.68 for Eu(III)
+for extraction from 3 mol·L<sup>–1</sup> and confirmed
+through TRLFS that TODGA forms 1:3 complexes with Eu(III), Am(III),
+and Cm(III).<sup><xref ref-type="bibr" rid="ref46">46</xref></sup> Slope analysis of TEHDGA,
+a more strongly branched DGA molecule, has shown slopes of 3.02 and
+2.95 for extraction of Am(III) from 2 and 1 mol·L<sup>–1</sup> HNO<sub>3</sub>, respectively.<sup><xref ref-type="bibr" rid="ref47">47</xref>,<xref ref-type="bibr" rid="ref59">59</xref></sup> Panja et al.
+found slopes of around 2 for extraction of Am(III) and Eu(III) from
+nitric acid solutions with TDDGA, THDGA, and TPnDGA, differing from
+what is typically observed for DGAs such as TODGA.<sup><xref ref-type="bibr" rid="ref60">60</xref>,<xref ref-type="bibr" rid="ref61">61</xref></sup> However, these results are not confirmed by Sasaki et al., who obtained
+a slope of 3 for extractions of Am with TDDGA, as well as with TDdDGA,
+at similar extraction conditions.<sup><xref ref-type="bibr" rid="ref62">62</xref></sup> Slope
+analyses were also performed for a number of DGAs with varying alkyl
+chains. Ravi et al. investigated the stoichiometry of the extracted
+species of Am(III) with EHDdDGA, EHODGA, ODdDGA, and ODDGA, showing
+the formation of 1:3 complexes for all of them.<sup><xref ref-type="bibr" rid="ref22">22</xref>,<xref ref-type="bibr" rid="ref24">24</xref>,<xref ref-type="bibr" rid="ref34">34</xref></sup> HODGA, on the other hand, was found to form
+1:4 complexes with Am(III), a finding that has also been reported
+by Sasaki for both <italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>′-dihexyl-<italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>′-dioctyldiglycolamide and <italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>′-diheptyl-<italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>′-dioctyldiglycolamide.<sup><xref ref-type="bibr" rid="ref62">62</xref></sup> Liu et al. showed a slope of 2.94 for the extraction of
+Am(III) with <italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>′-dimethyl-<italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>′-dioctyldiglycolamide (MODGA),
+a DGA with two short methyl chains and two octyl chains, from 1 mol·L<sup>–1</sup> of HNO<sub>3</sub>.<sup><xref ref-type="bibr" rid="ref63">63</xref></sup> It
+is evident that DGAs primarily form 1:3 complexes with Am(III) and
+Eu(III) during extractions from nitric acid solutions. This behavior
+has been observed for both branched and unbranched DGAs, as well as
+for DGAs with varying alkyl chains. The slopes observed in <xref rid="fig6" ref-type="fig">Figure <xref rid="fig6" ref-type="fig">6</xref></xref> are in agreement
+with this behavior and confirm the formation of 1:3 complexes of Am(III),
+Cm(III), and Eu(III) with iPDdDGA. Even so, as noted previously, these
+results should be confirmed through speciation studies due to the
+assumptions made in the calculation of the free ligand concentration.</p></sec><sec id="sec4.5"><title>Influence of Temperature on Extraction</title><p>Due to the presence
+of α- and β-emitting radionuclides in the highly active
+raffinate, a temperature increase may occur during extraction processes.
+The process equipment can also significantly raise the temperature.
+Furthermore, the temperature is a useful variable to enhance performance
+during the stripping step, as TODGA extraction is exothermic and increasing
+the temperature will lead to improved stripping. Hence, it is interesting
+to study the extraction thermodynamics of various extractants meant
+for actinide partitioning. Such studies have already been performed
+for a number of extractants, such as CMPO, TODGA, and TEHDGA.<sup><xref ref-type="bibr" rid="ref47">47</xref>,<xref ref-type="bibr" rid="ref64">64</xref>,<xref ref-type="bibr" rid="ref65">65</xref></sup> Exothermic behavior was observed
+for all three ligands with decreased extraction efficiency at higher
+temperatures. To evaluate the thermodynamics of iPDdDGA, extraction
+experiments were performed at different temperatures (from 15 to 40
+°C) with organic phases containing 0.005 mol·L<sup>–1</sup> of iPDdDGA dissolved in 10%<sub>Vol</sub> 1-octanol in <italic toggle="yes">n</italic>-dodecane (<xref rid="fig7" ref-type="fig">Figure <xref rid="fig7" ref-type="fig">7</xref></xref>).</p><fig id="fig7" position="float" orientation="portrait"><label>Figure 7</label><caption><p>Influence of temperature on iPDdDGA extraction. Aq: 10<sup>–3</sup> mol·L<sup>–1</sup> Ln + 3 kBq/mL <sup>152</sup>Eu, <sup>241</sup>Am, and <sup>244</sup>Cm radiotracers in 3 mol·L<sup>–1</sup> HNO<sub>3</sub>. Org: 0.005 mol·L<sup>–1</sup> iPDdDGA dissolved in 10%<sub>Vol</sub> 1-octanol in <italic toggle="yes">n</italic>-dodecane, 2× pre-equilibrated with 3 mol·L<sup>–1</sup> HNO<sub>3</sub>. A/O: 1, 1900 rpm, <italic toggle="yes">T</italic>: <italic toggle="yes">x</italic> °C, shaking time: 15 min.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr9" position="float" orientation="portrait" xlink:href="ao4c06426_0007.jpg"><?image-name ao4c06426_0007.jpg?><?image-size 84658?><?image-md5 62530f3512ef58842ee9e59122d827bc?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 754?><?image-original-width 992?><?image-scaled-height 502?><?image-scaled-width 661?><?image-cloudpmc-urn urn:cdn:blobs/fe85/11635462/62530f3512ef/ao4c06426_0007.jpg?><?thumb-name ao4c06426_0007.gif?><?thumb-size 13379?><?thumb-md5 ab69861c167aa366e559d1c6dba466e9?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 105?><?thumb-cloudpmc-urn urn:cdn:blobs/fe85/11635462/ab69861c167a/ao4c06426_0007.gif?></graphic></fig><p>When the distribution ratios are plotted as a function
+of the temperature
+during extractions, a decrease in values was observed with an increase
+in temperature. This is indicative of an exothermic complexation reaction,
+something that has already been observed for several DGAs.<sup><xref ref-type="bibr" rid="ref47">47</xref>,<xref ref-type="bibr" rid="ref65">65</xref></sup> Between 15 and 40 °C, a 2- to 3-fold decrease in distribution
+ratios is observed for Eu, Cm, and Am. The separation factor remains
+constant throughout the temperature range and shows values in the
+1.6–1.7 range. It would be interesting to calculate values
+for the changes in enthalpy and free energy, as this would allow for
+an easy comparison with other DGAs such as TODGA. For this, an in-depth
+thermodynamic study of iPDdDGA would be required to accurately calculate
+its thermodynamic parameters, but this is outside the scope of this
+work.</p></sec><sec id="sec4.6"><title>Stripping Kinetics</title><p>The AmSel process consists of the
+initial coextraction of Am(III), Cm(III), and the Ln(III) with TODGA,
+followed by selective stripping of Am(III) with the hydrophilic bis-triazinyl
+bipyridine SO<sub>3</sub>-Ph-BTBP ligand.<sup><xref ref-type="bibr" rid="ref43">43</xref></sup> At optimum conditions, a separation factor SF<sub>Cm(III)/Am(III)</sub> of ca. 2.5 can be obtained as well as efficient separation of Am(III)
+from the Ln(III).</p><p>The stripping kinetics of the iPDdDGA AmSel
+system were investigated by shaking several identical samples for
+various periods of time. Organic phases consisting of 0.1 mol·L<sup>–1</sup> iPDdDGA dissolved in 10%<sub>Vol</sub> 1-octanol
+in <italic toggle="yes">n</italic>-dodecane were first contacted with 10<sup>–3</sup> mol·L<sup>–1</sup> Ln(III) and radiotracers in 3 mol·L<sup>–1</sup> HNO<sub>3</sub>. In a second step, this loaded organic
+phase was contacted with an aqueous phase containing 2.5 mmol·L<sup>–1</sup> SO<sub>3</sub>-Ph-BTBP in 0.5 mol·L<sup>–1</sup> HNO<sub>3</sub>. The composition of the stripping aqueous phase
+was chosen based on optimized conditions described for the TODGA-based
+AmSel system.<sup><xref ref-type="bibr" rid="ref43">43</xref></sup> The samples were shaken
+(A/O = 1, 20 °C) for 5, 15, 30, or 60 min at 1900 rpm, after
+which the phases were separated and analyzed. The aqueous phases were
+also titrated to determine the equilibrium HNO<sub>3</sub> concentrations.
+The results are plotted in <xref rid="fig8" ref-type="fig">Figure <xref rid="fig8" ref-type="fig">8</xref></xref> for actinides and <xref rid="fig9" ref-type="fig">Figure <xref rid="fig9" ref-type="fig">9</xref></xref> for lanthanides.</p><fig id="fig8" position="float" orientation="portrait"><label>Figure 8</label><caption><p>Kinetics of actinide
+stripping with SO<sub>3</sub>-Ph-BTBP from
+iPDdDGA organic phase. Org: 0.1 mol·L<sup>–1</sup> iPDdDGA
+dissolved in 10%<sub>Vol</sub> 1-octanol in <italic toggle="yes">n</italic>-dodecane,
+2× pre-equilibrated with 3 mol·L<sup>–1</sup> HNO<sub>3</sub>, loaded from 10<sup>–3</sup> mol·L<sup>–1</sup> Ln + 3 kBq/mL <sup>152</sup>Eu, <sup>241</sup>Am, and <sup>244</sup>Cm radiotracers in 3 mol·L<sup>–1</sup> HNO<sub>3</sub>. Aq: 0.0025 mol·L<sup>–1</sup> SO<sub>3</sub>-Ph-BTBP
+with initial HNO<sub>3</sub> concentration of 0.5 mol·L<sup>–1</sup>. A/O = 1, 1900 rpm, <italic toggle="yes">T</italic> = 20 °C.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr10" position="float" orientation="portrait" xlink:href="ao4c06426_0008.jpg"><?image-name ao4c06426_0008.jpg?><?image-size 83002?><?image-md5 ec8d4ad5929c9cf5aa7452def9e5cfe5?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 748?><?image-original-width 992?><?image-scaled-height 498?><?image-scaled-width 661?><?image-cloudpmc-urn urn:cdn:blobs/fe85/11635462/ec8d4ad5929c/ao4c06426_0008.jpg?><?thumb-name ao4c06426_0008.gif?><?thumb-size 13093?><?thumb-md5 b82c5c70f430e89adad00d5814816752?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 106?><?thumb-cloudpmc-urn urn:cdn:blobs/fe85/11635462/b82c5c70f430/ao4c06426_0008.gif?></graphic></fig><fig id="fig9" position="float" orientation="portrait"><label>Figure 9</label><caption><p>Kinetics of lanthanide stripping with SO<sub>3</sub>-Ph-BTBP
+from
+iPDdDGA organic phase. Org: 0.1 mol·L<sup>–1</sup> iPDdDGA
+dissolved in 10%<sub>Vol</sub> 1-octanol in <italic toggle="yes">n</italic>-dodecane,
+2× pre-equilibrated with 3 mol·L<sup>–1</sup> HNO<sub>3</sub>, loaded from 10<sup>–3</sup> mol·L<sup>–1</sup> Ln in 3 mol·L<sup>–1</sup> HNO<sub>3</sub>. Aq: 0.0025
+mol·L<sup>–1</sup> SO<sub>3</sub>-Ph-BTBP with initial
+HNO<sub>3</sub> concentration of 0.5 mol·L<sup>–1</sup>. A/O = 1, 1900 rpm, <italic toggle="yes">T</italic> = 20 °C.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr11" position="float" orientation="portrait" xlink:href="ao4c06426_0009.jpg"><?image-name ao4c06426_0009.jpg?><?image-size 94317?><?image-md5 c56ea0a0836e6bf95f59ea2219b019cc?><?image-image-server-status NEVER_LOAD?><?image-original-height 636?><?image-original-width 750?><?image-scaled-height 636?><?image-scaled-width 750?><?image-cloudpmc-urn urn:cdn:blobs/fe85/11635462/c56ea0a0836e/ao4c06426_0009.jpg?><?thumb-name ao4c06426_0009.gif?><?thumb-size 13338?><?thumb-md5 1bfef334ed1e29f746ebf66f2f87569b?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 85?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/fe85/11635462/1bfef334ed1e/ao4c06426_0009.gif?></graphic></fig><p>The extraction experiments showed that iPDdDGA
+follows the same
+trends as described for other DGAs in the literature with regard to
+changes in various extraction parameters. iPDdDGA was, however, also
+repeatedly shown to be a very strong extractant. Such strong complexation
+influences the subsequent stripping step, which is based on competition
+between the extractant molecule in the organic phase and a selective
+ligand in the aqueous phase. The use of soft-donor ligands showing
+a reverse selectivity compared to the hard-donor DGAs, in this case,
+preferring complexation with Am(III) over complexation with Cm(III)
+or Ln(III), allows for a selective stripping step. This type of system
+is sometimes referred to as a “push–pull” system.<sup><xref ref-type="bibr" rid="ref66">66</xref></sup> For this stripping to take place, a ligand in
+the aqueous phase is required that complexes more strongly to Am(III)
+than iPDdDGA (in the organic phase) does. In this experiment, Am stripping
+is not observed at the chosen conditions, with <italic toggle="yes">D</italic><sub>Am</sub> values of about 40 measured. For stripping to take place,
+the SO<sub>3</sub>-Ph-BTBP concentration will have to be increased
+and/or the HNO<sub>3</sub> concentration decreased. Although <sup>152</sup>Eu radiotracer was added to the active experiment, the distribution
+ratios were too high (&gt;1000) to be measured. Equilibrium appears
+to
+have been reached in a short amount of time, as all measured actinides
+and lanthanides achieve equilibrium in less than 5 min of shaking,
+the shortest time tested. Short equilibration times were also observed
+by Wagner et al. in the TODGA-based AmSel process.<sup><xref ref-type="bibr" rid="ref43">43</xref></sup> SF<sub>Cm/Am</sub> values around 2.8 are observed throughout
+the series, slightly higher than what is typically observed for TODGA
+(2.5).<sup><xref ref-type="bibr" rid="ref43">43</xref></sup> However, these values must be
+confirmed for conditions that do allow for Am stripping.</p><p>The
+distribution ratios observed in this experiment are higher
+than those observed for the original AmSel system, where TODGA was
+used as extractant.<sup><xref ref-type="bibr" rid="ref43">43</xref></sup> This is first and
+foremost a result of the higher extraction strength of iPDdDGA compared
+to that of TODGA, a property that has already been discussed previously.
+An additional contributing factor is the equilibrium nitric acid concentration.
+In this study, the organic phase was saturated with nitric acid prior
+to the stripping step, raising the equilibrium nitric acid concentration
+from 0.50 mol·L<sup>–1</sup> to an average of 0.59 mol·L<sup>–1</sup>, leading to higher distribution ratios. It was shown
+in <xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref> that both
+TODGA and iPDdDGA can extract significant amounts of nitric acid in
+the loading step, highlighting the need for an acid-scrubbing step
+before and careful control of the equilibrium acid concentration during
+the stripping step to achieve stripping of americium. As the introduction
+of such a step requires a careful optimization of both the organic
+phase and the aqueous phase, the stripping experiments in this study
+were performed without acid scrubbing after the loading step. Instead,
+the equilibrium acid concentrations are reported in the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acsomega.4c06426/suppl_file/ao4c06426_si_001.pdf">Supporting Information</ext-link> to provide the basic data
+needed for such an optimization.</p></sec><sec id="sec4.7"><title>Influence of the SO<sub>3</sub>-Ph-BTBP Concentration on Stripping</title><p>In addition to the stripping kinetics, the influence of the SO<sub>3</sub>-Ph-BTBP concentration on stripping was also investigated.
+The stripping kinetics experiment showed that a stripping solution
+of 2.5 mmol·L<sup>–1</sup> of SO<sub>3</sub>-Ph-BTBP in
+0.5 mol·L<sup>–1</sup> of HNO<sub>3</sub> does not allow
+for Am stripping. For this purpose, the SO<sub>3</sub>-Ph-BTBP and
+HNO<sub>3</sub> concentrations were varied to find a region where
+selective Am stripping is possible. Stripping was performed from a
+loaded organic phase, comprising 0.1 mol·L<sup>–1</sup> iPDdDGA dissolved in 10%<sub>Vol</sub> 1-octanol in <italic toggle="yes">n</italic>-dodecane. These were contacted with aqueous phases containing between
+2.5 and 100 mmol·L<sup>–1</sup> of SO<sub>3</sub>-Ph-BTBP
+dissolved in HNO<sub>3</sub>. Initially, an HNO<sub>3</sub> concentration
+of 0.5 mol·L<sup>–1</sup> was combined with higher SO<sub>3</sub>-Ph-BTBP concentrations to achieve stripping. However, for
+concentrations up to 100 mmol·L<sup>–1</sup>, <italic toggle="yes">D</italic><sub>Am</sub> values higher than 1 were measured (see <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acsomega.4c06426/suppl_file/ao4c06426_si_001.pdf">Figures S1 and S2</ext-link>); therefore, the experiment
+was repeated with aqueous phases of which the initial HNO<sub>3</sub> concentration was 0.1 mol·L<sup>–1</sup>. The samples
+were shaken for 60 min at 1900 rpm, after which the phases were separated
+and analyzed. Both series were performed twice: once with and once
+without the addition of <sup>241</sup>Am, <sup>244</sup>Cm, and <sup>152</sup>Eu radiotracers. The former was analyzed by γ and
+α spectroscopy to observe the behavior of the tracers, with
+the results plotted in <xref rid="fig10" ref-type="fig">Figure <xref rid="fig10" ref-type="fig">10</xref></xref>. The latter series was analyzed with ICP–MS
+to observe the behavior of the other lanthanides, and the results
+are plotted in <xref rid="fig11" ref-type="fig">Figure <xref rid="fig11" ref-type="fig">11</xref></xref>.</p><fig id="fig10" position="float" orientation="portrait"><label>Figure 10</label><caption><p>Influence of SO<sub>3</sub>-Ph-BTBP concentration on the stripping
+of Am, Cm, and Eu from an iPDdDGA organic phase. Org: 0.1 mol·L<sup>–1</sup> iPDdDGA dissolved in 10%<sub>Vol</sub> 1-octanol
+in <italic toggle="yes">n</italic>-dodecane, 2× pre-equilibrated with 3 mol·L<sup>–1</sup> HNO<sub>3</sub>, loaded from 10<sup>–3</sup> mol·L<sup>–1</sup> Ln + 3 kBq/mL <sup>152</sup>Eu, <sup>241</sup>Am, and <sup>244</sup>Cm radiotracers in 3 mol·L<sup>–1</sup> HNO<sub>3</sub>. Aq: <italic toggle="yes">x</italic> mol·L<sup>–1</sup> SO<sub>3</sub>-Ph-BTBP with initial HNO<sub>3</sub> concentration of 0.1 mol·L<sup>–1</sup>. A/O: 1, 1900
+rpm, <italic toggle="yes">T</italic>: 20 °C, shaking time: 60 min.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr12" position="float" orientation="portrait" xlink:href="ao4c06426_0010.jpg"><?image-name ao4c06426_0010.jpg?><?image-size 82438?><?image-md5 8d1ffb2d02bbab561c507c5a8fd6f880?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 704?><?image-original-width 918?><?image-scaled-height 469?><?image-scaled-width 612?><?image-cloudpmc-urn urn:cdn:blobs/fe85/11635462/8d1ffb2d02bb/ao4c06426_0010.jpg?><?thumb-name ao4c06426_0010.gif?><?thumb-size 13892?><?thumb-md5 f238b9f1e92cefb69c2dc05b6cb4b597?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 104?><?thumb-cloudpmc-urn urn:cdn:blobs/fe85/11635462/f238b9f1e92c/ao4c06426_0010.gif?></graphic></fig><fig id="fig11" position="float" orientation="portrait"><label>Figure 11</label><caption><p>Influence of SO<sub>3</sub>-Ph-BTBP concentration on the
+stripping
+of lanthanides from an iPDdDGA organic phase. Org: 0.1 mol·L<sup>–1</sup> iPDdDGA dissolved in 10%<sub>Vol</sub> 1-octanol
+in <italic toggle="yes">n</italic>-dodecane, 2× pre-equilibrated with 3 mol·L<sup>–1</sup> HNO<sub>3</sub>, loaded from 10<sup>–3</sup> mol·L<sup>–1</sup> Ln in 3 mol·L<sup>–1</sup> HNO<sub>3</sub>. Aq: <italic toggle="yes">x</italic> mol·L<sup>–1</sup> SO<sub>3</sub>-Ph-BTBP with initial HNO<sub>3</sub> concentration
+of 0.1 mol·L<sup>–1</sup>. A/O: 1, 1900 rpm, <italic toggle="yes">T</italic>: 20 °C, shaking time: 60 min.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" id="gr13" position="float" orientation="portrait" xlink:href="ao4c06426_0011.jpg"><?image-name ao4c06426_0011.jpg?><?image-size 84977?><?image-md5 f295b39fdf570f6c70fae364c3a15e69?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 780?><?image-original-width 918?><?image-scaled-height 520?><?image-scaled-width 612?><?image-cloudpmc-urn urn:cdn:blobs/fe85/11635462/f295b39fdf57/ao4c06426_0011.jpg?><?thumb-name ao4c06426_0011.gif?><?thumb-size 14744?><?thumb-md5 79c79bec098f1fbb59ae352fc6269a21?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 85?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/fe85/11635462/79c79bec098f/ao4c06426_0011.gif?></graphic></fig><p>For both series, a decrease of distribution ratios
+is observed
+for all elements as the SO<sub>3</sub>-Ph-BTBP concentration is increased,
+but at higher concentrations, a deviation of the linear trend was
+found. The most likely reason for this deviation is the introduction
+of the BTBP ligand itself, which was used in a free acid form. To
+confirm this, the acid concentrations were measured by titration of
+the aqueous phases at equilibrium (in the second stripping step).
+This showed a significant increase of the total proton concentration
+(<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acsomega.4c06426/suppl_file/ao4c06426_si_001.pdf">Table S2</ext-link>) for all of the measured samples,
+with larger increases observed for samples with a higher BTBP concentration.
+Although this increase can be partially explained by a back-extraction
+of the acid extracted in the loading step, an insufficient amount
+of nitric acid was present in the loaded organic phase to account
+for the whole increase (See <xref rid="fig4" ref-type="fig">Figure <xref rid="fig4" ref-type="fig">4</xref></xref>). Furthermore, the amount of back-extracted nitric
+acid should remain constant throughout the series as this amount is
+determined by the initial HNO<sub>3</sub> concentration and not the
+BTBP concentration. H<sup>+</sup> is known to have a synergistic effect
+on extractions of Ln<sup>3+</sup> with DGA extractants.<sup><xref ref-type="bibr" rid="ref67">67</xref></sup></p><p>Lowering the initial HNO<sub>3</sub> concentration
+from 0.5 to
+0.1 mol·L<sup>–1</sup> decreases the distribution ratios
+by ca. 2 orders of magnitude. Hence, selective Am stripping (<italic toggle="yes">D</italic><sub>Am</sub> &lt; 1) can already be observed for SO<sub>3</sub>-Ph-BTBP concentrations between 2.5 and 5 mmol·L<sup>–1</sup>. SF<sub>Cm/Am</sub> values of ca. 3.0 were measured,
+with a slightly lower value (2.8) for 2.5 mmol·L<sup>–1</sup> of SO<sub>3</sub>-Ph-BTBP. A higher value (3.6) was measured for
+5 mmol·L<sup>–1</sup> SO<sub>3</sub>-Ph-BTBP but additional
+extractions would be necessary to confirm this value. At higher SO<sub>3</sub>-Ph-BTBP concentrations, separation factors of 3.0 are readily
+obtained. These values show an overall improvement on the separation
+values obtained with TODGA (ca. 2.5).<sup><xref ref-type="bibr" rid="ref43">43</xref></sup> Taking into account the selectivity of SO<sub>3</sub>-Ph-BTBP (SF<sub>Cm/Am</sub>: 1.6), we can calculate a separation factor of ca. 1.9
+for iPDdDGA without the addition of complexant. This corresponds to
+the values found in <xref rid="fig5" ref-type="fig">Figure <xref rid="fig5" ref-type="fig">5</xref></xref> for extractions with 0.1 mol·L<sup>–1</sup> of
+iPDdDGA, the same concentration used in the stripping experiments.</p><p>Distribution ratios of lanthanides are higher than 1 at all tested
+concentrations of nitric acid and BTBP ligand. At 2.5 mmol·L<sup>–1</sup> of SO<sub>3</sub>-Ph-BTBP in 0.1 mol·L<sup>–1</sup> of HNO<sub>3</sub>, a condition where Am is effectively stripped
+(as observed in <xref rid="fig10" ref-type="fig">Figure <xref rid="fig10" ref-type="fig">10</xref></xref>), a workable SF<sub>La/Am</sub> value of 5 is obtained. However,
+this separation factor increases with higher SO<sub>3</sub>-Ph-BTBP
+concentrations, going up to 19. This indicates that the separation
+factor can be improved by optimizing both the SO<sub>3</sub>-Ph-BTBP
+and HNO<sub>3</sub> concentrations of the stripping solution.</p><p>The reason for this increased selectivity between Am and Cm using
+the iPDdDGA derivative with branched alkyl chains is not yet fully
+understood. Comparison of <italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>′,<italic toggle="yes">N</italic>′-tetrabutyldiglycolamide
+(T<italic toggle="yes">n</italic>BDGA), <italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>′,<italic toggle="yes">N</italic>′-tetra-<italic toggle="yes">iso</italic>butyldiglycolamide (T<italic toggle="yes">i</italic>BDGA), and <italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>′,<italic toggle="yes">N</italic>′-tetra-<italic toggle="yes">sec</italic>butyldiglycolamide (T<italic toggle="yes">s</italic>BDGA) with TODGA has shown improved SF<sub>Cm/Am</sub> for T<italic toggle="yes">n</italic>BDGA and decreased factors for T<italic toggle="yes">i</italic>BDGA
+and T<italic toggle="yes">s</italic>BDGA.<sup><xref ref-type="bibr" rid="ref41">41</xref></sup> Branching
+in the β position decreases both <italic toggle="yes">D</italic><sub>An</sub> and SF<sub>Cm/Am</sub>, while steric hindrance at the α position
+increased <italic toggle="yes">D</italic><sub>An</sub> 10-fold compared to the
+linear molecule but also decreased SF<sub>Cm/Am</sub>. A study of
+the extraction of lanthanides by DGAs has indicated that introducing
+the branching point further away from the metal-ion binding site improves
+the extraction strength and selectivity, with branching in the β
+position giving the poorest selectivity.<sup><xref ref-type="bibr" rid="ref29">29</xref></sup> Branching at the α position was, however, not tested, and
+of all the tested DGAs the best lanthanide separation properties were
+found for DMDODGA. The Cm/Am selectivity of these DGAs was not tested.
+Previous research suggested that EDdDGA likely has poorer selectivity
+than iPDdDGA, as well as higher extraction strength that would make
+stripping more difficult.<sup><xref ref-type="bibr" rid="ref42">42</xref></sup> However, it
+is evident that steric hindrance is an important factor contributing
+to the Cm/Am selectivity of DGA-type extractants, with both chain
+length and branching influencing the separation factors. The synthesis
+and testing of new DGA analogues with small changes to the alkyl chains,
+as well as acquisition of thermodynamic data and the study of the
+complexes formed in the organic phase through spectroscopic methods,
+could give more insight into the influence of steric hindrance on
+the Cm/Am selectivity.</p></sec></sec><sec id="sec5"><title>Conclusions</title><p>A new DGA extractant containing both isopropyl
+and dodecyl alkyl
+chains, iPDdDGA, was investigated for its extraction properties with
+the AmSel system, employing TODGA, as a reference. It was observed
+that iPDdDGA was similar to TODGA and other DGAs in kinetics and complex
+stoichiometry, but the distribution ratios are at least 1 order of
+magnitude larger than those observed for TODGA. Despite stronger extraction
+of trivalent actinides and lanthanides, selective stripping of Am
+is feasible with an aqueous phase containing 2.5 mmol·L<sup>–1</sup> of SO<sub>3</sub>-Ph-BTBP in 0.1 mol·L<sup>–1</sup> of
+HNO<sub>3</sub>, resulting in a SF<sub>Cm/Am</sub> of 2.8 and a SF<sub>La/Am</sub> of 5. These values can be further optimized as separation
+factors between Cm and Am of 3.0 were readily obtained, and separation
+factors between La and Am as high as 19 were achieved. The SF<sub>Cm/Am</sub> in the iPDdDGA-based AmSel was on average higher than
+the original TODGA-based AmSel process by a value of 0.5, a 20% improvement
+in separation factor. This improvement in separation factor is a result
+of an optimized steric hindrance, although the reason for this influence
+is not yet fully understood and requires more research of the effect
+of alkyl chains on extractions of Am and Cm. Furthermore, key data
+necessary for the development of an iPDdDGA-based AmSel process are
+still missing. This includes insight into properties such as the hydrolytic
+and radiolytic stability, influence of degradation compounds, and
+loading capacity, which must be investigated to determine whether
+iPDdDGA is a viable alternative for TODGA. Such data would also allow
+for an optimization of both the organic and the stripping phase. Most
+critically, the behavior of fission products, some of which are known
+to be coextracted by DGA extractants, during the loading and stripping
+steps should also still be investigated to ensure a full separation
+of Am from the HAR can be achieved. Nevertheless, these first extraction
+results are promising and demonstrate the potential of novel DGA structures
+to improve current separation processes.</p></sec></body><back><notes id="notes1" notes-type="si"><title>Supporting Information Available</title><p>The
+Supporting Information is
+available free of charge at <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/10.1021/acsomega.4c06426?goto=supporting-info">https://pubs.acs.org/doi/10.1021/acsomega.4c06426</ext-link>.<list id="silist" list-type="simple"><list-item><p>Additional data of stripping experiments at higher nitric
+acid concentrations and equilibrium nitric acid concentrations after
+stripping experiments (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://pubs.acs.org/doi/suppl/10.1021/acsomega.4c06426/suppl_file/ao4c06426_si_001.pdf">PDF</ext-link>)</p></list-item></list></p></notes><sec sec-type="supplementary-material"><title>Supplementary Material</title><supplementary-material content-type="local-data" id="sifile1" position="float" orientation="portrait"><media xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="ao4c06426_si_001.pdf" position="float" orientation="portrait"><?suppdata-name ao4c06426_si_001.pdf?><?suppdata-size 106657?><?suppdata-md5 969963fba56b3904126100cfd173545e?><?suppdata-image-server-status NEVER_LOAD?><?suppdata-mime-type application?><?suppdata-mime-sub-type pdf?><?suppdata-cloudpmc-urn urn:app:fe85/11635462/969963fba56b/ao4c06426_si_001.pdf?><caption><p>ao4c06426_si_001.pdf</p></caption></media></supplementary-material></sec><notes notes-type="COI-statement" id="notes2"><p>The authors
+declare no competing financial interest.</p></notes><ack><title>Acknowledgments</title><p>The authors would like to thank the Radiochemical
+Analysis group at SCK CEN for performing the ICP–MS analyses.
+F.K. acknowledges the SCK CEN Academy for providing funding for a
+PhD fellowship and the FPS Economy for the support via the Energy
+Transition Fund.</p></ack><ref-list><title>References</title><ref id="ref1"><mixed-citation publication-type="report" id="cit1"><source>Implications of Partitioning and Transmutation in Radioactive Waste
+Management</source>; <publisher-name>International Atomic Energy Agency</publisher-name>: <publisher-loc>Vienna</publisher-loc>, <year>2004</year>. <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.iaea.org/publications/7112/implications-of-partitioning-and-transmutation-in-radioactive-waste-management">https://www.iaea.org/publications/7112/implications-of-partitioning-and-transmutation-in-radioactive-waste-management</uri>.</mixed-citation></ref><ref id="ref2"><mixed-citation publication-type="report" id="cit2"><person-group person-group-type="allauthors"><name name-style="western"><surname>Lensa</surname><given-names>W. v.</given-names></name>; <name name-style="western"><surname>Nabbi</surname><given-names>R.</given-names></name></person-group><source>RED-IMPACT Impact of
+Partitioning, Transmutation and Waste Reduction Technologies on the
+Final Nuclear Waste Disposal Synthesis Report</source>; INIS-DE--0496, <publisher-loc>Germany</publisher-loc>, <year>2008</year>. <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://inis.iaea.org/search/search.aspx?orig_q=RN:39117966">http://inis.iaea.org/search/search.aspx?orig_q=RN:39117966</uri>.</mixed-citation></ref><ref id="ref3"><mixed-citation publication-type="book" id="cit3"><person-group person-group-type="allauthors"><name name-style="western"><surname>Herbst</surname><given-names>R. S.</given-names></name>; <name name-style="western"><surname>Baron</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Nilsson</surname><given-names>M.</given-names></name></person-group><article-title>Standard and advanced
+separation: PUREX processes for nuclear fuel reprocessing</article-title>. In <source>Advanced Separation Techniques for Nuclear Fuel Reprocessing
+and Radioactive Waste Treatment</source>; <person-group person-group-type="editor"><name name-style="western"><surname>Nash</surname><given-names>K. L.</given-names></name>, <name name-style="western"><surname>Lumetta</surname><given-names>G. J.</given-names></name></person-group>, Eds.; <publisher-name>Woodhead
+Publishing</publisher-name>, <year>2011</year>; pp <fpage>141</fpage>–<lpage>175</lpage>.</mixed-citation></ref><ref id="ref4"><mixed-citation publication-type="book" id="cit4"><person-group person-group-type="assignee"><collab>European Commission; Directorate-General
+for Research and Innovation</collab></person-group>; <person-group person-group-type="allauthors"><name name-style="western"><surname>Hudson</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Madic</surname><given-names>C.</given-names></name></person-group><source>High-Level Liquid Waste Partitioning
+by Means of Completely Incinerable Extractants</source>; <publisher-name>Publications Office of the EU</publisher-name>, <year>1998</year>.</mixed-citation></ref><ref id="ref5"><mixed-citation publication-type="journal" id="cit5"><name name-style="western"><surname>Sasaki</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Sugo</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Suzuki</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Tachimori</surname><given-names>S.</given-names></name>
+<article-title>The novel
+extractants, diglycolamides, for the extraction of lanthanides and
+actinides in HNO<sub>3</sub>-n-dodecane system</article-title>. <source>Solvent Extr. Ion Exch.</source>
+<year>2001</year>, <volume>19</volume> (<issue>1</issue>), <fpage>91</fpage>–<lpage>103</lpage>. <pub-id pub-id-type="doi">10.1081/SEI-100001376</pub-id>.</mixed-citation></ref><ref id="ref6"><mixed-citation publication-type="journal" id="cit6"><name name-style="western"><surname>Ansari</surname><given-names>S. A.</given-names></name>; <name name-style="western"><surname>Pathak</surname><given-names>P. N.</given-names></name>; <name name-style="western"><surname>Manchanda</surname><given-names>V. K.</given-names></name>; <name name-style="western"><surname>Husain</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Prasad</surname><given-names>A. K.</given-names></name>; <name name-style="western"><surname>Parmar</surname><given-names>V. S. N.</given-names></name>
+<article-title>N,N’,N’-Tetraoctyl diglycolamide (TODGA):
+a promising extractant for actinide-partitioning from high-level waste
+(HLW)</article-title>. <source>Solvent Extr. Ion Exch.</source>
+<year>2005</year>, <volume>23</volume> (<issue>4</issue>), <fpage>463</fpage>–<lpage>479</lpage>. <pub-id pub-id-type="doi">10.1081/SEI-200066296</pub-id>.</mixed-citation></ref><ref id="ref7"><mixed-citation publication-type="journal" id="cit7"><name name-style="western"><surname>Modolo</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Asp</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Schreinemachers</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Vijgen</surname><given-names>H.</given-names></name>
+<article-title>Development of a TODGA
+based Process for Partitioning of Actinides from a PUREX Raffinate
+Part I: Batch Extraction Optimization Studies and Stability Tests</article-title>. <source>Solvent Extr. Ion Exch.</source>
+<year>2007</year>, <volume>25</volume> (<issue>6</issue>), <fpage>703</fpage>–<lpage>721</lpage>. <pub-id pub-id-type="doi">10.1080/07366290701634578</pub-id>.</mixed-citation></ref><ref id="ref8"><mixed-citation publication-type="journal" id="cit8"><name name-style="western"><surname>Whittaker</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Geist</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Modolo</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Taylor</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Sarsfield</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Wilden</surname><given-names>A.</given-names></name>
+<article-title>Applications of Diglycolamide Based
+Solvent Extraction
+Processes in Spent Nuclear Fuel Reprocessing, Part 1: TODGA</article-title>. <source>Solvent Extr. Ion Exch.</source>
+<year>2018</year>, <volume>36</volume> (<issue>3</issue>), <fpage>223</fpage>–<lpage>256</lpage>. <pub-id pub-id-type="doi">10.1080/07366299.2018.1464269</pub-id>.</mixed-citation></ref><ref id="ref9"><mixed-citation publication-type="journal" id="cit9"><name name-style="western"><surname>Sugo</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Sasaki</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Tachimori</surname><given-names>S.</given-names></name>
+<article-title>Studies on
+hydrolysis and radiolysis
+of N,N,N′,N′-tetraoctyl-3-oxapentane-1,5-diamide</article-title>. <source>Radiochim. Acta</source>
+<year>2002</year>, <volume>90</volume> (<issue>3</issue>), <fpage>161</fpage>–<lpage>165</lpage>. <pub-id pub-id-type="doi">10.1524/ract.2002.90.3_2002.161</pub-id>.</mixed-citation></ref><ref id="ref10"><mixed-citation publication-type="journal" id="cit10"><name name-style="western"><surname>Modolo</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Asp</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Vijgen</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Malmbeck</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Magnusson</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Sorel</surname><given-names>C.</given-names></name>
+<article-title>Demonstration of a
+TODGA-Based Continuous Counter-Current Extraction
+Process for the Partitioning of Actinides from a Simulated PUREX Raffinate,
+Part II: Centrifugal Contactor Runs</article-title>. <source>Solvent
+Extr. Ion Exch.</source>
+<year>2008</year>, <volume>26</volume> (<issue>1</issue>), <fpage>62</fpage>–<lpage>76</lpage>. <pub-id pub-id-type="doi">10.1080/07366290701784175</pub-id>.</mixed-citation></ref><ref id="ref11"><mixed-citation publication-type="journal" id="cit11"><name name-style="western"><surname>Mincher</surname><given-names>B. J.</given-names></name>; <name name-style="western"><surname>Modolo</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Mezyk</surname><given-names>S. P.</given-names></name>
+<article-title>Review Article: The Effects of Radiation
+Chemistry on Solvent Extraction 3: A Review of Actinide and Lanthanide
+Extraction</article-title>. <source>Solvent Extr. Ion Exch.</source>
+<year>2009</year>, <volume>27</volume> (<issue>5–6</issue>), <fpage>579</fpage>–<lpage>606</lpage>. <pub-id pub-id-type="doi">10.1080/07366290903114098</pub-id>.</mixed-citation></ref><ref id="ref12"><mixed-citation publication-type="journal" id="cit12"><name name-style="western"><surname>Kimberlin</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Guillaumont</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Arpigny</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Camès</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>Guilbaud</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Saint-Louis</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Galán</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Berthon</surname><given-names>L.</given-names></name>
+<article-title>An experimental and computational
+look at the radiolytic
+degradation of TODGA and the effect on metal complexation</article-title>. <source>New J. Chem.</source>
+<year>2021</year>, <volume>45</volume> (<issue>28</issue>), <fpage>12479</fpage>–<lpage>12493</lpage>. <pub-id pub-id-type="doi">10.1039/D1NJ01143J</pub-id>.</mixed-citation></ref><ref id="ref13"><mixed-citation publication-type="journal" id="cit13"><name name-style="western"><surname>Kimberlin</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Saint-Louis</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Guillaumont</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Camès</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>Guilbaud</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Berthon</surname><given-names>L.</given-names></name>
+<article-title>Effect of metal complexation on diglycolamide
+radiolysis: a comparison between ex situ gamma and in situ alpha irradiation</article-title>. <source>Phys. Chem. Chem. Phys.</source>
+<year>2022</year>, <volume>24</volume> (<issue>16</issue>), <fpage>9213</fpage>–<lpage>9228</lpage>. <pub-id pub-id-type="doi">10.1039/D1CP05731F</pub-id>.<pub-id pub-id-type="pmid">35388813</pub-id>
+</mixed-citation></ref><ref id="ref14"><mixed-citation publication-type="journal" id="cit14"><name name-style="western"><surname>Galán</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Núñez</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Espartero</surname><given-names>A. G.</given-names></name>; <name name-style="western"><surname>Sedano</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Durana</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>de Mendoza</surname><given-names>J.</given-names></name>
+<article-title>Radiolytic Stability of TODGA: Characterization of
+Degraded Samples under Different Experimental Conditions</article-title>. <source>Procedia Chem.</source>
+<year>2012</year>, <volume>7</volume>, <fpage>195</fpage>–<lpage>201</lpage>. <pub-id pub-id-type="doi">10.1016/j.proche.2012.10.033</pub-id>.</mixed-citation></ref><ref id="ref15"><mixed-citation publication-type="journal" id="cit15"><name name-style="western"><surname>Tachimori</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Sasaki</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Suzuki</surname><given-names>S.-i.</given-names></name>
+<article-title>Modification
+of TODGA-n-dodecane
+solvent with a monoamide for high loading of lanthanides(III) and
+actinides(III)</article-title>. <source>Solvent Extr. Ion Exch.</source>
+<year>2002</year>, <volume>20</volume> (<issue>6</issue>), <fpage>687</fpage>–<lpage>699</lpage>. <pub-id pub-id-type="doi">10.1081/SEI-120016073</pub-id>.</mixed-citation></ref><ref id="ref16"><mixed-citation publication-type="journal" id="cit16"><name name-style="western"><surname>Magnusson</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Christiansen</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>Glatz</surname><given-names>J. P.</given-names></name>; <name name-style="western"><surname>Malmbeck</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Modolo</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Serrano-Purroy</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Sorel</surname><given-names>C.</given-names></name>
+<article-title>Demonstration of a TODGA based Extraction
+Process for the Partitioning of Minor Actinides from a PUREX Raffinate</article-title>. <source>Solvent Extr. Ion Exch.</source>
+<year>2009</year>, <volume>27</volume> (<issue>1</issue>), <fpage>26</fpage>–<lpage>35</lpage>. <pub-id pub-id-type="doi">10.1080/07366290802544726</pub-id>.</mixed-citation></ref><ref id="ref17"><mixed-citation publication-type="journal" id="cit17"><name name-style="western"><surname>Serrano-Purroy</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Baron</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Christiansen</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>Malmbeck</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Sorel</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Glatz</surname><given-names>J.-P.</given-names></name>
+<article-title>Recovery of minor
+actinides from HLLW using the DIAMEX
+process</article-title>. <source>Radiochim. Acta</source>
+<year>2005</year>, <volume>93</volume>, <fpage>351</fpage>–<lpage>355</lpage>. <pub-id pub-id-type="doi">10.1524/ract.93.6.351.65642</pub-id>.</mixed-citation></ref><ref id="ref18"><mixed-citation publication-type="journal" id="cit18"><name name-style="western"><surname>Sypula</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Wilden</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Schreinemachers</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Malmbeck</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Geist</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Taylor</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Modolo</surname><given-names>G.</given-names></name>
+<article-title>Use of Polyaminocarboxylic
+Acids
+as Hydrophilic Masking Agents for Fission Products in Actinide Partitioning
+Processes</article-title>. <source>Solvent Extr. Ion Exch.</source>
+<year>2012</year>, <volume>30</volume> (<issue>7</issue>), <fpage>748</fpage>–<lpage>764</lpage>. <pub-id pub-id-type="doi">10.1080/07366299.2012.700591</pub-id>.</mixed-citation></ref><ref id="ref19"><mixed-citation publication-type="journal" id="cit19"><name name-style="western"><surname>Modolo</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Wilden</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Kaufholz</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Bosbach</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Geist</surname><given-names>A.</given-names></name>
+<article-title>Development
+and demonstration of innovative partitioning processes (i-SANEX and
+1-cycle SANEX) for actinide partitioning</article-title>. <source>Prog.
+Nucl. Energy</source>
+<year>2014</year>, <volume>72</volume>, <fpage>107</fpage>–<lpage>114</lpage>. <pub-id pub-id-type="doi">10.1016/j.pnucene.2013.07.021</pub-id>.</mixed-citation></ref><ref id="ref20"><mixed-citation publication-type="journal" id="cit20"><name name-style="western"><surname>Deepika</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Sabharwal</surname><given-names>K. N.</given-names></name>; <name name-style="western"><surname>Srinivasan</surname><given-names>T. G.</given-names></name>; <name name-style="western"><surname>Vasudeva Rao</surname><given-names>P. R.</given-names></name>
+<article-title>Studies
+on the Use of<italic toggle="yes">N,N,N</italic>′<italic toggle="yes">,N</italic>′-Tetra(2-ethylhexyl)
+Diglycolamide (TEHDGA) for Actinide Partitioning. I: Investigation
+on Third-Phase Formation and Extraction Behavior</article-title>. <source>Solvent Extr. Ion Exch.</source>
+<year>2010</year>, <volume>28</volume> (<issue>2</issue>), <fpage>184</fpage>–<lpage>201</lpage>. <pub-id pub-id-type="doi">10.1080/07366290903565885</pub-id>.</mixed-citation></ref><ref id="ref21"><mixed-citation publication-type="thesis" id="cit21"><person-group person-group-type="allauthors"><name name-style="western"><surname>Mossand</surname><given-names>G.</given-names></name></person-group><article-title>Recherche
+de nouveaux
+ligands pour l’extraction sélective de l’uranium
+et des terres rares</article-title>. Ph.D. Dissertation, <publisher-name>Universitè Grenoble Alpes</publisher-name>, <publisher-loc>Grenoble</publisher-loc>, <year>2017</year>. <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://tel.archives-ouvertes.fr/tel-03086901">https://tel.archives-ouvertes.fr/tel-03086901</uri>.</mixed-citation></ref><ref id="ref22"><mixed-citation publication-type="journal" id="cit22"><name name-style="western"><surname>Ravi</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Suneesh</surname><given-names>A. S.</given-names></name>; <name name-style="western"><surname>Prathibha</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Venkatesan</surname><given-names>K. A.</given-names></name>; <name name-style="western"><surname>Antony</surname><given-names>M. P.</given-names></name>; <name name-style="western"><surname>Srinivasan</surname><given-names>T. G.</given-names></name>; <name name-style="western"><surname>Vasudeva Rao</surname><given-names>P. R.</given-names></name>
+<article-title>Extraction
+Behavior of Some Actinides and Fission Products from Nitric Acid Medium
+by a New Unsymmetrical Diglycolamide</article-title>. <source>Solvent
+Extr. Ion Exch.</source>
+<year>2011</year>, <volume>29</volume> (<issue>1</issue>), <fpage>86</fpage>–<lpage>105</lpage>. <pub-id pub-id-type="doi">10.1080/07366299.2011.539421</pub-id>.</mixed-citation></ref><ref id="ref23"><mixed-citation publication-type="journal" id="cit23"><name name-style="western"><surname>Ravi</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Venkatesan</surname><given-names>K. A.</given-names></name>; <name name-style="western"><surname>Antony</surname><given-names>M. P.</given-names></name>; <name name-style="western"><surname>Srinivasan</surname><given-names>T. G.</given-names></name>; <name name-style="western"><surname>Vasudeva Rao</surname><given-names>P. R.</given-names></name>
+<article-title>Co-extraction and stripping behavior of trivalent actinides
+and fission products in <italic toggle="yes">N</italic>,<italic toggle="yes">N</italic>-di-2-ethylhexyl-<italic toggle="yes">N</italic>′,<italic toggle="yes">N</italic>′-dioctyl-diglycolamide</article-title>. <source>Radiochim. Acta</source>
+<year>2013</year>, <volume>101</volume> (<issue>5</issue>), <fpage>301</fpage>–<lpage>306</lpage>. <pub-id pub-id-type="doi">10.1524/ract.2013.2015</pub-id>.</mixed-citation></ref><ref id="ref24"><mixed-citation publication-type="journal" id="cit24"><name name-style="western"><surname>Ravi</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Venkatesan</surname><given-names>K. A.</given-names></name>; <name name-style="western"><surname>Antony</surname><given-names>M. P.</given-names></name>; <name name-style="western"><surname>Srinivasan</surname><given-names>T. G.</given-names></name>; <name name-style="western"><surname>Vasudeva Rao</surname><given-names>P. R.</given-names></name>
+<article-title>Tuning the diglycolamides for modifier-free minor actinide
+partitioning</article-title>. <source>J. Radioanal. Nucl. Chem.</source>
+<year>2013</year>, <volume>295</volume> (<issue>2</issue>), <fpage>1283</fpage>–<lpage>1292</lpage>. <pub-id pub-id-type="doi">10.1007/s10967-012-1905-9</pub-id>.</mixed-citation></ref><ref id="ref25"><mixed-citation publication-type="journal" id="cit25"><name name-style="western"><surname>Vasudeva
+Rao</surname><given-names>P. R.</given-names></name>; <name name-style="western"><surname>Kolarik</surname><given-names>Z.</given-names></name>
+<article-title>A review of third phase formation
+in extraction of actinides by neutral organophosphorus extractants</article-title>. <source>Solvent Extr. Ion Exch.</source>
+<year>1996</year>, <volume>14</volume> (<issue>6</issue>), <fpage>955</fpage>–<lpage>993</lpage>. <pub-id pub-id-type="doi">10.1080/07366299608918378</pub-id>.</mixed-citation></ref><ref id="ref26"><mixed-citation publication-type="journal" id="cit26"><name name-style="western"><surname>Bauduin</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Testard</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Berthon</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Zemb</surname><given-names>T.</given-names></name>
+<article-title>Relation between
+the
+hydrophile/hydrophobe ratio of malonamide extractants and the stability
+of the organic phase: investigation at high extractant concentrations</article-title>. <source>Phys. Chem. Chem. Phys.</source>
+<year>2007</year>, <volume>9</volume> (<issue>28</issue>), <fpage>3776</fpage>–<lpage>3785</lpage>. <pub-id pub-id-type="doi">10.1039/b701479a</pub-id>.<pub-id pub-id-type="pmid">17622412</pub-id>
+</mixed-citation></ref><ref id="ref27"><mixed-citation publication-type="book" id="cit27"><person-group person-group-type="allauthors"><name name-style="western"><surname>Testard</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Zemb</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Bauduin</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Berthon</surname><given-names>L.</given-names></name></person-group><article-title>Third-phase Formation in Liquid/Liquid
+Extraction: A Colloidal Approach</article-title>. In <source>Ion Exchange
+and Solvent Extraction, A Series of Advances</source>, <edition>19</edition>th ed.; <person-group person-group-type="editor"><name name-style="western"><surname>Moyer</surname><given-names>B. A.</given-names></name></person-group>, Ed.; <publisher-name>CRC Press</publisher-name>, <year>2009</year>; Vol. <volume>19</volume>.</mixed-citation></ref><ref id="ref28"><mixed-citation publication-type="journal" id="cit28"><name name-style="western"><surname>Tokheim</surname><given-names>B. G.</given-names></name>; <name name-style="western"><surname>Kelly</surname><given-names>S. S.</given-names></name>; <name name-style="western"><surname>Ronald</surname><given-names>R. C.</given-names></name>; <name name-style="western"><surname>Nash</surname><given-names>K. L.</given-names></name>
+<article-title>Synthesis and characterization
+of new unsymmetrical diglycolamide extractants for lanthanide ion
+partitioning: part one—straight-chain alkyl derivatives</article-title>. <source>J. Radioanal. Nucl. Chem.</source>
+<year>2020</year>, <volume>326</volume> (<issue>1</issue>), <fpage>789</fpage>–<lpage>800</lpage>. <pub-id pub-id-type="doi">10.1007/s10967-020-07368-2</pub-id>.</mixed-citation></ref><ref id="ref29"><mixed-citation publication-type="journal" id="cit29"><name name-style="western"><surname>Stamberga</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Healy</surname><given-names>M. R.</given-names></name>; <name name-style="western"><surname>Bryantsev</surname><given-names>V. S.</given-names></name>; <name name-style="western"><surname>Albisser</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Karslyan</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Reinhart</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>Paulenova</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Foster</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Popovs</surname><given-names>I.</given-names></name>; <name name-style="western"><surname>Lyon</surname><given-names>K.</given-names></name>; et al. <article-title>Structure
+Activity Relationship Approach toward the
+Improved Separation of Rare-Earth Elements Using Diglycolamides</article-title>. <source>Inorg. Chem.</source>
+<year>2020</year>, <volume>59</volume> (<issue>23</issue>), <fpage>17620</fpage>–<lpage>17630</lpage>. <pub-id pub-id-type="doi">10.1021/acs.inorgchem.0c02861</pub-id>.<pub-id pub-id-type="pmid">33186015</pub-id>
+</mixed-citation></ref><ref id="ref30"><mixed-citation publication-type="journal" id="cit30"><name name-style="western"><surname>Liu</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Zhao</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Liu</surname><given-names>Z.</given-names></name>; <name name-style="western"><surname>Liu</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Zhou</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Jiao</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Zhang</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Gao</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>He</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Zhang</surname><given-names>S.</given-names></name>
+<article-title>Study on the extraction of lanthanides by isomeric diglycolamide
+extractants: an experimental and theoretical study</article-title>. <source>RSC Adv.</source>
+<year>2022</year>, <volume>12</volume> (<issue>2</issue>), <fpage>790</fpage>–<lpage>797</lpage>. <pub-id pub-id-type="doi">10.1039/D1RA07020G</pub-id>.<pub-id pub-id-type="pmcid">PMC8978646</pub-id><pub-id pub-id-type="pmid">35425104</pub-id></mixed-citation></ref><ref id="ref31"><mixed-citation publication-type="journal" id="cit31"><name name-style="western"><surname>Ravi</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Venkatesan</surname><given-names>K. A.</given-names></name>; <name name-style="western"><surname>Antony</surname><given-names>M. P.</given-names></name>; <name name-style="western"><surname>Srinivasan</surname><given-names>T. G.</given-names></name>; <name name-style="western"><surname>Vasudeva Rao</surname><given-names>P. R.</given-names></name>
+<article-title>Solvent extraction behavior of trivalent metal ions
+in diglycolamides having same carbon to oxygen ratio</article-title>. <source>Sep. Sci. Technol.</source>
+<year>2016</year>, <volume>51</volume> (<issue>1</issue>), <fpage>32</fpage>–<lpage>40</lpage>. <pub-id pub-id-type="doi">10.1080/01496395.2015.1085874</pub-id>.</mixed-citation></ref><ref id="ref32"><mixed-citation publication-type="journal" id="cit32"><name name-style="western"><surname>Mowafy</surname><given-names>E. A.</given-names></name>; <name name-style="western"><surname>Mohamed</surname><given-names>D.</given-names></name>
+<article-title>Extraction of rare earth elements
+from nitrate solution
+using novel unsymmetrical diglycolamide</article-title>. <source>Sep.
+Sci. Technol.</source>
+<year>2017</year>, <volume>52</volume> (<issue>6</issue>), <fpage>1006</fpage>–<lpage>1014</lpage>. <pub-id pub-id-type="doi">10.1080/01496395.2016.1274760</pub-id>.</mixed-citation></ref><ref id="ref33"><mixed-citation publication-type="journal" id="cit33"><name name-style="western"><surname>Ravi</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Venkatesan</surname><given-names>K. A.</given-names></name>; <name name-style="western"><surname>Antony</surname><given-names>M. P.</given-names></name>; <name name-style="western"><surname>Srinivasan</surname><given-names>T. G.</given-names></name>; <name name-style="western"><surname>Vasudeva Rao</surname><given-names>P. R.</given-names></name>
+<article-title>New unsymmetrical digycolamide ligands for trivalent
+actinide separation</article-title>. <source>Radiochim. Acta</source>
+<year>2014</year>, <volume>102</volume> (<issue>7</issue>), <fpage>609</fpage>–<lpage>617</lpage>. <pub-id pub-id-type="doi">10.1515/ract-2014-2189</pub-id>.</mixed-citation></ref><ref id="ref34"><mixed-citation publication-type="journal" id="cit34"><name name-style="western"><surname>Ravi</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Venkatesan</surname><given-names>K. A.</given-names></name>; <name name-style="western"><surname>Antony</surname><given-names>M. P.</given-names></name>; <name name-style="western"><surname>Srinivasan</surname><given-names>T. G.</given-names></name>; <name name-style="western"><surname>Vasudeva Rao</surname><given-names>P. R.</given-names></name>
+<article-title>Unsymmetrical
+diglycolamide for the safe management
+of nuclear waste</article-title>. <source>J. Environ. Chem. Eng.</source>
+<year>2013</year>, <volume>1</volume> (<issue>4</issue>), <fpage>690</fpage>–<lpage>695</lpage>. <pub-id pub-id-type="doi">10.1016/j.jece.2013.07.002</pub-id>.</mixed-citation></ref><ref id="ref35"><mixed-citation publication-type="journal" id="cit35"><name name-style="western"><surname>Swami</surname><given-names>K. R.</given-names></name>; <name name-style="western"><surname>Venkatesan</surname><given-names>K. A.</given-names></name>; <name name-style="western"><surname>Sahu</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Ali</surname><given-names>S. M.</given-names></name>
+<article-title>The effect of alkyl
+chain length attached to the diglycolamide and n-paraffin on the aggregation
+behaviour of diglycolamide and MD simulation of aggregates</article-title>. <source>J. Mol. Struct.</source>
+<year>2020</year>, <volume>1221</volume>, <fpage>128795</fpage><pub-id pub-id-type="doi">10.1016/j.molstruc.2020.128795</pub-id>.</mixed-citation></ref><ref id="ref36"><mixed-citation publication-type="journal" id="cit36"><name name-style="western"><surname>Ravi</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Venkatesan</surname><given-names>K. A.</given-names></name>; <name name-style="western"><surname>Antony</surname><given-names>M. P.</given-names></name>; <name name-style="western"><surname>Srinivasan</surname><given-names>T. G.</given-names></name>; <name name-style="western"><surname>Vasudeva Rao</surname><given-names>P. R.</given-names></name>
+<article-title>Feasibility
+of Using Di-Dodecyl-Di-Octyl Diglycolamide
+for Partitioning of Minor Actinides from Fast Reactor High-Level Liquid
+Waste</article-title>. <source>Solvent Extr. Ion Exch.</source>
+<year>2014</year>, <volume>32</volume> (<issue>4</issue>), <fpage>424</fpage>–<lpage>436</lpage>. <pub-id pub-id-type="doi">10.1080/07366299.2013.866857</pub-id>.</mixed-citation></ref><ref id="ref37"><mixed-citation publication-type="journal" id="cit37"><name name-style="western"><surname>Ravi</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Venkatesan</surname><given-names>K. A.</given-names></name>; <name name-style="western"><surname>Antony</surname><given-names>M. P.</given-names></name>; <name name-style="western"><surname>Srinivasan</surname><given-names>T. G.</given-names></name>; <name name-style="western"><surname>Vasudeva Rao</surname><given-names>P. R.</given-names></name>
+<article-title>Single-cycle
+method for partitioning of trivalent actinides
+using completely incinerable reagents from nitric acid medium</article-title>. <source>Radiochim. Acta</source>
+<year>2014</year>, <volume>102</volume> (<issue>7</issue>), <fpage>599</fpage>–<lpage>607</lpage>. <pub-id pub-id-type="doi">10.1515/ract-2014-2183</pub-id>.</mixed-citation></ref><ref id="ref38"><mixed-citation publication-type="journal" id="cit38"><name name-style="western"><surname>Ravi</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Robert Selvan</surname><given-names>B.</given-names></name>; <name name-style="western"><surname>Venkatesan</surname><given-names>K. A.</given-names></name>; <name name-style="western"><surname>Antony</surname><given-names>M. P.</given-names></name>; <name name-style="western"><surname>Srinivasan</surname><given-names>T. G.</given-names></name>; <name name-style="western"><surname>Vasudeva Rao</surname><given-names>P. R.</given-names></name>
+<article-title>Evaluation of radiation stability of N,N-didodecyl
+N′,N′-di-octyl diglycolamide: a promising reagent for
+actinide partitioning</article-title>. <source>J. Radioanal. Nucl. Chem.</source>
+<year>2014</year>, <volume>299</volume> (<issue>1</issue>), <fpage>879</fpage>–<lpage>885</lpage>. <pub-id pub-id-type="doi">10.1007/s10967-013-2776-4</pub-id>.</mixed-citation></ref><ref id="ref39"><mixed-citation publication-type="journal" id="cit39"><name name-style="western"><surname>Ravi</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Selvan</surname><given-names>B. R.</given-names></name>; <name name-style="western"><surname>Venkatesan</surname><given-names>K. A.</given-names></name>; <name name-style="western"><surname>Antony</surname><given-names>M. P.</given-names></name>; <name name-style="western"><surname>Srinivasan</surname><given-names>T. G.</given-names></name>; <name name-style="western"><surname>Vasudeva Rao</surname><given-names>P. R.</given-names></name>
+<article-title>Radiolytic
+stability of di-2-ethylhexyl-dioctyl diglycolamide</article-title>. <source>Radiochim. Acta</source>
+<year>2014</year>, <volume>102</volume> (<issue>5</issue>), <fpage>451</fpage>–<lpage>457</lpage>. <pub-id pub-id-type="doi">10.1515/ract-2013-2123</pub-id>.</mixed-citation></ref><ref id="ref40"><mixed-citation publication-type="thesis" id="cit40"><person-group person-group-type="allauthors"><name name-style="western"><surname>Chapron</surname><given-names>S.</given-names></name></person-group><article-title>Synthesis and
+evaluation of aqueous complexing agents for the americium/curium separation.
+Synthèse et évaluation de complexants aqueux pour la
+séparation américium/curium</article-title>. Ph.D. Dissertation, <publisher-name>Université Montpellier II—Sciences et Techniques du
+Languedoc</publisher-name>, <year>2014</year>. <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://tel.archives-ouvertes.fr/tel-01347107">https://tel.archives-ouvertes.fr/tel-01347107</uri>.</mixed-citation></ref><ref id="ref41"><mixed-citation publication-type="journal" id="cit41"><name name-style="western"><surname>Chapron</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Marie</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Arrachart</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Miguirditchian</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Pellet-Rostaing</surname><given-names>S.</given-names></name>
+<article-title>New Insight into the Americium/Curium
+Separation by
+Solvent Extraction using Diglycolamides</article-title>. <source>Solvent
+Extr. Ion Exch.</source>
+<year>2015</year>, <volume>33</volume> (<issue>3</issue>), <fpage>236</fpage>–<lpage>248</lpage>. <pub-id pub-id-type="doi">10.1080/07366299.2014.1000792</pub-id>.</mixed-citation></ref><ref id="ref42"><mixed-citation publication-type="weblink" id="cit42"><person-group person-group-type="allauthors"><name name-style="western"><surname>Bourg</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Marie</surname><given-names>C.</given-names></name></person-group><article-title>GENIORS project
+report: WPSAR
+5; D11.5; CEA</article-title>. <year>2020</year>, <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5d21b4245&amp;appId=PPGMS">https://ec.europa.eu/research/participants/documents/downloadPublic?documentIds=080166e5d21b4245&amp;appId=PPGMS</uri>.</mixed-citation></ref><ref id="ref43"><mixed-citation publication-type="journal" id="cit43"><name name-style="western"><surname>Wagner</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Müllich</surname><given-names>U.</given-names></name>; <name name-style="western"><surname>Geist</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Panak</surname><given-names>P. J.</given-names></name>
+<article-title>Selective Extraction
+of Am(III) from PUREX Raffinate: The AmSel System</article-title>. <source>Solvent Extr. Ion Exch.</source>
+<year>2016</year>, <volume>34</volume> (<issue>2</issue>), <fpage>103</fpage>–<lpage>113</lpage>. <pub-id pub-id-type="doi">10.1080/07366299.2015.1129192</pub-id>.</mixed-citation></ref><ref id="ref44"><mixed-citation publication-type="journal" id="cit44"><name name-style="western"><surname>Nave</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Modolo</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Madic</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Testard</surname><given-names>F.</given-names></name>
+<article-title>Aggregation
+Properties
+of N,N,N′,N′-Tetraoctyl-3-oxapentanediamide (TODGA)
+in n-Dodecane</article-title>. <source>Solvent Extr. Ion Exch.</source>
+<year>2004</year>, <volume>22</volume> (<issue>4</issue>), <fpage>527</fpage>–<lpage>551</lpage>. <pub-id pub-id-type="doi">10.1081/SEI-120039721</pub-id>.</mixed-citation></ref><ref id="ref45"><mixed-citation publication-type="book" id="cit45"><person-group person-group-type="allauthors"><name name-style="western"><surname>Dovlete</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Povinec</surname><given-names>P. P.</given-names></name></person-group><article-title>Quantification
+of uncertainty in gamma-spectrometric analysis of environmental samples</article-title>. In <source>Quantifying Uncertainty in Nuclear Analytical Measurements</source>; <publisher-name>International Atomic Energy Agency</publisher-name>, <year>2004</year>; pp <fpage>103</fpage>–<lpage>126</lpage>.</mixed-citation></ref><ref id="ref46"><mixed-citation publication-type="journal" id="cit46"><name name-style="western"><surname>Wilden</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Modolo</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Lange</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Sadowski</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Beele</surname><given-names>B. B.</given-names></name>; <name name-style="western"><surname>Skerencak-Frech</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Panak</surname><given-names>P. J.</given-names></name>; <name name-style="western"><surname>Iqbal</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Verboom</surname><given-names>W.</given-names></name>; <name name-style="western"><surname>Geist</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Bosbach</surname><given-names>D.</given-names></name>
+<article-title>Modified Diglycolamides for the An(III)
++ Ln(III) Co-separation: Evaluation by Solvent Extraction and Time-Resolved
+Laser Fluorescence Spectroscopy</article-title>. <source>Solvent Extr.
+Ion Exch.</source>
+<year>2014</year>, <volume>32</volume> (<issue>2</issue>), <fpage>119</fpage>–<lpage>137</lpage>. <pub-id pub-id-type="doi">10.1080/07366299.2013.833791</pub-id>.</mixed-citation></ref><ref id="ref47"><mixed-citation publication-type="journal" id="cit47"><name name-style="western"><surname>Gujar</surname><given-names>R. B.</given-names></name>; <name name-style="western"><surname>Ansari</surname><given-names>S. A.</given-names></name>; <name name-style="western"><surname>Murali</surname><given-names>M. S.</given-names></name>; <name name-style="western"><surname>Mohapatra</surname><given-names>P. K.</given-names></name>; <name name-style="western"><surname>Manchanda</surname><given-names>V. K.</given-names></name>
+<article-title>Comparative evaluation of two substituted
+diglycolamide
+extractants for ’actinide partitioning</article-title>. <source>J. Radioanal. Nucl. Chem.</source>
+<year>2010</year>, <volume>284</volume> (<issue>2</issue>), <fpage>377</fpage>–<lpage>385</lpage>. <pub-id pub-id-type="doi">10.1007/s10967-010-0467-y</pub-id>.</mixed-citation></ref><ref id="ref48"><mixed-citation publication-type="journal" id="cit48"><name name-style="western"><surname>Sastry</surname><given-names>N. V.</given-names></name>; <name name-style="western"><surname>Valand</surname><given-names>M. K.</given-names></name>
+<article-title>Viscosities and Densities for Heptane
++ 1-Pentanol,
++1-Hexanol, +1-Heptanol, +1-Octanol, +1-Decanol, and +1-Dodecanol
+at 298.15 K and 308.15 K</article-title>. <source>J. Chem. Eng. Data</source>
+<year>1996</year>, <volume>41</volume> (<issue>6</issue>), <fpage>1426</fpage>–<lpage>1428</lpage>. <pub-id pub-id-type="doi">10.1021/je9601725</pub-id>.</mixed-citation></ref><ref id="ref49"><mixed-citation publication-type="journal" id="cit49"><name name-style="western"><surname>Kaufholz</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Modolo</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Wilden</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Sadowski</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Bosbach</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Wagner</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Geist</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Panak</surname><given-names>P. J.</given-names></name>; <name name-style="western"><surname>Lewis</surname><given-names>F. W.</given-names></name>; <name name-style="western"><surname>Harwood</surname><given-names>L. M.</given-names></name>
+<article-title>Solvent Extraction
+and Fluorescence Spectroscopic Investigation
+of the Selective Am(III) Complexation with TS-BTPhen</article-title>. <source>Solvent Extr. Ion Exch.</source>
+<year>2016</year>, <volume>34</volume> (<issue>2</issue>), <fpage>126</fpage>–<lpage>140</lpage>. <pub-id pub-id-type="doi">10.1080/07366299.2016.1151308</pub-id>.</mixed-citation></ref><ref id="ref50"><mixed-citation publication-type="journal" id="cit50"><name name-style="western"><surname>Boubals</surname><given-names>N.</given-names></name>; <name name-style="western"><surname>Wagner</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Dumas</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Chanèac</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Manie</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Kaufholz</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Marie</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Panak</surname><given-names>P. J.</given-names></name>; <name name-style="western"><surname>Modolo</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Geist</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Guilbaud</surname><given-names>P.</given-names></name>
+<article-title>Complexation of Actinide(III)
+and Lanthanide(III) with H4TPAEN for a Separation of Americium from
+Curium and Lanthanides</article-title>. <source>Inorg. Chem.</source>
+<year>2017</year>, <volume>56</volume> (<issue>14</issue>), <fpage>7861</fpage>–<lpage>7869</lpage>. <pub-id pub-id-type="doi">10.1021/acs.inorgchem.7b00603</pub-id>.<pub-id pub-id-type="pmid">28665602</pub-id>
+</mixed-citation></ref><ref id="ref51"><mixed-citation publication-type="journal" id="cit51"><name name-style="western"><surname>Mowafy</surname><given-names>E. A.</given-names></name>; <name name-style="western"><surname>Aly</surname><given-names>H. F.</given-names></name>
+<article-title>Synthesis of some
+N,N,N′,N′-Tetraalkyl-3-Oxa-Pentane-1,5-Diamide
+and their Applications in Solvent Extraction</article-title>. <source>Solvent Extr. Ion Exch.</source>
+<year>2007</year>, <volume>25</volume> (<issue>2</issue>), <fpage>205</fpage>–<lpage>224</lpage>. <pub-id pub-id-type="doi">10.1080/07366290601169352</pub-id>.</mixed-citation></ref><ref id="ref52"><mixed-citation publication-type="journal" id="cit52"><name name-style="western"><surname>Woodhead</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>McLachlan</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Taylor</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Müllich</surname><given-names>U.</given-names></name>; <name name-style="western"><surname>Geist</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Wilden</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Modolo</surname><given-names>G.</given-names></name>
+<article-title>Nitric Acid Extraction
+into a TODGA Solvent Modified with 1-Octanol</article-title>. <source>Solvent Extr. Ion Exch.</source>
+<year>2019</year>, <volume>37</volume> (<issue>2</issue>), <fpage>173</fpage>–<lpage>190</lpage>. <pub-id pub-id-type="doi">10.1080/07366299.2019.1625201</pub-id>.</mixed-citation></ref><ref id="ref53"><mixed-citation publication-type="journal" id="cit53"><name name-style="western"><surname>Geist</surname><given-names>A.</given-names></name>
+<article-title>Extraction
+of Nitric Acid into Alcohol: Kerosene Mixtures</article-title>. <source>Solvent Extr. Ion Exch.</source>
+<year>2010</year>, <volume>28</volume> (<issue>5</issue>), <fpage>596</fpage>–<lpage>607</lpage>. <pub-id pub-id-type="doi">10.1080/07366299.2010.499286</pub-id>.</mixed-citation></ref><ref id="ref54"><mixed-citation publication-type="journal" id="cit54"><name name-style="western"><surname>Jensen</surname><given-names>M. P.</given-names></name>; <name name-style="western"><surname>Yaita</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Chiarizia</surname><given-names>R.</given-names></name>
+<article-title>Reverse-Micelle
+Formation in the
+Partitioning of Trivalent f-Element Cations by Biphasic Systems Containing
+a Tetraalkyldiglycolamide</article-title>. <source>Langmuir</source>
+<year>2007</year>, <volume>23</volume> (<issue>9</issue>), <fpage>4765</fpage>–<lpage>4774</lpage>. <pub-id pub-id-type="doi">10.1021/la0631926</pub-id>.<pub-id pub-id-type="pmid">17391052</pub-id>
+</mixed-citation></ref><ref id="ref55"><mixed-citation publication-type="conf-proc" id="cit55"><person-group person-group-type="allauthors"><name name-style="western"><surname>Bell</surname><given-names>K.</given-names></name>; <name name-style="western"><surname>Geist</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>McLachlan</surname><given-names>F.</given-names></name>; <name name-style="western"><surname>Modolo</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Taylor</surname><given-names>R.</given-names></name>; <name name-style="western"><surname>Wilden</surname><given-names>A.</given-names></name></person-group><article-title>Nitric
+acid extraction into
+TODGA</article-title>. In <source>Atalante 2012 International Conference
+on Nuclear Chemistry for Sustainable Fuel Cycles</source>, <year>2012</year>; Vol. <volume>7</volume>, pp <fpage>152</fpage>–<lpage>159</lpage>.</mixed-citation></ref><ref id="ref56"><mixed-citation publication-type="journal" id="cit56"><name name-style="western"><surname>Campbell</surname><given-names>E. L.</given-names></name>; <name name-style="western"><surname>Holfeltz</surname><given-names>V. E.</given-names></name>; <name name-style="western"><surname>Hall</surname><given-names>G. B.</given-names></name>; <name name-style="western"><surname>Nash</surname><given-names>K. L.</given-names></name>; <name name-style="western"><surname>Lumetta</surname><given-names>G. J.</given-names></name>; <name name-style="western"><surname>Levitskaia</surname><given-names>T. G.</given-names></name>
+<article-title>Nitric
+Acid and Water Extraction by T2EHDGA in n-Dodecane</article-title>. <source>Solvent Extr. Ion Exch.</source>
+<year>2017</year>, <volume>35</volume> (<issue>7</issue>), <fpage>586</fpage>–<lpage>603</lpage>. <pub-id pub-id-type="doi">10.1080/07366299.2017.1400161</pub-id>.</mixed-citation></ref><ref id="ref57"><mixed-citation publication-type="journal" id="cit57"><name name-style="western"><surname>Sasaki</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Rapold</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Arisaka</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Hirata</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Kimura</surname><given-names>T.</given-names></name>; <name name-style="western"><surname>Hill</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Cote</surname><given-names>G.</given-names></name>
+<article-title>An additional insight
+into the correlation
+between the distribution ratios and the aqueous acidity of the TODGA
+system</article-title>. <source>Solvent Extr. Ion Exch.</source>
+<year>2007</year>, <volume>25</volume> (<issue>2</issue>), <fpage>187</fpage>–<lpage>204</lpage>. <pub-id pub-id-type="doi">10.1080/07366290601169345</pub-id>.</mixed-citation></ref><ref id="ref58"><mixed-citation publication-type="journal" id="cit58"><name name-style="western"><surname>Mowafy</surname><given-names>E. A.</given-names></name>; <name name-style="western"><surname>Alshammari</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Mohamed</surname><given-names>D.</given-names></name>
+<article-title>Extraction Behaviors of Critical
+Rare Earth Elements with Novel Structurally Tailored Unsymmetrical
+Diglycolamides from Acidic Media</article-title>. <source>Solvent Extr.
+Ion Exch.</source>
+<year>2021</year>, <volume>40</volume>, <fpage>387</fpage>–<lpage>411</lpage>. <pub-id pub-id-type="doi">10.1080/07366299.2021.1925002</pub-id>.</mixed-citation></ref><ref id="ref59"><mixed-citation publication-type="journal" id="cit59"><name name-style="western"><surname>Picayo</surname><given-names>G. A.</given-names></name>; <name name-style="western"><surname>Etz</surname><given-names>B. D.</given-names></name>; <name name-style="western"><surname>Vyas</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Jensen</surname><given-names>M. P.</given-names></name>
+<article-title>Characterization
+of the ALSEP Process at Equilibrium: Speciation and Stoichiometry
+of the Extracted Complex</article-title>. <source>ACS Omega</source>
+<year>2020</year>, <volume>5</volume> (<issue>14</issue>), <fpage>8076</fpage>–<lpage>8089</lpage>. <pub-id pub-id-type="doi">10.1021/acsomega.0c00209</pub-id>.<pub-id pub-id-type="pmid">32309717</pub-id>
+<pub-id pub-id-type="pmcid">PMC7161052</pub-id></mixed-citation></ref><ref id="ref60"><mixed-citation publication-type="journal" id="cit60"><name name-style="western"><surname>Panja</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Mohapatra</surname><given-names>P. K.</given-names></name>; <name name-style="western"><surname>Tripathi</surname><given-names>S. C.</given-names></name>; <name name-style="western"><surname>Dhekane</surname><given-names>G. D.</given-names></name>; <name name-style="western"><surname>Gandhi</surname><given-names>P. M.</given-names></name>; <name name-style="western"><surname>Janardan</surname><given-names>P.</given-names></name>
+<article-title>Liquid–liquid
+extraction and pertraction behavior
+of Am(III) and Sr(II) with diglycolamide carrier extractants</article-title>. <source>J. Membr. Sci.</source>
+<year>2012</year>, <volume>399–400</volume>, <fpage>28</fpage>–<lpage>36</lpage>. <pub-id pub-id-type="doi">10.1016/j.memsci.2012.01.020</pub-id>.</mixed-citation></ref><ref id="ref61"><mixed-citation publication-type="journal" id="cit61"><name name-style="western"><surname>Panja</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Mohapatra</surname><given-names>P. K.</given-names></name>; <name name-style="western"><surname>Tripathi</surname><given-names>S. C.</given-names></name>; <name name-style="western"><surname>Dhekane</surname><given-names>G. D.</given-names></name>; <name name-style="western"><surname>Gandhi</surname><given-names>P. M.</given-names></name>; <name name-style="western"><surname>Janardan</surname><given-names>P.</given-names></name>
+<article-title>Liquid –
+Liquid Extraction and Pertraction of
+Eu(III) from Nitric Acid Medium Using Several Substituted Diglycolamide
+Extractants</article-title>. <source>Sep. Sci. Technol.</source>
+<year>2013</year>, <volume>48</volume> (<issue>14</issue>), <fpage>2179</fpage>–<lpage>2187</lpage>. <pub-id pub-id-type="doi">10.1080/01496395.2013.790447</pub-id>.</mixed-citation></ref><ref id="ref62"><mixed-citation publication-type="journal" id="cit62"><name name-style="western"><surname>Sasaki</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Sugo</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Suzuki</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Kimura</surname><given-names>T.</given-names></name>
+<article-title>A method for the determination
+of extraction capacity and its application to N,N,N′,N′-tetraalkylderivatives
+of diglycolamide-monoamide/n-dodecane media</article-title>. <source>Anal. Chim. Acta</source>
+<year>2005</year>, <volume>543</volume> (<issue>1–2</issue>), <fpage>31</fpage>–<lpage>37</lpage>. <pub-id pub-id-type="doi">10.1016/j.aca.2005.04.061</pub-id>.</mixed-citation></ref><ref id="ref63"><mixed-citation publication-type="journal" id="cit63"><name name-style="western"><surname>Liu</surname><given-names>Q.</given-names></name>; <name name-style="western"><surname>Zhou</surname><given-names>J.</given-names></name>; <name name-style="western"><surname>Zhu</surname><given-names>L.</given-names></name>; <name name-style="western"><surname>Zhang</surname><given-names>Y.</given-names></name>; <name name-style="western"><surname>Li</surname><given-names>D.</given-names></name>; <name name-style="western"><surname>Yang</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Tian</surname><given-names>G.</given-names></name>
+<article-title>Extraction of Actinides Including
+Neptunyl (V) by Asymmetrical N,N’-Dimethyl-N,N’-Dioctyl-Diglycolamide
+in Comparison with Symmetrical N,N,N’,N’-Tetraoctyl-Diglycolamide—Sterically
+Structural Insight into Actinide Separations</article-title>. <source>Solvent Extr. Ion Exch.</source>
+<year>2020</year>, <volume>38</volume> (<issue>5</issue>), <fpage>485</fpage>–<lpage>495</lpage>. <pub-id pub-id-type="doi">10.1080/07366299.2020.1765493</pub-id>.</mixed-citation></ref><ref id="ref64"><mixed-citation publication-type="journal" id="cit64"><name name-style="western"><surname>Mathur</surname><given-names>J. N.</given-names></name>; <name name-style="western"><surname>Nash</surname><given-names>K. L.</given-names></name>
+<article-title>Thermodynamics of extraction of Am(III)
+and Eu(III)
+from nitrate and thiocyanate media with octyl(phenyl)-N,N-diisobutylcarbamoylmethylphosphine
+oxide</article-title>. <source>Solvent Extr. Ion Exch.</source>
+<year>1998</year>, <volume>16</volume> (<issue>6</issue>), <fpage>1341</fpage>–<lpage>1356</lpage>. <pub-id pub-id-type="doi">10.1080/07366299808934583</pub-id>.</mixed-citation></ref><ref id="ref65"><mixed-citation publication-type="journal" id="cit65"><name name-style="western"><surname>Ansari</surname><given-names>S. A.</given-names></name>; <name name-style="western"><surname>Pathak</surname><given-names>P. N.</given-names></name>; <name name-style="western"><surname>Husain</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Prasad</surname><given-names>A. K.</given-names></name>; <name name-style="western"><surname>Parmar</surname><given-names>V. S.</given-names></name>; <name name-style="western"><surname>Manchanda</surname><given-names>V. K.</given-names></name>
+<article-title>Extraction
+of actinides using N, N, N′, N′-tetraoctyl
+diglycolamide (TODGA): a thermodynamic study</article-title>. <source>Radiochim. Acta</source>
+<year>2006</year>, <volume>94</volume> (<issue>6–7</issue>), <fpage>307</fpage>–<lpage>312</lpage>. <pub-id pub-id-type="doi">10.1524/ract.2006.94.6.307</pub-id>.</mixed-citation></ref><ref id="ref66"><mixed-citation publication-type="journal" id="cit66"><name name-style="western"><surname>Geist</surname><given-names>A.</given-names></name>; <name name-style="western"><surname>Adnet</surname><given-names>J. M.</given-names></name>; <name name-style="western"><surname>Bourg</surname><given-names>S.</given-names></name>; <name name-style="western"><surname>Ekberg</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Galan</surname><given-names>H.</given-names></name>; <name name-style="western"><surname>Guilbaud</surname><given-names>P.</given-names></name>; <name name-style="western"><surname>Miguirditchian</surname><given-names>M.</given-names></name>; <name name-style="western"><surname>Modolo</surname><given-names>G.</given-names></name>; <name name-style="western"><surname>Rhodes</surname><given-names>C.</given-names></name>; <name name-style="western"><surname>Taylor</surname><given-names>R.</given-names></name>
+<article-title>An overview of solvent
+extraction processes developed
+in Europe for advanced nuclear fuel recycling, part 1-heterogeneous
+recycling</article-title>. <source>Sep. Sci. Technol.</source>
+<year>2021</year>, <volume>56</volume>, <fpage>1866</fpage>–<lpage>1881</lpage>. <pub-id pub-id-type="doi">10.1080/01496395.2020.1795680</pub-id>.</mixed-citation></ref><ref id="ref67"><mixed-citation publication-type="journal" id="cit67"><name name-style="western"><surname>Peroutka</surname><given-names>A. A.</given-names></name>; <name name-style="western"><surname>Galley</surname><given-names>S. S.</given-names></name>; <name name-style="western"><surname>Shafer</surname><given-names>J. C.</given-names></name>
+<article-title>Elucidating
+the speciation of extracted
+lanthanides by diglycolamides</article-title>. <source>Coord. Chem.
+Rev.</source>
+<year>2023</year>, <volume>482</volume>, <fpage>215071</fpage><pub-id pub-id-type="doi">10.1016/j.ccr.2023.215071</pub-id>.</mixed-citation></ref></ref-list></back></article>

@@ -1,0 +1,71 @@
+23
+CN (Oa+Oe)
+So2
+E(0), eV
+r(Eu-Oa), Å
+r(Eu-Oe), Å
+r(Eu-Ca), Å
+r(Eu-Ce), Å
+O, Å2
+C, Å2
+9.0(7)
+1.190(88)
+8.0(12)
+2.369(9)
+2.51(4)
+3.23(3)
+3.42(3)
+0.0049(26)
+0.0051(31)
+8.3(12)
+1.190(174)
+8.7(21)
+2.375(23)
+2.54(6)
+3.25(6)
+3.44(7)
+0.0046(32)
+0.0075(69)
+9.0(5)
+1.229(71)
+8.7(6)
+2.371(7)
+2.52(2)
+3.26(2)
+3.46(2)
+0.0044(11)
+0.0041(22)
+6.8(4)
+1.229(75)
+8.8(7)
+2.369(7)
+2.51(2)
+3.25(2)
+3.45(2)
+0.0047(13)
+0.0052(25)
+9.0(5)
+1.177(66)
+9.0(6)
+2.372(7)
+2.54(2)
+3.27(2)
+3.46(2)
+0.0034(8)
+0.0042(21)
+6.1(4)
+1.177(79)
+9.2(8)
+2.367(8)
+2.51(2)
+3.24(2)
+3.43(2)
+0.0042(14)
+0.0049(29)
+aThe coordination numbers for Oa, Oe, Ca, and Ce were fixed at 6, 3, 6, and 6 for samples at low 
+Dy3+ loading (615 mM). Coordination numbers at high (9.23 mM) Dy3+ loading were obtained 
+assuming the same amplitude reduction factors, So2, at low and high Dy3+ loading. Fitting of the 
+EXAFS data for DEHPDGA was done over a range of 3 to 9.5 Å
+−1 and for TODGA and 
+DMDODGA over a range of 3 to 12.0 Å
+−1.

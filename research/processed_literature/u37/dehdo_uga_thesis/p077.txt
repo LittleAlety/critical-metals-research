@@ -1,0 +1,28 @@
+Chapter 2 
+43 
+ 
+6 hours and distilled to remove peroxide impurities. The following compositions of 
+scintillation grade chemicals (in wt/vol%) were used for the preparation of cocktail [99]. 
+Naphthalene: 10% (secondary solvent), 2,5-Diphenyl oxazole: 0.7% (PPO, primary solute), 
+1,4-Bis(5-phenyloxazol-2-yl) benzene: 0.03% (POPOP, wavelength shifter) and a 
+complexing agent  tri-n-octyl phosphine oxide: 4% (TOPO). Naphthalene acts as an 
+intermediate solvent that is capable of transmitting the energy from the primary solvent to the 
+scintillator, thereby by-passing the quenching agent [100]. The prepared cocktail was stored 
+in an amber coloured bottle. Acid quenching [101] is one of the major problems encountered 
+during the liquid scintillation counting, and hence the quenching of scintillation by nitric acid 
+was also studied. Steps were taken to avoid quenching by aliquoting only 50 L, in the case 
+of samples containing concentrated nitric acid. Samples containing lower activities were 
+counted for longer time. 
+ 
+2.3.2. Column chromatography 
+The reaction products were purified by column chromatography. A column was 
+packed with silica gel of mesh size 100-200. For faster elution of the compounds from the 
+column, the top and bottom of the column was packed with silica gel of mesh size 60 to 120 
+to a small extent (5-6 cm long). Hexane or petroleum ether was used as the mobile phase.  
+ 
+2.3.3. Organic synthesis  
+Several diglycolamic acids and unsymmetrical diglycolamides (UDGAs) were 
+synthesized by the procedure described elsewhere [102]. Synthesis of UDGAs consist two 
+steps. The first step involved the reaction between diglycolic anhydride and dialkylamine to 
+obtain corresponding diglycolamic acid. In the second step, the diglycolamic acid was reacted 
+with another (desired) dialkylamine in the presence of dicyclohexylcarbodiimide (DCC) to 

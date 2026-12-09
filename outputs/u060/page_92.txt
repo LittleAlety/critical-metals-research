@@ -1,0 +1,48 @@
+75 
+.From Figure 16, it is observed that the.experimental data 
+for the total organic concentration deviate from the linear 
+relation of Equation 49. 
+This is expected since during the 
+extraction process there is a definite interaction between the 
+different metal ions in both phases and also between like ions.· 
+These interactions work synergistically and increase the total 
+organic concentration from that of Equation 49 by a 
+~YT. 
+As 
+previously discussed, the total interaction effect is the sum-
+mation of all the individual component interaction effects, 
+(SO) 
+The addition of Equations 49 and 50 gives the YT as measured 
+experimentally. 
+The above interaction effects need. to be 
++ 
+determined and correlated as a· function of xce/JC.r, H 
+and 
+x8m/(xsm +~d). ·Each individual term may be.obtained by 
+subtracting the partial extractability yM from the correspond-
+ing experimental concentration at each condition studied. 
+~Ysm 
+* 
+Xsm·· 
+( Sla) 
+= Ysm -
+Ysm = Ysm -
+Ysm<x.r > 
+* 
+~d 
+(Slb) 
+~YNd = YNd -
+YNd = YNd -
+YNd <x-> 
+. 
+T 
+~y 
+= 
+* xce 
+(Slc) 
+Yce -
+Yce = Yce - Yce<x.r > 
+Ce 
+Before this is done, however, we need to discuss "tilie separation 
+'! 
+factor variation. 

@@ -1,0 +1,30 @@
+ 
+ Chapter 1 
+ 
+23
+ 
+TRUEX process[20-23] was employed by several researchers for the partitioning of 
+minor actinides from simulated as well as from genuine HLLW. However, it has several 
+limitations such as  
+1. 0.2 M OФCMPO/n-dodecane forms third phase during the solvent extraction and 
+demands the addition of high concentration of phase modifier, (1.2 M TBP). 
+2. The distribution ratios of trivalent actinides from 3-4 M nitric acid medium (acidity of 
+a typical HLLW) are not high. Therefore, more number of extraction stages are 
+needed for the complete extraction. 
+3. The distribution ratios of trivalent actinides are relatively higher at lower acidities 
+(~0.1 M HNO3), which make the back-extraction from the loaded organic phase 
+difficult. 
+4. The TRUEX solvent undergoes radiolytic degradation during actinide separation and 
+degradation products interfere during stripping. 
+Another extractant, namely trialkyl phosphine oxide (TRPO) has been developed and 
+tested by China for the partitioning of trivalent actinides. The structure of TRPO is given in 
+figure 1.4, where the alkyl group R is either octyl or hexyl alone, and a mixture of hexyl, 
+heptyl and octyl groups. A 30% TRPO in n-dodecane was evaluated for the metal ion 
+extraction from nitric acid medium [26,27]. However, this solvent system suffers from many 
+limitations such as,  
+1. 30% TRPO solution in n-dodecane forms third phase even with 3 M nitric acid. 
+Therefore, addition of siginificant amount of phase modifier (20% TBP) is essential.  
+2. The distribution ratio of Am(III) is less than 1 at 3-4 M nitric acid, and reasonable  
+values are achieved only at lower concentrations of nitric acid medium(less than 1 M). 
+In view of this, aqueous phase acidity of HLLW has to be lowered several times by 
+multiple dilutions. 

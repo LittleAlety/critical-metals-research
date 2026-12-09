@@ -1,0 +1,10 @@
+﻿doi,n,aux_r2,vif,top_correlate,top_r,verdict
+10.1007/s10967-020-07368-2,34,1.0,inf,TPSA,1.0,不可识别
+10.1039/C6DT04034A,18,1.0,inf,NumRotatableBonds,1.0,不可识别
+10.1039/C7DT01954H,17,1.0,inf,NumRotatableBonds,1.0,不可识别
+10.1039/D4GC01146E,70,1.0,inf,TPSA,1.0,不可识别
+10.1080/07366290802672212,23,1.0,inf,NumHAcceptors,0.9188,不可识别
+10.15261/serdj.18.93,6,1.0,inf,TPSA,1.0,不可识别
+10.1557/PROC-353-1293,6,1.0,inf,MolLogP,1.0,不可识别
+10.3923/jas.2010.1781.1786,20,1.0,inf,TPSA,-1.0,不可识别
+https://cordis.europa.eu/project/id/211267,108,0.6778,3.104,nO,0.5167,可识别

@@ -1,0 +1,80 @@
+Chapter 3 
+ 
+66 
+ 
+ 
+Table 3.1. The structures and names of the DGAs 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+3.2. Determination of basicity of DEHDODGA 
+Neutral ligands such as DGAs generally extract nitric acid to a significant extent from 
+the aqueous phase. The “basicity” or “conditional acid extraction constant”, (KH) of a ligand 
+is the measure of amount of nitric acid extraction by the ligand, which determines its 
+complexing ability with metal ions. Figure 3.1 shows the extraction of nitric acid by a 
+solution of DEHDODGA in n-dodecane as a function of nitric acid concentration in the 
+aqueous phase at constant temperature 298 K. It is observed that the amount of nitric acid 
+extracted into organic phase increases with increase in concentration of DEHDODGA in the 
+organic phase as well as nitric acid concentration in the aqueous phase. When the equilibrium 
+concentration of nitric acid in the aqueous phase exceeds 9 M and 4 M, there was a third 
+phase formation in case of 0.03 M and higher concentrations of DEHDODGA (0.1 M or 
+S.No. 
+Name 
+Structure 
+1. 
+N,N,N’,N’,-tetra-octyl-3-
+oxapentane-1,5-diamide  
+(or) tetra-octyl 
+diglycolamide 
+ 
+2. 
+N,N-di-2-ethylhexyl-N’,N’-
+di-octyl-3-oxapentane-1,5-
+diamide (or) di-ethylhexyl-
+di-octyl-diglycolamide 
+ 
+3. 
+N,N,N’,N’,-tetra-2-
+ethylhexyl-3-oxapentane-
+1,5-diamide  (or) tetra-
+ethylhexyl-diglycolamide 
+ 
+O
+N
+N
+O
+O
+H17C8
+H17C8
+C8H17
+C8H17
+TODGA
+O
+N
+N
+O
+O
+H17C8
+H17C8
+C8'H17
+C8'H17
+DEHDODGA
+O
+N
+N
+O
+O
+C8'H17
+C8'H17
+C8'H17
+C8'H17
+TEHDGA

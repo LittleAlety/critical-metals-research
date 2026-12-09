@@ -1,0 +1,74 @@
+Table 9. 
+Equilibrium data and separation factors for the systems (SmC1 3-cecl3 and 
+NdC1 3-CeC1 3 ) -
+HC1-H 20-l M D2EHPA-Amsco at ~ 0.64 M total aqueous 
+concentration 
+Aqueous phase concentrations ..... · ············-··organic phase concentrations 
+(moles/1.) 
+(moles/1.) 
+No. 
+HCl 
+Total RE 
+Sm 
+Nd 
+Ce 
+Total RE 
+Sm 
+Nd 
+Ce 
+1 
+0.392 
+0.6405 
+0.4562 
+0.1897 
+0.1252 
+0.1222 
+0.002960 
+2 
+0.401 
+--o. 629 6 
+0.1937 
+0.4282 
+0.1081 
+0.09708 
+0.01102 
+3 
+0.406. 
+0.6326 
+0.4476 
+0.1897 
+0.07364 
+0.0612 
+0.01244 
+4 
+0.408 
+0.6336. 
+0.1942 
+0.4405 
+0.05980 
+0.02766 
+0.032135 
+5 
+0.824 
+0.6305 
+0.3160 
+0.3120 
+0.01809 
+0.01262 
+0.00574 
+SeEaration factors 
+No. 
+8srn,Ce 
+BNd,Ce 
+1 
+18.41 
+2 
+19.48 
+3 
+2.08 
+4 
+1.95 
+5 
+2.01 
+-....) 
+-....) 

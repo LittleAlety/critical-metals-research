@@ -1,0 +1,55 @@
+15
+DGA Resin and Contact 
+Concentration
+Dw
+% Extraction
+% DGA loading 
+based on 3:1 
+DGA:Dy Mole 
+Ratio
+% DGA loading
+Based on 2:1 
+DGA:Dy Mole 
+Ratio
+DEHPDGA 0.615 mM Dy
+1,751,000 
+99.99%
+15.3%
+10.2%
+DEHPDGA 9.23 mM Dy 
+51.03
+39.0%
+89.4%
+59.6%
+TODGA 0.615 mM Dy
+4,199,000
+99.99%
+15.1%
+10.0%
+TODGA 9.23 mM Dy
+181.4
+67.2%
+151%
+101%
+DMDODGA 0.615 mM Dy
+40,290,000
+99.999%
+10.0%
+6.60%
+DMDODGA 9.23 mM Dy
+4,144.0
+98.2%
+147%
+97.9%
+DMDODGA produced the greatest weight distribution values, followed by TODGA and lastly, 
+DEHPDGA. As expected, Dw values were greater at the lower Dy concentrations than that of the 
+higher concentrations. Ligand characteristics such as rare earth loading and molecular geometry 
+associated specifically with DMDODGA and DEHPDGA may have attributed to these varying 
+Dw results. DMDODGA’s molecular mass is significantly lower than that of TODGA and 
+DEHPDGA (385 g/mol vs 581g/mol and 585 g/mol, respectively), resulting in a higher molar 
+loading based on the 40 wt% DGA by mass in the resin. Previous studies examined DGA 
+molecular geometry and how it affects steric strain and coordination energies in Ln complexation 
+in liquid-liquid extraction. [16] Sasaki et. al., [7] reported the effects of alkyl substituents on DGA 
+Ln extraction from nitric acid. The results posit that DGAs with the shortest alkyl chains exhibit 
+the highest distribution ratios, while DGAs with branched chain substituents such as N,N,N’,N’-
+tetra-2-ethylhexyl diglycolamide (T2EHDGA) exhibit lower distribution ratios. Sengupta et. al., 

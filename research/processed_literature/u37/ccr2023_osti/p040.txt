@@ -1,0 +1,96 @@
+40 
+ 
+Due to the importance of supramolecular aggregate formation for extracting Ln3+ and, notably the absence of 
+1 
+these supramolecular aggregates upon extraction from HCl, it follows that chloride weakens extraction of Ln3+ in 
+2 
+comparison to nitrate.[59,98] The trend established for inter-aggregate attractive interactions is as follows: HClO4 
+3 
+> HNO3 > HCl > HCOOH > LiNO3.[54] This trend is dependent upon the availability of H+ in facilitating 
+4 
+hydrogen bonding networks and the charge-to-surface area ratio of the anion. Extraction of H2O, which increases 
+5 
+the hydrogen bond network, depends on polarizability and dissociation strength of the acid.[57]  
+6 
+ 
+7 
+The impact of H+ on extraction is consistent with DLS results that determined NaNO3 is less effective for Ln3+ 
+8 
+extraction when compared with HNO3.[29] This observation is mirrored in Ce3+−malonamide solvent extraction 
+9 
+systems with 3 M HNO3 and 3 M LiNO3 aqueous phases. Nitric acid enhances the extraction of Ce3+ in ways that 
+10 
+lithium nitrate cannot, namely by the organization of the organic phase—presumably through hydrogen-bonding 
+11 
+interactions—into reverse micellar like aggregates.[58,147] Similarly, introducing Eu3+ into TODGA and 
+12 
+T2EHDGA/n-dodecane systems with 0.01 M HNO3 and 3 M NaNO3 resulted in no change to the small-angle 
+13 
+scattering data, when compared to the 0.01 M HNO3 system.[34] This suggests that H+(H3O+) is critical for 
+14 
+initiating aggregation required for extraction of Ln3+ ions.[34,45]  
+15 
+ 
+16 
+3.3.2 
+Phase Modifiers Impact on Ln3+ DGA Morphology 
+17 
+ 
+18 
+The extraction capacity of Ln3+ is dependent on aggregate size, and therefore the polarity of the diluent.[38,39] As 
+19 
+such, the impact of phase modifiers on aggregate morphology was determined. The aggregate size for 
+20 
+T2EHDGA/n-dodecane with 19 vol% 1-octanol following Nd3+ contact results in the same trend following HNO3 
+21 
+contact, 1-octanol > 1-isodecanol > 1-decanol. The pair-distance distribution functions (PDDFs) corresponding to 
+22 
+these systems were obtained with DLS and are shown in Figure 22. Although 1-octanol and 1-isodecanol formed 
+23 
+larger aggregates, they also formed more spherical or ellipsoidal aggregates as represented by the approximate 
+24 
+bell-shape PDDFs. In contrast, the PDDF for 1-decanol is right-skewed, forming more elongated aggregates. In 
+25 
+each case, the average aggregate size ranged from 5-15 nm. In the presence of phase modifiers, the competing 
+26 
+dispersion forces in the polar core are effectively quenched.[87] Although both HNO3 loading and Nd3+ prevented 
+27 
+TPF, larger aggregate sizes were observed during the Nd3+ loading experiments, as HNO3 is co-extracted along 
+28 
+with Nd3+. Increasing extraction of Ln3+ with HNO3, indicates the competition between Ln3+ is synergistic rather 
+29 
+than antagonistic, as experienced by other neutral extractants.[133] 
+30 
+ 
+31 
+ 
+32 
+Figure 22. Pair-distance distribution functions for 
+0.2 
+M 
+T2EHDGA/n-dodecane 
+with 
+phase 
+modifiers 1-alcohols, following extraction of 5 g/L 
+Nd and 10 M HNO3. Different colors denote the 1-
+alcohol used, decanol (blue), isodecanol (red), and 
+decanol
+isodecanol
+octanol
+Organic phase : 
+0.2M T2EHDGA,
+1M alcohol/n-dodecane
+Aqueous phase: 
+5 g/L Nd, 10M HNO3
+Aggregate size (nm)
+0
+10
+20
+30
+0
+5
+10
+15
+20
+25
+% Intensity

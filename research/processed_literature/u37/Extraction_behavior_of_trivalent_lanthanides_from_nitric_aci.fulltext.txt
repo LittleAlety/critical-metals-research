@@ -1,0 +1,1000 @@
+===== PAGE 1 =====
+Extraction behavior of trivalent lanthanides from nitric acid medium
+by selected structurally related diglycolamides as novel extractants
+E.A. Mowafy ⇑, D. Mohamed
+Chemistry Department, Faculty of Science, Hail University, P.O. Box 2440, Hail, Saudi Arabia
+a r t i c l e
+i n f o
+Article history:
+Received 10 December 2013
+Received in revised form 26 February 2014
+Accepted 1 March 2014
+Available online 12 March 2014
+Keywords:
+Solvent extraction
+Trivalent lanthanides
+Nitric acid
+Diglycolamides
+a b s t r a c t
+The extraction afﬁnity of trivalent lanthanides, Ln(III), from nitric acid medium has been explored using a
+series of ten structurally related synthesized diglycolamides (DGA) diluted with toluene. The structure-
+reactivity relationship with extraction of trivalent lanthanides as well as their atomic number was inves-
+tigated. The extraction of nitric acid and selected lanthanide ions by N,N,N0,N0-tetradodeceyldiglycola-
+mide (TDDGA), from nitric acid medium was studied in details. Distribution ratio of the trivalent
+lanthanide ions has been studied as a function of aqueous HNO3 concentrations, DGA concentration,
+and temperature. The stoichiometry of La(III), Nd(III), and Eu(III) was determined at different nitric acid
+concentrations by slope analysis of extraction data, and enthalpy change accompanied by extraction was
+also determined and reported in this work.
+ 2014 Elsevier B.V. All rights reserved.
+1. Introduction
+Developing the valuable extractants is an important task in the
+application of innovative chemical separation techniques to the
+efﬁcient recovery and separation of metal ions from raw materials
+and industrial waste as well as partitioning of the high level radio-
+active liquid [1,2]. Radiolytic and hydrolytic degradation of extract-
+ants,
+phase
+modiﬁers,
+and
+diluents
+are
+integral
+parts
+of
+hydrometallurgical processing of radioactive materials [3–7].
+Study of the solvent extraction of lanthanides and actinides ele-
+ments using monoamides and diamides has continued over the last
+20 years [5–9]. The principal advantage of amides over organo-
+phosphorus compounds is their complete incincerability and the
+fact that the formed degradation products can be easily removed
+[3–9]. Within this context, studies relating to the utilization of a
+number of diamides for actinides and lanthanides extraction from
+aqueous nitrate media have been carried out over a number of
+years [10–12]. Malonamides are one of the favorable bidentate dia-
+mide ligands for actinides extraction [13–15]. A judicious choice of
+alkyl groups enhanced the selectivity of malonamides [12–15].
+Mowafy et al. [12,15–17], reported on the extraction of actini-
+des and lanthanides from nitrate media by several synthesized
+monoamides and diamides. Several malonamides substituted with
+oxyalkyl group at the central methelene carbon showed a higher
+afﬁnity to extract different metal ions than alkyl group-substituted
+or non-substituted malonamides at a central carbon atom [18–19].
+This
+behavior
+was
+related
+to
+the
+basic
+character
+of
+these
+malonamides.
+On
+search
+of
+new
+extractant,
+diglycolamides,
+Fig. 1, was recently introduced. Diglycolamides contain three
+oxygen atoms that can vigorously capture the metal ions, and act
+as tridentate ligands. This produces a very stable complex through
+the bonding of the extractant with the actinides. These attractive
+features make them good candidates for further investigations to
+assess their possible use in nuclear waste management. Studies
+with some diglycolamides derivatives [20–22] showed that theses
+new class of diamides were successfully used as extractants for
+selected metal ions from nitrate media and worthy for further
+investigation. Narita et al. [23,24] investigated the tridentate coor-
+dination of diglycolamide having two phenyl group in chloroform
+to the lanthanides by XRD and EXAFS analysis. The inﬂuence of
+the nature and concentration of different acids such as HCl,
+HNO3 and HClO4 extraction on the aggregation properties of digly-
+colamides such as TODGA in n-octane, 1-octanol or n-dodecane
+was investigated by several authors [25–28]. They found that the
+aggregation of TODGA increased with acid concentration of
+equilibrating solutions. However, the aggregation tendency was
+independent on TODGA concentration at ﬁxed acidity. Although,
+diglycolamides have been extensively studied for the extraction
+of actinide and lanthanide ions, only a very few work is available
+to understand the effect of diglycolamides structure on the metal
+extraction behavior.
+In our previous works [29,30], we reported on the synthesis of a
+number of novel structurally related diglycolamide compounds by
+http://dx.doi.org/10.1016/j.seppur.2014.03.005
+1383-5866/ 2014 Elsevier B.V. All rights reserved.
+⇑Corresponding author. Tel.: +966 535470594.
+E-mail address: Mowafy69@yahoo.com (E.A. Mowafy).
+Separation and Puriﬁcation Technology 128 (2014) 18–24
+Contents lists available at ScienceDirect
+Separation and Puriﬁcation Technology
+journal homepage: www.elsevier.com/locate/seppur
+
+===== PAGE 2 =====
+a modiﬁed efﬁcient method. These compounds were applied to the
+extraction of selected actinides, lanthanides, and alkaline earth
+metals under various conditions. The main goal of the present
+work was to establish the correlation between the structure of
+diglycolamide compounds under investigations toward lantha-
+nides. A systematic investigation of the extraction behavior of lan-
+thanides in HNO3 with TDDGA were also carried out. In addition, to
+deﬁne the inﬂuence of the individual substituents (alkyl or aryl) on
+the extraction ability of diglycolamides, we have synthesized ten
+structurally related diglycolamides (DGA), Fig. 1, and grouped into
+four series for comparison:
+(i) N,N,N0,N0-tetrabutyldiglycolamide (TBDGA), N,N,N0,N0-tetra-
+hexyldiglycolamide (THDGA), N,N,N0,N0-tetraoctyldiglycola-
+mide (TODGA), and N,N,N0,N0-tetradodeceyldiglycolamide
+(TDDGA), where (R = R0, symmetrical) the length of the linear
+carbon chain on the nitrogen atom changes;
+(ii) N,N,N0,N0-tetraisobutyldiglycolamide
+(TIBDGA)
+and
+N,N,N0,N0-tetra
+(2-ethylhexyl)
+diglycolamide
+(T2EHDGA),
+where (R = R0, symmetrical) the branched alkyl group on the
+nitrogen atom changes;
+(iii) N,N0-dimetyl-N,N0-diphenyldiglycolamide
+(DMDPhDGA),
+N,N0-dimethyl-N,N0-dioctyldiglcolamides
+(DMDODGA),
+where (R – R0, unsymmetrical) the length of the carbon chain
+on the nitrogen atom has different size, R is a small group (typ-
+ically methyl) and R0 a bigger one and change (alkyl or aryl);
+(iv) N,N0-di(isobutyl)-N,N0-dioctyldiglycolamides
+(DIBDODGA),
+N,N0-di(2-ethylhexyl)-N,N0-dioctyldiglycolamides
+(D2EHDODGA), where (R – R0, unsymmetrical), had the
+same R group (R = octyl) and various in R0 group (branched
+alkyl substituent).
+2. Experimental
+2.1. Chemicals
+All chemicals used were of analytical reagent grade purity and
+used without further puriﬁcation.
+2.2. Synthesis of diglycolamides
+The ten different diglycolamides investigated in this study were
+synthesized and puriﬁed in our laboratory by using the modiﬁed
+method (three- step method) reported in our previous work
+[29,30]. The purity of ﬁnal products was controlled by different
+tools such as elemental analysis, IR and H NMR which is found to
+be higher than 98%.
+2.3. General extraction procedure
+Prior to the extraction studies, the solvents were pre-equili-
+brated with aqueous phases containing the same nitrate concen-
+trations as the aqueous phase under study in order to prevent
+the co-extraction of HNO3, which could be occurred during the dis-
+tribution of metal ions. Liquid-liquid extractions were carried out
+by shaking equal volumes of aqueous and organic phases for about
+15 min (equilibrium) in a thermostated water bath adjusted to the
+desired temperatures (15–55 ± 0.5 C). The two phases were then
+centrifuged and assayed by taking know aliquots from the aqueous
+phase. Unless otherwise stated toluene was used as diluent for the
+ten diglycolamides used.
+In all cases aqueous feed contained 5  103 M of metal nitrate
+in HNO3 solutions. The concentration of trivalent lanthanides in
+the aqueous phases was analyzed before and after extraction by
+both atomic absorption spectrometry (AAS, Perkin Elmer-400)
+and spectrophotometry (Labmed, INC., model-UVD-2950) using
+the Arsenazo-III method [31]. The distribution ratio (D) was mea-
+sured, as the ratio between the concentration of an element in
+the organic and aqueous phases. For each sample, three aliquots
+were considered and the results were critically treated. The
+amount of metal ion in the organic phase was obtained by
+subtracting the aqueous concentration from the initial aqueous
+concentration of the investigated metal ions. For acid extraction,
+the diglycolamide solutions of concentration 0.03–0.5 M in toluene
+were equilibrated with 1 M HNO3 for 30 min. After phase separa-
+tion, the acidity in the aqueous and organic phase was determined
+as previously reported [29].
+3. Results and discussion
+The optimum conditions for the extraction of trivalent lantha-
+nides ions were established by varying the experimental parame-
+ters, such as HNO3 concentration, extractant concentration, and
+the equilibration time. Toluene was chosen as the diluent for the
+investigated diglycolamides. For all extractants no third phase
+formation was observed after extraction; good and fast phase
+separation were also attained for all the extraction experiments
+that were conducted.
+Diamides derivatives, named oxapentanediamide, diglycola-
+mides, generally expressed as (RR0–NCO–CH2)2–O, are of high
+interest due to their desirable coordination properties of oxygen
+donors to metal ions. It has been found that nitrogen or sulfur do-
+nor’s ligands have higher coordination afﬁnities for trivalent acti-
+nide compared to trivalent lanthanide ions [32–35]. Within this
+merits, diglycolamides with three oxygen donors and 2 N atoms
+might have different extraction properties for actinides and lantha-
+nides. The extraction efﬁciency of the diglycolamides is thought to
+be related to both the electro-inductive effects as well as the steric
+hindrances around the binding site. Therefore, the structure of the
+diglycolamides derivatives used in the present work has been
+chosen following their different size in nitrogen substituents.
+3.1. Inﬂuence of structure
+The nature of N substituent (R and R0 groups) plays an impor-
+tant role on the extraction ability of the diamides. The diglycola-
+mides considered were synthesized with different substituting
+groups. The use of a group such as methyl allows the minimization
+of the stereochemical hindrance around the carbonyl groups. On
+the other hand, the presence of branched alkyl groups (isobutyl,
+ethylhexyl), long chain alkyl groups (butyl, hexyl, octyl or dodecyl)
+or bulk group (phenyl) bonded to the nitrogen atoms act as elec-
+tron donating, thus giving the molecular structure a more basic
+character. This series allow a systematic determination of the role
+of structure on the extraction of lanthanide ions. The extraction of
+La(III), Nd(III), Sm(III), Eu(III), Gd(III), Dy(III), Er(III) and Lu(III) from
+1.5 M HNO3 solution by 0.1 M of the different four groups of digly-
+colamides in toluene has been studied, Table 1. Except for La(III)
+and Sm(III), the extracting power of the ﬁrst group (TBDGA,
+THDGA, TODGA, TDDGA) for the investigated trivalent lanthanides
+was found to increase slightly when increasing the carbon chain
+length R and R0 from C4H9 to C6H13 (R = R0). On the other hand,
+the extraction of the investigated trivalent lanthanides was found
+to suffer a notable decrease when increasing in the alkyl chain
+R
+N
+O
+N
+R`
+O
+O
+R`
+R
+Fig. 1. Chemical structure of diglycolamide (DGA).
+E.A. Mowafy, D. Mohamed / Separation and Puriﬁcation Technology 128 (2014) 18–24
+19
+
+===== PAGE 3 =====
+length from C4H9 to C8H17 or C12H25. It was also found that, the
+extraction of trivalent lanthanides appears to be less sensitive to
+the changes in R and R0 from C8H17 to C12H25 compared to C4H9.
+Similar behavior has been reported for other diamides [15,29].
+Sasaki et al. [13], studied the DAm and DEu in the system 1 M
+HNO3/diglycolamides/diluent as a function of the length of the
+amidic alkyl chain. They have also reported that the longer alkyl
+chain suppresses the extraction power, which is in agreement with
+our ﬁndings.
+From Table 1, the sequences for the extraction of trivalent lan-
+thanides ions are the following:
+TBDGA:Lu(III)6.71 > Er(III)5.81 > Dy(III)5.12 > Gd(III)3.20 >
+Sm(III)3.11 > Eu(III)3.01 > Nd(III)2.61 > La(III)0.95.
+THDGA:Lu(III)6.95 > Er(III)6.12 > Dy(III)5.62 > Gd(III)4.11 >
+Sm(III)3.72 > Eu(III)3.41 > Nd(III)2.31 > La(III)0.88.
+TODGA:Lu(III)5.31 > Er(III)5.12 > Dy(III)4.32 > Eu(III)2.53 >
+Sm(III)2.32 > Gd(III)2.16 > Nd(II)1.57 > La(III)0.75.
+TDDGA:Lu(III)6.21 > Er(III)5.33 > Dy(III)4.78 > Eu(III)2.26 >
+Nd(III)1.41 > Gd(III)1.21 > Sm(III)1.12 > La(III)0.81.
+TIBDGA:Er(III)6.73 > Lu(III)6.62 > Dy(III)4.63 >
+Eu(III)3.82 > Gd(III)3.43 > Sm(III)2.86 > Nd(III)1.35 > La(II)0.81.
+T2EHDGA:Lu(III)6.35 > Er(III)6.22 > Dy(III)4.93 > Gd(III)2.71 >
+Eu(III)2.51 > Sm(III)1.93 > Nd(III)1.61 > La(III)0.72.
+DMDPhDGA:Lu(III)4.88 > Er(III)2.96 > Gd(III)2.93 >
+Dy(III)2.80 > Eu(III)2.13 > Sm(III)1.2 > Nd(III)0.80 > La(III)0.65.
+DMDODGA:Lu(III)3.95 > Er(III)2.78 > Gy(III)2.53 >
+Gd(III)2.18 > Eu(III)1.92 >
+Sm(III)1.11 > Nd(III)0.57 P La(III)0.55.
+DIBDODGA:Lu(III)3.95 > Er(III)2.78 >
+Dy(III)2.53 > Eu(III)1.92 > Gd(III)2.18 > Sm(III)1,11 >
+Nd(III)0.63 > La(III)0.55.
+D2EHDODGA:Lu(III)3.40 P Er(III)3.35 > Sm(III)1.43 >
+Gd(III)2.34 > Eu(III)1.22 > Nd(III)0.91 > La(III)0.52.
+It is clear that, for the second group (TIBDGA and TEHDGA), the
+extraction of the investigated metal ions is affected by the branch-
+ing of the alkyl group (isobutyl or 2-ethylhexyl). This is illustrated
+in the signiﬁcant change in the distribution ratio values of the
+studied trivalent lanthanides with symmetrical branched alkyl
+chain diglycolamides compared with the corresponding linear
+symmetrical alkyl chain diglycolamides. These changes are re-
+ﬂected by the decreases in the distribution ratio values for the
+investigated trivalent lanthanides TIBDGA and TEHDGA compared
+to TBDGA and THDGA, respectively. Therefore, as suggested before
+the higher extractability of trivalent lanthanides with TBDGA, is
+attributed to their lower degree of steric hindrance to the coordi-
+nation of the trivalent lanthanides, compared to the diglycola-
+mides compounds with a long chain or branched chain attached
+to the nitrogen atom. This agree with previously reported for other
+diamides [29,32]. It also agree with the work of Alyapyshev et al.
+[4], in which they reported the weak complexing ability of 2,6-
+dicarboxypyridine diamides (DPA) with long alkyl chains for the
+extraction of Am(III) and Eu(III) from nitric acid medium. As shown
+in Table 1, the sequence for Ln(III) extraction with symmetrical lin-
+ear chain alkyl group diglycolamides in toluene at 1.5 M HNO3 is
+TBDGA > THDGA > TDDGA P TODGA. In general, the decrease in
+complexing ability of diglycolamides with long alkyl chains can
+be explained by steric hindrance caused by bulky substituents.
+Though in principle [36] the favorable electronic effect increases
+in the order of substitutents H < Me (methyl) < Et (ethyl). The fur-
+ther lengthening of the alkyl chain (for instance Pr (propyl)) has no
+inﬂuence on the electronic density of the reaction centers because
+substituents longer than ethyl have practically the same electronic
+properties as ethyl. It is reasonable to state that bulk substituent
+create some problem in complexation. Of course, direct evidence
+of such an effect can be achieved in the structural study of solid
+complexes [4].
+The diglycolamides from the third group possessed the same R
+(methyl) chain and differed in the R0 (n-octyl or phenyl) substitu-
+ents: DMDODGA and DMDPhDGA. It was observed that the distri-
+bution ratio of the investigated trivalent lanthanides increases
+slightly when substituting R0 change from alkyl chain (octyl) to aryl
+group (phenyl). The aryl (phenyl) substituent in DMDPhDGA was
+found to cause a noticeable increase in the extraction ability for
+Ln(III) compared with the alkyl chain (C8H13) in DMDODGA. These
+results have demonstrated that the structural variations of diglyco-
+lamides, such as the substituents and the length of carbon chain,
+have a noticeable effect on the Ln(III) extraction. In addition, the
+extraction of the investigated trivalent lanthanides was affected
+by the branching of the alkyl group (isobutyl and 2-ethylhexyl)
+as shown in Table 1. This is illustrated by a signiﬁcant change in
+the distribution ratio values of the studied Ln(III) with DIBDODGA
+and DEHDODGA relative to the extraction with corresponding
+symmetrical diglycolamides. The weak extraction ability of DGA
+with long alkyl and branched chains can be explained by steric hin-
+drance effect. Such an effect was anticipated in our work. So far, no
+available work was reported on the effect of the introduction of
+branched radicals on the N atoms of the diglycolamides. Within
+these merits, diglycolamides with three oxygen donors and 2 N
+atoms might have different extraction properties for lanthanides.
+The extraction efﬁciency of the diglycolamides thought to be re-
+lated to both the electroinductive effects as well as the steric hin-
+drance around the binding site. Therefore, the nature of N-
+substituent’s in the diglycolamides as well as the malonamides
+could have plays an important role for metal ions extraction.
+3.2. Acid extraction
+Studies regarding the extraction of nitric acid by diglycolamides
+could have an important contribution to a better knowledge on the
+behavior of these new extractants towards metal ions. Based on
+Table 1
+Inﬂuence of substituents (chain length or substitution) on the distribution ratio of selected lanthanides in 1.5 M HNO3 with 0.1 M of different diglycolamides
+(R0RNCOCH2OCH2CONRR0) in toluene at 25 ± 0.5 C.
+DGA
+R
+R0
+mC@Ocm1
+DLa(III)
+DNd(III)
+DSm(III)
+DEu(III)
+DGd(III)
+DDy(III)
+DEr(III)
+DLu(III)
+TBDGA
+C4H9
+C4H9
+1648
+0.95
+2.61
+3.11
+3.01
+3.2o
+5.12
+5.81
+6.71
+THDGA
+C6H13
+C6H13
+1647
+0.88
+2.31
+3.72
+3.41
+4.11
+5.62
+6.12
+6.95
+TODGA
+C8H17
+C8H17
+1649
+0.75
+1.56
+2.32
+2.53
+2.16
+4.32
+5.12
+5.31
+TDDGA
+C12H25
+C12H25
+1649
+0.81
+1.41
+1.12
+2.26
+1.21
+4.78
+5.33
+6.21
+TIBDGA
+CH3C3H6
+CH3C3H6
+1647
+0.81
+1.35
+2.86
+3.82
+3.43
+4.63
+6.73
+6.62
+T2EHGGA
+C2H5C6H12
+C2H5C6H12
+1649
+0.72
+1.61
+1.93
+2.51
+2.71
+4.93
+6.22
+6.35
+DMDPhDGA
+CH3
+Ph
+1650
+0.65
+0.80
+1.2
+2.13
+2.93
+2.80
+2.96
+4.88
+DMDODGA
+CH3
+C8H17
+1649
+0.55
+0.57
+1.11
+1.92
+2.18
+2.53
+2.78
+3.95
+DIBDODGA
+C8H17
+CH3C3H6
+1647
+0.88
+1.2
+2.2
+1.75
+2.93
+3.84
+4.75
+4.23
+D2EHDODGA
+C8H17
+C2H5C6H12
+1651
+0.52
+0.91
+1.43
+1.22
+2.34
+2.95
+3.35
+3.40
+20
+E.A. Mowafy, D. Mohamed / Separation and Puriﬁcation Technology 128 (2014) 18–24
+
+===== PAGE 4 =====
+the basic nature of C@O group, diglycolamides were found to ex-
+tract nitric acid into the organic phase. The extraction of nitric acid
+by TDDGA diluted with toluene was investigated at the initial con-
+centration of 1 M HNO3 at 25 ± 0.5 C, Fig. 2. The general equilib-
+rium for HNO3 extraction by TDDGA is as follows:
+Hþ þ NO
+3 þ nTDDGAðoÞ ¼ HNO3  nTDDGA
+ð1Þ
+The equilibrium constant (KH) for the above equation can be written
+as:
+KH ¼
+½HNO3  nTDDGAðoÞ
+½Hþaq½NO
+3 aq½TDDGAn
+o
+ð2Þ
+where square brackets indicate molar concentration and the sub-
+scripts ‘aq’ and ‘o’ refer to the aqueous and organic phase,
+respectively.
+In Eq. (2), the activity coefﬁcient of different species was negli-
+gible in the used concentration range [3,29,37]. Rearranging Eq. (2)
+in the logarithm form will give;
+Log½HþðoÞ  2log½Hþaq ¼ logKH þ nlog½TDDGAðoÞ
+ð3Þ
+where [H+]aq = [NO3
+]aq and [HNO3.nTDDGA](o) instead of [H+]o be-
+cause the ionic form is certainly not the more probable form in or-
+ganic diluents. The plot of log[H+](o)–2log[H+]aq vs. Log[TDDGA](o),
+Fig. 2, shows a linear relation between the variables with a slope va-
+lue of 1.10.
+The obtained result indicates that the main extracted species is
+HNO3.TDDGA. The calculated value of KH was found to be
+0.29 ± 0.06. These results are of the same order of magnitude to
+those obtained with TODGA in benzene under the same extraction
+conditions [29]. Ansari et al. [28] reported a higher value of 4.10 for
+KH of TODGA in n-dodecane, which can be related to the interaction
+of n-dodecane with TODGA with subsequent decrease in acid
+extraction efﬁciency. Nigond et al. [38] pointed out the formation
+of different HNO3 – diamide adducts (under different extraction
+conditions) for other diamide.
+3.3. Extraction of Ln(III) from nitric acid medium
+The variation of the distribution ratio of La(III), Nd(III), Eu(III),
+Dy(III) and Lu(III) with TDDGA in toluene as a function of nitric acid
+concentration is shown in Fig. 3. It was found that the extraction of
+the investigated Ln(III) showed a sharp increase in the distribution
+ratio for nitric acid concentration below 2 M HNO3, followed by a
+slight increase with increased nitric acid concentration up to 5 M
+HNO3.
+The extraction trend of the investigated Ln(III) all over the nitric
+acid concentration studied is Lu(III) > Dy(III) > Eu(III) > Nd(III) >
+La(III). These results are in agreement with those reported previ-
+ously [29], for the extraction of La(III), Nd(III), and Eu(III) by TODGA
+diluted in benzene. Yaita et al. [27] showed that, when the equilib-
+rium concentration of nitric acid in the aqueous phase is less than
+0.7, TODGA in n-octane or n-heptane exists as a mixture of
+monomers and dimers. As the aqueous phase acidity is increased,
+the TODGA molecules form high aggregates containing up to an
+average of seven molecules of extractant. These ﬁndings can be
+explained by the sharp increase in the extraction of Ln(III) ions with
+nitric acid concentration by using TDDGA. The formation of larger
+TDDGA aggregates take place over the same range of aqueous acidity
+where the extraction of trivalent lanthanides cations display a
+hyper-stoichiometry with the sixth power nitric acid dependency
+[26,27,29].
+The relationship between the distribution ratios, DLn(III), of the
+trivalent lanthanides with TODGA or TDDGA in n-dodecane from
+1.5 M HNO3 solution and their atomic numbers (lanthanide pat-
+tern) are given in Fig. 4.
+It was found that, the distribution ratio of the trivalent lantha-
+nides increases with the increase in the atomic number, which op-
+poses the trend obtained by other diamides [30]. This trend can be
+related to the hydration energy of the Ln(III) ions and the degree of
+the basicity of the extractant to dehydrate Ln(III) ion during extrac-
+tion [3,15]. The obtained results are in agreement with those pre-
+viously reported for the extraction of lanthanides using N,N0-
+dimethyl-N,N0-diphenyldiglycolamides
+in
+chloroform
+system
+[23,30], and directly opposes those reported for the extraction of
+Ln(III) from nitrate solutions with malonamides by the present
+author [32].
+Attempts were made to ascertain the nature of extracted com-
+plex species by determining the distribution ratios of La(III),
+Nd(III), and Eu(III) in different nitric acid molarities as a function
+of TDDGA concentration diluted in toluene. The composition of
+the extracted species was determined from the graph of log DLn(III)
+vs. log[TDDGA] at 1, 3, or 5 M HNO3, as shown in Figs. 5–7. These
+relations showed a linear relation with different slopes given in Ta-
+ble 2. This is consistent with the general observation for the extrac-
+tion of some Ln(III) ions reported for similar extraction system by
+the present author using other diglycolamides [29], and different
+-1.0
+-0.8
+-0.6
+-0.4
+-0.2
+0.0
+0.2
+-1.6
+-1.4
+-1.2
+-1.0
+-0.8
+-0.6
+-0.4
+log[H](0)-2log[H]aq
+log [TDDGA]
+Fig. 2. Extraction of 1 M nitric acid with different molarities of TDDGA at
+25 ± 0.5 C.
+0
+1
+2
+3
+4
+5
+6
+0.01
+0.1
+1
+10
+DLn (III)
+[HNO3 ]Initial ,(M)
+ La(III)
+ Nd(III)
+ Eu(III)
+ Dy(III)
+ Lu(III)
+Fig. 3. Extraction behavior of Ln(III) from different molarities of nitric acid solutions
+with 0.1 M TDDGA in toluene at 25 ± 0.5 C.
+E.A. Mowafy, D. Mohamed / Separation and Puriﬁcation Technology 128 (2014) 18–24
+21
+
+===== PAGE 5 =====
+authors [24,26]. They found that the variation in the slope obtained
+for different metal ions extracted from different nitric acid concen-
+trations can be related to the interactions of the extractants with
+nitric acid as well as the diluents. Nave et al. [26] suggested that
+TODGA in n-dodecane forms small aggregates in the diluents
+containing polar core containing water and the extracted ions
+and surrounded by approximately four extracted molecules. There-
+fore, when the initial nitric acid content is increased, the size of
+aggregates increases as more water and ions are extracted and
+interpartical interaction increases.
+From dilute nitric acid solution, 1 M HNO3, where the activity
+coefﬁcient is almost unity and neglecting the aggregation of the
+TDDGA, the slopes obtained in Table 2 can be taken as stioichio-
+metric numbers of the extracted species. So, we can propose that
+the main extracted species of La(III), Nd(III), and Eu(III) from 1 M
+HNO3 by TDDGA are La(TDDGA)4(NO3)3, Nd(TDDGA)4(NO3)3, and
+Eu(TDDGA)4(NO3)3. These main extracted species were reported
+for other diglycolamides extraction system [9,25,39]. Mowafy
+and Aly [29] reported that the main extracted species of Am(III)
+and Eu(III) from 1 M HNO3 with TODGA were Am(TODGA)4(NO3)3,
+and Eu(TODGA)4(NO3)3. Sasaki et al. [13,21,22] suggested that
+three or four diglycolamid molecules were coordinated for triva-
+lent ion by slope analysis. Narita et al. [23,24,40] proved that the
+tridentate coordination of the diglycolamide to the lanthanides is
+not only in solid form but also in solution form by XRD and EXAFS
+studies.
+The effect of temperature on the extraction equilibrium of
+La(III), Nd(III), and Eu(III) at 3 M HNO3 with TDDGA in toluene
+was studied at different temperatures (15–55 C), and shown in
+0.04
+0.1
+0.5
+0.1
+1
+10
+70
+DNd (III)
+[TDDGA], M
+1M HNO3
+3M HNO3
+5M HNO3
+Fig. 6. Dependence of Nd(III) extraction at different HNO3 molarities on TDDGA
+concentration in toluene at 25 ± 0.5 C, [HNO3] = 1, 3 or 5 M.
+0.04
+0.1
+0.5
+0.09
+0.1
+1
+10
+60
+DLa (III)
+[TDDGA], M
+1M HNO3
+3M HNO3
+5M HNO3
+Fig. 5. Dependence of La(III) extraction at different HNO3 molarities on TDDGA
+concentration in toluene at 25 ± 0.5 C, [HNO3] = 1, 3 or 5 M.
+0.04
+0.1
+0.5
+0.1
+1
+10
+20
+DEu (III)
+[TDDGA]initial, (M)
+ 1M HNO3
+ 3M HNO3
+ 5M HNO3
+Fig. 7. Dependence of Eu(III) extraction at different HNO3 molarities on TDDGA
+concentration in toluene at 25 ± 0.5 C, [HNO3] = 1, 3 or 5 M.
+56
+58
+60
+62
+64
+66
+68
+70
+72
+10
+100
+1000
+DLn (III)
+Atomic number
+ TDDGA
+ TODGA
+Fig. 4. Distribution ratio of Ln(III) ions as a function of their atomic number.
+Organic phase is 0.12 M TODGA or 0.1 M TDDGA in n-dodecane; aqueous phase is
+1.5 M HNO3.
+Table 2
+Slope analysis values of La(III), Nd(III), and Eu(III) extracted with TDDGA in toluene at
+different HNO3 concentrations.
+Trivalent lanthanides
+HNO3, M
+1
+3
+5
+La(III)
+3.75
+3.56
+3.34
+Nd(III)
+3.90
+3.63
+3.20
+Eu(III)
+3.80
+3.60
+3.30
+22
+E.A. Mowafy, D. Mohamed / Separation and Puriﬁcation Technology 128 (2014) 18–24
+
+===== PAGE 6 =====
+Fig. 8. It was found the DLn(III) decrease with increasing tempera-
+ture. These results indicate that the extraction of La(III), Nd(III),
+and Eu(III) from the aqueous phase to the organic phase is an exo-
+thermic process. To estimate the enthalpy change, DH, the follow-
+ing thermodynamic relation was used.
+D log DM=Dð1=TÞ ¼ DH=  2:303R
+ð4Þ
+The values of enthalpy change, obtained for the extraction of La(III),
+Nd(III),
+and
+Eu(III)
+are
+22 ± 2.8,
+23.8 ± 3.1
+and
+24.2 ± 2.8 kJ mol1, respectively, suggesting that the extraction
+process is enthalpy favored. These results are of the same behaviors
+as those obtained for other diamides [3,29].
+4. Conclusions
+ The present ﬁndings offer an insight about the extraction
+behavior of trivalent lanthanides with a designed series of
+ten synthesized diglycolamides.
+ The extraction of Ln(III) were found to suffer noticeable
+decrease with the increase in the linear alkyl chain length n-
+butyl to n-octyl and/or n-dodecyl.
+ The extraction of Ln(III) with DGA appears to be less sensitive
+to the changes in the linear alkyl chain from C8H17 to C12H25
+compared to C4H9. In general, the DLn(III) values signiﬁcantly
+decrease as the symmetrical linear alkyl chains of DGA
+increase through the series C4H9 > C6H13 > C8H17  C12H25.
+ The aryl (phenyl) substituent in DMDPhDGA was found to
+cause a marked increase in extraction ability for Ln(III) com-
+pared with the alkyl chains (C8H17) in DMDODGA. The extrac-
+tion of Ln(III) is also affected by the branching of the alkyl
+group compared with the corresponding diglycolamides. In
+general, the decrease in complexing ability of DGA with long
+alkyl chains and/or branched chains can be explained by steric
+hindrance caused by bulky substituents.
+ La(III), Nd(III), Eu(III), Dy(III) and Lu(III) extraction with
+TDDGA from nitric acid medium showed a sharp increase as
+the nitric acid concentration increase till about 2 M HNO3,
+The order of extractability of the investigated Ln(III) is
+La(III) < Nd(III) < Eu(III) Dy(III) < Lu(III) all over the studied
+nitric acid concentration. This result was also obtained by
+investigating the relationship between DLn(III) with their
+atomic number (lanthanides pattern) from the 1.5 M HNO3
+using TODGA or TDDGA.
+ The main extracted species of La(III), Nd(III), and Eu(III) from
+1 M HNO3 by TDDGA are La(TDDGA)4 (NO3)3 Nd(TDDGA)4
+(NO3)3, and Eu(TDDGA)4 (NO3)3, respectively.
+ The extraction of La(III), Nd(III), and Eu(III) from the aqueous
+phase to the organic phase is an exothermic process.
+Acknowledgments
+The authors wish to express their sincere gratitude to Mr. J.
+Humaida (Lecture of Chemistry-Chemistry Department, Hail Uni-
+versity) as well as the Research Laboratories Center (Faculty of Sci-
+ence, Hail University, KSA) for their technical and analysis
+assistance.
+References
+[1] D.S. Purroy, P. Baron, B. Christiansen, J.P. Glatz, C. Madic, R. Malmbeck, G.
+Modolo, First demonstration of a centrifugal solvent extraction process for
+minor actinides from concentrated spent fuel solution, Sep. Puri. Technol. 45
+(2005) 157–162.
+[2] Yinglin Shen, Xiaowen Tan, Long Wang, Wu Wangsuo, Extraction of the uranyl
+ion from the aqueous phase into an ionic liquid by diglycolamide, Sep. Puri.
+Technol. 78 (2011) 298–302.
+[3] E.A. Mowafy, H.F. Aly, Extraction behaviors of Nd(III), Eu(III), La(III), Am(III),
+and U(VI) with some substituted malonamides from nitrate medium, Solvent
+Extr. Ion Exch. 20 (2002) 177–194.
+[4] M.Yu. Alyapyshev, V.A. Baban, L.I. Tkachenko, I.I. Eliseev, A.V. Didenko, M.L.
+Petrov, Dependence of extraction properties of 2,6-dicarbxypyridine diamides
+on extractant structure, Solvent Extr. Ion Exch. 29 (2011) 619–636.
+[5] E.A. Mowafy, Evaluation of selectivity and radiolysis behavior of some
+promising isonicotinamides and dipicolinamides as extractants, Radiochim.
+Acta 95 (2007) 539–545.
+[6] K.L. Nash, Virtues and vices of reagents for actinide partitioning in the 21st
+century, in: K.C. Sole, P.M. Cole, J.S. Preston, D.J. Robinson (Eds.), ISEC’02,
+Proceedings of the International Solvent Extraction Conference, Cape Town,
+South Africa, March 18–21, 2002, Chris van Ransburg Publications Ltd,
+Melville, 2002, pp. 1110–1117.
+[7] Sun Guoxin, Liu Min, Cui Yu, Yuan Meilong, Yin Shaohong, Synthesis of N,N0-
+dimethyl-N,N0-dioctyl-3-oxadiglycolamide and its extraction properties for
+lanthanides, Solvent Extr. Ion Exch. 28 (2010) 482–494.
+[8] G. Thiollet, C. Musikas, Synthesis and use of the amides extractants, Solvent
+Extr. Ion Exch. 7 (1989) 813–827.
+[9] Jammu Ravi, T. Prathibha, K.A. Venkatesan, M.P. Antony, T.G. Srinivasan, P.R.
+Vasudeva Rao, Third phase formation of neodymium (III) and nitric acid in
+unsymmetrical
+N,N-di-2-ethylhexyl-N0,N0-dioctyldiglycolamide,
+Sep.
+Purif.
+Technol. 85 (2012) 96–100.
+[10] V.K. Manchanda, P.N. Pathak, Amides and diamides as promising extractants in
+the back end of the nuclear fuel cycle: an overview, Sep. Purif. Technol. 35
+(2004) 85–103.
+[11] G.J. Lumetta, B.K. McNamara, B.M. Rapko, Coordination of lanthanide nitrates
+with N,N,N0,N0-tetramethylsuccinamide, Inorg. Chem. 38 (1999) 4585–4592.
+[12] S.A. El-Reefy, E.A. Mowafy, M.M. Abdel-Badei, H.F. Aly, Extraction of uranium
+and selected ﬁssion products from nitric acid medium by certain diamides,
+Radiochim. Acta 77 (1997) 195–206.
+[13] Y.
+Sasaki,
+Y.
+Sugo,
+S.
+Suzuki,
+S.
+Tachimori,
+The
+novel
+extractants,
+diglycolamides, for the extraction of lanthanides and actinides in HNO3-n-
+dodecane system, Solvent Extr. Ion Exch. 19 (2001) 91–103.
+[14] S.A. Ansari, D.R. Prabhu, R.B. Gujar, A.S. Kanekar, B. Rajeswari, M.J. Kulkarni,
+M.S. Murali, Y. Babu, V. Natarajan, S. Rajeswari, A. Suresh, R. Manivannan, M.P.
+Antony, T.G. Srinivasan, V.K. Manchanda, Counter-current extraction of
+uranium and lanthanides from simulated high-level waste using N,N,N0,N0-
+tetraoctyl diglycolamide, Sep. Purif. Technol. 66 (2009) 118–124.
+[15] L. Spjuth, J.O. Liljenzin, M.I. Hudson, M.G.B. Drew, P.B. Iveson, C. Madic,
+Comparison
+of
+extraction
+behavior
+and
+basicity
+of
+some
+substituted
+malonamides, Solvent Extr. Ion Exch. 18 (2000) 1–23.
+[16] E.A. Mowafy, H.F. Aly, Extraction of actinides and selected ﬁssion products
+from nitric acid medium using long chain monoamides, Solvent Extr. Ion Exch.
+19 (2001) 629–641.
+[17] E.A. Mowafy, The effect of previous gamma irradiation on the extraction of
+U(VI), Th(IV), Zr(IV), Eu(III) and Am(III) by certain amides, Radioanal. Nucl.
+Chem. 260 (2004).
+[18] C. Madic, M.J. Hudson, High-level liquid waste partitioning by means of
+completely
+incinnerable
+extractants,
+in:
+European
+commission,
+nuclear
+science and technology. EUR 118038 EN (1998).
+[19] L. Nigond, C. Musikas, C. Cuillerdier, Extraction by N,N,N0,N0-tetra-alkyl-2-alkyl
+propane-1,3-diamides. II. U(VI) and Pu(IV), Solvent Extr. Ion Exch. 12 (1994)
+297–323.
+[20] S. Panja, P.K. Mohapatra, S.C. Tripathi, P.M. Gandhi, P. Janardan, A highly
+efﬁcient solvent system containing TODGA in room temperature ionic liquids
+for actinide extraction, Sep. Purif. Technol. 96 (21) (2012) 289–295.
+3.0
+3.1
+3.2
+3.3
+3.4
+3.5
+3.6
+0.03
+0.1
+1
+7
+DLn (III)
+1/T (K-1)
+ La(III)
+ Nd(III)
+ Eu(III)
+Fig. 8. Extraction of La(III), Nd(III), and Eu(III) with TDDGA in toluene at different
+temperatures, [HNO3] = 1 M.
+E.A. Mowafy, D. Mohamed / Separation and Puriﬁcation Technology 128 (2014) 18–24
+23
+
+===== PAGE 7 =====
+[21] Y. Sasaki, G.R. Choppin, Extraction and mutual separation of actinide(III), (IV),
+(V) and (VI) ions by N,N0-dimethyl-N,N0-dihexyl-3-oxapentanediamide and
+thenoyltriﬂuoroacetone, J. Radioanal. Nucl. Chem. 246 (1997) 267–273.
+[22] Y. Sasaki, G.R. Choppin, Extraction of Np(V) by N,N0-dimethyl-N,N0-dihexyl-3-
+oxapentanediamide, Radiochim. Acta 180 (1998) 85–88.
+[23] H. Narita, T. Yaita, K. Tamura, S. Tachimori, Solvent extraction of trivalent
+lanthanide
+ions
+with
+N,N0-dimethyl-N,N0-diphenyl-3-oxapentanediamide,
+Radiochim. Acta 81 (1998) 223.
+[24] H. Narita, S. Tachimori, Study on the extraction of trivalent lanthanide ions
+with
+N,N0-dimethyl-N,N0-Diphenyl-malonamid
+and
+diglycolamide,
+J.
+Radioanal. Nucl. Chem. 239 (1999) 381–384.
+[25] P.N. Pathak, S.A. Ansari, S. Kumar, B.S. Tomar, V.K. Manchanda, Dynamic light
+scattering
+study
+on
+the
+aggregation
+behavior
+of
+N,N,N0,N0-
+tetraoctyldiglycolamide (TODGA) and its correlation with the extraction
+behavior on metal ions, J. Colloid Interface Sci. 234 (2010) 114–118.
+[26] S. Nave, G. Modolo, C. Madic, F. Testard, Aggregation properties of N,N,N0,N0-
+Tetraoctyl-3-oxapentanediamide (TODGA) in n-dodecane, Solvent Extr. Ion
+Exch. 22 (2004) 527–551.
+[27] T. Yaita, A.W. Herlinger, P. Thiyagarajan, M.P. Jensen, Inﬂuence of extractant
+aggregation
+on
+the
+extraction
+of
+trivalent
+f-element
+cations
+by
+a
+tetraalkyldiglycolamide, Solvent Extr. Ion Exch. 22 (2004) 553–571.
+[28] S.A. Ansari, P.N. Pathak, V.K. Manchanda, M. Husain, A.K. Prasad, V.S. Parmar,
+N,N,N0,N0-Tetraoctyl diglycolamide (TODGA): a promising extractant for
+actinide- partitioning from high-level waste (HLW), Solvent Extr. Ion Exch.
+23 (2005) 463–479.
+[29] E.A. Mowafy, H.F. Aly, Synthesis of some N,N,N0,N0-tetraalkyl-3-oxa-pentane-
+1,5-diamide and their applications in solvent extraction, Solvent Extr. Ion
+Exch. 25 (2007) 205–224.
+[30] E.A. Mowafy, I.M. El-Naggar, Design and development of powerful structurally
+tailored extractants for application to partitioning process, J. Rad. Res. Appl.
+Sci. 1 (2008) 135–148.
+[31] Z.
+Marezenko,
+Rare
+earth
+elements
+(Lanthanides
+and
+Yttrium),
+in:
+Spectrophotometric Determination of Elements, John Wiley and Sons Inc,
+NY, 1986, pp. 438–447. Chap. 41.
+[32] E.A. Mowafy, H.F. Aly, Extraction behaviors of trivalent lanthanides from
+nitrate medium by selected substituted malonamides, Solvent Extr. Ion Exch.
+24 (2006) 677–692.
+[33] E.A. Mowafy, Application of N,N0-dimethyl-N,N0-di(4-Chlorophenyl) tetradecyl
+malonamide for the selective recovery of iron(III) from concentrated chloride
+solutions, Solvent Extr. Ion Exch. 25 (2007) 1–17.
+[34] K.L. Nash, Separation chemistry for lanthanides and trivalent actinides, in: K.A.
+Gschneidner Jr. et al. (Eds.), Hand Book on the Physics and Chemistry of Rare
+Earth, Lanthanides/Actinides: Chemistry, vol. 18, Elseveier Science, 1994, pp.
+197–283. chapter 121.
+[35] S.A. Ansari, P.K. Mohapatra, D.R. Raut, V.C. Adya, S.K. Thulasidas, V.K.
+Manchanda, Separation of Am(III) and trivalent lanthanides from simulated
+high-level waste using a hollow ﬁber-supported liquid membrane, Sep. Purif.
+Technol. 63 (2008) 239–242.
+[36] J. Clayden, N. Greeves, S. Warren, P. Wothers, Organic Chemistry, Oxford
+University Press, New York, 2001.
+[37] Y.Sh. Wang, G.X. Sun, B.R. Bao, N,N,N0,N0-Tetrabutyl-malonamide as a new
+extractant for extraction of nitric acid and uranium(VI) in toluene, J. Radioanal.
+Nucl. Chem. 214 (1996) 67–76.
+[38] L. Nigond, C. Musikas, C. Cuillerdier, Extraction by N,N,N0,N0-tetraalkyl-2-
+alkylpropane-1,3-diamides. I. H2O, HNO3 and HClO4, Solvent Extr. Ion Exch. 12
+(1994) 261–296.
+[39] H. Suzuki, Y. Sasaki, Y. Sugo, A. Apichaibukol, T. Kimura, Extraction and
+separation of Am(III) and Sr(III) by N,N,N0,N0-tetraoctyl-3-oxapentanediamide
+(TODGA), Radiochim. Acta 92 (2004) 463–466.
+[40] H. Narita, T. Yaita. S. Tachimori, Extraction behavior for trivalent lanthanides
+with amides and EXAFS study of their complex, in: proceeding of the
+international solvent extraction conference (ISEC’99), 1999.
+24
+E.A. Mowafy, D. Mohamed / Separation and Puriﬁcation Technology 128 (2014) 18–24

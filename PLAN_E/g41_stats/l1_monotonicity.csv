@@ -1,0 +1,13 @@
+﻿unit,effect,position,value,nonmonotone,sign_flip_count
+Mowafy2014,DMDODGA−TODGA 的 ΔlogD,Nd/Dy,-0.204887,True,1
+Mowafy2014,DMDODGA−TODGA 的 ΔlogD,Eu/Gd,-0.123822,True,1
+Mowafy2014,DMDODGA−TODGA 的 ΔlogD,Sm/Eu,-0.200346,True,1
+Mowafy2014,DMDODGA−TODGA 的 ΔlogD,Lu/La,0.006201,True,1
+Mowafy2014,DMDODGA−TODGA 的 ΔlogD,La/Nd,0.302551,True,1
+Mowafy2014,DMDODGA−TODGA 的 ΔlogD,Lu/Dy,0.103866,True,1
+Liu2022,ΔlogSF(LI vs LII),Nd/Dy,-0.733641,True,3
+Liu2022,ΔlogSF(LI vs LII),Eu/Gd,-0.300817,True,3
+Liu2022,ΔlogSF(LI vs LII),Sm/Eu,-0.171069,True,3
+Liu2022,ΔlogSF(LI vs LII),Lu/La,0.976517,True,3
+Liu2022,ΔlogSF(LI vs LII),La/Nd,-0.220378,True,3
+Liu2022,ΔlogSF(LI vs LII),Lu/Dy,0.022498,True,3

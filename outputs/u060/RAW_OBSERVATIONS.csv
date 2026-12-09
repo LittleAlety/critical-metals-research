@@ -1,0 +1,115 @@
+table,row,parameter,value,unit,page,notes
+Table_8,1,HCl,0.408,mol/L,82,No.1
+Table_8,1,x_Sm_over_XT,0.5049,mol/L,82,aqueous Sm
+Table_8,1,x_Nd_over_XT,0.05781,mol/L,82,aqueous Nd
+Table_8,1,x_Ce_over_XT,0.06253,mol/L,82,aqueous Ce
+Table_8,1,Y_T_organic,0.1238,mol/L,82,organic total RE
+Table_8,1,y_Sm_organic,0.1215,mol/L,82,organic Sm
+Table_8,1,y_Nd_organic,0.001524,mol/L,82,organic Nd
+Table_8,1,y_Ce_organic,0.000740,mol/L,82,organic Ce
+Table_8,1,beta_SmCe,20.34,dimensionless,82,separation factor
+Table_8,1,beta_SmNd,9.13,dimensionless,82,separation factor
+Table_8,1,beta_NdCe,2.23,dimensionless,82,separation factor
+Table_8,2,HCl,0.416,mol/L,82,No.2
+Table_8,2,x_Sm_over_XT,0.2881,mol/L,82,aqueous Sm
+Table_8,2,x_Nd_over_XT,0.03251,mol/L,82,aqueous Nd
+Table_8,2,x_Ce_over_XT,0.3140,mol/L,82,aqueous Ce
+Table_8,2,Y_T_organic,0.1148,mol/L,82,organic total RE
+Table_8,2,y_Sm_organic,0.1075,mol/L,82,organic Sm
+Table_8,2,y_Nd_organic,0.0001377,mol/L,82,organic Nd
+Table_8,2,y_Ce_organic,0.00593,mol/L,82,organic Ce
+Table_8,2,beta_SmCe,19.76,dimensionless,82,separation factor
+Table_8,2,beta_SmNd,8.81,dimensionless,82,separation factor
+Table_8,2,beta_NdCe,2.24,dimensionless,82,separation factor
+Table_8,3,HCl,0.415,mol/L,82,No.3
+Table_8,3,x_Sm_over_XT,0.6306,mol/L,82,aqueous Sm
+Table_8,3,x_Nd_over_XT,0.06078,mol/L,82,aqueous Nd
+Table_8,3,x_Ce_over_XT,0.006919,mol/L,82,aqueous Ce
+Table_8,3,Y_T_organic,0.5629,mol/L,82,organic total RE
+Table_8,3,y_Sm_organic,0.08199,mol/L,82,organic Sm
+Table_8,3,y_Nd_organic,0.0505,mol/L,82,organic Nd
+Table_8,3,y_Ce_organic,0.000693,mol/L,82,organic Ce
+Table_8,3,beta_SmCe,17.78,dimensionless,82,separation factor
+Table_8,3,beta_SmNd,8.29,dimensionless,82,separation factor
+Table_8,3,beta_NdCe,2.14,dimensionless,82,separation factor
+Table_8,4,HCl,0.620,mol/L,82,No.4
+Table_8,4,x_Sm_over_XT,0.0263,mol/L,82,aqueous Sm
+Table_8,4,x_Nd_over_XT,0.4418,mol/L,82,aqueous Nd
+Table_8,4,x_Ce_over_XT,0.05704,mol/L,82,aqueous Ce
+Table_8,4,Y_T_organic,0.09777,mol/L,82,organic total RE
+Table_8,4,y_Sm_organic,0.09575,mol/L,82,organic Sm
+Table_8,4,y_Nd_organic,0.001305,mol/L,82,organic Nd
+Table_8,4,y_Ce_organic,0.0007051,mol/L,82,organic Ce
+Table_8,4,beta_SmCe,19.21,dimensionless,82,separation factor
+Table_8,4,beta_SmNd,9.47,dimensionless,82,separation factor
+Table_8,4,beta_NdCe,2.03,dimensionless,82,separation factor
+Table_8,5,HCl,0.617,mol/L,82,No.5
+Table_8,5,x_Sm_over_XT,0.6534,mol/L,82,aqueous Sm
+Table_8,5,x_Nd_over_XT,0.2834,mol/L,82,aqueous Nd
+Table_8,5,x_Ce_over_XT,0.03149,mol/L,82,aqueous Ce
+Table_8,5,Y_T_organic,0.3385,mol/L,82,organic total RE
+Table_8,5,y_Sm_organic,0.08264,mol/L,82,organic Sm
+Table_8,5,y_Nd_organic,0.07644,mol/L,82,organic Nd
+Table_8,5,y_Ce_organic,0.001017,mol/L,82,organic Ce
+Table_8,5,beta_SmCe,19.05,dimensionless,82,separation factor
+Table_8,5,beta_SmNd,8.35,dimensionless,82,separation factor
+Table_8,5,beta_NdCe,2.28,dimensionless,82,separation factor
+Table_8,6,HCl,0.626,mol/L,82,No.6
+Table_8,6,x_Sm_over_XT,0.6336,mol/L,82,aqueous Sm
+Table_8,6,x_Nd_over_XT,0.06377,mol/L,82,aqueous Nd
+Table_8,6,x_Ce_over_XT,0.006927,mol/L,82,aqueous Ce
+Table_8,6,Y_T_organic,0.5629,mol/L,82,organic total RE
+Table_8,6,y_Sm_organic,0.04790,mol/L,82,organic Sm
+Table_8,6,y_Nd_organic,0.03082,mol/L,82,organic Nd
+Table_8,6,y_Ce_organic,0.0004195,mol/L,82,organic Ce
+Table_8,6,beta_SmCe,16.34,dimensionless,82,separation factor
+Table_8,6,beta_SmNd,7.78,dimensionless,82,separation factor
+Table_8,6,beta_NdCe,2.05,dimensionless,82,separation factor
+Table_8,7,HCl,0.822,mol/L,82,No.7
+Table_8,7,x_Sm_over_XT,0.01666,mol/L,82,aqueous Sm
+Table_8,7,x_Nd_over_XT,0.5071,mol/L,82,aqueous Nd
+Table_8,7,x_Ce_over_XT,0.05991,mol/L,82,aqueous Ce
+Table_8,7,Y_T_organic,0.0730,mol/L,82,organic total RE
+Table_8,7,y_Sm_organic,0.07174,mol/L,82,organic Sm
+Table_8,7,y_Nd_organic,0.0008011,mol/L,82,organic Nd
+Table_8,7,y_Ce_organic,0.0004858,mol/L,82,organic Ce
+Table_8,7,beta_SmCe,18.21,dimensionless,82,separation factor
+Table_8,7,beta_SmNd,10.58,dimensionless,82,separation factor
+Table_8,7,beta_NdCe,1.72,dimensionless,82,separation factor
+Table_8,8,HCl,0.810,mol/L,82,No.8
+Table_8,8,x_Sm_over_XT,0.6336,mol/L,82,aqueous Sm
+Table_8,8,x_Nd_over_XT,0.2839,mol/L,82,aqueous Nd
+Table_8,8,x_Ce_over_XT,0.03161,mol/L,82,aqueous Ce
+Table_8,8,Y_T_organic,0.3181,mol/L,82,organic total RE
+Table_8,8,y_Sm_organic,0.05812,mol/L,82,organic Sm
+Table_8,8,y_Nd_organic,0.06205,mol/L,82,organic Nd
+Table_8,8,y_Ce_organic,0.0008926,mol/L,82,organic Ce
+Table_8,8,beta_SmCe,20.28,dimensionless,82,separation factor
+Table_8,8,beta_SmNd,7.74,dimensionless,82,separation factor
+Table_8,8,beta_NdCe,2.62,dimensionless,82,separation factor
+Table_8,9,HCl,0.806,mol/L,82,No.9
+Table_8,9,x_Sm_over_XT,0.6366,mol/L,82,aqueous Sm
+Table_8,9,x_Nd_over_XT,0.1069,mol/L,82,aqueous Nd
+Table_8,9,x_Ce_over_XT,0.01166,mol/L,82,aqueous Ce
+Table_8,9,Y_T_organic,0.5180,mol/L,82,organic total RE
+Table_8,9,y_Sm_organic,0.03756,mol/L,82,organic Sm
+Table_8,9,y_Nd_organic,0.02980,mol/L,82,organic Nd
+Table_8,9,y_Ce_organic,0.0003814,mol/L,82,organic Ce
+Table_8,9,beta_SmCe,19.58,dimensionless,82,separation factor
+Table_8,9,beta_SmNd,8.52,dimensionless,82,separation factor
+Table_8,9,beta_NdCe,2.29,dimensionless,82,separation factor
+Table_8,UNKNOWN,HCl,0.5.614,mol/L,82,OCR error - unclear
+Table_8,UNKNOWN,x_Sm_over_XT,0.4418,mol/L,82,OCR error - unclear
+Table_8,UNKNOWN,x_Nd_over_XT,0.05704,mol/L,82,OCR error - unclear
+Table_8,UNKNOWN,x_Ce_over_XT,0.06253,mol/L,82,OCR error - unclear
+Table_8,UNKNOWN,Y_T_organic,0.09777,mol/L,82,OCR error - unclear
+Table_8,UNKNOWN,y_Sm_organic,0.09575,mol/L,82,OCR error - unclear
+Table_8,UNKNOWN,y_Nd_organic,0.001305,mol/L,82,OCR error - unclear
+Table_8,UNKNOWN,y_Ce_organic,0.0007051,mol/L,82,OCR error - unclear
+system_parameter,O:A_ratio,1.0,dimensionless,40,"experimental procedure: equal volumes contacted"
+system_parameter,XT_total,0.64,mol/L,22,"kept constant for ternary system"
+system_parameter,ligand_concentration,1.0,mol/L,38,"1 M D2EHPA on monomer basis"
+system_parameter,ligand_total_fixed,TRUE,dimensionless,22,"LT fixed - cannot compute R(L,H)"
+system_parameter,acid_range,0.35-0.9,mol/L,22,"varied across experiment"
+system_parameter,composition_range,xSm/(xSm+xNd):0.1-0.9,dimensionless,22,"mole fraction varied"
+system_parameter,temperature,25,C,38,"room temperature"

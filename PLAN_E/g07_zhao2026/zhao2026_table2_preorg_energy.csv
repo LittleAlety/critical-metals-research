@@ -1,0 +1,4 @@
+﻿element,free_ligand_E_a_u,n,preorg_ligands_E_a_u,preorg_energy_kJ_mol,evidence_grade,method
+La,-1200.448,3,-3601.199,381.784,L2（印刷表格逐格读取）,"DFT PBE0/6-311G(d)/RECP, gas phase"
+Eu,-1200.448,3,-3601.200,378.659,L2（印刷表格逐格读取）,"DFT PBE0/6-311G(d)/RECP, gas phase"
+Yb,-1200.448,3,-3601.206,364.189,L2（印刷表格逐格读取）,"DFT PBE0/6-311G(d)/RECP, gas phase"

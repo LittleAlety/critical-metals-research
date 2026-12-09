@@ -1,0 +1,111 @@
+(DMDODGA; 3) are the most extensively studied DGA
+structures known in the literature. It has been shown that the
+shortening of N,N′-alkyl substituents leads to reduced steric
+hindrance around the metal binding site, which results in an
+improved extraction eﬃciency of lanthanides(III).40 However,
+shortening the alkyl substituents can negatively aﬀect the
+solubility of DGAs in hydrocarbon solvents and phase
+disengagement. The incorporation of branched alkyl sub-
+stituents, such as 2-ethylhexyl in 2, addresses these short-
+comings by virtue of increased van der Waals dispersion
+forces,41 which lead to poor alignment of such molecules in the
+liquid phase. However, these spacious groups, if placed too
+close to the DGA oxygen atoms, sterically reduce the binding
+strength with lanthanides(III), resulting in decreased extrac-
+tion eﬃciency.22,28,40,42 To the best of our knowledge, N,N′-
+alkyl substituents with branching only at the nearest two
+carbon atoms to amide nitrogen (α34 and β positions) have
+been investigated in lanthanide(III) extraction and the
+interplay between the extractant structure and performance
+in lanthanide separation from hydrochloric acid is unexplored.
+Herein, we present a structure−activity relationship study of
+12 novel diﬀerently substituted DGA extracting agents in the
+separation of 14 lanthanides (excluding promethium) from
+hydrochloric acid media and the use of solution-phase
+extended X-ray absorption ﬁne structure (EXAFS) spectros-
+copy and density functional theory (DFT) simulations to
+investigate the coordination structure of the formed complexes.
+■RESULTS AND DISCUSSION
+Synthesis. To study the interplay between the length of the
+alkyl substituents and the branching point, DGA compounds
+4−15 were synthesized using the synthesis protocol depicted
+in Figure 1a, where diglycolyl chloride was reacted with 1° or
+2° amine to produce either di- or tetrasubstituted DGA,
+respectively. The disubstituted DGAs were further function-
+alized using alkyl iodide as an alkylating agent and sodium
+hydride as a base to produce tetrasubstituted DGAs.
+Furthermore, we introduce a novel strategy that reduces steric
+crowding around the metal-ion binding site by converting
+linear N,N′-alkyl substituents into a ﬁve-membered pyrrolidine,
+which is represented by the DGA 11. Compound 11 was
+synthesized by the free-radical-induced addition of alkylthiol
+(R′-SH)43 to N,N′-diallyl-substituted DGA, as shown in Figure
+1b. The location of thioether in 11 is too far away from the
+binding site to be directly involved in the coordination with
+lanthanides(III).
+Solvent Extraction. Industrial solvent-extraction practices
+typically maximize the use of expensive extracting agents by
+saturation of the organic phase, signiﬁcantly reducing free
+extractant concentrations within the system.44 Reported
+process parameters for mixed light REE separations indicate
+that the rather high concentration of 1.5 M EHEHP in a
+sulfonated kerosene diluent is used,45 thus maximizing the
+solvent loading without the third-phase formation that can be
+caused by excessive REE concentration. Consequently, N,N′-
+alkyl substituents of DGA not only inﬂuence the intra-
+lanthanide selectivity but also play a role in the observed
+phase-disengagement and gelling behaviors that may be
+encountered under saturated solvent loading conditions.46
+The DGAs presented in Figure 2 can be separated into two
+main groups: compounds 4−11, which have two or one short
+N-alkyl substituent, and compounds 12−15, where each N-
+alkyl substituent is at least six carbon atoms long. The partition
+coeﬃcients for the least lipophilic compounds 3, 4, and 9, with
+identical molecular weights, are estimated to be 104. In the
+worst case, 99.99% of the extractant molecules are expected to
+be partitioned to the organic phase, and therefore loss to the
+aqueous phase cannot account for any observed diﬀerences in
+REE extraction among any of the studied DGA compounds.
+The DGAs 12−15 have much higher lipophilicity and are good
+candidates for REE separations, as evidenced by their ability to
+achieve organic-phase solvent loading comparable to that of
+EHEHP while maintaining adequate phase-disengagement
+properties suitable for use in solvent extraction equipment.45
+The separation of trivalent lanthanides from hydrochloric
+acid in this study was performed under conditions that are
+relevant to REE reﬁning; readily available isoparaﬃnic C11−
+C13 hydrocarbon (Isopar L) mixed with 30 vol % isotridecanol
+(Exxal 13) was used as the organic phase and 3 M hydrochloric
+acid in water as the aqueous phase. The use of an aliphatic
+alcohol (30 vol %) as a phase modiﬁer prevents third-phase
+formation.38,47 Distribution ratios (D) are calculated from
+metal-ion extraction studies, where the concentration of metal
+ion in the organic phase is divided by its concentration in the
+aqueous phase. The D values simultaneously provide
+information on the extraction strength, selectivity, and point
+in the series at which these eﬀects are no longer noticeable.
+The selectivity of separating two metal ions is expressed as the
+separation factor, deﬁned as the distribution ratio of one metal
+to another; for example, SFLu/La = DLu/DLa. All experiments
+were performed in triplicate using compound 1 as a control for
+all measurements presented in this work. The variance in the
+results is displayed using the error bar for each average value of
+triplicate presented in the graphs.
+The nonlinear ascending trend is observed across the
+lanthanide(III) series by DGAs and may be explained by the
+increased ion-dipole interactions between the extractant
+molecules and lanthanides(III) with a smaller ionic radius
+and the ability of extractant molecules to dehydrate
+lanthanides(III) during the separation process (Figure 3).48
+Because the electron density of the oxygen atoms for the
+Figure 3. Variation of log D in the extraction of lanthanides(III), 0.5
+mM each, with 0.1 M DGAs 1 (TODGA), 2 (TEHDGA), and 3
+(DMDODGA) from 3 M HCl media into Isopar L with 30 vol %
+Exxal 13 at 25 °C after 1 h. Data points above the red dotted line
+represent greater than 97% extraction.
+Inorganic Chemistry
+pubs.acs.org/IC
+Article
+https://dx.doi.org/10.1021/acs.inorgchem.0c02861
+Inorg. Chem. XXXX, XXX, XXX−XXX
+C

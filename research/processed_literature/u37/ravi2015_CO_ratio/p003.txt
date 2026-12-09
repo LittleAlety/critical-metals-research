@@ -1,0 +1,143 @@
+The studies on various diglycolamides indicate that
+the extraction of trivalent metal ions and third phase
+formation behavior in DGAs are strongly dependent on
+the nature of alkyl group attached to amidic nitrogen
+atom (6, 7, 14). The previous studies on symmetrical
+DGAs revealed that the distribution ratio of trivalent
+metal ions increased upon decreasing the chain length
+of alkyl group, and the tendency of third phase forma-
+tion increased with decrease of chain length. Sasaki
+et al. (14) reported that the DGAs having longer
+chain length hardly formed third phase during extrac-
+tion. Our previous studies on unsymmetrical diglycola-
+mides (UDGAs) also indicated that the presence of
+longer alkyl (i.e., dodecyl) group suppresses the third
+phase formation to a significant extent (21-27). Since
+the third phase formation is a consequence of the
+metal-solvate aggregates in the organic phase, the car-
+bon to oxygen ratio of the extractant plays an impor-
+tant role in determining the tendency of third phase
+formation. Bauduin et al. (20) reported that the extrac-
+tants having different carbon to oxygen ratio in dia-
+mides behaved differently during extraction. Sasaki
+et al. (6) reported the influence of carbon to oxygen
+ratio of diglycolamides on the solubility of DGAs in
+organic and aqueous phases. The poor tendency of
+third phase formation observed in DGAs was attributed
+to the higher C/O ratio of DGAs (16).
+Even though a large number of studies were
+reported in literature on DGAs, there is no investiga-
+tion on the effect of structure of DGAs having the same
+C/O ratio, on the extraction and third phase formation
+behavior of trivalent metal ions. In view of this, the
+present paper is aimed at understanding the extraction
+of Am(III) and Eu(III), and the third phase formation
+behavior of Nd(III) in DGAs having the same carbon to
+oxygen ratio. The DGAs investigated are N,N,N’,N’-
+tetra-2-ethylhexyl diglycolamide (TEHDGA), N,N,N’,
+N’-tetra-octyl diglycolamide (TODGA), N,N-di-2-ethyl-
+hexyl-N’,N’-di-octyl diglycolamide (DEHDODGA), N,
+N-di-decyl-N’,N’-di-hexyl
+diglycolamide(D2DHDGA)
+and
+N,N-di-butyl-N’,N’-didodecyl
+diglycolamide
+(DBD3DGA) present in n-dodecane. The structures of
+DGAs investigated in the present study are given in
+Table 1.
+Experimental
+Materials
+All the chemicals and reagents used in this study were
+of analytical grade. The radioactive tracer (152+154)Eu
+was procured from Board of Radiation and Isotope
+Technology, Mumbai, India. The
+241Am tracer was
+received
+from
+Bhabha
+Atomic
+Research
+Centre,
+Mumbai, India. Neodymium(III) nitrate was purchased
+from Alfa Aesar, Mumbai, India. Diglycolic anhydride,
+dibutylamine, dihexylamine, dioctylamine, di-2-ethyl-
+hexylamine, and didecylamine were procured from
+Aldrich. Didodecylamine was obtained from Fluka.
+Dicyclohexylcarbodiimide (DCC) was procured from
+Spectrochem, Mumbai, India. The diluents, n-octane,
+n-decane, n-dodecane, n-tetradecane were purchased
+from Aldrich. These chemicals were used without any
+further purification. The diglycolamides were synthe-
+sized and characterized by the procedure described in
+our earlier studies (28).
+Extraction of metal Ions from nitric acid
+The extraction behavior of Am(III) and Eu(III) ions
+was studied from nitric acid medium by equilibrating
+equal volumes (1 mL) of 0.1 M DGA/n-dodecane and
+desired concentration of nitric acid (0.1 M - 6 M)
+spiked
+with
+the
+corresponding
+tracer
+(241Am
+or
+(152+154)Eu) at 298 K for about one hour. All the extrac-
+tion experiments were conducted in duplicate. The
+organic phase was pre-equilibrated with the desired
+concentration of nitric acid prior to the extraction
+experiments. The distribution ratio of metal ions (DM)
+was determined by measuring the radioactivity of iso-
+topes in both aqueous and organic phases, and using
+Eq. (1).
+DM ¼ AOrg
+AAq
+(1)
+where Aorg and Aaq are the radioactivity of 241Am or
+(152+154)Eu in organic and aqueous phases, respectively.
+Third phase formation studies
+The third phase formation studies were carried out by
+the procedure described in our previous studies (29).
+The third phase was induced to form by equilibrating
+Table 1. The structure of various DGAs studied in the present
+work.
+DGA
+N
+O
+N
+O
+O
+R
+2
+R
+2
+R
+1
+R
+1
+R1
+R2
+TEHDGA
+2-ethylhexyl
+2-ethylhexyl
+DEHDODGA
+2-ethylhexyl
+Octyl
+TODGA
+Octyl
+Octyl
+D2DHDGA
+Decyl
+Hexyl
+DBD3DGA
+Dodecyl
+Butyl
+THDGA
+Hexyl
+Hexyl
+TDDGA
+Decyl
+Decyl
+SEPARATION SCIENCE AND TECHNOLOGY
+33
+Downloaded by [RMIT University] at 01:18 27 January 2016 

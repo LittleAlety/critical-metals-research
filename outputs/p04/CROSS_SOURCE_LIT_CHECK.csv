@@ -1,0 +1,4 @@
+﻿"pair_alphabetical","d16_median_log_alpha","d16_n_pairs","d16_n_indep_refs","lit_median_log_sf","lit_n_records","lit_sources","lit_range_log_sf","verdict","note"
+"Dy/Nd","0.2188","78","26","1.1909","2","R13","[+0.212, +1.191]","AGREE",""
+"Nd/Pr","0.0669","65","23","0.2788","11","R13;R17","[+0.029, +0.447]","AGREE",""
+"Dy/Pr","-0.0014","63","22","0.8663","5","R13","[+0.262, +1.268]","D16_NEAR_ZERO",""

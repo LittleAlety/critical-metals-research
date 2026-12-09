@@ -1,0 +1,46 @@
+{
+  "u050": {
+    "status": "COMPLETE_WITH_GAPS",
+    "required": 8,
+    "produced": 1,
+    "missing": [
+      "PUBLICATION_IDENTITY.csv",
+      "EXPERIMENT_BATCH_REGISTRY.csv",
+      "DATA_LINEAGE_GRAPH.json",
+      "SOURCE_INDEPENDENCE_MATRIX.csv",
+      "SOURCE_COUNT_REASSESSMENT.md",
+      "SOURCE_AUDIT_TESTS.md",
+      "U050_COMPLETION_REPORT.md"
+    ],
+    "key_results": [
+      "DOI 归一化 27→25",
+      "台账 6 处编号冲突",
+      "维度⑤ 可判定",
+      "Liu2020/2022 是两组不同数据"
+    ]
+  },
+  "u051": {
+    "status": "COMPLETE_WITH_GAPS",
+    "required": 7,
+    "produced": 1,
+    "missing": [
+      "CPFE_APPLICABILITY_MAP.csv",
+      "MULTIMETAL_DATA_CANDIDATES.csv",
+      "CPFE_SENSITIVITY_REPORT.md",
+      "CPFE_IDENTIFIABILITY_REPORT.md",
+      "CPFE_PARAMETER_CORRELATION.csv",
+      "CPFE_MODEL_LIMITATIONS.md"
+    ],
+    "verdict": [
+      "NOT_IDENTIFIABLE",
+      "BLOCKED_BY_DATA"
+    ],
+    "key_results": [
+      "J 必然秩 1（200 组验证）",
+      "FIM 秩 = n，参数不可辨识",
+      "0 个数据集含进料扰动",
+      "耗竭推理是三步跳跃错误"
+    ]
+  },
+  "u052_recommendation": "CONDITIONAL_START: 只做数学框架与参数注册表，不做模型比较"
+}

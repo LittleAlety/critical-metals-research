@@ -1,0 +1,216 @@
+	
+Journal of Radioanalytical and Nuclear Chemistry
+1 3
+The average activity coefficient 훾±Ln(NO3)3 can be solved 
+by using the simplified Pitzer model in mixed electrolyte 
+solution [31–33], the equation is as follows:
+The relative parameters and calculation formulas in 
+Eq. (6) are described in Supplementary file. Some param-
+eters, such as β(0)
+MX, β(1)
+MX, need to be corrected at differ-
+ent temperatures [31]. The activity coefficients at different 
+temperatures are listed in Table 1.
+The free DMDODGA concentration ­[DMDODGA]org in 
+Eq. (3) can be obtained by:
+where ­[DMDODGA]init is the initial concentration of 
+DMDODGA, [DMDODGA·iHNO3]org is the concentration 
+of the complex of DMDODGA and ­HNO3 in the organic 
+phase, [Ln(NO3)3·nDMDODGA]org is the concentra-
+tion of the extracted specie. The complex of DMDODGA 
+with nitric acid has been proved to be DMDODGA·HNO3 
+for 3 mol/L ­HNO3 aqueous system, and the concentra-
+tion of the free ­HNO3 in the organic phase can be omit-
+ted [28]. [DMDODGA·nHNO3]org can be obtained through 
+experiments. In addition, the initial concentration of ­HNO3 
+(6)
+ln 훾±MX =1
+2|zMzX|f (I) +
+(2휈M
+휈
+)
+mX
+[
+BMX +
+(∑
+mz
+)
+CMX
+]
++
+(2휈M
+휈
+) ∑
+c
+mc
+[
+BcX +
+(∑
+mz
+)
+CcX
+]
++
+∑
+c
+mcmX
+[
+||zMzx||B
+cX + 2휈MzM
+휈
+CcX
+]
+(7)
+[DMDODGA]org = [DMDODGA]init −[DMDODGA ∙iHNO3]org
+−n[Ln(NO3)3 ∙nDMDODGA]org
+is three orders of magnitude higher than the initial metal ion 
+concentration in our studies, and [Ln(NO3)3·nDMDODGA
+]org can be omitted compared with [DMDODGA·iHNO3]org 
+in Eq. (7). Therefore, the free concentration of DMDODGA 
+could be expressed as:
+Then, the distribution ration in Eq. (4) could be written 
+as:
+Rearranging Eq. (9) in the logarithm form will give:
+According to Eq. (10), ‘n’ and extraction equilibrium 
+constant K can be obtained by the slope analysis method.
+Figure 3 shows the effect of the free DMDODGA concen-
+tration on DLn in 3 mol/L ­HNO3. It is indicated that logDLn 
+increases linearly with an increase in the logarithm of the 
+free concentration of DMDODGA. The slopes of logDLn 
+vs. ­log[DMDODGA]ini are various for different lanthanides, 
+and most slopes range from 2 to 3. The complex of La, Ce 
+and Pr with DMDODGA is Ln(NO3)3·2DMDODGA, and 
+the complex of the other lanthanides with DMDODGA is 
+Ln(NO3)3·3DMDODGA. The calculated K values accord-
+ing to the intercepts in Fig. 3 are listed in Table 1. Charge 
+density of lanthanide ion increases with decreasing ionic 
+radius, which effect stability of a lanthanide complex and 
+distribution ratio of the species in solvent extraction, so the 
+(8)
+[DMDODGA]org = [DMDODGA]init −[DMDODGAiHNO3]org
+(9)
+D = 훾4
+Ln(NO3)3Kex[NO−
+3 ]3
+aq[DMDODGA]n
+org
+(10)
+lgD = nlg[DMDODGA]org + lgKM훾4
+±Ln(NO3)3[NO−
+3 ]3
+aq
+Table 1   The stoichiometry by 
+slope analysis of lanthanides 
+extracted with DMDODGA 
+in 40/60 (V/V)% 1-octanol/
+kerosene, extraction equilibrium 
+constant at 298 K, and 
+activity coefficient at different 
+temperature
+Elements
+Stoichiometry
+T(K)
+logK (298 K)
+298
+303
+308
+313
+γLn(NO3)3
+La
+2.03
+0.95
+0.96
+0.97
+0.97
+1.95
+Ce
+2.16
+0.95
+0.96
+0.97
+0.98
+2.35
+Pr
+2.11
+0.95
+0.96
+0.97
+0.98
+2.50
+Nd
+3.09
+0.94
+0.95
+0.96
+0.97
+4.40
+Sm
+3.03
+0.95
+0.96
+0.97
+0.98
+4.87
+Eu
+2.85
+0.97
+0.97
+0.98
+0.99
+4.86
+Gd
+2.94
+0.98
+0.99
+0.99
+0.99
+4.96
+Tb
+2.86
+1.00
+1.01
+1.02
+1.02
+5.04
+Gy
+2.95
+1.02
+1.03
+1.04
+1.04
+5.32
+Ho
+3.06
+1.02
+1.03
+1.06
+1.07
+5.37
+Er
+2.91
+1.03
+1.03
+1.07
+1.08
+5.36
+Tm
+3.04
+1.04
+1.05
+1.05
+1.06
+5.61
+Yb
+2.97
+1.04
+1.05
+1.06
+1.06
+5.70
+Lu
+3.04
+1.04
+1.05
+1.05
+1.06
+5.72

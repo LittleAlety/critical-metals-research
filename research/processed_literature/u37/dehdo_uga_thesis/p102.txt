@@ -1,0 +1,43 @@
+Chapter 3 
+ 
+68 
+ 
+TODGA/n-dodecane. The KH value of 0.24 obtained for DEHDODGA indicates that its 
+basicity is in between to that of TODGA and TEHDGA. 
+Figure 3.2. Plot of {log [H+]org - 2 log [H+]aq} against log [DEHDODGA]free for the 
+extraction of nitric acid by DEHDODGA/n-dodecane at 298 K. Aqueous phase : 1 M 
+HNO3. 
+ 
+ 
+3.3. Extraction of metal ions by DEHDODGA 
+Table 3.2 shows the distribution ratio of Am(III) (DAm(III)) as a function of equilibrium 
+concentration of nitric acid in various concentrated solutions of DEHDODGA in n-dodecane 
+at 298 K. It can be seen that DAm(III) increases with increase in the concentration of 
+DEHDODGA concentration in organic phase at a fixed concentration of nitric acid in the 
+aqueous phase. This could be due to higher availability of extractant molecules for the 
+complexation with the metal ion at higher concentrations. Table 3.2 also indicates that the 
+DAm(III) increases with increase in aqueous phase acidity at all concentrations of DEHDODGA 
+-2.0
+-1.8
+-1.6
+-1.4
+-1.2
+-1.0
+-0.8
+-0.6
+-0.4
+-0.2
+0.0
+-2.0
+-1.8
+-1.6
+-1.4
+-1.2
+-1.0
+-0.8
+log [H
++]org - 2 log [H
++]aq
+log [DEHDODGA]free
+KH = 0.24
+Slope = 0.8

@@ -1,0 +1,51 @@
+Chapter 4 
+126 
+ 
+4.12. Third phase formation behavior of UDGAs with dodecyl group  
+ Table 4.11 shows the LOC of nitric acid in various 0.1 M UDGAs/n-dodecane at 
+298 K. It is observed that the LOC of nitric acid increases, in general, with increase in the 
+chain length of alkyl group attached to amidic nitrogen atom. In addition, it is interesting to 
+note the stoichiometry of UDGA: HNO3 complex observed in organic phase at near limiting 
+organic concentration. The stoichiometry of UDGA: HNO3 at LOC increases with increase in 
+the chain length of alkyl group attached. Figure 4.15 shows the variation in the stoichiometry 
+of UDGA: HNO3 complex as a function of total number of carbon atom in the alkyl chain 
+length of UDGAs. It is interesting to observe that the stoichiometry of UDGA: HNO3 
+complex at LOC increases with increase in the number of carbons, even though the 
+coordinating atoms are same. The correct reason for this behavior is not clear at present, 
+perhaps, it could be due to the stabilization of the UDGA-HNO3 complex in n-dodecane 
+phase by UDGAs having higher chain length. 
+Table  4.11. Limiting organic concentration (LOC), and critical aqueous concentration 
+(CAC) of nitric acid in 0.1 M UDGA/n-dodecane at 298 K. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+From the application point of view, the present study (table 4.11) thus shows that the third 
+phase is observed only when the initial concentration of nitric acid exceeds 10 M in all the 
+0.1M UDGA/n-
+dodecane 
+HNO3 / M 
+Initial 
+LOC 
+CAC 
+DBD3DGA 
+15.7 
+0.26 
+12.4 
+D3DHDGA 
+10.9 
+0.23 
+8.3 
+D3DODGA 
+12 
+0.29 
+9.3 
+D3D2DGA 
+12 
+0.30 
+9.4 

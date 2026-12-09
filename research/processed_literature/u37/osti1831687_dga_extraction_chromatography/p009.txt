@@ -1,0 +1,24 @@
+9
+Sample preparation for EXAFS experiments: EXC resin samples from the batch equilibrium 
+testing were also prepared for EXAFS analysis by drying overnight in an oven at 80°C.  Dry resin 
+samples were gently stirred with a glass rod to break up aggregates.  The dry resin was pipetted to 
+fill the annular space of a 0.24" ID  0.465" OD size Teflon washer laid on 0.0025" thick Kapton 
+tape.  The resin-filled washer was then sealed with Kapton tape on the reverse side, producing an 
+encapsulated dry resin sample suitable for EXAFS.
+Extended X-ray absorption fine structure measurements and data interpretation. Collection of 
+EXAFS data was conducted using the procedure reported previously in our publications. [19] For 
+detailed information, refer to the Supporting Information (SI) document.
+Density functional theory calculations. All DFT calculations were performed using the VASP 
+suite of software. [20, 21, 22, 23] The valence electronic states were expanded in a basis of plane waves, 
+and the core-valence interactions were described using the projector augmented-wave (PAW) 
+method. [24, 25] Non-spin-polarized calculations were carried out, wherein the Dy 4f orbitals were 
+included in the core. A 500 eV cutoff was used, along with the Perdew-Burke-Ernzerhof (PBE) 
+generalized-gradient-approximation (GGA) functional to describe exchange—correlation 
+interactions [26, 27] and Grimme’s D3 method [28] to account for van der Waals interactions. The 
+self-consistent-field (SCF) convergence threshold was set to 10−5 eV, and geometry optimizations 
+were deemed converged when the forces on all atoms fell below 0.01 eV Å−1. All DFT calculations 
+were conducted on the 3:1 ligand:Dy3+ complexes placed in a periodic 35  35  35 Å box. An 
+additional neutralizing background charge was applied to ensure charge neutrality. Each complex 
+was built by extending aliphatic chains in the crystal structure of the homoleptic [Ln(TMDGA)3]3+ 
+complexes [29] and exploring different placement of hydrophobic chains within a complex to 
+sample several input structures for geometry optimization.

@@ -1,0 +1,41 @@
+1-
+>-
+>-
+1-
+a:: < 
+...1 
+0 
+~ 
+~ 
+z < 
+(.!) 
+a:: 
+0 
+...1 
+~ 
+~ 
+' ' ' ' ' ' 
+45 
+o MOLE FRACTION OF Sm] A - 0.130 
+6[MOLE FRACTION OF Sm] A- 0.552 
+o[MOLE FRACTION OF Sm] A- 0.903 
+' ' ' ' " 
+PURE SmCI3, Xsm I X T = 1.0 
+' ',0.554 
+" ' ' ' ......... 
+........ 
+PURE NdCI3, -
+........._ 
+XSm I XT = 0.0 
+TOTAL AQUEOUS MOLARITY, XT- Qll 
+EXPECTED DATA--- --
+0.40 
+0.50 
+0.60 
+0.70 
+[HYDROGEN ION MOLARITY, H +] A 
+0.80 
+0.90 
+Figure 4. 
+Acid dependency curves for the system.smcl3-
+NdC13-Hc1-H20-1 M D2EHPA-Amsco at XT 'I,. 0.11 M 

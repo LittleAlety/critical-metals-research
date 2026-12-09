@@ -1,0 +1,13 @@
+system,ligand,metal,solvent,atoms,recommended_method,estimated_cpu_hours,literature_reusable,notes
+"La(III)-DMDODGA","DMDODGA","La","1-octanol/kerosene",45,"M06-2X/def2-TZVP + SMD(1-octanol)",16,"Yes – Liu2020 DFT data available","Light lanthanide, representative of 14-element series"
+"Nd(III)-DMDODGA","DMDODGA","Nd","1-octanol/kerosene",45,"M06-2X/def2-TZVP + SMD(1-octanol)",16,"Yes – Liu2020 DFT data available","Medium-light lanthanide"
+"Eu(III)-DMDODGA","DMDODGA","Eu","1-octanol/kerosene",45,"M06-2X/def2-TZVP + SMD(1-octanol)",16,"Yes – Liu2020 DFT data available","Medium lanthanide, often used as surrogate"
+"Lu(III)-DMDODGA","DMDODGA","Lu","1-octanol/kerosene",45,"M06-2X/def2-TZVP + SMD(1-octanol)",16,"Yes – Liu2020 DFT data available","Heaviest lanthanide, representative of end of series"
+"La(III)-TODGA","TODGA","La","n-dodecane",52,"M06-2X/def2-TZVP + SMD(dodecane)",20,"Yes – extensive literature","Symmetric DGA, high molecular weight"
+"Nd(III)-TODGA","TODGA","Nd","n-dodecane",52,"M06-2X/def2-TZVP + SMD(dodecane)",20,"Yes – extensive literature","Comparison with DMDODGA requires careful matching"
+"Eu(III)-TODGA","TODGA","Eu","n-dodecane",52,"M06-2X/def2-TZVP + SMD(dodecane)",20,"Yes – extensive literature",""
+"Lu(III)-TODGA","TODGA","Lu","n-dodecane",52,"M06-2X/def2-TZVP + SMD(dodecane)",20,"Yes – extensive literature",""
+"La(III)-D3DODGA","D3DODGA","La","n-octanol",56,"ωB97X-D/def2-QZVP + COSMO-RS",32,"Partial – Liu2022 theoretical study","Asymmetric DGA with longer alkyl chains"
+"Eu(III)-D3DODGA","D3DODGA","Eu","n-octanol",56,"ωB97X-D/def2-QZVP + COSMO-RS",32,"Partial – Liu2022 theoretical study",""
+"La(III)-TEHDGA","TEHDGA","La","n-dodecane",58,"ωB97X-D/def2-QZVP + COSMO-RS",40,"Yes – Modolo et al. 2007","Branched alkyl chains, larger system"
+"Nd(III)-TEHDGA","TEHDGA","Nd","n-dodecane",58,"ωB97X-D/def2-QZVP + COSMO-RS",40,"Yes – Modolo et al. 2007",""

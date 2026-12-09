@@ -1,0 +1,151 @@
+3.2. Effect of ligand concentration
+Previous studies have shown that organic phases and metal ions do 
+not aggregate when lanthanide ions are extracted by DGA ligands [24,
+53]. The extraction process can be represented by equation (2), and the 
+extraction equilibrium constant is given by equation (4): 
+Kex =
+[Ln (NO3)3⋅nL]org
+γLn3+γ3
+NO−
+3
+[
+Ln3+]
+aq
+[
+NO−
+3
+]3
+aq[L]n
+org
+=
+[Ln (NO3)3⋅nL]org
+γ4
+Ln(NO3)3
+[
+Ln3+]
+aq
+[
+NO−
+3
+]3
+aq[L]n
+org
+=
+DLn
+γ4
+Ln(NO3)3
+[
+NO−
+3
+]3
+aq[L]n
+org
+(4) 
+where [Ln(NO3)3 nL]org and [L]org are the concentrations of extracted 
+species and free ligand in the organic phase, respectively. [Ln3+] and 
+[NO3
+−] are the concentrations of Ln(III) and NO3
+−in the aqueous phase, 
+respectively. γLn
+3+, γNO3
+- 
+and γLn(NO3)3 are the ionic activity coefficients for 
+Ln(III) and NO3
+−and the average ionic activity coefficient for Ln(NO3)3, 
+respectively. The average activity coefficient γNd(NO3)3 has been inves­
+tigated using a simplified Pitzer model in mixed electrolyte solutions 
+[56,57]. The equations, related parameters and average activity co­
+efficients for some lanthanides at different temperatures have been 
+solved in our previous studies [53].
+The distribution ratio equation can be written as: 
+DLn = γ4
+Ln(NO3)3Kex
+[
+NO−
+3
+]3
+aq[L]n
+org
+(5) 
+Bringing equation (5) into equation (4) and take the logarithm: 
+lg DLn = n lg [L]org + lg KMγ4
+Ln(NO3)3
+[
+NO−
+3
+]3
+aq
+(6) 
+Fig. 6 illustrates the impact of free ligand L concentration on DLn in 3 
+mol/L HNO3. The results indicate that lgDLn increases linearly with the 
+logarithm of free ligand L concentration. Slope analysis reveals n is 
+approximately equal to 2, indicating a 2:1 complex formation with Ln 
+(III).
+3.3. Thermodynamics of extraction
+The trend of the extraction equilibrium constant K with temperature 
+was studied in the range of 298 K–313 K. According to the Van’t Hoff 
+equation, the relationship between ΔG, ΔH, ΔS, K, and T is shown in 
+equation (7): 
+ΔG = ΔH −TΔS = −2.303RT lg K
+(7) 
+Combined with equation (6), the following thermodynamic equa­
+tions can be obtained: 
+lg K = lg
+DLn
+γ4
+Ln(NO3)3
+[
+NO−
+3
+]3
+aq[L]n
+org
+= −
+ΔH
+2.303RT +
+ΔS
+2.303R
+(8) 
+where T and R are thermodynamic temperature and ideal gas constant, 
+respectively. The equilibrium constant K at each temperature can be 
+calculated by equation (8). By fitting the lgK with (1/T), the effect of 
+temperature on the equilibrium constant K of ligand in 40/60 (v/v) % n- 
+octanol/kerosene at 3.0 mol/L HNO3 was obtained, as shown in Fig. 7.
+The results indicate that the ligands’ extraction performance for Ln 
+(III) decreases as temperature increases, suggesting that the extraction 
+reaction is exothermic. There is a linear relationship between lgK and 
+(1/T). ΔH and ΔS are derived from the slope and intercept analysis of the 
+fitting function using equation (8), with their values presented in 
+Table 1.
+ΔH<0 indicates the extraction process is exothermic, and increasing 
+the temperature hinders the reaction. ΔS<0 suggests that forming the 
+complex reduces system disorder. The ΔG<0 for ligand extraction of Ln 
+(III) ions shows that the process is spontaneous, similar to other DGA 
+ligand extractions of Ln (III) [51,58].
+3.4. Theory calculations
+Fig. 8 displays the electrostatic potential (ESP) diagrams for LI and LII 
+ligands. Their molecular geometries were optimized using the gas-phase 
+B3LYP/6-311G(d) theoretical level. Red regions indicate local maxima 
+or positive potentials, while blue regions show local minima or negative 
+potentials. Negative electrostatic potential signifies electron enrich­
+ment, which is the preferred site for Ln(III) coordination [10,28,59,60].
+In Fig. 8, the ether oxygen atoms are labeled as Oether, while the two 
+amide bond oxygen atoms are labeled as Oamide 1 and Oamide 2. A mini­
+mum electrostatic site exists around these three oxygen atoms. The 
+negative electrostatic potential of Oamide is greater than that of Oether, 
+making it easier to coordinate with Ln (III). The structural differences in 
+alkyl branch chains result in varying ESP values for the Oamide atoms of 
+the two ligands. However, the average ESP values for the Oamide atoms of 
+the LI ligand are higher than those of the LII ligand, which may partly 
+explain why the extraction performance of LI is superior to that of LII.
+Table 2 presents the Mulliken charges of the Oether and two amide 
+Oamide atoms in the ligand. The charge on Oether is smaller than that on 
+the Oamide atoms. In LI, with an α-ethylhexyl alkyl chain, the charge 
+distribution between the two Oamide atoms is relatively uniform. How­
+ever, in LII, with a β-ethylhexyl alkyl chain, it is not uniform. This dif­
+ference in charge affects interactions between the ligand and Ln (III), 
+Fig. 6. Effect of free ligand concentration on the distribution ratios of Ln (III) by ligand in 40/60 (v/v) % n-octanol/kerosene (O:A = 1:1, [Ln (III)] = 3 mmol/L, 
+[HNO3] = 3 mol/L).
+C. Zhao et al.                                                                                                                                                                                                                                    
+Nuclear Engineering and Technology 57 (2025) 103379 
+4 

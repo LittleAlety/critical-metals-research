@@ -1,0 +1,242 @@
+The replacement of two out of four 2-ethylhexyl substituents
+in 2 with methyl groups has a more considerable eﬀect on the
+extractant 4 performance than does the change of n-octyl
+substituents in 1 with two methyl groups (3). Overall, 4
+surpasses 1 in terms of extractive power and shows an increase
+in D by over 2 orders of magnitude in comparison to 2 (Figure
+4a).
+As depicted in Figure 4b, the eﬀects of moving the
+branching point further away from the binding site in DGA
+(from β in 4 to δ in 5 to ε-carbon in 6) are pronounced in
+terms of the extraction strength and selectivity across the
+lanthanide(III) series. On the basis of the knowledge that an
+increase in the alkyl length suppresses the extractive power of
+DGAs,25 a similar behavior is expected for 4−6. Therefore, it is
+not surprising to see that 4, which has nearly 2 times fewer
+carbon atoms than 5 and 6, is a more eﬀective extractant
+(Figure 5b). Extractants 3 and 4 have the same overall carbon
+count, but because of the proximity of the branching sites in 4
+to the binding site, the log D values drop on average by a factor
+of 1.3 (Figure 5e). As expected, the more structurally similar
+compounds 5 and 6 show extraction strengths comparable to
+those of lanthanides(III); however, their selectivities across the
+lanthanide(III) series are notably diﬀerent. Similar to 4, the
+extraction curve of 6 levels oﬀstarting at terbium(III), whereas
+5 shows a steady increase in extraction throughout the series
+with good selectivity among adjacent lanthanides (e.g., SFEu/Sm
+= 2.2, SFTb/Gd = 1.9, and SFEr/Ho = 2.0).
+Han et al. demonstrated that the N,N′-di(n-dodecyl) DGAs
+with smaller N,N′-alkyl substituents are beneﬁcial to
+praseodymium(III) extraction and follow the trend methyl >
+ethyl > propyl > butyl.36 We observe the same overall trend in
+our series of extracting agents 3, 7, and 8; that is, the extraction
+strength increases with shortening of the alkyl substituent
+(Figures 4c and 5a). Interestingly, this eﬀect is only
+pronounced in the early lanthanide region (from lanthanum
+to samarium) because all three extractants show comparable D
+for europium through lutetium.
+The structural isomer of 3, compound 9, shows diﬀerent
+interfacial properties. Among all compounds, only 9 formed a
+third phase at the 0.1 M DGA concentration when contacted
+with a 3 M HCl solution containing lanthanides(III). Analysis
+of the aqueous phase after extraction shows a steady increase in
+D from lanthnum(III) to terbium(III) and an absence of
+heavier elements (dysprosium and erbium−lutetium) assumed
+to reside as a white precipitate at the oil and water interface.
+Among all DGAs tested, 9 shows the greatest extraction
+strength, consistent with markedly reduced steric hindrance
+around the 3-oxygen-donor binding site (Figure 5d).
+Compound 10, an intermediate structure between 1, 3, and
+9 with only one N-methyl substituent, performs as expected,
+extracting less lanthanum(III) than 3 and 9, but is a stronger
+extractant than 1 (Figures 4d and 5d).
+Compound 11 provides an alternative strategy for the
+reduction of steric hindrance around the metal-ion binding
+site, while maintaining good interfacial properties through the
+inclusion of long, branched alkyl substituents on pyrrolidines.
+On the basis of the results displayed in Figure 4e and Table 1,
+the conversion of linear N-alkyl substituents into a ﬁve-
+membered N-heterocycle results in markedly improved
+extraction of lanthanides(III), surpassing the performance of
+compound 1 and resembling that of 3. The slightly lower
+extraction of lanthanides(III) using 11 relative to 3 can be
+attributed to a presence of longer alkyl substituents, which,
+similar to 5 and 6 with respect to 3 (Figure 5e), results in
+suppressed extraction power of DGAs. A reverse takes place
+when the linear N-alkyl substituents are extended beyond eight
+carbon atoms, 12 in Figure 4f serving as an example.
+The extension of two N-n-octyl groups in 1 by four carbon
+atoms results in improved extraction of all lanthanides(III),
+which is counterintuitive to what has been discussed earlier. A
+similar behavior has been observed in a study by Mowafy and
+Mohamed,25 where the DGA with four n-dodecyl substituents
+showed greater extraction strength than TODGA (1), whereas
+N,N,N′,N′-tetra(n-hexyl)diglycolamide was stronger than
+either of these extracting agents. While it is true that DGAs
+with shorter alkyl substituents (less than C8) are stronger
+extractants of lanthanides(III) than TODGA (1), mainly
+because of reduced steric hindrance around the metal binding
+Table 1. Dependence of Alkyl Substituents’ Length, Size, and Branching Point on the Separation of Lanthanides(III) from 3 M
+HCl Using 0.1 M DGA in Isopar L with 30 vol % Exxal 13 at 25 °C
+ligand
+N,N-
+substituent
+N′,N′-substituent
+branching
+DLa
+DSm
+SFSm/La
+DPr
+DNd
+SFNd/Pr
+1 (TODGA)
+n-octyl
+n-octyl
+0.0 ± 0.47
+5.99 ± 0.07
+90 ± 39
+0.34 ± 0.15
+0.85 ± 0.09
+2.5 ± 0.1
+2 (TEHDGA)
+2-ethylhexyl
+2-ethylhexyl
+β
+0.04 ± 0.27
+0.11 ± 0.11
+2.9 ± 0.4
+0.07 ± 0.14
+0.08 ± 0.11
+1.1 ± 0.1
+3
+(DMDODGA)
+methyl
+n-octyl
+4.13 ± 0.02
+259 ± 0.2
+63 ± 8
+17.5 ± 0.0
+482 ± 0.0
+2.8 ± 0.1
+4
+methyl
+2-ethylhexyl
+β
+0.7 ± 0.04
+40.9 ± 0.3
+56 ± 13
+4.64 ± 0.06
+11.7 ± 0.1
+2.5 ± 0.1
+5
+methyl
+4-butyldecyl
+δ
+0.14 ± 0.06
+2.66 ± 0.05
+20 ± 0
+0.61 ± 0.03
+0.60 ± 0.04
+1.0 ± 0.0
+6
+methyl
+5,9-dimethyldecyl
+ε
+0.66 ± 0.04
+8.37 ± 0.20
+13 ± 2
+1.50 ± 0.06
+2.66 ± 0.08
+1.8 ± 0.0
+7
+ethyl
+n-octyl
+0.73 ± 0.04
+61.9 ± 0.1
+85 ± 4
+4.89 ± 0.05
+10.4 ± 0.1
+2.1 ± 0.0
+8
+propyl
+n-octyl
+0.34 ± 0.07
+38.5 ± 0.1
+114 ± 5
+2.84 ± 0.05
+5.86 ± 0.05
+2.1 ± 0.0
+9
+n-octyl,
+methyl
+n-octyl, methyl
+3.69 ± 0.04
+>3 × 103
+>1 × 103
+22.3 ± 0.1
+70.5 ± 0.2
+3.2 ± 0.2
+10
+n-octyl
+n-octyl, methyl
+0.34 ± 0.10
+23.2 ± 0.1
+69 ± 2
+2.01 ± 0.07
+3.61 ± 0.07
+1.8 ± 0.0
+11
+2-methyldec-2a-
+nyl
+1.93 ± 0.07
+21.5 ± 0.0
+11 ± 0
+4.65 ± 0.05
+5.56 ± 0.06
+1.2 ± 0.0
+12
+n-octyl
+n-decyl
+0.08 ± 0.07
+11.1 ± 0.0
+146 ± 14
+0.53 ± 0.01
+1.44 ± 0.02
+2.7 ± 0.0
+13
+n-octyl
+3,5-
+trimethylhexyl
+γ
+0.05 ± 0.07
+1.52 ± 0.02
+32 ± 2
+0.37 ± 0.02
+0.28 ± 0.03
+0.8 ± 0.0
+14
+n-octyl
+4-butyldecyl
+δ
+0.00 ± 0.86
+0.67 ± 0.03
+211 ± 103
+0.03 ± 0.09
+0.10 ± 0.04
+3.1 ± 0.2
+15
+n-octyl
+5,9-dimethyldecyl
+ε
+0.040 ± 0.07
+4.21 ± 0.02
+97 ± 4
+0.23 ± 0.01
+0.58 ± 0.02
+2.5 ± 0.0
+Inorganic Chemistry
+pubs.acs.org/IC
+Article
+https://dx.doi.org/10.1021/acs.inorgchem.0c02861
+Inorg. Chem. XXXX, XXX, XXX−XXX
+F

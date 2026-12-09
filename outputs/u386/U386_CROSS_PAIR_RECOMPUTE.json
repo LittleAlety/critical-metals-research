@@ -1,0 +1,85 @@
+{
+  "RT": 2.4789570295566996,
+  "T_K": 298.15,
+  "pairs": [
+    [
+      "Nd",
+      "Gd"
+    ],
+    [
+      "Sm",
+      "Gd"
+    ],
+    [
+      "Eu",
+      "Gd"
+    ],
+    [
+      "La",
+      "Lu"
+    ],
+    [
+      "Nd",
+      "Dy"
+    ]
+  ],
+  "inputs": {
+    "U37_DISTRIBUTION_MATRIX_WIDE.csv": "b03e6ffd08fc011b8ec16ee8094ef0cfc212fc1912ab2027cf0ec919a901c945",
+    "mowafy2014_table1_D_transcribed.csv": "3b607c2d612b54bab4d45ac680ca5f661cae5c9751575a11da1c43882b8183ba"
+  },
+  "rows": [
+    {
+      "metal_pair": "Nd-Gd",
+      "stam_recomputed": 3.8529,
+      "stam_reported": 3.853,
+      "stam_delta": -9.4e-05,
+      "mow_recomputed": -2.5345,
+      "mow_reported": -2.535,
+      "mow_delta": 0.000487,
+      "sign_relation": "**FLIP**"
+    },
+    {
+      "metal_pair": "Sm-Gd",
+      "stam_recomputed": 3.2307,
+      "stam_reported": 3.231,
+      "stam_delta": -0.000267,
+      "mow_recomputed": -1.8504,
+      "mow_reported": -1.85,
+      "mow_delta": -0.000353,
+      "sign_relation": "**FLIP**"
+    },
+    {
+      "metal_pair": "Eu-Gd",
+      "stam_recomputed": -3.0424,
+      "stam_reported": -3.042,
+      "stam_delta": -0.000369,
+      "mow_recomputed": -0.7068,
+      "mow_reported": -0.707,
+      "mow_delta": 0.000223,
+      "sign_relation": "SAME"
+    },
+    {
+      "metal_pair": "La-Lu",
+      "stam_recomputed": 4.6863,
+      "stam_reported": 4.686,
+      "stam_delta": 0.000276,
+      "mow_recomputed": -0.0354,
+      "mow_reported": -0.035,
+      "mow_delta": -0.000396,
+      "sign_relation": "**FLIP**"
+    },
+    {
+      "metal_pair": "Nd-Dy",
+      "stam_recomputed": 5.4797,
+      "stam_reported": 5.48,
+      "stam_delta": -0.000311,
+      "mow_recomputed": -1.1853,
+      "mow_reported": -1.185,
+      "mow_delta": -0.000334,
+      "sign_relation": "**FLIP**"
+    }
+  ],
+  "agreement_convention_A": 1,
+  "agreement_convention_B": 1,
+  "n_mismatch_vs_u37": 0
+}

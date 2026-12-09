@@ -1,0 +1,109 @@
+47 
+ 
+[52] 
+K.R. Swami, T. Prathibha, K.A. Venkatesan, Aggregation and organic phase splitting behavior of a 
+synergic extractant system probed by dynamic light scattering spectroscopy, J. Mol. Liq. 291 (2019) 
+111320. https://doi.org/10.1016/j.molliq.2019.111320. 
+[53] 
+K.R. Swami, K.A. Venkatesan, Unraveling the role of phase modifiers in the extraction of Nd(III) from 
+nitric acid medium in tetra-bis(2-ethylhexyl)diglycolamide in n-dodecane containing long chain aliphatic 
+alcohols, J. Mol. Liq. 296 (2019) 111741. https://doi.org/10.1016/j.molliq.2019.111741. 
+[54] 
+C. Déjugnat, S. Dourdain, V. Dubois, L. Berthon, S. Pellet-Rostaing, J.F. Dufrêche, T. Zemb, Reverse 
+aggregate nucleation induced by acids in liquid-liquid extraction processes, Phys. Chem. Chem. Phys. 16 
+(2014) 7339–7349. https://doi.org/10.1039/c4cp00073k. 
+[55] 
+M. Spadina, J.-F. Dufreche, S. Pellet-Rostaing, S. Marcelja, T. Zemb, Molecular forces in liquid−liquid 
+extraction, Langmuir. 37 (2021) 10637–10656. https://doi.org/10.1021/acs.langmuir.1c00673. 
+[56] 
+K.R. Swami, K.A. Venkatesan, P. Sahu, S.M. Ali, The effect of alkyl chain length attached to the 
+diglycolamide and n-paraffin on the aggregation behaviour of diglycolamide and MD simulation of 
+aggregates, J. Mol. Struct. 1221 (2020) 128795. https://doi.org/10.1016/j.molstruc.2020.128795. 
+[57] 
+P.N. Pathak, S.A. Ansari, S. Kumar, B.S. Tomar, V.K. Manchanda, Dynamic light scattering study on the 
+aggregation behaviour of N,N,N′,N′-tetraoctyl diglycolamide (TODGA) and its correlation with the 
+extraction 
+behaviour 
+of 
+metal 
+ions, 
+J. 
+Colloid 
+Interface 
+Sci. 
+342 
+(2010) 
+114–118. 
+https://doi.org/10.1016/j.jcis.2009.10.015. 
+[58] 
+R.J. Ellis, M.R. Antonio, Coordination structures and supramolecular architectures in a cerium(III)–
+malonamide 
+solvent 
+extraction 
+system, 
+Langmuir. 
+28 
+(2012) 
+5987–5998. 
+https://doi.org/10.1021/la3002916. 
+[59] 
+D.M. Brigham, A.S. Ivanov, B.A. Moyer, L.H. Delmau, V.S. Bryantsev, R.J. Ellis, Trefoil-shaped outer-
+sphere ion clusters mediate lanthanide(III) ion transport with diglycolamide ligands, J. Am. Chem. Soc. 
+139 (2017) 17350–17358. https://doi.org/10.1021/jacs.7b07318. 
+[60] 
+R.J. Ellis, M.K. Bera, B. Reinhart, M.R. Antonio, Trapped in the coordination sphere: nitrate ion transfer 
+driven by the cerium(iii/iv) redox couple, Phys. Chem. Chem. Phys. 18 (2016) 31254–31259. 
+https://doi.org/10.1039/C6CP06528G. 
+[61] 
+G. Ferru, B. Reinhart, M.K. Bera, M. Olvera De La Cruz, B. Qiao, R.J. Ellis, The lanthanide contraction 
+beyond 
+coordination 
+chemistry, 
+Chem. 
+- 
+Eur. 
+J. 
+22 
+(2016) 
+6899–6904. 
+https://doi.org/10.1002/chem.201601032. 
+[62] 
+T. Zemb, M. Duvail, J.F. Dufrêche, Reverse aggregates as adaptive self-assembled systems for selective 
+liquid-liquid cation extraction, Isr. J. Chem. 53 (2013) 108–112. https://doi.org/10.1002/ijch.201200091. 
+[63] 
+C. Erlinger, D. Gazeau, T. Zemb, C. Madic, L. Lefrançois, M. Hebrant, C. Tondre, Effect of nitric acid 
+extraction on phase behavior, microstructure and interactions between primary aggregates in the system 
+dimethyldibutyltetradecylmalonamide (DMDBTDMA) / n-dodecane / water: A phase analysis and small 
+angle X-ray scattering (SAXS) characterisation study, Solvent Extr. and Ion Exch. 16 (1998) 707–738. 
+https://doi.org/10.1080/07366299808934549. 
+[64] 
+J.L. Lemyre, S. Lamarre, A. Beaupré, A.M. Ritcey, A new approach for the characterization of reverse 
+micellar 
+systems 
+by 
+dynamic 
+light 
+scattering, 
+Langmuir. 
+26 
+(2010) 
+10524–10531. 
+https://doi.org/10.1021/la100541m. 
+[65] 
+D. Whittaker, A. Geist, G. Modolo, R. Taylor, M. Sarsfield, A. Wilden, Applications of diglycolamide 
+based solvent extraction processes in spent nuclear fuel reprocessing, part 1: TODGA, Solvent Extr. Ion 
+Exch. 36 (2018) 223–256. https://doi.org/10.1080/07366299.2018.1464269. 
+[66] 
+M.R. Antonio, D.R. McAlister, E.P. Horwitz, An europium(III) diglycolamide complex: Insights into the 
+coordination chemistry of lanthanides in solvent extraction, Dalton Trans. 44 (2015) 515–521. 
+https://doi.org/10.1039/c4dt01775g. 
+[67] 
+B.G. Tokheim, S.S. Kelly, R.C. Ronald, K.L. Nash, Synthesis and characterization of new unsymmetrical 
+diglycolamide extractants for lanthanide ion partitioning: part one—straight-chain alkyl derivatives, J. 
+Radioanal. Nucl. Chem. 326 (2020) 789–800. https://doi.org/10.1007/s10967-020-07368-2. 
+[68] 
+A. Leoncini, J. Huskens, W. Verboom, Ligands for f-element extraction used in the nuclear fuel cycle, 
+Chem. Soc. Rev. 46 (2017) 7229–7273. https://doi.org/10.1039/c7cs00574a. 
+[69] 
+E.J. Werner, S.M. Biros, Supramolecular ligands for the extraction of lanthanide and actinide ions, Org. 
+Chem. Front. 6 (2019) 2067. https://doi.org/10.1039/C9QO00242A. 

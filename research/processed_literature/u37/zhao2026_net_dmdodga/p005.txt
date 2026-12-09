@@ -1,0 +1,104 @@
+the complex molecule, and it is of great significance for analyzing the 
+coordination properties of the complex to quickly and intuitively un­
+derstand the nature and strength of the interactions within the system. 
+Using Multiwfn to perform an interaction region indicator (IRI) analysis 
+on the optimized structure from the previous section (Fig. 7), the red 
+regions in the figure represent significant repulsive interactions, green 
+represents van der Waals (vdW) interactions, and blue represents sig­
+nificant attractive interactions. The bonding within the ligand molecules 
+shows significant attraction, while there is notable repulsion between 
+the O atoms of the ligand molecules. There is some attraction between O 
+and Ln(III), and vdW attraction exist between the ligand molecules 
+themselves. However, the visualized interactions in the figure do not 
+intuitively show the differences in interactions when DMDODGA co­
+ordinates with lanthanide elements. Therefore, other methods are still 
+needed for more detailed analysis.
+When analyzing the bonding patterns of complexes, greater attention 
+is paid to intermolecular interactions within the complex. This paper 
+uses the Independent Gradient Model based on Hirshfeld partitioning 
+(IGMH) method, artificially dividing the complex into two frag­
+ments—ligand and metal ion—for analyzing inter-fragment in­
+teractions. The results are shown in Fig. 8 The intermolecular 
+interactions in the figure are mainly concentrated between the O atoms 
+in the ligand and Ln(III), showing a strong attractive weak interaction, 
+namely electrostatic interaction. Additionally, there is some vdW 
+interaction present outside the region of electrostatic interaction, but its 
+strength is much weaker than that of the electrostatic interaction.
+The density of states (DOS) is a function with energy as its variable, 
+and the PDOS figure allows for the analysis of orbital properties within 
+different energy ranges. Fig. 9 presents the partial density of states 
+(PDOS) figures for the 2p orbitals of Oether and Ocarbonyl in the ligands of 
+complexes, as well as the 4f and 5d orbitals of La(III), Eu(III), and Yb 
+(III), treated as separate fragments. The results indicate that the 2p or­
+bitals of O are located at lower energy levels and exhibit a positive 
+phase, characteristic of bonding orbital interactions. The waveform of 
+the PDOS figures of the O 2p orbital in the three complexes are similar, 
+indicating that the coordination environment is almost the same. Near 
+the energy level of O 2p orbital, the contributions from the 4f and 5d 
+orbitals of La(III) are minimal, indicating their negligible contribution to 
+the molecular orbitals in this region. In contrast, the 4f orbitals of Eu(III) 
+and Yb(III) show varying degrees of contribution, implying that in these 
+two complexes, bonding is primarily facilitated by the 4f orbitals. 
+Notably, the peak of the 4f orbital for Yb(III) is higher than that for Eu 
+(III), signifying a greater contribution from the 4f orbital of Yb(III) in the 
+complex, which suggests enhanced stability of the complex.
+As previously known from the QTAIM analysis of the DMDODGA and 
+Ln(III) complexes, the interaction between them is an electrostatic 
+interaction with a certain degree of covalency [61]. However, no further 
+analysis was conducted on the proportion of covalent and electrostatic 
+contributions. In this paper, the [Ln⋅L3]3+ complexes were analyzed 
+using Energy Decomposition Analysis (EDA). The total binding energy 
+consists of four components: electrostatic interactions, Pauli repulsion, 
+dispersion interactions, and orbital interactions. Orbital interactions 
+arise from the energy changes due to the mixing of occupied and un­
+occupied orbitals, serving as an indication of covalency in the interac­
+tion. The calculated results are shown in Table 3. The results indicate 
+that the total binding energy of heavy lanthanide complexes is more 
+negative (−705.48 > −724.81 > −757.79 kcal/mol), suggesting that 
+these complexes exhibit higher stability. Steric interactions are deter­
+mined by both electrostatic interactions and Pauli repulsion. Electro­
+static interactions promote the formation of complexes between Ln(III) 
+and ligands, while Pauli repulsion hinders complex formation. The sum 
+of these two components represents the strength of steric interactions, 
+indicating the tendency for ligands to form complexes with Ln(III) under 
+steric effects. The results show that although EPauli(Yb) = 240.50 
+kcal/mol > EPauli(Eu) = 238.26 kcal/mol > EPauli(Eu) = 203.13 kcal/­
+mol, the strength of electrostatic interactions compensates well for the 
+effect of Pauli repulsion, making the steric interactions of heavy 
+lanthanide complexes stronger than those of light lanthanides. This 
+suggests that complexes formed by heavy lanthanides and DMDODGA 
+have greater stability. In terms of orbital interactions, the energy of the 
+Yb(III) complex is −373.20 kcal/mol, showing stronger orbital inter­
+action compared to lighter lanthanide complexes. This implies that the 
+O-Ln(III) bonds in heavy lanthanide complexes have a higher degree of 
+covalency. Overall, DMDODGA is more likely to form complexes with 
+heavy lanthanides.
+To more intuitively analyze the orbital composition, orbital in­
+teractions, and the magnitude of Pauli repulsion in these complexes, the 
+Extended Transition State - Natural Orbitals for Chemical Valence (ETS- 
+NOCV) method was used to analyze the complexes. To simplify the 
+analysis, the TMDGA complexes were used as a substitute for the 
+DMDODGA complexes at the same level of structural optimization, with 
+results shown in Fig. 10 and Fig. S3. In this figure, (a), (b), and (c) 
+represent the deformation densities under orbital interactions for 
+TMDGA with La(III), Eu(III), and Yb(III) complexes, respectively. It can 
+be seen that the Eu(III) and Yb(III) complexes primarily involve in­
+teractions between the 4f orbitals and the O 2p orbitals, while for La(III), 
+the interaction is mainly between the 5d orbitals and the O 2p orbitals 
+(Fig. S3). The strength of the orbital interactions increases with the 
+atomic number. (d), €, and (f) in this figure represent the deformation 
+densities under Pauli repulsion for TMDGA with La(III), Eu(III), and Yb 
+(III) complexes, showing that Pauli repulsion mainly occurs between the 
+Ocarbonyl and Ln(III), where there is a noticeable decrease in electron 
+density, indicated by the blue regions in the figure. In contrast, in the 
+orbital deformation density plots, this region shows an increase in 
+electron density (green), indicating the presence of interactions between 
+them.
+In summary, despite the relatively large Pauli repulsion between O 
+and Ln(III) in heavy lanthanide complexes, the ionic radius of heavy 
+lanthanides is smaller and they possess more effective charge due to the 
+lanthanide contraction effect, resulting in stronger electrostatic 
+Fig. 7. Isosurface diagrams of local IRI analysis of [Ln⋅L3]3+ complexes (isovalue = 1.4).
+C. Zhao et al.                                                                                                                                                                                                                                    
+Nuclear Engineering and Technology 58 (2026) 103927 
+5 

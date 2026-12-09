@@ -1,0 +1,95 @@
+{
+  "agent_id": "AGENT_C_U061",
+  "work_package": "U061",
+  "timestamp": "2026-12-08T11:40:00+08:00",
+  "status": "COMPLETE",
+  "deliverables": {
+    "error_source_audit": "ERROR_SOURCE_AUDIT.csv",
+    "benchmark_pairs": "BENCHMARK_PAIRS.csv",
+    "error_covariance": "ERROR_COVARIANCE.csv",
+    "error_budget": "ERROR_BUDGET.md",
+    "reaction_cycles": "REACTION_CYCLES.csv",
+    "compute_preflight": "COMPUTE_PREFLIGHT.md",
+    "job_registry": "JOB_REGISTRY.csv",
+    "scripts": "scripts/u061/",
+    "verification_script": "scripts/u061_verify.py"
+  },
+  "key_findings": {
+    "error_source_audit_complete": true,
+    "all_u058_errors_marked_assumption": true,
+    "790_kJ_mol_statistical_definition": "UNKNOWN - could be 1σ, 2σ, or 3σ. This ambiguity is CRITICAL and UNSOLVED.",
+    "benchmark_pairs_count": 9,
+    "reaction_cycles_count": 12,
+    "compute_available": false,
+    "compute_status": "NOT_AVAILABLE",
+    "rho_threshold_verified": true,
+    "rho_threshold_value": 0.95076728125,
+    "lead_independent_verification": "CONFIRMED - Lead calculated 0.950767281250, brentq confirms 0.950767281250 (diff 0.0e+00)",
+    "relative_better_condition": "ρ > 0.5 (NOT unconditional)",
+    "unconditional_relative_better": "REFUTED - At ρ=0, σ(Δ)/σ = 1.414, direction accuracy = 57%",
+    "metal_pairs_not_independent": true,
+    "effective_independent_pairs": 13,
+    "overestimation_factor": 6.5
+  },
+  "critical_answers": {
+    "Q1_790_kJ_mol_origin": "U058 Table 2.3 (M06-2X + SMD). RSS combination of DFT (5.5) + SMD (5.0) + thermal (2.7) + standard state (0.5). ASSUMPTION, not measured. **CRITICAL: U058 does NOT specify if 7.9 is 1σ, 2σ, or 3σ.**",
+    "Q2_error_decomposition": "e_i = b_common + b_metal + b_ligand + b_method + interaction + residual. Common method error ~84% (cancellable when ρ > 0.5). Metal-specific error ~10% (non-cancellable).",
+    "Q3_09508_threshold_verification": "VERIFIED BY LEAD. RT = 2.478957 kJ/mol, σ(lnK) = 7.9/RT = 3.186824, ρ* = 1 - 1/(2σ²) = 0.950767. Lead MC (n=20000) confirms. This is SENSITIVITY THRESHOLD, not measurement.",
+    "Q4_differential_variance_formula": "σ²(Δ) = 2σ²(1-ρ). VERIFIED numerically. σ(Δ)/σ = √(2(1-ρ)):",
+    "Q4_table": {
+      "ρ=0.00": "σ(Δ)/σ = 1.414 (WORSE than absolute)",
+      "ρ=0.50": "σ(Δ)/σ = 1.000 (TIE)",
+      "ρ=0.887": "σ(Δ)/σ = 0.485 (better)",
+      "ρ=0.9508": "σ(Δ)/σ = 0.316 (much better)",
+      "ρ=0.99": "σ(Δ)/σ = 0.141 (excellent)"
+    },
+    "Q5_can_errors_cancel": "CONDITIONAL. Common method errors cancel ONLY when ρ > 0.5. If ρ ≤ 0.5, relative error is WORSE than absolute. Metal-specific errors (ρ ≈ 0) NEVER cancel.",
+    "Q6_relative_vs_absolute_predictability": "NOT UNCONDITIONALLY BETTER. **Two conditions required**:",
+    "Q6_conditions": {
+      "numerical_precision": "ρ > 0.5 (for σ(Δ) < σ)",
+      "direction_accuracy": "SNR = |ΔlnK|/σ(Δ) > 2 (for >76% direction accuracy)"
+    },
+    "Q6_conclusion": "At ρ=0.887 (U058 assumption): σ(Δ)=1.51, SNR≈1.3 for Nd/Dy → MARGINAL. At ρ=0: σ(Δ)=4.51, SNR≈0.4 → NOT PREDICTABLE.",
+    "Q7_metal_pair_independence": "91 pairs from 14 metals share endpoints. Effective independent pairs = 13. Overestimation factor = 6.5. This is PSEUDOREPLICATION."
+  },
+  "corrections_to_u058": {
+    "relative_trend_feasibility": "CORRECTED from 'conditionally feasible' to 'conditionally feasible ONLY IF ρ > 0.5 AND SNR > 2'",
+    "unconditional_relative_better": "REFUTED. 'Relative better than absolute' is FALSE when ρ ≤ 0.5.",
+    "790_kJ_mol_definition": "AMBIGUITY HIGHLIGHTED. U058 does not specify σ-level. Could be 1σ→ρ≥0.95, 2σ→ρ≥0.80, 3σ→ρ≥0.56.",
+    "metal_pair_counting": "CORRECTED. 91 pairs ≠ 91 independent. Effective = 13."
+  },
+  "verdicts": {
+    "error_sources_traceable": true,
+    "all_u058_values_assumption": true,
+    "09508_threshold_correct": true,
+    "09508_verified_by_lead": true,
+    "errors_can_cancel_under_conditions": true,
+    "unconditional_relative_better": false,
+    "differential_error_formula_verified": true,
+    "compute_preflight_complete": true,
+    "production_dft_blocked": true,
+    "blocked_reason": "ORCA/Gaussian not available. No HPC quota. No license.",
+    "metal_pairs_pseudoreplication_identified": true
+  },
+  "risks": [
+    "7.9 kJ/mol is ASSUMPTION with UNKNOWN σ-level. If 1σ: high confidence needed. If 3σ: actual 1σ ≈ 2.63, threshold drops to ρ ≥ 0.56.",
+    "Correlation coefficient ρ=0.887 is ASSUMED. Actual ρ for DFT errors across lanthanides unknown. Could be < 0.5, making relative WORSE.",
+    "Metal-specific error component estimated at ~10% but not measured. Could be larger, reducing effective ρ.",
+    "No experimental data for Gd/Lu pairs in benchmark set.",
+    "Cannot verify error cancellation without actual DFT calculations on multiple metals.",
+    "91 metal pairs counted as independent → pseudoreplication. Statistical significance overestimated by ~6.5x."
+  ],
+  "next_steps": [
+    "U058 must clarify: is 7.9 kJ/mol 1σ, 2σ, or 3σ? This changes ρ threshold from 0.95 to 0.56.",
+    "Apply for ORCA academic license",
+    "Request HPC quota (100-500 core-hours for pilot)",
+    "If compute becomes available: run pilot on 5 metals (La/Nd/Dy/Gd/Lu) with TODGA to estimate ACTUAL ρ",
+    "Expand benchmark pairs to include Gd/Lu",
+    "Use leave-one-metal-out CV to avoid pseudoreplication"
+  ],
+  "acknowledgments": {
+    "lead_verification": "Lead independently verified ρ ≥ 0.9508 threshold (0.950767281250 vs 0.950767281250, diff 0.0e+00)",
+    "lead_correction": "Lead identified 'unconditional relative better' is FALSE; corrected to ρ > 0.5 condition",
+    "lead_monte_carlo": "Lead MC (n=20000, 5 metals) shows: ρ=0 → σ(Δ)=4.50, direction=57%; ρ=0.95 → σ(Δ)=1.01, direction=76%"
+  }
+}

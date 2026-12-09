@@ -1,0 +1,109 @@
+a larger interionic distance in the case of 11 is not entirely
+expected. Visual inspection of the structures of supramolecular
+complexes (Figure SI17) indicates that the C−H groups of the
+alkyl substituents on the ﬁve-membered rings are in direct
+contact with the chloride anions. Furthermore, we ﬁnd that
+three 1 and 13 ligands can be additionally stabilized in the
+complex by hydrophobic interactions of three straight-chain
+alkyl groups coming from each ligand. A total of six alkyl
+groups are involved in such interactions above and below the
+equatorial plane of the complex formed by three chloride
+anions, which opens the space between the coordinating DGAs
+to better accommodate counterions. This eﬀect is clear by
+comparing the average Cl−N(amide) distance that is shorter
+for 11 (3.35 Å) compared to 1 (3.50 Å), even though Cl−ions
+in 11 are further away from Eu3+.
+Classical MD simulations were performed to get a better
+sampling of the conformational space and obtain time-
+averaged coordination metrics for chloride counterions in the
+explicit solvent environment. A single [Eu(DGA)3]3+(Cl−)3
+complex was placed in a periodic box together with 72
+dodecane and 29 isotridecyl alcohol molecules, and each
+system was equilibrated at T = 298 K for 6 ns (see the SI for
+details). The results corroborate gas-phase calculations on the
+symmetric placement of Cl−ions into pockets between
+coordinating DGAs. As shown in Figure 8, the Cl−ions for
+1 and 13 are located closer to Eu3+ (4.43−4.58 Å) than for 2
+and 11 (∼4.68 Å). The interionic distances from the MD
+simulations for 1 and 13 are in quantitative agreement with our
+EXAFS metrics (4.50 Å) but somewhat shorter than those
+obtained from DFT calculations (4.69−4.77 Å). The overall
+trend is consistent with the DFT results, indicating that
+electrostatic attraction with the metal ion in the second
+coordination shell is likely to play a pivotal role in stabilizing
+ion clusters in organic solutions and controlling the
+stoichiometry of the extracted species.
+■CONCLUSIONS
+The structure−activity relationship study of DGAs has
+uncovered important interplay between subtle steric and
+electronic changes that markedly aﬀect the extractant perform-
+ance in lanthanide separation from hydrochloric acid media. In
+general, an increase in the N,N′-alkyl group size results in
+reduced extraction of lanthanides(III) due to increased
+crowding around the metal-ion binding site, which interferes
+with the eﬃcient accommodation of counterions in a
+secondary coordination shell. Critically, placement of the
+branching sites on the N,N′-alkyl substituents further away
+from amide functional groups results in the improved
+extraction of lanthanides(III). The subtle structural changes
+in the DGAs also aﬀect their selectivity trends across the
+lanthanides(III) series, uncovering DGAs that show an
+ascending trend of extraction from lanthanum through
+lutetium without leveling oﬀin a series and improved adjacent
+lanthanide selectivity. A combination of experimental and
+computational studies suggests that electrostatic interactions
+beyond the ﬁrst coordination sphere constitute variation in the
+extraction behavior and complexation of the DGAs.
+■ASSOCIATED CONTENT
+*
+sı Supporting Information
+The Supporting Information is available free of charge at
+https://pubs.acs.org/doi/10.1021/acs.inorgchem.0c02861.
+Experimental section, solvent extraction studies, EXAFS,
+theoretical calculations, and NMR data (PDF)
+■AUTHOR INFORMATION
+Corresponding Author
+Santa Jansone-Popova −Chemical Sciences Division, Oak
+Ridge National Laboratory, Oak Ridge, Tennessee 37831,
+United States;
+orcid.org/0000-0002-0690-5957;
+Email: jansonepopos@ornl.gov
+Authors
+Diana Stamberga −Chemical Sciences Division, Oak Ridge
+National Laboratory, Oak Ridge, Tennessee 37831, United
+States
+Mary R. Healy −Chemical Sciences Division, Oak Ridge
+National Laboratory, Oak Ridge, Tennessee 37831, United
+States
+Vyacheslav S. Bryantsev −Chemical Sciences Division, Oak
+Ridge National Laboratory, Oak Ridge, Tennessee 37831,
+United States;
+orcid.org/0000-0002-6501-6594
+Camille Albisser −Chemical Sciences Division, Oak Ridge
+National Laboratory, Oak Ridge, Tennessee 37831, United
+States
+Yana Karslyan −Laboratory of Transuranic Elements,
+Department of Chemistry, Oregon State University, Corvallis,
+Oregon 97330, United States; Argonne National Laboratory,
+Chicago, Illinois 60439, United States
+Benjamin Reinhart −Argonne National Laboratory, Chicago,
+Illinois 60439, United States
+Alena Paulenova −Laboratory of Transuranic Elements,
+Department of Chemistry, Oregon State University, Corvallis,
+Oregon 97330, United States
+Mac Foster −Marshallton Research Laboratories, King, North
+Caroline 27021, United States
+Ilja Popovs −Chemical Sciences Division, Oak Ridge National
+Laboratory, Oak Ridge, Tennessee 37831, United States;
+orcid.org/0000-0002-9767-3353
+Kevin Lyon −Idaho National Laboratory, Idaho Falls, Idaho
+83415, United States;
+orcid.org/0000-0003-1877-1244
+Figure 8. Radial distribution functions [g(r)] of Cl−anions around
+Eu3+ in dodecane with 30 vol % isotridecyl alcohol.
+Inorganic Chemistry
+pubs.acs.org/IC
+Article
+https://dx.doi.org/10.1021/acs.inorgchem.0c02861
+Inorg. Chem. XXXX, XXX, XXX−XXX
+I

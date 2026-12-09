@@ -1,0 +1,111 @@
+29 
+ 
+In polar diluents extraction was found to be independent of the nitrate source due to either the solvating ability of 
+1 
+the diluent or the H+ present that can engage in hydrogen bonding interactions with TODGA. These interactions 
+2 
+decreased the number of DGAs associated with a Ln-DGA complex through reducing outer-sphere DGA 
+3 
+interactions with the extracted Ln complex. By solvating the Ln-DGA complex and interacting with the polar 
+4 
+solutes in the outer-sphere of the Ln-DGA complex, the polar diluents prevent outer-sphere interactions with 
+5 
+additional (DGA)∙(HNO3) adducts. Favorable interactions between polar solutes and polar diluents increase 
+6 
+solvation of the complex by decreasing the Ln-DGA aggregate sizes thereby preventing third phase formation.  
+7 
+ 
+8 
+2.4.2 
+Chlorinated Diluents 
+9 
+ 
+10 
+Increasing the polarity of the diluent corresponds to a higher dielectric constant, which decreases the number of 
+11 
+DGA molecules participating in the extracted Ln-TODGA complex.[35,46] There is no direct dependence of Ln3+ 
+12 
+distribution coefficient on the dielectric constant of the diluent, but the diluent affects the stoichiometry of the 
+13 
+extracted species.[46] Increasing the polarity of the diluent from various 1- and 2-alcohols to dichloroethane 
+14 
+exhibited similar results. The average number of TODGA molecules per Eu3+ in dichloroethane is 2.20 in 3 M 
+15 
+HNO3, suggesting the formation of primarily 1:2 Eu:TODGA complexes in acidic media.[81] The regression 
+16 
+analysis for log DEu vs. log [HNO3] indicates two nitrate molecules are co-extracted for every Eu3+ and varying 
+17 
+the concentration of HNO3 in 3 M (H, Na)NO3 media resulted in an average of 0.25 HNO3 molecules per Eu3+. 
+18 
+[81] However, as previously discussed these Ln-DGA systems require 3 nitrate anions in order to charge balance 
+19 
+the extracted Ln complex. The obtained value of 2 nitrate molecules per Ln complex is likely the result of not 
+20 
+accounting for activity of each species during the application of Eqn. 7. The number of TODGA molecules per 
+21 
+Eu does not change in neutral media with an average number of 2.11. This suggests that whether in acidic or 
+22 
+neutral media, Eu:TODGA form 1:2 complexes in chloroform. These results suggest a similar Eu:TODGA 
+23 
+complex is forming in dichloroethane and in 1-octanol. A further understanding of the particular complex that is 
+24 
+forming would require spectroscopic techniques on the organic phase from these extraction studies. 
+25 
+ 
+26 
+Further increasing the polarity of the diluent involves using chloroform to understand changes in coordination of 
+27 
+Ln-DGA complexes. In comparison to both 1-octanol and dichloroethane, there are an average of 2.60 TODGA 
+28 
+molecules per Eu3+ in 3 M HNO3, but exposure to 3 M NaNO3 decreases the number of TODGA molecules 
+29 
+involved slightly to 2.39. [81] This is supportive of the combination of 1:2 and 1:3 Eu:TODGA complexes in 
+30 
+chloroform and suggests the overall extracted complex largely remains the same between acidic and neutral 
+31 
+media. A regression analysis of log DEu vs. log [HNO3] resulted in an average of three to four nitric acid 
+32 
+molecules co-extracted per Eu3+. In contrast to 1-octanol and dichloroethane, in chloroform there is a dependence 
+33 
+on the DEu on the concentration of HNO3 in a mixture of HNO3 and NaNO3 with an overall nitrate concentration 
+34 
+of 3 M. This dependence results in an average of two HNO3 molecules co-extracted per Eu3+. This is similar to 
+35 
+the behavior of DEu on H+ as observed in n-dodecane systems. The distribution coefficients of Eu3+ in chloroform 
+36 
+can be compared to the n-dodecane system by evaluating the stability constants for the ?1 
+37 
+[Eu(TODGA)3(HNO3)]3+ and ?2 [Eu(TODGA)3(HNO3)2]3+ complexes. [81] This resulted in a trend for ?2 
+38 
+corresponding to the trend in Eu3+ distribution coefficients, indicating that stabilization of the 1:2 (DGA):(HNO3)2 
+39 
+adduct stabilizes the extracted Eu-TODGA species.  
+40 
+ 
+41 
+Coordination chemistry of Eu3+/TODGA/chloroform was further studied via FT-IR. The concentration of Eu3+ in 
+42 
+the aqueous phase was varied from 0 to 100 mM, resulting in organic phase Eu3+ concentrations of 0 to 30 mM. 
+43 
+The final concentration of Eu3+ of 30 mM ~ 33 mM, suggests the formation of a 1:3 Eu:TODGA complex.[81] 
+44 
+Following Eu3+ contact, the C=O vibrational stretch redshifted from 1656 cm-1 to 1614 cm-1, indicative of DGA 
+45 
+coordination to Eu3+.[81]  In addition, the authors analyzed the O-N-O symmetric stretch to provide information 
+46 
+regarding the role of nitrate molecules in this system. The O-N-O symmetric stretch blue-shifted from 1295 cm-1 
+47 
+to 1325 cm-1 suggesting that nitrates are in the outer-coordination sphere.[81] Further analysis involved collecting 
+48 
+TRLFS data for the Eu3+ TODGA system to provide insight as to the number of coordinating H2O molecules. 
+49 
+Diluents of either n-dodecane, toluene, or 1-octanol with TODGA in contact with 3 M HNO3, have zero 
+50 
+coordinating H2O molecules to Eu3+.[50] These results are consistent with a [Eu(TODGA)3](NO3)3 complex in 
+51 
+chloroform media, which follows the hypothesis that in polar diluents the anion will likely participate in outer-
+52 
+sphere effects.  
+53 
+ 
+54 

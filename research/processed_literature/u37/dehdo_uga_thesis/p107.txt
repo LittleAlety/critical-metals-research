@@ -1,0 +1,37 @@
+Chapter 3 
+ 
+73 
+ 
+R
+ΔH
+(1/T)
+lnD
+tot
+
+
+
+
+extraction with increase of DEHDODGA concentration. The separation factor achieved in the 
+present study is higher than the value reported for 0.1 M TEHDGA/n-dodecane (SF~22), and 
+marginally higher than the value reported for 0.1 M TODGA/n-dodecane (SF~75) system 
+under similar conditions [52, 105].  
+ 
+3.3.1. Enthalpy of extraction 
+The enthalpy change accompanied by the extraction of Am(III), Eu(III), and Pu(III) 
+from 3 M nitric acid medium using a solution of 0.03 M DEHDODGA/n-dodecane was 
+determined by studying the uptake of these metal ions as a function of temperature using 
+Van’t Hoff equation of the form shown in equation 3.2.  
+(3.2) 
+ 
+The plot of lnD against (1/T) for the extraction of these metal ions is shown in figure 3.3. The 
+enthalpy of extraction can be calculated from the slope of straight lines obtained by the linear 
+regression of extraction data. It can be seen from the table 3.5, that extraction is exothermic.  
+Burger [106] has suggested that several factors control the overall enthalpy change (Htot) 
+in solvent extraction. Essentially it consists of the enthalpy changes is associated with (a) the 
+dehydration of M(III), which requires energy, (b) formation of metal- solvate complex which 
+may be endothermic or exothermic (c) transfer, and dissolution of metal-solvate complex in 
+the organic phase which requires energy which may exothermic or endothermic. Thus the 
+overall enthalpy change observed is the combination of various enthalpies mentioned above, 
+and whichever factor predominates will govern the magnitude and sign of overall enthalpy 
+change. The exothermicity observed in the present case indicates that the extraction is driven 
+by complex formation of DEHDODGA with the metal ions. 

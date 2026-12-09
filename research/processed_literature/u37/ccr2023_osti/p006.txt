@@ -1,0 +1,100 @@
+6 
+ 
+herein is on DGA derivatives with various R-groups on the amide moieties. Toward this end, a collective 
+1 
+assessment of techniques will be used, solvent extraction, dynamic light scattering (DLS), small-angle scattering, 
+2 
+including X-ray (SAXS, small-angle X-ray scattering) and neutron (SANS, small-angle neutron scattering) 
+3 
+studies, and various spectroscopy techniques (e.g., optical, vibrational, X-ray, NMR, etc.). A substantial part of 
+4 
+this review is focused on understanding the aggregation behavior and mesoscale character in various DGA 
+5 
+systems to provide a more holistic view in characterization of organic phase structure. 
+6 
+2 
+Molecular Structure 
+7 
+An attractive technique for Ln3+ separations is solvent extraction due to the ease in scalability and flexibility of 
+8 
+the process.[3] Solvent extraction involves the targeted transfer of a desired metal into the organic phase from the 
+9 
+aqueous phase using an organic-soluble amphiphilic extractant.[3] Specifically for solvating extractants like 
+10 
+DGAs, the extraction strength corresponding to Ln3+, is dependent on the ability of the organic phase to solvate 
+11 
+the cation in addition to co-extracted anions.[59] Taking a ratio of distribution coefficients corresponding to two 
+12 
+Ln3+ calculates the separation factor for those select Ln3+ of a particular system. For intra-lanthanide separations, 
+13 
+it is ideal to have a separation factor of at least two, for efficient industrial applications.[3]  
+14 
+ 
+15 
+Additionally, distribution studies are used to determine two important parameters, separation factors across the 
+16 
+Ln3+ for optimizing systems for performing intra-lanthanide separations and the average number of extractants 
+17 
+involved in an extracted Ln3+ complex. Distribution studies are supported by Karl Fischer titrations and 
+18 
+potentiometric titrations, which measure the concentration of H2O and H+ in the organic phase, respectively. [44]  
+19 
+Further investigation of the molecular structure in the organic phase relies on a variety of spectroscopic 
+20 
+techniques. FT-IR is useful for evaluating relative strengths of interactions involving DGAs after acid extraction 
+21 
+and after metal extraction, based on frequency shifts observed in the C=O, C-O-C, and O-N-O vibrational 
+22 
+stretches. In contrast to FT-IR, which focuses on understanding changes to the motifs on DGAs following 
+23 
+extraction, UV-Visible spectroscopy can be used to detect changes regarding the inner coordination sphere of 
+24 
+select Ln3+ through observing changes in the hypersensitive and non-hypersensitive absorbance bands. 
+25 
+Hypersensitive bands are extremely sensitive to changes on the inner-coordination sphere of specific Ln3+ (Pr3+, 
+26 
+Nd3+, Sm3+, Ho3+, Er3+) where an increase in absorbance is correlated with increasing the number of coordinating 
+27 
+ligands.[75] Non-hypersensitive bands are additional absorbance bands that are less sensitive than the 
+28 
+hypersensitive bands, and provide information regarding the symmetry around Ln3+.[29,75] Fluorescence 
+29 
+Spectroscopy is a useful technique for Eu3+ containing samples to determine the number (if any) of H2O 
+30 
+molecules are coordinating to Eu3+.[50] Information pertaining to the coordination of Ln3+ is provided via 
+31 
+EXAFS, which is advantageous because it provides element-specific metrical information about the inner 
+32 
+coordination spheres of Ln3+ ions in solution phases and solid-state salts. 
+33 
+ 
+34 
+2.1 
+Interactions of HNO3 and NaNO3 with DGAs 
+35 
+ 
+36 
+Several solvent extraction studies have analyzed the behavior of TODGA in aliphatic diluents, as commonly used 
+37 
+in industry.[6,11,30,32] Understanding Ln interactions in these systems, first requires knowledge of the 
+38 
+interactions present regarding DGAs, acid, and diluent in absence of Ln. The 0.1 M TODGA/n-octane system 
+39 
+extracts 7.1 mM H2O, with the number of extracted H2O molecules per TODGA molecule rapidly increasing after 
+40 
+the initial concentration of HNO3 exceeds 1 M.[49] Increasing the concentration of HNO3 in the aqueous phase 
+41 
+increases extraction of HNO3. The number of extracted HNO3 molecules per TODGA molecule increases with a 
+42 
+power dependence of 1.7 on the equilibrium concentration of HNO3 in the aqueous phase, suggesting the presence 
+43 
+of 1:1 and 1:2 DGA:HNO3 adducts.[49,76] The hypothesis for HNO3 and H2O interactions for both the 1:1 and 
+44 
+1:2 DGA:HNO3 adducts is shown in Figure 3, as described by Campbell et al. and Lefrancois et al. [77,78] 
+45 
+Interactions between HNO3, H2O, and DGAs are critical as they enable the formation of supramolecular 
+46 
+aggregates through both protonation and hydrogen bonding interactions. 
+47 
+ 
+48 

@@ -1,0 +1,15 @@
+{
+  "status": "UNFROZEN_TEMPLATE",
+  "warning": "Do not reveal/populate test source IDs after seeing model results.",
+  "primary_metric": "source_weighted_RMSE_log10D_and_log10SF",
+  "secondary_metrics": [
+    "MAE",
+    "bias",
+    "prediction_interval_coverage",
+    "mass_balance_residual"
+  ],
+  "grouping_unit": "source_id",
+  "preprocessing_fit_inside_training_fold": true,
+  "hyperparameter_selection_inside_training_fold": true,
+  "freeze_sha256_required": true
+}

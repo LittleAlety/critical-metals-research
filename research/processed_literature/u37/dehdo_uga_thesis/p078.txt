@@ -1,0 +1,68 @@
+Chapter 2 
+44 
+ 
+obtain the UDGA. The reaction scheme for the synthesis of a typical UDGA is shown in 
+scheme 2.1. The details of synthesis are given below.  
+ 
+Scheme 2.1. The synthetic procedure of UDGAs 
+ 
+ Synthesis of dialkyl-diglycolamic acids 
+Diglycolic anhydride (1eq.) was mixed with dichloromethane (30 mL), which was 
+taken in a round bottom flask equipped with a CaCl2 guard tube. A solution of desired 
+di-alkylamine (1eq.) in dichloromethane (10 mL) was added drop-wise to diglycolic 
+anhydride solution. The reaction mixture was stirred at room temperature, for six hours to 
+two days depending up on the nature of alkyl group, to obtain the corresponding dialkyl-
+diglycolamic acid (see the first step of the scheme 2.1). The resulting clear solution was then 
+washed with distilled water followed by ~1 M HCl and again by distilled water in order to 
+remove the unreacted reactants, if any. The diglycolic anyhydride is water soluble and can be 
+washed out. To ensure the complete consumption of dialkylamine, bit excess amount of 
+anhydride was added. The organic phase was dried with anhydrous sodium sulphate, and the 
+solvent was removed under vacuum. The residue was recrystallised from hexane to obtain the 
+O
+O
+O
+O
++
+N
+H
+R
+R
+Diglycolic 
+anhydride
+Dichloromethane
++
+DCC
+Dichloromethane
+UDGA
+Dialkylamine
+R
+N
+O
+OH
+R
+O
+O
+~308 K, > 8 hrs
+dialkyldiglycolamic acid
+R
+N
+O
+OH
+R
+O
+O
+dialkyldiglycolamic acid
+R
+N
+O
+N
+R
+O
+O
+R1
+R1
+308 K, > 24 hrs
+N
+H
+R1
+R1

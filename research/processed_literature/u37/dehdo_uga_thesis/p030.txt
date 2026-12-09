@@ -1,0 +1,75 @@
+ 
+ 
+xxix
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+6.9 
+DAm(III) as a function of absorbed dose. Organic phase: irradiated 
+0.1 M solution of UDGA in n-dodecane. Aqueous phase: Simulated 
+HLLW spiked with 241Am tracer. 
+ 
+171 
+6.10 
+Percentage cumulative stripping of 241Am(III) from the solutions in 
+n-dodecane made by irradiated neat DEHDODGA. Stripping solution 
+: 0.01 M DTPA-0.5 M citric acid at pH 3. Aqueous to organic phase 
+ratio= 1:1. 
+ 
+172 
+6.11 
+Percentage 
+cumulative 
+stripping 
+of 
+Am(III) 
+from 
+0.1 M 
+DEHDODGA/n-dodecane irradiated to various doses. Stripping 
+solution: 0.01 M DTPA-0.5 M citric acid at pH 3.Aqueous to organic 
+phase ratio; 1:1 
+ 
+173 
+6.12 
+Percentage 
+cumulative 
+stripping 
+of 
+Am(III) 
+from 
+0.1 M 
+DEHDODGA-0.5 M DHOA/n-dodecane irradiated to various doses. 
+Stripping solution: 0.01 M DTPA-0.5 M citric acid at pH 3. Aqueous 
+to organic phase ratio= 1:1. 
+ 
+175 
+6.13 
+Cumulative stripping of Am(III) as a function of number of contacts at 
+298 K. Loaded organic phase : 0.1 M solution prepared by dissolving 
+neat irradiated D3DEHDGA in n-dodecane. Stripping solution: 0.1 M 
+nitric acid. 
+ 
+176 
+6.14 
+Cumulative stripping of Am(III) as a function of number of contacts at 
+298 K. Loaded organic phase: 0.1 M solution of irradiated 
+D3DEHDGA  in n-dodecane. Stripping solution: 0.1 M nitric acid. 
+177 
+6.15 
+Cumulative stripping of Am(III) as a function of number of contacts at 
+298 K. Loaded organic phase: 0.1 M solution of irradiated 
+D3DEHDGA in n-dodecane with equal volume of 4 M nitric acid. 
+Stripping solution: 0.1 M nitric acid. 
+ 
+178 
+6.16 
+Cumulative stripping of Am(III) as a function of number of contacts at 
+298 K. Loaded organic phase: 0.1 M solution of irradiated D3DODGA 
+in n-dodecane with equal volume of 4 M nitric acid. Stripping 
+solution: 0.1 M nitric acid. 
+ 
+179 

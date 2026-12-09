@@ -1,0 +1,24 @@
+3
+from each other, the problem has even been identified as one of the "seven chemical separations 
+to change the world". [5] 
+Recent advances in diglycolamide (DGA) extraction chemistry have shown that this family of 
+extractants exhibits unique selectivity trends across the Ln series that may be exploited for 
+separations. [6]  DGA derivatives have been synthesized and tested with variations in aliphatic or 
+branched-chain alkyl substituents attached to the central 3-oxapentane-1,5-diamide moiety. [7] 
+REE extraction research using DGAs has largely focused on solvent extraction separations 
+relevant to traditional forms of hydrometallurgical processing from conventional sources such as 
+bastnäsite and monazite. [8] In past research, data confirmed the homoleptic [Ln(DGA)3]3+ inner-
+sphere cationic coordination complex in liquid-liquid extraction studies. [9] However, additional 
+liquid-liquid extraction studies have also suggested the complexation of three to four DGA 
+ligands in the extracted Ln complexes, [10, 11] thus making the exact mechanism of assembly and 
+number of DGA coordination of Ln difficult to understand. 
+Solid-support substrates impregnated with DGA derivatives offer an alternative opportunity to 
+exploit the unique extraction chemistry of DGAs as an Extraction Chromatography (EXC) 
+material.  Chromatography in general has been utilized in niche industrial applications, primarily 
+those in pharmaceutical, food and sugar, as well as the petrochemical industries. [12, 13] Although 
+applications vary based on the industry, chromatography remains a relatively expensive 
+separation technique compared to traditional forms of purification, such as distillation or 
+crystallization, and it has been primarily used for rare or high-value products such as active 
+pharmaceutical ingredients. [13]  Chromatographic materials developed for REE separations 
+include traditional ion exchange resins functionalized with chelation ligands like 
+ethylenediaminetetraacetic acid (EDTA), diethylenetriaminepentaacetic acid (DTPA), and 

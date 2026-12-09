@@ -1,0 +1,161 @@
+[5] X. Hu, B. Sun, C. Wang, et al., Impacts of China’s exports decline in rare earth 
+primary materials from a trade network-based perspective, Resour. Policy 81 
+(2023) 103321.
+[6] D. Whittaker, M. Sarsfield, R. Taylor, et al., Process flowsheet test of the i-SANEX 
+process with CHON-compliant ligands in aqueous and organic phases, Prog. Nucl. 
+Energy 166 (2023) 104956.
+[7] B. Sadhu, V. Mishra, The coordination chemistry of lanthanide and actinide metal 
+ions with hydroxypyridinone-based decorporation agents: orbital and density 
+based analyses, Dalton Trans. 47 (46) (2018) 16603–16615.
+[8] C. Wang, G. Yu, J. Wang, Treatment of spent radioactive organic solvents from 
+nuclear fuel reprocessing plant: advances and perspectives, Nucl. Eng. Des. 422 
+(2024) 113138.
+[9] A.V. Gelis, P. Kozak, A.T. Breshears, et al., Closing the nuclear fuel cycle with a 
+simplified minor actinide lanthanide separation process (ALSEP) and additive 
+manufacturing, Sci. Rep. 9 (1) (2019) 12842.
+[10] S. Luo, Separation and transmutation of high-level radioactive waste, Radiat. 
+Protect. (1) (1996) 72–75.
+[11] V.L. Vidanov, A Yu Shadrin, L.I. Tkachenko, et al., Separation of americium and 
+curium for transmutation in the fast neutron reactor, Nucl. Eng. Des. 385 (2021) 
+111434.
+[12] A.V. Gelis, G.F. Vandegrift, A. Bakel, et al., Extraction behaviour of actinides and 
+lanthanides in TALSPEAK, TRUEX and NPEX processes of UREX+, Radiochim. Acta 
+97 (4–5) (2009) 231–232.
+[13] B. Verlinden, A. Wilden, K. Van Hecke, et al., Solvent optimization studies for a 
+new EURO-GANEX process with 2,2’-oxybis(N,N -di- n -decylpropanamide) 
+(mTDDGA) and its radiolysis products, Solvent Extr. Ion Exch. 41 (1) (2023) 
+59–87.
+[14] M. Wei, X. Liu, J. Chen, Agents and processes design for transuranium elements 
+back extraction in TRPO process, J. Radioanal. Nucl. Chem. 291 (3) (2012) 
+717–723.
+[15] G. Modolo, H. Vijgen, D. Serrano-Purroy, et al., DIAMEX counter-current extraction 
+process for recovery of trivalent actinides from simulated high active concentrate, 
+Separ. Sci. Technol. 42 (3) (2007) 439–452.
+[16] I. S´anchez-García, H. Gal´an, J.M. Perlado, et al., Stability studies of GANEX system 
+under different irradiation conditions, EPJ. Nuclear Sci. Technol. 5 (2019) 19.
+[17] N.N.L. Kirsch, R.J.J. Funck, W. Simon, Extraktion von alkali- und 
+erdalkalimetallpikraten aus w¨asserigen l¨osungen in methylenchlorid durch 
+ungeladene azyklische ionophoren. Quantitative interpretation, Helv. Chim. Acta 
+61 (6) (1978) 2019–2039.
+[18] D. Ammann, E. Pretsch, W. Simon, Darstellung von neutralen, lipophilen liganden 
+für membranelektroden mit selektivit¨at für erdalkali-ionen, Helv. Chim. Acta 56 
+(5) (1973) 1780–1787.
+[19] H. Stephan, K. Gloe, J. Beger, et al., Liquid-liquid extraction of strontium with 
+amido podands, Solvent Extr. Ion Exch. 9 (3) (1991) 435–458.
+[20] E.P. Horwitz, D.G. Kalina, L. Kaplan, et al., Selected alkyl(phenyl)- N,N 
+-dialkylcarbamoylmethylphosphine oxides as extractants for Am(III) from nitric 
+acid media, Separ. Sci. Technol. 17 (10) (1982) 1261–1279.
+[21] K. Shimojo, K. Kurahashi, H. Naganawa, Extraction behavior of lanthanides using a 
+diglycolamide derivative TODGA in ionic liquids, Dalton Trans. (37) (2008) 5083.
+[22] L. Xu, N. Pu, T. Sun, et al., Complexation of Pu(vi) with N , N , N ′, N ′-tetramethyl- 
+3-oxa-glutar-amide (TMOGA) and related ligands: optical properties and 
+coordination modes, Dalton Trans. 47 (42) (2018) 15246–15253.
+[23] Y. Liu, Z. Liu, C. Zhao, et al., Separation of actinides: extraction chemistry and 
+application of unsymmetric diglycolamides, Prog. Chem. 32 (Z1) (2020) 219–229.
+[24] Y. Liu, M. Bao, L. Wang, et al., Ligand structure optimization leads to efficient acid- 
+resist Am(III)/Eu(III) separation in n-octanol, Chem. Eng. J. 485 (2024) 149730.
+[25] T. Koubský, J. Fojtíkov´a, L. Kalvoda, Radical degradation stability of ether linkage 
+in N,N,N′,N′ -tetraoctyldiglycolamide and related organic extractants: a density 
+functional study, Prog. Nucl. Energy 94 (2017) 208–215.
+[26] S. Mondal, D.K. Singh, J.N. Sharma, et al., Combined experimental and theoretical 
+insights on selectivity of rare Earth elements with Tetra-2-ethylhexyl 
+diglycolamide, ChemistrySelect 8 (33) (2023) e202301842.
+[27] F. Li, A. Gong, L. Qiu, et al., Simultaneous determination of trace rare-earth 
+elements in simulated water samples using ICP-OES with TODGA extraction/back- 
+extraction, PLoS One 12 (9) (2017) e0185302.
+[28] Z.-X. Zhu, Y. Sasaki, H. Suzuki, et al., Cumulative study on solvent extraction of 
+elements by N,N,N′,N′-tetraoctyl-3-oxapentanediamide (TODGA) from nitric acid 
+into n-dodecane, Anal. Chim. Acta 527 (2) (2004) 163–168.
+[29] Y. Sasaki, Z.-X. Zhu, Y. Sugo, et al., Extraction of various metal ions from nitric acid 
+to n -dodecanen by diglycolamide (DGA) compounds, J. Nucl. Sci. Technol. 44 (3) 
+(2007) 405–409.
+[30] N. Parvathy, K.R. Swami, T. Prathibha, et al., Antagonism in the aggregation 
+behaviour of N,N,N′,N′-tetraoctyldiglycolamide in n-dodecane upon adding N,N- 
+dioctylhydroxyacetamide during trivalent metal extraction, J. Mol. Liq. 317 (2020) 
+113940.
+[31] K.R. Swami, K.A. Venkatesan, Unraveling the role of phase modifiers in the 
+extraction of Nd(III) from nitric acid medium in tetra-bis(2-ethylhexyl) 
+diglycolamide in n-dodecane containing long chain aliphatic alcohols, J. Mol. Liq. 
+296 (2019) 111741.
+[32] J. Ravi, K.A. Venkatesan, M.P. Antony, et al., Solvent extraction behavior of 
+trivalent metal ions in diglycolamides having same carbon to oxygen ratio, Separ. 
+Sci. Technol. 51 (1) (2016) 32–40.
+[33] S. Guoxin, L. Min, C. Yu, et al., Synthesis of N,N ′-dimethyl- N,N ′-dioctyl-3- 
+oxadiglycolamide and its extraction properties for lanthanides, Solvent Extr. Ion 
+Exch. 28 (4) (2010) 482–494.
+[34] J. Han, X. Cai, G. Sun, et al., Effect of structure on extraction behavior of 
+praseodymium with a series of unsymmetrical diglycolamides from hydrochloric 
+acid, J. Serb. Chem. Soc. 83 (9) (2018) 969–980.
+[35] D. Stamberga, M.R. Healy, V.S. Bryantsev, et al., Structure activity relationship 
+approach toward the improved separation of rare-earth elements using 
+diglycolamides, Inorg. Chem. 59 (23) (2020) 17620–17630.
+[36] Y. Liu, S. Liu, Z. Liu, et al., A comparative study on the coordination of 
+diglycolamide isomers with Nd(iii): extraction, third phase formation, structure, 
+and computational studies, RSC Adv. 11 (45) (2021) 27969–27977.
+[37] Z. Liu, Synthesis and Extraction Chemistry of Four Novel Unsymmetric 
+diglycolamides[D], Harbin Engineering University, 2022.
+[38] Y. Liu, Study on the Extraction Performance and Extraction Mechanism of cis-trans 
+Asymmetric Diglycoamide[D], Harbin Engineering University, 2022.
+[39] C. Zhao, H. Zhou, C. Li, et al., Experimental and theoretical study of lanthanides 
+extraction by diglycolamides with branched chains, Nucl. Eng. Technol. 57 (5) 
+(2025) 103379.
+[40] Q. Liu, J. Zhou, L. Zhu, et al., Extraction of actinides including neptunyl (V) by 
+asymmetrical N,N ’-dimethyl- N,N ’-dioctyl-diglycolamide in comparison with 
+symmetrical N,N,N ’, N ’-tetraoctyl-diglycolamide—sterically structural insight 
+into actinide separations, Solvent Extr. Ion Exch. 38 (5) (2020) 485–495.
+[41] X. Yang, L. Chen, D. Fang, et al., Am(III)/eu(III) extraction and separation with N- 
+heterocyclic-derived unsymmetric amide-triazine extractants, Ind. Eng. Chem. Res. 
+64 (12) (2025) 6692–6703.
+[42] J.P. Perdew, Erratum: density-functional approximation for the correlation energy 
+of the inhomogeneous electron gas, Phys. Rev. B 34 (10) (1986), 7406-7406.
+[43] C. Adamo, V. Barone, Toward reliable density functional methods without 
+adjustable parameters: the PBE0 model, J. Chem. Phys. 110 (13) (1999) 
+6158–6170.
+[44] M.J. Frisch, G. Trucks, H.B. Schlegel, Gaussian 16 Revision B. 01[M], Gaussian Inc, 
+Wallingford CT, 2016.
+[45] R. Nityananda, P. Hohenberg, W. Kohn, Inhomogeneous electron gas, Resonance 
+22 (8) (2017) 809–811.
+[46] A.S. Kanekar, A. Bhattacharyya, P.K. Mohapatra, Ligand structure and diluent 
+nature in defining improved Am 3+ and Cm 3+ separation using diglycolamides: a 
+combined solvent extraction and DFT study, Dalton Trans. 10 (2024) 1039. 
+D3DT03261B.
+[47] W. Küchle, M. Dolg, H. Stoll, et al., Energy-adjusted pseudopotentials for the 
+actinides. Parameter sets and test calculations for thorium and thorium monoxide, 
+J. Chem. Phys. 100 (10) (1994) 7535–7542.
+[48] X. Cao, M. Dolg, Segmented contraction scheme for small-core lanthanide 
+pseudopotential basis sets, J. Mol. Struct.: THEOCHEM 581 (1–3) (2002) 139–147.
+[49] X. Cao, New basis sets for lanthanide and actinide energy-consistent small-core 
+pseudopotentials, J. Chin. Chem. Soc. 50 (3B) (2003) 665–676.
+[50] C. Lee, W. Yang, R.G. Parr, Development of the colle-salvetti correlation-energy 
+formula into a functional of the electron density, Phys. Rev. B 37 (2) (1988) 
+785–789.
+[51] A.D. Becke, Densityfunctional thermochemistry. III. The role of exact exchange, 
+J. Chem. Phys. (1993) 98.
+[52] A.J. Bridgeman, G. Cavigliasso, L.R. Ireland, et al., The mayer bond order as a tool 
+in inorganic chemistry, J. Chem. Soc., Dalton Trans. (14) (2001) 2095–2108.
+[53] R.F.W. Bader, A quantum theory of molecular structure and its applications, Chem. 
+Rev. 91 (5) (1991) 893–928.
+[54] R.F.W. Bader, A bond path: a universal indicator of bonded interactions, J. Phys. 
+Chem. A 102 (37) (1998) 7314–7323.
+[55] T. Lu, F. Chen, Multiwfn: a multifunctional wavefunction analyzer, J. Comput. 
+Chem. 33 (5) (2012) 580–592.
+[56] H.-B. Zhao, M. Zheng, G. Schreckenbach, et al., Could new U(ii) complexes be 
+accessible via tuning hybrid heterocalix[4]arene? A theoretical study of redox and 
+structural properties, Dalton Trans. 47 (7) (2018) 2148–2151.
+[57] M.P. Mitoraj, A. Michalak, T. Ziegler, A combined charge and energy 
+decomposition scheme for bond analysis, J. Chem. Theor. Comput. 5 (4) (2009) 
+962–975.
+[58] M. Xiao, T. Lu, Generalized charge decomposition analysis (GCDA) method, J. Adv. 
+Phys. Chem. 4 (4) (2015) 111–124.
+[59] T. Lu, Q. Chen, Simple, efficient, and universal energy decomposition analysis 
+method based on dispersion-corrected density functional theory, J. Phys. Chem. A 
+127 (33) (2023) 7023–7035.
+[60] Y. Liu, C. Zhao, Z. Liu, et al., Extraction and stripping behaviors of 14 lanthanides 
+from nitric acid medium by N,N’-dimethyl-N,N’-dioctyl diglycolamide, 
+J. Radioanal. Nucl. Chem. 325 (2) (2020) 409–416.
+[61] Y. Liu, C. Zhao, Z. Liu, et al., Study on the extraction of lanthanides by isomeric 
+diglycolamide extractants: an experimental and theoretical study, RSC Adv. 12 (2) 
+(2022) 790–797.
+C. Zhao et al.                                                                                                                                                                                                                                    
+Nuclear Engineering and Technology 58 (2026) 103927 
+8 

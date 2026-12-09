@@ -1,0 +1,765 @@
+Full Terms & Conditions of access and use can be found at
+http://www.tandfonline.com/action/journalInformation?journalCode=lsei20
+Download by: [University of Nebraska, Lincoln]
+Date: 19 September 2015, At: 06:38
+Solvent Extraction and Ion Exchange
+ISSN: 0736-6299 (Print) 1532-2262 (Online) Journal homepage: http://www.tandfonline.com/loi/lsei20
+The Effect of Alkyl Substituents on Actinide
+and Lanthanide Extraction by Diglycolamide
+Compounds
+Yuji Sasaki, Yumi Sugo, Keisuke Morita & Kenneth L. Nash
+To cite this article: Yuji Sasaki, Yumi Sugo, Keisuke Morita & Kenneth L. Nash (2015): The Effect
+of Alkyl Substituents on Actinide and Lanthanide Extraction by Diglycolamide Compounds,
+Solvent Extraction and Ion Exchange, DOI: 10.1080/07366299.2015.1087209
+To link to this article:  http://dx.doi.org/10.1080/07366299.2015.1087209
+View supplementary material 
+Accepted online: 27 Aug 2015.
+Submit your article to this journal 
+Article views: 27
+View related articles 
+View Crossmark data
+
+Accepted Manuscript
+ 
+1 
+The Effect of Alkyl Substituents on Actinide and 
+Lanthanide Extraction by Diglycolamide Compounds 
+Yuji Sasaki#,*, Yumi Sugo#, Keisuke Morita#, and Kenneth L. Nash$ 
+# Japan Atomic Energy Agency, Tokai, Ibaraki 319-1195, Japan 
+$ Washington State University, Department of Chemistry, Pullman, WA 99164-4630, USA 
+* Author for correspondence: sasaki.yuji@jaea.go.jp 
+Keywords: DGA, functional group, actinide, solvent extraction, TODGA, TEDGA, lanthanide 
+ABSTRACT 
+The effect of the alkyl substituents on amidic N atoms in diglycolamide (DGA) compounds on 
+solvent extraction has been investigated. The solubility in water and n-dodecane, lanthanide 
+loading capacity, and distribution ratios (D) of lanthanides and actinides for various DGA 
+compounds are reported. DGA derivatives with short alkyl chains, for example methyl and ethyl 
+groups, are very water soluble, while DGA derivatives with long alkyl chains, for example octyl 
+(TODGA), decyl (TDDGA), dodecyl (TDdDGA), and 2-ethylhexyl (TEHDGA) group are 
+moderately soluble in n-dodecane. DGA derivatives with phenyl substituents have very low 
+Downloaded by [University of Nebraska, Lincoln] at 06:38 19 September 2015 
+
+Accepted Manuscript
+ 
+2 
+solubility in both aqueous and organic solvents, which suggests that these compounds will not be 
+suitable for solvent extraction applications in the HNO3/n-dodecane systems. The lanthanide 
+loading capacities of DGA extractants correlate with their alkyl chain lengths according to the 
+following order: TDdDGA > TDDGA > TODGA > TEHDGA. The branched-alkyl-chain DGA 
+derivative (TEHDGA) exhibits both lower D and loading capacity than TODGA. The results of 
+masking-effect and solubility tests indicate that TEDGA is the best actinide masking agent among 
+the water-soluble DGA derivatives tested. Actinide and lanthanide extractions using ten DGA 
+compounds in six diluents (nitrobenzene, 1,2-dichloroethane, 1-octanol, chloroform, toluene, and 
+n-dodecane) are also reported; it was observed that lipophilic DGA derivatives with shorter alkyl 
+chains show higher D values. 
+Introduction 
+  Diglycolamide (DGA) derivatives, a promising class of extractants for the recovery of minor 
+actinides from HNO3, were introduced by H. Stephan and co-workers in 1991.[1,2] When toluene 
+was used as a diluent, N,N’-dimethyl-N,N’-dihexyl(DMDH)-DGA achieved high distribution 
+ratios for divalent and trivalent metals for extraction from HCl media. Choppin and co-workers 
+reported on the extraction of lanthanides (Ln) and actinides (An) using DMDHDGA as an adduct 
+Downloaded by [University of Nebraska, Lincoln] at 06:38 19 September 2015 
+
+Accepted Manuscript
+ 
+3 
+in a study of synergistic extraction with thenoyltrifluoroacetone (TTA).[3,4] The DMDHDGA 
+used in these reports has limited solubility in n-dodecane. To remedy this limitation, Sasaki et al. 
+synthesized N,N,N’,N’-tetraoctyl-diglycolamide (TODGA), which exhibits good lipophilicity and 
+moderate solubility in n-dodecane.[5,6] These authors demonstrated the use of TODGA as the 
+extractant for a broad selection of metals including actinides.[7,8] Several reports have established 
+that TODGA can be used as an extractant for the recovery of minor actinides from high-level 
+radioactive liquid waste (HLW), and both fundamental studies and applications-development 
+work using DGA compounds have been reported.[9,14] Though several DGA compounds have 
+been studied worldwide, the effect of alkyl substituents on extractability has not been examined in 
+detail.   
+  One of the most important factors in developing novel extractants is the selection of suitable 
+functional groups. Among the class of solvating extractants, diamides, phosphonates, 
+phosphinates, and phosphine oxides with different secondary functional groups have been 
+reported.[15–23] These studies have principally focused on measuring their distribution ratios, 
+loading capacities, and basicity. The alkyl groups attached to the amide functional groups in these 
+investigations appear generally to have limited effect on metal ion extractability. However, it is 
+Downloaded by [University of Nebraska, Lincoln] at 06:38 19 September 2015 
+
+Accepted Manuscript
+ 
+4 
+well-known from the prior literature that the lipophilic component of an extractant does generally 
+impact system performance. The purpose of this study is to examine the effect of alkyl substituents 
+on Ln and An extraction; DGA compounds exhibit strong affinity for nitrate salts of Ln and An. 
+Figure 1 shows the structures of the twelve DGA derivatives used in this study. The primary focus 
+of the work is on developing an improved understanding of the influence of the amidic alkyl 
+groups on DGA solubility in water and n-dodecane, lanthanide loading capacity, and their 
+partitioning effectiveness (as indicated by D values).   
+Experimental 
+Preparation of DGA compounds 
+  Diglycolamide complexants can be synthesized by the reaction between a diglycolic anhydride 
+and a secondary amine. This method has been discussed previously.[20,24] Each DGA in Fig. 1 
+can be obtained using different secondary amines, in this study N,N-dimethylamine (TMDGA, 
+molecular weight (MW) 188.23), N,N-diethylamine (TEDGA, MW 244.34), N,N-dipropylamine 
+(TPDGA, MW 300.44), N,N-dibutylamine (TBDGA, MW 356.55), N,N-diamylamine (TADGA, 
+MW 412.66), N,N-dihexylamine (THDGA, MW 468.77), N,N-dioctylamine (TODGA, MW 
+580.97), N,N-didecylamine (TDDGA, MW 693.2), N,N-didodecylamine (TDdDGA, MW 
+Downloaded by [University of Nebraska, Lincoln] at 06:38 19 September 2015 
+
+Accepted Manuscript
+ 
+5 
+805.42), N,N-di-2-ethylhexylamine (TEHDGA, MW 580.97), N-methyl-N-phenylamine 
+(DMDPDGA, MW 312.37), and N,N-diphenylamine (TPhDGA, MW 436.51). Some DGA 
+compounds (TEDGA, TODGA, TDDGA, and TDdDGA) were supplied by Wako-Pure Chemical 
+Industries, and others were synthesized in our laboratory. The purity of DGA was confirmed to be 
+at least 98% by liquid chromatography. Other reagents used in the experiments were of analytical 
+grade.   
+Dissolution tests of DGA compounds 
+Dissolution tests for the twelve DGA compounds in water and n-dodecane were done using 50 
+mg, samples or 50 μL of the liquid samples were added into 3 mL of water or n-dodecane. The 
+sample solutions were shaken at 50 °C gently, allowed to settle for one or two hours in the 
+laboratory, and solubility evaluated at room temperature without centrifugation. Solubility in 
+water was determined by TOC (TOC-V CSN, SHIMADZU), and that in n-dodecane was done 
+by observation. The degree of dissolution was qualitatively divided into three categories (less 
+soluble, unclear, and soluble) based on these observations. 
+  
+Downloaded by [University of Nebraska, Lincoln] at 06:38 19 September 2015 
+
+Accepted Manuscript
+ 
+6 
+Solvent extraction 
+Various concentrations (0.002–6.0 M) of HNO3 containing Ln and An metals and various 
+concentrations (0.001–0.5 M) of DGA/n-dodecane after pre-equilibration were used as the 
+aqueous and organic phases. The Ln and An metal concentrations used in solvent extraction were 
+100 ppb and sub-ppb level, respectively. Loading-capacity experiments were performed with 
+1–100 mM Nd in 3 M HNO3 and 0.1 M DGA/n-dodecane. Both phases (0.5–1.0 mL) were 
+contacted and mechanically shaken at 1500 rpm for 50 min at 25 °C using a thermo-regulated 
+bath. The phase ratio of the aqueous and the organic phases is set normally to 1:1. After mixing 
+with 5 mL of PICO–AQUA cocktail, the alpha activities of 241Am, 230Th, 237Np, 233U, and 238Pu 
+in the aqueous and the organic phases were measured using a liquid scintillation counter 
+(Tri-Carb 1600 TR, Packard Instrument Company). The normal oxidation states of An are 
+employed, namely, Am(III), Th(IV), Pu(IV), Np(V), and U(VI). Pu(IV) can be prepared by 
+electrolysis and checked by UV-visible spectrophotometry.[25] To inhibit disproportionation to 
+Pu(III) and Pu(VI), Pu(IV) is kept in 5 M HNO3. The beta activity of 233Pa generated from the 
+decay of 237Np was removed weekly by solvent extraction using TODGA.[26] The aqueous 
+phase containing Ln metals was diluted with HNO3 and distilled water. The metal ion 
+Downloaded by [University of Nebraska, Lincoln] at 06:38 19 September 2015 
+
+Accepted Manuscript
+ 
+7 
+concentration in the aqueous phase was measured by an ICP-AES (SPS 3100, Seiko Instrument) 
+or ICP-MS (SPQ 9200, Seiko Instrument) spectrometers. The metal ion concentration of the 
+organic phase was determined by subtracting the aqueous metal concentrations from initial 
+concentration. The D values, defined as the ratio of total metal concentration in the organic phase 
+vs. that in the aqueous phase, were calculated. The error for measurement of radioactivity is in 
+the range of 2–20 % (based on counting statistics for 30,000 count/30 min. for each experiment). 
+Distribution ratios were generally maintained in the range of 0.001 to 1000. A similar degree of 
+uncertainty can be considered for distribution ratios determined based on ICP-AES or ICP-MS 
+measurements. 
+Results and Discussion 
+Dissolution Test for DGA compounds 
+  Simple observation tests after mixing DGA sample in n-dodecane and the determination of 
+total organic carbon concentration in water by TOC were done. TMDGA, TDDGA, TDdDGA, 
+DMDPDGA, and TPhDGA are solids at room temperature. TEDGA, TPDGA, TBDGA, TADGA, 
+THDGA, and TODGA are viscous liquids. In general, high-molecular-weight organic compounds 
+are expected to have high melting and boiling points; thus, it is not surprising that TEDGA, 
+Downloaded by [University of Nebraska, Lincoln] at 06:38 19 September 2015 
+
+Accepted Manuscript
+ 
+8 
+TPDGA, TBDGA, TADGA, THDGA, and TODGA are liquids, and that TDDGA and TDdDGA 
+are solids at ambient temperature. TMDGA, DMDPDGA, and TPhDGA deviate from this trend, 
+exhibiting unexpected miscibility properties. The two DGA derivatives containing phenyl groups, 
+DMDPDGA and TPhDGA, are notably insoluble in both water and n-dodecane, likely attributable 
+to the presence of the π-electrons. TMDGA, containing the shortest alkyl groups and thus the most 
+compact DGA derivative in this study, likely exists in the solid state at room temperature as a 
+result of favorable lattice energy for the solid. The solubilities of DGA compounds in water are: 
+TMDGA and TEDGA, unlimited solubility; TPDGA, 57 mM; TBDGA, 2.3 mM; TADGA, 0.27 
+mM; THDGA, 0.11 mM; TODGA and TDDGA, 0.042 mM.[5] TDdDGA, TEHDGA, 
+DMDPDGA, and TPhDGA, have quite limited solubility in water.    
+  The dissolution of DGA derivatives in n-dodecane was confirmed by observation. After mixing 
+the solid samples (TMDGA, DMDPDGA, and TPhDGA) with n-dodecane using the protocol 
+described above, residual solid remains at the bottom of sample. These DGA compounds are 
+characterized as ‘less soluble’ in n-dodecane. For liquid samples of TEDGA and TPDGA, the 
+solvents after mixing become cloudy; these samples are also characterized as ‘less soluble’ in 
+n-dodecane. Other samples show a clear solution after mixing, indicating solubility n-dodecane. 
+Downloaded by [University of Nebraska, Lincoln] at 06:38 19 September 2015 
+
+Accepted Manuscript
+ 
+9 
+From the present work, the DGA derivatives with short alkyl chains (namely TMDGA and 
+TEDGA) are highly water-soluble and exhibit low solubility in n-dodecane. The DGA 
+derivatives with long alkyl chains (THDGA, TODGA, TDDGA, TDdDGA, and TEHDGA) have 
+low solubility in water and moderate solubility in n-dodecane. TPDGA is soluble in both water 
+and in n-dodecane. The aryl-diamide-DGA derivatives, DMDPDGA and TPhDGA, exhibit low 
+solubility in both water and in n-dodecane. TPDGA, TBDGA, TADGA, and DMDPDGA, which 
+have relatively low solubility in n-dodecane, are highly soluble in more polar solvents, like 
+chlorinated and aromatic solvents. Various An and Ln extraction tests using these diluents were 
+performed and the results compared. These results are summarized in Supplemental Table S1.   
+Loading capacity of lipophilic DGA 
+  Loading capacities of THDGA, TODGA, TDDGA, TDdDGA, and TEHDGA were measured 
+and are summarized in Fig. 2 and Table 1. The method to determine loading capacity has been 
+reported previously.[27,28] Since THDGA forms a third phase during pre-equilibration with 3 M 
+HNO3, its loading capacity is described as 0 in Table 1. With the exception of TEHDGA, 
+loading capacity increases with alkyl chain length. The highest loading capacity can be seen in 
+TDdDGA, which has the longest alkyl groups. DGA derivatives and metal-DGA complexes 
+Downloaded by [University of Nebraska, Lincoln] at 06:38 19 September 2015 
+
+Accepted Manuscript
+ 
+10 
+having long chains are stable in hydrocarbons. TEHDGA is the only DGA derivative in this 
+study having a branched-alkyl chain; lower loading capacity than that of a normal-octyl analog 
+suggests that the branching could result in steric hindrance in the metal-complex. This facet of 
+DGA chemistry will be considered further in the discussion of trans-lanthanide extraction trend. 
+The two best-known and widely studied DGA compounds, TODGA and TEHDGA, used for 
+partitioning of High Level Wastes (HLW),[29–32] each have relatively low lanthanide loading 
+capacities. The loading capacity of TODGA can be increased by adding a phase modifier like 
+tributyl phosphate (TBP) or a monoamide into the extraction solvent.[12,27]   
+Masking effect of hydrophilic DGAs 
+  The masking effects of hydrophilic DGA derivatives (TMDGA, TEDGA, and TPDGA) on the 
+extraction of Am and Pu were studied. Extractions of Am(III) and Pu(IV) were done using 0.2 M 
+TODGA/n-dodecane and 0.24 M HNO3 with and without water-soluble DGA. Similar studies 
+have been reported previously.[33,34] The D values are summarized in Table 2. Even at 1 mM, 
+hydrophilic DGA derivatives (TMDGA, TEDGA, and TPDGA) exhibited reduced values for 
+DAm and DPu compared to those seen in the absence of hydrophilic DGA (Do(Am) = 0.7; Do(Pu) 
+= 1.9), indicating that hydrophilic DGA masks the extraction of these An. From the D values in 
+Downloaded by [University of Nebraska, Lincoln] at 06:38 19 September 2015 
+
+Accepted Manuscript
+ 
+11 
+Table 2, the masking-effectiveness trend was found to be TEDGA > TPDGA > TMDGA. Under 
+the conditions of these experiments, suppression factors (Do/D) are larger for Pu(IV) than for 
+Am(III). The TPDGA concentration decreases after mixing with the organic phase, probably 
+because of its partial miscibility in the organic phase due to its relatively long alkyl chains (see 
+Supplemental Table S1). Considering these results, it can be observed that TEDGA is the best 
+masking agent of all DGA compounds used in this work.   
+General features of An extraction by DGA compounds 
+The D values of An (Am(III), Th(IV), Np(V), and U(VI)) using 6 diluents (chloroform, CL; 
+1,2-dichloroethane, DCE; n-dodecane, DD; nitrobenzene, NB; 1-octanol, OC; toluene, TL) and 10 
+DGA compounds are shown in Figs. 3–6 (Fig. 3, Am; Fig. 4, Th; Fig. 5, Np; and Fig. 6, U). There 
+are no results for TPDGA in n-dodecane, nitrobenzene, 1-octanol, and toluene; TBDGA in 
+n-dodecane; and DMDPDGA and TPhDGA in n-dodecane, 1-octanol, and toluene. In each case, 
+the absence of data is attributable to the low solubility of these DGA derivatives in the respective 
+diluents. The relationship between D values and extractant concentration are shown in Figs. 3–6.   
+The slope values for extractant dependencies of TPDGA, TODGA, TDdDGA, TEHDGA, and 
+DMDPDGA are summarized in Supplemental Tables S2–S6. It can be observed that the slope 
+Downloaded by [University of Nebraska, Lincoln] at 06:38 19 September 2015 
+
+Accepted Manuscript
+ 
+12 
+values for extractant dependencies of DGA derivatives in the polar diluents NB, DCE, and OC are 
+lower (e.g., D(Am)avg = 2.1(±0.2)) than those for CL (D(Am)avg = 2.5(±0.2)), TL (D(Am)avg = 
+3.5(±0.4)), and DD (D(Am)avg = 3.4(±0.4)). In general, extractant dependencies are lower for 
+Th(IV), Np(V), and U(VI) than for Am(III) (Supplemental Tables S2–S5). The highest M:L values 
+are generally seen in toluene, and they typically decrease in the order Am(III) > Th(IV) > U(VI) > 
+Np(V) (e.g., for TODGA, 3.79(±0.2) (Am) > 2.77(±0.01) (Th) > 2.39(±0.01) (U) > 2.03(±0.01)). 
+The diluent dielectric constants are NB, 35.7; DCE, 10.45; OC, 10.34; CL, 4.9; TL, 2.24; and DD, 
+2.02, which correlates more-or-less qualitatively with the order of increasing extractant 
+dependence that is observed, as has been reported previously.[35] The tables suggest that 
+metal:extractant ratios of 1:1 and 1:2 are stable in polar solvents, and metal:extractant ratios of 1:2, 
+1:3, and 1:4 are stable in nonpolar solvents. This simplified analysis assumes that the extractants 
+do not aggregate, that the number of metal ions in each complex is 1, and that acid extraction does 
+not have an effect on slopes. Since it is not known whether these conditions are met, determination 
+of the M:L stoichiometry of the complexes must await more detailed equilibrium analysis. In most 
+cases, the trend in D values for each solvent is NB > DCE > DD > OC > TL > CL, in good 
+agreement with previously reported results.[35]   
+Downloaded by [University of Nebraska, Lincoln] at 06:38 19 September 2015 
+
+Accepted Manuscript
+ 
+13 
+ The D values of different oxidation states of An can also be compared. Based on previous results, 
+DGA extractants are likely to exhibit high D values in Am3+ and Th4+ system, and D(Th) are 
+generally equal to or little higher than D(Am) values. The tridentate DGA shows significantly 
+weaker affinity for actinyl ions, Np(V) and U(VI), due to the steric strain imposed by the planar 
+bonding environment imposed by the equatorial coordination sites of the linear dioxocations. The 
+extractability of different An by DGA is Th(IV) ≥ Am(III) > U(VI) > Np(V), which is different 
+from that of similar bidentate extractants, (An(IV) > An(VI) > An(III) > An(V)).[36,37]   
+Influence of different alkyl chains attached to amidic N atoms on the D 
+values 
+Figure 7 illustrates the relationship between D(An) and the carbon numbers in the alkyl chain 
+attached to the amidic N atoms of the DGA extractants. TEH and DMDP in the x-axis are obtained 
+from TEHDGA and DMDPDGA, respectively; these extractants have substituents other than the 
+normal-alkyl chain. Polar diluents, CL (Fig. 7(a)), DCE (Fig. 7(b)), and NB (Fig. 7(c)), each of 
+which has a high solubility for all DGAs, were used in these experiments. It can be seen that the D 
+values of TEHDGA and DMDPDGA (branched or asymmetric amides) are relatively low, 
+compared to those of DGA derivatives that have straight-chained dialkyl amide groups. 
+Downloaded by [University of Nebraska, Lincoln] at 06:38 19 September 2015 
+
+Accepted Manuscript
+ 
+14 
+Extractability of carbamoyl phosphine oxide (CMPO) and diphosphine dioxide (DPDO) has been 
+reported to increase because of their phenyl substituents, which have a unique aryl effect.[38] 
+Because these phenyl group of phosphine oxides have conjugated double bonds with P=O, these 
+double bonds are more stable than a C–C single bond. However, the position of phenyl and 
+carbonyl C=O groups in DGA derivatives (–CO–N–ph) is different from that of a conjugated 
+double bond. The functional group, C=O, is less stable in aromatic amide derivatives of DGA 
+because of the electron-withdrawing effect of phenyl groups. 
+  Figure 7 also indicates that the D values decreased gradually with the number of carbon atoms in 
+the alkyl chain. The D values for a smaller number of carbon atoms (3–6) decrease more 
+noticeably than those for large numbers of carbon atoms (6–12). It is possible that the decrease in 
+D values could correlate with steric hindrance; such an effect would likely be more significant in 
+extractants with short carbon chains. The effect of carbon chain length on extractability, especially 
+for mono- and diamides, have been studied.[16,39–41] The results in the present work are in 
+general agreement with those reported previously.   
+ 
+ 
+Downloaded by [University of Nebraska, Lincoln] at 06:38 19 September 2015 
+
+Accepted Manuscript
+ 
+15 
+Ln extraction by DGA compounds 
+  Figure 8 shows the relationships between D(Ln) and their atomic numbers. Studies of the 
+trans-lanthanide pattern of extraction by TPDGA, TODGA, TDdDGA, TEHDGA, and 
+DMDPDGA were completed in six solvents using 0.04–0.1 M DGA and 1 M HNO3. With the 
+exception of the extractions of TPDGA into TL, DMDPDGA into CL and TL, and TEHDGA 
+into 6 diluents, a gradual increase of D(Ln) with their atomic numbers is seen from La to 
+approximately Ho, then a leveling off of extraction for Er–Lu. Greater difference of D values 
+between light and heavy Ln can be observed for the conditions, TPDGA in NB, DCE, OC, or CL 
+and TODGA and TDdDGA in NB, DCE, OC, and DD, in Figs. 8(a), (b) and (c). Using these 
+data, the mutual separation factors (SF), defined as D(Ln)/D(La), are summarized in 
+Supplemental Tables S7–S11. It is seen that TODGA or TDdDGA dissolved in NB, OC, and DD 
+give a SF(Lu/La) over 100 which suggests some potential utility of these DGA derivatives for 
+lanthanide-specific separations. In contrast, DGA extractions into CL and TL give not only low 
+D(Ln) values but also low SF(Ln/La). The Ln pattern of extraction is useful information in the 
+context of the separation of An from Ln but also potentially of Am from Cm.[42–46] It can be 
+seen from the present work that the diluents can have a profound effect on separation efficiency, 
+Downloaded by [University of Nebraska, Lincoln] at 06:38 19 September 2015 
+
+Accepted Manuscript
+ 
+16 
+though the effect cannot be fully understood from these observations. Previous reports have 
+indicated that different extraction species occur in different diluents,[35] and Yaita et al. showed 
+the extracted species of monomer and dimer and M-TODGA with large number of nitrates.[10] 
+To explain the trans-Ln patterns seen in Fig. 8, the extracted species of Ln-TODGA must be 
+studied in detail using a variety spectroscopic and thermochemical methods.   
+Conclusion 
+Diglycolamide extractants with 12 different arrangements of alkyl groups have been investigated 
+for solvent extraction of f-elements in six different diluents. TMDGA, TEDGA, and TPDGA, 
+which are highly water soluble, and TODGA, TDDGA, TDdDGA, and TEHDGA, which are very 
+soluble in n-dodecane, can be used for solvent extraction in HNO3 and n-dodecane systems. 
+Studies of the masking effect of the three water-miscible DGAs indicate that TEDGA is the very 
+effective aqueous complexing reagent. Loading capacity studies of four DGA show that TDdDGA 
+has the highest lanthanide loading capacity. The D values of actinide ions decreased gradually with 
+the number of carbon atoms in the amide groups of. TEHDGA and DMDPDGA with branched 
+alkyl chain and asymmetric alkyl-phenyl amide groups, respectively, have relatively low D values 
+compared to the DGA with normal alkyl chains. Ln extractions were also performed in which it 
+Downloaded by [University of Nebraska, Lincoln] at 06:38 19 September 2015 
+
+Accepted Manuscript
+ 
+17 
+was found that TODGA or TDdDGA dissolved in NB, OC, and DD give high separation factors 
+of over 100 for Lu/La and that the trans-lanthanide selectivity was suppressed in the chlorinated 
+diluents.    
+Acknowledgments 
+ The authors gratefully acknowledge Drs. Takaumi Kimura, Yasuji Morita, Yasuhiro Tsubata, 
+Noriko Shirasu, Tomoya Suzuki, and Hideya Suzuki for their useful comments and discussions; 
+Mr. Tomo Masaki, Yoshinori Nakahara, and Mitsuo Ito for ICP-MS measurements; and the staff 
+of Wako-Pure Chemical Industries for the synthesis of DGA. 
+Funding 
+KLN’s contribution to this work was supported by the U.S. Department of Energy, Office of 
+Nuclear Energy, Nuclear Energy University Programs (NEUP) project under contract number 
+121795-001.   
+ 
+ 
+Downloaded by [University of Nebraska, Lincoln] at 06:38 19 September 2015 
+
+Accepted Manuscript
+ 
+18 
+References 
+1)   
+Stephan, H.; Gloe, K.; Beger, J.; Muhl, P. Liquid-liquid extraction of strontium with 
+amido podands. Solvent Extr. Ion Exch. 1991, 9, 435–458. 
+2)  
+Stephan, H.; Gloe, K.; Beger, J.; Muhl, P. Liquid-liquid extraction of metal ions with 
+amido podands. Solvent Extr. Ion Exch. 1991, 9, 459–469. 
+3) 
+Yao, J.; Wharf, R.M.; Choppin, G.R. Separation of f Elements, edited by Nash K.L. and 
+Choppin G.R. Plenum Press, New York, 1995, pp. 31–42. 
+4) 
+ 
+Sasaki, Y.; Choppin, G.R. Extraction behaviors of Eu, Th, U, and Am with diamides + 
+thenoyltrifluoroacetone. J. Radioanal. Nucl. Chem., Articles 1996, 207, 383–394. 
+5) 
+Sasaki, Y.; Sugo, Y.; Suzuki, S. Tachimori, S. The novel extractants, diglycolamides, for 
+the extraction of lanthanides and actinides in HNO3-n-dodecane system. Solvent Extr. Ion Exch. 
+2001 19, 91–103. 
+6) 
+Sasaki, Y.; Tachimori, S. Extraction of Actinides(III), (IV), (V), and (VI) and 
+Lanthanides(III) by structurally tailored diamides. Solvent Extr. Ion Exch. 2002, 20, 21–34. 
+Downloaded by [University of Nebraska, Lincoln] at 06:38 19 September 2015 
+
+Accepted Manuscript
+ 
+19 
+7) 
+Zhu, Z.-X.; Sasaki, Y.; Suzuki, H.; Suzuki, S.; Kimura, T. Cumulative study on solvent 
+extraction of elements by N,N,N’,N’- tetraoctyl-3-oxapantanediamide (TODGA) from nitric acid 
+into n-dodecane. Anal. Chim. Acta 2004, 527, 163–168. 
+8) 
+Sasaki, Y.; Tsubata, Y.; Kitatsuji, Y.; Sugo, Y.; Shirasu, N.; Morita, Y.; Kimura, T. 
+Extraction behavior of overall metals by TODGA, DOODA, MIDOA, and NTAamide extractants 
+from HNO3 to n-dodecane. Solvent Extr. Ion Exch. 2013, 31, 401–415. 
+9) 
+Hirata, M.; Guilbaud, P.; Dobler, M.; Tachimori, S. Molecular dynamics simulations for 
+the complexation of Ln3+ and UO2
+2+ ions with tridentate ligand diglycolamide (DGA). Phys. 
+Chem. Chem. Phys. 2003, 5, 691–695. 
+10) 
+Yaita, T.; Herlinger, A.W.; Thiyagarajan, P.; Jensen, M.P. Influence of extractant 
+aggregation on the extraction of trivalent f-element cations by a tetraalkyldiglycolamide. Solvent 
+Extr. Ion Exch. 2004, 22, 553–571. 
+11) 
+Matloka, K.; Gelis, A.; Regalbuto, M.; Vandegrift, G.; Scott, M.J. Highly efficient 
+binding of trivalent f-elements from acidic media with a C3-symmetric tripodal ligand containing 
+diglycolamide arms. Dalton Trans. 2005, 3719–3721. 
+Downloaded by [University of Nebraska, Lincoln] at 06:38 19 September 2015 
+
+Accepted Manuscript
+ 
+20 
+12) 
+Modolo, G.; Asp, H.; Vijgen, H.; Malmbeck, R.; Magnusson, D.; Sorel, C. Demonstration 
+of a TODGA-based continuous counter-current extraction process for the partitioning of actinides 
+from a simulated PUREX raffinate, part II: centrifugal contactor runs. Solvent Extr. Ion Exch. 
+2008, 26, 62–76. 
+13) 
+Ansari, S.A.; Prabhu, D.R.; Gujar, R.B.; Kanekar, A.S.; Rajeswari, B.; Kulkarni, M.J.; 
+Murali, M.S.; Babu, Y.; Natarajan, V.; Rajeswari, S.; Suresh, A.; Manivannan, R.; Antony, M.P.; 
+Srinivasan, T.G.; Manchanda, V.K. Counter-current extraction of uranium and lanthanides from 
+simulated high-level waste using N,N,N’,N’-tetroctyldiglycolamide. Sep. Purif. Technol. 2009, 66, 
+118–124. 
+14) 
+Turanov, A.N. ; Karandashev, V.K.; Baulin, V.E. Extraction of alkaline earth metal ions 
+with TODGA in the presence of ionic liquid. Solvent Extr. Ion Exch. 2010, 28, 367–387. 
+15) 
+Kalina, D.G.; Horwitz, E.P.; Kaplan, L.; Muscatello, A.C. The extraction of Am(III) and 
+Fe(III) by selected dihexyl N,N-dialkylcarbamoylmethyl phosphonates, -phosphinates, and 
+–phosphine oxides from nitrate media. Sep. Sci. Technol. 1981, 16, 1127–1145. 
+Downloaded by [University of Nebraska, Lincoln] at 06:38 19 September 2015 
+
+Accepted Manuscript
+ 
+21 
+16) 
+Gasparini, G.M.; Grossi, G. Review article long chain disubstituted aliphatic amides as 
+extracting agents in industrial applications of solvent extraction. Solvent Extr. Ion Exch. 1986, 4, 
+1233–1271. 
+17) 
+Gatrone, R.C.; Rickert, P.G. The spectral properties of the carbamoylmethylphosphine 
+oxides. Solvent Extr. Ion Exch. 1987, 5, 1117–1139. 
+18) 
+Shen, C.; Bao, B.; Zhu, J.; Wang, Y.; Cao, Z. J. Radioanal. Nucl. Chem. 1996, 212, 187. 
+19) 
+Spjuth, L.; Liljenzin, J.O.; Hudson, M.J.; Drew, M.G.B.; Iveson, P.B.; Madic, C. 
+Comparison of extraction behavior and basicity of some substituted malonamides. Solvent Extr. 
+Ion Exch. 2000, 18, 1–23. 
+20) 
+Siddall, T.H. III; Good, M.L. Proton Magnetic Resonance Studies and Extraction 
+Properties of Some Simple Daimdes. J. Inorg. Nucl. Chem. 1967, 29, 149–158. 
+21) 
+Siddall, T.H.III. Bidentate organophosphorus compounds as extractants-1, extraction of 
+cerium, promethium and americium nitrate. J. Inorg. Nucl. Chem. 1963, 25, 883–892. 
+Downloaded by [University of Nebraska, Lincoln] at 06:38 19 September 2015 
+
+Accepted Manuscript
+ 
+22 
+22) 
+Horwitz, E.P.; Kalina, D.G.; Kaplan, L.; Mason, G.W.; Diamond, H. Selected 
+alkyl(phenyl)-N,N-dialkylcarbamoylmethylphosphine oxides as extractants for Am(III) from 
+nitric acid media. Sep. Sci. Technol. 1982, 17, 1261–1279. 
+23) 
+Chiarizia, R.; Horwitz, E.P. Diluent effects in the extraction of Am(III) from nitric acid 
+solutions by selected carbamoyl-phosphoryl extractants and related monofunctional compounds. 
+Solvent Extr. Ion Exch. 1992, 10, 101–118. 
+24) 
+Sasaki, Y.; Choppin, G.R. Solvent Extraction of Eu, Th, U, Np and Am with 
+N,N'-Dimethyl-N,N'-dihexyl-3-oxapentanediamide and Its Analogous Compounds. Anal. Sci. 
+1996, 12, 225–230. 
+25) 
+Morss L.R., Edelstein N.M., Fuger J., eds. 2006. The Chemistry of the Actinide and 
+Transactinide Elements, Third Edition, Volume 2, published by Springer, Dordrecht, The 
+Netherland. 
+26) 
+Sasaki, 
+Y.; 
+Choppin, 
+G.R. 
+Extraction 
+of 
+Np(V) 
+by 
+N,N'-dimethyl-N,N'-dihexyl-3-oxapentanediamide. Radiochim. Acta 1998, 80, 85–88. 
+Downloaded by [University of Nebraska, Lincoln] at 06:38 19 September 2015 
+
+Accepted Manuscript
+ 
+23 
+27) 
+Sasaki, Y.; Sugo, Y.; Suzuki, S.; Kimura, T. A method for the determination of extraction 
+capacity 
+and 
+its 
+application 
+to 
+N,N,N’,N’-tetraalkylderivatives 
+of 
+diglycolamide-monoamide/n-dodecane media. Anal. Chim. Acta 2005, 543, 31–37. 
+28) 
+Sasaki, Y.; Zhu, Z.-X.; Sugo, Y.; Suzuki, H.; Kimura, T. Extraction capacity of Ca(II), 
+Nd(III), and Zr(IV) from nitric acid to n-dodecane using diglycolamide compounds. Anal. Sci. 
+2005, 21, 1171–1175. 
+29) 
+Magnusson, D.; Christiansen, B.; Glatz, J.-P.; Malmbeck, R.; Modolo, G.; Serrano‐
+Purroy, D.;  Sorel, C. Demonstration of a TODGA based extraction process for the partitioning of 
+minor actinides from a PUREX raffinate, part III: centrifugal contactor run using genuine fuel 
+solution. Solvent Extr. Ion Exch. 2009, 27, 26–35. 
+30) 
+Gujar, R.B.; Ansari, S.A.; Prabhu, D.R.; Pathak, P.N.; Sengupta, A.; Thulasidas, 
+S.K.; Mohapatra, P.K.; Manchanda, V.K. Actinide partitioning with a modified TODGA solvent: 
+counter-current extraction studies with simulated high level waste. Solvent Extr. Ion Exch. 2012, 
+30, 156–170. 
+Downloaded by [University of Nebraska, Lincoln] at 06:38 19 September 2015 
+
+Accepted Manuscript
+ 
+24 
+31) 
+Deepika, P.; Sabharwal, K.N.; Srinivasan, T.G.; Vasudeva Rao, P.R. Studies on the use of 
+N,N,N’,N’-tetra(2-ethylhexyl) 
+diglycolamide 
+(TEHDGA) 
+for 
+actinide 
+partitioning. 
+I: 
+Investigation on third-phase formation and extraction behavior. Solvent Extr. Ion Exch., 2010, 28, 
+184–201. 
+32) 
+Deepika, P.; Sabharwal, K.N.; Srinivasan, T.G.; Vasudeva Rao, P.R. Studies on the use of 
+N,N,N’,N’-tetra(2-ethylhexyl) diglycolamide (TEHDGA) for actinide partitioning. II: 
+Investigation on radiolytic stability. Solvent Extr. Ion Exch. 2011, 29, 230–246. 
+33) 
+Sasaki, Y.; Suzuki, H.; Sugo, Y.; Kimura, T.; Choppin, G.R. New Water-Soluble Organic 
+Ligands for Actinide Cations Complexation. Chem. Lett. 2006, 35, 256–257. 
+34) 
+Sasaki, Y.; Sugo, Y.; Kitatsuji, Y.; Kirishima, A.; Kimura, T.; Choppin, G.R. 
+Complexation of various metals by water-soluble diglycolamide (DGA). Anal. Sci. 2007, 23, 
+727–731. 
+35) 
+Sasaki, Y.; Rapold, P.; Arisaka, M.; Hirata, M.; Kimura, T.; Hill, C.; Cote, G. An 
+additional insight into the correlation between the distribution ratios and the aqueous acidity of the 
+TODGA system. Solvent Extr. Ion Exch, 2007, 25, 187–204. 
+Downloaded by [University of Nebraska, Lincoln] at 06:38 19 September 2015 
+
+Accepted Manuscript
+ 
+25 
+36) 
+Choppin, G.R. Actinide separation science. Radiochim. Acta, 1995, 70/71, 225–236. 
+37) 
+Nash, K.L.; Choppin G.R. Separations chemistry for actinide elements: recent 
+developments and historical perspective. Sep. Sci. Technol. 1997, 32, 255–274. 
+38) 
+Rosen, A.M. Progress in actinide extraction chemistry. J. Radioanal. Nucl. Chem. 
+Articles 1990, 143, 337–355. 
+39) 
+Thiollet, G.; Musikas, G. Synthesis and use of the amides extractants. Solvent Extr. Ion 
+Exch. 1989, 7, 813–827. 
+40) 
+Spjuth, L.; Liljenzin, J.O.; Skalberg, M.; Hudson, M.J.; Chan, G.Y.S.; Drew, M.G.B.; 
+Feaviour, M.; Iveson, P.B.; Madic, C. Extraction of actinides and lanthanides from nitric acid 
+solution by malonamides. Radiochim. Acta 1997, 78, 39–46. 
+41) 
+Cuillerdier, C.; Musikas, C.; Hoel, P.; Nigond, L.; Vitart, X. Malonamides as new 
+extractants for nuclear waste solutions. Sep. Sci. Technol. 1991, 26, 1229–1244. 
+42) 
+Morita, Y.; Fujiwara, T.; Shirahashi, K.; Watanabe, M.; Tatsugae R.; Kubota, M. 
+Diisodecylphosphoric Acid, DIDPA, as an Extractant for Transuranium Elements. Proceedings of 
+Global1995(Versailles, France), 1995, 1163–1168 . 
+Downloaded by [University of Nebraska, Lincoln] at 06:38 19 September 2015 
+
+Accepted Manuscript
+ 
+26 
+43) 
+Nilsson, M.; Nash, K.L. Review article: a review of the development and operational 
+characteristics of the TALSPEAK process. Solvent Extr. Ion Exch. 2007, 25, 665–701. 
+44) 
+Apichaibukol, A.; Sasaki, Y.; Morita, Y. Effect of DTPA on the extractions of 
+actinides(III) and lanthanides(III) from nitrate solution into TODGA/n-dodecane. Solvent Extr. 
+Ion Exch. 2004, 22, 997–1011. 
+45) 
+Sasaki, Y.; Tsubata, Y.; Kitatsuji, Y.; Morita, Y. Novel soft-hard donor ligand, 
+NTAamide, with highly selectivity on trivalent An from Ln. Chem. Lett. 2013, 42, 91–92. 
+46) 
+Sasaki, Y.; Tsubata, Y.; Kitatsuji, Y.; Sugo, Y.; Shirasu, N.; Morita, Y. Novel extractant, 
+NTAamide, and its combination with TEDGA for mutual separation of Am/Cm/Ln. Solvent Extr. 
+Ion Exch. 2014, 32, 179–188. 
+ 
+ 
+Downloaded by [University of Nebraska, Lincoln] at 06:38 19 September 2015 
+
+Accepted Manuscript
+ 
+27 
+ 
+Table 1   Results of Loading Capacity for Different DGA Compounds in n-dodecane 
+Carbon chain attached to amidic N atom  
+ loading capacity of Nd/ mM 
+THDGA hexyl (n-C6H13)  
+ 0 
+TODGA octyl (n-C8H17)  
+ 6.4 
+TDDGA decyl (n-C10H21)  
+ 25.8 
+TDdDGA dodecyl (n-C12H25)  
+ 32.5 
+TEHDGA 2-ethylhexyl (iso-C8H17)  
+ 1.61 
+Conditions: Extractant concentration, 0.1 M, and HNO3 concentration, 3 M. 
+ 
+ 
+Downloaded by [University of Nebraska, Lincoln] at 06:38 19 September 2015 
+
+Accepted Manuscript
+ 
+28 
+Table 2 Masking Effect of Am and Pu for Different Hydrophilic DGA Compounds 
+Hydrophilic 
+DGA 
+D values 
+ 
+ 
+Concentration/ 
+mM 
+Am(III) 
+Do/D(Am) 
+Pu(IV)  
+Do/D(Pu) 
+None (Do) 
+0.7 
+ 
+1.9 
+ 
+1 
+mM 
+TMDGA 
+0.46 
+ 1.5 
+0.38 
+ 5.0 
+1 
+mM 
+TEDGA  
+0.20 
+ 3.5 
+0.035 
+ 54 
+1 mM TPDGA 0.26 
+ 2.7 
+0.059 
+ 32 
+Conditions: organic phase, 0.2 M TODGA/n-dodecane; aqueous phase, hydrophilic DGA in 0.24 
+M HNO3. 
+Downloaded by [University of Nebraska, Lincoln] at 06:38 19 September 2015 
+
+Accepted Manuscript
+ 
+29 
+Fig. 1   Structures of DGA compounds 
+ 
+Downloaded by [University of Nebraska, Lincoln] at 06:38 19 September 2015 
+
+Accepted Manuscript
+ 
+30 
+Fig. 2 
+Relationship between Nd concentration in aqueous phase before extraction and its 
+concentration in organic phase after extraction. 
+ 
+ 
+Aqueous phase: 3 M HNO3, organic phase: 0.1 M DGA/n-dodecane. 
+Downloaded by [University of Nebraska, Lincoln] at 06:38 19 September 2015 
+
+Accepted Manuscript
+ 
+31 
+Fig. 3 
+Relationship between D(Am) and DGA concentration. 
+ 
+(a); chloroform, (b); 1,2-dichloroethane, (c); n-dodecane, (d); nitrobenzene, (e); 1-octanol, (f); 
+toluene. Aqueous phase: 1 M HNO3. 
+Downloaded by [University of Nebraska, Lincoln] at 06:38 19 September 2015 
+
+Accepted Manuscript
+ 
+32 
+Fig. 4 
+Relationship between D(Th)) and DGA concentration. 
+ 
+(a); chloroform, (b); 1,2-dichloroethane, (c); n-dodecane, (d); nitrobenzene, (e); 1-octanol, (f); 
+toluene, Aqueous phase: 1 M HNO3 Distribution data for DMDPDGA extraction into toluene are 
+lower than 10–3. 
+Downloaded by [University of Nebraska, Lincoln] at 06:38 19 September 2015 
+
+Accepted Manuscript
+ 
+33 
+Fig. 5 
+Relationship between D(Np) and DGA concentration. 
+ 
+(a); chloroform, (b); 1,2-dichloroethane, (c); n-dodecane, (d); nitrobenzene, (e); 1-octanol, (f); 
+toluene, Aqueous phase: 1 M HNO3 
+Distribution data for TPhDGA into chloroform, and dichloroethane, and for DMDPDGA into 
+toluene are lower than 10–3. 
+Downloaded by [University of Nebraska, Lincoln] at 06:38 19 September 2015 
+
+Accepted Manuscript
+ 
+34 
+Fig. 6 
+Relationship between D(U) and DGA concentration. 
+ 
+(a); chloroform, (b); 1,2-dichloroethane, (c); n-dodecane, (d); nitrobenzene, (e); 1-octanol, (f); 
+toluene. Aqueous phase: 1 M HNO3. 
+ 
+Distribution data for DMDPDGA extraction into toluene are lower than 10–3. 
+Downloaded by [University of Nebraska, Lincoln] at 06:38 19 September 2015 
+
+Accepted Manuscript
+ 
+35 
+Fig. 7   Relationship between D(An) and carbon numbers in alkyl chain attached with amidic N 
+atoms in DGA (a); chloroform, (b); 1,2-dichloroethane, (c); nitrobenzene. 
+ 
+ 
+TEH and DMDP in x-axis are abbreviation of TEHDGA and DMDPDGA, respectively. 
+Downloaded by [University of Nebraska, Lincoln] at 06:38 19 September 2015 
+
+Accepted Manuscript
+ 
+36 
+Fig. 8 
+Relationship between D(Ln) and their atomic number 
+ 
+ 
+(a); TPDGA, (b); TODGA, (c); TDdDGA, (d); TEHDGA, (e); DMDPDGA 
+Condition: (a)-(c), 0.04 M DGA and 1 M HNO3; (d), 0.1 M DGA and 0.95 M HNO3; (e), 0.1 M 
+DGA and 1 M HNO3. 
+Distribution data for Ln from Sm to Lu extractions by TPDGA into toluene are lower than 10-3, 
+and those from Ho to Lu by TODGA into nitrobenzene, and from Dy to Lu by TDdDGA into 
+nitrobenzene are higher than 103.   
+ 
+ 
+Downloaded by [University of Nebraska, Lincoln] at 06:38 19 September 2015 

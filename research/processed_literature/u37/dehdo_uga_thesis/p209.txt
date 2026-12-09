@@ -1,0 +1,39 @@
+Chapter 6 
+175 
+ 
+Figure 6.12. Percentage cumulative stripping of Am(III) from 0.1 M DEHDODGA-
+0.5 M DHOA/n-dodecane irradiated to various doses. Stripping solution: 0.01 M DTPA-
+0.5 M citric acid at pH 3. Aqueous to organic phase ratio= 1:1. 
+ 
+Nearly 99 % was recovered from the loaded organic phase within two contacts of 
+stripping. This clearly indicates that the innocuous nature of degradation products of 
+DEHDODGA even in the presence of 0.5 M phase modifier, DHOA. Thus, the degradation 
+products of 0.1 M DEHDODGA-0.5 M DHOA/n-dodecane-nitric acid are innocuous in 
+nature and are not influencing stripping behavior of trivalent metal ions. Similarlly the 
+stripping behavior of Am(III) from the loaded irradiated D3DEHDGA  and D3DODGA was 
+studied. In this case, the stripping was carried out using 0.1 M nitric acid solution. 
+1.0
+1.5
+2.0
+2.5
+3.0
+3.5
+4.0
+96.0
+96.5
+97.0
+97.5
+98.0
+98.5
+99.0
+99.5
+100.0
+ 
+ 
+Number of stripping contacts
+% cumulative stripping of 
+241Am(III)
+ 50  kGy
+ 100 kGy
+ 300 kGy
+ 500 kGy

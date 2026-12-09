@@ -1,0 +1,89 @@
+15 
+ 
+Eu3+. In contrast to the conclusions by Campbell et al., through analyzing the FT-IR spectra no change is 
+1 
+observed for the O-N-O symmetric stretch in 3 M HNO3 versus the stretch for Eu(NO3)3 in 3 M HNO3. 
+2 
+Therefore, the lack of shift in the frequency of the O-N-O symmetric stretch with addition of Eu3+ likely has zero 
+3 
+coordinating nitrate molecules. Instead, the nitrate molecules remain interacting with T2EHDGA molecules that 
+4 
+are not participating in an Ln-DGA complex. These results suggest complexation of Eu3+ by T2EHDGA, with 
+5 
+nitrate anions participating in outer-sphere coordination, consistent with the homoleptic [Ln(DGA)3](NO3)3 
+6 
+structure observed in X-ray diffraction and EXAFS. However, this structure does not align with the results 
+7 
+predicted by solvent extraction which suggests a 1:2 Ln:T2EHDGA complex, therefore indicating the inner-
+8 
+coordination sphere is saturated with H2O molecules, as FT-IR indicated there are no bound NO3- to Eu. 
+9 
+Understanding the Ln-T2EHDGA complex present challenges, as solvent extraction predicted 1:2 Ln:T2EHDGA 
+10 
+coordination complexes, but EXAFS was unable to validate if a 1:2 or 1:3 coordination complex exists, as 
+11 
+modeling [Eu(T2EHDGA)3]3+ yielded the same results as [Eu(T2EHDGA)2(H2O)3]3+.[24] To determine if this 
+12 
+hypothesis is correct, it would be advantageous to conduct TRLFS studies for evaluating if there are in fact H2O 
+13 
+molecules in the inner-coordination sphere of Ln, specifically with Eu or Tb. 
+14 
+ 
+15 
+ 
+16 
+ 
+17 
+ 
+Figure 7. FT-IR spectra of the organic phase from 
+T2EHDGA/n-dodecane in contact with, (black) 
+solvent, (red) 2 mM Eu/3 M HNO3, (gray) 30 mM 
+Eu/1 M HNO3, (blue) 15 mM Eu/3 M NaNO3, 
+(black-dash) 3 M HNO3, (gray-dash) 3 M NaNO3. 
+Figure obtained from Campbell et al.[29] 
+ 
+18 
+Results from the crystallization studies suggest a change in coordination across the Ln series. Evaluating the 
+19 
+differences in FT-IR spectra across the light Ln (La-Nd) indicates a potential structural change in the extracted 
+20 
+Ln-DGA complex across the series. A system containing TODGA/n-octane was contacted with 1 M HNO3 and 
+21 
+Ln3+.[97]  Of particular interest was the observed change in C=O vibrational stretch, where upon contact with La3+ 
+22 
+the stretch red-shifted from 1653 cm-1 to 1612 cm-1, Ce3+ to 1606 cm-1, Pr3+ to 1607 cm-1, and Nd3+ to 1613 cm-1. 
+23 
+[97] The initial red-shift for La3+ and Ce3+, followed by decreasing red-shifts for Pr3+ and Nd3+ suggests a change 
+24 
+in extracted Ln-complex, specifically regarding Ln-TODGA interactions.  The authors did not analyze changes in 
+25 
+either the O-N-O symmetric and/or asymmetric stretches making it difficult to draw conclusions regarding 
+26 
+coordination of nitrate to the Ln3+. Similarly, changes across the light Ln (La-Nd) were analyzed with particular 
+27 
+attention to the C=O vibrational stretch for TODGA/petroleum ether in 5 M HNO3. Complexation of 0.01 M of 
+28 
+Ln, results in smaller red shifts for the C=O band as the Ln3+ ionic radii decrease.[98] While FT-IR results 
+29 
+provide information where there is a change in the C=O shift and likely the bond length between Ln-Ocarbonyl 
+30 
+across the Ln series, it does not provide evidence of a different structural complex altogether. These results from 
+31 
+FT-IR are consistent with the EXAFS results which determined that the average Ln-TODGA structure is the 
+32 
+[Ln(TODGA)3]3+ complex for Ce, Nd, and Eu, with slight changes being observed with respect to the Ln-O bond 
+33 
+lengths but not the structure. 
+34 
+ 
+35 
+However, solvent extraction suggests a change in complexation, following evaluation of the average number of 
+36 
+DGA molecules per Ln. Combining these results from the TODGA/n-dodecane system, it has been suggested that 
+37 
+three to four TODGA molecules are involved in the extraction of Ln3+.[2,57] While the varying number of 
+38 
+TODGA molecules per Ln complex appears to change from 3 to 4, it is important to remember that across the Ln 
+39 
+series there are more HNO3 molecules present in the extracted complex. Therefore, the inner coordination sphere 
+40 

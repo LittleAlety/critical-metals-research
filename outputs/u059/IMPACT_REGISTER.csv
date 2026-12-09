@@ -1,0 +1,13 @@
+id,affected_output,impact,severity
+M01,outputs/u051/RANK1_THEOREM.md,Rank condition statement corrected,HIGH
+M02,outputs/u051/RANK1_THEOREM.md,Rank-1 interpretation corrected,HIGH
+M03,outputs/u054/U054_THEORY.md,Crossover uniqueness claim corrected,MEDIUM
+M04,outputs/u054/U054_THEORY.md,Ratio criterion sufficiency refuted,HIGH
+M05,outputs/u055/U055_VERDICT.json,"R(L,H) computability claim corrected",HIGH
+M06,outputs/u051_1/U051_1_AUDIT.md,Var/mean asymptotic corrected,HIGH
+M07,scripts/cpfe_multimetal.py,Jacobian formula corrected,CRITICAL
+M08,outputs/u056/U056_VERIFY_FIM_RANK.csv,Pseudo-determinant comparison invalidated,HIGH
+M09,outputs/u057/U057_VERDICT.json,Physical constant claim corrected,LOW
+M10,outputs/u058/U058_VERDICT.json,Error interpretation corrected,MEDIUM
+M11,outputs/u054/U054_THEORY.md,Symbol conflicts flagged,MEDIUM
+M12,outputs/u057/U057_VERDICT.json,U047 failure attribution separated from CPFE validity,MEDIUM

@@ -1,0 +1,26 @@
+References 
+197 
+ 
+50. Z. Zhu, Y. Sasaki, H.Suzuki, S.Suzuki, T. Kimura, Cumulative study on solvent 
+extraction of elements by N,N,N’,N’-tetraoctyl-3-oxapentanediamide (TODGA) from 
+nitric acid into n-dodecane. Anal.Chim.Acta. 527 (2004)163-168. 
+51. S.A. Ansari, D.R. Prabhu, R.B. Gujar, A.S. Kanekar, B. Rajeswari, M.J. Kulakarni, 
+M.S. Murali, Y. Babu, V. Natarajan, S. Rajeswari, A. Suresh, R. Manivannan, M.P. 
+Antony, T.G. Srinivasan, V.K. Manchanda, Counter current extraction of uranium and 
+lanthanides from simulated high level waste using N,N,N’,N’-tetraoctyl diglycolamide. 
+Sep.Purif.Technol, 66 (2009) 118-124. 
+52. S. Tachimori, S.Suzuki, Y.Sasaki, A. Apichaibukol. Solvent extraction of alkaline 
+earth metal ions by diglycolic amides from nitric acid solutions, Solvent Extr. Ion 
+Exch. 21 (2003) 707-715. 
+53. S.A. Ansari, P.N. Pathak, M.Husain, A.K. Prasad, V.S. Parmar, V.K. Manchanda. 
+Extraction of actinides using N,N,N’,N’-tetraoctyl diglycolamide (TODGA): a 
+thermodynamic study, Radiochim. Acta 94 (2006) 307–312. 
+54. S. Panja, R. Ruhela, S.K. Misra, J.N. Sharma, S.C. Tripathi, A. Dakshinamoorthy,  
+Facilitated transport of Am(III) through a flat-sheet supported liquid membrane 
+(FSSLM) containing tetra(2-ethylhexyl) diglycolamide (TEHDGA) as carrier. J. 
+Membrane Sci. 325 (2002) 158-165.  
+55. R.B. Gujar, S.A. Ansari, P.K. Mohapatra, V.K. Manchanda, Development of 
+T2EHDGA based process for actinide partitioning. Part I: batch studies for process 
+optimization, Solvent Extr. Ion Exch. 28 (2010) 350–366. 
+56. R.B.Gujar, S.A. Ansari, D.R. Prabhu, D.R.Raut, P.N.Pathak, A. Sengupta, 
+S.K.Thulasidas, P.K. Mohapatra, V.K. Manchanda. Demonstration of T2EHDGA 

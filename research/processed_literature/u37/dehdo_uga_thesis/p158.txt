@@ -1,0 +1,35 @@
+Chapter 4 
+124 
+ 
+Figure 4.13. Variation in the DAm(III) with concentration of UDGA/n-dodecane at 298 K. 
+Aqueous phase: 1 M nitric acid. Organic to aqueous phase ratio=1:1. 
+ 
+4.11. Strontium extraction 
+Figure 4.14 shows the variation in the DSr(II) with concentration of nitric acid in 
+various UDGAs. The DSr(II) increased with increase of equilibrium concentration of nitric acid 
+in the aqueous phase, and reached a maximum at 4 M nitric acid. This trend is quite similar to 
+that observed in several DGAs studied so far. It is important to note from figure 4.14 that the 
+DSr(II) in the present UDGAs is quite lower than that in 0.1 M TODGA/n-dodecane. Table 
+4.10 shows the separation factor of Am(III) over Sr(II) in various 0.1 M DGA/n-dodecane as 
+a function of concentration of nitric acid in the aqueous phase. The high separation factors of 
+Am(III) over Sr(II) in the present UDGAs is the additional advantage for the partitioning 
+actinides. 
+ 
+ 
+0.01
+0.1
+1E-3
+0.01
+0.1
+1
+10
+100
+DAm(III)
+[UDGA]/ M
+ DBD
+3DGA, slope=2.88
+ D
+3DHDGA, slope=2.78
+ D
+2D
+3DGA,slope=2.84

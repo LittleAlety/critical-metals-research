@@ -1,0 +1,35 @@
+Chapter 4 
+102 
+ 
+in various UDGAs. The extraction behavior of Eu(III) is similar to that of Am(III). However, 
+the DEu(III) is higher than DAm(III) at all the acidities studied. The higher DEu(III) than DAm(III)  is 
+common in DGA class of extractants, and attributed to higher charge to radius ratio of 
+Eu(III).   
+Figure 4.3. Variation in the DEu(III) with concentration of nitric acid  in UDGAs at 298 
+K. Organic phase: 0.1 M UDGA/n-dodecane. Aqueous phase: [HNO3] spiked with 
+(152+154)Eu tracer. 
+ 
+A similar extraction trend of trivalents was also reported by Sasaki et.al., [41] in the 
+case of symmetrical DGAs. However, Mowafy et al. [42] reported some deviations from the 
+expected extraction trend. For instance, the extraction of Am(III) in symmetrical DGAs in 
+benzene increased when the alkyl group attached to amidic nitrogen was varied in the order 
+octyl < hexyl < propyl < butyl. However, the reason for such behavior was not reported. 
+Nevertheless, the studies on DGAs carried out so far, in general, indicate that the D of metal 
+ions decreased with the increase of alkyl chain length attached to amidic nitrogen atom. The 
+1
+2
+1E-3
+0.01
+0.1
+1
+10
+100
+1000
+Above 2 M, the DEu(III) is >300
+DEu(III)
+[HNO3]eq/ M 
+ DHDODGA
+ D
+2DODGA
+ D
+3DODGA

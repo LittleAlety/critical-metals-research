@@ -1,0 +1,6 @@
+﻿"level","key","detail","verdict","action"
+"FILE","54fbdc12efe9930813afa842aaffa8da3b92222600bc06521066583c2ace5766","PRIOR_PILOT_README.md | README.md","EXACT_FILE_DUPLICATE","只保留一份 canonical; 两份归档原样保留"
+"FILE","54881b24d66a3ce63154817087e5f40c2217b7fca762566bd7dc9c03d2e27b1c","experimental_logD.csv | prior_experimental_logD.csv","EXACT_FILE_DUPLICATE","只保留一份 canonical; 两份归档原样保留"
+"FILE","b4c53659989c8db6e5931f2a1b8775ef03d2c2b0abccb21cecfe25327bba5183","prior_selectivity_pairs.csv | selectivity_pairs.csv","EXACT_FILE_DUPLICATE","只保留一份 canonical; 两份归档原样保留"
+"RECORD","record_id (pilot experimental_logD vs CRST prior_experimental_logD)","146 条 record_id 全部同名同值: 146/146; 冲突 0","EXACT_RECORD_DUPLICATE","pilot 版本为 canonical; CRST prior 仅作版本追溯, 不重复计数"
+"RECORD","measurement_id (D_combined_review_pool vs prior/new)","pool=492, prior∩pool=146, new∩pool=346, prior∩new=0, missing=0, extra=0","DECOMPOSITION_VERIFIED","492 = 146 + 346 逐条成立; 不得把 492 当 492 个独立实验"

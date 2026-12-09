@@ -1,0 +1,79 @@
+same extent on the other side to maintain constant
+carbon to oxygen ratio. The extraction results shown
+in Figs. 1 and 2 indicate that the distribution ratio trend
+seems to be predominantly controlled by the alkyl
+group having longer chain length in DGAs.
+It is also noted from Figs. 1 and 2 that the introduc-
+tion of branching in alkyl group decreases the distribu-
+tion ratio of trivalent metal ions. The distribution ratio
+of Am(III) and Eu(III) are decreased in the order
+TODGA > DEHDODGA > TEHDGA, which is the
+increasing order of branching. Owing to branched alkyl
+groups on both sides, TEHDGA exhibited lowest distri-
+bution ratio. Usually the distribution ratio of Eu(III) is
+higher than Am(III) in all DGA systems investigated so
+far (5). This was attributed to the hard acid character of
+Eu(III) as compared to Am(III) (based on HSAB con-
+cept) (31). The DGA being an oxygen-donar (hard base)
+preferentially co-ordinates with Eu(III) as compared to
+Am(III). Therefore, the DEu(III) observed in the present
+study is more as compared to DAm(III). All these observa-
+tions indicate a couple of important conclusions. The
+first one is that the distribution ratio of trivalents in
+diglycolamides is quite different, even though the C/O
+ratio is the same in these DGAs. The extraction seems to
+be essentially governed by the alkyl group having longer
+chain length in isomeric DGAs having same C/O. In
+addition, the distribution ratio is also decreased with
+increase of branching of the alkyl group. Thus, the
+structure of DGA plays an important role in deciding
+on the extraction behavior of trivalent metal ions.
+Third phase formation in isomeric DGAs
+The third phase formation behavior of nitric acid in
+these diglycolamides was studied and the results are
+shown in Fig. 3. The LOC and CAC of nitric acid
+increases in the order of TEHDGA < DEHDODGA <
+TODGA < D2DHDGA < DBD3DGA, even though the
+C/O ratio is the same in these DGAs. Examining the
+structure of DGAs (Table 1) indicates that LOC and
+CAC increases with increase in the chain length of alkyl
+group attached to one side of the amidic nitrogen atom.
+Decreasing the chain length of the alkyl group on the
+other nitrogen atom does not seem to play much of a
+role. It is also noted that branching of the alkyl group
+increases the tendency of third phase formation as the
+LOC
+observed
+in
+those
+systems
+decreased
+upon
+branching.
+The third phase formation behavior of Nd(III) in
+isomeric DGAs/n-dodecane was also studied at 3-4 M
+nitric acid concentrations and the results are shown in
+Fig. 4. There was no detectable third phase formation
+observed in case of 0.1 M DBD3DGA/n-dodecane even
+at the initial concentrations of 500 mM Nd(III) in 4 M
+HNO3. Therefore, the data related to DBD3DGA was
+not presented in Fig. 4. In other solvents, the LOC of
+Nd(III) increases with increase in the chain length of
+alkyl group attached to one arm of DGA.
+It is a well-known fact that third phase formation
+occurs due to poor solubility of the polar metal- solvate
+complex in a non-polar diluent, n-dodecane (16). The
+attractive interactions among the reverse micellar
+aggregates reduce the solubility of metal-solvate aggre-
+gates in a non-polar diluent. Therefore, the extractants
+having higher carbon to oxygen ratio (C/O ratio) are
+expected to have higher LOC values in paraffinic dilu-
+ents. In this context, Sasaki et al. (14) reported that the
+LOC values of Nd(III) increased with increase in the
+chain length of alkyl group attached to the amidic
+nitrogen atom of DGA. Bauduin et al. (20) studied
+Figure 2. Distribution ratio of Eu(III) as a function of equilibrium aqueous phase acidity in various isomeric DGAs at 298 K. Organic
+phase: 0.1 M DGA/n-dodecane. Aqueous phase: Nitric acid spiked with 152+154Eu tracer. Organic to aqueous phase ratio = 1:1.
+SEPARATION SCIENCE AND TECHNOLOGY
+35
+Downloaded by [RMIT University] at 01:18 27 January 2016 

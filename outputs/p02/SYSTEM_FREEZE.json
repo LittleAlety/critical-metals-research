@@ -1,0 +1,214 @@
+{
+ "phase": "P02",
+ "frozen": false,
+ "reason": "两项验收未达标：①关键条件覆盖率不足 80%（D01 结构性缺失温度/相比列，两源稀释剂均只有密度等代理）；②无阳性对照体系（R06 全为酰胺类，ΔlogD 中位普遍接近 0，缺少 α≥10 的易分体系）。",
+ "metal_pairs": [
+  {
+   "role": "primary",
+   "pair": "Nd/Dy",
+   "S_base": 4.664,
+   "rank_base": 1,
+   "rank_range_across_12_variants": [
+    1,
+    3
+   ],
+   "top3_variants_count": 12,
+   "r06_pairs": 78,
+   "r06_indep_refs": 26,
+   "d01_pairs": 11,
+   "d01_median_dlogD": -0.93,
+   "r06_median_dlogD": -0.22,
+   "cross_source_direction_agrees": true,
+   "caveat": "Nd/Dy 非相邻对，分离难度低于 Pr/Nd；工业痛点不及 Pr/Nd"
+  },
+  {
+   "role": "hard_task",
+   "pair": "Pr/Nd",
+   "S_base": 4.658,
+   "rank_base": 2,
+   "rank_range_across_12_variants": [
+    1,
+    4
+   ],
+   "top3_variants_count": 11,
+   "r06_pairs": 65,
+   "r06_indep_refs": 23,
+   "d01_pairs": 24,
+   "d01_median_dlogD": -0.18,
+   "r06_median_dlogD": -0.07,
+   "caveat": "1 个权重变体跌出前 3；D01 的 24 对属 APPROX_condition 级"
+  },
+  {
+   "role": "positive_control",
+   "pair": null,
+   "status": "NOT_AVAILABLE",
+   "reason": "R06 全为酰胺类，ΔlogD 中位普遍 |Δ|<0.3；无 α≥10 的易分体系"
+  }
+ ],
+ "extractants": [
+  {
+   "name": "D2EHPA",
+   "composition_status": "ISOMER_MIXTURE",
+   "structure_representation": "PRODUCT_LEVEL",
+   "smiles": null,
+   "note": "工业品为异构体混合物，不赋予单一 SMILES"
+  },
+  {
+   "name": "PC88A / P507",
+   "composition_status": "ISOMER_MIXTURE",
+   "structure_representation": "PRODUCT_LEVEL",
+   "smiles": null,
+   "note": "同上"
+  },
+  {
+   "name": "Cyanex 272",
+   "composition_status": "PROPRIETARY_BLEND",
+   "structure_representation": "PRODUCT_LEVEL",
+   "smiles": null,
+   "note": "专有组成，不可赋予 SMILES"
+  },
+  {
+   "name": "Cyanex 572",
+   "composition_status": "PROPRIETARY_BLEND",
+   "structure_representation": "PRODUCT_LEVEL",
+   "smiles": null,
+   "note": "同上"
+  },
+  {
+   "name": "Cyanex 923",
+   "composition_status": "PROPRIETARY_BLEND",
+   "structure_representation": "PRODUCT_LEVEL",
+   "smiles": null,
+   "note": "同上"
+  },
+  {
+   "name": "TBP",
+   "composition_status": "SINGLE_COMPOUND",
+   "structure_representation": "SMILES",
+   "smiles": "CCCCP(=O)(OCCCC)OCCCC",
+   "note": "唯一可给单一结构的常用萃取剂"
+  }
+ ],
+ "acceptance_checks": {
+  "min_doi": {
+   "required": 3,
+   "actual": 26,
+   "pass": true
+  },
+  "paired_records": {
+   "required": 20,
+   "actual": 78,
+   "pass": true
+  },
+  "extractant_systems": {
+   "required": 2,
+   "actual": 5,
+   "pass": true
+  },
+  "condition_coverage": {
+   "required": 0.8,
+   "actual": null,
+   "pass": false,
+   "detail": "D01 无温度列、无相比列（结构性缺失）；稀释剂两源均只有密度/logP 等代理"
+  },
+  "positive_control": {
+   "required": 1,
+   "actual": 2,
+   "pass": false,
+   "status": "PARTIAL",
+   "detail": "找到 2 个候选（10.1021/acsomega.6c06153 α≈27 D2EHPA/稀土；10.1039/d4ra08474h α≈18 Cyanex272类/Dy vs Pr,Nd），但各只有单条 SF 记录，缺系统条件系列 ⇒ 不构成「可用的阳性对照体系」",
+   "candidates": [
+    {
+     "doi": "10.1021/acsomega.6c06153",
+     "alpha": 27,
+     "system": "D2EHPA / 稀土",
+     "rank": "首选",
+     "caveat": "仅单条 SF，未说明金属对与条件"
+    },
+    {
+     "doi": "10.1039/d4ra08474h",
+     "alpha": 18,
+     "system": "Cyanex272类 IL / Dy vs Pr,Nd",
+     "rank": "次选",
+     "caveat": "离子液体体系，非常规有机相"
+    }
+   ],
+   "rejected_candidates": [
+    {
+     "doi": "10.1039/d4gc01089b",
+     "alpha": "785/312",
+     "reason": "Dy/Co 与 Nd/Co —— 跨金属族，非稀土之间"
+    },
+    {
+     "doi": "10.1038/s42004-025-01688-y",
+     "alpha": "120/87/11",
+     "reason": "Am/Nd、Am/Eu —— 锕系/镧系，非稀土之间"
+    },
+    {
+     "doi": "10.1039/d6sc03531k",
+     "alpha": 57,
+     "reason": "α 由 DFT ΔΔG 推算，非实测"
+    }
+   ]
+  }
+ },
+ "weight_sensitivity": {
+  "variants": 12,
+  "method": "六项权重各 ×0.5 与 ×1.5，其余按比例归一",
+  "top3_counts": {
+   "Nd/Dy": 12,
+   "Pr/Nd": 11,
+   "Sm/Eu": 11,
+   "Nd/Sm": 2,
+   "Eu/Gd": 0
+  },
+  "conclusion": "Nd/Dy 是唯一在全部 12 个变体中稳居前 3 的金属对"
+ },
+ "blockers": [
+  {
+   "item": "温度、相比",
+   "reason": "D01/MARIS 数据源不提供这两列；非遗漏"
+  },
+  {
+   "item": "稀释剂",
+   "reason": "两源均只有密度/logP 等溶剂描述符代理"
+  },
+  {
+   "item": "阳性对照（部分解决）",
+   "reason": "找到 2 个候选但各仅单条 SF，缺系统条件系列"
+  },
+  {
+   "item": "商业萃取剂结构",
+   "reason": "Cyanex 系列为专有混合物，无法给 SMILES"
+  }
+ ],
+ "exploratory_labels": [
+  "D01 的 24 个 Pr/Nd 配对（APPROX_condition 级，非严格配对）",
+  "任何跨 D01 与 R06 的合并统计（两源无共享配体标识符）"
+ ],
+ "recommended_route": {
+  "primary": "Nd/Dy 作为主体系，接受条件覆盖不足的限制",
+  "parallel": "从 P01 的 206 篇 CORE 中补一个有机磷阳性对照（α≥10）",
+  "deferred": "Pr/Nd 作为困难任务，待条件覆盖改善后再启动"
+ },
+ "dependencies": {
+  "checked_at": "2026-11-30",
+  "installed": {
+   "rdkit": true,
+   "scipy": true,
+   "sklearn": true,
+   "sympy": false
+  },
+  "note": "rdkit/scipy/sklearn 已由用户批准安装并通过 import 验证；sympy 未装"
+ },
+ "updated_2026_11_30": {
+  "changes": [
+   "positive_control: NOT_AVAILABLE → PARTIAL（2 个候选）",
+   "dependencies: rdkit/scipy/sklearn 已安装"
+  ],
+  "still_frozen_false_because": [
+   "关键条件覆盖率仍 <80%（D01 无温度/相比）",
+   "阳性对照只有单点记录，不构成可用体系"
+  ]
+ }
+}

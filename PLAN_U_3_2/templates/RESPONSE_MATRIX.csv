@@ -1,0 +1,1 @@
+﻿estimate_id,source_id,experiment_batch,basepoint_id,metal,perturbation_coordinate,coordinate_scale,estimate,se,ci_low,ci_high,covariance_id,window,method,design_rank,quality_flag

@@ -1,0 +1,99 @@
+23 
+ 
+DMDOHEMA and DHOA), are attractive for biphasic solvent extraction systems as they have high interfacial 
+1 
+tension.[4,44]  
+2 
+ 
+3 
+These different classes of phase modifiers enable different interactions with DGAs. Alcohol phase modifiers are 
+4 
+hydrogen bond donors, enabling interactions with the hydrogen bond acceptors (DGAs). In contrast, TBP and 
+5 
+amides are hydrogen bond acceptors, which will compete with DGAs for protons. Herein this review addresses 
+6 
+systems involving 1-alcohols as phase modifiers, while TBP and the amides are important organic compounds in 
+7 
+f-element chemistry,[112] there are limited studies that explored their coordination chemistry across the Ln 
+8 
+period. An understanding of the coordination chemistry with TBP and various amidic phase modifiers is of 
+9 
+interest and an avenue for future investigations. Evaluation of systems utilizing multimodal techniques have 
+10 
+resulted in identifying systems that enhance the separation efficiency without causing TPF, which is discussed in 
+11 
+detail below.[12,22,113] Understanding the mechanisms behind solvent extraction is vital for developing the 
+12 
+extracted Ln3+ complex, which is based on the ability for an extractant to chelate and form supramolecular 
+13 
+aggregates.[113] This unique complexation observed in the presence of synergistic systems could be from the 
+14 
+presence of mixed (extractant and phase modifier) aggregates rather than pure (extractant) aggregates.[113] The 
+15 
+ability for synergistic extraction to occur depends on aggregate nucleation resulting from the extraction of Ln3+, 
+16 
+water, and acid.[113]  
+17 
+ 
+18 
+2.3.1 
+HNO3 Systems 
+19 
+ 
+20 
+Insight into the driving force behind Ln3+ extraction with DGAs requires the comparison of DGA derivatives.[80] 
+21 
+For 0.1 M DGA/kerosene with 30 vol% 1-octanol in contact with 3 M HNO3, the trend in Ln3+ distribution 
+22 
+coefficients is THDGA ~ TODGA > TBDGA >> T2EHDGA, which contradicts the previous hypothesis that 
+23 
+increasing alkyl chain length causes a decrease in extractability.[80] Although for La-Gd, the linear DGAs have a 
+24 
+similar number of DGAs per Ln, where a more pronounced difference is observed for Er and Yb. Specifically, for 
+25 
+T2EHDGA, increasing the concentration of 1-isodecanol resulted in a negative effect on extraction of Ln3+.[114] 
+26 
+Evaluation of a regression analysis of log DLn vs. log [DGA], revealed a unique trend in speciation. Like the 
+27 
+systems without phase modifiers, T2EHDGA forms 1:2 Ln:DGA complexes. A change in speciation is observed 
+28 
+with the linear DGA derivatives in the presence of 1-alcohol, as shown in Figure 14. TBDGA forms 1:2 Ln:DGA 
+29 
+complexes for La-Pr, and 1:3 Ln:DGA complexes for Nd-Lu. Both THDGA and TODGA form 1:2 Ln:DGA 
+30 
+complexes for La-Pr, 1:3 Ln:DGA complexes for Nd-Gd, and 1:4 Ln:DGA complexes for Tb-Lu. This suggests 
+31 
+that for the linear DGAs, the presence of 1-octanol limits the number of DGAs per Ln, especially for La-Pr. 
+32 
+ 
+33 
+Figure 14. Trends across the Ln series for various DGAs/kerosene 
+with 30 vol% 1-octanol in contact with 3 M HNO3.[80] 
+La
+Ce
+Pr
+Nd
+Pm
+Sm
+Eu
+Gd
+Tb
+Dy
+Ho
+Er
+Tm
+Yb
+Lu
+1.5
+2
+2.5
+3
+3.5
+4
+4.5
+Number of DGAs per Ln
+log DLn vs. log [DGA]
+TBDGA
+THDGA
+TODGA
+T2EHDGA

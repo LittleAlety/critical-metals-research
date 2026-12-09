@@ -1,0 +1,85 @@
+ 
+ 
+xxiv
+List of figures 
+Figure 
+No. 
+Title of the figure 
+Page 
+No. 
+1.1 
+Illustration of nuclear fuel cycle 
+ 
+3 
+1.2 
+Relative radiotoxicity of different components in the spent nuclear 
+fuel from a light water reactor irradiated to 41 MWd/kg U with respect 
+to the radiotoxicity of the corresponding uranium ore. 
+ 
+6 
+1.3 
+Depiction of the advantage of P&T strategy over direct disposal of 
+HLLW in minimizing the radiotoxicity. 
+ 
+21 
+1.4 
+The structure of various reagents proposed for partitioning of minor 
+actinides. 
+ 
+22 
+2.1 
+The structures of N,N-di-alkyl diglycolamic acid. 
+ 
+45 
+2.2 
+1H-NMR spectrum of DODGAA 
+ 
+46 
+2.3 
+IR-spectrum of DODGAA 
+ 
+47 
+2.4 
+Mass spectrum of DODGAA 
+ 
+47 
+2.5 
+1H-NMR spectrum of DEHDODGA 
+ 
+51 
+2.6 
+IR-spectrum of DEHDODGA 
+ 
+52 
+3.1 
+Nitric acid extraction isotherm of DEHDODGA/n-dodecane at 298K. 
+ 
+67 
+3.2 
+Plot of {log [H+]org - 2 log [H+]aq} against log [DEHDODGA]free for 
+the extraction of nitric acid by DEHDODGA/n-dodecane at 298 K. 
+Aqueous phase : 1 M HNO3. 
+ 
+68 
+3.3 
+Plot of ln D against 1/T for the extraction of some trivalents from 3 M 
+nitric acid medium. Organic phase: 0.03 M DEHDODGA/n-dodecane. 
+Organic to aqueous phase ratio=1:1.  
+ 
+74 
+3.4 
+Variation in the LOC and CAC of nitric acid with DHOA 
+concentration in 0.1 M DEHDODGA-DHOA in n-dodecane at 298 K. 
+ 
+78 
+3.5 
+Variation in the LOC of neodymium(III) with concentration of 
+DEHDODGA in n-dodecane at 303 K at different concentrations of 
+nitric acid. 
+ 
+81 
+3.6 
+Variation in the LOC of Nd(III) with equilibrium aqueous phase 
+acidity at different DHOA concentrations. Extractant: 0.1 M 
+DEHDODGA-DHOA/n-dodecane, T = 300 K. 
+82 

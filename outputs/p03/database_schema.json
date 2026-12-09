@@ -1,0 +1,528 @@
+{
+ "version": "1.1",
+ "phase": "P03",
+ "tables": {
+  "Source": {
+   "pk": "source_id",
+   "fields": {
+    "source_id": {
+     "type": "TEXT",
+     "note": "主键，如 D01 / D16 / DOI"
+    },
+    "doi": {
+     "type": "TEXT",
+     "nullable": true
+    },
+    "title": {
+     "type": "TEXT"
+    },
+    "journal": {
+     "type": "TEXT",
+     "nullable": true
+    },
+    "year": {
+     "type": "INTEGER",
+     "nullable": true
+    },
+    "source_url": {
+     "type": "TEXT",
+     "nullable": true
+    },
+    "license": {
+     "type": "TEXT",
+     "nullable": true,
+     "note": "如 CC BY 4.0 / 未声明"
+    },
+    "access_status": {
+     "type": "ENUM",
+     "values": [
+      "OA_FULL",
+      "OA_SUPPLEMENT",
+      "ABSTRACT_ONLY",
+      "BLOCKED_PAYWALL",
+      "BLOCKED_JS",
+      "BLOCKED_CF"
+     ]
+    }
+   }
+  },
+  "Experiment": {
+   "pk": "experiment_id",
+   "fk": {
+    "source_id": "Source.source_id"
+   },
+   "fields": {
+    "experiment_id": {
+     "type": "TEXT"
+    },
+    "source_id": {
+     "type": "TEXT"
+    },
+    "experiment_type": {
+     "type": "ENUM",
+     "values": [
+      "BATCH_LLE",
+      "COLUMN",
+      "SOLID_PHASE",
+      "MEMBRANE",
+      "OTHER"
+     ]
+    },
+    "temperature_K": {
+     "type": "REAL",
+     "nullable": true
+    },
+    "aqueous_phase": {
+     "type": "TEXT",
+     "nullable": true
+    },
+    "organic_phase": {
+     "type": "TEXT",
+     "nullable": true
+    },
+    "diluent": {
+     "type": "TEXT",
+     "nullable": true,
+     "note": "商业混合物须标 PRODUCT_LEVEL"
+    },
+    "modifier": {
+     "type": "TEXT",
+     "nullable": true
+    },
+    "phase_ratio_O_A": {
+     "type": "TEXT",
+     "nullable": true,
+     "note": "保留原文写法，如 1:1 / 10:0"
+    },
+    "contact_time": {
+     "type": "TEXT",
+     "nullable": true,
+     "note": "保留原文单位"
+    },
+    "equilibrium_method": {
+     "type": "TEXT",
+     "nullable": true
+    },
+    "analytical_method": {
+     "type": "TEXT",
+     "nullable": true
+    },
+    "ligand_combination_id": {
+     "type": "TEXT",
+     "nullable": true,
+     "note": "指向 LigandCombination；单配体体系也可建一条 SINGLE 记录"
+    }
+   }
+  },
+  "Ligand": {
+   "pk": "ligand_id",
+   "fields": {
+    "ligand_id": {
+     "type": "TEXT"
+    },
+    "name": {
+     "type": "TEXT"
+    },
+    "cas": {
+     "type": "TEXT",
+     "nullable": true
+    },
+    "canonical_smiles": {
+     "type": "TEXT",
+     "nullable": true
+    },
+    "isomeric_smiles": {
+     "type": "TEXT",
+     "nullable": true
+    },
+    "inchi_key": {
+     "type": "TEXT",
+     "nullable": true
+    },
+    "molecular_weight": {
+     "type": "REAL",
+     "nullable": true
+    },
+    "purity": {
+     "type": "TEXT",
+     "nullable": true
+    },
+    "supplier": {
+     "type": "TEXT",
+     "nullable": true
+    },
+    "composition_status": {
+     "type": "ENUM",
+     "values": [
+      "SINGLE_COMPOUND",
+      "ISOMER_MIXTURE",
+      "PROPRIETARY_BLEND",
+      "UNKNOWN"
+     ]
+    }
+   },
+   "constraint": "composition_status in (PROPRIETARY_BLEND, UNKNOWN) => canonical_smiles / isomeric_smiles MUST be NULL"
+  },
+  "Metal": {
+   "pk": "metal_id",
+   "fields": {
+    "metal_id": {
+     "type": "TEXT"
+    },
+    "element": {
+     "type": "TEXT"
+    },
+    "oxidation_state": {
+     "type": "INTEGER",
+     "nullable": true
+    },
+    "ionic_charge": {
+     "type": "INTEGER",
+     "nullable": true
+    },
+    "ionic_radius_A": {
+     "type": "REAL",
+     "nullable": true
+    },
+    "coordination_number": {
+     "type": "INTEGER",
+     "nullable": true
+    },
+    "radius_source": {
+     "type": "TEXT",
+     "nullable": true,
+     "note": "必须可追溯，如 Shannon 1976 CN=VIII"
+    },
+    "counterion": {
+     "type": "TEXT",
+     "nullable": true
+    }
+   }
+  },
+  "Condition": {
+   "pk": "condition_id",
+   "fk": {
+    "experiment_id": "Experiment.experiment_id"
+   },
+   "fields": {
+    "condition_id": {
+     "type": "TEXT"
+    },
+    "experiment_id": {
+     "type": "TEXT"
+    },
+    "pH_initial": {
+     "type": "REAL",
+     "nullable": true
+    },
+    "pH_equilibrium": {
+     "type": "REAL",
+     "nullable": true
+    },
+    "acid_concentration": {
+     "type": "REAL",
+     "nullable": true
+    },
+    "acid_type": {
+     "type": "TEXT",
+     "nullable": true
+    },
+    "extractant_concentration": {
+     "type": "REAL",
+     "nullable": true
+    },
+    "extractant_conc_unit": {
+     "type": "TEXT",
+     "nullable": true
+    },
+    "metal_initial_concentration": {
+     "type": "REAL",
+     "nullable": true
+    },
+    "metal_conc_unit": {
+     "type": "TEXT",
+     "nullable": true
+    },
+    "ionic_strength": {
+     "type": "REAL",
+     "nullable": true
+    },
+    "phase_ratio_O_A": {
+     "type": "TEXT",
+     "nullable": true
+    },
+    "temperature_K": {
+     "type": "REAL",
+     "nullable": true
+    },
+    "missing_reason": {
+     "type": "TEXT",
+     "nullable": true,
+     "note": "缺失字段的原因，如'源不提供温度列'"
+    }
+   }
+  },
+  "Measurement": {
+   "pk": "measurement_id",
+   "fk": {
+    "condition_id": "Condition.condition_id",
+    "metal_id": "Metal.metal_id"
+   },
+   "fields": {
+    "measurement_id": {
+     "type": "TEXT"
+    },
+    "condition_id": {
+     "type": "TEXT"
+    },
+    "metal_id": {
+     "type": "TEXT"
+    },
+    "distribution_ratio": {
+     "type": "REAL",
+     "nullable": true
+    },
+    "log_distribution_ratio": {
+     "type": "REAL",
+     "nullable": true
+    },
+    "extraction_efficiency": {
+     "type": "REAL",
+     "nullable": true
+    },
+    "separation_factor": {
+     "type": "REAL",
+     "nullable": true
+    },
+    "separation_factor_with": {
+     "type": "TEXT",
+     "nullable": true,
+     "note": "与哪个 metal_id 配对；SF 非空时必须填"
+    },
+    "uncertainty": {
+     "type": "REAL",
+     "nullable": true
+    },
+    "uncertainty_type": {
+     "type": "ENUM",
+     "values": [
+      "SD",
+      "STDERR",
+      "CI95",
+      "NONE"
+     ]
+    },
+    "replicate_count": {
+     "type": "INTEGER",
+     "nullable": true
+    },
+    "censoring": {
+     "type": "ENUM",
+     "values": [
+      "NONE",
+      "LEFT",
+      "RIGHT"
+     ]
+    },
+    "detection_limit": {
+     "type": "REAL",
+     "nullable": true
+    },
+    "quality_grade": {
+     "type": "ENUM",
+     "values": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+     ]
+    },
+    "source_grade": {
+     "type": "ENUM",
+     "values": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ]
+    },
+    "timeseries_id": {
+     "type": "TEXT",
+     "nullable": true,
+     "note": "若非时间序列实验则为空；指向 TimeSeries.timeseries_id"
+    },
+    "correlation_group_id": {
+     "type": "TEXT",
+     "nullable": true,
+     "note": "共享同一相关组 id 的 measurement 来自同一批实验，误差可能相关（如 ICP 批次、同一次配液）。用于下游的协方差估计，本层不存协方差数值"
+    }
+   },
+   "constraint": "separation_factor NOT NULL => separation_factor_with NOT NULL AND the two measurements MUST share the same condition_id"
+  },
+  "Evidence": {
+   "pk": "evidence_id",
+   "fk": {
+    "measurement_id": "Measurement.measurement_id",
+    "source_id": "Source.source_id"
+   },
+   "fields": {
+    "evidence_id": {
+     "type": "TEXT"
+    },
+    "measurement_id": {
+     "type": "TEXT"
+    },
+    "source_id": {
+     "type": "TEXT"
+    },
+    "page": {
+     "type": "TEXT",
+     "nullable": true
+    },
+    "table_number": {
+     "type": "TEXT",
+     "nullable": true
+    },
+    "figure_number": {
+     "type": "TEXT",
+     "nullable": true
+    },
+    "supplementary_file": {
+     "type": "TEXT",
+     "nullable": true
+    },
+    "extraction_method": {
+     "type": "ENUM",
+     "values": [
+      "MANUAL",
+      "OCR",
+      "DIGITIZED",
+      "TABULAR"
+     ]
+    },
+    "confidence_level": {
+     "type": "ENUM",
+     "values": [
+      "HIGH",
+      "MEDIUM",
+      "LOW"
+     ]
+    },
+    "reviewer_status": {
+     "type": "ENUM",
+     "values": [
+      "UNAUDITED",
+      "CHECKED",
+      "DISPUTED"
+     ]
+    }
+   }
+  },
+  "TimeSeries": {
+   "pk": "timeseries_id",
+   "fk": {
+    "experiment_id": "Experiment.experiment_id"
+   },
+   "fields": {
+    "timeseries_id": {
+     "type": "TEXT"
+    },
+    "experiment_id": {
+     "type": "TEXT"
+    },
+    "contact_time": {
+     "type": "REAL",
+     "note": "接触时间数值（与 time_unit 配对）"
+    },
+    "time_unit": {
+     "type": "ENUM",
+     "values": [
+      "s",
+      "min",
+      "h",
+      "d"
+     ]
+    },
+    "time_sequence_index": {
+     "type": "INTEGER",
+     "note": "同一实验内时间点序号，从 0 起"
+    },
+    "is_equilibrium": {
+     "type": "BOOLEAN",
+     "nullable": true,
+     "note": "原文是否声明已达到平衡；NULL = 未声明"
+    },
+    "note": {
+     "type": "TEXT",
+     "nullable": true
+    }
+   },
+   "constraint": "同一 experiment_id 下 time_sequence_index 必须唯一；contact_time + time_unit 组合决定实际物理时间"
+  },
+  "LigandCombination": {
+   "pk": "ligand_combination_id",
+   "fields": {
+    "ligand_combination_id": {
+     "type": "TEXT"
+    },
+    "component_ligand_ids": {
+     "type": "TEXT",
+     "note": "逗号分隔的 ligand_id 列表，如 L_D2EHPA,L_TBP"
+    },
+    "component_mole_fractions": {
+     "type": "TEXT",
+     "nullable": true,
+     "note": "与 component_ligand_ids 一一对应的摩尔分数，逗号分隔"
+    },
+    "combination_type": {
+     "type": "ENUM",
+     "values": [
+      "SINGLE",
+      "SYNERGISTIC",
+      "MIXED",
+      "MASKING_AGENT_PAIR"
+     ]
+    },
+    "note": {
+     "type": "TEXT",
+     "nullable": true
+    }
+   },
+   "constraint": "combination_type != SINGLE 时 component_ligand_ids 必须含 ≥2 个 ligand_id；component_mole_fractions 若存在，其元素数必须与 component_ligand_ids 相同"
+  }
+ },
+ "source_grades": {
+  "A": "原始论文表格，实验条件完整",
+  "B": "原始补充信息中的数据",
+  "C": "图表数字化（必须记录数字化误差）",
+  "D": "二次引用或整理（仅辅助，除非回溯到原始来源）",
+  "E": "模型估算或理论推算——**绝不进入实验训练标签**"
+ },
+ "quality_grades": {
+  "Q1": "原始实验值，关键条件完整",
+  "Q2": "原始实验值，存在少量缺失",
+  "Q3": "图表数字化值",
+  "Q4": "二次来源或估算值"
+ },
+ "changelog": [
+  "1.1: 新增 TimeSeries 表（时间序列）",
+  "1.1: 新增 LigandCombination 表 + Experiment.ligand_combination_id（多组分协同）",
+  "1.1: Measurement 新增 correlation_group_id（测量间相关结构）",
+  "1.1: **未** 扩展温度依赖曲线（理由见 P03_SCHEMA_V11_DECISION.md）"
+ ],
+ "constraints_v11": {
+  "C6": {
+   "rule": "TimeSeries.experiment_id 必须存在；同 experiment 内 time_sequence_index 唯一",
+   "function": "check_timeseries()"
+  },
+  "C7": {
+   "rule": "LigandCombination.combination_type != SINGLE ⇒ component_ligand_ids 必须列出 ≥2 个不同 ligand_id；每个 ligand_id 必须存在于 Ligand 表",
+   "function": "check_ligand_combination()"
+  },
+  "C8": {
+   "rule": "correlation_group_id 非空时，同组内至少要有 2 条 measurement（否则「相关」无意义）",
+   "function": "check_correlation_group()"
+  }
+ }
+}

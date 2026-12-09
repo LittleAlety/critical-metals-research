@@ -1,0 +1,8 @@
+﻿system,ligand,full_name,arm1_C,arm2_C,arm_diff_dC,symmetry,D_rank_or_SF,note
+Ravi2016,TODGA,"N,N,N′,N′-tetraoctyl",8,8,0,完全对称（4×辛基）,D 序位 1,Ravi2016 印刷正文排序（L2）
+Ravi2016,D²DHDGA,"N,N-di-decyl-N′,N′-di-hexyl",10,6,4,完全不对称（一端癸×2、另一端己×2）,D 序位 2,Ravi2016 印刷正文排序（L2）
+Ravi2016,DEHDODGA,"N,N-di-2-ethylhexyl-N′,N′-di-octyl",8,8,0,完全不对称（一端 2-EH×2、另一端辛×2）,D 序位 3,Ravi2016 印刷正文排序（L2）
+Ravi2016,DBD³DGA,"N,N-di-butyl-N′,N′-di-dodecyl",4,12,8,完全不对称（一端丁×2、另一端十二烷×2）,D 序位 4,Ravi2016 印刷正文排序（L2）
+Ravi2016,TEHDGA,"N,N,N′,N′-tetra-2-ethylhexyl",8,8,0,完全对称（4×2-EH）,D 序位 5,Ravi2016 印刷正文排序（L2）
+PROJECT_Liu2022,Lᴵ,"N,N′-dimethyl-N,N′-dioctyl",1,8,7,完全对称（每端 1×Me+1×Oct）,SF_Lu/La = 4825.5714,3 M HNO3 / 40-60 辛醇-煤油 / 0.024 M；同分异构体对
+PROJECT_Liu2022,Lᴵᴵ,"N,N-dimethyl-N′,N′-dioctyl",1,8,7,完全不对称（一端 2×Me、另一端 2×Oct）,SF_Lu/La = 509.3684,3 M HNO3 / 40-60 辛醇-煤油 / 0.024 M；同分异构体对

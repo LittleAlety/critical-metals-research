@@ -1,0 +1,74 @@
+49 
+ 
+[89] 
+R.J. Ellis, T.L. Anderson, M.R. Antonio, A. Braatz, M. Nilsson, A SAXS study of aggregation in the 
+synergistic TBP-HDBP solvent extraction system, J. Phys. Chem. B. 117 (2013) 5916–5924. 
+https://doi.org/10.1021/jp401025e. 
+[90] 
+A.N. Turanov, V.K. Karandashev, M. Boltoeva, Solvent extraction of intra-lanthanides using a mixture of 
+TBP and TODGA in ionic liquid | Elsevier Enhanced Reader, Hydrometallurgy. 195 (2020) 105367. 
+https://doi.org/10.1016/j.hydromet.2020.105367. 
+[91] 
+V. Chavan, S. Patra, A.K. Pandey, V. Thekkethil, M. Iqbal, J. Huskens, D. Sen, S. Mazumder, A. 
+Goswami, W. Verboom, Understanding nitric acid-induced changes in the arrangement of monomeric and 
+polymeric methacryloyl diglycolamides on their affinity toward f-element ions, J. Phys. Chem. B. 119 
+(2015) 212–218. https://doi.org/10.1021/jp510170v. 
+[92] 
+E.R. Bertelsen, N.C. Kovach, B.J. Reinhart, B.G. Trewyn, M.R. Antonio, J.C. Shafer, Multiscale 
+investigations of europium(III) complexation with tetra-n-octyl diglycolamide confined in porous solid 
+supports, CrystEngComm. 22 (2020) 6886–6899. https://doi.org/10.1039/d0ce00956c. 
+[93] 
+D. Bourgeois, A. el Maangar, S. Dourdain, Importance of weak interactions in the formulation of organic 
+phases for efficient liquid/liquid extraction of metals, Curr. Opin. Colloid Interface Sci. 46 (2020) 36–51. 
+https://doi.org/10.1016/j.cocis.2020.03.004. 
+[94] 
+T. Zemb, C. Bauer, P. Bauduin, L. Belloni, C. Déjugnat, O. Diat, V. Dubois, J.F. Dufrêche, S. Dourdain, 
+M. Duvail, C. Larpent, F. Testard, S. Pellet-Rostaing, Recycling metals by controlled transfer of ionic 
+species between complex fluids: en route to “ienaics,” Colloid Polym. Sci. 293 (2015) 1–22. 
+https://doi.org/10.1007/s00396-014-3447-x. 
+[95] 
+T. Kawasaki, S. Okumura, Y. Sasaki, Y. Ikeda, Crystal structures of Ln(III) (Ln = La, Pr, Nd, Sm, Eu, and 
+Gd) complexes with N,N,N’,N’-tetraethyldiglycolamide associated with homoleptic [Ln(NO3)(6))](3-), 
+Bull. Chem. Soc. Jpn. 87 (2014) 294–300. https://doi.org/10.1246/bcsj.20130259. 
+[96] 
+S. Okumura, T. Kawasaki, Y. Sasaki, Y. Ikeda, Crystal structures of lanthanoid(III) (Ln(III), Ln = Tb, Dy, 
+Ho, Er, Tm, Yb, and Lu) nitrate complexes with N,N,N’,N’-tetraethyldiglycolamide, Bull. Chem. Soc. 
+Jpn. 87 (2014) 1133–1139. https://doi.org/10.1246/bcsj.20140139. 
+[97] 
+D. Xu, Z. Shah, Y. Cui, L. Jin, X. Peng, H. Zhang, G. Sun, Recovery of rare earths from nitric acid leach 
+solutions of phosphate ores using solvent extraction with a new amide extractant (TODGA), 
+Hydrometallurgy. 180 (2018) 132–138. https://doi.org/10.1016/j.hydromet.2018.07.005. 
+[98] 
+L. Qiu, J. Li, W. Zhang, A. Gong, X. Yuan, Y. Liu, Extraction and back-extraction behaviors of La(III), 
+Ce(III), Pr(III), and Nd(III) single rare earth and mixed rare earth by TODGA, Sensors. 21 (2021) 8316. 
+https://doi.org/10.3390/s21248316. 
+[99] 
+A. Sengupta, A. Bhattacharyya, W. Verboom, S.M. Ali, P.K. Mohapatra, Insight into the complexation of 
+actinides and lanthanides with diglycolamide derivatives: Experimental and density functional theoretical 
+studies, J. Phys. Chem. B. 121 (2017) 2640–2649. https://doi.org/10.1021/acs.jpcb.6b11222. 
+[100] P. Wessling, U. Muellich, E. Guerinoni, A. Geist, P.J. Panak, Solvent extraction of An(III) and Ln(III) 
+using TODGA in aromatic diluents to suppress third phase formation, Hydrometallurgy. 192 (2020) 
+105248. https://doi.org/10.1016/j.hydromet.2020.105248. 
+[101] J. Yang, Y. Cui, G. Sun, Y. Nie, G. Xia, G. Zheng, Extraction of Sm(III) and Nd(III) with N,N,N′,N′-
+tetrabutyl-3- oxy-diglycolamide from hydrochloric acid, J. Serb. Chem. Soc. 78 (2013) 93–100. 
+https://doi.org/10.2298/JSC110922077Y. 
+[102] R.B. Gujar, S.A. Ansari, M.S. Murali, P.K. Mohapatra, V.K. Manchanda, Comparative evaluation of two 
+substituted diglycolamide extractants for “actinide partitioning,” J. Radioanal. Nucl. Chem. 284 (2010) 
+377–385. https://doi.org/10.1007/s10967-010-0467-y. 
+[103] S. Tachimori, Y. Sasaki, S.-I. Suzuki, Modification of TODGA-n-dodecane solvent with a monoamide for 
+high loading of lanthanides(III) and actinides(III), Solvent Extr. Ion Exch. 20 (2002) 687–699. 
+https://doi.org/10.1081=SEI-120016073. 
+[104] E.P. Horwitz, D.R. McAlister, A.H. Thakkar, Synergistic enhancement of the extraction of trivalent 
+lanthanides and actinides by tetra‐(n-octyl)diglycolamide from chloride media, Solvent Extr. Ion Exch. 26 
+(2007) 12–24. https://doi.org/10.1080/07366290701779423. 
+[105] B. Kang, H. Tang, Z. Zhao, S. Song, Hofmeister series: Insights of ion specificity from amphiphilic 
+assembly 
+and 
+interface 
+property, 
+ACS 
+Omega. 
+5 
+(2020) 
+6229–6239. 
+https://doi.org/10.1021/acsomega.0c00237. 

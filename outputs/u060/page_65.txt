@@ -1,0 +1,38 @@
+48 
+function of N8 
+A and H+ if interacti~n effects between Sm and 
+. 
+m, 
+Nd were absent. 
+In other words, ideal behavior is followed. 
+The straight line behavior for a mixture of two elements, 
+extracted simultaneously, is obtained by making several sim-
+plifying assumptions analogous to Raoult's Law for ideal 
+solutions. 
+Suppose that the system variables 
+(~, Nsm,A' H) 
+are specified, then, one may assume that the Sm and Nd in the 
+aqueous phase could be separated into two individual compart-
+ments, each occupying a volume proportional to its mole 
+fraction. 
+Further, the content of each compartment may be 
+equilibrated with a corresponding equal volume of D2EHPA. 
+After equilibrium has been attained and phases separated, the 
+* 
+concentration of each pure element in the organic phase, Ysm 
+* 
+and yNd' may be obtained by measuring the concentration in each 
+of the hypothetical compartments. 
+However, if the content.of 
+each compartment in the organic phase is allowed to mix before 
+the concentration of each element is measured, then the mixture 
+* 
+* 
+concentration would differ from that of Ysm' and yNd since they 
+are contained in a greater volume. 
+In fact, the concentration 
+of each species in the organic phase would be its concentration 
+in the pure state multiplied by its mole fraction in the aqueous 
+phase. 
+The concentration of each element in the organic phase 
+extracted as described above may be expressed as: 

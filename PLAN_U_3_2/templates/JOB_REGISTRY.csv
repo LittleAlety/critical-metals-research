@@ -1,0 +1,1 @@
+﻿job_id,work_package,system_id,method,software_version,input_sha256,cluster,slurm_id,cores,memory_GB,walltime,submitted_at,state,output_sha256,qc_status,failure_reason

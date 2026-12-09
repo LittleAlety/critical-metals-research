@@ -1,0 +1,43 @@
+names EHEHPA or PC88A, is the predominant extractant
+used industrially to separate light REEs (lanthanum−
+gadolinium) from heavy REEs (yttrium and terbium−
+lutetium) as well as to purify individual elements. Indicative
+of the daunting nature of the separation challenge, the adjacent
+lanthanide selectivity is quite low, with the reported selectivity
+for neodymium over praseodymium in the REE(III)-HCl-
+EHEHPA system being just 1.17.14 The pH-swing mechanism
+by which the organophosphorus acids operate requires the
+consumption of acid and base involving saponiﬁcation to
+overcome the adverse liberation of acid encountered during
+REE extraction.15 These drawbacks could be addressed,
+however, by using neutral organic compounds, where the
+swing of the coanion concentration drives extraction and
+stripping equilibria in the liquid−liquid separation process.
+The diglycolamides (DGAs)tridentate oxygen-based com-
+plexantsat ﬁrst developed for actinide/lanthanide partition-
+ing in the nuclear fuel cycle,16−23 are proposed as an eﬀective
+alternative to acidic extractants to achieve the eﬃcient
+separation of heavy REEs from light REEs (the reported
+average adjacent-lanthanide separation factor for light REEs
+lanthanum−praseodymium in the REE(III)-HCl-TODGA
+system is 2.624). Most studies reported so far have looked at
+the separation of REE(s) by DGAs from nitric acid
+media,21−23,25−33 whereas only a few studies have focused on
+the separation of REE(s) from hydrochloric acid.34−39 While
+hydrochloric acid oﬀers cost and environmental advantages for
+hydrometallurgical REE applications, new questions arise
+regarding how to control the selectivity and overcome weaker
+extraction of hydrophilic chloride salts into a nonpolar diluent
+using neutral extracting agents.
+N,N,N′,N′-Tetra(n-octyl)diglycolamide (TODGA; 1),
+N,N,N′,N′-tetra(2-ethylhexyl)diglycolamide (TEHDGA; 2),
+and
+N,N′-dimethyl-N,N′-di(n-octyl)diglycolamide
+Figure 1. Synthesis of DGAs: (a) synthesis of DGAs with linear and branched N-alkyl substituents; (b) synthesis of pyrrolidine-based DGAs.
+Figure 2. Chemical structures of the known DGAs 1−3 and new DGAs 4−15.
+Inorganic Chemistry
+pubs.acs.org/IC
+Article
+https://dx.doi.org/10.1021/acs.inorgchem.0c02861
+Inorg. Chem. XXXX, XXX, XXX−XXX
+B

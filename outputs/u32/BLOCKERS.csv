@@ -1,0 +1,9 @@
+blocker_id,item,status,reason
+B32-01,G60 原始逐金属 D,BLOCKED_BY_OCR,Table 8 OCR 解析失败：11 处噪声，列错位累积。不用猜测填补。
+B32-02,G64-R 响应维数验证,BLOCKED_BY_DESIGN,酸度扫描只提供一个方向；二阶子式检验需两个独立方向。
+B32-03,G64-E 相对自由能验证,BLOCKED,G61 未完成 + 误差相关性 ρ 未知。
+B32-04,G64-I 条件迁移验证,BLOCKED,缺独立未见来源。
+B32-05,7.9 kJ/mol 的量定义,NOT_VERIFIED,U058 未说明是标准差/RMSE/上界；结论差别巨大（需 ρ 0.5569~0.9508）。
+B32-06,误差协方差 ρ 的实测值,NOT_IDENTIFIABLE,无可靠独立基准，只能做敏感性分析。
+B32-07,Type ① 金属进料扰动数据,BLOCKED_BY_DATA,仓库内 0 个数据集。
+B32-08,HPC / DFT 计算,NOT_STARTED,未确认可用性与授权；未提交任何生产作业。

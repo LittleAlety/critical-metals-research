@@ -1,0 +1,9 @@
+group_name,ligand_count,sf_type,sf_min,sf_max,sf_ratio,direction_consistency
+Methyl+Octyl,5,SF_Sm_La,22.0,97.0,4.409090909090909,inconsistent
+Methyl+Octyl,5,SF_Nd_Pr,0.8,3.2,4.0,inconsistent
+Octyl+Octyl,3,SF_Sm_La,22.0,90.0,4.090909090909091,inconsistent
+Octyl+Octyl,3,SF_Nd_Pr,1.8,3.2,1.777777777777778,consistent
+2-ethylhexyl variants,2,SF_Sm_La,2.0,56.0,28.0,inconsistent
+2-ethylhexyl variants,2,SF_Nd_Pr,1.1,2.5,2.2727272727272725,inconsistent
+Octyl+Decyl,3,SF_Sm_La,97.0,211.0,2.1752577319587627,inconsistent
+Octyl+Decyl,3,SF_Nd_Pr,2.5,3.1,1.24,consistent

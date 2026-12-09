@@ -1,0 +1,20 @@
+Accepted Manuscript
+ 
+9 
+From the present work, the DGA derivatives with short alkyl chains (namely TMDGA and 
+TEDGA) are highly water-soluble and exhibit low solubility in n-dodecane. The DGA 
+derivatives with long alkyl chains (THDGA, TODGA, TDDGA, TDdDGA, and TEHDGA) have 
+low solubility in water and moderate solubility in n-dodecane. TPDGA is soluble in both water 
+and in n-dodecane. The aryl-diamide-DGA derivatives, DMDPDGA and TPhDGA, exhibit low 
+solubility in both water and in n-dodecane. TPDGA, TBDGA, TADGA, and DMDPDGA, which 
+have relatively low solubility in n-dodecane, are highly soluble in more polar solvents, like 
+chlorinated and aromatic solvents. Various An and Ln extraction tests using these diluents were 
+performed and the results compared. These results are summarized in Supplemental Table S1.   
+Loading capacity of lipophilic DGA 
+  Loading capacities of THDGA, TODGA, TDDGA, TDdDGA, and TEHDGA were measured 
+and are summarized in Fig. 2 and Table 1. The method to determine loading capacity has been 
+reported previously.[27,28] Since THDGA forms a third phase during pre-equilibration with 3 M 
+HNO3, its loading capacity is described as 0 in Table 1. With the exception of TEHDGA, 
+loading capacity increases with alkyl chain length. The highest loading capacity can be seen in 
+TDdDGA, which has the longest alkyl groups. DGA derivatives and metal-DGA complexes 
+Downloaded by [University of Nebraska, Lincoln] at 06:38 19 September 2015 

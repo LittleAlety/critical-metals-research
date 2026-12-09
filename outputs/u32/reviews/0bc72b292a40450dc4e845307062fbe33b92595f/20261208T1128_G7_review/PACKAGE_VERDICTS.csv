@@ -1,0 +1,7 @@
+package,verdict,one_line_reason
+U059,ACCEPTED,"12/12 regression pass after Lead fixed missing brentq import and FD step size"
+U060,PARTIAL,"1970 source verified real (3752649B/133pp), but OCR unreadable and acid-scan is rank-deficient"
+U061,PARTIAL,"rho not identifiable; 7.9 kJ/mol quantity type unknown; Lead fallback"
+U062,PARTIAL,"L_T beats C0 confirmed; SCAN_INVENTORY rebuilt by Lead (agent version had 7 rows only)"
+U063,PARTIAL,"2 of 9 reactions element/charge unbalanced; agent verification was pseudo-verification"
+U064,BLOCKED,"all three branches blocked; D01 2D support was a splicing artifact (pH ranges do not overlap)"

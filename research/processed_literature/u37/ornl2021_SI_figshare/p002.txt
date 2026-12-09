@@ -1,0 +1,53 @@
+ 
+2
+g) that was used in the next step without further purification. 1H NMR (400 MHz, CDCl3) 5.80-
+5.70 (m, 4H), 5.21-5.12 (m, 8H), 4.30 (s, 4H), 3.99 (d, J = 6.0 Hz, 4H), 3.89 (d, J = 5 Hz, 4H). 
+Dry Resin Mass and Corresponding Slurry Volume Determination 
+After resin synthesis, the slurry was placed in a 125 mL Nalgene bottle for storage. Prior to 
+aliquoting a known volume of slurry for drying, the Nalgene bottles were shaken using a Fisher 
+Scientific vortex mixer at speed 10 for 3 minutes. A .5 mL volume of slurry was then pipetted 
+into watch glasses and dried at 80oC in an oven overnight. Three resin masses were averaged for 
+each resin and utilized to determine the corresponding slurry volume for a 100mg dry resin mass. 
+Slurry volume and corresponding resin masses are shown below. 
+ 
+ 
+ 
+Table S1. Dry Resin Weights and Corresponding Slurry Volume 
+DGA 
+Watch Glass 
+Mass (g) 
+Watch Glass 
++ .5 mL 
+Slurry Mass 
+(g) 
+Watch Glass 
++ Dry Resin 
+Mass (g) 
+Dry Resin 
+Mass (g) 
+Corresponding 
+Volume for 100 
+mg Dry Resin 
+(mL) 
+TODGA 
+29.534 
+30.0497 
+29.5584 
+.02 
+2.94 
+TODGA 
+29.6256 
+30.1249 
+29.6393 
+.0137 
+TODGA 
+29.5330 
+30.0339 
+29.5503 
+.0173 
+DMDO 
+29.5422 
+30.0330 
+29.5678 
+.0256 
+1.88 

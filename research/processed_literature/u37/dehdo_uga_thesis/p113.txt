@@ -1,0 +1,100 @@
+Chapter 3 
+ 
+79 
+ 
+Table 3.8. Third phase formation in 0.1 M DEHDODGA-DHOA/n-dodecane at 298 K as 
+a function of [HNO3]ini. N-No third phase, T–Third phase. Organic to aqueous 
+phase=1:1. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+3.4.2. Third phase formation with neodymium 
+The LOC of Nd(III) in 0.1 M DGA/n-dodecane at various acidities are shown in table 
+3.9. It is observed that the LOC of Nd(III) decreases with increase of aqueous phase acidity, 
+and increases with increase of extractant concentration. At 3 M nitric acid medium, the LOC 
+of Nd(III) in 0.1 M DEHDODGA is 4.1 mM, whereas for 0.1 M TODGA/n-dodecane and 
+0.1 M TEHDGA/n-dodecane the LOC values are 6.4 and 2.6 mM respectively. Figure 3.5 
+shows the variation in the LOC of neodymium(III) with the concentration of 
+DEHDODGA/n-dodecane measured at different acidities. The LOC values increase with 
+increase in concentration of DEHDODGA and decrease with increase in nitric acid 
+concentration. For instance, at 1 M nitric acid, the LOC of neodymium(III) increases from 
+8 mM to 110 mM with the increase in the concentration of DEHDODGA from 0.1 M to 
+0.5 M, whereas the LOC in 0.5 M DEHDODGA decreases from 110 mM to 30 mM with 
+increase in the nitric acid concentration from 1 M to 3 M. This shows that nitric acid and 
+ 
+DEHDODGA/
+M 
+ 
+DHOA/
+M 
+Initial concentration of nitric acid /M 
+4 
+5 
+6 
+7 
+8 
+9 
+10 
+0.1 
+0 
+Up to 4 M there is no third phase 
+formation 
+N 
+T 
+T 
+T 
+T 
+T 
+0.1 
+0.16 
+N 
+T 
+T 
+T 
+T 
+T 
+0.1 
+0.20 
+N 
+N 
+T 
+T 
+T 
+T 
+0.1 
+0.33 
+N 
+N 
+T 
+T 
+T 
+T 
+0.1 
+0.5 
+N 
+N 
+N 
+T 
+T 
+T 
+0.1 
+0.7 
+N 
+N 
+N 
+N 
+T 
+T 
+0.1 
+1 
+N 
+N 
+N 
+N 
+N 
+T 

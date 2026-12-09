@@ -1,0 +1,7 @@
+﻿"ligand_combination_id","component_ligand_ids","component_mole_fractions","combination_type","note"
+"LC_EHEHPA_0_5_M_Cyanex_272_0_5_M_","L_EHEHPA;L_Cyanex_272","0.5;0.5","SYNERGISTIC","MARIS 原始字符串: EHEHPA (0.5 M) + Cyanex 272 (0.5 M)"
+"LC_HBTMPP_0_1_M_CMPO_0_01_M_ClO4_absent_","L_HBTMPP;L_CMPO","0.1;0.01","SYNERGISTIC","MARIS 原始字符串: HBTMPP (0.1 M) + CMPO (0.01 M) (ClO4 absent)"
+"LC_HBTMPP_0_1_M_MBDPO_0_01_M_ClO4_absent_","L_HBTMPP;L_MBDPO","0.1;0.01","SYNERGISTIC","MARIS 原始字符串: HBTMPP (0.1 M) + MBDPO (0.01 M) (ClO4 absent)"
+"LC_HBTMPP_0_1_M_TOPO_0_01_M_ClO4_absent_","L_HBTMPP;L_TOPO","0.1;0.01","SYNERGISTIC","MARIS 原始字符串: HBTMPP (0.1 M) + TOPO (0.01 M) (ClO4 absent)"
+"LC_EHEHPA_0_0236_M_DTPA_0_0003_M_","L_EHEHPA;L_DTPA","0.0236;0.0003","SYNERGISTIC","MARIS 原始字符串: EHEHPA (0.0236 M) + DTPA (0.0003 M)"
+"LC_D2EHPA_0_04_M_EHEHPA_0_06_M_","L_D2EHPA;L_EHEHPA","0.04;0.06","SYNERGISTIC","MARIS 原始字符串: D2EHPA (0.04 M) + EHEHPA (0.06 M)"

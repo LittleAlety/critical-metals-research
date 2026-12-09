@@ -1,0 +1,133 @@
+xi 
+ 
+3.4.4. Effect of diluent on third phase formation 
+ 
+                                    84 
+3.5. 
+ Nitric acid extraction by modified solvent  
+ 
+                                    85 
+3.6. 
+ Effect of phase modifier on the extraction of metal ions 
+                                    86 
+3.7. 
+ Stoichiometry of Am (III)-DEHDODGA 
+ 
+ 
+                                    89 
+3.8. 
+ Stripping studies 
+ 
+ 
+ 
+ 
+ 
+                                    90 
+3.9. 
+ Studies on TODGA and TEHDGA mixture  
+ 
+                                    92 
+3.10. Conclusions  
+ 
+ 
+ 
+ 
+ 
+                                    95 
+ 
+CHAPTER 4- Tuning the diglycolamides for actinide separation 
+ 
+4.1. 
+ Introduction  
+ 
+ 
+ 
+ 
+ 
+ 
+                         97 
+4.2. 
+ Basicity of UDGAs  
+ 
+ 
+ 
+                                                 99 
+4.3. 
+ Extraction of trivalent metal ions by UDGAs  
+ 
+ 
+                        100 
+4.4. 
+ Extraction stoichiometry of Am(III)-UDGA  
+  
+                                    104 
+4.5. 
+ Strontium extraction by UDGAs 
+ 
+ 
+ 
+ 
+                        105 
+4.6. 
+ Third phase formation behavior of UDGAs  
+ 
+ 
+                        107 
+4.7. 
+ Extraction studies using 0.1 M D3DODGA/n-dodecane 
+ 
+                        110 
+ 
+4.7.1. Trivalent metal ion extraction   
+ 
+ 
+ 
+                        111 
+ 
+4.7.2. Extraction of Zr(IV) 
+ 
+ 
+ 
+ 
+ 
+                        113 
+ 
+4.7.3. Extraction of divalent metal ions  
+ 
+ 
+ 
+                        115 
+ 
+4.7.4. Extraction of hexavalent metal ions by D3DODGA 
+ 
+                        116 
+4.8. 
+ Extraction of metal ions from simulated HLLW 
+ 
+ 
+                        117 
+4.9. 
+ Extraction of metal ions in modifier-free UDGAs  
+ 
+                        121 
+4.9.1. Trivalent metal ion extraction  
+ 
+ 
+ 
+                        121 
+4.10.  Extraction stoichiometry  
+ 
+ 
+ 
+ 
+ 
+                        123 
+4.11.  Strontium extraction  
+ 
+ 
+ 
+ 
+ 
+                        124 
+4.12.  Third phase formation behavior of UDGAs with dodecyl group 
+                        126 

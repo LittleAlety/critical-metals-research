@@ -1,0 +1,42 @@
+Chapter 4 
+101 
+ 
+systems. A DAm(III) of > 300 is obtained in all the cases when the concentration of nitric acid 
+is in the case of 4-7 M. High DAm(III) at 3-4 M nitric acid, and low D at low nitric acid 
+concentrations are desirable properties for efficient extraction from HLLW and recovery of 
+trivalent actinides respectively.  
+Figure 4.2. Variation in the DAm(III) with concentration of nitric acid in various DGAs at 
+298 K. Organic phase: 0.1 M DGA/n-dodecane. Aqueous phase: [HNO3] spiked with 
+241Am tracer. 
+ 
+The DAm(III) in 0.1 M DHDODGA/n-dodecane could not be measured above 4 M nitric 
+acid due to third phase formation. It is interesting to observe from figure 4.2, that the DAm(III) 
+decreases in the order DHDODGA> D2DODGA> D3DODGA. The reduction in the D of 
+metal ions with increase in the alkyl chain length attached amidic nitrogen atom of DGA was 
+reported earlier [41]. The present results are in good agreement with the literature. The 
+DAm(III) in 0.1 M TODGA/n-dodecane is comparable with the D obtained in the present 
+UDGAs. Figure 4.3 shows the DEu(III) as a function of equilibrium concentration of nitric acid 
+0.0
+0.5
+1.0
+1.5
+2.0
+2.5
+3.0
+1E-4
+1E-3
+0.01
+0.1
+1
+10
+100
+1000
+DAm(III) is >300 at [HNO3] >4 M
+DAm(III)
+[HNO3]eq/ M
+ DHDODGA
+ TODGA[43]
+ D
+2DODGA
+ D
+3DODGA

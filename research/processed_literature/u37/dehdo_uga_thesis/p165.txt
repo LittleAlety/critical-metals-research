@@ -1,0 +1,51 @@
+Chapter 4 
+131 
+ 
+D3DEHDGA/n-dodecane than that in 0.1 M TODGA. Nevertheless, the DSr(II)s are not 
+insignificant so as to be rejected into aqueous phase during minor actinide separation. 
+In contraction to the high extraction behavior of trivalent actinides and lanthanides, 
+the DRu(III) is quite low. It is interesting to note that the extraction of Sb(III), Cs(I) are  less 
+than 10-3 at all the acidities. The reasons for the poor extraction of these metal ions are 
+explained in the section 4.6.3. In this context, the extraction behaviour of U(VI) in 0.1 M 
+D3DEHDGA/n-dodecane from nitric acid medium was studied and the results are shown in 
+figure 4.19. It is observed that the DU(VI) increased with increase in equilibrium concentration 
+of nitric acid. However, the Ds observed for U(VI) are quite lower than that of observed for 
+An(III) and Ln(III). A similar trend was also observed in the other DGAs studied in the 
+literature.  
+Figure 4.19. Variation in the D of some metal ions with equilibrium concentration of 
+nitric 
+acid 
+in 
+the 
+aqueous 
+phase 
+at 
+298 
+K. 
+Organic 
+phase: 
+0.1 M 
+D3DEHDGA/n-dodecane. Aqueous phase: Nitric acid spiked with either (85+89)Sr, 133Ba, 
+106Ru, 233U tracer. Organic to aqueous phase ratio=1:1. 
+ 
+0
+1
+2
+3
+4
+0
+1
+2
+3
+4
+5
+6
+7
+8
+DM
+[HNO3]eq/ M
+ U(VI)
+ TODGA, Sr(II)
+ Sr(II)
+ Ba(II)
+ Ru(III)

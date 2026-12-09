@@ -1,0 +1,28 @@
+Chapter 2 
+42 
+ 
+spectrometer provides a resolution of 0.015 nm with a polyscan facility of ± 2 nm. RF 
+generator of 40.68 MHz with a maximum output power of 1550 W was used for plasma 
+generation. Samples were injected by the in-built peristaltic pump with the flow rate of 
+1mL/min. The emission lines chosen for the given metal analysis were the most sensitive 
+lines having no interference from other elements in the group. 
+ 
+2.2.13. Electronic single pan balance 
+A calibrated electronic single pan balance with a sensitivity of 0.01 mg was used to 
+weigh chemicals and solutions. 
+ 
+2.2.14. Thin Layer Chromatrography 
+Thin-Layer Chromatography (TLC) of reactants and reaction mixture during and after 
+reaction were performed using TLC Aluminum Silica-gel 60 F254 Sheets (Merck) cut into 
+small pieces of approx. 4 × 10 cm size. Fine capillaries were used to spot the compounds or 
+reaction mixture and the TLC was performed in solvent containing 15-30 % of ethyl acetate 
+in petroleum ether or hexane. The sheets were subsequently air-dried and placed in an iodine 
+chamber for spot visualization.  
+ 
+2.3. Methods  
+2.3.1. Preparation of scintillation Cocktail  
+The scintillation cocktail is composed of a mixture of solvents and solutes. The 
+solvents act as a medium for absorbing the energy of the nuclear radiation and for dissolving 
+the sample. The solutes act as an efficient source of photons after accepting energy from the 
+excited solvent molecules. Generally, dioxane based cocktail is used for counting both 
+aqueous and organic solution [98]. Dioxane, the primary solvent was refluxed over NaOH for 

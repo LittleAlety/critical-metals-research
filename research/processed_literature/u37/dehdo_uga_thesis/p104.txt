@@ -1,0 +1,30 @@
+Chapter 3 
+ 
+70 
+ 
+M in n-dodecane. Therefore, the metal ion extraction behavior was studied by employing 
+0.03 M DEHDODGA in n-dodecane and the results are discussed below. 
+ The extraction behavior of some trivalent metal ions, and Pu(IV) was studied in 
+0.03 M DEHDODGA as a function of concentration of nitric acid in the aqueous phase and 
+the results are given in table 3.3. The distribution ratios of An(III) and Ln(III) increase with 
+increase of concentration of nitric acid in the aqueous phase and exceeds a value of 300 at 
+higher acidities. These extraordinary high D values observed for Ln(III) and An(III) in DGA 
+class of extractants was attributed to the formation of reverse micellar aggregates of 
+appropriate cavity at higher acidities (> 0.7 M HNO3) [58-62]. It is interesting to note that the 
+D values of these metal ions increased in the order of Pu(III) < Am(III) < Eu(III), which is 
+the increasing order of ionic potential (charge to radius ratio (z/r)) for these metal ions (ionic 
+radii of Pu(III) = 0.1 nm, Am(III)=0.099 nm, Eu(III)= 0.095 nm[104]. Among the actinide 
+ions studied, the extraction of tetravalent plutonium is much higher. Moreover, a third phase 
+was observed in the case of Pu(IV) extraction from 7 M nitric acid medium. The extraction of 
+Cs(I) by 0.03 M DEHDODGA/n-dodecane was negligible at all acidities studied and 
+therefore, it is not included in the table 3.3. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 

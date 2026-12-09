@@ -1,0 +1,34 @@
+Chapter 4 
+114 
+ 
+may pose some complications during stripping and in the subsequent Ln(III)-An(III) 
+separations.  
+Therefore, the study indicates the need for developing procedures for suppressing the 
+extraction of Zr(IV), without affecting the extraction of trivalent actinides. However, such 
+procedures are already reported for some of the symmetrical DGAs [79, 56]. The extraction 
+of Se(IV), Sn(IV) was negligible. This behavior again attributed to the incompatible sizes of 
+ions. It should be noted that the Ds observed for Zr(IV) is higher than the D of trivalent metal 
+ions. Thus, the extraction of undesirable radioactive fission products, such as 95Zr(IV) and 
+90Y(III) precautions steps to be taken in handling the loaded organic phase. However, 
+complete extraction of Zr(IV) and Y(III) is a common observation in diglycolamide systems 
+reported so far [50].   
+ 
+Figure 4.8. Variation in the DZr(IV) with nitric acid concentration in the aqueous phase at 
+298 K. Organic phase: 0.1 M D3DODGA/n-dodecane. Aqueous phase: Nitric acid 
+containing Zr(IV). Organic to aqueous phase ratio= 1:1. 
+ 
+0.0
+0.5
+1.0
+1.5
+2.0
+2.5
+3.0
+0.1
+1
+10
+100
+1000
+DZr(IV)
+[HNO3]eq/ M
+ Zr(IV)

@@ -1,0 +1,29 @@
+Chapter 6 
+158 
+ 
+Evaluation of radiation stability of unsymmetrical diglycolamides 
+6.1. Introduction 
+Diglycolamides (DGAs) are emerging as promising reagents for the separation of 
+trivalent minor actinides from high level liquid waste (HLLW) arising from aqueous 
+reprocessing of spent nuclear fuel [46]. The tunable nature of unsymmetrical diglycolamides 
+(UDGAs) offer additional advantage in obtaining desired physico-chemical and extraction 
+properties. In this context several UDGAs have been developed and evaluated for trivalent 
+actinide partitioning from nitric acid medium in the present study. Radiation stability is 
+another important requirement that needs to be evaluated while proposing for actinide 
+partitioning. The solvent systems employed for the extraction of radioactive metal ions such 
+as minor actinides will be exposed to the high amount of α, β, and γ-radiation. The energy 
+associated with various radiations either partially or fully is deposited on the solvent 
+molecules during the extraction, resulting in adverse effects to varying extents depending on 
+the type of radiation, and duration of exposure. These effects include the rupture of chemical 
+bonds present in the solvent molecules.  
+Cleavage of chemical bonds in the solvent results in the formation of chemically 
+active species such as free radicals and ions. Some of these species may recombine or react 
+with other surrounding species result in the formation of neutral molecules. The chemically 
+active species which are produced as a result of interaction of high energy radiation with 
+solvent molecules are collectively called as degradation products. The presence and 
+formation of these degradation products alter the physico-chemical and solvent extraction 
+properties of the solvent to a significant extent. The degradation products present in organic 
+phase may interfere in the complex formation of extractants with the metal ions. Therefore, 
+the extraction and stripping behavior of actinide metal ions may vary under the exposure. The 
+degradation of solvent not only reduces the extraction efficiency, but also alters the 
+separation factors to be achieved. Thus, the re-usability of solvent strongly depends on its 

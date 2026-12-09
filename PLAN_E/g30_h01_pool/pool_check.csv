@@ -1,0 +1,13 @@
+﻿no,abbrev,arm1,arm2,arm1_C,arm2_C,delta,gamma,SF_Sm_La,SF_Nd_Pr,D_La,D_Nd,system
+1,TODGA,n-octyl,n-octyl,8,8,0.0000,0,90,2.5,0.000,0.850,Stamberga2020
+2,TEHDGA,2-ethylhexyl,2-ethylhexyl,8,8,0.0000,0,2,1.1,0.040,0.080,Stamberga2020
+3,DMDODGA,methyl,n-octyl,1,8,0.7778,1,63,2.8,4.130,482.000,Stamberga2020
+4,,methyl,2-ethylhexyl,1,8,0.7778,1,56,2.5,0.700,11.700,Stamberga2020
+5,,methyl,4-butyldecyl,1,14,0.8667,1,20,1.0,0.140,0.600,Stamberga2020
+7,,ethyl,n-octyl,2,8,0.6000,1,85,2.1,0.730,10.400,Stamberga2020
+8,,propyl,n-octyl,3,8,0.4545,1,114,2.1,0.340,5.860,Stamberga2020
+9,,"n-octyl,methyl","n-octyl,methyl",9,9,0.0000,0,22,3.2,3.690,0.200,Stamberga2020
+10,,n-octyl,"n-octyl,methyl",8,9,0.0588,1,69,1.8,0.340,3.610,Stamberga2020
+11,,2-methyldec-2a-nyl,,11,0,1.0000,1,11,1.2,1.930,5.560,Stamberga2020
+12,,n-octyl,n-decyl,8,10,0.1111,1,146,2.7,0.080,1.440,Stamberga2020
+14,,n-octyl,4-butyldecyl,8,14,0.2727,1,211,3.1,0.000,0.100,Stamberga2020

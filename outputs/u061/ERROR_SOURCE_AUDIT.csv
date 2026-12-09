@@ -1,0 +1,13 @@
+item,value,source_or_formula,status,note
+7.9 kJ/mol 数值,7.9,from U058 U058_VERDICT.json,PRESENT,U058 total_error_kJ_per_mol
+7.9 的量定义,UNKNOWN,U058 未说明,UNKNOWN,标准差/RMSE/上界/经验估计/组合误差 未区分
+7.9 的来源文献,UNKNOWN,U058 未给引用,UNKNOWN,无法追溯原始文献
+7.9 可否当 1sigma 用,NO,不能,REFUTED,量定义未知时不可假定为标准差
+6.3 kJ/mol 数值,6.3,U058 (wB97X-D/COSMO-RS),PRESENT,同上，量定义亦未知
+delta_lnK (7.9),3.1868,7.9/RT,DERIVED,"RT=2.478957 kJ/mol, T=298.15K"
+delta_lnK (6.3),2.5414,6.3/RT,DERIVED,
+rho threshold if 1sigma,0.9508,rho*=1-1/(2*sigma^2),DERIVED,"解析 0.950767, 数值求根 0.950767281250"
+rho threshold if 2sigma bound,0.8031,"same formula, sigma=3.95",DERIVED,
+rho threshold if 3sigma bound,0.5569,"same formula, sigma=2.63",DERIVED,
+相对 vs 绝对的临界 rho,0.5,sigma(Delta)/sigma = sqrt(2(1-rho)),DERIVED,rho=0 时相对误差是绝对的 1.4142 倍
+实测 rho,NOT_IDENTIFIABLE,无配对基准数据,NOT_IDENTIFIABLE,需同方法同配体多金属的实验 K 与计算 K 配对

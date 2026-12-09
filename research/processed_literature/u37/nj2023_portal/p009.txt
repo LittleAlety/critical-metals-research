@@ -1,0 +1,148 @@
+4626 | New J. Chem., 2023, 47, 4619–4627
+This journal is © The Royal Society of Chemistry and the Centre National de la Recherche Scientifique 2023
+0.01 and 100 exhibit an uncertainty of 5%, while lower/higher
+values exhibit larger uncertainties, yet they represent the com-
+plexing trend of the ligands. Mass balances were calculated as
+the sum of aqueous and organic concentrations divided by the
+initial concentration.
+Conflicts of interest
+There are no conflicts to declare.
+Acknowledgements
+Funding for this research was provided by the German Federal
+Ministry for the Environment, Nature Conservation, Nuclear
+Safety and Consumer Protection (BMUV), project SEPAM
+(02E11921A).
+References
+1 A. Wilden, G. Modolo, P. Kaufholz, F. Sadowski, S. Lange,
+M. Sypula, D. Magnusson, U. Mu¨llich, A. Geist and
+D. Bosbach, Solvent Extr. Ion Exch., 2015, 33, 91–108.
+2 C. Wagner, U. Mu¨llich, A. Geist and P. J. Panak, Solvent Extr.
+Ion Exch., 2016, 34, 103–113.
+3 M. Miguirditchian, L. Chareyre, X. Heres, C. Hill, P. Baron
+and M. Masson, Global, 2007, Advanced Nuclear Fuel Cycles
+and Systems, Boise, ID, United States, 2007.
+4 R. Malmbeck, M. Carrott, B. Christiansen, A. Geist, X. He´re`s,
+D. Magnusson, G. Modolo, C. Sorel, R. Taylor and A. Wilden,
+Sustainable Nuclear Energy Conference, Manchester, UK,
+2014.
+5 M. Carrott, K. Bell, J. Brown, A. Geist, C. Gregson, X. He`res,
+C. Maher, R. Malmbeck, C. Mason, G. Modolo, U. Mu¨llich,
+M. Sarsfield, A. Wilden and R. Taylor, Solvent Extr. Ion Exch.,
+2014, 32, 447–467.
+6 A. Geist, J.-M. Adnet, S. Bourg, C. Ekberg, H. Gala´n,
+P. Guilbaud, M. Miguirditchian, G. Modolo, C. Rhodes
+and R. Taylor, Sep. Sci. Technol., 2021, 56, 1866–1881.
+7 T. L. Authen, J.-M. Adnet, S. Bourg, M. Carrott, C. Ekberg,
+H.
+Gala´n,
+A.
+Geist,
+P.
+Guilbaud,
+M.
+Miguirditchian,
+G. Modolo, C. Rhodes, A. Wilden and R. Taylor, Sep. Sci.
+Technol., 2022, 57, 1724–1744.
+8 E. M. Gonza´lez-Romero, Nucl. Eng. Des., 2011, 241, 3436–3444.
+9 T. Kooyman, Ann. Nucl. Energy, 2021, 157, 7.
+10 OECD-NEA, Strategies and Considerations for the Back End of
+the
+Fuel
+Cycle,
+OECD
+Nuclear
+Energy
+Agency
+(NEA),
+Boulogne-Billancourt, France, 2021.
+11 Ion Exchange and Solvent Extraction: Changing the Landscape
+in Solvent Extraction, ed. B. A. Moyer, CRC Press, Taylor &
+Francis Group, Boca Raton, Fl, USA, 2020.
+12 OECD-NEA, Potential Benefits and Impacts of Advanced
+Nuclear Fuel Cycles with Actinide Partitioning and Transmuta-
+tion, Report NEA No. 6894, OECD, Nuclear Energy Agency
+(NEA), 2011.
+13 Y. Sasaki, Y. Sugo, S. Suzuki and S. Tachimori, Solvent Extr.
+Ion Exch., 2001, 19, 91–103.
+14 P. J. Panak and A. Geist, Chem. Rev., 2013, 113, 1199–1236.
+15 P. Matveev, P. K. Mohapatra, S. N. Kalmykov and V. Petrov,
+Solvent Extr. Ion Exch., 2021, 39, 679–713.
+16 M.
+Iqbal,
+J.
+Huskens,
+W.
+Verboom,
+M.
+Sypula
+and
+G. Modolo, Supramol. Chem., 2010, 22, 827–837.
+17 S. A. Ansari, P. Pathak, P. K. Mohapatra and V. K.
+Manchanda, Chem. Rev., 2012, 112, 1751–1772.
+18 Y. Y. Liu, C. Zhao, Z. B. Liu, S. Liu, Y. Zhou, C. S. Jiao,
+M. Zhang, Y. Gao, H. He and S. W. Zhang, RSC Adv., 2022,
+12, 790–797.
+19 S. A. Ansari, P. N. Pathak, V. K. Manchanda, M. Husain,
+A. K. Prasad and V. S. Parmar, Solvent Extr. Ion Exch., 2005,
+23, 463–479.
+20 J. Brown, F. McLachlan, M. J. Sarsfield, R. J. Taylor,
+G. Modolo and A. Wilden, Solvent Extr. Ion Exch., 2012, 30,
+127–141.
+21 H. Gala´n, C. A. Zarzana, A. Wilden, A. Nu´n˜ez, H. Schmidt,
+R. J. M. Egberink, A. Leoncini, J. Cobos, W. Verboom,
+G. Modolo, G. S. Groenewold and B. J. Mincher, Dalton
+Trans., 2015, 44, 18049–18056.
+22 V. Hubscher-Bruder, V. Mogilireddy, S. Michel, A. Leoncini,
+J. Huskens, W. Verboom, H. Gala´n, A. Nu´n˜ez, J. Cobos Sabate,
+G. Modolo, A. Wilden, H. Schmidt, M.-C. Charbonnel,
+P. Guilbaud and N. Boubals, New J. Chem., 2017, 41,
+13700–13711.
+23 A. Wilden, P. M. Kowalski, L. Klaß, B. Kraus, F. Kreft,
+G.
+Modolo,
+Y. Li,
+J.
+Rothe,
+K.
+Dardenne,
+A. Geist,
+A. Leoncini, J. Huskens and W. Verboom, Chem. – Eur. J.,
+2019, 25, 5507–5513.
+24 B. Verlinden, K. Van Hecke, A. Wilden, M. Hupert,
+B. Santiago-Schu¨bel, R. J. M. Egberink, W. Verboom,
+P. M. Kowalski, G. Modolo, M. Verwerft, K. Binnemans
+and T. Cardinaels, RSC Adv., 2022, 12, 12416–12426.
+25 B. Verlinden, A. Wilden, K. Van Hecke, R. J. M. Egberink,
+J. Huskens, W. Verboom, M. Hupert, P. Wessling, A. Geist,
+P.
+J.
+Panak,
+R.
+Hermans,
+M.
+Verwerft,
+G.
+Modolo,
+K. Binnemans and T. Cardinaels, Solvent Extr. Ion Exch.,
+2023, 41, 59–87.
+26 A. H. Bond, R. Chiarizia, V. J. Huber, M. L. Dietz,
+A. W. Herlinger and B. P. Hay, Anal. Chem., 1999, 71,
+2757–2765.
+27 A. M. Costero, J. P. Villarroya, S. Gil, M. J. Aurell and
+M. C. R. de Arellano, Tetrahedron, 2002, 58, 6729–6734.
+28 Y. Lin, J. Espinas, S. Pellet-Rostaing, A. Favre-Reguillon and
+M. Lemaire, New J. Chem., 2010, 34, 388–390.
+29 F. L. Guerra Gomez, T. Uehara, T. Rokugawa, Y. Higaki,
+H. Suzuki, H. Hanaoka, H. Akizawa and Y. Arano, Bioconju-
+gate Chem., 2012, 23, 2229–2238.
+30 N. Felines, G. Arrachart, F. Giusti, A. Beillard, C. Marie and
+S. Pellet-Rostaing, New J. Chem., 2021, 45, 12798–12801.
+31 P. Wessling, M. Trumm, T. Sittel, A. Geist and P. J. Panak,
+Radiochim. Acta, 2022, 110, 291–300.
+32 A. Leoncini, J. Huskens and W. Verboom, Synlett, 2016,
+2463–2466.
+Paper
+NJC
+Open Access Article. Published on 12 January 2023. Downloaded on 1/22/2024 11:06:14 AM. 
+This article is licensed under a Creative Commons Attribution 3.0 Unported Licence.
+View Article Online

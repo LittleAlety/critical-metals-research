@@ -1,0 +1,31 @@
+{
+  "ref_no": "R12",
+  "doi": "10.1038/s42004-025-01668-y",
+  "title": "Exploiting the coordination chemistry of high-valent americium for actinide/lanthanide separations",
+  "year": 2025,
+  "access_level": "OA",
+  "fulltext_source": "Europe PMC fullTextXML",
+  "fulltext_chars": 181118,
+  "has_si": true,
+  "si_status": "NOT_ATTEMPTED",
+  "experiment_type": "REVIEW",
+  "ligands": [],
+  "metals": ["Am", "Cm", "Ln"],
+  "conditions": {},
+  "records": [],
+  "records_count": 0,
+  "reported_form": "SF",
+  "derived_only": false,
+  "derived_note": null,
+  "figure_or_table": null,
+  "page": "260",
+  "second_agent_checked": false,
+  "confidence": "LOW",
+  "uncertainty": "Review article on americium oxidation chemistry. Not a primary data source. Mentions separation factors (SF) from cited literature but does not report original per-metal D values.",
+  "extraction_problems": [
+    "Review article, not primary research",
+    "No original D values reported",
+    "Focuses on Am oxidation/redox chemistry, not lanthanide extraction"
+  ],
+  "notes": "Not suitable for P04 D/logD extraction. Useful for C218 T2 context (Am/Ln separation) but no primary data."
+}

@@ -1,0 +1,111 @@
+Chapter 3 
+ 
+72 
+ 
+maximum value of ~5 at 3 M nitric acid followed by a decrease. Table 3.4 also shows the 
+separation factor of americium over strontium (SF=DAm/DSr) achieved in DEHDODGA. It is 
+observed that SF increases continuously with increase of nitric acid concentration in case of 
+0.03 M DEHDODGA/n-dodecane. A separation factor of 300 to 500 is achieved during the 
+extraction from 3, and 4 M nitric acids respectively in 0.03 M DEHDODGA/n-dodecane.  
+Table 3.4. Variation in the DAm(III) and DSr(II), and their separation factors (SF) with 
+DEHDODGA concentration at various nitric acid concentrations.  T = 298 K, SF= 
+DAm/DSr. Organic to aqueous phase ratio= 1:1. 
+However, 
+the 
+SF 
+decreased 
+to 
+< 
+100 
+when 
+the 
+concentration 
+of 
+DEHDODGA/n-dodecane increased to 0.1 M at 3 M nitric acid, indicating increase in Sr(II) 
+[HNO3]eq 
+/
+M 
+D 
+ 
+ 
+Am(III) 
+Sr(II) 
+SF 
+0.03 M 
+0.1 M 
+0.03 M 
+0.1 M 
+0.03 M 
+0.10 
+0.1 
+4 x 10-4 
+6 × 10-3 
+3.7 x 10-3 
+3.4 x 10-3 
+0.10 
+2 
+0.5 
+2.8 x 10-3 
+0.14 
+2.6 x 10-3 
+5 × 10-3 
+1.0 
+24 
+1 
+0.03 
+2.3 
+8 × 10-3 
+0.03 
+3.5 
+80 
+2 
+2.4 
+108 
+0.03 
+0.7 
+81 
+144 
+3 
+30.1 
+246 
+0.09 
+2.7 
+324 
+91 
+4 
+95 
+>300 
+0.18 
+3.6 
+520 
+>83 
+5 
+> 300 
+* 
+0.17 
+* 
+~1700 
+* 
+6 
+> 300 
+* 
+0.10 
+* 
+> 2000 
+* 
+7 
+> 300 
+* 
+0.04 
+* 
+> 6900 
+* 
+8 
+> 300 
+* 
+0.01 
+* 
+> 20000 
+* 
+* indicates the corresponding values are not determined due to third phase 
+formation with nitric acid. 

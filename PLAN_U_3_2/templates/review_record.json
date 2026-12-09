@@ -1,0 +1,13 @@
+{
+  "review_id": null,
+  "actual_model": null,
+  "baseline_commit": null,
+  "baseline_tree": null,
+  "computed_at": null,
+  "input_hashes": {},
+  "executed_commands": [],
+  "exit_codes": [],
+  "findings": [],
+  "verdict": "PENDING",
+  "supersedes": null
+}

@@ -1,0 +1,8 @@
+task_id,workpackage,agent_name,owner_role,status,priority,gate,output_dir,started_at,finished_at,evidence_grade,notes
+T-U059,U059 数学纠错与封存,agent1-cpfe-audit,Agent A,REVIEW,100,G59,outputs/u059,2026-12-08T11:39:02+08:00,,AGENT_DELIVERED,expected 6/6 ; lead_side 1
+T-U060,U060 集体响应与1970资料,agent5-data,Agent B,REVIEW,80,G60,outputs/u060,2026-12-08T11:39:02+08:00,,AGENT_DELIVERED,expected 7/7 ; lead_side 0
+T-U061,U061 差分自由能与误差结构,agent3-gibbs,Agent C,REVIEW,95,G61,outputs/u061,2026-12-08T11:39:02+08:00,,AGENT_DELIVERED,expected 8/8 ; lead_side 2
+T-U062,U062 多条件辨识与计算设计,agent4-identifiability,Agent D,REVIEW,95,G62,outputs/u062,2026-12-08T11:39:02+08:00,,AGENT_DELIVERED,expected 7/7 ; lead_side 2
+T-U063,U063 跨家族热力学统一,agent2-multistate,Agent E,REVIEW,85,G63,outputs/u063,2026-12-08T11:39:02+08:00,,AGENT_DELIVERED,expected 7/7 ; lead_side 0
+T-U064,U064 第一轮实证检验（条件启动）,agent6-molecular,Agent F,REVIEW,60,G64-R/E/I,outputs/u064,2026-12-08T11:39:02+08:00,,AGENT_DELIVERED,expected 5/5 ; lead_side 0
+T-REV,独立复核（冻结 commit 复核）,agent7-reviewer,Agent G,COMPLETE,90,G59..G64,outputs/u32/reviews,2026-12-08T11:39:02+08:00,,AGENT_DELIVERED,expected 1/1 ; lead_side 0

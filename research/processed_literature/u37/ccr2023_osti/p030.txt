@@ -1,0 +1,115 @@
+30 
+ 
+Similar observations for the coordination of TODGA to Eu3+ were observed with DMDPhDGA/chloroform in 
+1 
+contact with 5 M HNO3 and either La3+ or Lu3+. The C=O vibrational stretch red-shifted for both La3+ and Lu3+, 
+2 
+but a larger redshift was observed in the case of Lu3+ suggesting stronger Lu-O bonds with DMDPhDGA.[32] 
+3 
+These results are consistent with DLn as the chemical bond strength is closely related to the magnitude of DLn, 
+4 
+where stronger Ln-O bond strength is generally proportional to high magnitude of D.[61] However, this 
+5 
+correlation might not be a direct result of Ln-O bond lengths, as the soft-donor extractants provide a much less 
+6 
+obvious relationship between bonding properties and D values.[118] Further investigations into the coordination 
+7 
+environment of Ln3+ in the DMDPhDGA/chloroform system utilized UV-Visible spectroscopy for Ho3+ in 5 M 
+8 
+HNO3.[32] The coordination environment around Ho3+ in 5 M HNO3 is symmetrical as evident from the 
+9 
+symmetrical hypersensitive absorption band. Following extraction of Ho3+ by DMDPhDGA/chloroform, a 
+10 
+redshift was observed in this absorbance band, indicating a change in the Ho3+ inner-coordination sphere.[32] 
+11 
+This is likely the result of replacing the coordinating nitrate molecules with coordinating DMDPhDGA 
+12 
+molecules.  
+13 
+ 
+14 
+In dichloroethane, the Ln-DGA complex is independent of the nitrate source as is the case with 1-octanol. 
+15 
+However, in chloroform, there is a nitrate dependence similar to that observed in n-dodecane. This suggests that 
+16 
+the dielectric constant of the diluent plays a large role in the dependence of HNO3 and organic phase structure, 
+17 
+particularly outer-sphere hydrogen bonding. When the Ln-DGA complex and its outer-sphere polar anions are 
+18 
+properly solvated, as in the case with diluents having a high dielectric constant (e.g., 1-octanol and 
+19 
+dichloroethane), the diluents have a greater propensity to interact with the polar solutes creating minimal 
+20 
+dependence on HNO3. Decreasing the dielectric constant, as with chloroform and dodecane, a HNO3 dependence 
+21 
+is observed because the diluents cannot solvate the Ln-DGA complex as effectively allowing (DGA)∙(HNO3) 
+22 
+adducts to interact with the Ln-DGA complex. 
+23 
+ 
+24 
+2.4.3 
+Methanol 
+25 
+ 
+26 
+Supporting this hypothesis of the homoleptic 1:3 Ln:DGA complex with outer-sphere nitrate anions was 
+27 
+accomplished via UV-Vis spectrophotometric titrations of varying the DGA alkyl chain lengths. A solution of  
+28 
+0.01 M Nd3+ with 0.06 M ionic strength of tetramethyl ammonium nitrate (TMAN) was titrated with specific 
+29 
+DGAs of interest, (tetramethyl diglycolamide) TMDGA, TPDGA, THDGA, TODGA, TDdDGA, 
+30 
+T2EHDGA/MeOH. The stability constants were fit and calculated, as shown in Table 4.[99] A 1:1 Nd:DGA 
+31 
+complex was observed only in the case of TMDGA, with the remaining derivatives forming 1:2 and 1:3 
+32 
+complexes. The exception to this was T2EHDGA which only formed a 1:2 complex. 
+33 
+ 
+34 
+Table 4. Stability constants for [Nd(DGA)1-3]3+
+complexes in MeOH/TMAN. [99] 
+ 
+DGA
+Log C101 
+Log C 102 
+Log C 103 
+TMDGA
+3.46
+6.66
+9.4
+TPDGA
+9.59
+12.92
+THDGA
+8.17
+11.53
+TODGA
+7.78
+10.32
+T2EHDGA
+7.04
+ 
+35 
+Under these conditions, increasing the length of the alkyl chain decreases the stability constants with Nd3+. A 
+36 
+decrease in stability constants indicates weaker interactions between Nd3+ and DGA. Although this experiment 
+37 
+used methanol as a diluent instead of n-alkanes, the reduced stability constants for Nd:DGA complexes with 
+38 
+longer alkyl DGA derivatives is correlated with the extractability of DGAs. As the dielectric constant for 
+39 
+methanol is high (32.7), this suggests that the Nd-DGA complex is efficiently solvated preventing the formation 
+40 
+of aggregates, supporting typical M:L speciation (1:1, 1:2, and 1:3 complexes) as mentioned in Table 4. The 
+41 
+DGAs that form weaker Nd:DGA complexes have lower observed distribution coefficients. This is consistent 
+42 
+with the trend in 1H-NMR data obtained for Eu3+ in kerosene with 30 vol% 1-octanol, where the shorter DGAs 
+43 
+have larger chemical shifts and larger distribution coefficients.  
+44 
+ 
+45 

@@ -1,0 +1,27 @@
+Chapter 3 
+92 
+ 
+trivalent actinide-lanthanide separation by phosphorus based extractants from aqueous 
+complexes (TALSPEAK) process, developed for Ln-An separation, DTPA is used for the 
+retention of trivalent actinides in aqueous phase [75]. Therefore, it is desirable to use DTPA 
+for recovery of the metal ions from the loaded organic phase. Citric acid was added to keep 
+pH constant and it may also act as complexing agent for trivalent metal ions. Addition of CA 
+and DTPA played a crucial role in eliminating crud formation during the stripping. The 
+stripping formulation was developed using DTPA and CA and optimized to 0.01 M DTPA-
+0.5 M CA at pH 3. The back extraction of metal ions was carried out from the loaded organic 
+phase using this stripping formulation in several contacts and the results are shown in figure 
+3.11. It is observed that the stripping of metal ions increases with increase in the number of 
+contacts. In 4-5 contacts, complete stripping of metal ion is achieved without leading to any 
+crud-formation. 
+ 
+3.9. Studies on TODGA and TEHDGA mixture 
+The studies with unsymmetrical diglycolamide, DEHDODGA, indicate that majority 
+of its properties are in between to the properties of TODGA and TEHDGA. Since the 
+structure of DEHDODGA resembles the combination of TODGA and TEHDGA structures, 
+its properties are also expected to be similar to that of combination of TODGA and 
+TEHDGA. It is quite likely that the property of DEHDODGA can be obtained by mixing 
+both TODGA and TEHDGA in the solvent system. Therefore, it is interesting to study and 
+compare the extraction properties of 0.05 M TODGA+0.05 M TEHDGA/n-dodecane with 
+that of 0.1 M DEHDODGA. Figure 3.12 shows the DAm(III) and DEu(III) as a function of 
+equilibrium concentration of nitric acid in the aqueous phase in 0.05 M TODGA + 0.05 M 
+TEHDGA in n-dodecane at 298 K. It is interesting to note that the DAm(III) increases with 

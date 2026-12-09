@@ -1,0 +1,88 @@
+Chapter 4 
+120 
+ 
+PART B-Tuning the DGAs with dodecyl groups 
+The present studies with D3DODGA, and the studies with TDdDGA by Sasaki et al. 
+[67] indicated that the presence of dodecyl groups on amidic nitrogen atom prevent the third 
+phase formation during the extraction. To improve the extraction properties of 
+diglycolamides further, the present study deals with the synthesis of various UDGA with 
+dodecyl groups attached to one amidic nitrogen atom, and the alkyl groups at the other amidic 
+nitrogen atom are varied from n-butyl to n-decyl moiety. Depending upon the nature of alkyl 
+group varied, the UDGAs were designed as N,N-di-butyl-N’,N’-di-dodecyl-3-oxapentane-1,5-
+diamide 
+(DBD3DGA), 
+N,N-di-dodecyl-N’,N’-di-hexyl-3-oxapentane-1,5-diamide 
+(D3DHDGA), N,N-di-decyl-N’,N’-di-dodecyl-3-oxapentane-1,5-diamide (D2D3DGA). The 
+extraction behavior of Am(III), Eu(III), and Sr(II) from nitric acid medium in a solution of 
+these UDGAs in n-dodecane was studied as a function of various parameters. The third phase 
+formation of nitric acid, and Nd(III) in 0.1 M UDGA/n-dodecane was a studied as function of 
+nitric acid concentration. 
+Table 4.8. The structures and names of the UDGAs 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+S.No. 
+Name 
+Structure 
+1. 
+N,N-di-butyl-N’,N’-di-dodecyl-3-
+oxapentane-1,5-diamide 
+or 
+di-
+dodecyl-di-butyl- diglycolamide 
+ 
+2. 
+N,N-di-dodecyl-N’,N’-di-hexyl-3-
+oxapentane-1,5-diamide 
+or 
+di-
+dodecyl-di-hexyl- diglycolamide 
+ 
+3. 
+N,N-di-decyl-N’,N’-di-dodecyl-3-
+oxapentane-1,5-diamide 
+or 
+di-
+decyl-di-dodecyl- diglycolamide 
+ 
+DBD
+3DGA
+O
+N
+N
+O
+O
+H9C4
+H9C4
+C12H25
+C12H25
+D
+3DHDGA
+O
+N
+N
+O
+O
+H13C6
+H13C6
+C12H25
+C12H25
+D
+2D
+3DGA
+O
+N
+N
+O
+O
+H21C10
+H21C10
+C12H25
+C12H25

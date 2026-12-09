@@ -1,0 +1,29 @@
+Chapter 4 
+128 
+ 
+Thus, our studies revealed that the present UDGAs containing dodecyl groups on one 
+amidic nitrogen atom do not form third phase during the extraction of trivalent metal ions 
+from HLLW and therefore, do not need any phase modifier (modifier-free UDGAs). 
+ 
+It was reported that the presence of branching in alkyl groups attached to amidic 
+nitrogen atom suppresses the undesirable metal ions [52]. Our studies with UDGAs indicated 
+that the presence of dodecyl groups on amidic nitrogen atom prevents the third phase 
+formation during the extraction of trivalent actinides from simulated HLLW. In this context, 
+the present study also involves the synthesis evaluation of a new UDGA, containing dodecyl 
+group on one amidic nitrogen atom and 2-ethylhexyl group on the other nitrogen. The 
+structure of the new UDGA, N,N-di-dodecyl-N’,N’-di-2-ethylhexyl-3-oxapentane-1,5-
+diamide (D3DEHDGA) is shown in figure 4.16. 
+ 
+Figure 4.16. The structure of D3DEHDGA 
+ 
+4.13. D3DEHDGA for actinide partitioning 
+4.13.1. Trivalent metal ion extraction by D3DEHDGA  
+Figure 4.17 shows the extraction behavior of Am(III) and Eu(III) in 0.1 M 
+D3DEHDGA/n-dodecane as a function of equilibrium concentration of nitric acid in the 
+aqueous phase at 298 K. It is observed that the D of these metal ions increases with increase 
+in the concentration of nitric acid. The DAm(III) and DEu(III) are > 300 at nitric acid 
+N
+O
+N
+O
+O

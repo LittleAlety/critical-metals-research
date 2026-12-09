@@ -1,0 +1,20 @@
+Accepted Manuscript
+ 
+8 
+TPDGA, TBDGA, TADGA, THDGA, and TODGA are liquids, and that TDDGA and TDdDGA 
+are solids at ambient temperature. TMDGA, DMDPDGA, and TPhDGA deviate from this trend, 
+exhibiting unexpected miscibility properties. The two DGA derivatives containing phenyl groups, 
+DMDPDGA and TPhDGA, are notably insoluble in both water and n-dodecane, likely attributable 
+to the presence of the π-electrons. TMDGA, containing the shortest alkyl groups and thus the most 
+compact DGA derivative in this study, likely exists in the solid state at room temperature as a 
+result of favorable lattice energy for the solid. The solubilities of DGA compounds in water are: 
+TMDGA and TEDGA, unlimited solubility; TPDGA, 57 mM; TBDGA, 2.3 mM; TADGA, 0.27 
+mM; THDGA, 0.11 mM; TODGA and TDDGA, 0.042 mM.[5] TDdDGA, TEHDGA, 
+DMDPDGA, and TPhDGA, have quite limited solubility in water.    
+  The dissolution of DGA derivatives in n-dodecane was confirmed by observation. After mixing 
+the solid samples (TMDGA, DMDPDGA, and TPhDGA) with n-dodecane using the protocol 
+described above, residual solid remains at the bottom of sample. These DGA compounds are 
+characterized as ‘less soluble’ in n-dodecane. For liquid samples of TEDGA and TPDGA, the 
+solvents after mixing become cloudy; these samples are also characterized as ‘less soluble’ in 
+n-dodecane. Other samples show a clear solution after mixing, indicating solubility n-dodecane. 
+Downloaded by [University of Nebraska, Lincoln] at 06:38 19 September 2015 

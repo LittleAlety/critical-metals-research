@@ -1,0 +1,63 @@
+Chapter 4 
+123 
+ 
+Table 4.9. The separation factor of Eu(III) over Am(III) as a function of concentration 
+of nitric acid in various 0.1 M UDGA/n-dodecane solutions at 298 K. Separation factor 
+= DEu(III)/DAm(III). 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+4.10. Extraction stoichiometry  
+The stoichiometry of metal-solvate was determined by slope analysis of the extraction 
+data as discussed in the section 4.4 for these modifier-free UDGAs. The variation in the D of 
+Am(III) with UDGA concentration in organic phase is shown in figure 4.13. In all the cases 
+the slope was found to vary from 2.8 to 2.9. This indicates that about three molecules of 
+UDGA are involved in the extraction of Am(III) from nitric acid medium. These results are 
+consistent with other DGAs and UDGAs reported. It is interesting to note that the majority of 
+DGAs form 1:3 complexes with Am(III) during extraction from 1 M nitric acid medium. The 
+DGAs containing alkyl chains lower than or equal to octyl, form 1:4 complexes with Am(III). 
+For example four molecules of TODGA and DHDODGA are involved in complexation with 
+Am(III).  
+ 
+ 
+ 
+[HNO3]/ 
+M 
+SF(DEu(III)/DAm(III)) 
+D3DBDGA D3DHDGA D3DODGA D3D2DGA 
+0.1 
+18.5 
+9.5 
+9.8 
+11.1 
+0.5 
+9.7 
+7.6 
+7.5 
+5.6 
+1 
+6.3 
+3.9 
+8.8 
+19.1 
+1.5 
+6.0 
+5.3 
+10 
+23.9 
+2 
+2.9 
+2.5 
+5.5 
+8.4 
+3 
+1.8 
+1.3 
+1.4 
+3.8 

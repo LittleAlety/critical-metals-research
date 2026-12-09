@@ -1,0 +1,32 @@
+{
+  "swami2018_file": "swami2018_numbers.csv",
+  "swami2018_rows": 7,
+  "swami_files": [
+    [
+      "swami2018_pm_table1_loc_cac.csv",
+      5
+    ],
+    [
+      "swami2018_numbers.csv",
+      7
+    ],
+    [
+      "swami2018_third_phase_observations.csv",
+      10
+    ],
+    [
+      "swami2018_qualitative_orders.csv",
+      5
+    ]
+  ],
+  "sasaki_monotone": true,
+  "swami2020_files": [
+    "swami2020_chainlength_aggregation.csv",
+    "swami2020_key_quotes.csv",
+    "swami2020_table2_LOC_CAC.csv",
+    "swami2020_chainlength_aggregation.csv",
+    "SWAMI2020_FINDINGS.md",
+    "swami2020_key_quotes.csv",
+    "SWAMI2020_LOC_CAC.md"
+  ]
+}

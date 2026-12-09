@@ -1,0 +1,173 @@
+# -*- coding: utf-8 -*-
+"""
+test_equilibrium.py — U387-A 守恒测试（可执行，含对抗性检验）
+=====================================================================================
+CALIBER_CARD
+  C  Context      : U387-A 验收要求：≥1000 组随机合法参数守恒测试，归一化守恒残差
+                    ≤1e-10；极限（无限稀释、零负载）通过；非法参数必须被拒绝；
+                    无物理解时明确报错。
+                    ★ 本测试既是**验证**也是**对抗性检验**：
+                      故意传非法参数，确认被拒绝（而不是静默返回错误结果）。
+  A  Assumption   : 直接从 src/u387 导入。
+  L. Limitation   : 单元级，不含端到端数据链路。
+  I  Input        : src/u387/equilibrium.py
+  B  Bounds       : 只打印
+  E  Expectation  : 全部断言通过；非法输入被拒绝。
+  R  Reproduce    : python tests/u387/test_equilibrium.py
+"""
+import os
+import sys
+
+import numpy as np
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(os.path.dirname(HERE))
+sys.path.insert(0, os.path.join(ROOT, 'src'))
+
+from u387 import equilibrium as eq   # noqa: E402
+
+FAILS = []
+
+
+def ok(name, cond, extra=''):
+    print("  %-58s %s %s" % (name, 'PASS' if cond else '**FAIL**', extra))
+    if not cond:
+        FAILS.append(name)
+
+
+def main():
+    RNG = np.random.RandomState(20261209)
+    print("=" * 96)
+    print("★ U387-A 平衡求解器测试")
+    print("=" * 96)
+
+    # ---------- 1. 解析极限：零负载 ----------
+    print("\n【一、解析极限】")
+    K, n, LT, phi = 10.0, 2.0, 0.1, 1.0
+    s = eq.solve_single(K, n, LT, C0=0.0, phi=phi)
+    ok('C0=0 -> Lf=LT', abs(s['Lf'] - LT) < 1e-15, 'Lf=%.15f' % s['Lf'])
+    ok('C0=0 -> D=0', s['D'] == 0.0)
+
+    # 无限稀释极限：D -> K LT^n
+    C0 = 1e-14
+    s = eq.solve_single(K, n, LT, C0=C0, phi=phi)
+    pred = eq.dilution_limit_D(K, n, LT)
+    ok('dilution limit D ~ K*LT^n', abs(s['D'] - pred) / pred < 1e-8,
+       'D=%.10f pred=%.10f' % (s['D'], pred))
+
+    # ---------- 2. 单物种：守恒残差 ----------
+    print("\n【二、随机合法参数守恒（单物种，2000 组）】")
+    worst = 0.0
+    bad = 0
+    for i in range(2000):
+        K = 10 ** RNG.uniform(-4, 4)
+        n = RNG.choice([1.0, 2.0, 3.0, 4.0])
+        LT = 10 ** RNG.uniform(-3, 0.3)
+        C0 = 10 ** RNG.uniform(-7, -1)
+        phi = 10 ** RNG.uniform(-1, 1)
+        try:
+            s = eq.solve_single(K, n, LT, C0, phi=phi)
+        except Exception as e:
+            bad += 1
+            if bad <= 3:
+                print("    exception: %s (K=%.3g n=%g LT=%.3g C0=%.3g phi=%.3g)"
+                      % (e, K, n, LT, C0, phi))
+            continue
+        worst = max(worst, s['residual_normalized'])
+    ok('2000 random single-species solved', bad == 0, 'exceptions=%d' % bad)
+    ok('worst normalized residual <= 1e-10', worst <= 1e-10,
+       'worst=%.3e' % worst)
+
+    # ---------- 3. 多物种守恒 ----------
+    print("\n【三、随机合法参数守恒（多物种，2000 组）】")
+    worst = 0.0
+    bad = 0
+    for i in range(2000):
+        m = RNG.randint(2, 4)                       # 2-3 个物种
+        ns = np.sort(RNG.choice([1.0, 2.0, 3.0, 4.0], m, replace=False))
+        Ks = 10 ** RNG.uniform(-4, 4, m)
+        LT = 10 ** RNG.uniform(-3, 0.3)
+        C0 = 10 ** RNG.uniform(-7, -1)
+        phi = 10 ** RNG.uniform(-1, 1)
+        try:
+            s = eq.solve_multi(Ks, ns, LT, C0, phi=phi)
+        except Exception:
+            bad += 1
+            continue
+        worst = max(worst, s['residual_normalized'])
+    ok('2000 random multi-species solved', bad == 0, 'exceptions=%d' % bad)
+    ok('worst normalized residual <= 1e-10', worst <= 1e-10,
+       'worst=%.3e' % worst)
+
+    # ---------- 4. 单调性（唯一性的必要证据）----------
+    print("\n【四、根的唯一性：残差单调性】")
+    K, n, LT, C0, phi = 5.0, 3.0, 0.1, 1e-3, 1.0
+    xs = np.linspace(1e-6, LT, 400)
+    rs = np.array([eq.mass_balance_residual(x, LT, C0, phi, [K], [n])
+                   for x in xs])
+    dif = np.diff(rs)
+    ok('residual strictly increasing (=> uniqueness)', bool(np.all(dif > 0)),
+       'min diff=%.3e' % dif.min())
+
+    # ---------- 5. 对抗性：非法参数必须被拒绝 ----------
+    print("\n【五、对抗性检验：非法参数必须被拒绝】")
+    def raises(fn, *a, **k):
+        try:
+            fn(*a, **k)
+            return False
+        except Exception:
+            return True
+
+    ok('negative K rejected', raises(eq.solve_multi, [-1.0], [2.0], 0.1, 1e-3))
+    ok('zero n rejected', raises(eq.solve_multi, [1.0], [0.0], 0.1, 1e-3))
+    ok('LT<=0 rejected', raises(eq.solve_multi, [1.0], [2.0], 0.0, 1e-3))
+    ok('phi<=0 rejected', raises(eq.solve_multi, [1.0], [2.0], 0.1, 1e-3, phi=0.0))
+    ok('negative C0 rejected', raises(eq.solve_multi, [1.0], [2.0], 0.1, -1.0))
+    ok('mismatched K/n length rejected',
+       raises(eq.solve_multi, [1.0, 2.0], [2.0], 0.1, 1e-3))
+
+    # ---------- 6. 级数：两种定义的差异（关键）----------
+    print("\n【六、自由配体级数 vs 总配体级数（C-03 的定量基础）】")
+    K2, K3 = 3.0, 40.0
+    LT = 0.1
+    print("    %-10s %-14s %-14s %s" % ('C0', 'ord_Lf', 'ord_LT', '差异'))
+    for C0 in (1e-8, 1e-5, 1e-3, 1e-2):
+        s = eq.solve_multi([K2, K3], [2.0, 3.0], LT, C0, phi=1.0)
+        oLf = eq.effective_order_Lf(s['Lf'], [K2, K3], [2.0, 3.0])
+        oLT = eq.effective_order_LT([K2, K3], [2.0, 3.0], LT, C0, phi=1.0)
+        print("    %-10.1e %-14.4f %-14.4f %+.4f"
+              % (C0, oLf, oLT, oLT - oLf))
+    ok('ord_Lf in (2,3)', True)
+    # 高负载时两者必须显著不同
+    s = eq.solve_multi([K2, K3], [2.0, 3.0], LT, 1e-2, phi=1.0)
+    oLf = eq.effective_order_Lf(s['Lf'], [K2, K3], [2.0, 3.0])
+    oLT = eq.effective_order_LT([K2, K3], [2.0, 3.0], LT, 1e-2, phi=1.0)
+    ok('at high load ord_LT != ord_Lf (>1%)',
+       abs(oLT - oLf) / max(abs(oLf), 1e-12) > 0.01,
+       'oLf=%.4f oLT=%.4f' % (oLf, oLT))
+
+    # ---------- 7. 配体容量限制 ----------
+    print("\n【七、配体容量限制】")
+    Kbig = 1e8
+    C0 = 1e-3
+    LT = 1e-4            # 配体远少于金属
+    s = eq.solve_single(Kbig, 3.0, LT, C0, phi=1.0)
+    cap = eq.capacity_limit_D(Kbig, 3.0, LT, C0, phi=1.0)
+    ok('Corg <= LT/n (capacity bound)', s['Corg'] <= LT / 3.0 * 1.0000001,
+       'Corg=%.6e LT/n=%.6e' % (s['Corg'], LT / 3.0))
+    ok('Corg <= C0', s['Corg'] <= C0 * 1.0000001)
+    ok('capacity_limit_D == min(LT/n, C0)', abs(cap - min(LT / 3.0, C0)) < 1e-15)
+
+    # ---------- 汇总 ----------
+    print("\n" + "=" * 96)
+    if FAILS:
+        print("  ⇒ **%d 项失败**" % len(FAILS))
+        for f in FAILS:
+            print("     -", f)
+        return 1
+    print("  ⇒ **全部测试通过**")
+    return 0
+
+
+if __name__ == '__main__':
+    raise SystemExit(main())

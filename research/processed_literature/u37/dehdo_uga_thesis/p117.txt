@@ -1,0 +1,38 @@
+Chapter 3 
+ 
+83 
+ 
+determine the magnitude of slope obtained in figure 3.7 and 3.8.  While the increase of 
+temperature increases the solubility of polar metal-solvate complexes and increases the metal 
+loading, it also lowers the D, as the extraction equilibrium was exothermic (see section 3.3.1). 
+The LOC observed in the present study is the net effect of these two opposing factors.  In the 
+absence of DHOA, higher slope obtained at 3 M nitric acid could be attributed to the higher 
+D of metal ions achievable in this case as compared to lower acidities (< 3 M). As a result, 
+the variation in LOC at 3 M in the absence of DHOA is more with increase of temperature as 
+indicated in figure 3.7.   
+Figure 3.7. Variation in the LOC of Nd(III) with temperature and DHOA 
+concentration. Organic phase: 0.1 M DEHDODGA-DHOA/n-dodecane. Organic to 
+aqueous phase ratio=1:1. 
+ 
+ 
+285
+290
+295
+300
+305
+310
+315
+320
+3
+6
+9
+12
+15
+18
+LOC of Nd/ mM
+Temperature/ K
+ 3 M HNO3; 0.0 M DHOA
+ 2 M HNO3; 0.0 M DHOA
+ 3 M HNO3; 0.1 M DHOA
+ 1 M HNO3; 0.0 M DHOA
+ 3 M HNO3; 0.2 M DHOA

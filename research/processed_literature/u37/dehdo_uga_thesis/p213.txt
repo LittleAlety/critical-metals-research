@@ -1,0 +1,38 @@
+Chapter 6 
+179 
+ 
+Figure 6.16. Cumulative stripping of Am(III) as a function of number of contacts at 
+298 K. Loaded organic phase :0.1 M solution of irradiated D3DODGA in n-dodecane 
+with equal volume of 4 M nitric acid. Stripping solution: 0.1 M nitric acid. 
+ 
+6.6. Third phase studies in irradiated solvent 
+The studies with D3DODGA and D3DEHDGA clearly indicated that 0.1 M 
+D3DODGA/n-dodecane and 0.1 M D3DEHDGA/n-dodecane does not form third phase 
+during the extraction of trivalent actinide from nitric acid medium as well as from fast reactor 
+simulated HLLW, and proposed to use without the addition of phase modifier. However, 
+under the irradiation conditions, the third phase formation behavior may alter due to the 
+radiolytic cleavage of extractants and the formation of degradation products. Therefore, it is 
+important to evaluate the third phase formation behavior of solvents under radiation exposure 
+conditions. Therefore, the third phase formation tendency of D3DEHDGA and D3DODGA 
+were studied during the extraction of Nd(III) from nitric acid medium as a function of 
+absorbed dose. It is interesting to note that the extractants D3DEHDGA and D3DODGA are 
+forming third phase under irradiation conditions. The dodecyl groups present on amidic 
+1
+2
+3
+4
+5
+50
+60
+70
+80
+90
+100
+ 
+ 
+Cumulative stripping %
+Number of contacts
+ kGy20 
+ kGy50  
+ kGy100 
+ kGy500 

@@ -1,0 +1,112 @@
+2 
+ 
+2.3.3 
+Asymmetrical DGAs 
+24 
+2.4 
+Effects of Polar Diluents on Ln-DGA Speciation 
+26 
+2.4.1 
+Alcohols and Ketones 
+27 
+2.4.2 
+Chlorinated Diluents 
+28 
+2.4.3 
+Methanol 
+29 
+3 
+Supramolecular Aggregate Structure 
+30 
+3.1 
+DGA Aggregation Following H2O Extraction 
+32 
+3.2 
+Aggregation Behavior of DGAs in HNO3 
+32 
+3.2.1 
+Aggregation Properties of TODGA and T2EHDGA 
+33 
+3.2.2 
+Polydispersity of DGA Aggregates 
+35 
+3.2.3 
+Impacts of H+ source and Na+ on Aggregation 
+36 
+3.2.4 
+Phase Modifiers Effect on T2EHDGA Morphology 
+37 
+3.3 
+Supramolecular Structure of extracted Ln3+ 
+37 
+3.3.1 
+Synergistic Effect between H+ and Ln3+ on Aggregation 
+38 
+3.3.2 
+Phase Modifiers Impact on Ln3+ DGA Morphology 
+39 
+4 
+Outlook 
+40 
+5 
+Concluding Remarks 
+41 
+ 
+1 
+Introduction 
+1 
+1.1 
+Lanthanide-DGA Overview 
+2 
+ 
+3 
+The fifteen lanthanide (Ln) elements of the 4f period and the two elements—Sc and Y—of Group III in the 
+4 
+periodic table are collectively referred to as the rare earth elements. These have a variety of applications due to 
+5 
+their unique magnetic and electronic properties, some of which include digital technology, clean energy, catalytic 
+6 
+converters, lasers, and permanent magnets.[1–3] The multitude of applications for Ln elements has created a 
+7 
+worldwide shortage where industrial production is insufficient relative to current demand.[1] Currently, the vast 
+8 
+majority of Ln are obtained through mining geological formations followed by hydrometallurgical (i.e., solvent 
+9 
+extraction) processing.[1,4] Key operations in hydrometallurgy involve dissolution of the ore into aqueous 
+10 
+medium, followed by recovery and separation of trivalent Ln ions (Ln3+) through solvent extraction.[5] 
+11 
+Production of purified Ln3+ salts are limited by each country’s environmental policies.[6] In hydrometallurgy, 
+12 
+there are significant environmental, health, and safety concerns associated with large amount of chemical release, 
+13 
+particularly with volatile organic compounds and pollution.[7,8] Therefore, it is imperative that responsible waste 
+14 
+management occurs and overall waste production is limited.[6] Improving the efficiency of hydrometallurgical 
+15 
+lanthanide processing is one pathway to limiting the environmental impact of lanthanide production. 
+16 
+ 
+17 
+The most challenging step in hydrometallurgical processing involves the partitioning of the lanthanides, which 
+18 
+have similar physiochemical properties.[3,8–10] Effective intra-lanthanide separations utilize extractants that take 
+19 
+advantage of the lanthanide contraction across the 4f period, where a difference in 0.01 Å is observed in the ionic 
+20 
+radii of adjacent lanthanides.[3,11] Ideal extractants facilitate fast metal transfer between the two phases and have 
+21 
+high chemical stability under operating conditions.[5,12] Extractant classes (i.e., acidic, solvating, and basic) 
+22 
+determine the general extraction mechanism.[13] All extractant molecules are surface active agents, since they 
+23 
+combine good solubility in select organic diluents with a polar head, responsible for complexation of Ln.[3,14,15] 
+24 
+Many extractants are amphiphilic, allowing both hydrophilic and oleophilic environments to co-exist within 
+25 
+solution by assembling into nano-scale structures that stabilize each domain.[16] Polar functionalities 
+26 
+incorporated on an extractant (e.g., etheric, amidic, carboxylic, or phosphoryl) tune coordination and subsequent 
+27 
+separation of target metal ions from aqueous solutions.[17]  
+28 

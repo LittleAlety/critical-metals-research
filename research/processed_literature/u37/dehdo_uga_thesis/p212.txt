@@ -1,0 +1,36 @@
+Chapter 6 
+178 
+ 
+Figure 6.15. Cumulative stripping of Am(III) as a function of number of contacts at 
+298 K. Loaded organic phase: 0.1 M solution of irradiated D3DEHDGA in n-dodecane 
+with equal volume of 4 M nitric acid. Stripping solution: 0.1 M nitric acid. 
+ 
+Figure 6.16 shows the stripping behavior of Am(III) from the loaded irradiated 
+D3DODGA. The D3DODGA was irradiated in neat form, in the presence of diluent, 
+n-dodecane (0.1 M ) and 0.1M solution of D3DODGA/n-dodecane along with equal volume 
+of 4 M nitric acid to various doses. The irradiated solvent was loaded with Am(III) from 4 M 
+nitric acid medium and later back extracted using 0.1 M nitric acid. More than 95% of metal 
+ion was recovered in three contacts of stripping. It is interesting to note that the percentage 
+cumulative stripping is more from the highly irradiated solvent. These results indicating the 
+absence of acidic degradation products even in the case of D3DODGA/n-dodecane. The 
+presence of diluents, n-dodecane, and nitric acid have no significant influence in the back 
+extraction of metal ions. 
+1
+2
+3
+4
+5
+70
+75
+80
+85
+90
+95
+100
+ 
+ 
+Cumulative stripping of Am(III)/ %
+Number of contacts
+ 300 kGy
+ 500 kGy
+1000 kGy

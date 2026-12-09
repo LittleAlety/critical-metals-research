@@ -1,0 +1,38 @@
+76 
+It is noted from Tables 6, 7 and 8 that. the separation 
+factor of any pair of elements in the Sm-Nd-Ce system remains 
+approximately constant under all conditions studied. 
+As 
+discussed previously, the separation factor remained constant 
+in the Sm-Nd binary system for all conditions studied. 
+Another observation to be made from the separation factor 
+studies is that B for each pair in the ternary system is almost 
+the same as in the binary system. 
+The average Bsm,Nd in Tables 
+6, 7 and 8 for the ternary system is ~ 8.96 while that of the 
+binary system in Tables 2 and 3 is ~ 8.40. 
+Iri order to verify 
+that Bsm,Ce and BNd,Ce in the ternary system are also the ·same 
+as in the corresponding binary systems, several equilibrium 
+data points were obtained for the Sm-Ce and Nd-Ce systems. 
+The 
+equilibrium data and separation factors are presented in Table 
+9. 
+It is noted from Tables 6, 7 and 8 that the average Bsm,Ce 
+and BNd,Ce in the ternary system are 19.08 and 2.23 respectively. 
+From Table 9 for the binary.systems, s8 
+C = 18.9 and BNd. C 
+. m, e . 
+, e 
+= 2.01. 
+The values are all very close, well within the experi-
+mental error, and one may conclude that the separation factor 
+in a binary system remains the same for the corresponding pairs 
+in the ternary system. 
+The organic concentration of each component, Ysm' yNd and 
+Yce were calculated through Equations 22, 23 and 24, using an 
+average separation factor. 
+All the aqueous phase variables 
+were specified and the corresponding YT(Sm,Nd,Ce).for each 
+. 
+i 

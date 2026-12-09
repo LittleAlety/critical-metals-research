@@ -1,0 +1,17 @@
+﻿R1_group,R2_group,abbrev,full_name,source_ref_in_paper,symmetry,R1_carbon_est,R2_carbon_est,C_O_ratio_est
+pyrrolidinyl,octyl,pyrODGA,"N,N-pyrrolidinyl-N′,N′-dioctyldiglycolamide",Tokheim28,asymmetric,4,8,10.00
+piperidinyl,octyl,pipODGA,"N,N-piperidinyl-N′,N′-dioctyldiglycolamide",Tokheim28,asymmetric,5,8,10.67
+morpholinyl,octyl,morODGA,"N,N-morpholinyl-N′,N′-dioctyldiglycolamide",Tokheim28,asymmetric,4,8,10.00
+methyl,octyl,MODGA,"N,N-dimethyl-N′,N′-dioctyldiglycolamide","Stamberga29, Liu30",asymmetric,1,8,8.00
+hexyl,octyl,HODGA,"N,N-dihexyl-N′,N′-dioctyldiglycolamide",Ravi24,asymmetric,6,8,11.33
+2-ethylhexyl,octyl,EHODGA,"N,N-di-2-ethylhexyl-N′,N′-dioctyldiglycolamide","Ravi22,28",asymmetric,8,8,12.67
+hexyl,decyl,HDDGA,"N,N-dihexyl-N′,N′-didecyldiglycolamide","Ravi31, Mowafy28,32",asymmetric,6,10,12.67
+octyl,decyl,ODDGA,"N,N-dioctyl-N′,N′-didecyldiglycolamide","Ravi24,28",asymmetric,8,10,14.00
+ethyl,dodecyl,EDdDGA,"N,N-diethyl-N′,N′-didodecyldiglycolamide","Mossand21,32",asymmetric,2,12,11.33
+isopropyl,dodecyl,iPDdDGA,"N,N-diisopropyl-N′,N′-didodecyldiglycolamide",Mossand21,asymmetric,3,12,12.00
+pyrrolidinyl,dodecyl,PyrrDdDGA,"N,N-pyrrolidinyl-N′,N′-didodecyldiglycolamide",Mossand21,asymmetric,4,12,12.67
+butyl,dodecyl,BDdDGA,"N,N-dibutyl-N′,N′-didodecyldiglycolamide","Ravi31,33",asymmetric,4,12,12.67
+hexyl,dodecyl,HDdDGA,"N,N-dihexyl-N′,N′-didodecyldiglycolamide",Ravi33,asymmetric,6,12,14.00
+2-ethylhexyl,dodecyl,EHDdDGA,"N,N-di-2-ethylhexyl-N′,N′-didodecyldiglycolamide",Ravi34,asymmetric,8,12,15.33
+octyl,dodecyl,ODdDGA,"N,N-dioctyl-N′,N′-didodecyldiglycolamide","Ravi24,33",asymmetric,8,12,15.33
+decyl,dodecyl,DDdDGA,"N,N-didecyl-N′,N′-didodecyldiglycolamide",Ravi33,asymmetric,10,12,16.67

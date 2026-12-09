@@ -1,0 +1,8 @@
+error_component,scope,cancels_in_difference,note
+b_common,"all metals, all conditions",YES_FULLY,cancels in difference when same reaction+conditions
+b_metal_i,single metal,NO,most dangerous term; does not cancel; dominates rho
+b_ligand,all metals of one ligand,YES_WITHIN_LIGAND,does not cancel across ligands
+b_method,all calcs by one method,YES_WITHIN_METHOD,does not cancel across methods
+b_solvent,all metals in one solvent,YES_WITHIN_SOLVENT,does not cancel across solvents
+b_interaction_i,metal x ligand,NO,not separable from b_metal
+epsilon_random_i,random,NO,reducible by replication

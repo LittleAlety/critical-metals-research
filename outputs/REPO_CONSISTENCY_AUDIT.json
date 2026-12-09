@@ -1,0 +1,704 @@
+{
+  "csv_column": [
+    {
+      "file": "outputs\\c210\\FIELD_MAPPING.csv",
+      "header_cols": 7,
+      "n_rows": 14,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\c210\\IMPACTED_RECORDS.csv",
+      "header_cols": 12,
+      "n_rows": 1202,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\c211\\PAIR_DIFF.csv",
+      "header_cols": 11,
+      "n_rows": 91,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\c211\\PAIRS_REBUILT.csv",
+      "header_cols": 30,
+      "n_rows": 6170,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\c212\\CANONICAL_MEASUREMENTS.csv",
+      "header_cols": 24,
+      "n_rows": 492,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\c212\\CANONICAL_PAIRS.csv",
+      "header_cols": 17,
+      "n_rows": 414,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\c212\\DUPLICATE_MAP.csv",
+      "header_cols": 5,
+      "n_rows": 5,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\c212\\FILE_HASHES.csv",
+      "header_cols": 4,
+      "n_rows": 69,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\c213\\ATTEMPT_LOG.csv",
+      "header_cols": 12,
+      "n_rows": 42,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\c213\\TARGETED_DATA_ACQUISITION.csv",
+      "header_cols": 18,
+      "n_rows": 54,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\c214\\LIGAND_IDENTITY_REGISTRY.csv",
+      "header_cols": 15,
+      "n_rows": 124,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\c214\\UNRESOLVED_IDENTITIES.csv",
+      "header_cols": 15,
+      "n_rows": 110,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\c215\\GROUP_BALANCE.csv",
+      "header_cols": 8,
+      "n_rows": 8,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\c215\\HYPOTHESIS_REGISTRY.csv",
+      "header_cols": 11,
+      "n_rows": 6,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\c215_exec\\LA_DELTA_BY_METAL.csv",
+      "header_cols": 5,
+      "n_rows": 14,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\c215_exec\\LA_SINGLE_SOURCE.csv",
+      "header_cols": 10,
+      "n_rows": 91,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\c215_exec\\LB_SOURCE_LEVEL.csv",
+      "header_cols": 9,
+      "n_rows": 18,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\c215_exec\\LC_LIGAND_CLASS.csv",
+      "header_cols": 8,
+      "n_rows": 2,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\c217\\B2_PREDICTIONS.csv",
+      "header_cols": 7,
+      "n_rows": 4761,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\c217\\CONDITION_EXTRAPOLATION.csv",
+      "header_cols": 35,
+      "n_rows": 31,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\c217\\EXTRAPOLATION_VS_MAE_DEGRADATION.csv",
+      "header_cols": 5,
+      "n_rows": 31,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\c217\\MODEL_LADDER.csv",
+      "header_cols": 14,
+      "n_rows": 18,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\c218\\CYANEX_SOURCES.csv",
+      "header_cols": 15,
+      "n_rows": 7,
+      "bad_rows": 2
+    },
+    {
+      "file": "outputs\\c218\\EXPERIMENT_MATRIX.csv",
+      "header_cols": 21,
+      "n_rows": 180,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\c218\\EXTERNAL_SOURCES.csv",
+      "header_cols": 12,
+      "n_rows": 11,
+      "bad_rows": 3
+    },
+    {
+      "file": "outputs\\c218\\LIGAND_DESIGN.csv",
+      "header_cols": 11,
+      "n_rows": 6,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\p00\\DATA_INVENTORY.csv",
+      "header_cols": 10,
+      "n_rows": 128,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\p00\\KNOWLEDGE_INVENTORY.csv",
+      "header_cols": 9,
+      "n_rows": 221,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\p01\\_deprecated\\DEEP_REVIEW.raw.csv",
+      "header_cols": 34,
+      "n_rows": 37,
+      "bad_rows": 32
+    },
+    {
+      "file": "outputs\\p01\\_deprecated\\LITERATURE_DATABASE.raw.csv",
+      "header_cols": 30,
+      "n_rows": 39,
+      "bad_rows": 34
+    },
+    {
+      "file": "outputs\\p01\\_deprecated_broken\\DEEP_REVIEW.csv",
+      "header_cols": 34,
+      "n_rows": 37,
+      "bad_rows": 32
+    },
+    {
+      "file": "outputs\\p01\\_deprecated_broken\\LITERATURE_DATABASE.csv",
+      "header_cols": 30,
+      "n_rows": 39,
+      "bad_rows": 34
+    },
+    {
+      "file": "outputs\\p01\\_deprecated_broken\\LITERATURE_MATRIX.csv",
+      "header_cols": 13,
+      "n_rows": 44,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\p01\\DEEP_REVIEW.csv",
+      "header_cols": 15,
+      "n_rows": 25,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\p01\\DEEP_REVIEW_EXTRACT.csv",
+      "header_cols": 25,
+      "n_rows": 55,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\p01\\DOI_MASTER.csv",
+      "header_cols": 3,
+      "n_rows": 37,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\p01\\DOI_REJECTED.csv",
+      "header_cols": 4,
+      "n_rows": 1,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\p01\\DOI_VERIFICATION.csv",
+      "header_cols": 7,
+      "n_rows": 43,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\p01\\LITERATURE_CANDIDATES.csv",
+      "header_cols": 11,
+      "n_rows": 317,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\p01\\LITERATURE_CLASSIFIED.csv",
+      "header_cols": 22,
+      "n_rows": 36,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\p01\\LITERATURE_CLEAN.csv",
+      "header_cols": 30,
+      "n_rows": 5,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\p01\\LITERATURE_DATABASE.csv",
+      "header_cols": 30,
+      "n_rows": 42,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\p01\\LITERATURE_MATRIX.csv",
+      "header_cols": 13,
+      "n_rows": 42,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\p01\\LITERATURE_VERIFIED.csv",
+      "header_cols": 19,
+      "n_rows": 36,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\p01\\P01_CORE_CANDIDATES.csv",
+      "header_cols": 16,
+      "n_rows": 213,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\p02\\METAL_PAIR_COMPARISON.csv",
+      "header_cols": 12,
+      "n_rows": 12,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\p02\\PAIR_DATA_AVAILABILITY.csv",
+      "header_cols": 7,
+      "n_rows": 12,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\p02\\POSITIVE_CONTROL_SEARCH.csv",
+      "header_cols": 21,
+      "n_rows": 70,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\p02\\WEIGHT_SENSITIVITY.csv",
+      "header_cols": 4,
+      "n_rows": 144,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\p04\\_D16_REFERENCES.openalex_attempt.csv",
+      "header_cols": 13,
+      "n_rows": 45,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\p04\\CROSS_SOURCE_LIT_CHECK.csv",
+      "header_cols": 10,
+      "n_rows": 3,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\p04\\D01_SOURCE_REFS.csv",
+      "header_cols": 11,
+      "n_rows": 640,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\p04\\D16_REFERENCES.csv",
+      "header_cols": 13,
+      "n_rows": 45,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\p04\\db\\Condition.csv",
+      "header_cols": 14,
+      "n_rows": 917,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\p04\\db\\Evidence.csv",
+      "header_cols": 10,
+      "n_rows": 1966,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\p04\\db\\Experiment.csv",
+      "header_cols": 13,
+      "n_rows": 344,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\p04\\db\\Ligand.csv",
+      "header_cols": 10,
+      "n_rows": 119,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\p04\\db\\LigandCombination.csv",
+      "header_cols": 5,
+      "n_rows": 6,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\p04\\db\\Measurement.csv",
+      "header_cols": 17,
+      "n_rows": 1966,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\p04\\db\\Metal.csv",
+      "header_cols": 8,
+      "n_rows": 17,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\p04\\db\\Source.csv",
+      "header_cols": 8,
+      "n_rows": 685,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\p04\\db\\TimeSeries.csv",
+      "header_cols": 7,
+      "n_rows": 0,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\p04\\EXTRACTION_LOG.csv",
+      "header_cols": 19,
+      "n_rows": 24,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\p04\\FIELD_CHECK.csv",
+      "header_cols": 6,
+      "n_rows": 21,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\p04\\FULLTEXT_FETCH.csv",
+      "header_cols": 7,
+      "n_rows": 22,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\p04\\FULLTEXT_FETCH_ALL.csv",
+      "header_cols": 7,
+      "n_rows": 55,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\p04\\LITERATURE_RECORDS.csv",
+      "header_cols": 19,
+      "n_rows": 18,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\p04\\MISSINGNESS.csv",
+      "header_cols": 9,
+      "n_rows": 18,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\p04\\PAIRS.csv",
+      "header_cols": 22,
+      "n_rows": 5923,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\p04\\PAIRS_D01_APPROX.csv",
+      "header_cols": 16,
+      "n_rows": 837,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\p04\\PER_METAL_SCAN.csv",
+      "header_cols": 9,
+      "n_rows": 22,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\p04\\RAW_HASH_MANIFEST.csv",
+      "header_cols": 6,
+      "n_rows": 17,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\p04\\SOURCE_COVERAGE.csv",
+      "header_cols": 7,
+      "n_rows": 27,
+      "bad_rows": 0
+    },
+    {
+      "file": "outputs\\p04\\SOURCE_SUMMARY.csv",
+      "header_cols": 11,
+      "n_rows": 2,
+      "bad_rows": 0
+    }
+  ],
+  "model_ladder": {
+    "models": [
+      "B0",
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "B5",
+      "B6",
+      "B7"
+    ],
+    "splits": [
+      "N/A",
+      "leave-one-ligand-family-out",
+      "leave-one-series-out",
+      "leave-one-source-group-out"
+    ],
+    "n_rows": 18,
+    "expected_model_x_split": 32,
+    "na_rows": 3,
+    "b5b6b7": [
+      {
+        "model_id": "B5",
+        "split": "N/A",
+        "MAE": "N/A",
+        "note": "NOT_FEASIBLE: 缺物种平衡常数、活度系数、质子化常数"
+      },
+      {
+        "model_id": "B6",
+        "split": "N/A",
+        "MAE": "N/A",
+        "note": "NOT_FEASIBLE: 缺热力学循环与物种模型"
+      },
+      {
+        "model_id": "B7",
+        "split": "N/A",
+        "MAE": "N/A",
+        "note": "NOT_SUPPORTED: 4,761对/31来源/50配体，来源间方差主导(ICC=0.783)，复杂模型易过拟合"
+      }
+    ]
+  },
+  "number_consistency": [
+    {
+      "number": "4761",
+      "file": "C211/PAIRS_REBUILT.csv",
+      "found": true
+    },
+    {
+      "number": "4761",
+      "file": "C217/MODEL_LADDER.csv",
+      "found": true
+    },
+    {
+      "number": "4761",
+      "file": "C217/SPLIT_RESULTS.json",
+      "found": true
+    },
+    {
+      "number": "4761",
+      "file": "C218/LIGAND_DESIGN.csv",
+      "found": false
+    },
+    {
+      "number": "0.783",
+      "file": "C215_exec/LB_SOURCE_LEVEL.csv",
+      "found": false
+    },
+    {
+      "number": "0.783",
+      "file": "C217/MODEL_LADDER.csv",
+      "found": true
+    },
+    {
+      "number": "0.783",
+      "file": "C217/C217_MODEL_REPORT.md",
+      "found": true
+    },
+    {
+      "number": "168",
+      "file": "C217/MODEL_LADDER.csv",
+      "found": true
+    },
+    {
+      "number": "168",
+      "file": "C217/C217_MODEL_REPORT.md",
+      "found": true
+    },
+    {
+      "number": "31",
+      "file": "C217/MODEL_LADDER.csv",
+      "found": true
+    },
+    {
+      "number": "31",
+      "file": "C217/SPLIT_RESULTS.json",
+      "found": true
+    },
+    {
+      "number": "31",
+      "file": "C217/C217_MODEL_REPORT.md",
+      "found": true
+    }
+  ],
+  "naming_map": [],
+  "truncated_files": [
+    {
+      "file": "outputs\\c212\\DUPLICATE_MAP.csv",
+      "size_bytes": 1125,
+      "median_bytes": 86915,
+      "ratio": "1.29%"
+    },
+    {
+      "file": "outputs\\c215_exec\\LA_DELTA_BY_METAL.csv",
+      "size_bytes": 715,
+      "median_bytes": 874,
+      "ratio": "81.81%"
+    },
+    {
+      "file": "outputs\\c215_exec\\LB_SOURCE_LEVEL.csv",
+      "size_bytes": 874,
+      "median_bytes": 874,
+      "ratio": "100.00%"
+    },
+    {
+      "file": "outputs\\c215_exec\\LC_LIGAND_CLASS.csv",
+      "size_bytes": 258,
+      "median_bytes": 874,
+      "ratio": "29.52%"
+    },
+    {
+      "file": "outputs\\c217\\B2_INDEPENDENT_VERIFICATION.json",
+      "size_bytes": 825,
+      "median_bytes": 9162,
+      "ratio": "9.00%"
+    },
+    {
+      "file": "outputs\\p00\\BASELINE_MANIFEST.json",
+      "size_bytes": 1115,
+      "median_bytes": 87015,
+      "ratio": "1.28%"
+    },
+    {
+      "file": "outputs\\p01\\P01_DEEP_REVIEW.md",
+      "size_bytes": 828,
+      "median_bytes": 3619,
+      "ratio": "22.88%"
+    },
+    {
+      "file": "outputs\\p01\\DOI_REJECTED.csv",
+      "size_bytes": 96,
+      "median_bytes": 16177,
+      "ratio": "0.59%"
+    },
+    {
+      "file": "outputs\\p02\\PAIR_DATA_AVAILABILITY.csv",
+      "size_bytes": 629,
+      "median_bytes": 5723,
+      "ratio": "10.99%"
+    },
+    {
+      "file": "outputs\\p03\\RAW_INTEGRITY.md",
+      "size_bytes": 982,
+      "median_bytes": 3956,
+      "ratio": "24.82%"
+    },
+    {
+      "file": "outputs\\p04\\CROSS_SOURCE_LIT_CHECK.csv",
+      "size_bytes": 411,
+      "median_bytes": 4195,
+      "ratio": "9.80%"
+    },
+    {
+      "file": "outputs\\p04\\SOURCE_SUMMARY.csv",
+      "size_bytes": 383,
+      "median_bytes": 4195,
+      "ratio": "9.13%"
+    },
+    {
+      "file": "outputs\\p04\\IMPORT_STATS.json",
+      "size_bytes": 650,
+      "median_bytes": 3854,
+      "ratio": "16.87%"
+    },
+    {
+      "file": "outputs\\p04\\_fetch.log",
+      "size_bytes": 918,
+      "median_bytes": 2124,
+      "ratio": "43.22%"
+    },
+    {
+      "file": "outputs\\c213\\SOURCE_NOTES\\G6.md",
+      "size_bytes": 983,
+      "median_bytes": 1716,
+      "ratio": "57.28%"
+    },
+    {
+      "file": "outputs\\p04\\db\\LigandCombination.csv",
+      "size_bytes": 1010,
+      "median_bytes": 48695,
+      "ratio": "2.07%"
+    },
+    {
+      "file": "outputs\\p04\\db\\Metal.csv",
+      "size_bytes": 1205,
+      "median_bytes": 48695,
+      "ratio": "2.47%"
+    },
+    {
+      "file": "outputs\\p04\\db\\TimeSeries.csv",
+      "size_bytes": 109,
+      "median_bytes": 48695,
+      "ratio": "0.22%"
+    },
+    {
+      "file": "outputs\\p04\\tables\\PMC11444240_tables.txt",
+      "size_bytes": 787,
+      "median_bytes": 4159,
+      "ratio": "18.92%"
+    },
+    {
+      "file": "outputs\\p04\\tables\\PMC12958340_tables.txt",
+      "size_bytes": 472,
+      "median_bytes": 4159,
+      "ratio": "11.35%"
+    },
+    {
+      "file": "outputs\\p04\\tables\\PMC13013227_tables.txt",
+      "size_bytes": 355,
+      "median_bytes": 4159,
+      "ratio": "8.54%"
+    },
+    {
+      "file": "outputs\\p04\\tables\\PMC13431360_tables.txt",
+      "size_bytes": 813,
+      "median_bytes": 4159,
+      "ratio": "19.55%"
+    },
+    {
+      "file": "outputs\\p04\\extract\\_deprecated_raw\\R08_acs.iecr.5c02137.json",
+      "size_bytes": 1023,
+      "median_bytes": 1475,
+      "ratio": "69.36%"
+    },
+    {
+      "file": "outputs\\p04\\extract\\_selftest\\c6_empty_no_reason.json",
+      "size_bytes": 969,
+      "median_bytes": 1172,
+      "ratio": "82.68%"
+    },
+    {
+      "file": "outputs\\p04\\extract\\_selftest\\c7_empty_with_reason.json",
+      "size_bytes": 1019,
+      "median_bytes": 1172,
+      "ratio": "86.95%"
+    }
+  ]
+}

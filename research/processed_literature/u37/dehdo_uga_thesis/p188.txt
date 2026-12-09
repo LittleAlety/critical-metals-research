@@ -1,0 +1,29 @@
+Chapter 5 
+154 
+ 
+and Eu(III) was carried out from 3 M nitric acid medium. For back extraction, the loaded 
+organic was contacted with equal volume of aqueous solution of 0.01 M DTPA at pH 1.5. 
+After equilibration the aqueous phase was removed and the organic phase was contacted with 
+fresh aqueous solution for stripping. This procedure was repeated up to 6-7 contacts. It is 
+observed from figure 5.8 that both Am(III) and Eu(III) are back extracted to a significant 
+extent using this aqueous formulation. However, for mutual separation, it is essential to retain 
+Eu(III) in organic phase as much as possible during stripping. To minimize the stripping of 
+Eu(III) the concentration of DTPA was reduced to 0.001M and the pH was maintained at pH 
+1.5. The stripping behavior of Am(III) and Eu(III) under this condition is also shown in 
+figure 5.8. Again, the stripping of Am(III) and Eu(III) is significant with some improvement 
+in mutual separation. To further improve the retention of Eu(III) in organic phase, the 
+concentrations of HDEHDGA and D3DODGA in organic were varied. Initially, the 
+HDEHDGA concentration in organic phase was increased to 0.1 M at a constant D3DODGA 
+concentration of 0.1 M. The stripping behavior of Am(III) and Eu(III) from the loaded 
+organic phase under this condition (0.1 M D3DODGA -0.1 M HDEHDGA /n-dodecane) is 
+shown in figure 5.8. It is observed that the stripping of Am(III) is about 85% with a co-
+stripping of 35% Eu(III) in six contacts. This indicates that 0.1 M D3DODGA -0.1 M 
+HDEHDGA /n-dodecane formulation is also not suitable for mutual separation.   
+To facilitate the stripping of Am(III) and retention of Eu(III), the concentration of 
+D3DODGA in organic phase was lowered to 0.05 M. Figure 5.9, shows the stripping behavior 
+of Am(III) and Eu(III) from the loaded organic phase (0.05 M D3DODGA-
+HDEHDGA/n-dodecane). The concentration of HDEHDGA was varied from 0.1 M to 0.2 M. 
+It is observed that the stripping of Am(III) and Eu(III) increases with increase in the number 
+of contacts. At 0.05 M D3DODGA -0.1 M HDEHDGA/n-dodecane, the recovery of Am(III) 
+is about 85% with the co-stripping 15% Eu(III) in six contacts. However, by using 0.05 M 
+D3DODGA -0.2 M HDEHDGA/n-dodecane, the stripping of Eu(III) is minimized to <8% 

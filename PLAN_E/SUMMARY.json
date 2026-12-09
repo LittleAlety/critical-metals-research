@@ -1,0 +1,14 @@
+{
+  "historical_csv_files_in_v6_top_level": 111,
+  "kajan_existing_slopes": 46,
+  "kajan_existing_thermo_rows": 46,
+  "kajan_existing_numeric_cells": 230,
+  "liu_existing_equations": 28,
+  "liu_derived_residual_rows": 28,
+  "molgen_workbook_data_rows_inspected": 3113,
+  "molgen_sample_rows_packaged": 7,
+  "freesolv_reference_rows": 9,
+  "new_independent_DGA_experiments_verified": 0,
+  "remote_repo_modified": false,
+  "full_external_workbook_packaged": false
+}

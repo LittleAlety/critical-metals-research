@@ -1,0 +1,51 @@
+{
+  "inputs": {
+    "U37_DISTRIBUTION_MATRIX_WIDE.csv": "b03e6ffd08fc011b8ec16ee8094ef0cfc212fc1912ab2027cf0ec919a901c945",
+    "mowafy2014_table1_D_transcribed.csv": "3b607c2d612b54bab4d45ac680ca5f661cae5c9751575a11da1c43882b8183ba"
+  },
+  "n_rows": 271,
+  "comparability": "C3",
+  "reason": "acid identity AND diluent both differ -> cannot make a quantitative thermodynamic comparison: acid identity HCl vs HNO3; acid conc 3.0 vs 1.5 M; diluent Isopar L vs toluene; modifier 30 vol% Exxal 13 vs none reported",
+  "sources": {
+    "S1_stamberga2020": {
+      "doi": "10.1021/acs.inorgchem.0c02861",
+      "acid_identity": "HCl",
+      "acid_M": "3.0",
+      "anion": "Cl-",
+      "anion_M": "3.0",
+      "diluent": "Isopar L",
+      "modifier": "30 vol% Exxal 13",
+      "ligand_M": "0.1",
+      "metal_loading": "0.5 mM each Ln",
+      "phase_ratio": "UNKNOWN",
+      "temperature_C": "25",
+      "contact_min": "60",
+      "equilibrium_min": "UNKNOWN",
+      "acid_loading": "UNKNOWN",
+      "water_loading": "UNKNOWN",
+      "detection_limit": "ICP-OES LOD (value not stated); Eu@lig3 and Dy,Er-Lu@lig9 below LOD",
+      "uncertainty": "Table 1 prints +-1 sigma; Figure 4 points carry error bars",
+      "provenance": "U37 Fig.4 digitization + Table1 cross-check; U3.7 commit 79055e8"
+    },
+    "S0_mowafy2014": {
+      "doi": "10.1016/j.seppur.2014.03.005",
+      "acid_identity": "HNO3",
+      "acid_M": "1.5",
+      "anion": "NO3-",
+      "anion_M": "1.5",
+      "diluent": "toluene",
+      "modifier": "none reported",
+      "ligand_M": "0.1",
+      "metal_loading": "5 mM",
+      "phase_ratio": "1:1",
+      "temperature_C": "25 +- 0.5",
+      "contact_min": "15",
+      "equilibrium_min": "UNKNOWN",
+      "acid_loading": "UNKNOWN",
+      "water_loading": "UNKNOWN",
+      "detection_limit": "UNKNOWN",
+      "uncertainty": "UNKNOWN",
+      "provenance": "repo transcription PLAN_C/raw/tables/mowafy2014_table1_D_transcribed.csv"
+    }
+  }
+}

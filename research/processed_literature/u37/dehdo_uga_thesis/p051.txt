@@ -1,0 +1,35 @@
+ 
+ Chapter 1 
+ 
+17
+monocarboxylic acids belong to this category of extractants [15]. Alkyl or aryl groups present 
+in the extractant can influence its acidic nature, and the distribution ratio for the extraction 
+increases with increase in the acid strength of the extractant. Among the esters of phosphoric, 
+phosphonic and phosphinic acids and similar compounds containing polyfunctional groups, 
+alkylphosphoric acids are the most promising, especially di(2-ethylhexyl) phosphoric acid 
+(HDEHP). HDEHP has been used for the extraction of many metals such as uranium, cobalt, 
+nickel, rare earths and vanadium on commercial scale. Di(2-ethylhexyl) phosphonic acid 
+(PC-88A) is another important acidic extractant and has been employed for several metal 
+recovery applications. 
+ 
+1.8.1.2. Basic extractants 
+Basic extractants extract metal ions by ion association resulting from the physical 
+attractive forces between oppositely charged species. Hence, ion association enhances with 
+decrease in the distance between the centers of oppositely charged ions which are in contact. 
+It increases also with decrease in the dielectric constant (ε) of the medium. Hence, water with 
+high ε tends to inhibit ion association, whereas organic solvents with low ε enhance ion 
+association. Long chain primary (RNH2), secondary (R2NH), tertiary (R3N) amines and 
+quaternary ammonium salts (R4N)+ X- belong to this category [15]. The nature of alkyl chain 
+as well as the number of carbon atoms in the alkyl chain can influence the metal extraction by 
+amines. Aliphatic amines are preferred as compared to amines with aromatic substituents. 
+High degree of branching of the alkyl chain leads to a decrease in extractive properties, 
+probably due to the steric effects. The anionic metal species (MY-) present in the aqueous 
+phase is exchanged with the anion of the amine salt which is formed by the amine and an acid 
+(HX) and these reactions are shown in equations 1.3 and 1.4. 
+R3N(org) + HX(aq) ⇔ R3NH+X-
+(org)                                                     (1.3) 
+      R3NH+ X-
+(org) + MY-
+(aq) ⇔ R3NH+MY-
+(org) + X-
+(aq)                                    (1.4) 

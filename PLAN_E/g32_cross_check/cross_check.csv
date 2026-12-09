@@ -1,0 +1,5 @@
+﻿system,ligand,arm1,arm2,delta,gamma,response,response_note
+Stamberga2020,DMDODGA,methyl+octyl,methyl+octyl,0.0000,0,63,SF_Sm/La；D_Nd=482.0
+Stamberga2020,配体9,octyl+methyl,octyl+methyl,0.0000,0,22,SF_Sm/La；D_Nd=0.2
+Liu2020/22,Lᴵ (=DMDODGA = Stamberga 配体 3),methyl+octyl,methyl+octyl,0.0000,0,4825.5714,SF_Lu/La；D_La=0.2800 D_Lu=1351.16
+Liu2020/22,Lᴵᴵ,methyl+methyl,octyl+octyl,0.7778,1,509.3684,SF_Lu/La；D_La=0.3800 D_Lu=193.56

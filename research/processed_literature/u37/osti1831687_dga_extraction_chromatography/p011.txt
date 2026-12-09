@@ -1,0 +1,24 @@
+11
+The behavioral patterns for TODGA shown in Figure 2 have been qualitatively interpreted in 
+terms of steric interactions affecting the structure in the first coordination sphere and surrounding 
+alkane sheath. [9, 16, 30] Under these conditions of low loading, the 3:1 DGA: Ln stoichiometry 
+prevails at least in the case of TODGA, consistent with EXAFS, molecular modeling, and 
+distribution slope analysis. Across the light REE, the Ln–O distances decrease as the DGA 
+ligands crowd inward with decreasing Ln3+ ionic radius. This crowding-in ceases midway 
+through the series at about Gd, corresponding to the onset of the plateau behavior. The decreased 
+steric hindrance of DMDODGA and DEHPDGA relative to the four long chains of TODGA is 
+thought to allow tighter coordination and closer approach of the anions, thereby accounting for 
+the increased overall affinities. 
+Extraction Performance of the Resins at Stoichiometric Concentration of Lanthanides. Resin 
+extraction performance was evaluated by contacting with REE feed solutions corresponding to a 
+stoichiometric ratio of 1 mole Ln to 3 mole DGA (~7 mM), at 1 M and 3 M HCl as shown in 
+Figure 3. The initial aqueous solutions contained similar number of moles of Ln mixed together 
+each for a total of 7mM at the designated HCl concentration. DGA resin masses and contact 
+volumes were performed as in previous work. [18] By reference to the liquid-liquid extraction 
+behavior shown in Figure 2, a much wider range of affinities is evident. DMDODGA is by far 
+the strongest, which reflects not only its stronger inherent strength on the basis of equal 
+extractant molarities, but its higher capacity on the basis of equal DGA masses on the resins and 
+the much lower molecular weight of DMDODGA. Increasing the HCl concentration from 1 to 3 
+M increases the affinity of both DMDODGA and TODGA, consistent with an anion-swing 
+driving extraction mechanism. Anomalously, the affinity shown by DEHPDGA is much less at 3 
+M HCl as compared with that at 1 M HCl, which we suspect from observations made in the 

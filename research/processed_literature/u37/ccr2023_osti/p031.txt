@@ -1,0 +1,109 @@
+31 
+ 
+The trend in experimental complexation strength between Nd-DGA complexes, also known as the stability 
+1 
+constant, can also be predicted from DFT calculations. There is a more favorable free energy of complexation for 
+2 
+Nd-DGA complexes for longer alkyl chains on DGA molecules, consistent with the stability constants shown in 
+3 
+Table 4. Additionally, TiBDGA (shorter T2EHDGA derivative) has unfavorable complexation energies in 
+4 
+comparison to TBDGA (a shorter TODGA derivative).[99] The ability for the relationship between the 
+5 
+complexation strength of TiBDGA and TBDGA to predict the experimental complexation strength of T2EHDGA 
+6 
+and TODGA provides an avenue for future investigations to understand fundamental differences between these 
+7 
+two industrially relevant extractants. 
+8 
+3 
+Supramolecular Aggregate Structure 
+9 
+In n-alkane diluents, the molecular structure has been identified as varying from 1:3 to 1:4 Ln:DGA complexes. 
+10 
+The larger number of DGA molecules per Ln, suggests the presence of DGAs participating in the outer-sphere, 
+11 
+consistent with the formation of supramolecular aggregates. Further investigation of systems in which these 
+12 
+aggregates form requires the combination of dynamic light scattering (DLS), small-angle X-ray (SAXS) and 
+13 
+neutron (SANS) scattering. The application of these techniques to characterize organic phases is not yet routine. 
+14 
+As it is still in the early days of using these techniques to characterize organic phases, there is a necessity to 
+15 
+understand how the data collected from these techniques (especially from large-scale synchrotron and spallation 
+16 
+neutron source facilities) has been previously analyzed and what changes need to be considered for improving the 
+17 
+state of the literature.  
+18 
+ 
+19 
+DLS—also referred to as photon correlation spectroscopy—has been applied to solvent extraction systems as 
+20 
+early as 1958 to address concerns at that time regarding extraction mechanisms based on aggregation.[119] 
+21 
+Thereafter, DLS was used to characterize the influence of aggregation on phase separation in practical 
+22 
+hydrometallurgical LLE systems and to determine the size and dispersity of the oil phase aggregates.[120,121] 
+23 
+Only within the past decade has DLS been used to investigate aggregate morphologies and the mechanistic nature 
+24 
+of phase separation in TODGA chemistry even though the phenomenon of TPF in LLE systems goes back to at 
+25 
+least 1936.[122,123] Even earlier reports of TPF are found in the literature for the purification of large tungsten-
+26 
+oxo clusters from aqueous mineral acids using diethyl ether as the extractant-solvent.[124] With a century of 
+27 
+hydrometallurgy and phase separation observations in LLE, remarkably, it’s only been recently (by comparison) 
+28 
+that TPF of oil phases used for LLE has been cast as a dynamic, critical phenomenon.[123,125–128] 
+29 
+ 
+30 
+Developing a working hypothesis for the structure of extracted Ln3+ DGA species involves determining additional 
+31 
+physiochemical properties, such as aggregate size and aggregate polydispersity.[64] Supramolecular aggregates 
+32 
+composing the nanostructure of the organic phase requires approaching the solution not as simple metal-ligand 
+33 
+interactions, but rather as a complex fluid.[83,88,129,130] Measuring aggregate size distribution is achieved 
+34 
+through DLS.[123,131–134] Modeling aggregate interactions takes into account composition of aggregates 
+35 
+during random aggregate collisions and aggregate growth.[64] These results are strongly dependent on 
+36 
+assumptions that are made when modeling the system. The first assumption is that the aggregate aggregates are 
+37 
+spherical and are under constant Brownian motion from random collisions with solvent molecules.[57] The 
+38 
+second assumption—made to simplify modeling—is the application of the Stokes-Einstein equation. However, 
+39 
+with the presence of multiple TODGA species, the Stokes-Einstein equation is an invalid approach, as it is only 
+40 
+applicable for systems with monodisperse non-interacting aggregates.[54,56]  
+41 
+ 
+42 
+Calculating accurate information regarding aggregate size hinges upon the measurement of refractive index and 
+43 
+viscosity.[135] The refractive index is necessary for calculating the magnitude of the scattering wavevector in 
+44 
+terms of reciprocal space.[134,135] If the refractive index is not measured or the Stokes-Einstein equation is used 
+45 
+in situations that are not accurately described by non-interacting hard-spheres, the calculated aggregates sizes are 
+46 
+to be viewed with caution. Of the array of studies that have collected DLS data, many either made assumptions 
+47 
+about or, alternatively, did not measure the refractive index. Therefore, when browsing DLS literature caveat 
+48 
+emptor is the best approach. Transformation of the scattering intensity from the autocorrelation intensity function 
+49 
+to the pair-distance distribution function in real space, provides information regarding aggregate 
+50 
+size.[89,132,135,136] Although DLS provides valuable information on the average aggregate size, DLS does not 
+51 
+differentiate between different TODGA species, so the results are the combination of monomers, dimers, 
+52 
+tetramers and, in general, n-mers in the organic phase.[57,133] Developing a better understanding of the size 
+53 

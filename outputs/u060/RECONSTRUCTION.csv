@@ -1,0 +1,6 @@
+quantity,formula,source_columns,reconstruction_type,status,note
+D_direct_Sm,"D = C_org,Sm / C_aq,Sm",Table 8 col: Organic Sm / Aqueous Sm,NO_REconstruction_needed,BLOCKED_BY_OCR,Table 8 directly gives per-metal concentrations; no back-calculation required
+D_direct_Nd,"D = C_org,Nd / C_aq,Nd",Table 8 col: Organic Nd / Aqueous Nd,NO_REconstruction_needed,BLOCKED_BY_OCR,same
+D_direct_Ce,"D = C_org,Ce / C_aq,Ce",Table 8 col: Organic Ce / Aqueous Ce,NO_REconstruction_needed,BLOCKED_BY_OCR,same
+D_backcalc_alternative,"y = sum_i x_i*theta*D_i/(1+theta*D_i), D1/D2=beta",only if binary and theta known,NOT_USED,NOT_APPLICABLE,Table 8 is TERNARY (Sm+Nd+Ce); back-calculation would need 3 unknowns with 2 equations
+stoichiometric_check,Total RE = Sm + Nd + Ce,both aqueous and organic,MUST_HOLD,UNUSED_AS_FILL,Do NOT use this to fill OCR gaps: that would be model-based imputation of observations

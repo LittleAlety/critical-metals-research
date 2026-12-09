@@ -1,0 +1,105 @@
+42 
+ 
+complex was not achieved
+analysis 
+ 
+1 
+The contradictions within the literature exist largely because of the limited number of physical, spectroscopic and 
+2 
+small angle scattering investigations with multiple Ln. Stated simply, there is insufficient evidence to support a 
+3 
+structural change across the Ln series. For example, although it would be ideal to collect EXAFS data across the 
+4 
+entire series, it has not been done in a systematic manner. In particular, there is a lack of data on the light Ln in 
+5 
+these systems. As it has been hypothesized that a structural change is purported to occur around Nd, 
+6 
+understanding the structure with the light Ln (i.e., La – Nd) is desired. There are practical problems with the 
+7 
+acquisition of L3-edge EXAFS data for the lightest La; K-edge EXAFS would provide high-resolution structure 
+8 
+insights. Errors regarding questionable assumptions in the analysis of small-angle scattering and DLS data can 
+9 
+propagate to other results. In particular, molecular dynamics simulations are vitiated when validated with 
+10 
+incorrect small-angle scattering data. 
+11 
+ 
+12 
+To move forward and elucidate the correct organic phase structures, several changes need to be made regarding 
+13 
+DGA literature and data collection. Collecting EXAFS on Ln-T2EHDGA complexes will aid in understanding 
+14 
+molecular differences between those observed with the Ln-TODGA system. EXAFS would also be beneficial for 
+15 
+confirming the role of phase modifiers in the Ln-DGA complex, particularly if they participate in the inner-
+16 
+sphere. Additional spectroscopic investigations, such as FT-IR and UV-Vis, would support structural data 
+17 
+obtained via EXAFS and determine the role of co-extracted nitrates. Small-angle scattering techniques, 
+18 
+specifically SANS in the presence of phase modifiers would show if phase modifiers suppressed aggregation, and 
+19 
+to what degree through calculation of the aggregate size and number of extractant molecules per complex. 
+20 
+Although the application of these multiple techniques on both TODGA and T2EHDGA systems is vital, it is 
+21 
+important to stress that the experimentation needs to be done across the Ln series to elucidate structural changes 
+22 
+on both the molecular and supramolecular scale for understanding the unique trend in D values across the Ln 
+23 
+period. 
+24 
+5 
+Concluding Remarks 
+25 
+This review focused on understanding the extracted Ln-DGA complexes and how these changed in the presence 
+26 
+of phase modifiers, different diluents, and in acidic vs. neutral media. Additionally, the results from the molecular 
+27 
+structures were used in tandem with small angle scattering and DLS results to provide a more holistic 
+28 
+understanding of interactions in DGA systems beyond Ln coordination chemistry. Conclusions from each of these 
+29 
+areas are described in Table 6. 
+30 
+ 
+31 
+Table 6. A summary of important conclusions for each of the sections in this literature review. 
+32 
+ 
+33 
+Category 
+Conclusion 
+Ref 
+(DGA)(HNO3) 
+Adducts 
+Most common are 1:1 (DGA interacting with hydronium nitrate ion pair) 
+and 1:2 (HNO3 molecule directly protonates a DGA C=O group) 
+[77,78] 
+Extracted Ln-
+DGA complex 
+1:3 [Ln(DGA)3]3+ or 1:2 [Ln(DGA)2(NO3)x(H2O)y]3-x with outer-sphere 
+anions for charge neutrality 
+[2,50,58,66,
+73,80,96] 
+Using solvent extraction to predict the number of DGA molecules per 
+extracted Ln-DGA complex, operates at length scales beyond the Ln-O 
+bond 
+[11] 
+Applying dispersion and explicit outer-sphere anions (NO3- or Cl-) in DFT 
+calculations are necessary to predict the experimental trend for D(Ln) 
+[11,73] 
+The trend in D(Ln) has been observed in the ratio of extracted H2O per 
+free NO3- (or outer-sphere effects) 
+[11] 
+Phase modifier / 
+solvent effects 
+Adding phase modifiers does not change the extracted Ln inner-sphere, but 
+changes the hydrogen bonding network in the outer-sphere 
+[44,65] 
+Primary function of phase modifiers appears to be solvation of Ln-DGA 
+complex, reducing outer-sphere interactions of Ln-DGA complex with 
+(DGA)(HNO3) adducts 
+[44,65] 
+Diluents role in extraction can encourage interactions between Ln-DGA [2,81,99]

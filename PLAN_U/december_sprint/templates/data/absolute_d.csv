@@ -1,0 +1,1 @@
+record_id,source_id,experiment_id,metal,ligand_M,diluent,temperature_K,phase_ratio_org_aq,D_value,D_type,uncertainty_type,uncertainty_value,lower,upper,data_status,figure_table,page,extractor,reviewer,raw_file_sha256,notes

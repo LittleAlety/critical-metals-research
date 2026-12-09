@@ -1,0 +1,26 @@
+experiment_id,source_id,system_id,ligand,diluent,modifier,temperature_K,acid_initial_M,acid_type,phase_ratio_org_aq,metal_feed_basis,method,replicate_count,independence_group,notes
+E01,S01,S01_LI,LI,n-octanol/kerosene,none,298.15,3.0,HNO3,1:1,single-metal,batch,1,Liu2022_group,LI 来自 ref.16；Table 1 条件aware；配体浓度未明确（Table 2 为 0.024 M）
+E02,S01,S01_LII,LII,n-octanol/kerosene (40/60),none,298.15,3.0,HNO3,1:1,3 mM,batch,1,Liu2022_group,Table 1 条件aware；O:A=1:1；接触时间 30 min；配体浓度未明确（Table 2 为 0.024 M）
+E03,S02,S02_TBDGA,TBDGA,toluene,none,298.15,1.5,HNO3,1:1,5 mM,batch,3,Mowafy2014_group,Table 1 逐值核验 80/80；L2 证据等级
+E04,S02,S02_THDGA,THDGA,toluene,none,298.15,1.5,HNO3,1:1,5 mM,batch,3,Mowafy2014_group,Table 1 逐值核验 80/80；L2 证据等级
+E05,S02,S02_TODGA,TODGA,toluene,none,298.15,1.5,HNO3,1:1,5 mM,batch,3,Mowafy2014_group,Table 1 逐值核验 80/80；L2 证据等级
+E06,S02,S02_TDDGA,TDDGA,toluene,none,298.15,1.5,HNO3,1:1,5 mM,batch,3,Mowafy2014_group,Table 1 逐值核验 80/80；L2 证据等级；TDDGA=C12（四十二烷基）
+E07,S02,S02_TIBDGA,TIBDGA,toluene,none,298.15,1.5,HNO3,1:1,5 mM,batch,3,Mowafy2014_group,Table 1 逐值核验 80/80；L2 证据等级
+E08,S02,S02_T2EHDGA,T2EHDGA (T2EHGGA print),toluene,none,298.15,1.5,HNO3,1:1,5 mM,batch,3,Mowafy2014_group,Table 1 打印名 T2EHGGA，正文 T2EHDGA；L2 证据等级
+E09,S02,S02_DMDPhDGA,DMDPhDGA,toluene,none,298.15,1.5,HNO3,1:1,5 mM,batch,3,Mowafy2014_group,Table 1 逐值核验 80/80；L2 证据等级
+E10,S02,S02_DMDODGA,DMDODGA,toluene,none,298.15,1.5,HNO3,1:1,5 mM,batch,3,Mowafy2014_group,Table 1 逐值核验 80/80；L2 证据等级
+E11,S02,S02_DIBDODGA,DIBDODGA,toluene,none,298.15,1.5,HNO3,1:1,5 mM,batch,3,Mowafy2014_group,Table 1 逐值核验 80/80；L2 证据等级
+E12,S02,S02_D2EHDODGA,D2EHDODGA,toluene,none,298.15,1.5,HNO3,1:1,5 mM,batch,3,Mowafy2014_group,Table 1 逐值核验 80/80；L2 证据等级
+E13,S03,S03_TODGA_SF,TODGA,n-octanol/kerosene (30/70),none,298.15,3.0,HNO3,1:1,1000 ppm,batch,3,Chen2020_group,Table 1 SF 28 项；萃取实验 triplicate；L2 证据等级
+E14,S03,S03_TBDGA_NMR,TBDGA,CDCl3,none,298.15,,,,,NMR,,1,Chen2020_group,Table 4 NMR 4 项；无重复次数
+E15,S03,S03_THDGA_NMR,THDGA,CDCl3,none,298.15,,,,,NMR,,1,Chen2020_group,Table 4 NMR 4 项；无重复次数
+E16,S03,S03_TODGA_NMR,TODGA,CDCl3,none,298.15,,,,,NMR,,1,Chen2020_group,Table 4 NMR 4 项；无重复次数
+E17,S03,S03_T2EHDGA_NMR,T2EHDGA,CDCl3,none,298.15,,,,,NMR,,1,Chen2020_group,Table 4 NMR 4 项；无重复次数
+E18,S03,S03_TBDGA_logB,TBDGA,methanol,none,298.15,,,,,fluorescence titration,3,Chen2020_group,Table 5 logβ 12 项；荧光滴定 triplicate
+E19,S03,S03_THDGA_logB,THDGA,methanol,none,298.15,,,,,fluorescence titration,3,Chen2020_group,Table 5 logβ 12 项；荧光滴定 triplicate
+E20,S03,S03_TODGA_logB,TODGA,methanol,none,298.15,,,,,fluorescence titration,3,Chen2020_group,Table 5 logβ 12 项；荧光滴定 triplicate
+E21,S03,S03_T2EHDGA_logB,T2EHDGA,methanol,none,298.15,,,,,fluorescence titration,3,Chen2020_group,Table 5 logβ 12 项；荧光滴定 triplicate
+E22,S11,S11_TODGA_slope,TODGA,various alcohols/ketones/alkanes,none,298.15,4.0,HNO3,1:1,,slope analysis,1,DIL2021_group,Table 3 表观配体斜率；Eu；稀释剂系列
+E23,S06,S06_Nd_IR,Nd-DMDODGA complex,,,298.15,,,,,FTIR,,1,IR2025_group,仅 Nd FTIR；非 D 标签
+E24,S08,S08_SOLID24,SOLID24,,,298.15,,,,,solid adsorption,,1,SOLID2024_group,固体吸附剂 SF；非液液萃取
+E25,S13,S13_An2024SI,An 2024 SI Tables,,,298.15,,,,,extraction,,,An2024_group,BLOCKED；HTTP 403/404；本地缓存不存在

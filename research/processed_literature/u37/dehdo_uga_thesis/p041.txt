@@ -1,0 +1,30 @@
+ 
+ Chapter 1 
+ 
+7
+3. Long term heat production is reduced, which increases the capacity of a repository, as 
+the packaging density in most cases is determined by the heat load. 
+4. The volume of high level waste is reduced. 
+In addition, some valuable fission products such as cesium, strontium, and platinum 
+group metals such as Pd can be extracted for industrial use. In this context, reprocessing of 
+spent nuclear fuel is very useful not only for the safe disposal of radiotoxic materials but also 
+for obtaining valuable radionuclides.                 
+The spent nuclear fuel can be reprocessed in two ways, using aqueous and non-
+aqueous reprocessing methods. A brief view of non-aqueous reprocessing is given below and 
+aqueous reprocessing will be dealt in detail in the subsequent sections.  
+ 
+1.5.1. Non-aqueous reprocessing (Pyrochemical process) 
+A family of high temperature chemical processes that utilize oxidation - reduction 
+reaction to effect chemical separations are called as pyrochemical processes [8]. Among the 
+several pyrochemical processes that are known, three are currently under development in 
+different countries. They are: (a) the oxide electrowinning process, developed by Research 
+Institute of Atomic Reactors (RIAR), Russia, suitable for reprocessing of oxide fuel, (b) the 
+electrorefining process, developed by Argonne National Laboratory (ANL), USA, suitable 
+for reprocessing of metallic fuel and (c) the fluoride volatility process developed by Russia 
+and USA, suitable for the oxide as well as molten salt reactor fuels. 
+Though, Pyrochemical process has attractive features such as less number of process 
+steps, less criticality problems, lower volumes of waste generated and easier waste 
+management etc, it has several limitations compared to aqueous reprocessing such as lower 
+separation factors for fission products, need for remotisation, need for sophisticated 
+equipment, need for high purity inert atmosphere to enable handling of hygroscopic salts and 
+reactive metals, high temperature operation etc,. In addition, pyro process is a batch process, 

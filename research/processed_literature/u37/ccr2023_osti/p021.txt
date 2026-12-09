@@ -1,0 +1,79 @@
+21 
+ 
+hydrogen bonding in the core since DGAs, HNO3 (both associated and dissociated), and H2O are all hydrogen 
+1 
+bond promoting molecules, either as a donor or acceptor.[91] 
+2 
+ 
+3 
+To provide insight regarding if different nitrate source effects the Ln3+ coordination environment, a 0.1 M 
+4 
+T2EHDGA/n-dodecane system in HNO3 was compared with NaNO3, following addition of Eu3+, as shown in 
+5 
+Figure 7. Under neutral conditions (3 M NaNO3) a red-shift was observed in the C=O stretch at 1614 cm-1 but 
+6 
+was blue-shifted in comparison to the 3 M HNO3 system. This indicates a weaker C=O bond and therefore a 
+7 
+stronger Eu-O bond in acidic (HNO3) media. In NaNO3, the O-N-O symmetric stretch was absent following 
+8 
+NaNO3 contact, but appeared following Eu3+ contact, indicating either nitrate coordination to Eu3+ or some degree 
+9 
+of HNO3 interaction (as acidic Eu3+ sources have some concentration of H+). The availability of H+ in the Eu3+ 
+10 
+source makes it difficult to make conclusions regarding the location of NO3- molecules in this system. Based on 
+11 
+previous data, it would be unlikely that a 1:3 Eu:T2EHDGA complex forms due to the steric hindrance of the ?-
+12 
+branching of T2EHDGA with the remainder of the inner-sphere saturated with either H2O or NO3- molecules. 
+13 
+ 
+14 
+The change in Eu3+ DGA speciation in NaNO3 media was further determined via solvent extraction of TODGA/n-
+15 
+dodecane from 3 M NaNO3. A regression analysis from log DEu vs. log [TODGA] resulted in a decreased average 
+16 
+number of TODGA molecules per Eu3+ of 3.17 in NaNO3 as compared to 4.10 in HNO3.[81] A reduced number 
+17 
+of DGA molecules per Ln3+ results from reducing the propensity for outer-sphere coordination in neutral media, 
+18 
+starved of H+. This further supports the hypothesis that the fourth DGA involved in the Ln-TODGA complex 
+19 
+participates in the outer-coordination sphere through hydrogen interactions as a (DGA)⋅(HNO3) adduct. Different 
+20 
+interactions, specifically regarding outer-sphere coordination following the Ln-NO3- interaction are shown in 
+21 
+Figure 12. In the case of Na+ environment, the hydrogen bonding interactions are restricted due to the system 
+22 
+being H+ starved. However, when H+ is involved in the system, there can be an expansive hydrogen bonding 
+23 
+network allowing interactions between the extracted Ln complex and additional molecules beyond the inner-
+24 
+sphere. 
+25 
+ 
+26 
+ 
+27 
+ 
+Figure 12. NO3- coordination modes and outer-
+sphere effects for (left) neutral media and (right) 
+acidic media. The figures are sourced from 
+materials in Ellis et al.[146] 
+ 
+28 
+In support of the importance of H+ in the extraction of Ln3+ from n-alkane diluents, the coordination sphere of 
+29 
+Nd3+ was further studied via UV-Visible spectroscopy. For a system containing 0.1 M T2EHDGA/n-dodecane, 
+30 
+there was no change in both the hypersensitive band and non-hypersensitive bands when varying the 
+31 
+concentration of T2EHDGA from 0.09 M to 0.9 M, following contact with H2O, as shown in Figure 13. [29] This 
+32 
+is consistent with other spectroscopic data, both FT-IR and NMR which also show no spectral changes under 
+33 
+these conditions. Similar observations were noted when in contact with 3 M NaNO3, although under acidic 
+34 
+conditions (3 M HNO3) there was a drastic change in Nd3+ electronic structure for both the hypersensitive Nd3+ 
+35 
+band at 584 nm and the non-hypersensitive band at 735 nm. This resulted in two Nd3+ species, as indicated by the 
+36 

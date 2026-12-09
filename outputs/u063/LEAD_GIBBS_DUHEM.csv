@@ -1,0 +1,12 @@
+test_id,description,expected,got,passed,detail
+GD-I-2,理想溶液 等摩尔二元,<1e-6,8.957e-11,True,
+GD-I-2,理想溶液 稀溶液,<1e-6,9.657e-10,True,
+GD-I-3,理想溶液 三元等摩尔,<1e-6,5.971e-11,True,
+GD-I-3,理想溶液 三元不等,<1e-6,3.225e-10,True,
+GD-E-bin,Margules 自洽 等摩尔二元,<1e-5,8.957e-11,True,
+GD-E-bin,Margules 自洽 稀溶液,<1e-5,9.594e-10,True,
+GD-BAD,不自洽模型 稀溶液 x=0.01（应被检出）,>1e-3,3.914e-01,True,residual is O(A/RT) ~ 0.403
+GD-BAD,不自洽模型 不对称 x=0.2（应被检出）,>1e-3,1.936e-01,True,residual is O(A/RT) ~ 0.403
+GD-BAD,不自洽模型 不对称 x=3（应被检出）,>1e-3,3.782e-02,True,residual is O(A/RT) ~ 0.403
+GD-BAD-BLIND,等摩尔点检不出（已知盲区，非缺陷）,<1e-6,8.957e-11,True,at x=0.5 the defect cancels exactly; a suite using only equimolar points would MISS this violation
+GD-BAD-MAGNITUDE,反例残差量级与解析值一致,0.9~1.1×,1.0000×,True,analytic prediction |A[x_j(1-x_j) - sum x_i^2]| / RT = 0.193630

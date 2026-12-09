@@ -1,0 +1,13 @@
+need,have_locally,evidence,gap_type,what_it_would_resolve
+配体浓度序列（≥5 点，≥5× 跨度）,NO,Stamberga/Mowafy 均为单一 0.1 M；其余文献零散,CRITICAL_GAP,K2 vs K3 不可分
+同酸不同稀释剂（受控对比）,NO,无,CRITICAL_GAP,稀释剂效应
+同稀释剂不同酸（受控对比）,NO,无,CRITICAL_GAP,酸效应；当前 4/5 翻转的归因
+有机相酸负载,NO,U386_CONDITION_LEDGER: acid_loading 100% UNKNOWN,CRITICAL_GAP,酸加合物 M3
+有机相水负载,NO,U386_CONDITION_LEDGER: water_loading 100% UNKNOWN,CRITICAL_GAP,水加合物 M4
+自由配体活度（实测）,NO,全部文献只报总配体,CRITICAL_GAP,L_free vs L_total；ML3↔ML2 循环
+配位计量（跨配体 EXAFS/光谱）,PARTIAL,Stamberga 有 Eu-TODGA EXAFS/DFT，但单配体单介质,PARTIAL_GAP,配位几何机制
+温度依赖（多配体）,PARTIAL,Mowafy 有 TDDGA 的 ΔH/ΔS,PARTIAL_GAP,熵/焓分离
+聚集/散射数据,NO,无,CRITICAL_GAP,M5 聚集模型
+平衡时间曲线,NO,两来源均只报单点接触时间,MODERATE_GAP,动力学 vs 平衡
+活度系数（3 M HCl/HNO3）,NO,无,NEEDS_LITERATURE_LOOKUP,K' -> K° 转换
+第三相边界,NO,无,MODERATE_GAP,高配体浓度实验可行性

@@ -1,0 +1,43 @@
+Chapter 2 
+47 
+ 
+Figure 2.3. IR-spectrum of DODGAA 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Figure 2.4. Mass spectrum of DODGAA 
+4000
+3500
+3000
+2500
+2000
+1500
+1000
+50
+60
+70
+80
+90
+100
+110
+C-O ~1120cm-1
+C-O-H~ 1200-1400 cm
+-1
+CH2 ~1465cm-1
+C-N~ 1000-1350 cm
+-1
+C=O
+CH3
+O-H
+% transmittance
+wavenumber/ cm
+-1

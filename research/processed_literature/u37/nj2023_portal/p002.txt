@@ -1,0 +1,99 @@
+This journal is © The Royal Society of Chemistry and the Centre National de la Recherche Scientifique 2023
+New J. Chem., 2023, 47, 4619–4627 | 4619
+Cite this: New J. Chem., 2023,
+47, 4619
+Synthesis and evaluation of new modified
+diglycolamides with diﬀerent stereochemistry for
+extraction of tri- and tetravalent metal ions†
+Laura Diaz Gomez,
+a Andreas Wilden,
+*a Dimitri Schneider,
+a
+Zaina Paparigas,
+a Giuseppe Modolo,
+a Maria Chiara Gullo,
+b
+Jurriaan Huskens
+b and Willem Verboom
+b
+Americium separation from high level nuclear waste can provide certain benefits such as reducing the
+long-term heat generation or the possibility of re-use as fuel in innovative reactors. The separation is
+carried out through solvent extraction. Among commonly used ligands, diglycolamide (DGA) derivatives
+have shown high distribution ratios for trivalent lanthanides (Ln(III)) and actinides (An(III)). Recently,
+diﬀerent diastereomers of DGAs with substitutions in the backbone have shown an inverse selectivity for
+Am over Cm, in comparison with commonly used DGAs. Hence, we synthesised, characterized, and
+tested novel syn- and anti-diastereomers of tetra-n-octyl and tetra-n-decyl DGAs with two propyl and
+ethyl-methyl substituents at the backbone methylene carbon atoms. The distribution ratios for An(III)
+and Ln(III) were found to be generally lower than for the unsubstituted parent molecules due to steric
+hindrance. On the other hand, 239Pu was much better extracted. All tested ligands showed the inverse
+selectivity for Am with an Am/Cm separation factor (SFAm/Cm) around 1.5. Finally, slope analysis
+confirmed a 1 : 3 metal : ligand ratio for the DGA complexes.
+Introduction
+Numerous processes (e.g., innovative-SANEX,1 AmSel,2 GANEX,3–5
+etc.6,7) have been developed with the main purpose of minimizing
+the radiotoxicity of High-Level Waste (HLW) obtained from
+reprocessing of Spent Nuclear Fuel (SNF). A major focus is the
+separation of the minor actinides Am(III) and Cm(III) from lantha-
+nides and other fission products with the interest of reducing the
+long-term heat generation of SNF.8–10 The separation of particular
+metal ions is achieved by solvent extraction using selective
+hydrophilic or lipophilic ligands in aqueous and/or organic solu-
+tions, or a combination of ligands.11 The main priority nowadays
+is looking for different ligands which can effectively separate
+actinides (An) from lanthanides (Ln) and Am from Cm.12
+Ideally, the ligands are composed of only C, H, O and N (the so-
+called CHON principle) which allows incinerating the final
+waste without generating additional solid waste. Diglycolamides
+(DGAs, e.g., see Fig. 1) are molecules which contain two amide
+groups bound by an ether group. Since 2001, they have been
+tested for their capability to complex actinides and lanthanides in
+order to achieve the separation of minor An and Ln from HLW.13
+However, DGAs usually do not provide the required selectivity for
+An(III) over Ln(III). Therefore, they are often combined with other
+ligands in a synergistic system to enable the envisioned selective
+separation.14,15
+A broad number of DGA derivatives with alkyl substituents
+on the amide groups have been synthesised and tested to assess
+their
+physical
+and
+chemical
+properties,
+specifically
+with
+f-elements.13,16–18 The alkyl chains on the amide groups have
+a direct influence on the solubility of the ligand, e.g., long alkyl
+chains (n-octyl and n-decyl) make the compounds lipophilic
+and present high distribution ratios from process relevant
+HNO3 concentrations (1–6 mol L1) with An(III) and Ln(III).
+However, longer alkyl chains cause reduced distribution ratios
+due to steric hindrance.13,17,19 On the other hand, short alkyl
+chains give hydrophilic DGAs. N,N,N0,N0-tetra-n-octyl diglycola-
+mide
+(TODGA)
+and
+N,N,N0,N0-tetra-n-decyl
+diglycolamide
+(TDDGA) have been shown to be potential ligands for solvent
+extraction processes with high lipophilic solubility and high
+An(III) distribution ratios.1,2,13,19,20 Afterwards, substituents on
+both methylene carbons in the backbone of the molecule with
+alkyl groups have been introduced to find that these groups
+a Forschungszentrum Ju¨lich GmbH, Institut fu¨r Energie und Klimaforschung,
+Nukleare Entsorgung (IEK-6), 52428 Ju¨lich, Germany.
+E-mail: a.wilden@fz-juelich.de
+b Laboratory of Molecular Nanofabrication, Department for Molecules & Materials,
+Mesa+ Institute for Nanotechnology, University of Twente, 7500 AE Enschede,
+The Netherlands
+† Electronic supplementary information (ESI) available. See DOI: https://doi.org/
+10.1039/d2nj05663a
+Received 18th November 2022,
+Accepted 11th January 2023
+DOI: 10.1039/d2nj05663a
+rsc.li/njc
+NJC
+PAPER
+Open Access Article. Published on 12 January 2023. Downloaded on 1/22/2024 11:06:14 AM. 
+This article is licensed under a Creative Commons Attribution 3.0 Unported Licence.
+View Article Online
+View Journal | View Issue

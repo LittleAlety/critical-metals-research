@@ -1,0 +1,28 @@
+Chapter 2 
+61 
+ 
+2.3.8. Stripping studies 
+Batch studies were conducted to optimize the conditions required for complete 
+recovery of trivalent metal ions from the loaded organic phase. The experiment involved 
+equilibration of equal volumes of organic and aqueous phase spiked with desired 
+isotope/HLLW tracer for one hour. The organic phase was either 0.1 M DEHDODGA-0.5 M 
+DHOA/n-dodecane or irradiated 0.1 M UDGA/n-dodecane or other solvent composition of 
+interest. Aqueous phase was either 3 M nitric acid or 4 M nitric acid or simulated HLLW. 
+The organic phase was pre-equilibrated with the corresponding aqueous phase prior to the 
+metal ion loading.  
+After equilibration, a known volume of loaded organic phase was equilibrated with 
+equal volume of a stripping solution. The stripping solution was either 0.1 M nitric acid or a 
+solution of DTPA at desired acidity or DTPA-citric acid formulation depending upon the 
+nature of experiment. The stripping solution composed of DTPA and citric acid at various pH 
+values. After equilibration, the aqueous phase was removed and the organic phase was 
+contacted again with fresh stripping solution. This procedure was repeated until the metal ion 
+present in organic phase was recovered quantitatively. The aqueous phase collected after each 
+stage was analyzed for the metal ion by the procedure described above.  
+ 
+2.3.9. Third phase formation studies 
+The third phase studies were carried out in various UDGAs synthesized in the present 
+work by equilibrating desired concentration of UDGA in desired diluents with equal volume 
+of desired aqueous phase. Various diluents such as n-decane, n-dodecane, n-tetradecane etc., 
+were used in the present study. The aqueous phase may be desired concentration of nitric acid 
+alone or known concentration of Nd(III) in desired concentration of nitric acid. In some 
+experiments, the organic phase was added with desired concentration of phase modifier such 

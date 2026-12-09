@@ -1,0 +1,125 @@
+{
+  "Ravi2012": {
+    "pdf": "ravi2012_tuning.pdf",
+    "n_captions": 16,
+    "n_sentences": 249,
+    "n_body_flagged": 8,
+    "flagged": [
+      {
+        "sentence": "The distribution ratio of Am(III) and Eu(III) increased with increase in the concentration of nitric acid; whereas, the distribution ratio of Sr(II) reached a maximum at 4 M nitric acid followed by decrease at higher acidities.",
+        "limit_kw": [
+          "\\bwhereas\\b"
+        ],
+        "relevant_kw": [
+          "\\bEu\\b",
+          "\\bAm\\b"
+        ]
+      },
+      {
+        "sentence": "The distribution ratio of Am(III) in 0.1 M DHDODGA/n-dodecane could not be measured above 4 M nitric acid due to its third-phase formation.",
+        "limit_kw": [
+          "\\bcould not\\b"
+        ],
+        "relevant_kw": [
+          "\\bAm\\b"
+        ]
+      },
+      {
+        "sentence": "However, the distribution ratio of Eu(III) is always higher than Am(III) at all acidities in all DGAs -1.8 -1.6 -1.4 -1.2 -1.0 -0.8 -0.6 -2.5 -2.0 -1.5 log[H +] org-2log[H +] aq log[DGA] free DHDODGA, intercept: -1.097, K H : 0.08.",
+        "limit_kw": [
+          "\\bhowever\\b"
+        ],
+        "relevant_kw": [
+          "\\bEu\\b",
+          "\\bAm\\b"
+        ]
+      },
+      {
+        "sentence": "However, 0.1 M TODGA/n-dodecane forms third-phase with 6 M nitric acid and with a solution of 8 mM neodymium in 3 M HNO3 at 298 K [13].",
+        "limit_kw": [
+          "\\bhowever\\b"
+        ],
+        "relevant_kw": [
+          "TODGA"
+        ]
+      },
+      {
+        "sentence": "The third-phase is observed only when the initial concentration of nitric acid is increased above 3.6, 6, 7, and 12 M in DHDODGA, TODGA, D2DODGA and D3DODGA systems respectively.",
+        "limit_kw": [
+          "\\bonly\\b"
+        ],
+        "relevant_kw": [
+          "TODGA"
+        ]
+      },
+      {
+        "sentence": "Under these conditions, the neodym- ium(III) concentration in organic phase is *31 mM, which corresponds to the Nd:DGA stoichiometry is 1:3.",
+        "limit_kw": [
+          "\\bunder\\s+these\\s+conditions"
+        ],
+        "relevant_kw": [
+          "stoichiometr",
+          "\\bNd\\b"
+        ]
+      },
+      {
+        "sentence": "However, at high concentrations of neodymium ([600 mM) in 3–4 M HNO3 medium, 0.1 M D3DODGA/n-dodecane results in the formation of third-phase with the LOC of *32 mM.",
+        "limit_kw": [
+          "\\bhowever\\b"
+        ],
+        "relevant_kw": [
+          "LOC"
+        ]
+      },
+      {
+        "sentence": "However, the LOC of nitric acid and neodymium (III) increased in the order of DHDODGA \\ TODGA \\ D2DODGA \\ D3DO DGA.",
+        "limit_kw": [
+          "\\bhowever\\b"
+        ],
+        "relevant_kw": [
+          "TODGA",
+          "LOC"
+        ]
+      }
+    ]
+  },
+  "Kolesar2024": {
+    "pdf": "A comparative study on the coordination of diglycolamide isomers with Nd( scp iii scp ) extraction, third phase formation, structure, and computational studies.pdf",
+    "n_captions": 19,
+    "n_sentences": 190,
+    "n_body_flagged": 3,
+    "flagged": [
+      {
+        "sentence": "N,N,N0,N0- Tetraoctyl diglycolamide (TODGA)3–5 and N,N,N0,N0-tetra(2- ethylhexyl) diglycolamide (TEHDGA) are the most extensively studied DGAs and have been applied in several HLLW separa- tion processes.6,7 However, they suﬀer the problem of third phase formation in the extraction process.",
+        "limit_kw": [
+          "\\bhowever\\b"
+        ],
+        "relevant_kw": [
+          "TODGA",
+          "TEHDGA",
+          "third phase"
+        ]
+      },
+      {
+        "sentence": "(1/T) are approximately linear, and the slope and intercept values can be used to calculate the values of DH and DS base on eqn (7).",
+        "limit_kw": [
+          "\\bapproximately\\b"
+        ],
+        "relevant_kw": [
+          "slope"
+        ]
+      },
+      {
+        "sentence": "For LI, the Mulliken charges on Oamide1 and Oamide2 are the same, whereas, for LII, the Mulliken charge on Oamide1 is larger than that on Oamide2, which would aﬀect the interaction Fig. 9 LOC and CAC of Nd(III) as a function of n-octanol concentration.",
+        "limit_kw": [
+          "\\bwhereas\\b"
+        ],
+        "relevant_kw": [
+          "LOC",
+          "CAC",
+          "\\bNd\\b"
+        ]
+      }
+    ]
+  }
+}

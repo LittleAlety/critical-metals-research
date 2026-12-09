@@ -1,0 +1,21 @@
+conversion_id,from_unit,to_unit,conversion_formula,basis,atomic_weight_source,notes,risk_level
+U001,mol/L,mmol/L,×1000,SI molarity,NA,简单数量级换算；无歧义,LOW
+U002,mmol/L,mol/L,/1000,SI molarity,NA,简单数量级换算；无歧义,LOW
+U003,mg/L,mol/L,/ (atomic_weight * 1000),mass/volume to moles/volume,IUPAC 2021 standard atomic weights,"需原子量；Ln 范围 138.91–174.97；误差 <0.1%",MEDIUM
+U004,mol/L,mg/L,* atomic_weight * 1000,moles/volume to mass/volume,IUPAC 2021 standard atomic weights,需原子量；Ln 范围 138.91–174.97,MEDIUM
+U005,µg/L,mg/L,/1000,mass concentration,NA,简单数量级换算；无歧义,LOW
+U006,mg/L,µg/L,*1000,mass concentration,NA,简单数量级换算；无歧义,LOW
+U007,ppb (w/v),mg/L,/1000,mass/volume,NIST/ISO definition,"ppb_w/v = µg/L；仅当 1 L ≈ 1 kg 时成立（水溶液近似）",MEDIUM
+U008,mg/L,ppb (w/v),*1000,mass/volume,NIST/ISO definition,"ppb_w/v = µg/L = mg/L × 1000",MEDIUM
+U009,ppm (w/v),mg/L,/1000,mass/volume,NIST/ISO definition,"ppm_w/v = mg/L；仅当 1 L ≈ 1 kg 时成立（水溶液近似）",MEDIUM
+U010,mg/L,ppm (w/v),*1000,mass/volume,NIST/ISO definition,"ppm_w/v = mg/L；仅当 1 L ≈ 1 kg 时成立",MEDIUM
+U011,ppm (w/w),mg/L,* density / 1000,mass/mass to mass/volume,IUPAC 2021 standard atomic weights + density,"需密度；若未给密度，无法换算；误差可达数倍",HIGH
+U012,mg/L,ppm (w/w),* 1000 / density,mass/volume to mass/mass,IUPAC 2021 standard atomic weights + density,"需密度；若未给密度，无法换算",HIGH
+U013,ppb (w/w),µg/L,* density / 1000,mass/mass to mass/volume,IUPAC 2021 standard atomic weights + density,"需密度；若未给密度，无法换算",HIGH
+U014,µg/L,ppb (w/w),* 1000 / density,mass/volume to mass/mass,IUPAC 2021 standard atomic weights + density,"需密度；若未给密度，无法换算",HIGH
+U015,%,mol/L,/100,percent to molarity,NA,仅当明确为 v/v 且溶质摩尔体积已知时可用；通常不可直接换算,HIGH
+U016,mol/L,%,*100,percent to molarity,NA,仅当明确为 v/v 且溶质摩尔体积已知时可用；通常不可直接换算,HIGH
+U017,D (distribution ratio),logD,log10(D),definition,NA,D = [M]_org / [M]_aq；logD 是 D 的对数,LOW
+U018,logD,D,10^logD,definition,NA,logD 转 D 时注意 D 可 >1；logD 为负时 D <1,LOW
+U019,SF (separation factor),dimensionless,SF = D_A / D_B,definition,NA,SF 无量纲；两个 D 须同条件,LOW
+U020,ppm (unspecified),variable,N/A,unknown,"原文未说明基准时：w/w 与 w/v 差约密度倍（水溶液 ~1 kg/L）；对 Ln 硝酸盐溶液，密度 ~1.1–1.3 kg/L ⇒ 误差 10–30%",HIGH,""

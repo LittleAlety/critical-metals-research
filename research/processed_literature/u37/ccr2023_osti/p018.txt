@@ -1,0 +1,38 @@
+18 
+ 
+anion and the stronger hydration or greater dehydration penalty on transfer to organic phase depending on the 
+1 
+anion.[54,59,85]  
+2 
+ 
+3 
+Although HCl is not effective in extracting Ln3+, inorganic chloride salts – (FeCl4)1- or (BiCl4)1- – impose a 
+4 
+unique synergistic trend on Ln3+ extraction.[104] These d-block inorganic anions prevent disruption in the 
+5 
+hydrogen bonding network, encouraging more acid transfer. Efficient extraction of trivalent cations follows the 
+6 
+Hoffmeister series where Cl- < NO3- < FeCl4- ~ BiCl4- < ClO4-.[105] This suggests the large, softer anions (e.g., 
+7 
+ClO4-) having a lower charge-to-surface ratio, bind to solutes. This contrasts the behavior of small, harder anions 
+8 
+(e.g., Cl-) with a higher charge-to-surface ratio that repel solutes. The large, softer anions are thereby able to be 
+9 
+positioned in cavities between DGAs and diluents interacting with the extracted Ln-DGA complex without 
+10 
+disrupting the water network. These results with various acids further support the fact that encouraging hydrogen 
+11 
+bonding networks are vital for extraction of Ln, and the results previously obtained with the linear DGAs where 
+12 
+the inner-coordination sphere is saturated with DGAs [Ln(DGA)3]3+ with co-extracted solutes participating in the 
+13 
+outer-sphere. 
+14 
+ 
+15 
+a
+b
+c
+d
+r'
+r'

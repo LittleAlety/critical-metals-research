@@ -1,0 +1,13 @@
+{
+  "frozen_at": "2026-12-08T12:19:49+08:00",
+  "environment": {
+    "python": "3.12.14",
+    "python_executable": "C:\\Users\\Little Alety\\.dsh\\dsh-runtimes\\dsh-primary-runtime\\dependencies\\python\\python.exe",
+    "platform": "Windows-11-10.0.26100-SP0",
+    "machine": "AMD64",
+    "git_version": "git version 2.56.0.windows.2",
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "pytest": "NOT AVAILABLE"
+  }
+}

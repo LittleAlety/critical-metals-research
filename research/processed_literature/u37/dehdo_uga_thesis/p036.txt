@@ -1,0 +1,27 @@
+ 
+ Chapter 1 
+ 
+2
+1.1. Nuclear fuel cycle 
+All the nuclear power plants currently operating in the world are based on nuclear 
+fission. Many types of nuclear reactors have been designed and built to convert the heat 
+produced from a nuclear fission chain reaction to electrical energy. Several stages are 
+involved in the production of electricity through nuclear fission reactors-right from mining of 
+uranium to management of waste. All these stages are collectively called as nuclear fuel 
+cycle, and it can be divided into two parts. From mining of uranium to fuel loading into 
+nuclear reactor is called as “front end of the fuel cycle” and from discharging of spent fuel to 
+waste management is called as “back end of the nuclear fuel cycle”. The fuel that is 
+discharged from a nuclear reactor, known as ‘spent nuclear fuel’, contains valuable materials 
+such as depleted uranium (U), plutonium (Pu) and several radionuclides formed by the fission 
+reaction, known as “fission products”(FPs). There are two options existing worldwide for the 
+nuclear fuel cycle and they are: the once through fuel cycle (or open fuel cycle) and closed 
+fuel cycle. In the once-through fuel cycle, spent nuclear fuel as such is disposed as waste; 
+whereas in the closed fuel cycle, it is chemically processed to recover the fissile materials for 
+fueling the future reactors. Therefore, the closed fuel cycle, enables effective utilization of the 
+fuel resources and also reduces gently the waste volume. Figure 1.1 illustrates the various 
+stages involved in nuclear fuel cycle.  
+ 
+ 
+ 
+                
+                  

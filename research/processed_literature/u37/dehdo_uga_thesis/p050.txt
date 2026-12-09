@@ -1,0 +1,32 @@
+ 
+ Chapter 1 
+ 
+16
+1.8.1. Types of extractants 
+To transfer a metal ion from an aqueous solution in which it exists as a hydrated ion, 
+to an organic phase, it has to be converted to an extractable species. Such a conversion 
+requires the charge neutralization of the metal species and replacement of some or all of its 
+water of hydration by extractants. Hence, chemical reactions between the metal ions present 
+in the aqueous phase and the extractants present in the organic phase are involved in the 
+solvent extraction of metals. Therefore, complexation of a metal ion can be viewed as a 
+conversion of a hydrophilic species into a hydrophobic species. Since it involves the 
+replacement of hydrated water molecules by extractants or ligands, complexing reactions are 
+substitution reactions. Based on the complexing reactions which involve compound 
+formation, ion association and solvation of a metal ion, extractants can be broadly classified 
+into four groups as acidic (cation extractants), basic (anion extractants), neutral (solvating 
+agents) and chelating extractants [14]. Acidic extractants extract cations by compound 
+formation, basic extractants extract anionic species by ion-pair formation, neutral extractants 
+extract neutral species by solvation, and chelating extractants belong to the category of acidic 
+extractants, extract metal ions by chelation with the formation of ring structures involving the 
+extractant molecule and metal ion.  
+ 
+1.8.1.1. Acidic extractants 
+Acidic extractants extract the metal ions by cation-exchange mechanism, in which 
+hydrogen atoms of the extractant are exchanged with metal ions as shown in equation 1.2.  
+Mn+
+(aq) + n HA(org) ⇔ M(A)n(org) + n H+
+(aq)                                           (1.2) 
+Since the extraction takes place with the release of hydrogen ions, usually the 
+extraction of metal ions by acidic extractants takes place at lower acidity. Extracted metal can 
+be stripped at higher acidity. These extractants can have functional groups such as -COOH, 
+>P(O)OH and -SO3H. For example, organic derivatives of phosphorous acids and 

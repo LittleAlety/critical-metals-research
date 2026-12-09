@@ -1,0 +1,33 @@
+61 
+utilized to fit the experimental data. 
+The parameter vectors 
+of Equations 44 an.d 45 converged to 
+(a1 , ••• ,a5 ) = (2.2023, 0.7422, 0.4096, 0.9008, -4.002) 
+( 44a) 
+and 
+(bl, ••• ,b4) = (-0.4239, 0.5075, 1.1582, ':""3.8522) 
+(45a) 
+respectively. 
+Equation 44 predicts the .data best in the ranges 
+0.1 < N5 
+A < 0.9 and 0.5 < H+ < 0.8 with an average er~or of 
+-
+m, 
+-
+less than 7%. 
+Equation 45 predicts best in the ranges 0.05 ~ 
+N5 
+A< 0.9 and 0.4 < H+ < 0.8 with an average error of less 
+m, 
+-
+than 4%. 
+The data in Figure 9 for XT ~ 0.11 Mare correlated non-
+linearly as previously described. 
+The mathematical models and 
+parameter vectors are: 
+(46) 
+where (c1 , ..• ,c4 ) = (0.5612, 0.6775, 1.2931, -3.4724), 
+( 4 7) 
+where (d1 , ••• ,d4 ) = (-0.3099, 0.5959, i.2315, ..:..3.3533). 
+Equation 46 predicts' the data best in the ranges 0.05 ~ Nsm,A < 
+0.9 and 0.4 < H+ < 0.7 with an average error of less than 3~. 

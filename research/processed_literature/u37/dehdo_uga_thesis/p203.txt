@@ -1,0 +1,53 @@
+Chapter 6 
+169 
+ 
+Figure 6.7. DSr(II) as a function of absorbed dose at 298 K in various DEHDODGA 
+systems. Aqueous phase: 3 M nitric acid spiked with (85+89)Sr tracer. Aqueous to organic 
+phase ratio= 1:1. Equilibration time= 1 hour. 
+ 
+ 
+Table 6.3.Variation in the separation factor of Am(III) over Sr(II) with absorbed dose. 
+Organic phase: Irradiated 0.1 M solution of UDGA in n-dodecane. Aqueous phase: 4 M 
+nitric acid spiked with either 241Am or (85+89)Sr tracers.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Dose/kGy 
+SF 
+D3DODGA D3DEHDGA 
+0 
+269 
+516 
+50 
+616 
+279 
+100 
+1820 
+369 
+300 
+4850 
+942 
+0
+200
+400
+0.01
+0.1
+1
+DSr(II)
+Absorbed dose/ kGy
+ 0.1 DEHDODGA/n-dodecane solution prepared with 
+          neat DEHDODGA after irradiation
+ 0.1 M DEHDODGA-0.5 M DHOA/n-dodecane

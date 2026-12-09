@@ -1,0 +1,23 @@
+2
+chemistry must be explored to achieve efficient functional systems. Within this study, we report 
+novel DGA resin materials each incorporating one of the DGAs N,N,N’,N’-tetra-(1-octyl)-3-
+oxapentane-1,5-diamide (TODGA), N,N′-dimethyl-N,N′-dioctyl-3-oxapentane-1,5-diamide 
+(DMDODGA), and 2,2'-oxybis(1-(3-(((2-ethylhexyl)thio)methyl)-4-methylpyrrolidin-1-yl)ethan-
+1-one) (DEHPDGA). The affinity of DGAs across the lanthanide (Ln) series was evaluated for 
+both hydrochloric acid and nitric acid media with varying Ln feed concentrations to study 
+distribution ratios and loading characteristics. Focusing on dysprosium, extended X-Ray 
+Absorption Fine Structure (EXAFS) and density functional theory (DFT) calculations were also 
+utilized to explore coordination chemistry and their effects on ligand performance. The general 
+trend for both acid media resulted in DMDODGA having the highest extraction strength of all 
+three DGAs at varying acid concentrations. Coordination-chemistry analysis supported by 
+loading data, DFT calculations, and EXAFS results under forced loading conditions posited less 
+than the expected 3:1 ligand-to-metal coordination. 
+Introduction
+Rare earth elements (REE) are crucial to the production of manufactured components used in 
+clean-energy and national-security applications. [1]  Given the lack of diversity in their supply, 
+REE, which include the lanthanides (Ln) plus Sc and Y, are considered critical materials, [2] 
+motivating research to find technical solutions enhancing supply-chain security and resiliency.  
+In this regard, separation and purification of REE stand as one of the most significant technical 
+and environmental challenges in the REE supply chain, historically dominating the cost of 
+production. [3] The development of improved separation agents for REE thus continues to be a 
+challenging area for research. [4]  Because of the difficulty in separating the REE from ores and 

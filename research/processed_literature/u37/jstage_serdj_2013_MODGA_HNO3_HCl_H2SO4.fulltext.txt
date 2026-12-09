@@ -1,0 +1,383 @@
+ 
+ 
+ 
+ 
+ 
+Separation of Rare Earth Elements from Base Metals in Concentrated HNO3, H2SO4 and HCl 
+Solutions with Diglycolamide 
+ 
+Hirokazu NARITA* and Mikiya TANAKA 
+Research Institute for Environmental Management Technology, National Institute of Advanced Industrial 
+Science and Technology (AIST), 16-1 Onogawa, Tsukuba, Ibaraki 305-8569, Japan 
+ (Received December 18, 2012; Accepted January 22, 2013) 
+ 
+The separation of Nd(III) and Dy(III) from Fe(III) and Ni(II) in relatively high 
+concentrations of HNO3, HCl and H2SO4 solutions (0.1 – 7 M) was investigated using 
+with 0.1 M N,N′-dimethyl-N,N′-di-n-octyl-diglycolamide (MODGA) in 80 vol% 
+n-dodecane—20 vol% 2-ethylhexanol. In all systems, the extraction percentage (E%) 
+value for Dy(III) is higher than that for Nd(III), and the E% values for Nd(III) and 
+Dy(III) increase with an increase in the acid concentration. The extracted Nd(III) and 
+Dy(III) in the organic phase can be back-extracted using distilled water. The back E% 
+is dependent on the acid concentration in the forward extraction. Both Fe(III) and 
+Ni(II) are poorly extracted in all systems, although Fe(III) is extracted at >2 M HCl. 
+Therefore, Nd(III) and Dy(III) are readily separated from Fe(III) and Ni(II) in the 
+HNO3 and H2SO4 systems. The separation of Nd(III) from Dy(III) is effectively 
+performed in the forward extraction reaction at ~1 M HCl and ~1 M H2SO4 and the 
+back extraction of Nd(III) and Dy(III) from the organic phase produced by extraction 
+from the ~1 M HNO3 solution. 
+ 
+ 
+1. Introduction 
+According to a review paper [1], Nd-Fe-B magnets are used in many advanced applications (e.g., 
+miniature high-capacity hard disk drives, hybrid electric vehicles), since they have the best magnetic 
+properties among all the permanent magnet materials; the Nd-Fe-B magnets contain a few percent of 
+dysprosium to increase their coercivity and are often coated with nickel to prevent rusting. Therefore, 
+separation of neodymium and dysprosium from iron and nickel is one of the most important operations in 
+the recycling of rare earth elements (REE) from magnet scrap. 
+ 
+ 
+Solvent Extraction Research and Development, Japan, Vol. 20, 115 – 121 (2013) 
+ 
+- 115 -
+
+The industrial-scale purification of REE is generally carried out by solvent extraction [2]. 
+Organophosphorus compounds, such as tri-n-butyl phosphate (TBP), di-2-ethylhexyl phosphoric acid 
+(D2EHPA) and 2-ethylhexylphosphonic acid mono-2-ethylhexyl ester (EHPNA), have been used as 
+effective REE extractants; in particular, EHPNA is widely used for the mutual separation of REE. Recently, 
+Naganawa et al. found that di-n-octyl-dioglycolic amic acid (DODGAA) has a high separation factor for 
+trivalent light lanthanide ions from a low acid containing aqueous phase [3]. Since both EHPNA and 
+DODGAA are acidic extractants, they are generally used for metal extraction from dilute acidic solutions. 
+Neutral tridentate extractants: diglycolamide (DGA) compounds, have been extensively studied as 
+extractants for the f-elements in concentrated acidic solution [4]. Among the f-elements, DGA shows high 
+extractabilities for trivalent lanthanides (Ln(III)) [5-7]; the distribution ratio (D) obtained for Ln(III) 
+extraction from a HNO3 solution with N,N′-dimethyl-N,N′-diphenyl-DGA is higher than that with the 
+bidentate N,N′-dimethyl-N,N′-diphenyl- malonamide and tetradentate N,N′-dimethyl-N,N′-diphenyl-3,6- 
+dioxaoctanediamide [6]. Although there have been many reports regarding the DGA—Ln(III)—HNO3 and 
+—HCl systems, there are very few extraction studies of Ln(III) from a H2SO4 solution with DGA [4]. 
+Similarly, studies on Ln(III) separation from base metals with DGA has been limited. 
+In this study, we carried out the solvent extraction of Nd(III) Dy(III), Fe(III) and Ni(II) from HNO3, 
+HCl 
+and 
+H2SO4 
+solutions 
+with 
+N,N′-dimethyl-N,N′-di-n-octyl-DGA 
+(MODGA) 
+(Figure 1), in order to investigate the potential for 
+MODGA as an extractant in the REE recycling 
+process. In addition, we discuss the extraction 
+properties of these metal ions from each inorganic 
+acid solution. 
+ 
+2. Experimental 
+2.1 Reagents 
+Three types of stock solutions of metal ions were prepared by dissolving metal nitrates 
+(Nd(NO3)3·6H2O, Dy(NO3)3·6H2O, Ni(NO3)2·6H2O and Fe(NO3)3·9H2O: Wako Pure Chemical 
+Industry, Ltd.), metal chlorides (NdCl3·6H2O, DyCl3·6H2O, NiCl2·6H2O and FeCl3·6H2O: Wako Pure 
+Chemical Industry, Ltd.) and metal sulfates (Nd2(SO4)3·8H2O: AVOCADO, Dy2(SO4)3·8H2O: Strem 
+Chemicals, Ni SO4·6H2O and Fe2(SO4)3·nH2O: Wako Pure Chemical Industry, Ltd.) in 0.1 M HNO3, 
+HCl and H2SO4 solutions, respectively. MODGA was synthesized using a procedure similar to 
+reference 8. All the chemicals used were of reagent grade. 
+2.2 Solvent extraction 
+The organic solution (0.1 M MODGA in 80 vol% n-dodecane—20 vol% 2-ethylhexanol) was 
+pre-equilibrated with the same volume of a HNO3, HCl or H2SO4 solution in the absence of metal ions. 
+O
+O
+O
+N
+N
+n-C8H17
+H3C
+n-C8H17
+CH3
+ 
+Figure 1. Structure of MODGA 
+- 116 -
+
+Then a portion of the pre-equilibrated organic phase and the same volume of the acidic solution 
+containing Nd, Dy, Fe and Ni (10–3 M each) were poured into a glass tube, vertically shaken for 30 
+min, and then centrifuged. The back extraction of the extracted metals in 0.1 M MODGA was 
+performed using the same volume of distilled water. The pH of the resulting aqueous solution was then 
+measured. The metal concentrations in the aqueous phase were determined by ICP-AES (Horiba 
+ULTIMA2). The concentrations in the organic phase were calculated by the mass balance of the metals 
+before and after extraction. All the experiments were performed at 23±2 °C. 
+ 
+3. Results 
+3.1 HNO3 system 
+Figure 2A shows the E% values for the metal ions as a function of the HNO3 concentration. In the 
+studied HNO3 concentration range, almost 100% of Dy(III) is extracted. The E% value for Nd(III) 
+increases with increasing HNO3 concentration and then attained nearly 100% at 0.7 M. In contrast, Fe(III) 
+and Ni(III) are poorly extracted. 
+The back extraction results for Nd(III) and Dy(III) from the loaded organic phase are shown in 
+Figure 2B. The abscissa indicates the HNO3 concentration in the forward extraction. Both the back E% 
+values for Nd(III) and Dy(III) decrease with increasing HNO3 concentration; the back E% value for Nd(III) 
+is much higher than that for Dy(III). These are the opposite tendencies to those of the E% values for the 
+forward extraction. The pH values of the aqueous phase after the back extraction change from 2.8 to 0.7 
+when the HNO3 concentration in the forward extraction increases from 0.2 M to 5 M. This means that the 
+acid concentration in the aqueous phase after the back extraction is high enough to keep Nd(III) and Dy(III) 
+in the organic phase; actually, the high E% values for Nd(III) and Dy(III) in the lower HNO3 concentration 
+region in the forward extraction is shown in Figure 2A. The different back E% values permit the mutual 
+separation between Nd(III) and Dy(III) during the back extraction stage. 
+0
+20
+40
+60
+80
+100
+0.1
+1
+10
+Nd(III)
+Dy(III)
+Fe(III)
+Ni(II)
+Extraction / %
+[HNO3] / M
+(A)
+0
+20
+40
+60
+80
+100
+0
+1
+2
+3
+4
+0.1
+1
+10
+Nd(III)
+Dy(III)
+pH
+Back Extraction / %
+[HNO3] / M
+ (forward extraction) 
+pH
+(B)
+ 
+Figure 2. (A) E% values for the metal ions as a function of HNO3 concentration; (B) Back E% values 
+for the metal ions and pH of the aqueous phase after the back extraction as a function of HNO3 
+concentration in the forward extraction. 
+- 117 -
+
+3.2 HCl system 
+Dependence of E% values for the metal ions on the HCl concentration is shown in Figure 3A. The 
+E% values for all the metal ions except Ni(II) increase with increasing HCl concentration. The order of the 
+extractabilities is as follows: Dy(III) > Nd(III) > Fe(III) >> Ni(II). At < 1 M HCl, Dy(III) is therefore 
+selectively extracted over the other metal ions. In the 1-2 M HCl concentration range, Nd(II) is 
+preferentially extracted over Fe(III) and Ni(II). 
+Neodymium(III), Dy(III) and Fe(III) are all readily back-extracted using distilled water. The back 
+E% values for Dy(III) decrease at 7 M HCl in the forward extraction. This trend is similar to that in the 
+HNO3 system; Dy(III) remains in the organic phase due to the low pH of the aqueous phase. The mutual 
+separation among Nd(III), Dy(III) and Fe(III) is difficult during the back extraction stage. 
+3.3 H2SO4 system 
+The E% values for the metal ions as a function of the H2SO4 concentration is shown in Figure 4A. 
+Like the HNO3 system, Fe(III) and Ni(III) are not extractable. In contrast, E% value for Nd(III) and Dy(III) 
+drastically increases above 1 M H2SO4 for Nd(III) and 0.7 M for Dy(III). The extraction from the 1 M 
+H2SO4 solution is suitable for the mutual separation of Nd(III) and Dy(III).  
+The back E% values for Nd(III) and Dy(III) extracted from 4 M and 7 M H2SO4 solutions are almost 
+100%, although the pH value in the aqueous solution after the back extraction is low (< 1) (Figure 4B). 
+This result corresponds to the very low E% values at the lower acid concentrations (<1 M H2SO4) in 
+contrast to the HNO3 system. 
+0
+20
+40
+60
+80
+100
+0.1
+1
+10
+Nd(III)
+Dy(III)
+Fe(III)
+Ni(II)
+Extraction / %
+[HCl] / M
+(A)
+0
+20
+40
+60
+80
+100
+0
+1
+2
+3
+4
+0.1
+1
+10
+Nd(III)
+Dy(III)
+Fe(III)
+pH
+Back Extraction / %
+[HCl] / M
+ (forward extraction) 
+pH
+(B)
+ 
+Figure 3. (A) E% values for the metal ions as a function of HCl concentration; (B) Back E% values for 
+the metal ions and pH of the aqueous phase after the back extraction as a function of HCl concentration 
+in the forward extraction. 
+- 118 -
+
+4. Discussion 
+In order to understand the mutual separation between Nd(III) and Dy(III), knowledge of the 
+coordination properties of Ln(III) in solution is required. In general, O-donor extractants including DGA, 
+which belong to hard ligands, strongly bind to cations with higher positive charge densities based on the 
+HSAB theory [9], indicating that the heavier Ln(III)—DGA complexes are more stable than the lighter 
+Ln(III) ones. On the other hand, the Ln(III) ions readily bind to water molecules; the energy required to 
+dehydrate the Ln(III) ions is enhanced with increasing atomic number (i.e., a decrease in ionic radii) [10]. 
+In this study, the magnitude of E% value for Dy(III) is greater than that for Nd(III) in all systems, 
+suggesting that the coordination ability of MODGA to Ln(III) is predominant over the dehydration energy 
+of Ln(III). Besides these factors, the geometry of the coordination site in an extractant and the 
+hydrophobicity of the extracted complex would also have an effect on the magnitude of E% value [5-7]; 
+therefore, an additional study is required to further elucidate the mutual separation of Ln(III) with 
+MODGA. 
+The extractability of Nd(III) and Dy(III) in the HNO3 system is superior to the other acid systems. 
+The neutral diamide compounds usually extract REE(III) from a HNO3 or HCl solution mainly by a 
+solvation mechanism at moderate acid concentrations (Eq. 1) [5, 11, 12].  
+REE3+
+(aq) + 3X-
+(aq) + nE(org)  ↔  [REE(X)3En](org)                       
+(1) 
+(E = extractant, X = NO3
+- or Cl-, n = 1-3) 
+Given that REE(III) extraction occurs by a solvation mechanism, the REE(III) must be neutralized by NO3
+-, 
+Cl- or SO4
+2- [10]; hence, the affinity between REE(III) and their anions provides one of the indications of 
+the extractability of REE(III). However, the affinity estimated by the complex formation constants (K1) 
+decreases in the following order: SO4
+2- > NO3
+- > Cl- [13]. This suggests that the extraction mechanism in 
+the H2SO4 system differs from the other systems. The study of the extraction of REE(III) from a relatively 
+0
+20
+40
+60
+80
+100
+0.1
+1
+10
+Nd(III)
+Dy(III)
+Fe(III)
+Ni(II)
+Extraction / %
+[H2SO4] / M
+(A)
+0
+20
+40
+60
+80
+100
+0
+1
+2
+3
+4
+0.1
+1
+10
+Nd(III)
+Dy(III)
+pH
+Back Extraction / %
+[H2SO4] / M
+ (forward extraction) 
+(B)
+pH
+ 
+Figure 4. (A) E% values for the metal ions as a function of H2SO4 concentration; (B) Back E% values 
+for the metal ions and pH of the aqueous phase after the back extraction as a function of H2SO4 
+concentration in the forward extraction. 
+- 119 -
+
+concentrated H2SO4 solution with a primary amine, Primere-JMT, shows that the protonated extractants 
+extract REE(SO4)3
+3- at 0.2 M H2SO4 [14]. The extraction of REE(III) with MODGA by the ion-pair 
+mechanism seems to be reasonable because Nd(III) and Dy(III) are extractable at high H2SO4 
+concentrations compared to the primary amine, which is a stronger base extractant than MODGA. 
+Therefore, assuming that the REE(SO4)3
+3- species is extracted with MODGA, the extraction equilibrium 
+can be described as 
+REE3+
+(aq) + 3SO4
+2-
+ (aq) + 3H+
+(aq) + nE(org)  ↔  [REE(SO4)3(H∙E)3En-3](org)   
+ 
+(2) 
+(n ≥ 3) 
+At higher concentrations of HNO3 and HCl, REE(III) extraction with MODGA by an ion-pair mechanism 
+could also partly occur as pointed out in a previous report [12]. Additionally, the aggregation of DGA 
+molecules should be considered in order to compare the extractability from different acidic solutions; the 
+critical size of the aggregates provides the preorganized configuration for the special affinity for Ln(III) [4, 
+15]. 
+The extractabilities of Fe(III) and Ni(II) with MODGA are quite low compared to REE(III). 
+According to the HSAB theory, the hard acid properties of Fe(III) and Ni(II) are lower than that of REE(III) 
+[16]. Since MODGA is a typical hard ligand, it probably has a lower affinity for Fe(III) and Ni(II). In 
+contrast, Fe(III) is readily extracted from a high concentrated HCl solution. This is attributable to the 
+ion-pair formation between FeCl4
+- and the protonated MODGA. 
+ 
+5. Conclusion 
+We investigated the potential of MODGA for the separation of Nd(III)/Dy(III)/base metals (Fe(III) 
+and Ni(II)) in concentrated HNO3, HCl and H2SO4 solutions (0.1-7 M). The mutual separation of Nd(III) 
+and Dy(III) can be achieved in the forward extraction at ~1 M HCl and ~1 M H2SO4 and by the back 
+extraction of Nd(III) and Dy(III) from the organic phase produced by extraction from the ~1 M HNO3 
+solution. As for the separation of Nd(III) and Dy(III) over the base metals, the HNO3 and H2SO4 systems 
+are preferable because Fe(III) and Ni(II) are poorly extracted. These properties indicate that MODGA is an 
+effective extractant for REE separation in concentrated acidic solutions. In order to optimize the extraction 
+conditions for practical use, we need to further elucidate the extraction mechanism, especially the H2SO4 
+system, in a future study. 
+ 
+Acknowledgement 
+The authors wish to thank Ms. Kazuko Morisaku and Ms. Kaeko Takada for their technical 
+assistance. A part of this study was financially supported by Japan Oil, Gas and Metals National 
+Corporation (JOGMEC). 
+ 
+ 
+- 120 -
+
+References 
+1) 
+M. Tanaka, T. Oki, K. Koyama, H. Narita, T. Oishi, “Handbook on the Physics and Chemistry of Rare 
+Earths Vol. 43”, 2013, Elsevier B. V., Amsterdam, p. 159. 
+2) 
+M. Cox, “Principles and Practices of Solvent Extraction, 2nd Edition”, 2004, Marcel Dekker, Inc., 
+New York, p.455. 
+3) 
+H. Naganawa, K. Shimojo, H. Mitamura, Y. Sugo, J. Noro, M. Goto, Solvent Extr. Res. Dev., Jpn., 14, 
+151 (2007). 
+4) 
+S. A. Ansari, P. Pathak, P. K. Mohapatra, V. K. Manchanda, Chem. Rev., 112, 1751 (2012). 
+5) 
+H. Narita, T. Yaita, K. Tamura, S. Tachimori, Radiochim. Acta, 81, 223 (1998). 
+6) 
+H. Narita, T. Yaita, S. Tachimori, Solvent Extr. Ion Exch., 22, 135 (2004). 
+7) 
+H. Narita, M. Tanaka, T. Yaita, S.Tachimori, Solvent Extr. Res. Dev., Jpn., 11, 53 (2004). 
+8) 
+L. Yao, R. M. Wharf, G. R. Choppin, “Separations of f Elements”, 1995, Plenum Press, New York, p. 
+31. 
+9) 
+R. G. Pearson, J. Chem. Educ., 45, 581 (1968). 
+10) K. L. Nash, Solvent Extr. Ion Exch., 11, 729 (1993). 
+11) G. P. Wu, J. H. Yang, G. M. Xia, Y. Cui, G. X. Sun, Chinese J. Inorg. Chem., 27, 315 (2011). 
+12) G. Y. S. Chan, M. G. B. Drew, M. J. Hudson, P. B. Iveson, J. Liljenzin, M. Skalberg, L. Spjuth, C. 
+Madic, J. Chem. Soc., Dalton Trans., 649 (1997). 
+13) B. M. L. Bansal, S. K. Patil, H. D. Sharma, J. Inorg. Nucl. Chem., 26, 993 (1964). 
+14) O. A. Desouky, A. M. Daher, Y. K. Abdel-Monem, A. A. Galhoum, Hydrometallurgy, 96, 313 (2009). 
+15) M. P. Jensen, T. Yaita, R. Chiarizia, Langmuir, 23, 4765 (2007). 
+16) R. G. Pearson, J. Chem. Educ., 45, 643 (1968).  
+ 
+- 121 -

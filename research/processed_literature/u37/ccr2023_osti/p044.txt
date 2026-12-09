@@ -1,0 +1,113 @@
+44 
+ 
+  
+ 
+ 
+REFERENCES 
+[1] 
+M.K. Jha, A. Kumari, R. Panda, J. Rajesh Kumar, K. Yoo, J.Y. Lee, Review on hydrometallurgical 
+recovery 
+of 
+rare 
+earth 
+metals, 
+Hydrometallurgy. 
+165 
+(2016) 
+2–26. 
+https://doi.org/10.1016/j.hydromet.2016.01.035. 
+[2] 
+I. Kajan, M. Florianova, C. Ekberg, A. v. Matyskin, Effect of diluent on the extraction of europium(III) 
+and americium(III) with N,N,N’,N’-tetraoctyl diglycolamide (TODGA), RSC Adv. 11 (2021) 36707–
+36718. https://doi.org/10.1039/d1ra07534a. 
+[3] 
+G.A. Picayo, M.P. Jensen, Rare earth separations: Kinetics and mechanistic theories, in: J.-C.G. Bünzli, 
+V.K. Pecharsky (Eds.), Handbook on the Physics and Chemistry of Rare Earths, Elsevier, Amsterdam, 
+2018: pp. 145–225. https://doi.org/10.1016/bs.hpcre.2018.10.002. 
+[4] 
+A.S. Kanekar, S.A. Ansari, R.B. Gujar, D.R. Prabhu, P.N. Pathak, P.K. Mohapatra, V.K. Manchanda, 
+Hydrodynamic properties for N,N,N′,N′-tetraalkyl diglycolamides dissolved in n-dodecane system, Can. J. 
+Chem. Eng. 90 (2012) 682–689. https://doi.org/10.1002/cjce.20559. 
+[5] 
+A.M. Wilson, P.J. Bailey, P.A. Tasker, J.R. Turkington, R.A. Grant, J.B. Love, Solvent extraction: The 
+coordination chemistry behind extractive metallurgy, Chem. Soc. Rev. 43 (2014) 123–134. 
+https://doi.org/10.1039/c3cs60275c. 
+[6] 
+R.J. Ellis, D.M. Brigham, L. Delmau, A.S. Ivanov, N.J. Williams, M.N. Vo, B. Reinhart, B.A. Moyer, 
+V.S. Bryantsev, “Straining” to separate the rare earths: How the lanthanide contraction impacts chelation 
+by 
+diglycolamide 
+ligands, 
+Inorg. 
+Chem. 
+56 
+(2017) 
+1152–1160. 
+https://doi.org/10.1021/acs.inorgchem.6b02156. 
+[7] 
+N.N. Hidayah, S.Z. Abidin, The evolution of mineral processing in extraction of rare earth elements using 
+liquid-liquid 
+extraction: 
+A 
+review, 
+Miner. 
+Eng. 
+121 
+(2018) 
+146–157. 
+https://doi.org/10.1016/j.mineng.2018.03.018. 
+[8] 
+Z. Chen, Z. Li, J. Chen, P. Kallem, F. Banat, H. Qiu, Recent advances in selective separation technologies 
+of 
+rare 
+earth 
+elements : 
+a 
+review, 
+J. 
+Environ. 
+Chem. 
+Eng. 
+10 
+(2022) 
+107104. 
+https://doi.org/10.1016/j.jece.2021.107104. 
+[9] 
+P.F. Lang, B.C. Smith, Ionization energies of lanthanides, J. Chem. Educ. 87 (2010) 875–881. 
+https://doi.org/10.1021/ed100215q. 
+[10] 
+T. Matsutani, Y. Sasaki, S. Katsuta, Separation of light and middle lanthanides using multistage extraction 
+with diglycolamide extractant, Anal. Sci. 37 (2021) 1603–1609. https://doi.org/10.2116/analsci.21P120. 
+[11] 
+A.G. Baldwin, A.S. Ivanov, N.J. Williams, R.J. Ellis, B.A. Moyer, V.S. Bryantsev, J.C. Shafer, Outer-
+sphere water clusters tune the lanthanide selectivity of diglycolamides, ACS Cent. Sci. 4 (2018) 739–747. 
+https://doi.org/10.1021/acscentsci.8b00223. 
+[12] 
+R.J. Ellis, Acid-switched Eu(III) coordination inside reverse aggregates: Insights into a synergistic liquid-
+liquid 
+extraction 
+system, 
+Inorg. 
+Chim. 
+Acta. 
+460 
+(2017) 
+159–164. 
+https://doi.org/10.1016/j.ica.2016.08.008. 
+[13] 
+S.M. Ibrahim, Y. Zhang, Y. Xue, S. Yang, F. Ma, Y. Gao, Y. Zhou, G. Tian, Selective extraction of light 
+lanthanides(III) by N,N-di(2-ethylhexyl)-diglycolamic acid: A comparative study with N,N-dimethyl-
+diglycolamic acid as a chelator in aqueous solutions, ACS Omega. 4 (2019) 20797–20806. 
+https://doi.org/10.1021/acsomega.9b03241. 
+[14] 
+S. Dourdain, I. Hofmeister, O. Pecheur, J.F. Dufrêche, R. Turgis, A. Leydier, J. Jestin, F. Testard, S. 
+Pellet-Rostaing, T. Zemb, Synergism by coassembly at the origin of ion selectivity in liquid-liquid 
+extraction, Langmuir. 28 (2012) 11319–11328. https://doi.org/10.1021/la301733r. 
+[15] 
+C. Bauer, P. Bauduin, J.F. Dufrêche, T. Zemb, O. Diat, Liquid/liquid metal extraction: Phase diagram 
+topology resulting from molecular interactions between extractant, ion, oil and water, Eur. Phys. J. Spec. 
+Top. 213 (2012) 225–241. https://doi.org/10.1140/epjst/e2012-01673-4. 
+[16] 
+R.J. Ellis, Y. Meridiano, J. Muller, L. Berthon, P. Guilbaud, N. Zorz, M.R. Antonio, T. Demars, T. Zemb, 
+Complexation-induced supramolecular assembly drives metal-ion extraction, Chem. - Eur. J. 20 (2014) 
+12796–12807. https://doi.org/10.1002/chem.201403859. 

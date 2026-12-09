@@ -1,0 +1,144 @@
+{
+  "doi": "10.1039/d2nj05663a",
+  "title": "Synthesis and evaluation of new modified diglycolamides with different stereochemistry for extraction of tri- and tetravalent metal ions",
+  "authors": [
+    "Laura Diaz Gomez",
+    "Andreas Wilden",
+    "Dimitri Schneider",
+    "Zaina Paparigas",
+    "Giuseppe Modolo",
+    "Maria Chiara Gullo",
+    "Jurriaan Huskens",
+    "Willem Verboom"
+  ],
+  "journal": "New Journal of Chemistry",
+  "volume": 47,
+  "issue": 10,
+  "pages": [
+    {
+      "page": 1,
+      "file": "page01_dpi300.png",
+      "sha256": "7dc8eee436d50eefda3f9274ff42dc8b2b63b3477e253a7a8da74ad9da9d7187",
+      "bytes": 2152210
+    },
+    {
+      "page": 2,
+      "file": "page02_dpi300.png",
+      "sha256": "6a03f82782f40ad2a4a10fa1aceb96f4b8e1481a98344f63eb0c009a388f5a51",
+      "bytes": 844903
+    },
+    {
+      "page": 3,
+      "file": "page03_dpi300.png",
+      "sha256": "146071d808781714586c313388db1d360e7515023a764fde4c6e18eb860b7f03",
+      "bytes": 941814
+    },
+    {
+      "page": 4,
+      "file": "page04_dpi300.png",
+      "sha256": "35770c7456de3b3ce02957550e8852146243ebcd14ac94ecead82da050182128",
+      "bytes": 1021691
+    },
+    {
+      "page": 5,
+      "file": "page05_dpi300.png",
+      "sha256": "8bd825474226065cba93990db3b544842a99a1d98afbb731e6aa1d3868acd8b7",
+      "bytes": 1101341
+    },
+    {
+      "page": 6,
+      "file": "page06_dpi300.png",
+      "sha256": "9b8ec949b5ad16a5207eef78477b710d99e532ccb26a5c056b922165d9c097f3",
+      "bytes": 1119227
+    },
+    {
+      "page": 7,
+      "file": "page07_dpi300.png",
+      "sha256": "21789dbb132a520d063f1984d8dea8d2b8800a7cff2d4688809618e09caa3ab6",
+      "bytes": 1118220
+    },
+    {
+      "page": 8,
+      "file": "page08_dpi300.png",
+      "sha256": "7f05e30959329401951061b709e9346a919cb7962e8c6b7ffc8bdc4204e8c333",
+      "bytes": 1086879
+    },
+    {
+      "page": 9,
+      "file": "page09_dpi300.png",
+      "sha256": "355c9671007423167f19131003dc6046d035ad5f62a7017fbf6d4bfceb5fea73",
+      "bytes": 1059048
+    },
+    {
+      "page": 10,
+      "file": "page10_dpi300.png",
+      "sha256": "b6ff06f0d81cac77069f7ebf0aef8870f0e756d7d80278440d6adbf137fd9cb8",
+      "bytes": 438205
+    }
+  ],
+  "year": 2023,
+  "license": "CC BY 3.0",
+  "retrieval_url": "https://ris.utwente.nl/ws/portalfiles/portal/349808629/d2nj05663a.pdf",
+  "retrieval_note": "此前 research.utwente.nl/files/... 返回 403；本路径 /ws/portalfiles/portal/ 可直达",
+  "target_figure": "Figure 4（印刷页 4622 = PDF 第 5 页，0-based index 4）",
+  "target_series": "14 个 Ln（不含 Pm）的 distribution ratio vs 1/r，黄色空心菱形 = syn-Et-Me-TDDGA 5A",
+  "conditions": {
+    "extractant": "0.1 mol/L DGA",
+    "diluent": "n-dodecane",
+    "metal": "Ln 各 1e-5 mol/L",
+    "acidity": "7.4 mol/L HNO3（Figure 4 caption）",
+    "phase_ratio": "O:A = 1:1（各 500 uL）",
+    "contact": "30 min",
+    "temperature": "22 C",
+    "shake": "2200 rpm",
+    "analysis": "ICP-MS (PerkinElmer NexION 2000C)",
+    "D_definition": "[M]org/[M]aq"
+  },
+  "uncertainty": {
+    "source": "single measurements（正文 Results）",
+    "author_statement": "0.01 <= D <= 100 时 +-5%；超出此范围更大",
+    "warning": "±5% 是测量不确定度，不是重复实验 SD，也不是逐点置信区间"
+  },
+  "pdf_sha256": "bead7dd0caef3703b77b812abddcab6030f0f76634f2103974a27d21063fd074",
+  "pdf_bytes": 1454869,
+  "pdf_pages": 10,
+  "page5_images": [
+    {
+      "xref": 10,
+      "file": "p5_xref10.png",
+      "width": 80,
+      "height": 15,
+      "ext": "png",
+      "bytes": 464,
+      "sha256": "24c3ce9a234e8731bb3b1a8a0ed551e74b438ecf7ca6da629e89a46919729b10"
+    },
+    {
+      "xref": 108,
+      "file": "p5_xref108.png",
+      "width": 982,
+      "height": 686,
+      "ext": "png",
+      "bytes": 99404,
+      "sha256": "de421499c1b97b7b3f1e645e0a49c6ebe72753a535a31d5668d9f0c5907b0d52"
+    },
+    {
+      "xref": 203,
+      "file": "p5_xref203.png",
+      "width": 982,
+      "height": 688,
+      "ext": "png",
+      "bytes": 125852,
+      "sha256": "2a2d681a9991030f300bdc8bd9cbd165b4904788c7d5bd39b119e88450217495"
+    },
+    {
+      "xref": 297,
+      "file": "p5_xref297.png",
+      "width": 977,
+      "height": 695,
+      "ext": "png",
+      "bytes": 104300,
+      "sha256": "9c62237e363e52ce7154e78ce6366b60f5c79140f649e8b29b5b1377f5f48e57"
+    }
+  ],
+  "figure4_image": "p5_xref108.png（982x686，目视确认为 Figure 4）"
+}

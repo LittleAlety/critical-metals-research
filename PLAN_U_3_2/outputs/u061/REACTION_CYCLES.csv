@@ -1,0 +1,13 @@
+cycle_id,metal_i,metal_j,ligand,reaction_equation,reference_state_metal,reference_state_ligand,charge_balanced,proton_balanced,ligand_stoichiometry_i,ligand_stoichiometry_j,delta_n_ligand,delta_G_cycle_formula,error_propagation_formula,is_synthetic
+C001,La,Nd,TODGA,"La³⁺_aq + Nd·L_org ⇌ Nd³⁺_aq + La·L_org",M³⁺_aq,L_org,yes,yes,1,1,0,RT ln(K_Nd/K_La),sqrt(Var(Nd) + Var(La) - 2*Cov(Nd,La)),SYNTHETIC
+C002,Nd,Dy,TODGA,"Nd³⁺_aq + Dy·L_org ⇌ Dy³⁺_aq + Nd·L_org",M³⁺_aq,L_org,yes,yes,1,1,0,RT ln(K_Dy/K_Nd),sqrt(Var(Dy) + Var(Nd) - 2*Cov(Dy,Nd)),SYNTHETIC
+C003,Dy,Lu,TODGA,"Dy³⁺_aq + Lu·L_org ⇌ Lu³⁺_aq + Dy·L_org",M³⁺_aq,L_org,yes,yes,1,1,0,RT ln(K_Lu/K_Dy),sqrt(Var(Lu) + Var(Dy) - 2*Cov(Lu,Dy)),SYNTHETIC
+C004,La,Dy,TODGA,"La³⁺_aq + Dy·L_org ⇌ Dy³⁺_aq + La·L_org",M³⁺_aq,L_org,yes,yes,1,1,0,RT ln(K_Dy/K_La),sqrt(Var(Dy) + Var(La) - 2*Cov(Dy,La)),SYNTHETIC
+C005,La,Lu,TODGA,"La³⁺_aq + Lu·L_org ⇌ Lu³⁺_aq + La·L_org",M³⁺_aq,L_org,yes,yes,1,1,0,RT ln(K_Lu/K_La),sqrt(Var(Lu) + Var(La) - 2*Cov(Lu,La)),SYNTHETIC
+C006,Nd,Lu,TODGA,"Nd³⁺_aq + Lu·L_org ⇌ Lu³⁺_aq + Nd·L_org",M³⁺_aq,L_org,yes,yes,1,1,0,RT ln(K_Lu/K_Nd),sqrt(Var(Lu) + Var(Nd) - 2*Cov(Lu,Nd)),SYNTHETIC
+C007,Gd,Dy,TODGA,"Gd³⁺_aq + Dy·L_org ⇌ Dy³⁺_aq + Gd·L_org",M³⁺_aq,L_org,yes,yes,1,1,0,RT ln(K_Dy/K_Gd),sqrt(Var(Dy) + Var(Gd) - 2*Cov(Dy,Gd)),SYNTHETIC
+C008,Nd,Gd,TODGA,"Nd³⁺_aq + Gd·L_org ⇌ Gd³⁺_aq + Nd·L_org",M³⁺_aq,L_org,yes,yes,1,1,0,RT ln(K_Gd/K_Nd),sqrt(Var(Gd) + Var(Nd) - 2*Cov(Gd,Nd)),SYNTHETIC
+C009,La,Nd,TODGA,"La³⁺_aq + Nd·L₂_org ⇌ Nd³⁺_aq + La·L₂_org",M³⁺_aq,L_org,yes,yes,2,2,0,RT ln(K_Nd,2/K_La,2),sqrt(Var(Nd,2) + Var(La,2) - 2*Cov(Nd,La; n=2)),SYNTHETIC
+C010,Nd,Dy,TODGA,"Nd³⁺_aq + Dy·L₂_org ⇌ Dy³⁺_aq + Nd·L₂_org",M³⁺_aq,L_org,yes,yes,2,2,0,RT ln(K_Dy,2/K_Nd,2),sqrt(Var(Dy,2) + Var(Nd,2) - 2*Cov(Dy,Nd; n=2)),SYNTHETIC
+C011,La,Nd,D2EHPA,"La³⁺_aq + Nd·(D2EHPA)₃_org ⇌ Nd³⁺_aq + La·(D2EHPA)₃_org",M³⁺_aq,L_org,yes,yes,3,3,0,RT ln(K_Nd/K_La),sqrt(Var(Nd) + Var(La) - 2*Cov(Nd,La)),SYNTHETIC
+C012,Nd,Dy,D2EHPA,"Nd³⁺_aq + Dy·(D2EHPA)₃_org ⇌ Dy³⁺_aq + Nd·(D2EHPA)₃_org",M³⁺_aq,L_org,yes,yes,3,3,0,RT ln(K_Dy/K_Nd),sqrt(Var(Dy) + Var(Nd) - 2*Cov(Dy,Nd)),SYNTHETIC

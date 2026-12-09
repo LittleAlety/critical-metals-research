@@ -1,0 +1,16 @@
+﻿no,abbrev,arm1_raw,arm2_raw,total_multiset,arm1_C,arm2_C,total_C,delta,gamma,SF_Sm_La,D_Nd
+1,TODGA,n-octyl,n-octyl,octyl×4,16,16,32,0.0000,0,90,0.850
+2,TEHDGA,2-ethylhexyl,2-ethylhexyl,2-ethylhexyl×4,16,16,32,0.0000,0,2,0.080
+3,DMDODGA,methyl,n-octyl,methyl×2;octyl×2,2,16,18,0.7778,1,63,482.000
+4,,methyl,2-ethylhexyl,2-ethylhexyl×2;methyl×2,2,16,18,0.7778,1,56,11.700
+5,,methyl,4-butyldecyl,4-butyldecyl×2;methyl×2,2,28,30,0.8667,1,20,0.600
+6,,methyl,"5,9-dimethyldecyl",5×1;9-dimethyldecyl×1;methyl×2,,,,,1,13,2.660
+7,,ethyl,n-octyl,ethyl×2;octyl×2,4,16,20,0.6000,1,85,10.400
+8,,propyl,n-octyl,octyl×2;propyl×2,6,16,22,0.4545,1,114,5.860
+9,,"n-octyl, methyl","n-octyl, methyl",methyl×2;octyl×2,9,9,18,0.0000,0,22,0.200
+10,,n-octyl,"n-octyl, methyl",methyl×1;octyl×3,16,9,25,0.2800,1,69,3.610
+11,,2-methyldec-2a-nyl,,2-methyldec-2a-nyl×2,22,0,22,1.0000,1,11,5.560
+12,,n-octyl,n-decyl,decyl×2;octyl×2,16,20,36,0.1111,1,146,1.440
+13,,n-octyl,"3,5-trimethylhexyl",3×1;5-trimethylhexyl×1;octyl×2,,,,,1,32,0.280
+14,,n-octyl,4-butyldecyl,4-butyldecyl×2;octyl×2,16,28,44,0.2727,1,211,0.100
+15,,n-octyl,"5,9-dimethyldecyl",5×1;9-dimethyldecyl×1;octyl×2,,,,,1,97,0.580
