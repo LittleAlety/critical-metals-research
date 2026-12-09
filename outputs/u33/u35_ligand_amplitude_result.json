@@ -1,0 +1,949 @@
+{
+  "rows": [
+    {
+      "id": "TBDGA",
+      "B": 0.8489989148801443,
+      "A": -0.022276394711152253,
+      "MolWt": 356.551,
+      "MolLogP": 3.8606,
+      "NumRotatableBonds": 16,
+      "BertzCT": 299.833,
+      "RingCount": 0
+    },
+    {
+      "id": "THDGA",
+      "B": 0.8975021324399453,
+      "A": -0.05551732784983137,
+      "MolWt": 468.767,
+      "MolLogP": 6.9814,
+      "NumRotatableBonds": 24,
+      "BertzCT": 392.4234,
+      "RingCount": 0
+    },
+    {
+      "id": "TODGA",
+      "B": 0.8500332576897689,
+      "A": -0.12493873660829993,
+      "MolWt": 580.983,
+      "MolLogP": 10.1022,
+      "NumRotatableBonds": 32,
+      "BertzCT": 489.029,
+      "RingCount": 0
+    },
+    {
+      "id": "TDDGA",
+      "B": 0.8846065812979305,
+      "A": -0.09151498112135022,
+      "MolWt": 805.415,
+      "MolLogP": 16.3438,
+      "NumRotatableBonds": 48,
+      "BertzCT": 692.2048,
+      "RingCount": 0
+    },
+    {
+      "id": "TIBDGA",
+      "B": 0.9123729705610502,
+      "A": -0.09151498112135022,
+      "MolWt": 356.551,
+      "MolLogP": 3.2842,
+      "NumRotatableBonds": 12,
+      "BertzCT": 336.4025,
+      "RingCount": 0
+    },
+    {
+      "id": "T2EHDGA",
+      "B": 0.9454412288607073,
+      "A": -0.14266750356873156,
+      "MolWt": 580.983,
+      "MolLogP": 9.5258,
+      "NumRotatableBonds": 28,
+      "BertzCT": 607.947,
+      "RingCount": 0
+    },
+    {
+      "id": "DMDPhDGA",
+      "B": 0.875506465359855,
+      "A": -0.1870866433571444,
+      "MolWt": 312.369,
+      "MolLogP": 2.329,
+      "NumRotatableBonds": 6,
+      "BertzCT": 586.331,
+      "RingCount": 2
+    },
+    {
+      "id": "DMDODGA",
+      "B": 0.8562344061322164,
+      "A": -0.2596373105057561,
+      "MolWt": 384.605,
+      "MolLogP": 4.6408,
+      "NumRotatableBonds": 18,
+      "BertzCT": 340.5694,
+      "RingCount": 0
+    },
+    {
+      "id": "DIBDODGA",
+      "B": 0.6818576952248737,
+      "A": -0.05551732784983137,
+      "MolWt": 468.767,
+      "MolLogP": 6.6932,
+      "NumRotatableBonds": 22,
+      "BertzCT": 437.7629,
+      "RingCount": 0
+    },
+    {
+      "id": "D2EHDODGA",
+      "B": 0.8154755734074559,
+      "A": -0.2839966563652008,
+      "MolWt": 580.983,
+      "MolLogP": 9.814,
+      "NumRotatableBonds": 30,
+      "BertzCT": 547.3748,
+      "RingCount": 0
+    }
+  ],
+  "results": [
+    {
+      "target": "A",
+      "k": "constant",
+      "MAE": 0.07722688190519414,
+      "pred": [
+        {
+          "id": "TBDGA",
+          "actual": -0.022276394711152253,
+          "pred": -0.14359905203861068,
+          "fallback": false
+        },
+        {
+          "id": "THDGA",
+          "actual": -0.05551732784983137,
+          "pred": -0.13990561502320187,
+          "fallback": false
+        },
+        {
+          "id": "TODGA",
+          "actual": -0.12493873660829993,
+          "pred": -0.1321921251611498,
+          "fallback": false
+        },
+        {
+          "id": "TDDGA",
+          "actual": -0.09151498112135022,
+          "pred": -0.1359058757708109,
+          "fallback": false
+        },
+        {
+          "id": "TIBDGA",
+          "actual": -0.09151498112135022,
+          "pred": -0.1359058757708109,
+          "fallback": false
+        },
+        {
+          "id": "T2EHDGA",
+          "actual": -0.14266750356873156,
+          "pred": -0.1302222621655463,
+          "fallback": false
+        },
+        {
+          "id": "DMDPhDGA",
+          "actual": -0.1870866433571444,
+          "pred": -0.12528680218905597,
+          "fallback": false
+        },
+        {
+          "id": "DMDODGA",
+          "actual": -0.2596373105057561,
+          "pred": -0.11722561695032134,
+          "fallback": false
+        },
+        {
+          "id": "DIBDODGA",
+          "actual": -0.05551732784983137,
+          "pred": -0.13990561502320187,
+          "fallback": false
+        },
+        {
+          "id": "D2EHDODGA",
+          "actual": -0.2839966563652008,
+          "pred": -0.11451902296593859,
+          "fallback": false
+        }
+      ]
+    },
+    {
+      "target": "A",
+      "k": "MolWt",
+      "MAE": 0.08790535047242508,
+      "pred": [
+        {
+          "id": "TBDGA",
+          "actual": -0.022276394711152253,
+          "pred": -0.15542053214987803,
+          "fallback": false
+        },
+        {
+          "id": "THDGA",
+          "actual": -0.05551732784983137,
+          "pred": -0.1399417179487645,
+          "fallback": false
+        },
+        {
+          "id": "TODGA",
+          "actual": -0.12493873660829993,
+          "pred": -0.13329212458283143,
+          "fallback": false
+        },
+        {
+          "id": "TDDGA",
+          "actual": -0.09151498112135022,
+          "pred": -0.19444618065067368,
+          "fallback": false
+        },
+        {
+          "id": "TIBDGA",
+          "actual": -0.09151498112135022,
+          "pred": -0.13949636497687642,
+          "fallback": false
+        },
+        {
+          "id": "T2EHDGA",
+          "actual": -0.14266750356873156,
+          "pred": -0.13038111630425958,
+          "fallback": false
+        },
+        {
+          "id": "DMDPhDGA",
+          "actual": -0.1870866433571444,
+          "pred": -0.11081098971181111,
+          "fallback": false
+        },
+        {
+          "id": "DMDODGA",
+          "actual": -0.2596373105057561,
+          "pred": -0.10722608214820104,
+          "fallback": false
+        },
+        {
+          "id": "DIBDODGA",
+          "actual": -0.05551732784983137,
+          "pred": -0.1399417179487645,
+          "fallback": false
+        },
+        {
+          "id": "D2EHDODGA",
+          "actual": -0.2839966563652008,
+          "pred": -0.10717530990428348,
+          "fallback": false
+        }
+      ]
+    },
+    {
+      "target": "A",
+      "k": "MolLogP",
+      "MAE": 0.08763863168669532,
+      "pred": [
+        {
+          "id": "TBDGA",
+          "actual": -0.022276394711152253,
+          "pred": -0.15430717181862355,
+          "fallback": false
+        },
+        {
+          "id": "THDGA",
+          "actual": -0.05551732784983137,
+          "pred": -0.13994197483377113,
+          "fallback": false
+        },
+        {
+          "id": "TODGA",
+          "actual": -0.12493873660829993,
+          "pred": -0.1329438335946864,
+          "fallback": false
+        },
+        {
+          "id": "TDDGA",
+          "actual": -0.09151498112135022,
+          "pred": -0.1941987260372861,
+          "fallback": false
+        },
+        {
+          "id": "TIBDGA",
+          "actual": -0.09151498112135022,
+          "pred": -0.14107976245837758,
+          "fallback": false
+        },
+        {
+          "id": "T2EHDGA",
+          "actual": -0.14266750356873156,
+          "pred": -0.13007929831481913,
+          "fallback": false
+        },
+        {
+          "id": "DMDPhDGA",
+          "actual": -0.1870866433571444,
+          "pred": -0.11148659104116011,
+          "fallback": false
+        },
+        {
+          "id": "DMDODGA",
+          "actual": -0.2596373105057561,
+          "pred": -0.10923704258321053,
+          "fallback": false
+        },
+        {
+          "id": "DIBDODGA",
+          "actual": -0.05551732784983137,
+          "pred": -0.14008174587893307,
+          "fallback": false
+        },
+        {
+          "id": "D2EHDODGA",
+          "actual": -0.2839966563652008,
+          "pred": -0.10747233035055224,
+          "fallback": false
+        }
+      ]
+    },
+    {
+      "target": "A",
+      "k": "NumRotatableBonds",
+      "MAE": 0.08522557463160016,
+      "pred": [
+        {
+          "id": "TBDGA",
+          "actual": -0.022276394711152253,
+          "pred": -0.15232717484352226,
+          "fallback": false
+        },
+        {
+          "id": "THDGA",
+          "actual": -0.05551732784983137,
+          "pred": -0.1398060843267334,
+          "fallback": false
+        },
+        {
+          "id": "TODGA",
+          "actual": -0.12493873660829993,
+          "pred": -0.13017809565329935,
+          "fallback": false
+        },
+        {
+          "id": "TDDGA",
+          "actual": -0.09151498112135022,
+          "pred": -0.17049880146092036,
+          "fallback": false
+        },
+        {
+          "id": "TIBDGA",
+          "actual": -0.09151498112135022,
+          "pred": -0.1455342101367987,
+          "fallback": false
+        },
+        {
+          "id": "T2EHDGA",
+          "actual": -0.14266750356873156,
+          "pred": -0.12875987065223962,
+          "fallback": false
+        },
+        {
+          "id": "DMDPhDGA",
+          "actual": -0.1870866433571444,
+          "pred": -0.10886124201692848,
+          "fallback": false
+        },
+        {
+          "id": "DMDODGA",
+          "actual": -0.2596373105057561,
+          "pred": -0.11478710794417053,
+          "fallback": false
+        },
+        {
+          "id": "DIBDODGA",
+          "actual": -0.05551732784983137,
+          "pred": -0.14054279745413653,
+          "fallback": false
+        },
+        {
+          "id": "D2EHDODGA",
+          "actual": -0.2839966563652008,
+          "pred": -0.10633156148108774,
+          "fallback": false
+        }
+      ]
+    },
+    {
+      "target": "A",
+      "k": "BertzCT",
+      "MAE": 0.08359768625465079,
+      "pred": [
+        {
+          "id": "TBDGA",
+          "actual": -0.022276394711152253,
+          "pred": -0.13520215689685103,
+          "fallback": false
+        },
+        {
+          "id": "THDGA",
+          "actual": -0.05551732784983137,
+          "pred": -0.12828142628800235,
+          "fallback": false
+        },
+        {
+          "id": "TODGA",
+          "actual": -0.12493873660829993,
+          "pred": -0.13518298634168555,
+          "fallback": false
+        },
+        {
+          "id": "TDDGA",
+          "actual": -0.09151498112135022,
+          "pred": -0.2195868442345698,
+          "fallback": false
+        },
+        {
+          "id": "TIBDGA",
+          "actual": -0.09151498112135022,
+          "pred": -0.11346125829364505,
+          "fallback": false
+        },
+        {
+          "id": "T2EHDGA",
+          "actual": -0.14266750356873156,
+          "pred": -0.15706471082694234,
+          "fallback": false
+        },
+        {
+          "id": "DMDPhDGA",
+          "actual": -0.1870866433571444,
+          "pred": -0.1422601248523997,
+          "fallback": false
+        },
+        {
+          "id": "DMDODGA",
+          "actual": -0.2596373105057561,
+          "pred": -0.06934353136126625,
+          "fallback": false
+        },
+        {
+          "id": "DIBDODGA",
+          "actual": -0.05551732784983137,
+          "pred": -0.13406032685058566,
+          "fallback": false
+        },
+        {
+          "id": "D2EHDODGA",
+          "actual": -0.2839966563652008,
+          "pred": -0.1220325483696624,
+          "fallback": false
+        }
+      ]
+    },
+    {
+      "target": "A",
+      "k": "RingCount",
+      "MAE": 0.07602922348812596,
+      "pred": [
+        {
+          "id": "TBDGA",
+          "actual": -0.022276394711152253,
+          "pred": -0.13816310312379396,
+          "fallback": false
+        },
+        {
+          "id": "THDGA",
+          "actual": -0.05551732784983137,
+          "pred": -0.13400798648145906,
+          "fallback": false
+        },
+        {
+          "id": "TODGA",
+          "actual": -0.12493873660829993,
+          "pred": -0.1253303103866505,
+          "fallback": false
+        },
+        {
+          "id": "TDDGA",
+          "actual": -0.09151498112135022,
+          "pred": -0.12950827982251922,
+          "fallback": false
+        },
+        {
+          "id": "TIBDGA",
+          "actual": -0.09151498112135022,
+          "pred": -0.12950827982251922,
+          "fallback": false
+        },
+        {
+          "id": "T2EHDGA",
+          "actual": -0.14266750356873156,
+          "pred": -0.12311421451659654,
+          "fallback": false
+        },
+        {
+          "id": "DMDPhDGA",
+          "actual": -0.1870866433571444,
+          "pred": -0.12528680218905597,
+          "fallback": true
+        },
+        {
+          "id": "DMDODGA",
+          "actual": -0.2596373105057561,
+          "pred": -0.10849298864946846,
+          "fallback": false
+        },
+        {
+          "id": "DIBDODGA",
+          "actual": -0.05551732784983137,
+          "pred": -0.13400798648145906,
+          "fallback": false
+        },
+        {
+          "id": "D2EHDODGA",
+          "actual": -0.2839966563652008,
+          "pred": -0.10544807041703787,
+          "fallback": false
+        }
+      ]
+    },
+    {
+      "target": "B",
+      "k": "constant",
+      "MAE": 0.05142550346500322,
+      "pred": [
+        {
+          "id": "TBDGA",
+          "actual": 0.8489989148801443,
+          "pred": 0.8576700345526449,
+          "fallback": false
+        },
+        {
+          "id": "THDGA",
+          "actual": 0.8975021324399453,
+          "pred": 0.8522807881571114,
+          "fallback": false
+        },
+        {
+          "id": "TODGA",
+          "actual": 0.8500332576897689,
+          "pred": 0.8575551075737977,
+          "fallback": false
+        },
+        {
+          "id": "TDDGA",
+          "actual": 0.8846065812979305,
+          "pred": 0.8537136271728909,
+          "fallback": false
+        },
+        {
+          "id": "TIBDGA",
+          "actual": 0.9123729705610502,
+          "pred": 0.850628472810322,
+          "fallback": false
+        },
+        {
+          "id": "T2EHDGA",
+          "actual": 0.9454412288607073,
+          "pred": 0.8469542218881378,
+          "fallback": false
+        },
+        {
+          "id": "DMDPhDGA",
+          "actual": 0.875506465359855,
+          "pred": 0.8547247511660103,
+          "fallback": false
+        },
+        {
+          "id": "DMDODGA",
+          "actual": 0.8562344061322164,
+          "pred": 0.8568660910801924,
+          "fallback": false
+        },
+        {
+          "id": "DIBDODGA",
+          "actual": 0.6818576952248737,
+          "pred": 0.8762412811810082,
+          "fallback": false
+        },
+        {
+          "id": "D2EHDODGA",
+          "actual": 0.8154755734074559,
+          "pred": 0.8613948502718325,
+          "fallback": false
+        }
+      ]
+    },
+    {
+      "target": "B",
+      "k": "MolWt",
+      "MAE": 0.056113034930360364,
+      "pred": [
+        {
+          "id": "TBDGA",
+          "actual": 0.8489989148801443,
+          "pred": 0.8540365887014186,
+          "fallback": false
+        },
+        {
+          "id": "THDGA",
+          "actual": 0.8975021324399453,
+          "pred": 0.8515267655411315,
+          "fallback": false
+        },
+        {
+          "id": "TODGA",
+          "actual": 0.8500332576897689,
+          "pred": 0.8608798333917275,
+          "fallback": false
+        },
+        {
+          "id": "TDDGA",
+          "actual": 0.8846065812979305,
+          "pred": 0.8382477087365185,
+          "fallback": false
+        },
+        {
+          "id": "TIBDGA",
+          "actual": 0.9123729705610502,
+          "pred": 0.8394612036536208,
+          "fallback": false
+        },
+        {
+          "id": "T2EHDGA",
+          "actual": 0.9454412288607073,
+          "pred": 0.8452141418893114,
+          "fallback": false
+        },
+        {
+          "id": "DMDPhDGA",
+          "actual": 0.875506465359855,
+          "pred": 0.8437981786249917,
+          "fallback": false
+        },
+        {
+          "id": "DMDODGA",
+          "actual": 0.8562344061322164,
+          "pred": 0.8534467803532798,
+          "fallback": false
+        },
+        {
+          "id": "DIBDODGA",
+          "actual": 0.6818576952248737,
+          "pred": 0.8760562651170122,
+          "fallback": false
+        },
+        {
+          "id": "D2EHDODGA",
+          "actual": 0.8154755734074559,
+          "pred": 0.8665540974428375,
+          "fallback": false
+        }
+      ]
+    },
+    {
+      "target": "B",
+      "k": "MolLogP",
+      "MAE": 0.05644085941639047,
+      "pred": [
+        {
+          "id": "TBDGA",
+          "actual": 0.8489989148801443,
+          "pred": 0.8550105753872054,
+          "fallback": false
+        },
+        {
+          "id": "THDGA",
+          "actual": 0.8975021324399453,
+          "pred": 0.8518957277850988,
+          "fallback": false
+        },
+        {
+          "id": "TODGA",
+          "actual": 0.8500332576897689,
+          "pred": 0.8605889591118429,
+          "fallback": false
+        },
+        {
+          "id": "TDDGA",
+          "actual": 0.8846065812979305,
+          "pred": 0.8332407517520589,
+          "fallback": false
+        },
+        {
+          "id": "TIBDGA",
+          "actual": 0.9123729705610502,
+          "pred": 0.8384842330500819,
+          "fallback": false
+        },
+        {
+          "id": "T2EHDGA",
+          "actual": 0.9454412288607073,
+          "pred": 0.8456826674273205,
+          "fallback": false
+        },
+        {
+          "id": "DMDPhDGA",
+          "actual": 0.875506465359855,
+          "pred": 0.8448193554465311,
+          "fallback": false
+        },
+        {
+          "id": "DMDODGA",
+          "actual": 0.8562344061322164,
+          "pred": 0.8543080088269634,
+          "fallback": false
+        },
+        {
+          "id": "DIBDODGA",
+          "actual": 0.6818576952248737,
+          "pred": 0.8762313754607113,
+          "fallback": false
+        },
+        {
+          "id": "D2EHDODGA",
+          "actual": 0.8154755734074559,
+          "pred": 0.8657100850427382,
+          "fallback": false
+        }
+      ]
+    },
+    {
+      "target": "B",
+      "k": "NumRotatableBonds",
+      "MAE": 0.05670831485835428,
+      "pred": [
+        {
+          "id": "TBDGA",
+          "actual": 0.8489989148801443,
+          "pred": 0.8572045600652725,
+          "fallback": false
+        },
+        {
+          "id": "THDGA",
+          "actual": 0.8975021324399453,
+          "pred": 0.8523208798302417,
+          "fallback": false
+        },
+        {
+          "id": "TODGA",
+          "actual": 0.8500332576897689,
+          "pred": 0.8590933136537582,
+          "fallback": false
+        },
+        {
+          "id": "TDDGA",
+          "actual": 0.8846065812979305,
+          "pred": 0.8256572731299178,
+          "fallback": false
+        },
+        {
+          "id": "TIBDGA",
+          "actual": 0.9123729705610502,
+          "pred": 0.8408052432432115,
+          "fallback": false
+        },
+        {
+          "id": "T2EHDGA",
+          "actual": 0.9454412288607073,
+          "pred": 0.8457667815750882,
+          "fallback": false
+        },
+        {
+          "id": "DMDPhDGA",
+          "actual": 0.875506465359855,
+          "pred": 0.8441249880462308,
+          "fallback": false
+        },
+        {
+          "id": "DMDODGA",
+          "actual": 0.8562344061322164,
+          "pred": 0.8562152002939046,
+          "fallback": false
+        },
+        {
+          "id": "DIBDODGA",
+          "actual": 0.6818576952248737,
+          "pred": 0.8764940191459007,
+          "fallback": false
+        },
+        {
+          "id": "D2EHDODGA",
+          "actual": 0.8154755734074559,
+          "pred": 0.8638832783877445,
+          "fallback": false
+        }
+      ]
+    },
+    {
+      "target": "B",
+      "k": "BertzCT",
+      "MAE": 0.05460852339122465,
+      "pred": [
+        {
+          "id": "TBDGA",
+          "actual": 0.8489989148801443,
+          "pred": 0.8389464339970039,
+          "fallback": false
+        },
+        {
+          "id": "THDGA",
+          "actual": 0.8975021324399453,
+          "pred": 0.8420313308195247,
+          "fallback": false
+        },
+        {
+          "id": "TODGA",
+          "actual": 0.8500332576897689,
+          "pred": 0.8591106685656424,
+          "fallback": false
+        },
+        {
+          "id": "TDDGA",
+          "actual": 0.8846065812979305,
+          "pred": 0.8697549569808463,
+          "fallback": false
+        },
+        {
+          "id": "TIBDGA",
+          "actual": 0.9123729705610502,
+          "pred": 0.8262864051221604,
+          "fallback": false
+        },
+        {
+          "id": "T2EHDGA",
+          "actual": 0.9454412288607073,
+          "pred": 0.8474119843644223,
+          "fallback": false
+        },
+        {
+          "id": "DMDPhDGA",
+          "actual": 0.875506465359855,
+          "pred": 0.8646221982541518,
+          "fallback": false
+        },
+        {
+          "id": "DMDODGA",
+          "actual": 0.8562344061322164,
+          "pred": 0.8424716105495867,
+          "fallback": false
+        },
+        {
+          "id": "DIBDODGA",
+          "actual": 0.6818576952248737,
+          "pred": 0.8745339533746379,
+          "fallback": false
+        },
+        {
+          "id": "D2EHDODGA",
+          "actual": 0.8154755734074559,
+          "pred": 0.870669358849912,
+          "fallback": false
+        }
+      ]
+    },
+    {
+      "target": "B",
+      "k": "RingCount",
+      "MAE": 0.052148223198289045,
+      "pred": [
+        {
+          "id": "TBDGA",
+          "actual": 0.8489989148801443,
+          "pred": 0.8554404807017436,
+          "fallback": false
+        },
+        {
+          "id": "THDGA",
+          "actual": 0.8975021324399453,
+          "pred": 0.8493775785067684,
+          "fallback": false
+        },
+        {
+          "id": "TODGA",
+          "actual": 0.8500332576897689,
+          "pred": 0.8553111878505405,
+          "fallback": false
+        },
+        {
+          "id": "TDDGA",
+          "actual": 0.8846065812979305,
+          "pred": 0.8509895223995204,
+          "fallback": false
+        },
+        {
+          "id": "TIBDGA",
+          "actual": 0.9123729705610502,
+          "pred": 0.8475187237416303,
+          "fallback": false
+        },
+        {
+          "id": "T2EHDGA",
+          "actual": 0.9454412288607073,
+          "pred": 0.8433851914541732,
+          "fallback": false
+        },
+        {
+          "id": "DMDPhDGA",
+          "actual": 0.875506465359855,
+          "pred": 0.8547247511660103,
+          "fallback": true
+        },
+        {
+          "id": "DMDODGA",
+          "actual": 0.8562344061322164,
+          "pred": 0.8545360442952346,
+          "fallback": false
+        },
+        {
+          "id": "DIBDODGA",
+          "actual": 0.6818576952248737,
+          "pred": 0.8763331331586524,
+          "fallback": false
+        },
+        {
+          "id": "D2EHDODGA",
+          "actual": 0.8154755734074559,
+          "pred": 0.8596308983858296,
+          "fallback": false
+        }
+      ]
+    }
+  ],
+  "pairs": [
+    {
+      "x": "TBDGA",
+      "y": "TIBDGA",
+      "deltaB": 0.06337405568090582,
+      "deltaA": -0.06923858641019796
+    },
+    {
+      "x": "TODGA",
+      "y": "T2EHDGA",
+      "deltaB": 0.09540797117093835,
+      "deltaA": -0.01772876696043163
+    },
+    {
+      "x": "TODGA",
+      "y": "D2EHDODGA",
+      "deltaB": -0.034557684282312984,
+      "deltaA": -0.15905791975690084
+    },
+    {
+      "x": "THDGA",
+      "y": "DIBDODGA",
+      "deltaB": -0.21564443721507154,
+      "deltaA": 0
+    }
+  ],
+  "tests": "PASS",
+  "limits": "Single source, ten ligands, exploratory univariate leave-ligand-out, no model selection claim. RingCount unseen category uses intercept fallback. Equal mass pairs not isolated steric interventions. No target anchors used for A or B prediction. Descriptor identity inherited, not independently verified.",
+  "base": "04534d71e279824a00a5419c6dbdeb98ae3b4b6d",
+  "inputs": [
+    {
+      "path": "outputs/u33/u35_cross_metal_transfer_result.json",
+      "blob": "b568fe097e4c10c0a979a540049e4111d7701bc1"
+    },
+    {
+      "path": "PLAN_C/normalized/structure_descriptors.csv",
+      "blob": "2f10d418e00acf32635f7fea2e2e75d278d532d3"
+    }
+  ]
+}
