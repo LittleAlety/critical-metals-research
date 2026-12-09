@@ -1,0 +1,122 @@
+{
+  "input_blob": "50054fdcae6d771ae26244780337b409fd340e06",
+  "n": 74,
+  "p": 60,
+  "rank": 49,
+  "nullity": 11,
+  "reference": {
+    "doi": "10.1007/s10967-012-1905-9",
+    "metal": "Am",
+    "ligand": "D2DODGA",
+    "acid": "HCl",
+    "acid_M": "",
+    "diluent": "1-Decanol"
+  },
+  "basis": [
+    {
+      "free": "ligand=DiBD2DGA",
+      "terms": {
+        "doi=10.1080/07366299.2021.1925002": -1,
+        "ligand=DiBD2DGA": 1
+      },
+      "maxResidual": 0
+    },
+    {
+      "free": "ligand=LII (N,N-dimethyl-N'-dioctyl DGA)",
+      "terms": {
+        "doi=10.1039/D1RA07020G": -1,
+        "ligand=LII (N,N-dimethyl-N'-dioctyl DGA)": 1
+      },
+      "maxResidual": 0
+    },
+    {
+      "free": "ligand=TODGA",
+      "terms": {
+        "doi=10.1007/s10967-020-07368-2": -1,
+        "doi=10.1039/D1RA07534A": -1,
+        "ligand=DHmorDGA": 1,
+        "ligand=DHpipDGA": 1,
+        "ligand=DHpyrDGA": 1,
+        "ligand=DOmorDGA": 1,
+        "ligand=DOpipDGA": 1,
+        "ligand=DOpyrDGA": 1,
+        "ligand=TODGA": 1
+      },
+      "maxResidual": 0
+    },
+    {
+      "free": "acid=HNO3",
+      "terms": {
+        "intercept": -1,
+        "doi=10.1080/07366299.2021.1925002": 1,
+        "acid=HNO3": 1
+      },
+      "maxResidual": 0
+    },
+    {
+      "free": "acid_M=1.004",
+      "terms": {
+        "doi=10.1007/s10967-020-07368-2": -1,
+        "acid_M=1.004": 1
+      },
+      "maxResidual": 0
+    },
+    {
+      "free": "acid_M=4",
+      "terms": {
+        "doi=10.1039/D1RA07534A": -1,
+        "acid_M=4": 1
+      },
+      "maxResidual": 0
+    },
+    {
+      "free": "diluent=10% 1-octanol/n-dodecane",
+      "terms": {
+        "ligand=DHmorDGA": -1,
+        "ligand=DOmorDGA": -1,
+        "diluent=10% 1-octanol/n-dodecane": 1
+      },
+      "maxResidual": 0
+    },
+    {
+      "free": "diluent=40/60 n-octanol/kerosene",
+      "terms": {
+        "doi=10.1039/D1RA07020G": -1,
+        "diluent=40/60 n-octanol/kerosene": 1
+      },
+      "maxResidual": 0
+    },
+    {
+      "free": "diluent=5% 1-octanol/n-dodecane",
+      "terms": {
+        "doi=10.1007/s10967-020-07368-2": -1,
+        "ligand=DHmorDGA": 1,
+        "ligand=DOmorDGA": 1,
+        "diluent=5% 1-octanol/n-dodecane": 1
+      },
+      "maxResidual": 0
+    },
+    {
+      "free": "diluent=75/25 n-dodecane/n-octanol",
+      "terms": {
+        "doi=10.1080/07366299.2021.1925002": -1,
+        "diluent=75/25 n-dodecane/n-octanol": 1
+      },
+      "maxResidual": 0
+    },
+    {
+      "free": "diluent=n-dodecane (no modifier)",
+      "terms": {
+        "intercept": -1,
+        "doi=10.1007/s10967-020-07368-2": 1,
+        "doi=10.1039/D1RA07020G": 1,
+        "doi=10.1039/D1RA07534A": 1,
+        "doi=10.1080/07366299.2021.1925002": 1,
+        "diluent=n-dodecane (no modifier)": 1
+      },
+      "maxResidual": 0
+    }
+  ],
+  "tests": "PASS",
+  "limits": "Treatment-coded additive slope model only; missing acid category retained, no imputation; basis not unique. No claim of physical parameter identification."
+}
