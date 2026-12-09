@@ -1171,6 +1171,7 @@ def main(argv=None):
     # =====================================================================
     _hr('【任务 5】D-optimal：为区分 M3 与 M5，应在什么 λ 区间做实验？')
     lt_grid = (0.01, 0.02, 0.05, 0.10, 0.20, 0.50, 1.0)
+    n_anchor_lig = 2          # ['D2EHPA','PC88A']
     chosen, logdets = d_optimal_select(
         'M5', ['Nd', 'Gd'], ['D2EHPA', 'PC88A'], lt_grid, C0_fixed=1e-3,
         n_pick=4, sigma=SIGMA_NOMINAL)
@@ -1181,7 +1182,7 @@ def main(argv=None):
         print('     （无可行候选）')
     for i, c in enumerate(chosen):
         ld = logdets[i] if i < len(logdets) else float('nan')
-        tag = '(anchor)' if i < len(ligands) else ''
+        tag = '(anchor)' if i < n_anchor_lig else ''
         print('    %d. 配体=%-8s L_T=%-6.3f  log det(FIM)=%.4f %s'
               % (i + 1, c['lig'], c['LT'], ld, tag))
     lt_chosen = sorted({c['LT'] for c in chosen})
