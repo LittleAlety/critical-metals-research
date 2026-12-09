@@ -371,5 +371,203 @@
       "interpretation": "descriptive cross-ligand/cross-medium rank resemblance; Nd mismatch; not matched-condition validation"
     },
     "Liu2020_access": "EBSCO HTML/PDF full-text route was found but redirects to institutional login; no numeric slope data recovered."
+  },
+  "mowafy2014_source_recovery": {
+    "doi": "10.1016/j.seppur.2014.03.005",
+    "source_pdf_sha256": "02257dfdea533f993c577e194fdb257fa34cdf91c7f3820f2dd77939f66210fb",
+    "printed_page20_table1": {
+      "ligands": 10,
+      "metals": 8,
+      "distribution_ratio_cells": 80,
+      "conditions": "1.5 M HNO3; 0.1 M DGA in toluene; 25±0.5 C"
+    },
+    "printed_page22_table2": {
+      "reported_slope_rows": 9,
+      "metals": [
+        "La",
+        "Nd",
+        "Eu"
+      ],
+      "acid_M": [
+        1,
+        3,
+        5
+      ],
+      "values": {
+        "La": [
+          3.75,
+          3.56,
+          3.34
+        ],
+        "Nd": [
+          3.9,
+          3.63,
+          3.2
+        ],
+        "Eu": [
+          3.8,
+          3.6,
+          3.3
+        ]
+      },
+      "interpretation": "1 M only can be treated as stoichiometric under author assumptions; 3/5 M are apparent slopes"
+    },
+    "figures5to7": {
+      "digitized_vector_marker_centers": 41,
+      "counts": {
+        "La_Fig5": 15,
+        "Nd_Fig6": 14,
+        "Eu_Fig7": 12
+      },
+      "digitized_ols_slopes": {
+        "La": {
+          "figure": "Fig.5",
+          "metal": "La(III)",
+          "series": {
+            "1": {
+              "n_points": 5,
+              "digitized_slope": 2.684,
+              "table2_reported_slope": 3.75,
+              "digitized_minus_table2": -1.066,
+              "digitized_intercept": 2.4506,
+              "concentration_range_M": [
+                0.05,
+                0.3998
+              ]
+            },
+            "3": {
+              "n_points": 5,
+              "digitized_slope": 2.3286,
+              "table2_reported_slope": 3.56,
+              "digitized_minus_table2": -1.2314,
+              "digitized_intercept": 2.5757,
+              "concentration_range_M": [
+                0.05,
+                0.3998
+              ]
+            },
+            "5": {
+              "n_points": 5,
+              "digitized_slope": 2.1836,
+              "table2_reported_slope": 3.34,
+              "digitized_minus_table2": -1.1564,
+              "digitized_intercept": 2.5968,
+              "concentration_range_M": [
+                0.05,
+                0.3998
+              ]
+            }
+          },
+          "marker_counts": {
+            "square": 5,
+            "circle": 5,
+            "triangle": 5
+          }
+        },
+        "Nd": {
+          "figure": "Fig.6",
+          "metal": "Nd(III)",
+          "series": {
+            "1": {
+              "n_points": 5,
+              "digitized_slope": 2.6097,
+              "table2_reported_slope": 3.9,
+              "digitized_minus_table2": -1.2903,
+              "digitized_intercept": 2.7258,
+              "concentration_range_M": [
+                0.05,
+                0.3999
+              ]
+            },
+            "3": {
+              "n_points": 5,
+              "digitized_slope": 2.4335,
+              "table2_reported_slope": 3.63,
+              "digitized_minus_table2": -1.1965,
+              "digitized_intercept": 2.7389,
+              "concentration_range_M": [
+                0.05,
+                0.3998
+              ]
+            },
+            "5": {
+              "n_points": 4,
+              "digitized_slope": 2.2993,
+              "table2_reported_slope": 3.2,
+              "digitized_minus_table2": -0.9007,
+              "digitized_intercept": 2.7703,
+              "concentration_range_M": [
+                0.05,
+                0.3
+              ]
+            }
+          },
+          "marker_counts": {
+            "square": 5,
+            "circle": 5,
+            "triangle": 4
+          }
+        },
+        "Eu": {
+          "figure": "Fig.7",
+          "metal": "Eu(III)",
+          "series": {
+            "1": {
+              "n_points": 4,
+              "digitized_slope": 3.1542,
+              "table2_reported_slope": 3.8,
+              "digitized_minus_table2": -0.6458,
+              "digitized_intercept": 2.9097,
+              "concentration_range_M": [
+                0.07,
+                0.3
+              ]
+            },
+            "3": {
+              "n_points": 4,
+              "digitized_slope": 3.0912,
+              "table2_reported_slope": 3.6,
+              "digitized_minus_table2": -0.5088,
+              "digitized_intercept": 3.3335,
+              "concentration_range_M": [
+                0.05,
+                0.1999
+              ]
+            },
+            "5": {
+              "n_points": 4,
+              "digitized_slope": 2.8498,
+              "table2_reported_slope": 3.3,
+              "digitized_minus_table2": -0.4502,
+              "digitized_intercept": 3.2718,
+              "concentration_range_M": [
+                0.05,
+                0.1999
+              ]
+            }
+          },
+          "marker_counts": {
+            "square": 4,
+            "circle": 4,
+            "triangle": 4
+          }
+        }
+      }
+    },
+    "table1_descriptive": {
+      "all_ligand_spearman_range": [
+        0.881,
+        1
+      ],
+      "pairwise_profile_spearman_mean": 0.9275,
+      "two_way_logD_ss_fraction": {
+        "metal": 0.790694,
+        "ligand": 0.14102,
+        "interaction_residual": 0.068286
+      },
+      "replicate_uncertainty": "not reported"
+    },
+    "source_internal_issue": "Table2 slopes are 0.45–1.29 higher than all-marker OLS slopes digitized from Figs5–7; keep representations separate and quarantine from pooled slope model pending reconciliation",
+    "status": "SOURCE_RECOVERED_TABLES_TRANSCRIBED_FIGURE_TABLE_RECONCILIATION_OPEN"
   }
 }
