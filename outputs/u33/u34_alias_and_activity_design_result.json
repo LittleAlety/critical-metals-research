@@ -1,0 +1,183 @@
+{
+  "input_blob": "50054fdcae6d771ae26244780337b409fd340e06",
+  "nullspace_blob": "67d45c625517bd279e3abf7df8c8d2705111db9c",
+  "alias": {
+    "candidateCount": 883,
+    "rankGain": 10,
+    "remaining": 1,
+    "chosen": [
+      {
+        "anchor": "TOK20_TABLE2_DHmorDGA",
+        "change": "ligand",
+        "from": "DHmorDGA",
+        "to": "DiBD2DGA",
+        "condition": {
+          "doi": "10.1007/s10967-020-07368-2",
+          "metal": "Eu",
+          "ligand": "DiBD2DGA",
+          "acid": "HNO3",
+          "acid_M": "1.004",
+          "diluent": "10% 1-octanol/n-dodecane"
+        },
+        "rankGain": 1
+      },
+      {
+        "anchor": "TOK20_TABLE2_DHpyrDGA",
+        "change": "acid_M",
+        "from": "1.004",
+        "to": "4",
+        "condition": {
+          "doi": "10.1007/s10967-020-07368-2",
+          "metal": "Eu",
+          "ligand": "DHpyrDGA",
+          "acid": "HNO3",
+          "acid_M": "4",
+          "diluent": "5% 1-octanol/n-dodecane"
+        },
+        "rankGain": 1
+      },
+      {
+        "anchor": "TOK20_TABLE2_DHpyrDGA",
+        "change": "ligand",
+        "from": "DHpyrDGA",
+        "to": "LII (N,N-dimethyl-N'-dioctyl DGA)",
+        "condition": {
+          "doi": "10.1007/s10967-020-07368-2",
+          "metal": "Eu",
+          "ligand": "LII (N,N-dimethyl-N'-dioctyl DGA)",
+          "acid": "HNO3",
+          "acid_M": "1.004",
+          "diluent": "5% 1-octanol/n-dodecane"
+        },
+        "rankGain": 1
+      },
+      {
+        "anchor": "TOK20_TABLE2_DHpyrDGA",
+        "change": "diluent",
+        "from": "5% 1-octanol/n-dodecane",
+        "to": "40/60 n-octanol/kerosene",
+        "condition": {
+          "doi": "10.1007/s10967-020-07368-2",
+          "metal": "Eu",
+          "ligand": "DHpyrDGA",
+          "acid": "HNO3",
+          "acid_M": "1.004",
+          "diluent": "40/60 n-octanol/kerosene"
+        },
+        "rankGain": 1
+      },
+      {
+        "anchor": "TOK20_TABLE2_DHmorDGA",
+        "change": "diluent",
+        "from": "10% 1-octanol/n-dodecane",
+        "to": "75/25 n-dodecane/n-octanol",
+        "condition": {
+          "doi": "10.1007/s10967-020-07368-2",
+          "metal": "Eu",
+          "ligand": "DHmorDGA",
+          "acid": "HNO3",
+          "acid_M": "1.004",
+          "diluent": "75/25 n-dodecane/n-octanol"
+        },
+        "rankGain": 1
+      },
+      {
+        "anchor": "TOK20_TABLE2_DHmorDGA",
+        "change": "diluent",
+        "from": "10% 1-octanol/n-dodecane",
+        "to": "n-dodecane (no modifier)",
+        "condition": {
+          "doi": "10.1007/s10967-020-07368-2",
+          "metal": "Eu",
+          "ligand": "DHmorDGA",
+          "acid": "HNO3",
+          "acid_M": "1.004",
+          "diluent": "n-dodecane (no modifier)"
+        },
+        "rankGain": 1
+      },
+      {
+        "anchor": "TOK20_TABLE2_DHmorDGA",
+        "change": "ligand",
+        "from": "DHmorDGA",
+        "to": "D2DODGA",
+        "condition": {
+          "doi": "10.1007/s10967-020-07368-2",
+          "metal": "Eu",
+          "ligand": "D2DODGA",
+          "acid": "HNO3",
+          "acid_M": "1.004",
+          "diluent": "10% 1-octanol/n-dodecane"
+        },
+        "rankGain": 1
+      },
+      {
+        "anchor": "LIU22_LII_La",
+        "change": "acid_M",
+        "from": "",
+        "to": "1.004",
+        "condition": {
+          "doi": "10.1039/D1RA07020G",
+          "metal": "La",
+          "ligand": "LII (N,N-dimethyl-N'-dioctyl DGA)",
+          "acid": "HNO3",
+          "acid_M": "1.004",
+          "diluent": "40/60 n-octanol/kerosene"
+        },
+        "rankGain": 1
+      },
+      {
+        "anchor": "TOK20_TABLE2_DHpyrDGA",
+        "change": "diluent",
+        "from": "5% 1-octanol/n-dodecane",
+        "to": "1-Decanol",
+        "condition": {
+          "doi": "10.1007/s10967-020-07368-2",
+          "metal": "Eu",
+          "ligand": "DHpyrDGA",
+          "acid": "HNO3",
+          "acid_M": "1.004",
+          "diluent": "1-Decanol"
+        },
+        "rankGain": 1
+      },
+      {
+        "anchor": "TOK20_TABLE2_DHmorDGA",
+        "change": "ligand",
+        "from": "DHmorDGA",
+        "to": "LII (N,N-dimethyl-N'-dioctyl DGA)",
+        "condition": {
+          "doi": "10.1007/s10967-020-07368-2",
+          "metal": "Eu",
+          "ligand": "LII (N,N-dimethyl-N'-dioctyl DGA)",
+          "acid": "HNO3",
+          "acid_M": "1.004",
+          "diluent": "10% 1-octanol/n-dodecane"
+        },
+        "rankGain": 1
+      }
+    ]
+  },
+  "activityTemplate": {
+    "uniform": [
+      -2,
+      -1,
+      0,
+      1,
+      2
+    ],
+    "uniformResidualSS": 0.0000768407688856404,
+    "optimized": [
+      1,
+      -1,
+      2,
+      1,
+      2
+    ],
+    "optimizedResidualSS": 0.00010245435851418719,
+    "gain": 1.3333333333333333,
+    "symmetricThreeResidualSS": 0
+  },
+  "tests": "PASS",
+  "limits": "Alias rows are counterfactual source-coded design contrasts, not actual observations; old DOI cannot be assigned to new experiments. Remaining rank is conditional on allowed changes and historical reference coding. Activity template optimizes deviation from linear at fixed shape, not all six model families."
+}
