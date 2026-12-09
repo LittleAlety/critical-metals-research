@@ -1,0 +1,2 @@
+function run(){const sp=x=>Math.log1p(Math.exp(x));const f=(x,y)=>1.8*x+.4*y+sp(.47+x+.8*y)-sp(-.73+.3*x-y);let out=[];for(let h of [.1,.5,1,2]){let xx=(f(h,0)+f(-h,0)-2*f(0,0))/h**2,yy=(f(0,h)+f(0,-h)-2*f(0,0))/h**2,xy=(f(h,h)-f(h,-h)-f(-h,h)+f(-h,-h))/(4*h*h);out.push({h,xx,yy,xy,det:xx*yy-xy*xy})}if(out.some(x=>x.det>=0))throw Error("saddle");return {out,tests:"PASS",limits:"one synthetic surface; finite difference bias; no experimental inference"}}
+console.log(JSON.stringify(run(),null,2));
