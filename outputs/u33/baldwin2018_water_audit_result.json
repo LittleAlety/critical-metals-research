@@ -1,0 +1,102 @@
+{
+  "n": 29,
+  "by": [
+    {
+      "metal": "La",
+      "n": 6,
+      "slope": 1.8743224084730217,
+      "range": [
+        0.004,
+        0.077
+      ],
+      "at014": null
+    },
+    {
+      "metal": "Pr",
+      "n": 6,
+      "slope": 2.584035602689139,
+      "range": [
+        0.004,
+        0.07
+      ],
+      "at014": null
+    },
+    {
+      "metal": "Sm",
+      "n": 4,
+      "slope": 4.247244094488188,
+      "range": [
+        0.007,
+        0.025
+      ],
+      "at014": 0.101
+    },
+    {
+      "metal": "Gd",
+      "n": 4,
+      "slope": 4.666172106824927,
+      "range": [
+        0.005,
+        0.018
+      ],
+      "at014": null
+    },
+    {
+      "metal": "Dy",
+      "n": 4,
+      "slope": 4.434504792332268,
+      "range": [
+        0.005,
+        0.018
+      ],
+      "at014": 0.107
+    },
+    {
+      "metal": "Tm",
+      "n": 5,
+      "slope": 4.403133903133903,
+      "range": [
+        0.005,
+        0.016
+      ],
+      "at014": 0.109
+    }
+  ],
+  "pooledSlope": 2.484936493184634,
+  "pooledRMSE": 0.025051079057114917,
+  "leave": [
+    {
+      "metal": "La",
+      "n": 6,
+      "rmse": 0.052277927587193435
+    },
+    {
+      "metal": "Pr",
+      "n": 6,
+      "rmse": 0.01113978959713183
+    },
+    {
+      "metal": "Sm",
+      "n": 4,
+      "rmse": 0.03354925199993076
+    },
+    {
+      "metal": "Gd",
+      "n": 4,
+      "rmse": 0.029405858842670555
+    },
+    {
+      "metal": "Dy",
+      "n": 4,
+      "rmse": 0.025108832815941357
+    },
+    {
+      "metal": "Tm",
+      "n": 5,
+      "rmse": 0.02339351402675212
+    }
+  ],
+  "roundZero": 15,
+  "tests": "PASS",
+  "limits": "Descriptive linear slopes anchored at .047 M blank, rounded printed numbers; no errors-in-variables inference. Metal loads and initial NaNO3 differ; slopes are not hydration stoichiometry. Calculated nitrate and water/nitrate not independent. No D reconstruction where rounded aqueous mass balance yields zero; no phase-boundary fit."
+}
