@@ -3,7 +3,7 @@ import unittest
 import numpy as np
 from scipy.optimize import brentq, least_squares
 
-from u388_b0_forward import solve
+from scripts.u388.u388_b0_forward import solve
 
 
 class U388B1Tests(unittest.TestCase):
