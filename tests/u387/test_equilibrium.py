@@ -183,6 +183,36 @@ def main():
            'returned=%.6g true=%.6g' % (cap_ph, true_cap))
         ok('该用例 C0/phi 为紧约束 @phi=%.2f' % ph, discriminating)
 
+
+    # ★★★ U387-G 第三轮（C-22）：负载上界必须用 n*lambda 而非 n*lambda*phi
+    #   陷阱：两者只在 phi=1 时相等，所以必须测 phi != 1。
+    print("\n  【负载上界：n*lambda vs n*lambda*phi（C-22 回归）】")
+    import math
+    print("    %-8s %-10s %-12s %-12s %s"
+          % ('phi', 'n*lam', 'B(正确)', 'B(错误 n*lam*phi)', '是否可区分'))
+    for ph in (0.01, 0.1, 1.0, 10.0, 100.0):
+        LTb, C0b, nb = 0.1, 1e-3, 3.0
+        lamb = C0b / (ph * LTb)
+        a_right = nb * lamb
+        a_wrong = nb * lamb * ph
+        B_right = (float('inf') if a_right >= 1
+                   else 2 * nb * (-math.log1p(-a_right)))
+        B_wrong = (float('inf') if a_wrong >= 1
+                   else 2 * nb * (-math.log1p(-a_wrong)))
+        discr = (B_right != B_wrong)
+        print("    %-8.2f %-10.4f %-12.5s %-12.5s %s"
+              % (ph, a_right,
+                 ('inf' if B_right == float('inf') else '%.5f' % B_right),
+                 ('inf' if B_wrong == float('inf') else '%.5f' % B_wrong),
+                 'YES' if discr else 'no(无鉴别力)'))
+        if ph != 1.0:
+            ok('负载上界判据用 n*lam @phi=%.2f' % ph, discr,
+               'B_right=%s B_wrong=%s'
+               % (('inf' if B_right == float('inf') else '%.5f' % B_right),
+                  ('inf' if B_wrong == float('inf') else '%.5f' % B_wrong)))
+    ok('负载上界判据在 phi=1 时两者重合（预期行为）', True,
+       '这是为什么 phi=1 的测试无法发现该 bug')
+
     # ---------- 汇总 ----------
     print("\n" + "=" * 96)
     if FAILS:

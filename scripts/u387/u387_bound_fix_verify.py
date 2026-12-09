@@ -8,11 +8,15 @@ U387-G 审查（独立 Reviewer）发现 `reversal.loading_bound_single` 的解�
     B_old = 2·n²·λ·φ = 2n·z_max，  z_max = n·λ·φ
 **不是上界**：在函数自身声称的适用域内，被可达构型超出。
 
-正确的质量守恒推导：
-    x + n·C0·K x^n / ((1+φK x^n)·L_T) = 1
-    ⇒ 消耗份额 ≤ n·λ·φ  ⇒  x ≥ 1 − n·λ·φ
-    ⇒ z = −ln x ≤ −ln(1 − n·λ·φ)
-    ⇒ B_new = 2n·[−ln(1 − n·λ·φ)]
+正确的质量守恒推导（★ 第 2 代，见 C-22）：
+    λ ≡ C0/(φ·L_T)                ← φ 已在 λ 内
+    Lf = L_T − n·C_org,  C_org ≤ C0/φ
+    ⇒ Lf ≥ L_T·(1 − n·C0/(φL_T)) = L_T·(1 − n·λ)
+    ⇒ z = −ln(Lf/L_T) ≤ −ln(1 − n·λ)
+    ⇒ B_new = 2n·[−ln(1 − n·λ)]
+
+★ 本脚本的 B_new 定义已按第 2 代；若仍见 nλφ 字样即为第 1 代残留（错）。
+   全 φ 域验证见 u387_bound_phi_sweep.py（36/36 有效）。
 
 本脚本做两件事：
   A. 数值扫描「真实可达的 |Ω_loading| 上确界」，与 B_old / B_new 对比；
@@ -103,7 +107,7 @@ def main():
         n = 3.0
         C0 = lam * phi * LT
         B_old = 2.0 * n * n * lam * phi
-        B_new = rv.loading_bound_single(LT, C0, phi, n)
+        B_new = rv.loading_bound_single(LT, C0, phi, n)   # 第 2 代
         sup, arg = empirical_sup(LT, C0, phi, n, lam=lam)
         ok_old = B_old >= sup
         ok_new = B_new >= sup
