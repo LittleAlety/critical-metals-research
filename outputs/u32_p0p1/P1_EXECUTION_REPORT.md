@@ -6,7 +6,7 @@ Baseline: d2a5dbcffc85e8a4823334ab293635c4bea986c9
 
 ## Executive outcome
 
-P1 advanced with source-level verification, common-support analysis, and explicit design-rank diagnostics. The most important result is a correction to the interpretation of the Kajan2021 data: its solvent-family slope contrast is not separable from its TODGA concentration window. The Zhao2025 12-row panel remains quarantined because Fig.6's independent variable is not verified. A near-matched 2020 DMDODGA paper has been identified as the highest-priority cross-source replication candidate, but its metal-specific slope table still needs extraction.
+P1 advanced with source-level verification, common-support analysis, and explicit design-rank diagnostics. The most important result is a correction to the interpretation of the Kajan2021 data: its solvent-family slope contrast is not separable from its TODGA concentration window. The 46 Kajan rows are now explicitly tagged RANGE_CONDITIONAL_NO_COMMON_INTERVAL; the remaining 46 rows are tagged NOT_APPLICABLE. The Zhao2025 12-row panel remains quarantined because Fig.6's independent variable is not verified. A near-matched 2020 DMDODGA paper has been identified as the highest-priority cross-source replication candidate, but its metal-specific slope table still needs extraction.
 
 No DFT, MD, HPC or new chemistry calculations were started. No evidence gate was unlocked. No changes to main.
 
