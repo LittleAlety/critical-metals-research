@@ -1,0 +1,156 @@
+{
+  "caliber_card": {
+    "question": "How many ligand-response modes summarize the metal-by-ligand interaction contrasts?",
+    "data": "Existing Mowafy2014-derived 10-ligand x 8-metal double-difference result; no raw third-party data copied.",
+    "denominator": "10 ligands, 8 metals, 28 metal pairs, 45 ligand pairs per metal pair (1,260 contrasts).",
+    "unit": "log10(D) contrast; centered dimensionless response coordinates.",
+    "method": "Reconstruct each metal-pair response vector from its 45 pairwise ligand contrasts; center across ligands; eigendecompose the 7x7 row Gram matrix using Jacobi rotations.",
+    "exclusions": "No new ligand/metal observations; no imputation; leave-one-ligand-out sensitivity is descriptive, not independent validation.",
+    "decision": "Exploratory rank diagnostic only. Do not interpret PCs as physical mechanisms or infer statistical significance without measurement uncertainties and independent sources."
+  },
+  "source": "outputs/u33/u35_double_difference_result.json",
+  "source_blob_sha": "2d9a888085cbe307e3420172e8e8f74310c173d3",
+  "denominator": {
+    "ligands": [
+      "TBDGA",
+      "THDGA",
+      "TODGA",
+      "TDDGA",
+      "TIBDGA",
+      "T2EHDGA",
+      "DMDPhDGA",
+      "DMDODGA",
+      "DIBDODGA",
+      "D2EHDODGA"
+    ],
+    "metals": [
+      "La",
+      "Nd",
+      "Sm",
+      "Eu",
+      "Gd",
+      "Dy",
+      "Er",
+      "Lu"
+    ],
+    "metal_response_rows": 7,
+    "pairwise_contrasts": 1260
+  },
+  "reconstruction": "For each metal pair, recover the centered 10-element selectivity vector from all 45 ligand-pair differences. Use the seven La-referenced rows to form the 7x10 matrix.",
+  "cumulative_singular_value_energy": [
+    0.48826056714639576,
+    0.7763146045546097,
+    0.9212887349509251,
+    0.9596512511139661,
+    0.9970949860171756,
+    0.9999143680502235,
+    1
+  ],
+  "first_two_modes": 0.7763146045546097,
+  "first_three_modes": 0.9212887349509251,
+  "leave_one_ligand_out": {
+    "n": 10,
+    "rows": [
+      {
+        "removed": "TBDGA",
+        "cumulative": [
+          0.4945110701915137,
+          0.7931880561625071,
+          0.9345560425470434
+        ]
+      },
+      {
+        "removed": "THDGA",
+        "cumulative": [
+          0.41142889793945603,
+          0.7455164003870692,
+          0.9136346570709614
+        ]
+      },
+      {
+        "removed": "TODGA",
+        "cumulative": [
+          0.49536093850903057,
+          0.7774421893545314,
+          0.9257193318764898
+        ]
+      },
+      {
+        "removed": "TDDGA",
+        "cumulative": [
+          0.6108880132375316,
+          0.826950824647653,
+          0.8894776811835897
+        ]
+      },
+      {
+        "removed": "TIBDGA",
+        "cumulative": [
+          0.4917283453871941,
+          0.8060777324934372,
+          0.9367136999396078
+        ]
+      },
+      {
+        "removed": "T2EHDGA",
+        "cumulative": [
+          0.49286823580404543,
+          0.7873501783604309,
+          0.9358785032389426
+        ]
+      },
+      {
+        "removed": "DMDPhDGA",
+        "cumulative": [
+          0.5157569522757615,
+          0.7846869177817237,
+          0.9320779315947333
+        ]
+      },
+      {
+        "removed": "DMDODGA",
+        "cumulative": [
+          0.5068351215834955,
+          0.7838346559924084,
+          0.9141382711046514
+        ]
+      },
+      {
+        "removed": "DIBDODGA",
+        "cumulative": [
+          0.5163095027272199,
+          0.8376462219358596,
+          0.9311130285598967
+        ]
+      },
+      {
+        "removed": "D2EHDODGA",
+        "cumulative": [
+          0.5095818180542374,
+          0.8016667326949827,
+          0.9354781016165694
+        ]
+      }
+    ],
+    "rank2_energy_range": [
+      0.7455164003870692,
+      0.8376462219358596
+    ],
+    "rank3_energy_range": [
+      0.8894776811835897,
+      0.9367132341835896
+    ]
+  },
+  "transitivity": {
+    "n_checks": 560,
+    "max_abs_error": 1.6653345369377348e-16,
+    "rmse": 3.736674096623799e-17
+  },
+  "interpretation": "The response matrix is algebraically low-dimensional in this single-source dataset: the first two modes account for about 77.6% and the first three about 92.1% of centered interaction energy. This is descriptive compression, not evidence that the modes are independent physical mechanisms. The leave-one-ligand-out ranges assess leverage only, not external generalization.",
+  "limitations": [
+    "Single literature source / one condition block.",
+    "No measurement uncertainty or replicate-level covariance in this result.",
+    "The source double differences are derived from the same 80 D values; 1,260 contrasts are not independent observations.",
+    "PCA orientation and mode identity may change under resampling; do not assign chemical labels without external evidence."
+  ]
+}
