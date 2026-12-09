@@ -10,9 +10,13 @@ The 92 records cover six papers: Liu 2022 (14 Ln slopes), Mowafy 2021 (4 Ln slop
 
 ## P0 — Mowafy 2014 recovery
 
-The existence of concentration scans is confirmed; numeric restoration is not complete. Existing tracked files contain MOWAFY_AUDIT.md, MOWAFY_CONDITION_VERIFY.md, page2_raw.txt, page3_raw.txt, and scripts that point to a local Windows PDF path. They establish Fig.5 La, Fig.6 Nd, Fig.7 Eu scans in toluene at 25±0.5 C with HNO3=1,3,5 M, and Table 2 slope analysis for La/Nd/Eu at multiple acidities. However the original PDF and printed p.22 image (Table 2 + Figs.5–7) are absent from the tracked manifest; no numeric Table2 cells or plot coordinates are present. The extraction template and gap register were created. No plot values were invented. To finish P0, the exact 7-page PDF or high-resolution printed p.22 scan must be supplied with its SHA256.
+The original 7-page primary PDF has now been supplied and verified (DOI 10.1016/j.seppur.2014.03.005; SHA-256 02257dfdea533f993c577e194fdb257fa34cdf91c7f3820f2dd77939f66210fb). Printed p.20 Table 1 was transcribed as a separate 10-ligand × 8-lanthanide matrix (80 D values). Printed p.22 Table 2 yielded nine author-reported TDDGA ligand-order slopes; Figs.5–7 were digitized from the PDF vector marker paths (41 points: La 15, Nd 14, Eu 12).
 
-Important separation: Table 1 and Figs.5–7 use toluene; Fig.4 uses n-dodecane with 0.12 M TODGA/0.1 M TDDGA. Do not merge Fig.4 into the Table1/Fig5-7 series.
+**Important source-level issue:** all-marker OLS slopes from the digitized figures are 0.45–1.29 lower than the corresponding Table 2 slopes. The article says Table 2 values were derived from Figs.5–7, but the displayed full-range marker fits do not reproduce them. Table 2 and figure-derived slopes are therefore kept as separate endpoints and quarantined from pooled slope analysis pending reconciliation. At 1 M HNO3 only, the authors state the slope may be interpreted as stoichiometric under their assumptions; 3/5 M remain apparent slopes.
+
+The separate Table 1 matrix shows positive Ln atomic-number rank trends for all 10 DGA ligands (Spearman rho 0.881–1.000); pairwise ligand-profile mean rho 0.9275. A descriptive logD decomposition assigns 79.1% to metal, 14.1% to ligand and 6.8% to residual ligand×metal interaction. No replicate SD/SE is provided, so no inferential statistics are claimed.
+
+The missing-source blocker is closed; the figure/table reconciliation remains open. Derived files and reproducible scripts are in outputs/u32_p0p1/mowafy2014/. The copyrighted PDF itself is not copied into the repository.
 
 ## P1 — within-source interactions and curvature
 
