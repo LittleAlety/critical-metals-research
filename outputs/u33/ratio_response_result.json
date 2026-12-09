@@ -1,0 +1,53 @@
+{
+  "curvatureFiniteDifferenceMaxError": 1.1857754611543925e-8,
+  "results": [
+    {
+      "width": 0.1,
+      "noise": 0,
+      "meanParameterError": 0
+    },
+    {
+      "width": 0.1,
+      "noise": 0.01,
+      "meanParameterError": 0.07826237921249266
+    },
+    {
+      "width": 0.1,
+      "noise": 0.05,
+      "meanParameterError": 0.9138099212035845
+    },
+    {
+      "width": 0.5,
+      "noise": 0,
+      "meanParameterError": 0
+    },
+    {
+      "width": 0.5,
+      "noise": 0.01,
+      "meanParameterError": 0
+    },
+    {
+      "width": 0.5,
+      "noise": 0.05,
+      "meanParameterError": 0.20365393748593935
+    },
+    {
+      "width": 2,
+      "noise": 0,
+      "meanParameterError": 0
+    },
+    {
+      "width": 2,
+      "noise": 0.01,
+      "meanParameterError": 0
+    },
+    {
+      "width": 2,
+      "noise": 0.05,
+      "meanParameterError": 0
+    }
+  ],
+  "tests": "PASS",
+  "noise": "deterministic sinusoidal perturbations, not random sampling",
+  "grid": "[-2,2] step 0.1, fixed exponent and intercept"
+}
