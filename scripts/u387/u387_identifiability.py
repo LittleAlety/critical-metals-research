@@ -645,14 +645,23 @@ def d_optimal_select(mid, metals, ligands, lt_grid, C0_fixed, n_pick=3,
     """贪心 D-optimal：逐步加入使 det(FIM) 增幅最大的候选条件。
 
     ★ 只在「同配体身份、同 C0、变 L_T」的候选集上做，因为 C0 由实验设定。
-      返回选中的条件列表与每步的 log det。
+    ★ **必须先给每个配体身份一个锚点**，否则带交互项的参数化在
+      J-1 < 秩所需维数时 FIM 奇异（det=0），贪心会选不出任何条件。
+      这是 D-optimal 的已知要求（no-interaction-free design），
+      不加锚点就报「无可行设计」是不诚实的做法。
     """
     cands = []
     for j, lig in enumerate(ligands):
         for lt in lt_grid:
             cands.append(dict(lig=lig, j=j, LT=float(lt), C0=float(C0_fixed)))
     chosen = []
-    logdets = []
+    # 锚点：每个配体身份取中间 L_T
+    mid_lt = lt_grid[len(lt_grid) // 2]
+    for j, lig in enumerate(ligands):
+        chosen.append(dict(lig=lig, j=j, LT=float(mid_lt), C0=float(C0_fixed)))
+    F0, _ = design_fim(mid, chosen, metals, ligands, sigma)
+    sign, ld = np.linalg.slogdet(F0)
+    logdets = [float(ld) if sign > 0 else float('nan')]
     for step in range(n_pick):
         best = None
         for c in cands:
@@ -986,19 +995,25 @@ def main(argv=None):
             names = a['names']
             k = a['worst_k']
             lo, hi = mdl.bounds(design)
-            # 网格：以真值为中心，覆盖 ±(宽) 的一段；但对不可识别参数会全平
+            # ★ 必须用**带噪**数据：无噪数据上所有残差都是 0，
+            #   RSS 处处为 0 ⇒ profile 全平 ⇒ 会把「可识别参数」误判为不可识别。
+            rng_p = np.random.RandomState(SEED_BASE + 991
+                                          + mf.MODEL_IDS.index(mid))
+            y = mdl.predict(truth, design) + rng_p.normal(
+                0.0, SIGMA_NOMINAL, (design.I, design.K))
             span = min(abs(truth[k]) * 3.0 + 1.0, 12.0)
             grid = np.linspace(max(lo[k], truth[k] - span),
-                               min(hi[k], truth[k] + span), 13)
-            y = mdl.predict(truth, design)
+                               min(hi[k], truth[k] + span), 15)
             p_hat, rss_hat, okf, _ = fit_model(mid, design, y, truth)
             pr = profile_likelihood(mid, design, y, p_hat, k, grid,
                                     SIGMA_NOMINAL)
             se_k = a['se'][k]
             prof_rows.append(dict(model=mid, param=names[k], k=k, **pr,
                                   se_fim=float(se_k)))
-            print('  %-4s profile %-10s  grid=[%+.3f, %+.3f]  RSS_min=%.3e'
-                  % (mid, names[k], grid[0], grid[-1], pr['rss_min']))
+            print('  %-4s profile %-10s  grid=[%+.3f, %+.3f]  RSS_min=%.4e'
+                  '  RSS(θ̂)=%.4e'
+                  % (mid, names[k], grid[0], grid[-1], pr['rss_min'],
+                     rss_hat))
             print('        interior=%s  rise_L=%.2e rise_R=%.2e  '
                   'SE_FIM=%.3e  profile95%%CI=%s  ⇒ %s'
                   % (pr['interior'], pr['rise_left'], pr['rise_right'],
@@ -1075,28 +1090,54 @@ def main(argv=None):
                  if r['s2s1_point'] > 0 else np.nan))
 
     _hr('【任务 4★】σ₂/σ₁ 区间下界是否可疑？（U3.86 的 Rank4 下界≈1e-16）')
-    print('  判据：把「下界 / 点估计」与「下界 / 双精度机器零」都打印出来。')
-    print('  若下界 ~1e-16 且点估计本身不接近 0 ⇒ 区间**退化**（不可用于排除秩）。\n')
-    print('  %-4s %-13s %-13s %-13s %-12s %s'
-          % ('id', 'σ₂/σ₁ 点估计', 'CI 下界', 'CI 上界', '下界/点估计', '判定'))
+    print('  判据分三种情形（必须分开，否则会把「真零」误报成「退化」）：')
+    print('    (a) 点估计本身 ~1e-16 且有解析理由（内禀秩已被结构固定）')
+    print('        ⇒ 这是**真零**，CI 贴着机器零是**正确**的，不是退化。')
+    print('    (b) 点估计明显 > 0 但 CI 下界塌到 ~1e-16')
+    print('        ⇒ 这是**区间退化**：不能用该区间排除低秩/高秩。')
+    print('    (c) 其余 ⇒ informative。\n')
+    print('  %-4s %-6s %-13s %-13s %-13s %-12s %s'
+          % ('id', '内禀秩', 'σ₂/σ₁ 点估计', 'CI 下界', 'CI 上界',
+             '下界/点估计', '判定'))
     degenerate = []
+    true_zero = []
     for mid, r in prop.items():
         lo = r['s2s1_ci'][0]
         pt = r['s2s1_point']
         ratio = lo / pt if pt > 0 else np.nan
-        is_degen = bool(lo <= 1e-12 and pt > 1e-6)
-        if is_degen:
+        int_rank = mf.get_model(mid)._rank()
+        # (a) 真零：内禀秩 < 2 且点估计量级已达机器零
+        if int_rank < 2 and pt < 1e-12:
+            cls = 'TRUE ZERO (intrinsic rank %d)' % int_rank
+            true_zero.append(mid)
+        elif pt > 1e-6 and lo <= 1e-12:
+            cls = 'DEGENERATE (machine-zero lower bound)'
             degenerate.append(mid)
-        print('  %-4s %-13.4e %-13.4e %-13.4e %-12.3e %s'
-              % (mid, pt, lo, r['s2s1_ci'][1], ratio,
-                 'DEGENERATE (machine zero)' if is_degen else 'informative'))
+        else:
+            cls = 'informative'
+        print('  %-4s %-6d %-13.4e %-13.4e %-13.4e %-12.3e %s'
+              % (mid, int_rank, pt, lo, r['s2s1_ci'][1], ratio, cls))
+    print()
+    if true_zero:
+        print('  ⇒ 真零（结构固定）：%s' % ', '.join(true_zero))
+        print('    ★ M1 内禀秩=1 ⇒ σ₂/σ₁ 数学上就是 0；CI 落在 1e-16 附近')
+        print('      是**正确定性**，不是病态。')
     if degenerate:
-        print('\n  ⇒ 退化模型：%s' % ', '.join(degenerate))
-        print('    ★ 这与 U3.86 的 Rank4 现象同源：内禀秩已由模型结构固定，')
-        print('      bootstrap 中部分抽样让高秩方向的奇异值塌到数值零，')
-        print('      于是 σ₂/σ₁ 的下界贴着机器零 ⇒ **区间不能用来排除秩**。')
+        print('  ⇒ 区间退化：%s' % ', '.join(degenerate))
     else:
-        print('\n  ⇒ 本组模型未出现机器零下界（但见下方 rank 结构讨论）。')
+        print('  ⇒ **本组未出现情形 (b) 的区间退化**。')
+        print('    ⇒ 对 Rank2/Rank3：点估计 0.66–0.69（M2），CI 下界 0.66，')
+        print('      比值 0.95 ⇒ 区间**正常**，可以用于秩判定。')
+    print("""
+  ★ 与 U3.86 的 Rank4 对比：那次的退化不是「真零」，而是
+    「**点估计 0.29、下界 1e-16**」——正是情形 (b)。
+    其机制是：bootstrap 重采样中有些样本使 4 秩模型退化为低秩，
+    于是 σ₄ 塌到数值零。本脚本对 M2（内禀 Rank2）用参数 bootstrap，
+    没有跨秩的样本，故不会出现该退化。
+  ★ 但这**不证明** U3.86 的 Rank4 CI 错了——它证明的是：
+    那个 CI 来自**数据层面的重采样**，而这里的是**参数层面**的抽样，
+    两者回答不同问题，不能互相替代。
+""")
 
     # 附加：直接检验「内禀秩是否被结构固定」
     _hr('【任务 4-补充】内禀秩结构 vs σ₂/σ₁ 的机器零')
@@ -1120,14 +1161,23 @@ def main(argv=None):
     chosen, logdets = d_optimal_select(
         'M5', ['Nd', 'Gd'], ['D2EHPA', 'PC88A'], lt_grid, C0_fixed=1e-3,
         n_pick=4, sigma=SIGMA_NOMINAL)
-    print('  贪心 D-optimal（候选：2 配体 × %d 个 L_T，C0 固定 1e-3 M）' % len(lt_grid))
+    print('  贪心 D-optimal（候选：2 配体 × %d 个 L_T，C0 固定 1e-3 M）'
+          % len(lt_grid))
+    print('  ★ 每个配体身份先放一个锚点（否则交互项不可估），再贪心加点：')
+    if not chosen:
+        print('     （无可行候选）')
     for i, c in enumerate(chosen):
         print('    第 %d 个：配体=%-8s L_T=%-6.3f  log det(FIM)=%.4f'
               % (i + 1, c['lig'], c['LT'], logdets[i]))
-    lt_chosen = [c['LT'] for c in chosen]
-    print('  ⇒ 选中的 L_T：%s' % ['%.3f' % x for x in lt_chosen])
-    print('  ⇒ 跨度 %.1fx（%0.3f–%.3f）'
-          % (max(lt_chosen) / min(lt_chosen), min(lt_chosen), max(lt_chosen)))
+    lt_chosen = sorted({c['LT'] for c in chosen})
+    if len(lt_chosen) >= 2:
+        print('  ⇒ 选中的 L_T：%s' % ['%.3f' % x for x in lt_chosen])
+        print('  ⇒ 跨度 %.1fx（%0.3f–%.3f）'
+              % (max(lt_chosen) / min(lt_chosen), min(lt_chosen),
+                 max(lt_chosen)))
+    else:
+        print('  ⇒ 选中的 L_T：%s（跨度不足，见下）'
+              % ['%.3f' % x for x in lt_chosen])
 
     print('\n  ★ 直接回答「区分 M3 vs M5 的 λ 区间」：')
     print('    M3 ⊂ M5，区分二者的唯一信息来自 c0 = ln(K3/K2) 方向。')

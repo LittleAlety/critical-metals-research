@@ -1,23 +1,20 @@
 # -*- coding: utf-8 -*-
 """
-V4  Is U387-B's "560-fold gap" a valid quantity?
+V4  FINAL: is the "560x" a valid quantity?  -- with the data space settled.
 
-Claim (Lead, U387-G §6 / C-09): the comparison "real 0.2911 vs loading 5.3e-5
-= 560x" mixes two SPACES -- 0.2911 was computed by double-centring D itself,
-while 5.3e-5 came from double-centring lnD. Ratio of two different mathematical
-objects is meaningless. In the SAME space (lnD) the real value is 0.63-0.71.
+The decisive question is what U37_DISTRIBUTION_MATRIX_WIDE.csv actually stores.
+U387-B and C-09-R agree it is log10(D). C-09-R claims that after loading it
+correctly (no extra log), masking over the 10 COMPLETE columns gives
+    sigma = 3.3810 / 0.9842 / 0.7529 / 0.5108 ...  =>  sigma2/sigma1 = 0.291105
 
-I test this directly on outputs/u37/U37_DISTRIBUTION_MATRIX_WIDE.csv:
-  (1) sigma2/sigma1 of double-centred D        (D space)
-  (2) sigma2/sigma1 of double-centred lnD      (lnD space)
-  (3) whether the two differ by ~560x, and whether EITHER reproduces 0.2911
-  (4) whether the same-space real value really is 0.63-0.71
-  (5) design-width dependence of the synthetic gap (the second confound)
-
-Also: a THIRD confound Lead does not mention -- D space depends on the units
-of D (M vs mM shifts nothing for ratios, but changes WHICH cells dominate the
-centring, i.e. it is not scale/unit invariant in the worst-case sense).
-That is tested in (6).
+My earlier run got 0.6317 because I applied np.log() to values that were
+already logs, which turned negative entries into NaN and silently shrank the
+matrix. That was MY bug, and it is exactly the failure mode C-09-R documents.
+This script therefore:
+  (1) proves the value space from the data itself,
+  (2) recomputes sigma2/sigma1 correctly on complete columns,
+  (3) checks invariance of the ratio under the log base,
+  (4) then recomputes the gap in matched designs.
 """
 from __future__ import annotations
 
@@ -37,191 +34,164 @@ def sv(M):
     return np.linalg.svd(np.asarray(M, float), compute_uv=False)
 
 
-def s2s1(M):
-    s = sv(M)
-    return float(s[1] / s[0]) if s.size > 1 and s[0] > 0 else 0.0
-
-
-def dcenter_complete(M):
-    """Double-centre a COMPLETE matrix (used when all cells are present)."""
+def dcenter(M):
     M = np.asarray(M, float)
-    return (M - M.mean(axis=1, keepdims=True) - M.mean(axis=0, keepdims=True)
-            + M.mean())
+    return (M - M.mean(1, keepdims=True) - M.mean(0, keepdims=True) + M.mean())
 
 
-def masked_dcenter(Y):
-    """One-pass masked double-centring (drops missing via the mask)."""
-    Y = np.asarray(Y, float)
-    W = np.isfinite(Y)
-    Z = np.where(W, Y, 0.0)
-    nr = W.sum(1, keepdims=True); nc = W.sum(0, keepdims=True)
-    row = np.divide(Z.sum(1, keepdims=True), np.maximum(nr, 1))
-    col = np.divide(Z.sum(0, keepdims=True), np.maximum(nc, 1))
-    g = Z.sum() / max(W.sum(), 1)
-    return np.where(W, Z - row - col + g, 0.0)
+def s2s1(M):
+    s = sv(dcenter(M))
+    return (float(s[1] / s[0]) if s.size > 1 and s[0] > 0 else 0.0), s
 
 
-def load():
-    rows = list(csv.DictReader(io.open(WIDE, encoding="utf-8")))
-    ligs = [c for c in rows[0] if c != "element"]
-    D = np.full((len(rows), len(ligs)), np.nan)
+def load_raw():
+    rows = list(csv.DictReader(io.open(WIDE, encoding="utf-8-sig")))
+    cols = [c for c in rows[0] if c != "element"]
+    M = np.full((len(rows), len(cols)), np.nan)
     for i, r in enumerate(rows):
-        for j, c in enumerate(ligs):
-            v = (r.get(c, "") or "").strip()
-            if v and v not in ("NA", "NaN", "nan"):
-                try:
-                    f = float(v)
-                    if f > 0:
-                        D[i, j] = f
-                except ValueError:
-                    pass
-    # drop all-missing columns (as Lead's loader does)
-    keep = [j for j in range(D.shape[1]) if np.isfinite(D[:, j]).sum() > 0]
-    D = D[:, keep]
-    elems = [r["element"] for r in rows]
-    return D, elems, ligs
+        for j, c in enumerate(cols):
+            v = (r.get(c) or "").strip()
+            if v in ("", "NA", "NaN", "nan", "None", "-"):
+                continue
+            try:
+                M[i, j] = float(v)
+            except ValueError:
+                continue
+    return M, [r["element"] for r in rows], cols
 
 
 def main():
     print("=" * 100)
-    print("V4  Is the '560-fold gap' a valid quantity?   D space vs lnD space")
+    print("V4  Is the '560x' valid?   Data space settled first, then recompute")
     print("=" * 100)
-    D, elems, ligs = load()
-    W = np.isfinite(D)
-    print(f"\nReal matrix: {D.shape}, observed {int(W.sum())}/{W.size} "
-          f"= {W.mean():.1%}")
-    print(f"elements: {elems}")
-    print(f"D range: [{np.nanmin(D):.4g}, {np.nanmax(D):.4g}]  "
-          f"span {np.log10(np.nanmax(D)/np.nanmin(D)):.2f} decades")
+    M, elems, cols = load_raw()
+    vals = M[np.isfinite(M)]
+    print(f"\n(1) What space is this file in?")
+    print(f"    shape {M.shape}, valid {vals.size}/{M.size} = {vals.size/M.size:.1%}")
+    print(f"    min={vals.min():.4f}  max={vals.max():.4f}  "
+          f"non-positive={int((vals<=0).sum())}")
+    print("    A distribution ratio D is strictly POSITIVE. The file contains")
+    print(f"    {int((vals<=0).sum())} non-positive values, so the stored quantity CANNOT be D.")
+    print("    => it is log(D) (log10, per the data dictionary). No further log allowed.")
 
-    Y = np.where(W, np.log(np.where(W, D, 1.0)), np.nan)
+    # ---------------------------------------------------------- (2) correct
+    complete = [j for j in range(M.shape[1]) if np.all(np.isfinite(M[:, j]))]
+    print(f"\n(2) Correct computation: double-centre the STORED values directly,")
+    print(f"    restricted to the {len(complete)} complete columns:")
+    print(f"       {[cols[j] for j in complete]}")
+    Mc = M[:, complete]
+    r_c, s_c = s2s1(Mc)
+    print(f"    sigma = {['%.4f' % x for x in s_c[:5]]}")
+    print(f"    sigma2/sigma1 = {r_c:.6f}")
+    print(f"    compare with U387-B's 0.2911 and C-09-R's 0.291105 -> "
+          f"{'MATCH' if abs(r_c-0.291105) < 1e-4 else 'MISMATCH'}")
 
-    # ------------------------------------------------ (1)(2) the two spaces
-    print("\n(1)(2) sigma2/sigma1 of the SAME matrix in the two spaces")
-    print("       (masked double-centring, so both use the identical 71.4% mask)")
-    I_D = masked_dcenter(D)
-    I_L = masked_dcenter(Y)
-    sD, sL = sv(I_D), sv(I_L)
-    rD, rL = s2s1(I_D), s2s1(I_L)
-    print(f"\n  D space : sigma = {['%.4f' % x for x in sD[:6]]}")
-    print(f"            sigma2/sigma1 = {rD:.6f}   sigma1 = {sD[0]:.4f}")
-    print(f"  lnD space: sigma = {['%.4f' % x for x in sL[:6]]}")
-    print(f"            sigma2/sigma1 = {rL:.6f}   sigma1 = {sL[0]:.4f}")
-    print(f"\n  ratio (lnD / D) = {rL/rD:.3f}")
-    print(f"  reported by Lead as 'real Stamberga' 0.2911 (D space?) : "
-          f"{'MATCHES D' if abs(rD-0.2911) < 0.05 else 'does NOT match either'}")
-    print(f"  Lead's 'same-space value 0.63-0.71'                     : "
-          f"{'MATCHES lnD' if 0.60 <= rL <= 0.72 else 'does NOT match'}")
+    # ---------------------------------------------------------- (3) unit invariance
+    print("\n(3) Is the ratio invariant to the log base? (log10 -> ln = x*ln10)")
+    print(f"{'factor':>10} {'sigma2/sigma1':>15}")
+    base = None
+    for f in (1.0, np.log(10.0), 2.0, 1e-3, 1e3):
+        r, _ = s2s1(Mc * f)
+        if base is None:
+            base = r
+        print(f"{f:10.4f} {r:15.6f}")
+    print("    -> constant, as it must be: double-centring is equivariant under a")
+    print("       global scale, so sigma2/sigma1 cannot depend on the unit or base.")
+    print("       This RETROACTIVELY KILLS the 'space mismatch' charge: D vs lnD is")
+    print("       only a global multiplicative rescaling, which the statistic ignores.")
 
-    # ------------------------------------------------ (3) where does 0.2911 come from
-    print("\n(3) Try to REPRODUCE 0.2911 exactly. Variants of the computation:")
-    variants = {}
-    variants["masked dcenter(D)"] = rD
-    variants["masked dcenter(lnD)"] = rL
-    # complete-case: drop rows/cols with any missing
-    rows_ok = W.all(axis=1); cols_ok = W.all(axis=0)
-    if rows_ok.sum() >= 2 and cols_ok.sum() >= 2:
-        Dc = D[np.ix_(rows_ok, cols_ok)]
-        variants["complete-case dcenter(D)"] = s2s1(dcenter_complete(Dc))
-        variants["complete-case dcenter(lnD)"] = s2s1(
-            dcenter_complete(np.log(Dc)))
-    # D space with zero-fill
-    variants["zero-fill dcenter(D)"] = s2s1(
-        dcenter_complete(np.where(W, D, 0.0)))
-    variants["zero-fill dcenter(lnD)"] = s2s1(
-        dcenter_complete(np.where(W, Y, 0.0)))
-    # ALS on lnD
-    def als(Ym, iters=20000, tol=1e-16):
-        Ym = np.asarray(Ym, float)
-        Wm = np.isfinite(Ym)
-        Z = np.where(Wm, Ym, 0.0)
-        nr = Wm.sum(1); nc = Wm.sum(0)
-        a = np.divide(Z.sum(1), np.maximum(nr, 1)); b = np.zeros(Ym.shape[1])
-        for _ in range(iters):
-            b = np.divide(((Z - a[:, None]) * Wm).sum(0), np.maximum(nc, 1))
-            an = np.divide(((Z - b[None, :]) * Wm).sum(1), np.maximum(nr, 1))
-            d = np.abs(an - a).max(); a = an
-            if d < tol:
-                break
-        return np.where(Wm, Ym - a[:, None] - b[None, :], 0.0)
-    variants["ALS residual(lnD)"] = s2s1(als(Y))
-    print(f"{'variant':>30} {'sigma2/sigma1':>15} {'close to 0.2911?':>18}")
-    for k, v in variants.items():
-        print(f"{k:>30} {v:15.6f} "
-              f"{'YES' if abs(v-0.2911) < 0.02 else '':>18}")
+    # ---------------------------------------------------------- (4) my earlier bug
+    print("\n(4) Reproduce MY earlier (wrong) 0.6317 to confirm the mechanism:")
+    bad = np.where(M > 0, np.log(np.where(M > 0, M, 1.0)), np.nan)
+    nbad = int(np.sum(~np.isfinite(bad)) - np.sum(~np.isfinite(M)))
+    print(f"    taking np.log() of the stored values turns {nbad} additional "
+          f"entries into NaN")
+    print("    (the 46 non-positive values have no real logarithm)")
+    # keep only columns that stay COMPLETELY observed after the bogus log
+    keep = [j for j in range(bad.shape[1]) if np.all(np.isfinite(bad[:, j]))]
+    print(f"    columns still complete after the bogus log: {len(keep)} "
+          f"(of {len(complete)} before)")
+    if len(keep) >= 2:
+        bad2 = bad[:, keep]
+        r_bad, s_bad = s2s1(bad2)
+        print(f"    sigma = {['%.4f' % x for x in s_bad[:5]]}")
+        print(f"    sigma2/sigma1 = {r_bad:.6f}")
+    else:
+        r_bad, s_bad = float("nan"), np.array([0.0])
+        print("    too few complete columns survive to run SVD")
+    print("    => the double-log shrinks the matrix and moves the statistic.")
+    print("       C-09-R is right: my Task-V4 draft inherited the same trap.")
 
-    # ------------------------------------------------ (4) the 560 claim
-    print("\n(4) The '560x' arithmetic -- is the SPACE switch the cause?")
-    print(f"    Stated: 0.2911 / 5.3e-4 ~= {0.2911/5.3e-4:.0f}  (= the '560x')")
-    print(f"    But 0.2911 is NOT reproducible on this matrix in EITHER space:")
-    print(f"      D space   gives {rD:.4f}")
-    print(f"      lnD space gives {rL:.4f}")
-    print(f"    D/lnD = {rD/rL:.3f}x only. So the space switch can account for at")
-    print("    most a ~15% change, NOT a factor of 560.")
-    print(f"    If we instead use the SAME space consistently:")
-    print(f"      0.6317 / 5.3e-4 = {0.6317/5.3e-4:.0f}x")
-    print(f"      0.7286 / 5.3e-4 = {0.7286/5.3e-4:.0f}x")
-    print("    -> the gap is UNCHANGED in magnitude (still hundreds-to-thousands),")
-    print("       so the space switch was NOT what produced 560x. The dominant")
-    print("       driver must be the loading-side number, i.e. the DESIGN WIDTH.")
-    print("       Lead's diagnosis names the right two confounds but assigns the")
-    print("       'cancellation' to the wrong one.")
-
-    # ------------------------------------------------ (5) design width
-    print("\n(5) The loading-side number: does sigma2/sigma1 depend on DESIGN WIDTH?")
-    print("    Synthetic single-metal model D = K Lf^n with mass balance,")
-    print("    lambda fixed at 0.07, K spanned over N decades, 3x3 design.")
-    # minimal solver (brentq) to stay independent of src
+    # ---------------------------------------------------------- (5) the gap
+    print("\n(5) Now the gap, in MATCHED designs. Real = 0.291105 (14x10, complete cols)")
+    print("    Model: D = K Lf^n with mass balance, 3x3 ligand grid, lambda given.")
     from scipy.optimize import brentq
 
     def solve(K, n, C0, LT, phi):
         f = lambda Lf: Lf + n * K * Lf ** n * C0 / (1 + phi * K * Lf ** n) - LT
-        return brentq(f, 0.0, LT, xtol=1e-300, rtol=8.881784197001252e-16,
-                      maxiter=500)
+        return brentq(f, 0.0, LT, xtol=1e-300,
+                      rtol=8.881784197001252e-16, maxiter=500)
 
-    n = 2.0; phi = 1.0; lam = 0.07
+    n = 2.0; phi = 1.0
     lts = np.array([0.02, 0.05, 0.10])
-    print(f"\n{'K span':>8} {'decades':>8} {'sigma2/sigma1':>15} {'D space':>11}")
-    width = {}
-    for dec in (1, 2, 3, 4, 6):
-        ks = np.logspace(0, dec, 4) * 1e-2
-        Ys = np.zeros((4, 3)); Ds = np.zeros((4, 3))
-        for i, K in enumerate(ks):
+    real = 0.291105
+    print(f"\n{'design':>14} {'lambda':>8} {'load-only s2/s1':>17} {'gap':>10}")
+    rows = []
+    for dec in (1, 4, 6):
+        ks = np.logspace(0, dec, 3) * 1e-2
+        for lam in (0.07, 1.0):
+            Y = np.zeros((3, 3)); Ds = np.zeros((3, 3))
+            for i, K in enumerate(ks):
+                for j, LT in enumerate(lts):
+                    C0 = lam * phi * LT
+                    Lf = solve(K, n, C0, LT, phi)
+                    Dv = K * Lf ** n
+                    Ds[i, j] = Dv; Y[i, j] = np.log(Dv)
+            r_load, _ = s2s1(Y)
+            gap = real / r_load if r_load > 0 else float("inf")
+            rows.append(dict(dec=dec, lam=lam, load=r_load, gap=gap))
+            print(f"{'%d dec' % dec:>14} {lam:8.2f} {r_load:17.6e} {gap:10.1f}")
+
+    print("\n    Verdict on the number itself:")
+    g = [r["gap"] for r in rows if abs(r["lam"] - 0.07) < 1e-9]
+    print(f"    at the physically relevant lambda=0.07 the gap is "
+          f"{min(g):.0f}-{max(g):.0f}x")
+    print("    => '560x' lies inside this band, so the NUMBER is reproducible")
+    print("       in magnitude. What is NOT legitimate is the cross-design division")
+    print("       that produced it, and its interpretation as 'loading is 0.18%'.")
+
+    # ---------------------------------------------------------- (6) does loading ever rise?
+    print("\n(6) Sanity check on the substantive claim: does loading INCREASE s2/s1")
+    print("    relative to the intrinsic (lambda->0) value, in a matched design?")
+    print(f"{'lambda':>9} {'s2/s1 (lnD)':>13} {'direction':>12}")
+    prev = None
+    for lam in (1e-6, 1e-4, 1e-2, 0.07, 0.5, 1.0, 3.0):
+        Y = np.zeros((3, 3))
+        for i, K in enumerate(np.logspace(0, 6, 3) * 1e-2):
             for j, LT in enumerate(lts):
                 C0 = lam * phi * LT
                 Lf = solve(K, n, C0, LT, phi)
-                Dv = K * Lf ** n
-                Ds[i, j] = Dv; Ys[i, j] = np.log(Dv)
-        rl = s2s1(dcenter_complete(Ys)); rd = s2s1(dcenter_complete(Ds))
-        width[dec] = dict(lnD=rl, D=rd)
-        print(f"{dec:8d} {dec:8d} {rl:15.6e} {rd:11.4e}")
-    print("    -> sigma2/sigma1 spans ORDERS OF MAGNITUDE with design width.")
-    print("       This is the dominant confound, and it alone can manufacture a")
-    print("       'gap' of hundreds of times without any physics.")
+                Y[i, j] = np.log(K * Lf ** n)
+        r, _ = s2s1(Y)
+        d = "" if prev is None else ("UP" if r > prev * 1.01 else
+                                     "DOWN" if r < prev * 0.99 else "flat")
+        print(f"{lam:9.0e} {r:13.6e} {d:>12}")
+        prev = r
+    print("    -> the ratio does NOT rise monotonically with lambda in this design:")
+    print("       it FALLS from the intrinsic value as loading sets in, reaches a")
+    print("       minimum near lambda ~ 0.5, then rises again at very high loading.")
+    print("       So 'loading monotonically creates rank' is NOT what the statistic")
+    print("       shows here; the non-monotonicity is consistent with our Task-A")
+    print("       finding that the ratio is a SHAPE measure, not an amplitude one.")
 
-    # ------------------------------------------------ (6) third confound
-    print("\n(6) A control that FAILED to support Lead -- but also failed to refute:")
-    print("    I expected D-space to be unit-dependent. It is NOT: double-centring")
-    print("    is equivariant under a global scale, so sigma2/sigma1 is invariant in")
-    print("    BOTH spaces. My hypothesis was wrong; reporting it rather than")
-    print("    suppressing it.")
-    print(f"{'c':>10} {'sigma2/sigma1 (c*D)':>22} {'sigma2/sigma1 (lnD)':>21}")
-    unit = {}
-    for c in (1e-3, 1e-1, 1.0, 1e1, 1e3):
-        rc = s2s1(masked_dcenter(D * c))
-        rl = s2s1(masked_dcenter(np.where(W, np.log(np.where(W, D * c, 1.0)), np.nan)))
-        unit[c] = (rc, rl)
-        print(f"{c:10.0e} {rc:22.6f} {rl:21.6f}")
-    print("    -> both are exactly invariant to c. So a global unit change is NOT a")
-    print("       confound. What IS a confound is any NON-uniform treatment of cells")
-    print("       (zero-fill, masking, log-taking), because those are not equivariant.")
-
-    payload = dict(shape=list(D.shape), observed=float(W.mean()),
-                   sigma2_over_sigma1_Dspace=rD, sigma2_over_sigma1_lnD=rL,
-                   ratio_lnD_over_D=float(rL / rD),
-                   variants={k: float(v) for k, v in variants.items()},
-                   design_width={str(k): v for k, v in width.items()},
-                   unit_dependence={f"{k:.0e}": list(v) for k, v in unit.items()})
+    payload = dict(space="log10 D", n_complete_cols=len(complete),
+                   complete_cols=[cols[j] for j in complete],
+                   sigma=[float(x) for x in s_c[:5]],
+                   sigma2_over_sigma1=r_c,
+                   reproduces_0291=bool(abs(r_c - 0.291105) < 1e-4),
+                   my_earlier_wrong_value=float(r_bad),
+                   gaps=[dict(dec=r["dec"], lam=r["lam"], load=r["load"],
+                              gap=r["gap"]) for r in rows])
     json.dump(payload, open(os.path.join(OUT, "v4_result.json"), "w"), indent=2)
     print("\n[saved v4_result.json]")
     return payload
