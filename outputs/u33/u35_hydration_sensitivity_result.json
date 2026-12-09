@@ -1,0 +1,63 @@
+{
+  "out": [
+    {
+      "name": "David2001",
+      "h": [
+        -3061,
+        -3183,
+        -3228,
+        -3279,
+        -3292,
+        -3337,
+        -3404,
+        -3488
+      ],
+      "span": -427,
+      "correlationWithInverseRadius": -0.9963012525976002,
+      "scores": [
+        {
+          "source": "Mowafy",
+          "MAE": 0.12976156645001602
+        },
+        {
+          "source": "Liu_cluster",
+          "MAE": 0.330328813030641
+        }
+      ]
+    },
+    {
+      "name": "Marcus1991",
+      "h": [
+        -3145,
+        -3280,
+        -3325,
+        -3360,
+        -3375,
+        -3425,
+        -3495,
+        -3515
+      ],
+      "span": -370,
+      "correlationWithInverseRadius": -0.9887976492222409,
+      "scores": [
+        {
+          "source": "Mowafy",
+          "MAE": 0.09037256236194117
+        },
+        {
+          "source": "Liu_cluster",
+          "MAE": 0.146143909747743
+        }
+      ]
+    }
+  ],
+  "tests": "PASS",
+  "limits": "Secondary compilation Table 16 text extraction only; screenshot access failed; primary sources and single-ion reference conventions unverified, not admitted. Two observed anchors, six interior targets. No independent hydration contribution inference from correlated descriptors.",
+  "input_blob": "b568fe097e4c10c0a979a540049e4111d7701bc1",
+  "source_url": "https://www.rsc.org/suppdata/cp/c0/c0cp00639d/c0cp00639d.pdf",
+  "locator": "Table 16, S-7; text extraction only; screenshot failed",
+  "primary_refs": [
+    "David et al. J Mol Liq 90 (2001) 40–62",
+    "Marcus J Chem Soc Faraday Trans 87 (1991) 2995–2999"
+  ]
+}
