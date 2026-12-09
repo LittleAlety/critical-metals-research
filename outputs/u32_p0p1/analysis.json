@@ -244,21 +244,22 @@
     },
     "identifiability": {
       "rows": 86,
-      "full_main_effects": {
-        "columns": 66,
-        "rank": 51,
-        "nullity": 15
-      },
       "source_metal_ligand": {
         "columns": 33,
         "rank": 29,
         "nullity": 4
       },
       "source_metal_ligand_acid_acidM_diluent": {
-        "columns": 64,
+        "columns": 65,
         "rank": 51,
-        "nullity": 13
-      }
+        "nullity": 14
+      },
+      "full_main_effects": {
+        "columns": 68,
+        "rank": 51,
+        "nullity": 17
+      },
+      "method": "reference-coded one-hot matrix, missing values retained as explicit MISSING level, Gaussian elimination tolerance 1e-9"
     },
     "kajan_common_support": {
       "alkanes_mmol_L": [
@@ -292,6 +293,49 @@
       "Zhao 2025 values remain quarantined.",
       "No independent external validation set yet."
     ],
-    "source_blob_sha_current_dataset": "81b8ab35388f7e62a927d146f54a1c8ea4ed2c70"
+    "source_blob_sha_current_dataset": "767c80373022cdaf4d9f417ecc623a31201f23f4",
+    "mowafy2021_verified": {
+      "doi": "10.1080/07366299.2021.1925002",
+      "figure": "Fig.8",
+      "response": "logD vs log[DiBD2DGA]",
+      "acid": "2 M HCl",
+      "diluent": "75/25 n-dodecane/n-octanol",
+      "temperature_C": "25±0.5",
+      "temperature_K": 298.15,
+      "ligand_concentration_M": "0.02–0.1",
+      "slopes": [
+        {
+          "metal": "La",
+          "n": 2.1,
+          "se": 0.13
+        },
+        {
+          "metal": "Pr",
+          "n": 2.17,
+          "se": 0.11
+        },
+        {
+          "metal": "Nd",
+          "n": 2.14,
+          "se": 0.12
+        },
+        {
+          "metal": "Dy",
+          "n": 2.82,
+          "se": 0.15
+        }
+      ],
+      "source_crosscheck": "ResearchGate public full text, Figure8 and conclusion"
+    },
+    "kajan_condition_verified": {
+      "temperature_K": "298±0.2",
+      "O_A": "1:1",
+      "metal_tracer_M": {
+        "Eu": "~1e-7",
+        "Am": "~1e-8"
+      },
+      "acid_M": 4,
+      "uncertainty": "Table3 ±2SD; Pearson R>0.99"
+    }
   }
 }
