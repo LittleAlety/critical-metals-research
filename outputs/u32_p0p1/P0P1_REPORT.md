@@ -44,6 +44,10 @@ Twelve alpha/beta branch slopes are preserved, but not used in primary pooled in
 
 Am slopes: DHDODGA 4; D2DODGA 3; D3DODGA 3. Useful evidence that ligand structure changes apparent slope, but Am is not Ln, and the fixed acid molarity of the Fig.5 slope fit is not recorded in current evidence. Not pooled with Ln rows.
 
+## P1 design identifiability audit
+
+The 86 ligand-order rows were analyzed separately from the six acid-order rows. A reference-coded one-hot model with source, metal, ligand, acid, acid molarity, diluent, temperature and endpoint has 66 columns, rank 51 and nullity 15. The source+metal+ligand model has 33 columns, rank 29 and nullity 4. Adding acid and diluent has 64 columns, rank 51 and nullity 13. This confirms structural aliasing; interaction terms are even less estimable. Reproduce with p1_design_audit.cjs. See P1_EXECUTION_REPORT.md.
+
 ## Global model identifiability
 
 A global model such as n = mu + metal + ligand + acid + diluent + interactions is not identifiable from this assembled database: source panels are incomplete, factor combinations are not crossed, and some source conditions are unknown or quarantined. Estimable now are within-source contrasts: Kajan metal×diluent, Tokheim ligand×acid segment, and Zhao metal×branch (after condition repair). Cross-source validation is not a valid held-out test until at least one ligand/metal/acid/diluent combination is replicated across independent source groups under matching conditions.
