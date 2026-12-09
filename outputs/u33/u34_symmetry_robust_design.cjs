@@ -1,0 +1,14 @@
+const fs=require('node:fs');
+function audit(local){
+const sp=z=>Math.max(z,0)+Math.log1p(Math.exp(-Math.abs(z))),sig=z=>1/(1+Math.exp(-z));
+const model=(x,y,t)=>t[0]+t[1]*x+t[2]*y+sp(t[3]+t[5]*x+t[6]*y)-sp(t[4]+t[7]*x+t[8]*y);
+const flip=(t,k)=>{let a=t.slice(),s=k===0?1:-1,i=k===0?3:4,j=k===0?5:7;a[0]+=s*t[i];a[1]+=s*t[j];a[2]+=s*t[j+1];a[i]*=-1;a[j]*=-1;a[j+1]*=-1;return a};
+const grid=(w,n)=>Array.from({length:n},(_,i)=>-w+2*w*i/(n-1)).flatMap(x=>Array.from({length:n},(_,i)=>[x,-w+2*w*i/(n-1)]));
+const t=[.17,1.83,.4,.47,-.73,1,.8,.3,-1],variants=[t,flip(t,0),flip(t,1),flip(flip(t,0),1)];let err=Math.max(...variants.flatMap(v=>grid(4,9).map(([x,y])=>Math.abs(model(x,y,t)-model(x,y,v)))));const cancel=[.17,1.83,.4,.47,.47,1,.8,1,.8];let cancellation=Math.max(...grid(4,9).map(([x,y])=>Math.abs(model(x,y,cancel)-(.17+1.83*x+.4*y))));
+const jac=(x,y,t)=>{let p=sig(t[3]+t[5]*x+t[6]*y),q=sig(t[4]+t[7]*x+t[8]*y);return[1,x,y,p,-q,p*x,p*y,-q*x,-q*y]};
+function info(J){return Array.from({length:9},(_,i)=>Array.from({length:9},(_,j)=>J.reduce((s,r)=>s+r[i]*r[j],0)))}
+function logdet(A){A=A.map(r=>r.slice());let s=0;for(let i=0;i<A.length;i++){let d=A[i][i];if(d<=1e-12)return -Infinity;s+=Math.log(d);for(let j=i+1;j<A.length;j++){let f=A[j][i]/d;for(let k=i+1;k<A.length;k++)A[j][k]-=f*A[i][k]}}return s}
+const scenarios=[t,[.17,1.83,.4,-.8,.6,.6,1.2,.7,-.6],[.17,1.83,.4,1.1,-1.2,1.5,.3,.15,-1.4],[.17,1.83,.4,0,.1,.5,.4,.4,-.5],[.17,1.83,.4,-.4,.8,1.2,-.3,.8,-1.2]];
+const base=grid(2,5),cand=grid(2,9),scores=p=>scenarios.map(t=>logdet(info(p.map(([x,y])=>jac(x,y,t))))),baseline=scores(base),metric=p=>Math.min(...scores(p).map((v,i)=>(v-baseline[i])/9));let design=base.slice();for(let sweep=0;sweep<4;sweep++){let changes=0;for(let i=0;i<design.length;i++){let best=metric(design),point=design[i];for(let q of cand){let trial=design.slice();trial[i]=q;let s=metric(trial);if(s>best+1e-9){best=s;point=q}}if(point!==design[i]){design[i]=point;changes++}}if(!changes)break}
+const compare=p=>scores(p).map((v,i)=>Math.exp((v-baseline[i])/9));let robust=compare(design),localEff=compare(local);if(err>1e-10||cancellation>1e-10||Math.min(...robust)<1-1e-9||!robust.every(Number.isFinite))throw Error("test");return {symmetry:{maxError:err,variants,cancellation},design:{scenarios,baselineLogDet:baseline,localEff,robustEff:robust,points:design,worstRobust:Math.min(...robust),worstLocal:Math.min(...localEff)},tests:"PASS",limits:"Nine-parameter local information, five chosen scenarios, relative maximin criterion on 9x9 candidate grid, 25 measurements; no global optimum or physical feasibility. Exact symmetry not merely ill-conditioning; cancellation implies structural nonidentifiability."}}
+console.log(JSON.stringify(audit(JSON.parse(fs.readFileSync('outputs/u33/u34_mapping_recovery_design_result.json','utf8')).design.points),null,2));
