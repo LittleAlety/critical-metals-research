@@ -1,0 +1,59 @@
+{
+  "status": "PARTIAL_NOT_CLOSED",
+  "u331": "Kajan 46/46 slope values and 45/46 printed uncertainties reconciled; 22 newly primary-verified; broader lineage pending",
+  "u332": "DESCRIPTIVE",
+  "u333": "Treatment-coded rank 49/60, 11 independent null directions with zero residual, done for frozen additive design",
+  "u334": "conditional theorem and counterexamples",
+  "u335": "Kajan Table 2 recovered 18 auxiliary acid measurements; raw slope curves and Mowafy2014 remain blocked",
+  "u336": "synthetic recovery done",
+  "u337": "BLOCKED matched external domain",
+  "u338": "PARTIAL no gate change",
+  "u341": "conditional determinant identity tested",
+  "u342": "Six fixed response templates cross-fit; rank-degenerate M5 in symmetric 3-level grid; full nonlinear family discrimination pending",
+  "u343": "four-parameter synthetic recovery; eight parameter and intervals pending",
+  "u344": "Balanced 2D grid sensitivity evaluated; global optimal design pending",
+  "u345": "BLOCKED original curves",
+  "u346": "9600 seeded synthetic draws, 57600 template scores, confusion matrices recorded; full-family power pending",
+  "u347": "BLOCKED independent matched data",
+  "u348": "No feasible physical minimum established; 75-observation low-noise fixed-template design 98.17% aggregate; high-noise M5 8%",
+  "grid": {
+    "out": [
+      {
+        "h": 0.1,
+        "xx": 0.21685435428415717,
+        "yy": -0.06793973497640769,
+        "xy": 0.2549272611071143,
+        "det": -0.07972093581412049
+      },
+      {
+        "h": 0.5,
+        "xx": 0.21490210513646257,
+        "yy": -0.06736549839695094,
+        "xy": 0.2490182835352146,
+        "det": -0.07648709295389629
+      },
+      {
+        "h": 1,
+        "xx": 0.20908835344231225,
+        "yy": -0.0655908375823282,
+        "xy": 0.2328274054097511,
+        "det": -0.06792288094082774
+      },
+      {
+        "h": 2,
+        "xx": 0.18948282619548384,
+        "yy": -0.05907072956450832,
+        "xy": 0.18962642179826483,
+        "det": -0.047151068627325605
+      }
+    ],
+    "tests": "PASS",
+    "limits": "one synthetic surface; finite difference bias; no experimental inference"
+  },
+  "latest_audit_files": [
+    "kajan_primary_audit.json",
+    "u34_template_discrimination_result.json",
+    "nullspace_result.json"
+  ],
+  "gate_change": false
+}
