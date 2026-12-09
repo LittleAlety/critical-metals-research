@@ -1,0 +1,40 @@
+claim_id,claim,verdict,evidence_type,evidence_path,strength,caveat
+E-01,"质量守恒 `L_T = L_f + Σn·C_org` 强制配体消耗份额 θ ≤ nλφ",SUPPORTED,解析 + 4000 组数值,`src/u387/equilibrium.py`；`tests/u387/test_equilibrium.py`,HIGH,物理定律；无假设依赖
+E-02,"容量双界 `C_org ≤ min(L_T/n, C0/φ)`",SUPPORTED,解析 + 回归测试,`equilibrium.capacity_limit_D`；C-12,HIGH,"原实现丢 φ，φ=10 时曾高估 566.7%，已修"
+E-03,"`z = −ln(L_f/L_T) ≤ −ln(1 − nλφ)`，nλφ→1 时发散",SUPPORTED,解析 + 数值上确界枚举,`scripts/u387/u387_bound_fix_verify.py`；C-11,HIGH,"旧式 `nλφ` 不是上界——在 λ=0.07/0.10/0.20/0.30 四点全部被超出"
+E-04,"自由配体级数 ≠ 总配体级数（C0=1e-2 时差 −0.0608）",SUPPORTED,数值（`effective_order_*`）,`tests/u387/test_equilibrium.py:145`；C-03,HIGH,仅在有限负载区显著
+E-05,"纯 Rank1 内禀 + 质量守恒 ⇒ 额外秩**必然**出现；秩上限为 min(m−1,n−1)",SUPPORTED,解析展开 + 30/30 种子 + 精确有理数验证,`outputs/u387/U387_B_LOW_RANK_EMERGENCE.md` §一；`U387_B_ANALYTICAL_COUNTEREXAMPLES.md` T1/T4,HIGH,"3×3 恰为 2；2×2 恒 ≤1（数学上不可能为 2）；14×10 上限 9。展开仅一阶，θ>2% 失效"
+E-06,"λ→0 时额外秩归于机器零（σ₂ 绝对量与 σ₂/σ₁ 同步趋零）",SUPPORTED,解析（T5，Weyl 不等式）+ 数值,`U387_B_ANALYTICAL_COUNTEREXAMPLES.md` T5/T5'；`tables/U387_RANK_METRIC_RESOLVE.csv`,HIGH,"**仅在含内禀 u·v 的设计下可测**；纯加性内禀双中心化后恒为 0（T1），其比值是 0/0（见 E-36）"
+E-07,"秩膨胀**非单调**，有解析上限 `n²λ·0.096225`，峰在 `u=φe^z ~ O(1)`",SUPPORTED,解析 `h(u)` + 1202 点扫描,`tables/U387_D_PEAK_AUDIT.csv`；`U387_D_DIMENSIONLESS_PHASEDAGRAM.md` §4,MODERATE,"上限**不紧**（实测/上限 = 0.083 / 0.010），不得当预测量"
+E-08,"秩膨胀呈**双峰**，对应 `h(u)` 两等模根 2±√3",SUPPORTED,1202 点高分辨扫描,`tables/U387_D_PEAK_AUDIT.csv`,MODERATE,"峰位绝对值未与 2±√3 精确对齐（偏移 2–18%）；双峰存在是预言被证实，峰位不是"
+E-09,"σ₂/σ₁ 对 λ 的敏感性**依赖设计是否含内禀 u·v**",SUPPORTED,两类设计对照,`tables/U387_RANK_METRIC_RESOLVE.csv`,HIGH,"(a) 无 u·v：跨度 1.30×，对 λ 近乎失明；(b) 有 u·v：跨度 9.91e6×，斜率 1.000"
+E-10,"预注册判据 `σ₂/σ₁ > 0.05` **无效**（假阳性率 100%）",REFUTED,纯 iid 噪声 6 种尺寸；本文件独立复算 V-1,`scripts/u387/u387_sigma_ratio_is_void.py`；`tables/U387_SIGMA_RATIO_VOID.csv`,HIGH,"噪声 0.790(8×8)–0.941(40×40) > 真 Rank2 均值 0.617；调阈值无法修复（C-07/C-13）"
+E-11,"σ₂/σ₁ 是**设计属性**（同 λ 下设计跨度不同可差 54 倍；K 宽度可差 4 个数量级）",SUPPORTED,设计宽度扫描 + 本文件独立复算 V-3,`tables/U387_REVIEW_A_VERIFICATION.csv`；C-11,HIGH,跨设计比较一律无效
+E-12,单参数塌缩（H387-06）不成立,REFUTED,4 λ × 5 K 网格,`tables/U387_D_COLLAPSE_TEST.csv`,HIGH,组内跨度 3.7e3–5.5e3 倍
+E-13,"展开在 θ ≲ 1% 可靠，θ > 2% 失效（3e−2 时偏差 451%）",SUPPORTED,展开 vs 完整求解,`tables/U387_D_ANALYTIC_VS_FULL.csv`,HIGH,"真实体系 θ=15–20% ⇒ 落在失效区；这是本理论最关键的边界"
+E-14,"Rank2 有**小幅 CV 预测增益**（0.126 → 0.100，Δ=0.026）",SUPPORTED,LOLO 交叉验证 + bootstrap B=500,`scripts/u386/u386_low_rank_cv.py`；C-12,MODERATE,"有增益 ≠ 存在第二机制；且谱比与噪声不可分（E-10/E-35）"
+E-15,"Rank4 应判 `NOT_RELIABLY_SUPPORTED`（不是「已证过拟合」）",SUPPORTED,CV + bootstrap CI,U386 复审；C-01,MODERATE,"Rank4 CV(0.053) 反优于 Rank3(0.077)；真问题是 CI 下界≈机器零、宽度 0.0585"
+E-16,「观测存在 Rank2 的**机制**归因」（多内禀机制 vs 单一低维+非线性）,NOT_IDENTIFIABLE,缺独立于实测 lnD 的 lnK′,`U387_H_UNIFIED_THEORY.md` §7.2；本文件 G-7,—,"需量子化学 / 结构-性质关系 / 独立低浓度实验；这是本阶段最根本的缺口"
+E-17,「负载在真实条件下能否**定量**解释观测 σ₂」,NOT_IDENTIFIABLE,缺独立 lnK′；σ₂/σ₁ 跨设计不可定值,`U387_H_UNIFIED_THEORY.md` §6；C-09-R2；本文件 F-04,—,"不是「差距多大」的问题，而是**判据无效 + 参数不可得**双重限制"
+E-18,"有限负载**可以单独**翻转 Ω 符号（机制成立）",SUPPORTED,独立盲算构造（Reviewer）+ 合法盒内 605 组反号,`outputs/u387/review/REVIEWER_U387_INDEPENDENT.json` Case C；`U387_H_UNIFIED_THEORY.md` §5.4,HIGH,"`lnK` 在 Ω 中恒等消去 ⇒ Ω 为纯有限负载量；Ω_intr=(n_M−n_N)ln(L2/L1)，C0→1e−6 时数值 −3.6887 验证"
+E-19,"真实 5 对中负载上界 B 相对 |Ω|：**3/5 INSUFFICIENT（硬结论）、2/5 POSSIBLE（仅未排除）**",SUPPORTED,逐对解析判定 + 本文件独立复算 V-9,`tables/U387_C_LOADING_BOUNDS.csv`,MODERATE,"★ B 有三种口径：B_multi=1.362329（3/5 不足）、B_loose=1.26（会翻成 4/5）、B_new=−ln(1−nλφ) 修正后=1.4143（仍 3/5）。**引用必须注明口径**（T-24 OPEN）。INSUFFICIENT 是硬结论；POSSIBLE 仅为未排除"
+E-20,"Ω 符号约定（M→N, L1→L2）与双反演群结构正确",SUPPORTED,独立实现逐位比对,`U387_G_REVIEW_AND_ADVERSARIAL.md` §3；`src/u387/reversal.py`,HIGH,"位置参数易反序；任何引用 Ω 必须注明 (M,N,L1,L2) 排列"
+E-21,"守恒残差全域 ≤ 1e-10（原判据在极端区静默失效，已修）",SUPPORTED,20000 组全域扫描,`src/u387/equilibrium.py`（y=Lf/LT 归一化二分）；C-10,HIGH,"修复前极端区 1.5e-2（超判据 150 倍）；修复后最坏 9.998e-15"
+E-22,"散在/参差缺失下朴素掩码中心化**伪造秩**；整块缺失不伪造",SUPPORTED,模式对照 + ALS + 本文件独立复算 V-2,`tables/U387_NULL_MODEL_MISSING.csv`；C-08/C-14,HIGH,"必须限定为「参差」；整列/整行缺失时为 0。本数据每行观测 12–15、5 列部分覆盖 ⇒ 确为参差"
+E-23,"(λ, κ) 平面因 κ 依赖 L_f 而非独立坐标",DESCRIPTIVE_ONLY,定义分析,`U387_D_DIMENSIONLESS_PHASEDAGRAM.md` §3,—,"只能用图，不能当独立参数空间证据"
+E-24,θ 三区划分（1% / 20%）,DESCRIPTIVE_ONLY,操作性定义,`U387_D_DIMENSIONLESS_PHASEDAGRAM.md` §2,—,非热力学相变点
+E-25,「低秩 ⇒ 多个内禀机制」这一推断,REFUTED,"纯 Rank1 + 非线性即可产生低秩（E-05）＋判据无效（E-10）",`U387_H_UNIFIED_THEORY.md` §2.1；`U387_B_LOW_RANK_EMERGENCE.md` §3.3,HIGH,反向亦不成立（见 E-16）
+E-26,「负载越大秩越高」,REFUTED,双峰扫描,`tables/U387_D_PEAK_AUDIT.csv`；E-07,HIGH,实为 u~O(1) 处最大
+E-27,「用总配体级数恒定可证伪多物种」,REFUTED,两种级数定量对比,C-03；E-04,HIGH,用错了量
+E-28,酸 vs 稀释剂谁是翻转主因,NOT_IDENTIFIABLE,设计秩 2 / DOF 0,`outputs/u386/U386_DESIGN_IDENTIFIABILITY.md` §3 §5,—,"完美混杂（条件数 4.10、pred_diff=2.84e-14）；需 ≥3 个正交条件块"
+E-29,U387-F 可识别性（Fisher / profile likelihood / 参数恢复）,BLOCKED,上游未产出（文件不存在）,本文件 G-1,—,"成员 TIMEOUT；截至本文件写就时 `U387_F_IDENTIFIABILITY.md` 仍不存在"
+E-30,U387-E 实验条件登记与数据缺口,BLOCKED,上游未产出（文件不存在）,本文件 G-2,—,"成员 TIMEOUT；截至本文件写就时 `U387_E_DATA_GAPS.md` 仍不存在"
+E-31,六条历史错误 C-01..C-06 已逐条更正,SUPPORTED,逐条重写并指向原文,`U387_00_CORRECTIONS.md` §一~§六,HIGH,引用 U3.86 结论必须用更正版
+E-32,"U387 执行中新发现的 C-07..C-21（含己方 7 处错误）",SUPPORTED,逐条可复现；本文件 V-1…V-9 独立复核,`U387_00_CORRECTIONS.md` §七~§九；`U387_G_REVIEW_AND_ADVERSARIAL.md`,HIGH,"C-09-R/R2/C-13/C-14/C-16/C-17 及 F-13/F-14 均为己方错误，已撤回"
+E-33,"「非线性 ⇒ 秩升高」",REFUTED,`f(t)=t³` 精确保持秩 1（有理数精确消元）,`U387_B_ANALYTICAL_COUNTEREXAMPLES.md` T2a/T3；本文件 V-7,HIGH,"正确判据是 Taylor 非零指数个数（T3），不是非线性程度；物理 Ψ 非幂律由 T2'' 保证"
+E-34,"σ₂/σ₁ 的**跨设计比较**（含任何「负载解释力占比」倍数）",REFUTED,"跨设计不可比（E-11）＋判据本身无效（E-10）",C-11；C-07；本文件 F-04/F-14,HIGH,"任何具体倍数**一律不得引用**。正确表述见 E-17：`NOT_IDENTIFIABLE`"
+E-35,"σ₂/σ₁ 作为「存在第二个独立物理机制」的证据",REFUTED,零模型对照（本文件 V-1/V-9）,`tables/U387_SIGMA_RATIO_VOID.csv`；C-07；C-17,HIGH,"真实值显著**低于**同尺寸噪声均值（P<0.00002）⇒ 只能说明「不比噪声更平坦（存在非随机结构）」，**不等于存在低秩结构**，更不能指示机制数量"
+E-36,"把**纯加性内禀**（α_i+β_j，无 u·v）当作「Rank1 基准」",REFUTED,解析（T1）+ 精确数值,`U387_B_ANALYTICAL_COUNTEREXAMPLES.md` T1；本文件 V-6,HIGH,"`H(α1ᵀ+1βᵀ)=0` ⇒ 双中心化后恒等于 0（实测 ‖·‖_F=9.5e-15）⇒ 内禀 s₁=0 ⇒ 比值是 **0/0**，其数值无物理意义。**这是 F-13/F-14 错误的根源**"
+E-37,"「宏观秩 2」可无差别外推到任意矩阵尺寸",REFUTED,T4 秩上限 + 精确有理数尺寸扫描,`U387_B_ANALYTICAL_COUNTEREXAMPLES.md` T4/T6；本文件 V-7,HIGH,"2×2 上限 1（数学上不可能为 2）；3×3 恰为 2；6×6 可达 5；14×10 上限 9。⇒ 「Rank1+负载 ⇒ Rank2」只在 3×3 成立"
+E-38,"T5：`σ₂/σ₁ = λ·ρ + O(λ²)`，斜率**恰为 1**，ρ 有闭式",SUPPORTED,一阶奇异值摄动 + 60 位数值,`U387_B_ANALYTICAL_COUNTEREXAMPLES.md` T5,PROVEN（见 caveat）,"ρ 闭式与数值差分一致（相对误差 1.8e−28）；斜率扫描 1e−14…1e−2 恒为 1.00000000。仅在 λ∈[1e−8,1e−2] 可测；更小为求解器容差地板"
+E-39,"真实矩阵两种中心化口径的差异（参差缺失下）",SUPPORTED,朴素掩码 vs ALS 对照,本文件 V-5；C-08/C-14,HIGH,"10 完整列：两法一致（0%）；**全 15 列：朴素偏高 29.4%**。⇒ 真实情形必须用 ALS 口径并注明"

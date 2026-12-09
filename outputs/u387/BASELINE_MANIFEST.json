@@ -1,0 +1,132 @@
+{
+  "plan": "U3.87",
+  "generated": "2026-12-09",
+  "baseline_expected": "302ec9d5dc46a839bbf5ca0ad95cc7b73ee02de0",
+  "baseline_remote": "302ec9d5dc46a839bbf5ca0ad95cc7b73ee02de0",
+  "baseline_matches": true,
+  "remote_reachable": true,
+  "required_deliverables": [
+    "outputs/u386/U386_U37_RECONCILIATION.md",
+    "outputs/u386/U386_CONDITION_LEDGER.csv",
+    "outputs/u386/U386_CONDITION_LEDGER.md",
+    "outputs/u386/U386_DESIGN_IDENTIFIABILITY.md",
+    "outputs/u386/U386_SYNTHETIC_RECOVERY.json",
+    "outputs/u386/U386_LOW_RANK_REASSESSMENT.md",
+    "outputs/u386/U386_LOW_RANK_METRICS.json",
+    "outputs/u386/U386_SPECIES_IDENTIFIABILITY.md",
+    "outputs/u386/U386_REACTION_CATALOG.csv",
+    "outputs/u386/U386_THERMODYNAMIC_CYCLES.md",
+    "outputs/u386/U386_MINIMUM_EXPERIMENT_DESIGN.md",
+    "outputs/u386/U386_LITERATURE_GAP_MATRIX.csv",
+    "outputs/u386/U386_INTEGRATED_CPFE.md",
+    "outputs/u386/U386_FINAL_VERDICT.md",
+    "outputs/u386/U386_SHA256SUMS",
+    "outputs/u386/U386_INPUT_SHA256SUMS",
+    "outputs/u386/U386_INDEPENDENT_REVIEW_LOG.md",
+    "outputs/u386/reviews/REVIEWER_U386A_INDEPENDENT.json",
+    "outputs/u386/tests/test_u386_cross_pair.py"
+  ],
+  "present": 19,
+  "missing": 0,
+  "missing_list": [],
+  "recomputed_numbers": {
+    "lolo": {
+      "1": 0.12587215544398608,
+      "2": 0.09959461890096191,
+      "3": 0.07715372800957469,
+      "4": 0.0533958618734524
+    },
+    "rank4_ci": [
+      1.184362052044436e-16,
+      0.05846094092814604
+    ],
+    "p_rank2_better": 1.0,
+    "rank4_free_params_frac": 0.5714285714285714,
+    "stamberga_ddg": {
+      "Nd-Gd": 3.8529,
+      "Sm-Gd": 3.2307,
+      "Eu-Gd": -3.0424,
+      "La-Lu": 4.6863,
+      "Nd-Dy": 5.4797
+    }
+  },
+  "corrections": [
+    {
+      "cid": "C-01",
+      "old": "Rank4 过拟合（CI 下界 0、自由参数 57%）",
+      "new": "Rank4 = `NOT_RELIABLY_SUPPORTED`",
+      "reason": "「CI 下界包含 0」与「自由参数占比高」是**过拟合的提示**，不是过拟合的证明。要证明需要嵌套 CV 或独立的模型选择实验。正确处理：降级为「未获可靠支持」，而非断言「已证明过拟合」。",
+      "evidence": "U386_LOW_RANK_METRICS.json: rank4 CI [0, 0.0585], 自由参数 80/140=57.1%；未做嵌套 CV"
+    },
+    {
+      "cid": "C-02",
+      "old": "三个独立来源足以分离酸与稀释剂",
+      "new": "三个独立来源 ≠ 三个非共线、无混淆的条件块",
+      "reason": "来源数不等于设计矩阵秩。若三个来源的条件描述符仍近似共线，秩依然不足。必须先算设计矩阵秩，而非数来源个数。",
+      "evidence": "U386_DESIGN_IDENTIFIABILITY: 2 来源秩=2；但「3 来源」本身未给出其设计矩阵，故不能先验保证秩≥3"
+    },
+    {
+      "cid": "C-03",
+      "old": "表观级数恒定可证伪 ML2/ML3 混合模型",
+      "new": "表观级数恒定**不能无条件**证伪混合物种模型",
+      "reason": "级数恒定的原因可能是：(a) 无混合（真证伪）；(b) 观察窗口落在单一物种主导区；(c) 有限负载压缩了级数变化；(d) 总配体级数 ≠ 自由配体级数。只有当**自由配体活度**跨越 crossover 且级数仍恒定，才构成证伪。",
+      "evidence": "U387-A A2 将给出：总配体级数与自由配体级数在有限负载下不同"
+    },
+    {
+      "cid": "C-04",
+      "old": "固定稀释剂只变酸时翻转 ⇒ 酸不是主因",
+      "new": "固定稀释剂只变酸时翻转 ⇒ **酸变化可能足以造成翻转**",
+      "reason": "观察到「变酸 → 翻转」是**酸充分的证据**，不是「酸不必要」的证据。原表述逻辑方向反了。",
+      "evidence": "逻辑：A→B 支持 A 充分，不否定 A 必要；要否定必要性须固定酸、变其他因子仍翻转"
+    },
+    {
+      "cid": "C-05",
+      "old": "固定酸只变稀释剂时翻转 ⇒ 稀释剂是唯一原因",
+      "new": "固定酸只变稀释剂时翻转 ⇒ **稀释剂变化可能足以造成翻转**，但不能排除与酸的交互",
+      "reason": "单因子实验只能说明该因子「充分」，不能排除其他因子的必要性或交互作用。要判「唯一原因」需析因设计 + 交互项检验。",
+      "evidence": "U387-F 的模型族 M4/M7 需含交互项才能区分"
+    },
+    {
+      "cid": "C-06",
+      "old": "条件自由能 ΔG°′ 可当作标准态 ΔG°",
+      "new": "条件自由能 ≠ 标准态自由能",
+      "reason": "K′ 含未分离的活度系数项；3 M 介质下 γ± 显著偏离 1。ΔG° = −RT ln K° 仅当 K° 无量纲、活度已知。",
+      "evidence": "U386_THERMODYNAMIC_CYCLES: activity_coefficients_available=false"
+    }
+  ],
+  "environment": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "pandas": "3.0.1",
+    "matplotlib": null,
+    "sklearn": "1.9.1"
+  },
+  "frozen_inputs": {
+    "outputs/u386/U386_U37_RECONCILIATION.md": "a1e8371536c4d7fd15f986c0809a2c52218087f2d46c3989980c7b2bfc127c4f",
+    "outputs/u386/U386_CONDITION_LEDGER.csv": "7331350faa065e793ebc1cfd00f9c2c4d87b40758234cb5ccf68713f398379e6",
+    "outputs/u386/U386_CONDITION_LEDGER.md": "d5b9bf2dd960090194a90883ba134001683779ff219724e43755f00e1abeda4e",
+    "outputs/u386/U386_DESIGN_IDENTIFIABILITY.md": "8388b1c11839e5a66b09a1c53edb339e43115a92752f1df59a08833b1c9ee6ca",
+    "outputs/u386/U386_SYNTHETIC_RECOVERY.json": "006754be1fa7c4cfa3efa4fdeb2e72b980dc5322fc93bf7ef101696bc2cffb5b",
+    "outputs/u386/U386_LOW_RANK_REASSESSMENT.md": "14aeb5c746cabdd8f4c1503929e625f2dcfa41ead3934da15879f1fedf38988b",
+    "outputs/u386/U386_LOW_RANK_METRICS.json": "a7c7ca5b2e35f3708aac4ffb37dd005cdb15a117add52922218131a2c4592735",
+    "outputs/u386/U386_SPECIES_IDENTIFIABILITY.md": "34c97fef0ab40a3f908ab62b747e1142ed32c65f11f0f3ecc3afc50d0d4a65fb",
+    "outputs/u386/U386_REACTION_CATALOG.csv": "35d62a2f588f3d346d654a742709775c084be56f13d61fabd82121745b43d660",
+    "outputs/u386/U386_THERMODYNAMIC_CYCLES.md": "576e60cd29180961c4bf2ba5cbd36153a50bf9cdf8e90f0d5d2753b1a6516b2b",
+    "outputs/u386/U386_MINIMUM_EXPERIMENT_DESIGN.md": "7c945ee1718909d7087c1a07990c618b96f2f9e6836b78f800fef52b59fb5e94",
+    "outputs/u386/U386_LITERATURE_GAP_MATRIX.csv": "cfad728c449883bfa07a0e823343495cc62559543e1b06a30fda88037edce075",
+    "outputs/u386/U386_INTEGRATED_CPFE.md": "99f6efd2bc5985107e420222f396aea2c4b2acf4ce31810227e0a4f7a9b06da3",
+    "outputs/u386/U386_FINAL_VERDICT.md": "deb84baddac866af4c14fffdf3787de49757286e6008c3f2be92fdaf3603dadf",
+    "outputs/u386/U386_SHA256SUMS": "80fe9b2ae3e940a0b3f9928bd493af1bac53017b2782215db6c73cea5636b2af",
+    "outputs/u386/U386_INPUT_SHA256SUMS": "c15ae32b56cb427fc8c25556b5f678a168c0786e872401bc83cdae06401daaaa",
+    "outputs/u386/U386_INDEPENDENT_REVIEW_LOG.md": "9f5c3caa64f5a151ed790e45a3ccd3c5621a00dc4571a65b1ec040c1298725b6",
+    "outputs/u386/reviews/REVIEWER_U386A_INDEPENDENT.json": "7fa0a9efc9200a4c4ba4903000e9fcdc5185e8729cbff728a641a0470d0f4b7a",
+    "outputs/u386/tests/test_u386_cross_pair.py": "75d3b51b61234cf1a3171883297b36b6ac27fda7291852ed9370d0087b821cd6"
+  },
+  "workflow_deviation": {
+    "u386_pushed_to": "main",
+    "required": "research branch + PR, no direct merge",
+    "recorded": true,
+    "action": "NOT force-reverting main; recording as deviation per PLAN U3.87 §4 item 7"
+  }
+}

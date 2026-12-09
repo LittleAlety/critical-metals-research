@@ -1,0 +1,29 @@
+﻿case_id,parameter,value,note
+C1,C0=1e-03,-0.01729252205,o2=0.158837193 diff=1.76e-01
+C1,C0=1e-05,-0.0001744161822,o2=0.0015362809 diff=1.71e-03
+C1,C0=1e-07,-1.744311722e-06,o2=1.53577563e-05 diff=1.71e-05
+C1,C0=1e-09,-1.744315714e-08,o2=1.53577082e-07 diff=1.71e-07
+C1,C0=1e-11,-1.744098199e-10,o2=1.53575197e-09 diff=1.71e-09
+C2,"n_M=1,n_N=2",-3.68887926,analytic=-3.688879
+C3,lambda=1e-06,-3.688878429,sign=-1
+C3,lambda=1e+00,-1.617147934,sign=-1
+C3,lambda=2e+01,3.687855307,sign=+1
+C4,lambda=1e-06,0,identical metals
+C4,lambda=1e-01,0,identical metals
+C4,lambda=1e+00,0,identical metals
+C5,phi=0.05,0.1827552449,G1=0.1828 G2=5.4977 sup=2.7258
+C6,lambda=1e-08,1.077957679e-11,slope=
+C6,lambda=1e-07,1.076370828e-10,slope=0.9994
+C6,lambda=1e-06,1.076133827e-09,slope=0.9999
+C6,lambda=1e-05,1.07614127e-08,slope=1.0000
+C6,lambda=1e-04,1.076137671e-07,slope=1.0000
+C7,K=1e-04,5.414031117e-09,lambda_fixed=0.05
+C7,K=1e-02,5.413615686e-07,lambda_fixed=0.05
+C7,K=1e+00,5.37145996e-05,lambda_fixed=0.05
+C7,K=1e+02,0.002796674146,lambda_fixed=0.05
+C7,K=1e+03,0.0002983568268,lambda_fixed=0.05
+C8,phi=0.50,3.268363053,POSSIBLE=5/5
+C8,phi=0.70,2.140049664,POSSIBLE=4/5
+C8,phi=1.00,1.414334001,POSSIBLE=2/5
+C8,phi=1.50,0.9049373384,POSSIBLE=0/5
+C8,phi=2.00,0.6655893642,POSSIBLE=0/5
