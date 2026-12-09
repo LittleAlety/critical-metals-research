@@ -1,0 +1,901 @@
+{
+  "baseline": "d94a271476dde182a8948b4607818be96c137462",
+  "inputs": [
+    {
+      "path": "PLAN_C/normalized/extraction_measurements.csv",
+      "git_blob_sha": "af5b55aa3442dbbd66415b97b247d0501e97bb6d"
+    },
+    {
+      "path": "PLAN_D/analysis/D04_acid_scan/fig2_acid_scan_full.csv",
+      "git_blob_sha": "84960823866e3cd784aef4026b33b2a12a092f0a"
+    },
+    {
+      "path": "PLAN_C/raw/tables/mowafy2014_table1_D_transcribed.csv",
+      "git_blob_sha": "e843530f05faba18a9a6e1fde51204fb724b1f36"
+    },
+    {
+      "path": "chemistry/notes/shannon_radii.md",
+      "git_blob_sha": "fb994f263b0744236cf24e663aee968bdf0a7b3b"
+    }
+  ],
+  "status": "EXPLORATORY",
+  "discrepancies": [
+    {
+      "ligand": "TODGA",
+      "metal": "Nd",
+      "raw_D": 1.57,
+      "normalized_D": 1.56,
+      "delta_logD": 0.0027746524092337466
+    }
+  ],
+  "tests": "input checks and 2 synthetic controls passed",
+  "definitions": {
+    "Z1": "linear atomic number",
+    "r1": "linear Shannon CN8 radius",
+    "Z2": "quadratic atomic number",
+    "r2": "quadratic Shannon CN8 radius",
+    "Z2T": "Z2 plus common amplitude of four fixed parabolic tetrad bumps",
+    "r2T": "r2 plus same tetrad template",
+    "loo": "leave one metal out within each curve; NOT independent source validation",
+    "bow": "mean middle two minus mean endpoints; not a tetrad proof"
+  },
+  "source_lineage": "Peppard 1969 -> Masuda 1995 digitization -> Kawabe & Masuda 2001 Table 1 p217; two systems, one historical source",
+  "summaries": {
+    "Mowafy": {
+      "curves": 10,
+      "looMAE": {
+        "Z1": 0.118455855760882,
+        "r1": 0.09450858475665416,
+        "Z2": 0.11298056095511097,
+        "r2": 0.11717825230251062,
+        "Z2T": 0.13145697505961604,
+        "r2T": 0.13211904054916523
+      },
+      "r2T_wins": 4,
+      "Z2T_wins": 2
+    },
+    "Liu": {
+      "curves": 2,
+      "looMAE": {
+        "Z1": 0.20078482941180464,
+        "r1": 0.15277293843188106,
+        "Z2": 0.15267184204202255,
+        "r2": 0.15298853933714196,
+        "Z2T": 0.15035019939867406,
+        "r2T": 0.15264753798338884
+      },
+      "r2T_wins": 1,
+      "Z2T_wins": 1
+    },
+    "acid_digitized": {
+      "curves": 3,
+      "looMAE": {
+        "Z1": 0.20670103646235546,
+        "r1": 0.187177229354805,
+        "Z2": 0.12495700599103832,
+        "r2": 0.12486075109446852,
+        "Z2T": 0.12883692052726106,
+        "r2T": 0.13021036745907597
+      },
+      "r2T_wins": 1,
+      "Z2T_wins": 1
+    },
+    "historical_positive_control": {
+      "curves": 2,
+      "looMAE": {
+        "Z1": 0.11235555101843295,
+        "r1": 0.13289551342665504,
+        "Z2": 0.12193211324647463,
+        "r2": 0.12679523054729203,
+        "Z2T": 0.05543371076977149,
+        "r2T": 0.08207552208608901
+      },
+      "r2T_wins": 2,
+      "Z2T_wins": 2
+    }
+  },
+  "curves": [
+    {
+      "id": "TBDGA",
+      "category": "Mowafy",
+      "n": 8,
+      "scores": {
+        "Z1": {
+          "fitMAE": 0.06890470072386154,
+          "looMAE": 0.10604200450888998,
+          "tetrad_coefficient": null
+        },
+        "r1": {
+          "fitMAE": 0.054163691453785766,
+          "looMAE": 0.08198791421392354,
+          "tetrad_coefficient": null
+        },
+        "Z2": {
+          "fitMAE": 0.04450791025797613,
+          "looMAE": 0.08821394218539638,
+          "tetrad_coefficient": null
+        },
+        "r2": {
+          "fitMAE": 0.041022522224057535,
+          "looMAE": 0.09003144534192227,
+          "tetrad_coefficient": null
+        },
+        "Z2T": {
+          "fitMAE": 0.031394702437721064,
+          "looMAE": 0.08817938036467234,
+          "tetrad_coefficient": 0.09781625805096224
+        },
+        "r2T": {
+          "fitMAE": 0.03026548966085345,
+          "looMAE": 0.09856425049257637,
+          "tetrad_coefficient": 0.08093655673471357
+        }
+      },
+      "tetrads": []
+    },
+    {
+      "id": "THDGA",
+      "category": "Mowafy",
+      "n": 8,
+      "scores": {
+        "Z1": {
+          "fitMAE": 0.08531477223458822,
+          "looMAE": 0.13124596680398112,
+          "tetrad_coefficient": null
+        },
+        "r1": {
+          "fitMAE": 0.06367776143754031,
+          "looMAE": 0.09889302008433067,
+          "tetrad_coefficient": null
+        },
+        "Z2": {
+          "fitMAE": 0.03227167384086757,
+          "looMAE": 0.06692585211792712,
+          "tetrad_coefficient": null
+        },
+        "r2": {
+          "fitMAE": 0.02394215951379372,
+          "looMAE": 0.0449941070888437,
+          "tetrad_coefficient": null
+        },
+        "Z2T": {
+          "fitMAE": 0.02926084588533147,
+          "looMAE": 0.0753567896610294,
+          "tetrad_coefficient": 0.05442046142733263
+        },
+        "r2T": {
+          "fitMAE": 0.019400964875138364,
+          "looMAE": 0.044331161737660635,
+          "tetrad_coefficient": 0.042025645042527586
+        }
+      },
+      "tetrads": []
+    },
+    {
+      "id": "TODGA",
+      "category": "Mowafy",
+      "n": 8,
+      "scores": {
+        "Z1": {
+          "fitMAE": 0.07622973349063614,
+          "looMAE": 0.11172376327235364,
+          "tetrad_coefficient": null
+        },
+        "r1": {
+          "fitMAE": 0.056245172174564456,
+          "looMAE": 0.07810629270531172,
+          "tetrad_coefficient": null
+        },
+        "Z2": {
+          "fitMAE": 0.04075089638803532,
+          "looMAE": 0.06860504696942259,
+          "tetrad_coefficient": null
+        },
+        "r2": {
+          "fitMAE": 0.04030979163463169,
+          "looMAE": 0.06436296281807474,
+          "tetrad_coefficient": null
+        },
+        "Z2T": {
+          "fitMAE": 0.017787143871352593,
+          "looMAE": 0.050072903539340914,
+          "tetrad_coefficient": 0.1710035171577392
+        },
+        "r2T": {
+          "fitMAE": 0.015524824991286082,
+          "looMAE": 0.03709195196208936,
+          "tetrad_coefficient": 0.16867089882457517
+        }
+      },
+      "tetrads": []
+    },
+    {
+      "id": "TDDGA",
+      "category": "Mowafy",
+      "n": 8,
+      "scores": {
+        "Z1": {
+          "fitMAE": 0.12024330984244574,
+          "looMAE": 0.15251635399234267,
+          "tetrad_coefficient": null
+        },
+        "r1": {
+          "fitMAE": 0.12093785954395797,
+          "looMAE": 0.1576064173364944,
+          "tetrad_coefficient": null
+        },
+        "Z2": {
+          "fitMAE": 0.12030198193790842,
+          "looMAE": 0.20543976048736307,
+          "tetrad_coefficient": null
+        },
+        "r2": {
+          "fitMAE": 0.1154510030497297,
+          "looMAE": 0.1760259652453726,
+          "tetrad_coefficient": null
+        },
+        "Z2T": {
+          "fitMAE": 0.09097139440749262,
+          "looMAE": 0.251718930167778,
+          "tetrad_coefficient": 0.28491644739484634
+        },
+        "r2T": {
+          "fitMAE": 0.07849438370954241,
+          "looMAE": 0.16418328068513105,
+          "tetrad_coefficient": 0.29591676975454173
+        }
+      },
+      "tetrads": []
+    },
+    {
+      "id": "TIBDGA",
+      "category": "Mowafy",
+      "n": 8,
+      "scores": {
+        "Z1": {
+          "fitMAE": 0.09121314567509416,
+          "looMAE": 0.13447028333232308,
+          "tetrad_coefficient": null
+        },
+        "r1": {
+          "fitMAE": 0.0623235126107696,
+          "looMAE": 0.08764577608584471,
+          "tetrad_coefficient": null
+        },
+        "Z2": {
+          "fitMAE": 0.048257203792205564,
+          "looMAE": 0.09106366293158055,
+          "tetrad_coefficient": null
+        },
+        "r2": {
+          "fitMAE": 0.050405758592995085,
+          "looMAE": 0.11396605171245155,
+          "tetrad_coefficient": null
+        },
+        "Z2T": {
+          "fitMAE": 0.0426829017482392,
+          "looMAE": 0.09275542704953303,
+          "tetrad_coefficient": 0.05432424035423937
+        },
+        "r2T": {
+          "fitMAE": 0.04607025165694431,
+          "looMAE": 0.11955444196240286,
+          "tetrad_coefficient": 0.062224389018481235
+        }
+      },
+      "tetrads": []
+    },
+    {
+      "id": "T2EHDGA",
+      "category": "Mowafy",
+      "n": 8,
+      "scores": {
+        "Z1": {
+          "fitMAE": 0.06281033666912544,
+          "looMAE": 0.09707046442400034,
+          "tetrad_coefficient": null
+        },
+        "r1": {
+          "fitMAE": 0.04621492332233985,
+          "looMAE": 0.06485612762501303,
+          "tetrad_coefficient": null
+        },
+        "Z2": {
+          "fitMAE": 0.045287528980497135,
+          "looMAE": 0.08389860607716233,
+          "tetrad_coefficient": null
+        },
+        "r2": {
+          "fitMAE": 0.04421167209111886,
+          "looMAE": 0.07565492646862254,
+          "tetrad_coefficient": null
+        },
+        "Z2T": {
+          "fitMAE": 0.04058665728280881,
+          "looMAE": 0.1063202847998515,
+          "tetrad_coefficient": 0.06394796628180545
+        },
+        "r2T": {
+          "fitMAE": 0.03695052996438616,
+          "looMAE": 0.07019168438507732,
+          "tetrad_coefficient": 0.0721121787788201
+        }
+      },
+      "tetrads": []
+    },
+    {
+      "id": "DMDPhDGA",
+      "category": "Mowafy",
+      "n": 8,
+      "scores": {
+        "Z1": {
+          "fitMAE": 0.08212017893142819,
+          "looMAE": 0.10498761678414781,
+          "tetrad_coefficient": null
+        },
+        "r1": {
+          "fitMAE": 0.07520817806504286,
+          "looMAE": 0.09644949297218187,
+          "tetrad_coefficient": null
+        },
+        "Z2": {
+          "fitMAE": 0.0745447797816605,
+          "looMAE": 0.13491249213543782,
+          "tetrad_coefficient": null
+        },
+        "r2": {
+          "fitMAE": 0.07641841863982705,
+          "looMAE": 0.15499359674840735,
+          "tetrad_coefficient": null
+        },
+        "Z2T": {
+          "fitMAE": 0.060233710288498346,
+          "looMAE": 0.14592939434599506,
+          "tetrad_coefficient": -0.17631840804656007
+        },
+        "r2T": {
+          "fitMAE": 0.06615260933651822,
+          "looMAE": 0.18171479851351624,
+          "tetrad_coefficient": -0.16616372581104252
+        }
+      },
+      "tetrads": []
+    },
+    {
+      "id": "DMDODGA",
+      "category": "Mowafy",
+      "n": 8,
+      "scores": {
+        "Z1": {
+          "fitMAE": 0.0832914829743447,
+          "looMAE": 0.1093949661539329,
+          "tetrad_coefficient": null
+        },
+        "r1": {
+          "fitMAE": 0.07935776981680183,
+          "looMAE": 0.10628023542926902,
+          "tetrad_coefficient": null
+        },
+        "Z2": {
+          "fitMAE": 0.07411410294980451,
+          "looMAE": 0.1469710835503706,
+          "tetrad_coefficient": null
+        },
+        "r2": {
+          "fitMAE": 0.0785092223715626,
+          "looMAE": 0.18331200508662213,
+          "tetrad_coefficient": null
+        },
+        "Z2T": {
+          "fitMAE": 0.06755134807091014,
+          "looMAE": 0.17644854797626297,
+          "tetrad_coefficient": -0.08675870935057227
+        },
+        "r2T": {
+          "fitMAE": 0.07518133716657074,
+          "looMAE": 0.22953578321806056,
+          "tetrad_coefficient": -0.06713087228644367
+        }
+      },
+      "tetrads": []
+    },
+    {
+      "id": "DIBDODGA",
+      "category": "Mowafy",
+      "n": 8,
+      "scores": {
+        "Z1": {
+          "fitMAE": 0.0841813607917417,
+          "looMAE": 0.11876779025775885,
+          "tetrad_coefficient": null
+        },
+        "r1": {
+          "fitMAE": 0.0691050951226986,
+          "looMAE": 0.0913862806678908,
+          "tetrad_coefficient": null
+        },
+        "Z2": {
+          "fitMAE": 0.06417995255025849,
+          "looMAE": 0.1395638381076812,
+          "tetrad_coefficient": null
+        },
+        "r2": {
+          "fitMAE": 0.06814018423015777,
+          "looMAE": 0.1515394650407716,
+          "tetrad_coefficient": null
+        },
+        "Z2T": {
+          "fitMAE": 0.0637917685542175,
+          "looMAE": 0.18299127660042425,
+          "tetrad_coefficient": -0.016595425173686305
+        },
+        "r2T": {
+          "fitMAE": 0.0680359657336331,
+          "looMAE": 0.2058617189343548,
+          "tetrad_coefficient": 0.007590098123860097
+        }
+      },
+      "tetrads": []
+    },
+    {
+      "id": "D2EHDODGA",
+      "category": "Mowafy",
+      "n": 8,
+      "scores": {
+        "Z1": {
+          "fitMAE": 0.08250373310852518,
+          "looMAE": 0.1183393480790896,
+          "tetrad_coefficient": null
+        },
+        "r1": {
+          "fitMAE": 0.062042965383803626,
+          "looMAE": 0.08187429044628192,
+          "tetrad_coefficient": null
+        },
+        "Z2": {
+          "fitMAE": 0.05138674908133611,
+          "looMAE": 0.10421132498876821,
+          "tetrad_coefficient": null
+        },
+        "r2": {
+          "fitMAE": 0.056177861043685225,
+          "looMAE": 0.11690199747401768,
+          "tetrad_coefficient": null
+        },
+        "Z2T": {
+          "fitMAE": 0.049813957805822894,
+          "looMAE": 0.1447968160912731,
+          "tetrad_coefficient": -0.0672390932980391
+        },
+        "r2T": {
+          "fitMAE": 0.056853394231538186,
+          "looMAE": 0.17016133360078317,
+          "tetrad_coefficient": -0.049198207158120476
+        }
+      },
+      "tetrads": []
+    },
+    {
+      "id": "Liu2020_JRNC_325_409|DMDODGA",
+      "category": "Liu",
+      "n": 14,
+      "scores": {
+        "Z1": {
+          "fitMAE": 0.189514232987356,
+          "looMAE": 0.22800793334374722,
+          "tetrad_coefficient": null
+        },
+        "r1": {
+          "fitMAE": 0.11983550504282335,
+          "looMAE": 0.1454562935764654,
+          "tetrad_coefficient": null
+        },
+        "Z2": {
+          "fitMAE": 0.08717607833545302,
+          "looMAE": 0.11433782814690141,
+          "tetrad_coefficient": null
+        },
+        "r2": {
+          "fitMAE": 0.08525535611227342,
+          "looMAE": 0.11356357858201925,
+          "tetrad_coefficient": null
+        },
+        "Z2T": {
+          "fitMAE": 0.07459981506551706,
+          "looMAE": 0.10397908511298677,
+          "tetrad_coefficient": 0.10844577674697259
+        },
+        "r2T": {
+          "fitMAE": 0.07214543948030595,
+          "looMAE": 0.10097526487686352,
+          "tetrad_coefficient": 0.10194609699116987
+        }
+      },
+      "tetrads": [
+        {
+          "group": "La-Ce-Pr-Nd",
+          "raw_bow": 0.25827100000000003,
+          "after_radius_quadratic_bow": 0.23753612194554918
+        },
+        {
+          "group": "Gd-Tb-Dy-Ho",
+          "raw_bow": -0.04685750000000044,
+          "after_radius_quadratic_bow": -0.06699138784053371
+        },
+        {
+          "group": "Er-Tm-Yb-Lu",
+          "raw_bow": -0.050839499999999926,
+          "after_radius_quadratic_bow": -0.07091049999827326
+        }
+      ]
+    },
+    {
+      "id": "Liu2022_RSCAdv_12_790|LII",
+      "category": "Liu",
+      "n": 14,
+      "scores": {
+        "Z1": {
+          "fitMAE": 0.1462893333836573,
+          "looMAE": 0.17356172547986204,
+          "tetrad_coefficient": null
+        },
+        "r1": {
+          "fitMAE": 0.13531403554895086,
+          "looMAE": 0.1600895832872967,
+          "tetrad_coefficient": null
+        },
+        "Z2": {
+          "fitMAE": 0.14245689471833106,
+          "looMAE": 0.19100585593714373,
+          "tetrad_coefficient": null
+        },
+        "r2": {
+          "fitMAE": 0.1399354125657463,
+          "looMAE": 0.19241350009226468,
+          "tetrad_coefficient": null
+        },
+        "Z2T": {
+          "fitMAE": 0.13482655427198148,
+          "looMAE": 0.19672131368436133,
+          "tetrad_coefficient": 0.2905572719256522
+        },
+        "r2T": {
+          "fitMAE": 0.1346787691528441,
+          "looMAE": 0.20431981108991418,
+          "tetrad_coefficient": 0.28132060094750727
+        }
+      },
+      "tetrads": [
+        {
+          "group": "La-Ce-Pr-Nd",
+          "raw_bow": 0.24725350000000001,
+          "after_radius_quadratic_bow": 0.2548203630339245
+        },
+        {
+          "group": "Gd-Tb-Dy-Ho",
+          "raw_bow": 0.14200600000000008,
+          "after_radius_quadratic_bow": 0.1389562922234388
+        },
+        {
+          "group": "Er-Tm-Yb-Lu",
+          "raw_bow": -0.018921500000000036,
+          "after_radius_quadratic_bow": -0.03239140670900553
+        }
+      ]
+    },
+    {
+      "id": "Liu2020_Fig2_1.00M",
+      "category": "acid_digitized",
+      "n": 14,
+      "scores": {
+        "Z1": {
+          "fitMAE": 0.2214354783921495,
+          "looMAE": 0.25929912589615156,
+          "tetrad_coefficient": null
+        },
+        "r1": {
+          "fitMAE": 0.28680714285714287,
+          "looMAE": 0.33755971640529114,
+          "tetrad_coefficient": null
+        },
+        "Z2": {
+          "fitMAE": 0.09904109412140992,
+          "looMAE": 0.13046826015506036,
+          "tetrad_coefficient": null
+        },
+        "r2": {
+          "fitMAE": 0.09557964991093738,
+          "looMAE": 0.12677630229485845,
+          "tetrad_coefficient": null
+        },
+        "Z2T": {
+          "fitMAE": 0.0837733589601074,
+          "looMAE": 0.11547315176265369,
+          "tetrad_coefficient": 0.17517386516944763
+        },
+        "r2T": {
+          "fitMAE": 0.07833458131073393,
+          "looMAE": 0.11037576263297358,
+          "tetrad_coefficient": 0.16793336578561494
+        }
+      },
+      "tetrads": [
+        {
+          "group": "La-Ce-Pr-Nd",
+          "raw_bow": 0.03875000000000001,
+          "after_radius_quadratic_bow": 0.09788921875788989
+        },
+        {
+          "group": "Gd-Tb-Dy-Ho",
+          "raw_bow": 0.07365000000000005,
+          "after_radius_quadratic_bow": 0.09574002285215477
+        },
+        {
+          "group": "Er-Tm-Yb-Lu",
+          "raw_bow": 0.07364999999999988,
+          "after_radius_quadratic_bow": 0.06022558175847281
+        }
+      ]
+    },
+    {
+      "id": "Liu2020_Fig2_3.00M",
+      "category": "acid_digitized",
+      "n": 14,
+      "scores": {
+        "Z1": {
+          "fitMAE": 0.15681812417437252,
+          "looMAE": 0.18608734863762794,
+          "tetrad_coefficient": null
+        },
+        "r1": {
+          "fitMAE": 0.08434483594549615,
+          "looMAE": 0.09837907151367785,
+          "tetrad_coefficient": null
+        },
+        "Z2": {
+          "fitMAE": 0.07890157510822737,
+          "looMAE": 0.1038059701688918,
+          "tetrad_coefficient": null
+        },
+        "r2": {
+          "fitMAE": 0.07923794688398837,
+          "looMAE": 0.10497588050576787,
+          "tetrad_coefficient": null
+        },
+        "Z2T": {
+          "fitMAE": 0.0787136766190945,
+          "looMAE": 0.11796913992700456,
+          "tetrad_coefficient": 0.004858400665763516
+        },
+        "r2T": {
+          "fitMAE": 0.07873433713088694,
+          "looMAE": 0.11696334480127436,
+          "tetrad_coefficient": 0.008430982999749339
+        }
+      },
+      "tetrads": [
+        {
+          "group": "La-Ce-Pr-Nd",
+          "raw_bow": 0.015549999999999953,
+          "after_radius_quadratic_bow": 0.008317276125866857
+        },
+        {
+          "group": "Gd-Tb-Dy-Ho",
+          "raw_bow": -0.042600000000000415,
+          "after_radius_quadratic_bow": -0.05547382612327101
+        },
+        {
+          "group": "Er-Tm-Yb-Lu",
+          "raw_bow": -0.011649999999999716,
+          "after_radius_quadratic_bow": -0.03035262881896994
+        }
+      ]
+    },
+    {
+      "id": "Liu2020_Fig2_4.00M",
+      "category": "acid_digitized",
+      "n": 14,
+      "scores": {
+        "Z1": {
+          "fitMAE": 0.14860850349122479,
+          "looMAE": 0.17471663485328684,
+          "tetrad_coefficient": null
+        },
+        "r1": {
+          "fitMAE": 0.1082977005726149,
+          "looMAE": 0.12559290014544602,
+          "tetrad_coefficient": null
+        },
+        "Z2": {
+          "fitMAE": 0.1080459722295217,
+          "looMAE": 0.14059678764916275,
+          "tetrad_coefficient": null
+        },
+        "r2": {
+          "fitMAE": 0.11137385960600892,
+          "looMAE": 0.1428300704827792,
+          "tetrad_coefficient": null
+        },
+        "Z2T": {
+          "fitMAE": 0.10608462153089489,
+          "looMAE": 0.153068469892125,
+          "tetrad_coefficient": -0.039614268566148664
+        },
+        "r2T": {
+          "fitMAE": 0.11221427606814187,
+          "looMAE": 0.16329199494297988,
+          "tetrad_coefficient": -0.03238823007005738
+        }
+      },
+      "tetrads": [
+        {
+          "group": "La-Ce-Pr-Nd",
+          "raw_bow": 0.08524999999999996,
+          "after_radius_quadratic_bow": 0.09366076159454753
+        },
+        {
+          "group": "Gd-Tb-Dy-Ho",
+          "raw_bow": -0.12009999999999987,
+          "after_radius_quadratic_bow": -0.126734779338452
+        },
+        {
+          "group": "Er-Tm-Yb-Lu",
+          "raw_bow": 0.07360000000000011,
+          "after_radius_quadratic_bow": 0.05213795208826655
+        }
+      ]
+    },
+    {
+      "id": "Peppard1969_via_Kawabe2001_A",
+      "category": "historical_positive_control",
+      "n": 15,
+      "scores": {
+        "Z1": {
+          "fitMAE": 0.11862190476190478,
+          "looMAE": 0.1399733044694121,
+          "tetrad_coefficient": null
+        },
+        "r1": {
+          "fitMAE": 0.1502010457638158,
+          "looMAE": 0.1750287976609641,
+          "tetrad_coefficient": null
+        },
+        "Z2": {
+          "fitMAE": 0.10840492997198875,
+          "looMAE": 0.1447413934079784,
+          "tetrad_coefficient": null
+        },
+        "r2": {
+          "fitMAE": 0.11207620122450147,
+          "looMAE": 0.1513495353584213,
+          "tetrad_coefficient": null
+        },
+        "Z2T": {
+          "fitMAE": 0.04146257678416572,
+          "looMAE": 0.06015630280779916,
+          "tetrad_coefficient": 0.3603750625375221
+        },
+        "r2T": {
+          "fitMAE": 0.06284169293929319,
+          "looMAE": 0.09700018623269509,
+          "tetrad_coefficient": 0.33485382722218715
+        }
+      },
+      "tetrads": [
+        {
+          "group": "La-Ce-Pr-Nd",
+          "raw_bow": 0.3255,
+          "after_radius_quadratic_bow": 0.3512306300201763
+        },
+        {
+          "group": "Pm-Sm-Eu-Gd",
+          "raw_bow": 0.21750000000000003,
+          "after_radius_quadratic_bow": 0.2169607862377092
+        },
+        {
+          "group": "Gd-Tb-Dy-Ho",
+          "raw_bow": 0.26849999999999996,
+          "after_radius_quadratic_bow": 0.2644884866848136
+        },
+        {
+          "group": "Er-Tm-Yb-Lu",
+          "raw_bow": 0.1615000000000002,
+          "after_radius_quadratic_bow": 0.12841409326346498
+        }
+      ]
+    },
+    {
+      "id": "Peppard1969_via_Kawabe2001_B",
+      "category": "historical_positive_control",
+      "n": 15,
+      "scores": {
+        "Z1": {
+          "fitMAE": 0.07302920634920634,
+          "looMAE": 0.08473779756745378,
+          "tetrad_coefficient": null
+        },
+        "r1": {
+          "fitMAE": 0.07772866586082737,
+          "looMAE": 0.09076222919234599,
+          "tetrad_coefficient": null
+        },
+        "Z2": {
+          "fitMAE": 0.07291210514975219,
+          "looMAE": 0.09912283308497084,
+          "tetrad_coefficient": null
+        },
+        "r2": {
+          "fitMAE": 0.07432929263524565,
+          "looMAE": 0.10224092573616274,
+          "tetrad_coefficient": null
+        },
+        "Z2T": {
+          "fitMAE": 0.035184399782726805,
+          "looMAE": 0.05071111873174381,
+          "tetrad_coefficient": 0.23943559885931717
+        },
+        "r2T": {
+          "fitMAE": 0.04435337246386295,
+          "looMAE": 0.06715085793948293,
+          "tetrad_coefficient": 0.23188307859107007
+        }
+      },
+      "tetrads": [
+        {
+          "group": "La-Ce-Pr-Nd",
+          "raw_bow": 0.15649999999999986,
+          "after_radius_quadratic_bow": 0.16769853631746823
+        },
+        {
+          "group": "Pm-Sm-Eu-Gd",
+          "raw_bow": 0.16849999999999998,
+          "after_radius_quadratic_bow": 0.17427351210046926
+        },
+        {
+          "group": "Gd-Tb-Dy-Ho",
+          "raw_bow": 0.12449999999999994,
+          "after_radius_quadratic_bow": 0.12876229093652036
+        },
+        {
+          "group": "Er-Tm-Yb-Lu",
+          "raw_bow": 0.1319999999999999,
+          "after_radius_quadratic_bow": 0.12961666501017732
+        }
+      ]
+    }
+  ],
+  "TDDGA": [
+    {
+      "metal": "La",
+      "D": 0.81
+    },
+    {
+      "metal": "Nd",
+      "D": 1.41
+    },
+    {
+      "metal": "Sm",
+      "D": 1.12
+    },
+    {
+      "metal": "Eu",
+      "D": 2.26
+    },
+    {
+      "metal": "Gd",
+      "D": 1.21
+    },
+    {
+      "metal": "Dy",
+      "D": 4.78
+    },
+    {
+      "metal": "Er",
+      "D": 5.33
+    },
+    {
+      "metal": "Lu",
+      "D": 6.21
+    }
+  ]
+}

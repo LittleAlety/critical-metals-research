@@ -1,0 +1,87 @@
+{
+  "source_doi": "10.1016/j.seppur.2014.03.005",
+  "table": "Table 1",
+  "n_ligands": 10,
+  "n_metals": 8,
+  "n_cells": 80,
+  "conditions": {
+    "HNO3_M": 1.5,
+    "ligand_concentration_M": 0.1,
+    "diluent": "toluene",
+    "temperature_C": "25 ± 0.5"
+  },
+  "ligand_profile_rank_stats": {
+    "TBDGA": {
+      "spearman_rho_vs_atomic_number": 0.9762,
+      "kendall_tau_vs_atomic_number": 0.9286
+    },
+    "THDGA": {
+      "spearman_rho_vs_atomic_number": 0.9762,
+      "kendall_tau_vs_atomic_number": 0.9286
+    },
+    "TODGA": {
+      "spearman_rho_vs_atomic_number": 0.9286,
+      "kendall_tau_vs_atomic_number": 0.8571
+    },
+    "TDDGA": {
+      "spearman_rho_vs_atomic_number": 0.881,
+      "kendall_tau_vs_atomic_number": 0.7857
+    },
+    "TIBDGA": {
+      "spearman_rho_vs_atomic_number": 0.9524,
+      "kendall_tau_vs_atomic_number": 0.8571
+    },
+    "T2EHDGA": {
+      "spearman_rho_vs_atomic_number": 1,
+      "kendall_tau_vs_atomic_number": 1
+    },
+    "DMDPhDGA": {
+      "spearman_rho_vs_atomic_number": 0.9762,
+      "kendall_tau_vs_atomic_number": 0.9286
+    },
+    "DMDODGA": {
+      "spearman_rho_vs_atomic_number": 1,
+      "kendall_tau_vs_atomic_number": 1
+    },
+    "DIBDODGA": {
+      "spearman_rho_vs_atomic_number": 0.9524,
+      "kendall_tau_vs_atomic_number": 0.8571
+    },
+    "D2EHDODGA": {
+      "spearman_rho_vs_atomic_number": 0.9762,
+      "kendall_tau_vs_atomic_number": 0.9286
+    }
+  },
+  "pairwise_ligand_profile_spearman": {
+    "n_pairs": 45,
+    "mean": 0.9275,
+    "median": 0.9524,
+    "min": 0.7857,
+    "max": 1
+  },
+  "mean_log10D_by_metal": {
+    "La": -0.1315,
+    "Nd": 0.1157,
+    "Sm": 0.2842,
+    "Eu": 0.3691,
+    "Gd": 0.4146,
+    "Dy": 0.6037,
+    "Er": 0.6726,
+    "Lu": 0.7253
+  },
+  "two_way_additive_decomposition_log10D": {
+    "SS_total": 7.547958,
+    "SS_ligand": 1.064412,
+    "SS_metal": 5.968126,
+    "SS_interaction_residual": 0.51542,
+    "fraction_ligand": 0.14102,
+    "fraction_metal": 0.790694,
+    "fraction_interaction_residual": 0.068286,
+    "interpretation": "Descriptive decomposition only; no replicate-level error term or inferential p-values"
+  },
+  "caveats": [
+    "Table 1 contains no replicate-level SD/SE.",
+    "Single source and one fixed condition; not external validation.",
+    "The article prose duplicates the DMDODGA sequence under DIBDODGA and omits/misorders some D2EHDODGA ordering; Table 1 cells are used as the primary transcription."
+  ]
+}
