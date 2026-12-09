@@ -31,7 +31,7 @@ This is a structural identifiability result: source, ligand, acid, diluent and t
 
 Highest-priority candidate: Liu et al. 2020, DOI 10.1007/s10967-020-07242-1. It studies 14 Ln with DMDODGA in 40/60 1-octanol/kerosene and varies aqueous acidity, extractant concentration and temperature. It may be a near-matched replication of part of the Liu2022 panel, but it is from the same author group and the numeric Ln-specific slope values and exact condition grid have not yet been recovered. It is therefore not independent external validation at this stage.
 
-Mowafy2021 shares La/Pr/Nd/Dy with Liu2022 but uses a different ligand, HCl medium and 75/25 n-dodecane/n-octanol. It remains descriptive cross-source evidence only. Zhao2025 shares six Ln and a similar 40/60 octanol/kerosene diluent but remains quarantined. See P1_CROSS_SOURCE_VALIDATION_REGISTER.csv.
+Mowafy2021 Figure 8 is now source-verified as logD vs log[DiBD2DGA] over 0.02–0.1 M, 2 M HCl, 75/25 n-dodecane/n-octanol, 25±0.5 °C; the paper's conclusion explicitly identifies the 2 M HCl slope series. The four values are La 2.10±0.13, Pr 2.17±0.11, Nd 2.14±0.12, Dy 2.82±0.15. It shares La/Pr/Nd/Dy with Liu2022 but uses a different ligand and acid/diluent system. It is a useful cross-source qualitative check, not a matched-condition validation. Zhao2025 shares six Ln and a similar 40/60 octanol/kerosene diluent but remains quarantined. See P1_CROSS_SOURCE_VALIDATION_REGISTER.csv.
 
 ## Revised P1 decision
 
