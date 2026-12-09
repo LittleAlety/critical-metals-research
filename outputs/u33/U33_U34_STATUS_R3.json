@@ -1,0 +1,60 @@
+{
+  "status": "PARTIAL_NOT_CLOSED",
+  "u331": "Kajan 46/46 slope values and 45/46 printed uncertainties reconciled; 22 newly primary-verified; broader lineage pending",
+  "u332": "DESCRIPTIVE",
+  "u333": "Complete frozen additive design rank and basis; 883 hypothetical one-factor row changes, 10 of 11 directions broken under source-coded counterfactual design; physical experiments not conducted",
+  "u334": "Conditional log-partition ratio and total/free concentration chain rule; self-association negative curvature counterexample verified",
+  "u335": "SAFE source and RSC SI candidates documented; raw files unavailable; Mowafy2014 still blocked",
+  "u336": "synthetic recovery done",
+  "u337": "BLOCKED matched external domain",
+  "u338": "PARTIAL no gate change",
+  "u341": "conditional determinant identity tested",
+  "u342": "Six fixed response templates cross-fit; rank-degenerate M5 in symmetric 3-level grid; full nonlinear family discrimination pending",
+  "u343": "Eight-parameter 2D model (one exponent fixed), 96 datasets, 480 multistart fits, exploratory Wald coverage; full nine-parameter family and robust intervals untested",
+  "u344": "Local 25-point D-optimal coordinate exchange D-efficiency ratio 1.2806; fixed M5 shape contrast residual gain 1.3333; no global optimality or physical range verification",
+  "u345": "Source retrieval attempted; no raw 2D grid obtained",
+  "u346": "9600 seeded synthetic draws, 57600 template scores, confusion matrices recorded; full-family power pending",
+  "u347": "Source-level provenance gates documented; independent matched raw data absent",
+  "u348": "Candidate experimental designs only; physical adjudication blocked",
+  "grid": {
+    "out": [
+      {
+        "h": 0.1,
+        "xx": 0.21685435428415717,
+        "yy": -0.06793973497640769,
+        "xy": 0.2549272611071143,
+        "det": -0.07972093581412049
+      },
+      {
+        "h": 0.5,
+        "xx": 0.21490210513646257,
+        "yy": -0.06736549839695094,
+        "xy": 0.2490182835352146,
+        "det": -0.07648709295389629
+      },
+      {
+        "h": 1,
+        "xx": 0.20908835344231225,
+        "yy": -0.0655908375823282,
+        "xy": 0.2328274054097511,
+        "det": -0.06792288094082774
+      },
+      {
+        "h": 2,
+        "xx": 0.18948282619548384,
+        "yy": -0.05907072956450832,
+        "xy": 0.18962642179826483,
+        "det": -0.047151068627325605
+      }
+    ],
+    "tests": "PASS",
+    "limits": "one synthetic surface; finite difference bias; no experimental inference"
+  },
+  "latest_audit_files": [
+    "u34_mapping_recovery_design_result.json",
+    "u34_alias_and_activity_design_result.json",
+    "U34_SOURCE_RECOVERY_R3.json"
+  ],
+  "gate_change": false,
+  "full_repository_tests": "NOT_RUN"
+}
