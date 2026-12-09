@@ -1,0 +1,30 @@
+{
+  "check1": {
+    "ncells": 1800,
+    "n_exceptions": 0,
+    "n_resid_over_1e10": 55,
+    "worst_independent": 0.015038174516233916,
+    "worst_case": {
+      "K": 1000000000000.0,
+      "n": 1.0,
+      "C0": 1.0,
+      "LT": 0.001,
+      "phi": 10.0
+    }
+  },
+  "check2": {
+    "dilution_max_dev": 0.08723432430815914,
+    "capacity_max_rel_err": 9.0,
+    "capacity_bad_cells": 16,
+    "capacity_cells": 72
+  },
+  "check3": {
+    "omega": 0.9000000000000004,
+    "swapM": -0.9000000000000006,
+    "swapL": -0.9000000000000004,
+    "invariant_ok": true,
+    "ddg_diff": 2.660102982332546e-08,
+    "RT_lead": 2.4789570295566996,
+    "RT_prereg": 2.478957
+  }
+}

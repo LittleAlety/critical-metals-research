@@ -1,0 +1,48 @@
+{
+  "check3": {
+    "omega": 0.9000000000000004,
+    "invariant_ok": true,
+    "RT_lead": 2.4789570295566996,
+    "RT_prereg": 2.478957,
+    "RT_rel_diff": 1.1923038501414794e-08
+  },
+  "check6": {
+    "unit_invariance_max_change": 8.881784197001252e-16,
+    "mine_vs_lead": 0.0,
+    "log10_count": 0
+  },
+  "check5": [
+    {
+      "kind": "structured",
+      "matrix": "additive(rank0)",
+      "truth": 0.582443043726408,
+      "lead": 0.22900003890002188,
+      "zerofill": 5.9385312708331125e-16,
+      "n_obs": 24
+    },
+    {
+      "kind": "structured",
+      "matrix": "rank1_interaction",
+      "truth": 1.9633302015635813e-15,
+      "lead": 3.283490430488964e-15,
+      "zerofill": 0.07153846167179635,
+      "n_obs": 24
+    },
+    {
+      "kind": "scattered",
+      "matrix": "additive(rank0)",
+      "truth": 0.4756954343876401,
+      "lead": 0.9104933548360647,
+      "zerofill": 0.5324356927025828,
+      "n_obs": 13
+    },
+    {
+      "kind": "scattered",
+      "matrix": "rank1_interaction",
+      "truth": 0.1349045364882027,
+      "lead": 0.859661083340465,
+      "zerofill": 0.5498257447412009,
+      "n_obs": 13
+    }
+  ]
+}
