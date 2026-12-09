@@ -1,0 +1,319 @@
+{
+  "summary": [
+    {
+      "source": "Mowafy",
+      "model": "Z",
+      "kind": "all",
+      "n": 1680,
+      "MAE": 0.21360877084182142
+    },
+    {
+      "source": "Mowafy",
+      "model": "Z",
+      "kind": "interpolation",
+      "n": 560,
+      "MAE": 0.10732853163232664
+    },
+    {
+      "source": "Mowafy",
+      "model": "Z",
+      "kind": "extrapolation",
+      "n": 1120,
+      "MAE": 0.2667488904465687
+    },
+    {
+      "source": "Mowafy",
+      "model": "r",
+      "kind": "all",
+      "n": 1680,
+      "MAE": 0.19474859619503732
+    },
+    {
+      "source": "Mowafy",
+      "model": "r",
+      "kind": "interpolation",
+      "n": 560,
+      "MAE": 0.09648992695513485
+    },
+    {
+      "source": "Mowafy",
+      "model": "r",
+      "kind": "extrapolation",
+      "n": 1120,
+      "MAE": 0.24387793081498904
+    },
+    {
+      "source": "Mowafy",
+      "model": "inverse_r",
+      "kind": "all",
+      "n": 1680,
+      "MAE": 0.20231612702017862
+    },
+    {
+      "source": "Mowafy",
+      "model": "inverse_r",
+      "kind": "interpolation",
+      "n": 560,
+      "MAE": 0.10075326888607944
+    },
+    {
+      "source": "Mowafy",
+      "model": "inverse_r",
+      "kind": "extrapolation",
+      "n": 1120,
+      "MAE": 0.25309755608722817
+    },
+    {
+      "source": "Mowafy",
+      "model": "shared",
+      "kind": "all",
+      "n": 1680,
+      "MAE": 0.3937700344392806
+    },
+    {
+      "source": "Mowafy",
+      "model": "shared",
+      "kind": "interpolation",
+      "n": 560,
+      "MAE": 0.10266372168748321
+    },
+    {
+      "source": "Mowafy",
+      "model": "shared",
+      "kind": "extrapolation",
+      "n": 1120,
+      "MAE": 0.5393231908151785
+    },
+    {
+      "source": "Liu_cluster",
+      "model": "Z",
+      "kind": "all",
+      "n": 336,
+      "MAE": 0.4431962274874195
+    },
+    {
+      "source": "Liu_cluster",
+      "model": "Z",
+      "kind": "interpolation",
+      "n": 112,
+      "MAE": 0.22787361031666728
+    },
+    {
+      "source": "Liu_cluster",
+      "model": "Z",
+      "kind": "extrapolation",
+      "n": 224,
+      "MAE": 0.5508575360727956
+    },
+    {
+      "source": "Liu_cluster",
+      "model": "r",
+      "kind": "all",
+      "n": 336,
+      "MAE": 0.3555383175823522
+    },
+    {
+      "source": "Liu_cluster",
+      "model": "r",
+      "kind": "interpolation",
+      "n": 112,
+      "MAE": 0.1776149431153937
+    },
+    {
+      "source": "Liu_cluster",
+      "model": "r",
+      "kind": "extrapolation",
+      "n": 224,
+      "MAE": 0.44450000481583146
+    },
+    {
+      "source": "Liu_cluster",
+      "model": "inverse_r",
+      "kind": "all",
+      "n": 336,
+      "MAE": 0.38832916728930106
+    },
+    {
+      "source": "Liu_cluster",
+      "model": "inverse_r",
+      "kind": "interpolation",
+      "n": 112,
+      "MAE": 0.19706225068405825
+    },
+    {
+      "source": "Liu_cluster",
+      "model": "inverse_r",
+      "kind": "extrapolation",
+      "n": 224,
+      "MAE": 0.4839626255919223
+    },
+    {
+      "source": "Liu_cluster",
+      "model": "shared",
+      "kind": "all",
+      "n": 336,
+      "MAE": 0.4474376272778093
+    },
+    {
+      "source": "Liu_cluster",
+      "model": "shared",
+      "kind": "interpolation",
+      "n": 112,
+      "MAE": 0.20249671284822487
+    },
+    {
+      "source": "Liu_cluster",
+      "model": "shared",
+      "kind": "extrapolation",
+      "n": 224,
+      "MAE": 0.5699080844926014
+    }
+  ],
+  "pairs": [
+    {
+      "a": "La",
+      "b": "Er",
+      "sourceBalancedMAE": 0.1400574312987874
+    },
+    {
+      "a": "La",
+      "b": "Lu",
+      "sourceBalancedMAE": 0.1505524955103
+    },
+    {
+      "a": "Nd",
+      "b": "Er",
+      "sourceBalancedMAE": 0.1687378999662076
+    },
+    {
+      "a": "La",
+      "b": "Eu",
+      "sourceBalancedMAE": 0.16897375775551574
+    },
+    {
+      "a": "Sm",
+      "b": "Er",
+      "sourceBalancedMAE": 0.17411401820716665
+    },
+    {
+      "a": "Eu",
+      "b": "Er",
+      "sourceBalancedMAE": 0.17563098090839277
+    },
+    {
+      "a": "Nd",
+      "b": "Lu",
+      "sourceBalancedMAE": 0.17595345485833458
+    },
+    {
+      "a": "Sm",
+      "b": "Lu",
+      "sourceBalancedMAE": 0.179284941636064
+    },
+    {
+      "a": "Eu",
+      "b": "Lu",
+      "sourceBalancedMAE": 0.1798743330974901
+    },
+    {
+      "a": "La",
+      "b": "Dy",
+      "sourceBalancedMAE": 0.20117019574697415
+    },
+    {
+      "a": "La",
+      "b": "Sm",
+      "sourceBalancedMAE": 0.2287520418940443
+    },
+    {
+      "a": "Nd",
+      "b": "Dy",
+      "sourceBalancedMAE": 0.23061592475386467
+    },
+    {
+      "a": "La",
+      "b": "Gd",
+      "sourceBalancedMAE": 0.2396588242174305
+    },
+    {
+      "a": "Eu",
+      "b": "Dy",
+      "sourceBalancedMAE": 0.2488652973824103
+    },
+    {
+      "a": "Nd",
+      "b": "Eu",
+      "sourceBalancedMAE": 0.2637928860951775
+    },
+    {
+      "a": "Sm",
+      "b": "Dy",
+      "sourceBalancedMAE": 0.27121238055467795
+    },
+    {
+      "a": "Gd",
+      "b": "Er",
+      "sourceBalancedMAE": 0.275331108072584
+    },
+    {
+      "a": "Gd",
+      "b": "Lu",
+      "sourceBalancedMAE": 0.2760324958799275
+    },
+    {
+      "a": "Nd",
+      "b": "Sm",
+      "sourceBalancedMAE": 0.28875485909607723
+    },
+    {
+      "a": "Gd",
+      "b": "Dy",
+      "sourceBalancedMAE": 0.35654310507614506
+    },
+    {
+      "a": "Nd",
+      "b": "Gd",
+      "sourceBalancedMAE": 0.3638230708814557
+    },
+    {
+      "a": "La",
+      "b": "Nd",
+      "sourceBalancedMAE": 0.4337386307719455
+    },
+    {
+      "a": "Er",
+      "b": "Lu",
+      "sourceBalancedMAE": 0.5616734258104096
+    },
+    {
+      "a": "Dy",
+      "b": "Lu",
+      "sourceBalancedMAE": 0.6992572161002197
+    },
+    {
+      "a": "Sm",
+      "b": "Gd",
+      "sourceBalancedMAE": 0.8451609604564462
+    },
+    {
+      "a": "Dy",
+      "b": "Er",
+      "sourceBalancedMAE": 0.98483898903619
+    },
+    {
+      "a": "Sm",
+      "b": "Eu",
+      "sourceBalancedMAE": 1.0251625607409673
+    },
+    {
+      "a": "Eu",
+      "b": "Gd",
+      "sourceBalancedMAE": 2.469343978234045
+    }
+  ],
+  "n": 8064,
+  "tests": "PASS",
+  "limits": "All 28 anchor pairs, descriptive reused targets; no independent replicates or inference. Shared template trained only on other lineage. Anchor ranking post hoc, not prospective validation. No hydration data admitted.",
+  "input_blob": "b568fe097e4c10c0a979a540049e4111d7701bc1",
+  "base": "3a7719b57a366827e09cad3c5f86a7f421e47e4c"
+}
