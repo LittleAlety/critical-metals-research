@@ -1,0 +1,62 @@
+{
+  "status": "PARTIAL_NOT_CLOSED",
+  "u331": "Kajan/Baldwin staged audits plus Woodhead SI4 34 rows, 3 ratio flags; source byte hashes pending",
+  "u332": "DESCRIPTIVE",
+  "u333": "Complete frozen additive design rank and basis; 883 hypothetical one-factor row changes, 10 of 11 directions broken under source-coded counterfactual design; physical experiments not conducted",
+  "u334": "Integrated conditional derivation and exact observation equivalence report R4",
+  "u335": "Baldwin and Woodhead numeric tables recovered; Mowafy2014 and SAFE raw metal curves blocked",
+  "u336": "synthetic recovery done",
+  "u337": "BLOCKED matched external domain",
+  "u338": "Integrated report delivered; physical gates still blocked",
+  "u341": "conditional determinant identity tested",
+  "u342": "Exact flip/cancellation/common-factor equivalence; univariate polynomial reduction may violate positive weights; full-family discrimination pending",
+  "u343": "Eight-parameter 2D model (one exponent fixed), 96 datasets, 480 multistart fits, exploratory Wald coverage; full nine-parameter family and robust intervals untested",
+  "u344": "Five-scenario relative maximin local 25-measurement design; worst D-efficiency 1.1522 vs prior local 0.9720; physical feasibility and global optimality untested",
+  "u345": "34 acid-temperature rows newly staged, 29 water-load rows inherited; no admitted crossed metal-D grid",
+  "u346": "Prior fixed template power; Woodhead actual within-source comparison, full nonlinear family power pending",
+  "u347": "Within-source grouped temperature/composition validation completed for acid-only model; independent source blocked",
+  "u348": "Charge-consistent illustrative 12-state network, 36 checks; real acid-only model comparison; full joint chemistry, uncertainty and physical minimum unresolved",
+  "grid": {
+    "out": [
+      {
+        "h": 0.1,
+        "xx": 0.21685435428415717,
+        "yy": -0.06793973497640769,
+        "xy": 0.2549272611071143,
+        "det": -0.07972093581412049
+      },
+      {
+        "h": 0.5,
+        "xx": 0.21490210513646257,
+        "yy": -0.06736549839695094,
+        "xy": 0.2490182835352146,
+        "det": -0.07648709295389629
+      },
+      {
+        "h": 1,
+        "xx": 0.20908835344231225,
+        "yy": -0.0655908375823282,
+        "xy": 0.2328274054097511,
+        "det": -0.06792288094082774
+      },
+      {
+        "h": 2,
+        "xx": 0.18948282619548384,
+        "yy": -0.05907072956450832,
+        "xy": 0.18962642179826483,
+        "det": -0.047151068627325605
+      }
+    ],
+    "tests": "PASS",
+    "limits": "one synthetic surface; finite difference bias; no experimental inference"
+  },
+  "latest_audit_files": [
+    "woodhead2019_si4_staging.json",
+    "u34_real_data_audit_result.json",
+    "u34_charged_balance_result.json",
+    "u34_woodhead_fit_result.json",
+    "U33_U34_COMPLETION_AUDIT_R7.md"
+  ],
+  "gate_change": false,
+  "full_repository_tests": "NOT_RUN_CONTAINER_DNS_BLOCKED"
+}
