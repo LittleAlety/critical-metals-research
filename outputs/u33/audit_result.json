@@ -1,0 +1,111 @@
+{
+  "input_commit": "d46c4c3912f17214b04a5331b012389578f40e8c",
+  "input_blob": "50054fdcae6d771ae26244780337b409fd340e06",
+  "n": 92,
+  "eligible": 74,
+  "design": [
+    {
+      "added": "doi",
+      "p": 5,
+      "rank": 5,
+      "nullity": 0
+    },
+    {
+      "added": "metal",
+      "p": 19,
+      "rank": 19,
+      "nullity": 0
+    },
+    {
+      "added": "ligand",
+      "p": 30,
+      "rank": 27,
+      "nullity": 3
+    },
+    {
+      "added": "acid",
+      "p": 31,
+      "rank": 27,
+      "nullity": 4
+    },
+    {
+      "added": "acid_M",
+      "p": 33,
+      "rank": 27,
+      "nullity": 6
+    },
+    {
+      "added": "diluent",
+      "p": 60,
+      "rank": 49,
+      "nullity": 11
+    }
+  ],
+  "matched": [
+    -0.009999999999999787,
+    -0.020000000000000462,
+    0.07999999999999963,
+    0.009999999999999787,
+    0.040000000000000036,
+    -0.029999999999999805
+  ],
+  "matchedMean": 0.011666666666666567,
+  "loso": [
+    {
+      "doi": "10.1007/s10967-012-1905-9",
+      "n": 3,
+      "seenLigand": 0,
+      "exact": 0
+    },
+    {
+      "doi": "10.1007/s10967-020-07368-2",
+      "n": 7,
+      "seenLigand": 1,
+      "exact": 0
+    },
+    {
+      "doi": "10.1039/D1RA07020G",
+      "n": 14,
+      "seenLigand": 0,
+      "exact": 0
+    },
+    {
+      "doi": "10.1039/D1RA07534A",
+      "n": 46,
+      "seenLigand": 46,
+      "exact": 0
+    },
+    {
+      "doi": "10.1080/07366299.2021.1925002",
+      "n": 4,
+      "seenLigand": 0,
+      "exact": 0
+    }
+  ],
+  "synthetic": {
+    "x": [
+      -2,
+      -1,
+      0,
+      1,
+      2
+    ],
+    "duplicateStateMaxError": 7.105427357601002e-15,
+    "curvature": [
+      0.1363526059289204,
+      0.6705560464176848,
+      0.888888888888889,
+      0.23744819403525863,
+      0.03596945757923221
+    ],
+    "counterexample": [
+      -0.209987170807013,
+      -0.39322386648296376,
+      -0.5,
+      -0.3932238664829637,
+      -0.20998717080701304
+    ]
+  },
+  "tests": "PASS",
+  "limitations": "Exploratory treatment coding; missing acid as category, no imputation. Matched contrasts descriptive, not independent experiments. Synthetic split states observationally equivalent; negative curvature example log D=2x-2log(1+exp(x)) includes denominator. No original curve recovery or gate change."
+}
