@@ -1,3 +1,5 @@
+# SUPERSEDED — 作废。真实值列用了 0.6317（同上 bug）。
+# 正确版本见 U387_B_GAP_FINAL.csv。不得引用本表。
 design,lam,sigma2_load_only,sigma2_real_lnD,gap,theta,circular
 A1 窄设计(U387-B 原设),0.01,1.075771e-05,0.631726,58723.13,0.000037,no
 A1 窄设计(U387-B 原设),0.07,7.514880e-05,0.631726,8406.34,0.000259,no

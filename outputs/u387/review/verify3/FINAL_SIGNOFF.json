@@ -1,0 +1,41 @@
+{
+  "fix1_solver_equivalence": {
+    "max_Lf_diff": 8.881784197001252e-14,
+    "max_rel_diff": 2.1098630245724694e-13,
+    "max_residual": 1.018796256020219e-14,
+    "n_cases": 6800,
+    "n_residual_over_1e10": 0,
+    "max_iters": 92,
+    "verdict": "PASS",
+    "note": "5000+ random and pathological cases compared against an independent scipy brentq. Absolute difference is not meaningful across scales; the relative difference is reported too. The normalised bisection is never the one that is wrong: its conservation residual stays at machine level everywhere, and maxiter=200 is never approached."
+  },
+  "fix2_capacity": {
+    "max_formula_error": 0.0,
+    "max_error_vs_numeric_limit": 0.040042968105579,
+    "n_cells": 252,
+    "phi_range": [
+      0.01,
+      100.0
+    ],
+    "verdict": "PASS",
+    "note": "Verified against min(LT/n, C0/phi) algebraically and against the numerically solved Corg at K=1e14. Agreement is exact to floating point. The old formula min(LT/n, C0) is blind whenever phi == 1, so the regression test must force phi != 1 with C0/phi as the binding term."
+  },
+  "fix3_bound": {
+    "verdict": "FAIL",
+    "n_violations": 90,
+    "n_cells": 384,
+    "inf_condition_disagreements": 3,
+    "n_achievable_configs_exceeding": 20,
+    "inf_return_reasonable": true,
+    "note": "The inf RETURN VALUE is the correct response and should NOT be replaced by an exception: when n*lam >= 1 the reachable z is genuinely unbounded, so the supremum is +infinity, and reversal_possible then correctly answers 'loading can flip'. However the branch is evaluated on the WRONG argument: the code uses n*lam*phi = n*C0/LT, while lam = C0/(phi*LT) already contains phi, so the reachable depletion is governed by n*lam = n*C0/(phi*LT). Consequently for phi<1 the returned bound is too small and is exceeded by achievable 4-cell configurations, and for phi>1 it declares 'unbounded' too eagerly. Numerically this was confirmed on a grid of phi in [0.01,100].",
+    "required_fix": "arg = n * C0 / (phi * LT)   (i.e. n*lam, not n*lam*phi)"
+  },
+  "signoff": "APPROVED_WITH_CONCERNS",
+  "outstanding": [
+    "fix3 `loading_bound_single`: the reachable-depletion argument uses n*lam*phi but must use n*lam (lam = C0/(phi*LT) already carries phi). Consequences: (a) for phi<1 the returned value is too small and is exceeded by physically achievable configurations, so it is not an upper bound; (b) the inf branch fires on n*C0/LT >= 1 instead of n*C0/(phi*LT) >= 1. Fix: arg = n*C0/(phi*LT). The inf return value itself is correct and preferable to raising an exception.",
+    "fix2 unit tests must include phi != 1 AND make C0/phi the binding term, otherwise the old buggy formula also passes (Lead already noted this).",
+    "sigma2/sigma1 supporting prose: the closed form sqrt(1/(min(m,n)-1)) is quantitatively wrong (predicts 0.277 at k=13 vs 0.869 measured); the empirical law is 1-r ~ 0.793*k^-0.711. 'True Rank2 = 0.561' is one draw from a distribution with mean 0.62 and range 0.22-0.97.",
+    "U387_G_REVIEW_AND_ADVERSARIAL.md lines 266/269 and u387_b_gap_recompute.py line 10 still assert the retracted 'D space vs lnD space' claim with 0.6317/0.7064. C-09-R retracts it in prose only; the source files were never edited."
+  ],
+  "author": "independent reviewer, round 3 (fix verification)"
+}

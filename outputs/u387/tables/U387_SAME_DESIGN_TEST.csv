@@ -1,3 +1,5 @@
+# SUPERSEDED — 作废。真实值列用了 0.6317（对 log10D 再取 log 的 bug）。
+# 正确版本见 U387_B_GAP_FINAL.csv。不得引用本表。
 n,lam,sigma2_load_only,sigma2_real,gap_ratio,theta
 2.0,1e-06,6.317262e-01,0.631726,1.000,0.000001
 2.0,0.0001,6.317245e-01,0.631726,1.000,0.000114
