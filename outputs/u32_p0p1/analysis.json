@@ -336,6 +336,37 @@
       },
       "acid_M": 4,
       "uncertainty": "Table3 ±2SD; Pearson R>0.99"
-    }
+    },
+    "cross_source_comparison_Liu2022_vs_Mowafy2021": {
+      "metals": [
+        "La",
+        "Pr",
+        "Nd",
+        "Dy"
+      ],
+      "Liu2022_n": [
+        1.8423,
+        1.9578,
+        2.8625,
+        2.9093
+      ],
+      "Mowafy2021_n": [
+        2.1,
+        2.17,
+        2.14,
+        2.82
+      ],
+      "paired_difference_Liu_minus_Mowafy": [
+        -0.2577,
+        -0.2122,
+        0.7225,
+        0.0893
+      ],
+      "pearson_r": 0.6125817,
+      "spearman_rho": 0.8,
+      "n": 4,
+      "interpretation": "descriptive cross-ligand/cross-medium rank resemblance; Nd mismatch; not matched-condition validation"
+    },
+    "Liu2020_access": "EBSCO HTML/PDF full-text route was found but redirects to institutional login; no numeric slope data recovered."
   }
 }
