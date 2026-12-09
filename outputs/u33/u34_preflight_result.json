@@ -1,0 +1,54 @@
+{
+  "determinant": {
+    "n": 1000,
+    "maxError": 4.440892098500626e-16,
+    "negative": 1000
+  },
+  "recovery": [
+    {
+      "width": 0.5,
+      "noise": 0.01,
+      "medianError": 1.4404703816418323,
+      "p90": 3.418074908883025,
+      "boundary": 0
+    },
+    {
+      "width": 0.5,
+      "noise": 0.05,
+      "medianError": 3.899890529143748,
+      "p90": 7.931515378224531,
+      "boundary": 2
+    },
+    {
+      "width": 2,
+      "noise": 0.01,
+      "medianError": 0.07124195411045846,
+      "p90": 0.16124259458174336,
+      "boundary": 0
+    },
+    {
+      "width": 2,
+      "noise": 0.05,
+      "medianError": 0.325890392927504,
+      "p90": 1.7529368307036757,
+      "boundary": 2
+    },
+    {
+      "width": 4,
+      "noise": 0.01,
+      "medianError": 0.026463565645403895,
+      "p90": 0.05159594631588065,
+      "boundary": 0
+    },
+    {
+      "width": 4,
+      "noise": 0.05,
+      "medianError": 0.1349770113935719,
+      "p90": 0.19580021257926206,
+      "boundary": 0
+    }
+  ],
+  "tests": "PASS",
+  "limits": "synthetic Gaussian noise, bounded multistart LM, no global optimality or confidence interval, one parameter vector",
+  "prior_blob": "a91794a1d4a2ef8465f4d1bda9d2898ed3d007fa"
+}
