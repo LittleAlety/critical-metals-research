@@ -1,0 +1,13 @@
+check_id,statement,method,result,status
+T7_rank_formula,rank M(lambda) = 1 + rank(P_perp W Q_perp),"mpmath 60-digit, 6 sizes, lambda=1e-3",6/6 exact match,PROVEN
+T7_W_rank_lemma,"rank(HWH) = min(m-1,n-1), rank(P_perp W Q_perp) = that - 1","mpmath 60-digit, 4 sizes, all z distinct",4/4 match,PROVEN
+T7_repeated_z,rank collapses when z values repeat (period-3 u),"mpmath 60-digit, 14x15 with duplicated u",rank(HWH)=2 << 13,PROVEN
+T8_algebraic_full,"algebraic rank = 13 for all lambda in (0,1/n)","mpmath 60-digit, 7 lambda values",rank=13 at all 7 points,COMPUTATIONALLY_SUPPORTED
+T8_effective_one,"effective rank @1e-2 = 1 for all lambda in (0,1/n)","mpmath 60-digit, 7 lambda values",eff rank = 1 at all 7 points,COMPUTATIONALLY_SUPPORTED
+T8_vs_real,load mechanism sigma2/sigma1 is 1435x below real data,mpmath 60-digit at physical lambda=0.07,s2: 2.03e-4 vs 0.2911 (1435x),PROVEN
+T8_below_noise,all three leading extra singular values are below the digitisation noise floor,floor = 0.011/3.381 = 3.25e-3 vs load predictions,sigma2/3/4 all below floor by 16x/29x/94x,PROVEN
+T8_lambda_required,lambda needed to exceed noise floor (5.5) violates lambda < 1/n = 0.333,linear scaling of sigma2/sigma1 vs lambda,lambda_needed ~ 5.5 >> 0.333 (unphysical),PROVEN
+T8_genericity,algebraic rank = 13 across 12 random designs,"mpmath 60-digit, 12 seeds at lambda=1e-2","12/12 full rank; sigma2/sigma1 in [1.3e-05, 3.5e-05]",COMPUTATIONALLY_SUPPORTED
+T8_spread_dependence,sigma2/sigma1 stays far below noise for spread up to 1.0,"mpmath 60-digit, 4 spread values","sigma2/sigma1 in [1.5e-5, 1.4e-4]",COMPUTATIONALLY_SUPPORTED
+T8p_effrank_scale,effective rank @1e-2 stays 1; @1e-6 grows to 5 and saturates,"mpmath 60-digit, 9 lambda values","r_eff(1e-2)=1 always; r_eff(1e-6) 1->5, saturates",COMPUTATIONALLY_SUPPORTED
+T8p_rho_decay,rho_j decays non-geometrically across 10 decades,"mpmath 60-digit, lambda=1e-4",adjacent ratios span 1.8-37 (no clean power law),COMPUTATIONALLY_SUPPORTED

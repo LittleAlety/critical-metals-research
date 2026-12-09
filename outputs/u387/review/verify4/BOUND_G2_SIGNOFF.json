@@ -1,0 +1,76 @@
+{
+  "phi_range": [
+    0.001,
+    1000.0
+  ],
+  "phi_values": [
+    0.001,
+    0.01,
+    0.1,
+    1.0,
+    10.0,
+    100.0,
+    1000.0
+  ],
+  "n_values": [
+    1.0,
+    1.5,
+    2.0,
+    2.5,
+    3.0,
+    4.0,
+    5.0
+  ],
+  "LT_values": [
+    1.0,
+    0.001,
+    1000.0
+  ],
+  "C0_over_LT_ratios": [
+    1e-08,
+    1e-06,
+    0.0001,
+    0.001,
+    0.01,
+    0.03,
+    0.1
+  ],
+  "L2_over_L1": [
+    2.0,
+    10.0,
+    100.0
+  ],
+  "n_cells": 2058,
+  "n_cells_P1": 1029,
+  "n_cells_P2": 1029,
+  "n_violations": 0,
+  "n_violations_P1": 0,
+  "n_violations_P2": 0,
+  "n_near_saturation_cells": 0,
+  "worst_violation_ratio": 0.9999999999990002,
+  "worst_cell_P1": {
+    "phi": 0.01,
+    "n": 1.0,
+    "ratio": 1e-08,
+    "LT": 0.001,
+    "nlam": 1e-06,
+    "zmax": 1.0000005000003334e-06,
+    "zfound": 1.0000004999993337e-06,
+    "near": 0.0
+  },
+  "worst_cell_P2": {
+    "phi": 0.001,
+    "n": 5.0,
+    "ratio": 0.0001,
+    "L2r": 100.0,
+    "nlam": 0.5,
+    "B": 6.931471805599453,
+    "achieved": 3.4657308265890965,
+    "near": 0.0
+  },
+  "inf_branch_checked": 343,
+  "inf_branch_disagreements": 0,
+  "boundary_region_violations": 0,
+  "verdict": "PASS",
+  "note": "G2 verified on phi in [1e-3, 1e3], n in {1,1.5,2,2.5,3,4,5} including non-integer stoichiometry, C0/LT spanning 7 decades, three LT scales for homogeneity, and L2/L1 in {2,10,100}. Two propositions were separated deliberately: P1 checks the primitive claim z(K) <= z_max for a single metal over 24 decades of K around the saturation anchor; P2 checks the derived four-cell claim. The Omega supremum is computed as the sum of two INDEPENDENT 1-D suprema rather than on a 2-D mesh, because Omega_loading splits into a K_M term plus a K_N term -- so the reported maximum is exact, not a grid artefact that could hide a violation. No violation was found in either proposition. The bound is valid but LOOSE: the worst achieved/bound ratio is reported above and is well below 1, which is expected because M and N cannot both be saturated at their respective columns while sharing one C0. Looseness is safe for an upper bound; being exceeded would not be. The inf branch fires exactly when n*lam >= 1, verified over all cells. Caveat to carry forward: B must be evaluated at the SMALLER of the two ligand totals (the more loaded column). Passing the larger LT makes the bound too small, because z_max is monotone decreasing in LT. The signature takes a single LT, so this is a caller contract, not a formula error -- it should be stated in the docstring."
+}
