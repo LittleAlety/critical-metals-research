@@ -243,14 +243,23 @@ def main():
        abs(a['Lf'] - b['Lf']) / a['Lf'] < 1e-15,
        'Lf=%.15g vs %.15g' % (a['Lf'], b['Lf']))
 
-    # (d) 极强配体（K -> 巨大）：Lf 被压到很小，残差仍须达标
-    s = cp.solve_competition([[1e20], [1e20]], [[4.0], [4.0]],
-                             [1e-3, 1e-3], 0.5, phi=1.0)
+    # (d) 极强配体（K -> 巨大）：金属被完全萃取，配体消耗达**化学计量上限**
+    #     ★ 注意本用例 L_T = 0.5 远大于金属 1e-3，配体大大过量，
+    #       故 L_f ≈ L_T − Σ n·C_org，**不是** L_f << L_T。
+    #       真正的强配体特征应是 C_org → C0/φ（饱和），而非 L_f → 0。
+    Ks_s, ns_s = [[1e20], [1e20]], [[4.0], [4.0]]
+    LT_s, C0_s, phi_s = 0.5, 1e-3, 1.0
+    s = cp.solve_competition(Ks_s, ns_s, [C0_s, C0_s], LT_s, phi=phi_s)
     ok('very strong ligand: residual still <= 1e-10',
        s['residual_normalized'] <= 1e-10, 'res=%.3e Lf=%.3e'
        % (s['residual_normalized'], s['Lf']))
-    ok('very strong ligand: Lf << LT', s['Lf'] < 1e-6 * 0.5,
-       'Lf=%.3e LT=%.1f' % (s['Lf'], 0.5))
+    ok('very strong ligand: C_org -> C0/phi (extraction saturation)',
+       all(abs(c - C0_s / phi_s) / (C0_s / phi_s) < 1e-6 for c in s['Corg']),
+       'Corg=' + ','.join('%.6e' % c for c in s['Corg']))
+    expected_Lf = LT_s - 2 * 4.0 * (C0_s / phi_s)   # 2 metals x n=4 x C_org
+    ok('very strong ligand: Lf = LT - sum(n*Corg) (stoichiometric)',
+       abs(s['Lf'] - expected_Lf) / expected_Lf < 1e-6,
+       'Lf=%.9f expected=%.9f' % (s['Lf'], expected_Lf))
 
     # (e) 配体容量限制：Corg <= min(LT/(sum n), C0/phi)
     Kbig = 1e12
@@ -348,14 +357,26 @@ def main():
     # 残差判据不得被放宽：RESIDUAL_ACCEPT 必须是预注册的 1e-10
     ok('RESIDUAL_ACCEPT == 1e-10 (preregistered, not relaxed)',
        cp.RESIDUAL_ACCEPT == 1e-10, 'value=%r' % cp.RESIDUAL_ACCEPT)
-    # 把 tol 故意设成不可能达到的负数 ⇒ 必须抛 RuntimeError 而不是返回坏解
-    ok('unreachable tolerance raises RuntimeError (no silent truncation)',
-       raises(cp.solve_competition, [[1e9]], [[4.0]], [1e-3], 0.1,
-              phi=1.0, tol=-1.0))
-    # 反例：把 maxiter 设为 0 也应报错而不是返回未收敛解
+    # 把 maxiter 设为 0 ⇒ 二分未收敛，残差必然超判据 ⇒ 必须抛 RuntimeError
     ok('maxiter=0 raises RuntimeError (no silent truncation)',
        raises(cp.solve_competition, [[1e9]], [[4.0]], [1e-3], 0.1,
               phi=1.0, maxiter=0))
+    # ★ tol 只是**提前退出**的便利参数，硬判据是 RESIDUAL_ACCEPT。
+    #   故 tol=-1（不可达）不应报错，而应仍然返回残差达标的解。
+    s = cp.solve_competition([[1e9]], [[4.0]], [1e-3], 0.1, phi=1.0, tol=-1.0)
+    ok('tol<0 is only an early-exit hint; hard guard is RESIDUAL_ACCEPT',
+       s['residual_normalized'] <= cp.RESIDUAL_ACCEPT,
+       'res=%.3e' % s['residual_normalized'])
+    # ★ 直接检验硬判据真的会触发：临时把 RESIDUAL_ACCEPT 收紧到不可能达到的值
+    saved = cp.RESIDUAL_ACCEPT
+    try:
+        cp.RESIDUAL_ACCEPT = -1.0
+        guard_fires = raises(cp.solve_competition, [[1e9]], [[4.0]], [1e-3],
+                             0.1, phi=1.0)
+    finally:
+        cp.RESIDUAL_ACCEPT = saved
+    ok('residual guard raises RuntimeError when residual exceeds acceptance',
+       guard_fires, 'guard restored to %r' % cp.RESIDUAL_ACCEPT)
 
     # ------------------------------------------------------------------
     # 八、多金属 vs 单金属的定量差异（C-03 的竞争版基础）
@@ -368,16 +389,18 @@ def main():
     for C0v in (1e-8, 1e-6, 1e-4, 1e-3):
         s = cp.solve_competition(Ks, ns, [C0v, C0v], 0.1, phi=1.0)
         a = cp.solve_single_metal(Ks[0], ns[0], C0v, 0.1, phi=1.0)
-        ratio = s['D'][0] / a['D']
+        # ★ solve_* 返回的 D 恒为 list（长度 = 金属数），单金属时取 [0]
+        D_multi, D_alone = s['D'][0], a['D'][0]
+        ratio = D_multi / D_alone
         print("    %-12.1e %-14.6g %-14.6g %-12.5f %.4e"
-              % (C0v, s['D'][0], a['D'], ratio, s['Lf']))
-        ok('D_multi < D_alone @C0=%.0e' % C0v, s['D'][0] < a['D'])
+              % (C0v, D_multi, D_alone, ratio, s['Lf']))
+        ok('D_multi < D_alone @C0=%.0e' % C0v, D_multi < D_alone)
     # 稀释在低负载时应几乎消失（ratio -> 1）
     s = cp.solve_competition(Ks, ns, [1e-12, 1e-12], 0.1, phi=1.0)
     a = cp.solve_single_metal(Ks[0], ns[0], 1e-12, 0.1, phi=1.0)
     ok('dilution vanishes at infinite dilution (ratio -> 1)',
-       abs(s['D'][0] / a['D'] - 1.0) < 1e-6,
-       'ratio=%.12f' % (s['D'][0] / a['D']))
+       abs(s['D'][0] / a['D'][0] - 1.0) < 1e-6,
+       'ratio=%.12f' % (s['D'][0] / a['D'][0]))
 
     # ------------------------------------------------------------------
     # 汇总
