@@ -660,8 +660,8 @@ def d_optimal_select(mid, metals, ligands, lt_grid, C0_fixed, n_pick=3,
     for j, lig in enumerate(ligands):
         chosen.append(dict(lig=lig, j=j, LT=float(mid_lt), C0=float(C0_fixed)))
     F0, _ = design_fim(mid, chosen, metals, ligands, sigma)
-    sign, ld = np.linalg.slogdet(F0)
-    logdets = [float(ld) if sign > 0 else float('nan')]
+    sign, ld0 = np.linalg.slogdet(F0)
+    logdets = [float(ld0) if sign > 0 else float('nan')]
     for step in range(n_pick):
         best = None
         for c in cands:
@@ -681,7 +681,8 @@ def d_optimal_select(mid, metals, ligands, lt_grid, C0_fixed, n_pick=3,
             break
         chosen.append(best[0])
         logdets.append(best[1])
-    return chosen, logdets
+    # logdets 与 chosen 对齐：anchor 阶段多一个「仅锚点」的值
+    return chosen, logdets[1:] if len(logdets) > len(chosen) else logdets
 
 
 def c0_information_vs_lambda(mid='M5', metals=('Nd', 'Gd'),
@@ -1008,6 +1009,18 @@ def main(argv=None):
             pr = profile_likelihood(mid, design, y, p_hat, k, grid,
                                     SIGMA_NOMINAL)
             se_k = a['se'][k]
+            # ★ 粗网格只用来判「有没有极小」。CI 必须在**细网格**上取，
+            #   否则网格步长 >> SE 时 CI 会退化成单点（是网格分辨率问题，
+            #   不是参数不可识别）。
+            if pr['has_min'] and np.isfinite(se_k) and se_k > 0:
+                half = max(6.0 * se_k, 0.0)
+                fg = np.linspace(max(lo[k], p_hat[k] - half),
+                                 min(hi[k], p_hat[k] + half), 61)
+                pr_f = profile_likelihood(mid, design, y, p_hat, k, fg,
+                                          SIGMA_NOMINAL)
+                if pr_f['profile_ci'] is not None:
+                    pr['profile_ci'] = pr_f['profile_ci']
+                    pr['ci_grid_step'] = float(fg[1] - fg[0])
             prof_rows.append(dict(model=mid, param=names[k], k=k, **pr,
                                   se_fim=float(se_k)))
             print('  %-4s profile %-10s  grid=[%+.3f, %+.3f]  RSS_min=%.4e'
@@ -1167,8 +1180,10 @@ def main(argv=None):
     if not chosen:
         print('     （无可行候选）')
     for i, c in enumerate(chosen):
-        print('    第 %d 个：配体=%-8s L_T=%-6.3f  log det(FIM)=%.4f'
-              % (i + 1, c['lig'], c['LT'], logdets[i]))
+        ld = logdets[i] if i < len(logdets) else float('nan')
+        tag = '(anchor)' if i < len(ligands) else ''
+        print('    %d. 配体=%-8s L_T=%-6.3f  log det(FIM)=%.4f %s'
+              % (i + 1, c['lig'], c['LT'], ld, tag))
     lt_chosen = sorted({c['LT'] for c in chosen})
     if len(lt_chosen) >= 2:
         print('  ⇒ 选中的 L_T：%s' % ['%.3f' % x for x in lt_chosen])
