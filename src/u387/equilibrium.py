@@ -116,16 +116,24 @@ def solve_multi(K, n, LT, C0, phi=1.0, tol=1e-14, maxiter=200):
         return dict(Lf=LT, D=0.0, Caq=0.0, Corg=0.0,
                     residual_normalized=0.0, iterations=0, method='trivial')
 
-    lo, hi = 0.0, LT
-    f_lo = _residual_value(lo + 1e-300, LT, C0, phi, K, n)
-    f_hi = _residual_value(hi, LT, C0, phi, K, n)
+    # ★ 在归一化变量 y = Lf/LT ∈ [0,1] 上二分。
+    #   U387-G 审查发现：直接在 Lf 上二分时，停止判据 (hi-lo) <= 1e-16*max(1,LT)
+    #   在 Lf ~ 1e-15 而 LT ~ 1e-3 的极端情形下只给出 ~10% 的相对分辨率，
+    #   守恒残差可达 1.5e-2（远超 1e-10 判据，且被静默接受）。
+    #   改用 y 后所有比较都是相对量，与 LT 的绝对量级无关。
+    def _f_y(y):
+        return _residual_value(y * LT, LT, C0, phi, K, n)
+
+    lo, hi = 0.0, 1.0
+    f_lo = _f_y(lo + 1e-300)
+    f_hi = _f_y(hi)
     if f_hi < 0:
         raise RuntimeError('no physical root: f(LT)<0 (check parameters)')
 
     it = 0
     for it in range(1, maxiter + 1):
         mid = 0.5 * (lo + hi)
-        fm = _residual_value(mid, LT, C0, phi, K, n)
+        fm = _f_y(mid)
         if abs(fm) <= tol:
             lo = hi = mid
             break
@@ -133,10 +141,11 @@ def solve_multi(K, n, LT, C0, phi=1.0, tol=1e-14, maxiter=200):
             lo = mid
         else:
             hi = mid
-        if (hi - lo) <= 1e-16 * max(1.0, LT):
+        # y 的相对分辨率：在 y 自身尺度上收敛到机器精度
+        if (hi - lo) <= 1e-16 * max(hi, 1e-300):
             break
 
-    Lf = 0.5 * (lo + hi)
+    Lf = 0.5 * (lo + hi) * LT
     res = _residual_value(Lf, LT, C0, phi, K, n)
     D = float(delta_from_Lf(Lf, K, n, phi))
     Caq = C0 / (1.0 + phi * D)

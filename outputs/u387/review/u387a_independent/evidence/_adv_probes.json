@@ -1,0 +1,39 @@
+{
+  "probeA": [
+    {
+      "lam": 0.01,
+      "ratio": 0.003825794602630825,
+      "numerical_rank": 2
+    },
+    {
+      "lam": 0.0001,
+      "ratio": 0.003733514763874353,
+      "numerical_rank": 3
+    },
+    {
+      "lam": 1e-06,
+      "ratio": 0.003732590248318341,
+      "numerical_rank": 3
+    },
+    {
+      "lam": 1e-08,
+      "ratio": 0.00373270970051331,
+      "numerical_rank": 3
+    },
+    {
+      "lam": 1e-10,
+      "ratio": 0.0037178327417690398,
+      "numerical_rank": 3
+    },
+    {
+      "lam": 1e-12,
+      "ratio": 0.03880077432882616,
+      "numerical_rank": 3
+    }
+  ],
+  "probeB": {
+    "actual": 3.687855307472401,
+    "n_viol": 21,
+    "worst_ratio": 17.807900788376728
+  }
+}

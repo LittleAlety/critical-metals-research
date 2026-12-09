@@ -1,0 +1,10 @@
+kind,m,n,sigma2_over_sigma1_mean,p5,p95,frac_above_0.05,note
+iid_noise,8,8,0.789772,0.622226,0.941137,1.0000,iid gaussian noise
+iid_noise,10,10,0.826671,0.680347,0.951459,1.0000,iid gaussian noise
+iid_noise,14,10,0.853053,0.722045,0.960507,1.0000,iid gaussian noise
+iid_noise,14,14,0.871175,0.758768,0.963684,1.0000,iid gaussian noise
+iid_noise,20,20,0.901889,0.812330,0.973645,1.0000,iid gaussian noise
+iid_noise,40,40,0.941431,0.885026,0.985221,1.0000,iid gaussian noise
+true_rank1,14,14,1.388592e-16,,,,exact rank1: machine zero
+true_rank2,14,14,0.561248,,,,exact rank2 reference
+real_stamberga_lnD,14,14,0.631700,,,,observed; BELOW pure-noise 0.87
