@@ -1,0 +1,55 @@
+{
+  "status": "STAGING_ONLY",
+  "records": [
+    {
+      "doi": "10.1021/acscentsci.8b00223",
+      "obs": [
+        "organic water",
+        "metal loading"
+      ],
+      "stage": "29 matched Table S1/S4 numeric rows recovered; PDF rendering and screenshot checked; byte download failed; no SHA256; same historical DOI",
+      "file": "baldwin2018_si_staging.json"
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S1876619612001003",
+      "title": "Nitric Acid Extraction into TODGA",
+      "obs": [
+        "acid uptake"
+      ],
+      "stage": "Indexed paper describes acid extraction measurements and activity-aware equilibrium model; raw values not obtained"
+    },
+    {
+      "doi": "10.1080/07366299.2016.1156414",
+      "obs": [
+        "acid uptake"
+      ],
+      "stage": "Indexed paper describes TODGA/TBP acid distribution data; distinct modified solvent; raw values not obtained"
+    },
+    {
+      "doi": "10.1039/D5RA00815H",
+      "obs": [
+        "IR speciation"
+      ],
+      "stage": "Indexed article and PMC snippets report carbonyl bands and shifts; raw spectra and calibrated species concentrations not obtained"
+    },
+    {
+      "doi": "10.1039/D5RA06672G",
+      "obs": [
+        "free TODGA as inferred model quantity",
+        "operando UV-vis",
+        "temperature"
+      ],
+      "stage": "Equilibrium free ligand is model-defined; kinetic temperature trends not equilibrium enthalpies; SAFE data not downloaded"
+    },
+    {
+      "doi": "10.1016/j.seppur.2014.03.005",
+      "obs": [
+        "temperature",
+        "acid",
+        "ligand"
+      ],
+      "stage": "Abstract reports extraction enthalpy; missing original tables/curves remain blocked"
+    }
+  ],
+  "admission": "Require original file SHA256, experiment-level provenance, raw measured vs derived status, phase volumes and conditions, uncertainty and covariance, no duplication; do not use a computed free ligand as independent target or derived loading as new independent measurement."
+}
