@@ -1,0 +1,9169 @@
+{
+  "nLigands": 10,
+  "nMetals": 8,
+  "nContrasts": 1260,
+  "rms": 0.08029058733159834,
+  "meanAbsInteraction": 0.06353649028048856,
+  "meanAbsDoubleDifference": 0.13875981119392478,
+  "centeredLeaveLigandMAE": 0.07059610031165393,
+  "rows": [
+    {
+      "metals": [
+        "La",
+        "Nd"
+      ],
+      "meanAbs": 0.16636796147154684,
+      "maxAbs": 0.42340473587118577,
+      "positive": 10,
+      "negative": 0,
+      "vals": [
+        {
+          "ligands": [
+            "TBDGA",
+            "THDGA"
+          ],
+          "delta": 0.019787594307457523
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TODGA"
+          ],
+          "delta": 0.11807851303189953
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TDDGA"
+          ],
+          "delta": 0.19818280827270313
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TIBDGA"
+          ],
+          "delta": 0.21706815243307687
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "T2EHDGA"
+          ],
+          "delta": 0.08942352244885193
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.3487402717003452
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.42340473587118577
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.304218328151977
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.19587885336313884
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TODGA"
+          ],
+          "delta": 0.09829091872444201
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TDDGA"
+          ],
+          "delta": 0.1783952139652456
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TIBDGA"
+          ],
+          "delta": 0.19728055812561934
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "T2EHDGA"
+          ],
+          "delta": 0.06963592814139441
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.3289526773928877
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.40361714156372824
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.28443073384451956
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.17609125905568132
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "TDDGA"
+          ],
+          "delta": 0.08010429524080359
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "TIBDGA"
+          ],
+          "delta": 0.09898963940117733
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.0286549905830476
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.23066175866844568
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DMDODGA"
+          ],
+          "delta": 0.30532622283928623
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.18613981512007752
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.07780034033123931
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "TIBDGA"
+          ],
+          "delta": 0.01888534416037374
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.10875928582385119
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.1505574634276421
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.22522192759848264
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.10603551987927393
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.002303954909564282
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.12764462998422493
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.13167211926726835
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.2063365834381089
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.08715017571890019
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.021189299069938022
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.2593167492514933
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.33398121342233383
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.21479480570312512
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.10645533091428691
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.07466446417084054
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.04452194354836818
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.1528614183372064
+        },
+        {
+          "ligands": [
+            "DMDODGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.11918640771920871
+        },
+        {
+          "ligands": [
+            "DMDODGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.22752588250804692
+        },
+        {
+          "ligands": [
+            "DIBDODGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.10833947478883821
+        }
+      ]
+    },
+    {
+      "metals": [
+        "La",
+        "Sm"
+      ],
+      "meanAbs": 0.17062639425209478,
+      "maxAbs": 0.485327263940197,
+      "positive": 10,
+      "negative": 0,
+      "vals": [
+        {
+          "ligands": [
+            "TBDGA",
+            "THDGA"
+          ],
+          "delta": -0.11102348399373907
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TODGA"
+          ],
+          "delta": 0.024610062238790253
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TDDGA"
+          ],
+          "delta": 0.3743037799464579
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TIBDGA"
+          ],
+          "delta": -0.03284423051240348
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "T2EHDGA"
+          ],
+          "delta": 0.08681197116148454
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.24876889433322058
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.2100764944455762
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.11709677506595212
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.0757040899077272
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TODGA"
+          ],
+          "delta": 0.13563354623252932
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TDDGA"
+          ],
+          "delta": 0.485327263940197
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TIBDGA"
+          ],
+          "delta": 0.07817925348133559
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "T2EHDGA"
+          ],
+          "delta": 0.1978354551552236
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.35979237832695965
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.32109997843931526
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.2281202590596912
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.18672757390146627
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "TDDGA"
+          ],
+          "delta": 0.34969371770766766
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "TIBDGA"
+          ],
+          "delta": -0.057454292751193736
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "T2EHDGA"
+          ],
+          "delta": 0.06220190892269428
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.22415883209443033
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DMDODGA"
+          ],
+          "delta": 0.18546643220678594
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.09248671282716187
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.05109402766893695
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "TIBDGA"
+          ],
+          "delta": -0.4071480104588614
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.2874918087849734
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.12553488561323733
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.16422728550088173
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.2572070048805058
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.2985996900387307
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "T2EHDGA"
+          ],
+          "delta": 0.11965620167388802
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.28161312484562406
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.24292072495797967
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.1499410055783556
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.10854832042013068
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.16195692317173604
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.12326452328409165
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.030284803904467583
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.011107881253757335
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.03869239988764439
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.13167211926726846
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.17306480442549338
+        },
+        {
+          "ligands": [
+            "DMDODGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.09297971937962407
+        },
+        {
+          "ligands": [
+            "DMDODGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.134372404537849
+        },
+        {
+          "ligands": [
+            "DIBDODGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.04139268515822492
+        }
+      ]
+    },
+    {
+      "metals": [
+        "La",
+        "Eu"
+      ],
+      "meanAbs": 0.1227617079114309,
+      "maxAbs": 0.37502296749693315,
+      "positive": 10,
+      "negative": 0,
+      "vals": [
+        {
+          "ligands": [
+            "TBDGA",
+            "THDGA"
+          ],
+          "delta": -0.08742881653733348
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TODGA"
+          ],
+          "delta": -0.02721636747912215
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TDDGA"
+          ],
+          "delta": 0.055219470036244556
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TIBDGA"
+          ],
+          "delta": -0.17273545372806332
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.041498334744774046
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.014623356490886419
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.04209564890431006
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.20228751376886983
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.13048640326504662
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TODGA"
+          ],
+          "delta": 0.060212449058211326
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TDDGA"
+          ],
+          "delta": 0.14264828657357803
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TIBDGA"
+          ],
+          "delta": -0.08530663719072984
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "T2EHDGA"
+          ],
+          "delta": 0.04593048179255943
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.07280546004644706
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.04533316763302342
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.2897163303062033
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.2179152198023801
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "TDDGA"
+          ],
+          "delta": 0.0824358375153667
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "TIBDGA"
+          ],
+          "delta": -0.14551908624894117
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.014281967265651896
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.012593010988235731
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DMDODGA"
+          ],
+          "delta": -0.014879281425187907
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.22950388124799198
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.15770277074416877
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "TIBDGA"
+          ],
+          "delta": -0.22795492376430787
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.0967178047810186
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.06984282652713097
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.09731511894055461
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.14706804373262528
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.07526693322880207
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "T2EHDGA"
+          ],
+          "delta": 0.13123711898328927
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.1581120972371769
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.13063980482375326
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.37502296749693315
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.30322185699310994
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.026874978253887627
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.000597314159536011
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.24378584851364388
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.17198473800982067
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.027472292413423638
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.21691087025975625
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.14510975975593304
+        },
+        {
+          "ligands": [
+            "DMDODGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.2443831626731799
+        },
+        {
+          "ligands": [
+            "DMDODGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.17258205216935668
+        },
+        {
+          "ligands": [
+            "DIBDODGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.0718011105038232
+        }
+      ]
+    },
+    {
+      "metals": [
+        "La",
+        "Gd"
+      ],
+      "meanAbs": 0.15093788084845536,
+      "maxAbs": 0.4950587982881003,
+      "positive": 10,
+      "negative": 0,
+      "vals": [
+        {
+          "ligands": [
+            "TBDGA",
+            "THDGA"
+          ],
+          "delta": -0.14193277669484228
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TODGA"
+          ],
+          "delta": 0.06803388527182752
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TDDGA"
+          ],
+          "delta": 0.353126021593258
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TIBDGA"
+          ],
+          "delta": -0.09938272813306248
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.048210421412078985
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.12652789068019554
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.07066743107930262
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.005041424827117558
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.1257861407442853
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TODGA"
+          ],
+          "delta": 0.2099666619666698
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TDDGA"
+          ],
+          "delta": 0.4950587982881003
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TIBDGA"
+          ],
+          "delta": 0.042550048561779796
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "T2EHDGA"
+          ],
+          "delta": 0.09372235528276329
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.015404886014646735
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.07126534561553965
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.14697420152195984
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.016146635950556987
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "TDDGA"
+          ],
+          "delta": 0.2850921363214305
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "TIBDGA"
+          ],
+          "delta": -0.16741661340489
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.1162443066839065
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.19456177595202306
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DMDODGA"
+          ],
+          "delta": -0.13870131635113014
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.06299246044470996
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.1938200260161128
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "TIBDGA"
+          ],
+          "delta": -0.4525087497263205
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.401336443005337
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.47965391227345355
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.42379345267256063
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.34808459676614045
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.4789121623375433
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "T2EHDGA"
+          ],
+          "delta": 0.051172306720983496
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.02714516254713306
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.02871529705375986
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.10442415296018004
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.02640341261122281
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.07831746926811656
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.022457009667223637
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.05325184623919654
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.0775757193322063
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.05586045960089292
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.1315693155073131
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.000741749935910252
+        },
+        {
+          "ligands": [
+            "DMDODGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.07570885590642018
+        },
+        {
+          "ligands": [
+            "DMDODGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.05511870966498267
+        },
+        {
+          "ligands": [
+            "DIBDODGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.13082756557140285
+        }
+      ]
+    },
+    {
+      "metals": [
+        "La",
+        "Dy"
+      ],
+      "meanAbs": 0.08000209522209326,
+      "maxAbs": 0.20126974814659793,
+      "positive": 10,
+      "negative": 0,
+      "vals": [
+        {
+          "ligands": [
+            "TBDGA",
+            "THDGA"
+          ],
+          "delta": -0.07370728773190938
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TODGA"
+          ],
+          "delta": -0.02887612773622905
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TDDGA"
+          ],
+          "delta": -0.03939652204648614
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TIBDGA"
+          ],
+          "delta": -0.025549616452320345
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.10396806715897855
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.09730168098761938
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.06878852400540902
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.09169780346962098
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.022272316656380742
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TODGA"
+          ],
+          "delta": 0.044831159995680325
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TDDGA"
+          ],
+          "delta": 0.03431076568542324
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TIBDGA"
+          ],
+          "delta": 0.04815767127958903
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.030260779427069173
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.17100896871952875
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.1424958117373184
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.16540509120153035
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.051434971075528635
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "TDDGA"
+          ],
+          "delta": -0.010520394310257086
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "TIBDGA"
+          ],
+          "delta": 0.0033265112839087063
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.0750919394227495
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.12617780872384843
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DMDODGA"
+          ],
+          "delta": 0.09766465174163808
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.12057393120585003
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.00660381107984831
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "TIBDGA"
+          ],
+          "delta": 0.013846905594165793
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.06457154511249241
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.13669820303410551
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.10818504605189516
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.1310943255161071
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.017124205390105396
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.0784184507066582
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.12285129743993972
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.09433814045772937
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.11724741992194132
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.0032772997959396033
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.20126974814659793
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.17275659116438757
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.19566587062859953
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.08169575050259781
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.028513156982210353
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.005603877517998401
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.11957399764400012
+        },
+        {
+          "ligands": [
+            "DMDODGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.02290927946421195
+        },
+        {
+          "ligands": [
+            "DMDODGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.09106084066178977
+        },
+        {
+          "ligands": [
+            "DIBDODGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.11397012012600172
+        }
+      ]
+    },
+    {
+      "metals": [
+        "La",
+        "Er"
+      ],
+      "meanAbs": 0.10480910395197693,
+      "maxAbs": 0.2780795338434673,
+      "positive": 10,
+      "negative": 0,
+      "vals": [
+        {
+          "ligands": [
+            "TBDGA",
+            "THDGA"
+          ],
+          "delta": -0.05581622289390953
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TODGA"
+          ],
+          "delta": -0.047756170482647686
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TDDGA"
+          ],
+          "delta": -0.0317896630464396
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TIBDGA"
+          ],
+          "delta": -0.13307751824384417
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.15000536115806729
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.1280741726854
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.08277042067765061
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.05424158962678505
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.022588936300563023
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TODGA"
+          ],
+          "delta": 0.008060052411261842
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TDDGA"
+          ],
+          "delta": 0.02402655984746993
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TIBDGA"
+          ],
+          "delta": -0.07726129534993464
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.09418913826415776
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.18389039557930953
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.13858664357156014
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.11005781252069458
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.033227286593346506
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "TDDGA"
+          ],
+          "delta": 0.01596650743620809
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "TIBDGA"
+          ],
+          "delta": -0.08532134776119649
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.1022491906754196
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.1758303431680477
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DMDODGA"
+          ],
+          "delta": 0.1305265911602983
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.10199776010943273
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.025167234182084663
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "TIBDGA"
+          ],
+          "delta": -0.10128785519740457
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.11821569811162769
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.1598638357318396
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.11456008372409021
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.08603125267322465
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.009200726745876575
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.016927842914223112
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.2611516909292442
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.2158479389214948
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.18731910787062922
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.11048858194328115
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.2780795338434673
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.2327757818357179
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.20424695078485233
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.12741642485750426
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.04530375200774939
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.07383258305861495
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.15066310898596302
+        },
+        {
+          "ligands": [
+            "DMDODGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.028528831050865566
+        },
+        {
+          "ligands": [
+            "DMDODGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.10535935697821364
+        },
+        {
+          "ligands": [
+            "DIBDODGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.07683052592734807
+        }
+      ]
+    },
+    {
+      "metals": [
+        "La",
+        "Lu"
+      ],
+      "meanAbs": 0.07591203779219534,
+      "maxAbs": 0.26358353363583353,
+      "positive": 10,
+      "negative": 0,
+      "vals": [
+        {
+          "ligands": [
+            "TBDGA",
+            "THDGA"
+          ],
+          "delta": -0.048503217559800915
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TODGA"
+          ],
+          "delta": -0.0010343428096245555
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TDDGA"
+          ],
+          "delta": -0.03560766641778612
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TIBDGA"
+          ],
+          "delta": -0.06337405568090582
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.09644231398056291
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.02650755047971065
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.007235491252072013
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.16714121965527062
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.03352334147268843
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TODGA"
+          ],
+          "delta": 0.04746887475017636
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TDDGA"
+          ],
+          "delta": 0.012895551142014794
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TIBDGA"
+          ],
+          "delta": -0.014870838121104901
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.047939096420761995
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.021995667080090264
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.0412677263077289
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.21564443721507154
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.08202655903248934
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "TDDGA"
+          ],
+          "delta": -0.034573323608161566
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "TIBDGA"
+          ],
+          "delta": -0.06233971287128126
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.09540797117093835
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.025473207670086095
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DMDODGA"
+          ],
+          "delta": -0.006201148442447457
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.16817556246489518
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.034557684282312984
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "TIBDGA"
+          ],
+          "delta": -0.027766389263119695
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.06083464756277679
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.00910011593807547
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.02837217516571411
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.20274888607305674
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.06913100789047455
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.033068258299657094
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.036866505201195165
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.056138564428833804
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.23051527533617644
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.09689739715359424
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.06993476350085226
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.0892068227284909
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.26358353363583353
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.12996565545325134
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.019272059227638638
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.19364877013498127
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.06003089195239908
+        },
+        {
+          "ligands": [
+            "DMDODGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.17437671090734264
+        },
+        {
+          "ligands": [
+            "DMDODGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.04075883272476044
+        },
+        {
+          "ligands": [
+            "DIBDODGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.1336178781825822
+        }
+      ]
+    },
+    {
+      "metals": [
+        "Nd",
+        "Sm"
+      ],
+      "meanAbs": 0.14183064798129377,
+      "maxAbs": 0.4260333546192351,
+      "positive": 9,
+      "negative": 1,
+      "vals": [
+        {
+          "ligands": [
+            "TBDGA",
+            "THDGA"
+          ],
+          "delta": -0.13081107830119665
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TODGA"
+          ],
+          "delta": -0.09346845079310934
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TDDGA"
+          ],
+          "delta": 0.17612097167375476
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TIBDGA"
+          ],
+          "delta": -0.24991238294548035
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.002611551287367425
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.09997137736712466
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.21332824142560958
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.1871215530860249
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.12017476345541164
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TODGA"
+          ],
+          "delta": 0.03734262750808731
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TDDGA"
+          ],
+          "delta": 0.3069320499749514
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TIBDGA"
+          ],
+          "delta": -0.1191013046442837
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "T2EHDGA"
+          ],
+          "delta": 0.12819952701382922
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.030839700934071984
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.08251716312441293
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.05631047478482826
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.010636314845785005
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "TDDGA"
+          ],
+          "delta": 0.2695894224668641
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "TIBDGA"
+          ],
+          "delta": -0.156443932152371
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "T2EHDGA"
+          ],
+          "delta": 0.09085689950574191
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.0065029265740153275
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DMDODGA"
+          ],
+          "delta": -0.11985979063250024
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.09365310229291557
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.026706312662302306
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "TIBDGA"
+          ],
+          "delta": -0.4260333546192351
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.1787325229611222
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.2760923490408794
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.3894492130993643
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.3632425247597797
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.2962957351291664
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "T2EHDGA"
+          ],
+          "delta": 0.24730083165811292
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.14994100557835568
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.03658414151987077
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.06279082985945544
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.1297376194900687
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.09735982607975724
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.21071669013824215
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.18451000179865748
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.11756321216804422
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.11335686405848491
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.08715017571890024
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.02020338608828698
+        },
+        {
+          "ligands": [
+            "DMDODGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.02620668833958467
+        },
+        {
+          "ligands": [
+            "DMDODGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.09315347797019793
+        },
+        {
+          "ligands": [
+            "DIBDODGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.06694678963061326
+        }
+      ]
+    },
+    {
+      "metals": [
+        "Nd",
+        "Eu"
+      ],
+      "meanAbs": 0.17541827810006544,
+      "maxAbs": 0.4655003847754958,
+      "positive": 10,
+      "negative": 0,
+      "vals": [
+        {
+          "ligands": [
+            "TBDGA",
+            "THDGA"
+          ],
+          "delta": -0.10721641084479105
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TODGA"
+          ],
+          "delta": -0.14529488051102174
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TDDGA"
+          ],
+          "delta": -0.1429633382364586
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TIBDGA"
+          ],
+          "delta": -0.3898036061611402
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.13092185719362595
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.3633636281912317
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.4655003847754958
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.1019308143831072
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.06539245009809219
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TODGA"
+          ],
+          "delta": -0.038078469666230685
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TDDGA"
+          ],
+          "delta": -0.03574692739166754
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TIBDGA"
+          ],
+          "delta": -0.2825871953163491
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.023705446348834897
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.25614721734644064
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.35828397393070477
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.005285596461683861
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.04182396074669886
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "TDDGA"
+          ],
+          "delta": 0.002331542274563142
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "TIBDGA"
+          ],
+          "delta": -0.24450872565011844
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "T2EHDGA"
+          ],
+          "delta": 0.014373023317395789
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.21806874768020995
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DMDODGA"
+          ],
+          "delta": -0.3202055042644741
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.04336406612791455
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.07990243041292955
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "TIBDGA"
+          ],
+          "delta": -0.24684026792468158
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "T2EHDGA"
+          ],
+          "delta": 0.012041481042832647
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.2204002899547731
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.32253704653903725
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.041032523853351405
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.0775708881383664
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "T2EHDGA"
+          ],
+          "delta": 0.25888174896751426
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.02643997796990849
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.07569677861435564
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.287872791778033
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.324411156063048
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.23244177099760574
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.3345785275818699
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.028991042810518758
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.06552940709553376
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.10213675658426413
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.2614328138081245
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.2979711780931395
+        },
+        {
+          "ligands": [
+            "DMDODGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.36356957039238863
+        },
+        {
+          "ligands": [
+            "DMDODGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.40010793467740363
+        },
+        {
+          "ligands": [
+            "DIBDODGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.036538364285015
+        }
+      ]
+    },
+    {
+      "metals": [
+        "Nd",
+        "Gd"
+      ],
+      "meanAbs": 0.2488894385172916,
+      "maxAbs": 0.6490153802710434,
+      "positive": 9,
+      "negative": 1,
+      "vals": [
+        {
+          "ligands": [
+            "TBDGA",
+            "THDGA"
+          ],
+          "delta": -0.16172037100229986
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TODGA"
+          ],
+          "delta": -0.05004462776007207
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TDDGA"
+          ],
+          "delta": 0.15494321332055488
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TIBDGA"
+          ],
+          "delta": -0.31645088056613935
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.1376339438609309
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.4752681623805407
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.4940721669504885
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.2991769033248595
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.3216649941074241
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TODGA"
+          ],
+          "delta": 0.11167574324222779
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TDDGA"
+          ],
+          "delta": 0.31666358432285474
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TIBDGA"
+          ],
+          "delta": -0.1547305095638395
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "T2EHDGA"
+          ],
+          "delta": 0.024086427141368966
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.31354779137824085
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.33235179594818864
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.13745653232255967
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.15994462310512425
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "TDDGA"
+          ],
+          "delta": 0.20498784108062695
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "TIBDGA"
+          ],
+          "delta": -0.2664062528060673
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.08758931610085882
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.42522353462046864
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DMDODGA"
+          ],
+          "delta": -0.44402753919041643
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.24913227556478745
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.27162036634735204
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "TIBDGA"
+          ],
+          "delta": -0.47139409388669423
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.2925771571814858
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.6302113757010956
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.6490153802710434
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.4541201166454144
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.476608207427979
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "T2EHDGA"
+          ],
+          "delta": 0.17881693670520846
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.15881728181440136
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.17762128638434915
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.017273977241279825
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.0052141135412847595
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.33763421851960984
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.35643822308955764
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.16154295946392863
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.18403105024649322
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.018804004569947796
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.17609125905568118
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.1536031682731166
+        },
+        {
+          "ligands": [
+            "DMDODGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.19489526362562898
+        },
+        {
+          "ligands": [
+            "DMDODGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.1724071728430644
+        },
+        {
+          "ligands": [
+            "DIBDODGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.022488090782564585
+        }
+      ]
+    },
+    {
+      "metals": [
+        "Nd",
+        "Dy"
+      ],
+      "meanAbs": 0.109192475012513,
+      "maxAbs": 0.35461621186577674,
+      "positive": 10,
+      "negative": 0,
+      "vals": [
+        {
+          "ligands": [
+            "TBDGA",
+            "THDGA"
+          ],
+          "delta": -0.09349488203936696
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TODGA"
+          ],
+          "delta": -0.14695464076812864
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TDDGA"
+          ],
+          "delta": -0.2375793303191892
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TIBDGA"
+          ],
+          "delta": -0.2426177688853972
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.19339158960783043
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.2514385907127258
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.35461621186577674
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.21252052468235616
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.21815117001951967
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TODGA"
+          ],
+          "delta": -0.053459758728761686
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TDDGA"
+          ],
+          "delta": -0.14408444827982225
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TIBDGA"
+          ],
+          "delta": -0.14912288684603026
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.09989670756846347
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.15794370867335883
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.2611213298264098
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.1190256426429892
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.12465628798015271
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "TDDGA"
+          ],
+          "delta": -0.09062468955106057
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "TIBDGA"
+          ],
+          "delta": -0.09566312811726857
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.046436948839701786
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.10448394994459714
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DMDODGA"
+          ],
+          "delta": -0.2076615710976481
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.06556588391422752
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.07119652925139103
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "TIBDGA"
+          ],
+          "delta": -0.005038438566208003
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "T2EHDGA"
+          ],
+          "delta": 0.04418774071135878
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.013859260393536577
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.11703688154658753
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.025058805636833048
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.01942816029966954
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "T2EHDGA"
+          ],
+          "delta": 0.049226179277566784
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.008820821827328573
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.11199844298037953
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.03009724420304105
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.024466598865877542
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.05804700110489536
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.16122462225794632
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.019128935074525732
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.02475958041168924
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.10317762115305096
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.038918066030369625
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.033287420693206116
+        },
+        {
+          "ligands": [
+            "DMDODGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.14209568718342058
+        },
+        {
+          "ligands": [
+            "DMDODGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.13646504184625707
+        },
+        {
+          "ligands": [
+            "DIBDODGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.005630645337163509
+        }
+      ]
+    },
+    {
+      "metals": [
+        "Nd",
+        "Er"
+      ],
+      "meanAbs": 0.12220943224943424,
+      "maxAbs": 0.35014567067692104,
+      "positive": 10,
+      "negative": 0,
+      "vals": [
+        {
+          "ligands": [
+            "TBDGA",
+            "THDGA"
+          ],
+          "delta": -0.07560381720136711
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TODGA"
+          ],
+          "delta": -0.16583468351454733
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TDDGA"
+          ],
+          "delta": -0.22997247131914267
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TIBDGA"
+          ],
+          "delta": -0.35014567067692104
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.23942888360691916
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.22066609901494527
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.34063431519353515
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.2499767385251921
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.21846778966370184
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TODGA"
+          ],
+          "delta": -0.09023086631318022
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TDDGA"
+          ],
+          "delta": -0.15436865411777556
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TIBDGA"
+          ],
+          "delta": -0.27454185347555393
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.16382506640555206
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.14506228181357816
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.26503049799216805
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.17437292132382498
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.14286397246233473
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "TDDGA"
+          ],
+          "delta": -0.06413778780459534
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "TIBDGA"
+          ],
+          "delta": -0.1843109871623737
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.07359420009237183
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.05483141550039794
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DMDODGA"
+          ],
+          "delta": -0.17479963167898782
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.08414205501064476
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.05263310614915451
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "TIBDGA"
+          ],
+          "delta": -0.12017319935777837
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.009456412287776494
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.009306372304197397
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.11066184387439248
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.02000426720604942
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.01150468165544083
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "T2EHDGA"
+          ],
+          "delta": 0.11071678707000188
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.12947957166197577
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.009511355483385886
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.10016893215172895
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.1316778810132192
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.01876278459197389
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.10120543158661599
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.010547854918272925
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.020961093943217324
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.11996821617858988
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.029310639510246816
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.0021983093512434326
+        },
+        {
+          "ligands": [
+            "DMDODGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.09065757666834307
+        },
+        {
+          "ligands": [
+            "DMDODGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.12216652552983331
+        },
+        {
+          "ligands": [
+            "DIBDODGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.03150894886149025
+        }
+      ]
+    },
+    {
+      "metals": [
+        "Nd",
+        "Lu"
+      ],
+      "meanAbs": 0.1587724066840335,
+      "maxAbs": 0.4306402271232578,
+      "positive": 10,
+      "negative": 0,
+      "vals": [
+        {
+          "ligands": [
+            "TBDGA",
+            "THDGA"
+          ],
+          "delta": -0.0682908118672585
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TODGA"
+          ],
+          "delta": -0.11911285584152409
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TDDGA"
+          ],
+          "delta": -0.2337904746904892
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TIBDGA"
+          ],
+          "delta": -0.2804422081139827
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.1858658364294148
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.3752478221800558
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.4306402271232578
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.1370771084967065
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.1623555118904504
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TODGA"
+          ],
+          "delta": -0.050822043974265596
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TDDGA"
+          ],
+          "delta": -0.1654996628232307
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TIBDGA"
+          ],
+          "delta": -0.2121513962467242
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.1175750245621563
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.3069570103127973
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.3623494152559993
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.06878629662944802
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.0940647000231919
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "TDDGA"
+          ],
+          "delta": -0.1146776188489651
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "TIBDGA"
+          ],
+          "delta": -0.1613293522724586
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.0667529805878907
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.2561349663385317
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DMDODGA"
+          ],
+          "delta": -0.3115273712817337
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.017964252655182422
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.0432426560489263
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "TIBDGA"
+          ],
+          "delta": -0.04665173342349349
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "T2EHDGA"
+          ],
+          "delta": 0.047924638261074404
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.14145734748956662
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.1968497524327686
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.09671336619378268
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.0714349628000388
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "T2EHDGA"
+          ],
+          "delta": 0.0945763716845679
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.09480561406607313
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.1501980190092751
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.14336509961727617
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.1180866962235323
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.18938198575064102
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.244774390693843
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.048788727932708276
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.0235103245389644
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.05539240494320197
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.2381707136833493
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.21289231028960542
+        },
+        {
+          "ligands": [
+            "DMDODGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.29356311862655127
+        },
+        {
+          "ligands": [
+            "DMDODGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.2682847152328074
+        },
+        {
+          "ligands": [
+            "DIBDODGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.025278403393743876
+        }
+      ]
+    },
+    {
+      "metals": [
+        "Sm",
+        "Eu"
+      ],
+      "meanAbs": 0.1720153108145544,
+      "maxAbs": 0.40427504861313107,
+      "positive": 6,
+      "negative": 4,
+      "vals": [
+        {
+          "ligands": [
+            "TBDGA",
+            "THDGA"
+          ],
+          "delta": 0.023594667456405594
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TODGA"
+          ],
+          "delta": -0.0518264297179124
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TDDGA"
+          ],
+          "delta": -0.31908430991021336
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TIBDGA"
+          ],
+          "delta": -0.13989122321565983
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.12831030590625853
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.263392250824107
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.25217214334988625
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.08519073870291771
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.05478231335731944
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TODGA"
+          ],
+          "delta": -0.075421097174318
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TDDGA"
+          ],
+          "delta": -0.34267897736661895
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TIBDGA"
+          ],
+          "delta": -0.16348589067206543
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.15190497336266412
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.2869869182805126
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.27576681080629184
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.06159607124651212
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.031187645900913843
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "TDDGA"
+          ],
+          "delta": -0.26725788019230096
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "TIBDGA"
+          ],
+          "delta": -0.08806479349774743
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.07648387618834612
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.2115658211061946
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DMDODGA"
+          ],
+          "delta": -0.20034571363197384
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.13701716842083012
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.10660874307523184
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "TIBDGA"
+          ],
+          "delta": 0.17919308669455353
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "T2EHDGA"
+          ],
+          "delta": 0.19077400400395483
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.05569205908610636
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.06691216656032711
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.40427504861313107
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.3738666232675328
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "T2EHDGA"
+          ],
+          "delta": 0.011580917309401306
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.12350102760844717
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.11228092013422641
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.22508196191857754
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.19467353657297926
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.13508194491784847
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.12386183744362772
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.21350104460917624
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.18309261926357795
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.011220107474220753
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.3485829895270247
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.3181745641814264
+        },
+        {
+          "ligands": [
+            "DMDODGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.33736288205280396
+        },
+        {
+          "ligands": [
+            "DMDODGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.30695445670720567
+        },
+        {
+          "ligands": [
+            "DIBDODGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.030408425345598275
+        }
+      ]
+    },
+    {
+      "metals": [
+        "Sm",
+        "Gd"
+      ],
+      "meanAbs": 0.15540247699604112,
+      "maxAbs": 0.41872060804645334,
+      "positive": 9,
+      "negative": 1,
+      "vals": [
+        {
+          "ligands": [
+            "TBDGA",
+            "THDGA"
+          ],
+          "delta": -0.030909292701103208
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TODGA"
+          ],
+          "delta": 0.04342382303303727
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TDDGA"
+          ],
+          "delta": -0.02117775835319987
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TIBDGA"
+          ],
+          "delta": -0.066538497620659
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.13502239257356347
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.37529678501341607
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.28074392552487887
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.11205535023883462
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.2014902306520125
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TODGA"
+          ],
+          "delta": 0.07433311573414048
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TDDGA"
+          ],
+          "delta": 0.009731534347903338
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TIBDGA"
+          ],
+          "delta": -0.03562920491955579
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.10411309987246026
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.34438749231231286
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.24983463282377566
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.08114605753773141
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.17058093795090928
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "TDDGA"
+          ],
+          "delta": -0.06460158138623714
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "TIBDGA"
+          ],
+          "delta": -0.10996232065369627
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.17844621560660073
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.41872060804645334
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DMDODGA"
+          ],
+          "delta": -0.32416774855791614
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.15547917327187188
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.24491405368504976
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "TIBDGA"
+          ],
+          "delta": -0.04536073926745913
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.11384463422036359
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.3541190266602162
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.259566167171679
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.09087759188563474
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.18031247229881261
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.06848389495290447
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.30875828739275707
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.21420542790421987
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.04551685261817562
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.1349517330313535
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.2402743924398526
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.1457215329513154
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.02296704233472885
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.06646783807844903
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.0945528594885372
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.26324143477458145
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.17380655436140358
+        },
+        {
+          "ligands": [
+            "DMDODGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.16868857528604425
+        },
+        {
+          "ligands": [
+            "DMDODGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.07925369487286638
+        },
+        {
+          "ligands": [
+            "DIBDODGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.08943488041317788
+        }
+      ]
+    },
+    {
+      "metals": [
+        "Sm",
+        "Dy"
+      ],
+      "meanAbs": 0.14655920735123082,
+      "maxAbs": 0.45101649825477375,
+      "positive": 10,
+      "negative": 0,
+      "vals": [
+        {
+          "ligands": [
+            "TBDGA",
+            "THDGA"
+          ],
+          "delta": 0.03731619626182969
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TODGA"
+          ],
+          "delta": -0.053486189975019305
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TDDGA"
+          ],
+          "delta": -0.41370030199294405
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TIBDGA"
+          ],
+          "delta": 0.007294614060083138
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.19078003832046303
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.15146721334560115
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.14128797044016717
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.0253989715963312
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.097976406564108
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TODGA"
+          ],
+          "delta": -0.090802386236849
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TDDGA"
+          ],
+          "delta": -0.45101649825477375
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TIBDGA"
+          ],
+          "delta": -0.030021582201746555
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.22809623458229272
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.18878340960743084
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.17860416670199686
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.06271516785816089
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.1352926028259377
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "TDDGA"
+          ],
+          "delta": -0.36021411201792475
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "TIBDGA"
+          ],
+          "delta": 0.06078080403510244
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.13729384834544373
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.09798102337058184
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DMDODGA"
+          ],
+          "delta": -0.08780178046514786
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.028087218378688106
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.044490216589088694
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "TIBDGA"
+          ],
+          "delta": 0.4209949160530272
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "T2EHDGA"
+          ],
+          "delta": 0.22292026367248102
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.2622330886473429
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.2724123315527769
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.38830133039661285
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.31572389542883605
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.19807465238054617
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.15876182740568429
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.1485825845002503
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.03269358565641434
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.10527102062419114
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.03931282497486188
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.049492067880295865
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.16538106672413183
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.09280363175635503
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.010179242905433983
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.12606824174926995
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.05349080678149315
+        },
+        {
+          "ligands": [
+            "DMDODGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.11588899884383597
+        },
+        {
+          "ligands": [
+            "DMDODGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.04331156387605917
+        },
+        {
+          "ligands": [
+            "DIBDODGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.0725774349677768
+        }
+      ]
+    },
+    {
+      "metals": [
+        "Sm",
+        "Er"
+      ],
+      "meanAbs": 0.1395246185114999,
+      "maxAbs": 0.46130070409272705,
+      "positive": 10,
+      "negative": 0,
+      "vals": [
+        {
+          "ligands": [
+            "TBDGA",
+            "THDGA"
+          ],
+          "delta": 0.05520726109982954
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TODGA"
+          ],
+          "delta": -0.07236623272143794
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TDDGA"
+          ],
+          "delta": -0.4060934429928975
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TIBDGA"
+          ],
+          "delta": -0.10023328773144069
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.2368173323195517
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.12069472164782058
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.12730607376792558
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.06285518543916713
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.09829302620829022
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TODGA"
+          ],
+          "delta": -0.12757349382126748
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TDDGA"
+          ],
+          "delta": -0.46130070409272705
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TIBDGA"
+          ],
+          "delta": -0.15544054883127023
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.29202459341938125
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.17590198274765012
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.18251333486775512
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.11806244653899667
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.15350028730811976
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "TDDGA"
+          ],
+          "delta": -0.3337272102714596
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "TIBDGA"
+          ],
+          "delta": -0.02786705501000275
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.16445109959811377
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.04832848892638264
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DMDODGA"
+          ],
+          "delta": -0.054939841046487636
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.009511047282270813
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.025926793486852284
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "TIBDGA"
+          ],
+          "delta": 0.3058601552614568
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "T2EHDGA"
+          ],
+          "delta": 0.1692761106733458
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.28539872134507693
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.27878736922497194
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.3432382575537304
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.3078004167846073
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.13658404458811102
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.02046143391637989
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.027072786036484886
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.03737810229227356
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.001940261523150466
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.11612261067173113
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.10951125855162613
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.17396214688038458
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.13852430611126149
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.006611352120104996
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.05783953620865345
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.022401695439530356
+        },
+        {
+          "ligands": [
+            "DMDODGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.06445088832875845
+        },
+        {
+          "ligands": [
+            "DMDODGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.029013047559635352
+        },
+        {
+          "ligands": [
+            "DIBDODGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.0354378407691231
+        }
+      ]
+    },
+    {
+      "metals": [
+        "Sm",
+        "Lu"
+      ],
+      "meanAbs": 0.18000382517855695,
+      "maxAbs": 0.4724317127981822,
+      "positive": 10,
+      "negative": 0,
+      "vals": [
+        {
+          "ligands": [
+            "TBDGA",
+            "THDGA"
+          ],
+          "delta": 0.06252026643393815
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TODGA"
+          ],
+          "delta": -0.02564440504841481
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TDDGA"
+          ],
+          "delta": -0.40991144636424404
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TIBDGA"
+          ],
+          "delta": -0.030529825168502334
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.18325428514204734
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.27527644481293123
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.2173119856976482
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.05004444458931845
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.04218074843503877
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TODGA"
+          ],
+          "delta": -0.08816467148235296
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TDDGA"
+          ],
+          "delta": -0.4724317127981822
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TIBDGA"
+          ],
+          "delta": -0.09305009160244049
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.2457745515759855
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.3377967112468694
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.27983225213158636
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.012475821844619706
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.10470101486897693
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "TDDGA"
+          ],
+          "delta": -0.3842670413158292
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "TIBDGA"
+          ],
+          "delta": -0.004885420120087525
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.15760988009363253
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.24963203976451642
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DMDODGA"
+          ],
+          "delta": -0.1916675806492334
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.07568884963773326
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.016536343386623964
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "TIBDGA"
+          ],
+          "delta": 0.3793816211957417
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "T2EHDGA"
+          ],
+          "delta": 0.2266571612221967
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.1346350015513128
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.19259946066659583
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.4599558909535625
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.36773069792920526
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.152724459973545
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.2447466196444289
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.18678216052914587
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.08057426975782078
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.01165092326653644
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.0920221596708839
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.03405770055560087
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.23329872973136578
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.14107353670700856
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.05796445911528303
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.3253208894022497
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.23309569637789246
+        },
+        {
+          "ligands": [
+            "DMDODGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.26735643028696665
+        },
+        {
+          "ligands": [
+            "DMDODGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.17513123726260943
+        },
+        {
+          "ligands": [
+            "DIBDODGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.09222519302435722
+        }
+      ]
+    },
+    {
+      "metals": [
+        "Eu",
+        "Gd"
+      ],
+      "meanAbs": 0.1810387583743953,
+      "maxAbs": 0.5541790955663455,
+      "positive": 7,
+      "negative": 3,
+      "vals": [
+        {
+          "ligands": [
+            "TBDGA",
+            "THDGA"
+          ],
+          "delta": -0.0545039601575088
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TODGA"
+          ],
+          "delta": 0.09525025275094967
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TDDGA"
+          ],
+          "delta": 0.2979065515570135
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TIBDGA"
+          ],
+          "delta": 0.07335272559500083
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.0067120866673049395
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.11190453418930907
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.02857178217499262
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.19724608894175233
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.2562725440093319
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TODGA"
+          ],
+          "delta": 0.14975421290845847
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TDDGA"
+          ],
+          "delta": 0.3524105117145223
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TIBDGA"
+          ],
+          "delta": 0.12785668575250964
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "T2EHDGA"
+          ],
+          "delta": 0.04779187349020386
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.05740057403180027
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.02593217798251618
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.14274212878424353
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.2017685838518231
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "TDDGA"
+          ],
+          "delta": 0.20265629880606384
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "TIBDGA"
+          ],
+          "delta": -0.021897527155948837
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.10196233941825461
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.20715478694025874
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DMDODGA"
+          ],
+          "delta": -0.12382203492594229
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.292496341692702
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.3515227967602816
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "TIBDGA"
+          ],
+          "delta": -0.22455382596201268
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.30461863822431845
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.4098110857463226
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.32647833373200613
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.49515264049876584
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.5541790955663455
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.08006481226230577
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.1852572597843099
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.10192450776999346
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.27059881453675316
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.32962526960433275
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.10519244752200413
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.021859695507687682
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.1905340022744474
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.24956045734202698
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.08333275201431645
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.08534155475244326
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.14436800982002285
+        },
+        {
+          "ligands": [
+            "DMDODGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.1686743067667597
+        },
+        {
+          "ligands": [
+            "DMDODGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.2277007618343393
+        },
+        {
+          "ligands": [
+            "DIBDODGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.059026455067579586
+        }
+      ]
+    },
+    {
+      "metals": [
+        "Eu",
+        "Dy"
+      ],
+      "meanAbs": 0.12255196929104575,
+      "maxAbs": 0.2999445571971704,
+      "positive": 10,
+      "negative": 0,
+      "vals": [
+        {
+          "ligands": [
+            "TBDGA",
+            "THDGA"
+          ],
+          "delta": 0.0137215288054241
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TODGA"
+          ],
+          "delta": -0.0016597602571069014
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TDDGA"
+          ],
+          "delta": -0.09461599208273064
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TIBDGA"
+          ],
+          "delta": 0.14718583727574297
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.062469732414204504
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.11192503747850585
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.11088417290971908
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.11058971029924891
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.15275871992142742
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TODGA"
+          ],
+          "delta": -0.015381289062531
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TDDGA"
+          ],
+          "delta": -0.10833752088815474
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TIBDGA"
+          ],
+          "delta": 0.13346430847031887
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.0761912612196286
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.09820350867308175
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.09716264410429498
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.12431123910467301
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.16648024872685152
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "TDDGA"
+          ],
+          "delta": -0.09295623182562374
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "TIBDGA"
+          ],
+          "delta": 0.14884559753284987
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.0608099721570976
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.11358479773561275
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DMDODGA"
+          ],
+          "delta": 0.11254393316682598
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.10892995004214201
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.15109895966432052
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "TIBDGA"
+          ],
+          "delta": 0.2418018293584736
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "T2EHDGA"
+          ],
+          "delta": 0.032146259668526134
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.2065410295612365
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.20550016499244972
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.015973718216518273
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.058142727838696784
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.20965556968994747
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.03526079979723712
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.03630166436602389
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.2577755475749919
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.2999445571971704
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.17439476989271036
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.17335390532392358
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.04811997788504441
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.09028898750722292
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.0010408645687867701
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.22251474777775476
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.2646837573999333
+        },
+        {
+          "ligands": [
+            "DMDODGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.221473883208968
+        },
+        {
+          "ligands": [
+            "DMDODGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.2636428928311465
+        },
+        {
+          "ligands": [
+            "DIBDODGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.04216900962217851
+        }
+      ]
+    },
+    {
+      "metals": [
+        "Eu",
+        "Er"
+      ],
+      "meanAbs": 0.1264348792758843,
+      "maxAbs": 0.29577286874189607,
+      "positive": 10,
+      "negative": 0,
+      "vals": [
+        {
+          "ligands": [
+            "TBDGA",
+            "THDGA"
+          ],
+          "delta": 0.03161259364342395
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TODGA"
+          ],
+          "delta": -0.020539803003525536
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TDDGA"
+          ],
+          "delta": -0.0870091330826841
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TIBDGA"
+          ],
+          "delta": 0.03965793548421914
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.10850702641329324
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.14269752917628642
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.12486606958196067
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.14804592414208484
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.15307533956560965
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TODGA"
+          ],
+          "delta": -0.052152396646949484
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TDDGA"
+          ],
+          "delta": -0.11862172672610805
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TIBDGA"
+          ],
+          "delta": 0.008045341840795195
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.1401196200567172
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.11108493553286247
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.09325347593853672
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.1796585177855088
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.1846879332090336
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "TDDGA"
+          ],
+          "delta": -0.06646933007915856
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "TIBDGA"
+          ],
+          "delta": 0.06019773848774468
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.0879672234097677
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.16323733217981196
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DMDODGA"
+          ],
+          "delta": 0.1454058725854862
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.1275061211385593
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.1325355365620841
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "TIBDGA"
+          ],
+          "delta": 0.12666706856690324
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.02149789333060914
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.22970666225897052
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.21187520266464477
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.06103679105940074
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.06606620648292555
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.14816496189751238
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.10303959369206728
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.08520813409774153
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.18770385962630398
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.1927332750498288
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.25120455558957966
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.2333730959952539
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.0395388977287916
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.04456831315231641
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.01783145959432575
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.29074345331837126
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.29577286874189607
+        },
+        {
+          "ligands": [
+            "DMDODGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.2729119937240455
+        },
+        {
+          "ligands": [
+            "DMDODGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.2779414091475703
+        },
+        {
+          "ligands": [
+            "DIBDODGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.005029415423524808
+        }
+      ]
+    },
+    {
+      "metals": [
+        "Eu",
+        "Lu"
+      ],
+      "meanAbs": 0.07577953603010743,
+      "maxAbs": 0.2063244598395157,
+      "positive": 10,
+      "negative": 0,
+      "vals": [
+        {
+          "ligands": [
+            "TBDGA",
+            "THDGA"
+          ],
+          "delta": 0.03892559897753256
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TODGA"
+          ],
+          "delta": 0.026182024669497594
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TDDGA"
+          ],
+          "delta": -0.09082713645403062
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TIBDGA"
+          ],
+          "delta": 0.1093613980471575
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.054943979235788865
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.011884193988824177
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.034860157652238044
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.035146294113599263
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.0969630617923582
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TODGA"
+          ],
+          "delta": -0.012743574308034966
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TDDGA"
+          ],
+          "delta": -0.12975273543156318
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TIBDGA"
+          ],
+          "delta": 0.07043579906962494
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.09386957821332143
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.05080979296635674
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.0040654413252945165
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.07407189309113182
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.13588866076989076
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "TDDGA"
+          ],
+          "delta": -0.11700916112352822
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "TIBDGA"
+          ],
+          "delta": 0.0831793733776599
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.08112600390528646
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.03806621865832177
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DMDODGA"
+          ],
+          "delta": 0.00867813298274045
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.06132831878309686
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.12314508646185579
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "TIBDGA"
+          ],
+          "delta": 0.20018853450118812
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "T2EHDGA"
+          ],
+          "delta": 0.03588315721824176
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.07894294246520644
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.12568729410626867
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.05568084234043136
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.006135925338327575
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.16430537728294636
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.12124559203598168
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.07450124039491945
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.14450769216075676
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.2063244598395157
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.04305978524696469
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.08980413688802691
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.0197976851221896
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.04201908255656933
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.04674435164106222
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.023262100124775087
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.08507886780353402
+        },
+        {
+          "ligands": [
+            "DMDODGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.07000645176583731
+        },
+        {
+          "ligands": [
+            "DMDODGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.13182321944459624
+        },
+        {
+          "ligands": [
+            "DIBDODGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.06181676767875893
+        }
+      ]
+    },
+    {
+      "metals": [
+        "Gd",
+        "Dy"
+      ],
+      "meanAbs": 0.18363699827192773,
+      "maxAbs": 0.6163521153075591,
+      "positive": 9,
+      "negative": 1,
+      "vals": [
+        {
+          "ligands": [
+            "TBDGA",
+            "THDGA"
+          ],
+          "delta": 0.0682254889629329
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TODGA"
+          ],
+          "delta": -0.09691001300805657
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TDDGA"
+          ],
+          "delta": -0.39252254363974415
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TIBDGA"
+          ],
+          "delta": 0.07383311168074214
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.055757645746899565
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.22382957166781492
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.1394559550847117
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.08665637864250342
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.1035138240879045
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TODGA"
+          ],
+          "delta": -0.16513550197098947
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TDDGA"
+          ],
+          "delta": -0.46074803260267705
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TIBDGA"
+          ],
+          "delta": 0.005607622717809235
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.12398313470983247
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.15560408270488202
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.0712304661217788
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.018430889679570517
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.03528833512497159
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "TDDGA"
+          ],
+          "delta": -0.2956125306316876
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "TIBDGA"
+          ],
+          "delta": 0.1707431246887987
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "T2EHDGA"
+          ],
+          "delta": 0.04115236726115701
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.3207395846758715
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DMDODGA"
+          ],
+          "delta": 0.23636596809276827
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.18356639165056
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.20042383709596107
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "TIBDGA"
+          ],
+          "delta": 0.4663556553204863
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "T2EHDGA"
+          ],
+          "delta": 0.3367648978928446
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.6163521153075591
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.5319784987244558
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.47917892228224757
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.49603636772764864
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.1295907574276417
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.14999645998707278
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.06562284340396957
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.012823266961761282
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.029680712407162357
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.2795872174147145
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.19521360083161127
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.14241402438940298
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.15927146983480406
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.08437361658310322
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.1371731930253115
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.12031574757991043
+        },
+        {
+          "ligands": [
+            "DMDODGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.052799576442208285
+        },
+        {
+          "ligands": [
+            "DMDODGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.03594213099680721
+        },
+        {
+          "ligands": [
+            "DIBDODGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.016857445445401076
+        }
+      ]
+    },
+    {
+      "metals": [
+        "Gd",
+        "Er"
+      ],
+      "meanAbs": 0.20164111115802216,
+      "maxAbs": 0.6395177480052932,
+      "positive": 10,
+      "negative": 0,
+      "vals": [
+        {
+          "ligands": [
+            "TBDGA",
+            "THDGA"
+          ],
+          "delta": 0.08611655380093275
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TODGA"
+          ],
+          "delta": -0.11579005575447521
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TDDGA"
+          ],
+          "delta": -0.3849156846396976
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TIBDGA"
+          ],
+          "delta": -0.03369479011078169
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.1017949397459883
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.2546020633655955
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.1534378517569533
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.04920016479966749
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.10319720444372227
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TODGA"
+          ],
+          "delta": -0.20190660955540796
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TDDGA"
+          ],
+          "delta": -0.47103223844063036
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TIBDGA"
+          ],
+          "delta": -0.11981134391171444
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.18791149354692105
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.16848550956466274
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.06732129795602054
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.03691638900126526
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.01708065064278952
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "TDDGA"
+          ],
+          "delta": -0.2691256288852224
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "TIBDGA"
+          ],
+          "delta": 0.08209526564369352
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "T2EHDGA"
+          ],
+          "delta": 0.013995116008486908
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.3703921191200707
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DMDODGA"
+          ],
+          "delta": 0.2692279075114285
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.1649902205541427
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.21898726019819748
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "TIBDGA"
+          ],
+          "delta": 0.3512208945289159
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "T2EHDGA"
+          ],
+          "delta": 0.2831207448937093
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.6395177480052932
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.538353536396651
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.4341158494393651
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.4881128890834199
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.06810014963520661
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.2882968534763772
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.18713264186773498
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.08289495491044918
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.13689199455450396
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.3563970031115838
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.2552327915029416
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.1509951045456558
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.20499214418971057
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.1011642116086422
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.205401898565928
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.15140485892187322
+        },
+        {
+          "ligands": [
+            "DMDODGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.1042376869572858
+        },
+        {
+          "ligands": [
+            "DMDODGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.050240647313231024
+        },
+        {
+          "ligands": [
+            "DIBDODGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.05399703964405478
+        }
+      ]
+    },
+    {
+      "metals": [
+        "Gd",
+        "Lu"
+      ],
+      "meanAbs": 0.16900263169481775,
+      "maxAbs": 0.5508334828391972,
+      "positive": 10,
+      "negative": 0,
+      "vals": [
+        {
+          "ligands": [
+            "TBDGA",
+            "THDGA"
+          ],
+          "delta": 0.09342955913504136
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TODGA"
+          ],
+          "delta": -0.06906822808145208
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TDDGA"
+          ],
+          "delta": -0.38873368801104413
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TIBDGA"
+          ],
+          "delta": 0.036008672452156665
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.048231892568483925
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.10002034020048489
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.06343193982723067
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.16209979482815307
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.15930948221697372
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TODGA"
+          ],
+          "delta": -0.16249778721649344
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TDDGA"
+          ],
+          "delta": -0.4821632471460855
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TIBDGA"
+          ],
+          "delta": -0.0574208866828847
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.1416614517035253
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.0065907810654435295
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.029997619307810697
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.0686702356931117
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.06587992308193236
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "TDDGA"
+          ],
+          "delta": -0.31966545992959206
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "TIBDGA"
+          ],
+          "delta": 0.10507690053360874
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "T2EHDGA"
+          ],
+          "delta": 0.02083633551296815
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.16908856828193697
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DMDODGA"
+          ],
+          "delta": 0.13250016790868274
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.23116802290960514
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.2283777102984258
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "TIBDGA"
+          ],
+          "delta": 0.4247423604632008
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "T2EHDGA"
+          ],
+          "delta": 0.3405017954425602
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.488754028211529
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.4521656278382748
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.5508334828391972
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.5480431702280179
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.08424056502064059
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.06401166774832823
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.027423267375074
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.1260911223759964
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.12330080976481705
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.14825223276896882
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.11166383239571459
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.210331687396637
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.20754137478545764
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.036588400373254226
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.062079454627668174
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.05928914201648883
+        },
+        {
+          "ligands": [
+            "DMDODGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.0986678550009224
+        },
+        {
+          "ligands": [
+            "DMDODGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.09587754238974305
+        },
+        {
+          "ligands": [
+            "DIBDODGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.0027903126111793464
+        }
+      ]
+    },
+    {
+      "metals": [
+        "Dy",
+        "Er"
+      ],
+      "meanAbs": 0.04509266512716278,
+      "maxAbs": 0.1383003934893044,
+      "positive": 10,
+      "negative": 0,
+      "vals": [
+        {
+          "ligands": [
+            "TBDGA",
+            "THDGA"
+          ],
+          "delta": 0.017891064837999848
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TODGA"
+          ],
+          "delta": -0.018880042746418635
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TDDGA"
+          ],
+          "delta": 0.00760685900004654
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TIBDGA"
+          ],
+          "delta": -0.10752790179152383
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.046037293999088735
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.03077249169778057
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.01398189667224159
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.03745621384283593
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.00031661964418222555
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TODGA"
+          ],
+          "delta": -0.03677110758441848
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TDDGA"
+          ],
+          "delta": -0.010284205837953309
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TIBDGA"
+          ],
+          "delta": -0.12541896662952368
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.06392835883708858
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.01288142685978072
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.003909168165758259
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.055347278680835776
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.018207684482182074
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "TDDGA"
+          ],
+          "delta": 0.026486901746465175
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "TIBDGA"
+          ],
+          "delta": -0.08864785904510519
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.0271572512526701
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.0496525344441992
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DMDODGA"
+          ],
+          "delta": 0.032861939418660224
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.018576171096417293
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.01856342310223641
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "TIBDGA"
+          ],
+          "delta": -0.11513476079157037
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.053644152999135275
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.02316563269773403
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.00637503767219505
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.04506307284288247
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.007923478644228765
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "T2EHDGA"
+          ],
+          "delta": 0.06149060779243509
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.1383003934893044
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.12150979846376542
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.0700716879486879
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.1072112821473416
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DMDPhDGA"
+          ],
+          "delta": 0.0768097856968693
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.060019190671330325
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.008581080156252807
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.04572067435490651
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.01679059502553898
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.0682287055406165
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.031089111341962794
+        },
+        {
+          "ligands": [
+            "DMDODGA",
+            "DIBDODGA"
+          ],
+          "delta": -0.05143811051507752
+        },
+        {
+          "ligands": [
+            "DMDODGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.014298516316423815
+        },
+        {
+          "ligands": [
+            "DIBDODGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.0371395941986537
+        }
+      ]
+    },
+    {
+      "metals": [
+        "Dy",
+        "Lu"
+      ],
+      "meanAbs": 0.06941537269832578,
+      "maxAbs": 0.19925264765297968,
+      "positive": 10,
+      "negative": 0,
+      "vals": [
+        {
+          "ligands": [
+            "TBDGA",
+            "THDGA"
+          ],
+          "delta": 0.02520407017210846
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TODGA"
+          ],
+          "delta": 0.027841784926604496
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TDDGA"
+          ],
+          "delta": 0.0037888556287000164
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TIBDGA"
+          ],
+          "delta": -0.03782443922858547
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "T2EHDGA"
+          ],
+          "delta": 0.0075257531784156395
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.12380923146733003
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.07602401525748104
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.07544341618564965
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.055795658129069226
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TODGA"
+          ],
+          "delta": 0.0026377147544960344
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TDDGA"
+          ],
+          "delta": -0.021415214543408445
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TIBDGA"
+          ],
+          "delta": -0.06302850940069393
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.017678316993692822
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.1490133016394385
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.1012280854295895
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.050239346013541186
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.030591587956960764
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "TDDGA"
+          ],
+          "delta": -0.02405292929790448
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "TIBDGA"
+          ],
+          "delta": -0.06566622415518997
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.020316031748188856
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.15165101639393452
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DMDODGA"
+          ],
+          "delta": -0.10386580018408553
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.04760163125904515
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.02795387320246473
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "TIBDGA"
+          ],
+          "delta": -0.04161329485728549
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "T2EHDGA"
+          ],
+          "delta": 0.003736897549715623
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.12759808709603004
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.07981287088618105
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.07165456055694963
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.05200680250036921
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "T2EHDGA"
+          ],
+          "delta": 0.04535019240700111
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.08598479223874456
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.038199576028895565
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.11326785541423512
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.0936200973576547
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.13133498464574567
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.08354976843589668
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.06791766300723401
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.048269904950653586
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.04778521620984899
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.19925264765297968
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.17960488959639925
+        },
+        {
+          "ligands": [
+            "DMDODGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.15146743144313068
+        },
+        {
+          "ligands": [
+            "DMDODGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.13181967338655026
+        },
+        {
+          "ligands": [
+            "DIBDODGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.019647758056580422
+        }
+      ]
+    },
+    {
+      "metals": [
+        "Er",
+        "Lu"
+      ],
+      "meanAbs": 0.08944549266189801,
+      "maxAbs": 0.26748135319359617,
+      "positive": 8,
+      "negative": 2,
+      "vals": [
+        {
+          "ligands": [
+            "TBDGA",
+            "THDGA"
+          ],
+          "delta": 0.007313005334108613
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TODGA"
+          ],
+          "delta": 0.04672182767302313
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TDDGA"
+          ],
+          "delta": -0.0038180033713465233
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "TIBDGA"
+          ],
+          "delta": 0.06970346256293836
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "T2EHDGA"
+          ],
+          "delta": 0.053563047177504375
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.1545817231651106
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.09000591192972263
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.11289963002848558
+        },
+        {
+          "ligands": [
+            "TBDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.05611227777325145
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TODGA"
+          ],
+          "delta": 0.03940882233891452
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TDDGA"
+          ],
+          "delta": -0.011131008705455137
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "TIBDGA"
+          ],
+          "delta": 0.06239045722882974
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "T2EHDGA"
+          ],
+          "delta": 0.04625004184339576
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.1618947284992192
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.09731891726383124
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.10558662469437696
+        },
+        {
+          "ligands": [
+            "THDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.04879927243914284
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "TDDGA"
+          ],
+          "delta": -0.050539831044369654
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "TIBDGA"
+          ],
+          "delta": 0.022981634889915226
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "T2EHDGA"
+          ],
+          "delta": 0.006841219504481244
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.20130355083813373
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DMDODGA"
+          ],
+          "delta": -0.13672773960274576
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.06617780235546245
+        },
+        {
+          "ligands": [
+            "TODGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.00939045010022832
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "TIBDGA"
+          ],
+          "delta": 0.07352146593428488
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "T2EHDGA"
+          ],
+          "delta": 0.0573810505488509
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.15076371979376407
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.0861879085583761
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.1167176333998321
+        },
+        {
+          "ligands": [
+            "TDDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.059930281144597974
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "T2EHDGA"
+          ],
+          "delta": -0.01614041538543398
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.22428518572804895
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.15970937449266098
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.04319616746554722
+        },
+        {
+          "ligands": [
+            "TIBDGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.013591184789686905
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DMDPhDGA"
+          ],
+          "delta": -0.20814477034261497
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DMDODGA"
+          ],
+          "delta": -0.143568959107227
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.0593365828509812
+        },
+        {
+          "ligands": [
+            "T2EHDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.0025492305957470762
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "DMDODGA"
+          ],
+          "delta": 0.06457581123538797
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.26748135319359617
+        },
+        {
+          "ligands": [
+            "DMDPhDGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.21069400093836205
+        },
+        {
+          "ligands": [
+            "DMDODGA",
+            "DIBDODGA"
+          ],
+          "delta": 0.2029055419582082
+        },
+        {
+          "ligands": [
+            "DMDODGA",
+            "D2EHDODGA"
+          ],
+          "delta": 0.14611818970297408
+        },
+        {
+          "ligands": [
+            "DIBDODGA",
+            "D2EHDODGA"
+          ],
+          "delta": -0.056787352255234125
+        }
+      ]
+    }
+  ],
+  "limitations": "Same-source condition block as inherited from prior analysis; original conditions not independently reaudited here. No uncertainty estimates, contrasts dependent. All ligands DGA; no ether causal test. Centered leave-ligand uses target mean, not unanchored prediction. Units log10 D.",
+  "inputBlob": "b568fe097e4c10c0a979a540049e4111d7701bc1"
+}
