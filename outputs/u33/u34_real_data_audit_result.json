@@ -1,0 +1,103 @@
+{
+  "n": 34,
+  "excluded": 10,
+  "groups": [
+    {
+      "L": 0.1,
+      "I": 1.02,
+      "n": 5,
+      "apparentDeltaH_kJmol": -10.884522239985994,
+      "ratio_50_to_10": 0.5651803464924737
+    },
+    {
+      "L": 0.1,
+      "I": 3.05,
+      "n": 5,
+      "apparentDeltaH_kJmol": -4.599232173424015,
+      "ratio_50_to_10": 0.7881617533569996
+    },
+    {
+      "L": 0.2,
+      "I": 1.02,
+      "n": 5,
+      "apparentDeltaH_kJmol": -12.996753699291924,
+      "ratio_50_to_10": 0.49772341315744134
+    },
+    {
+      "L": 0.2,
+      "I": 3.05,
+      "n": 5,
+      "apparentDeltaH_kJmol": -5.104645970073363,
+      "ratio_50_to_10": 0.7623688601921448
+    }
+  ],
+  "flags": [
+    {
+      "row": 5,
+      "printed": 0.0099,
+      "computed": 0.007920792079207921
+    },
+    {
+      "row": 7,
+      "printed": 0.0079,
+      "computed": 0.006578947368421053
+    },
+    {
+      "row": 8,
+      "printed": 0.0066,
+      "computed": 0.005592105263157895
+    }
+  ],
+  "maxBalanceResidual": 0.0006000000000000029,
+  "baldwinMatched": [
+    {
+      "M": 0.005,
+      "rows": [
+        {
+          "metal": "Gd",
+          "W": 0.067
+        },
+        {
+          "metal": "Dy",
+          "W": 0.067
+        },
+        {
+          "metal": "Tm",
+          "W": 0.068
+        }
+      ]
+    },
+    {
+      "M": 0.009,
+      "rows": [
+        {
+          "metal": "Dy",
+          "W": 0.085
+        },
+        {
+          "metal": "Tm",
+          "W": 0.085
+        }
+      ]
+    },
+    {
+      "M": 0.014,
+      "rows": [
+        {
+          "metal": "Sm",
+          "W": 0.101
+        },
+        {
+          "metal": "Dy",
+          "W": 0.107
+        },
+        {
+          "metal": "Tm",
+          "W": 0.109
+        }
+      ]
+    }
+  ],
+  "tests": "PASS",
+  "limits": "Apparent temperature coefficient of acid distribution at fixed INITIAL acid, not equilibrium species enthalpy. Derived D and aqueous concentration not independent. No joint fit across incompatible sources; no experimental uncertainty inference. Baldwin exact rounded load comparison only; initial sodium fixed, equilibrium nitrate reported controlled."
+}
