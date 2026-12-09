@@ -1,7 +1,7 @@
 source,n_ligand_order,metals,ligands,acid,number_of_diluents,diluents,temperature_K
 Liu-Zhao-Harbin,14,La;Ce;Pr;Nd;Sm;Eu;Gd;Tb;Dy;Ho;Er;Tm;Yb;Lu,"LII (N,N-dimethyl-N'-dioctyl DGA)",HNO3 MISSING,1,40/60 n-octanol/kerosene,MISSING
-Mowafy-Alshammari-Mohamed,4,La;Pr;Nd;Dy,DiBD2DGA,HCl MISSING,1,75/25 n-dodecane/n-octanol,MISSING
+Mowafy-Alshammari-Mohamed,4,La;Pr;Nd;Dy,DiBD2DGA,HCl 2,1,75/25 n-dodecane/n-octanol,298.15
 Zhao-Harbin-CIAE,12,La;Pr;Eu;Tb;Er;Yb,DMDEHDGA (alpha branch);DMD2EHDGA (beta branch),HNO3 3,1,40/60 n-octanol/kerosene,MISSING
 Tokheim-Kelly-Nash,7,Eu,DHpyrDGA;DHpipDGA;DOpyrDGA;DOpipDGA;TODGA;DHmorDGA;DOmorDGA,HNO3 1.004,2,5% 1-octanol/n-dodecane;10% 1-octanol/n-dodecane,MISSING
 Ravi-DAE,3,Am,DHDODGA;D2DODGA;D3DODGA,HNO3 MISSING,1,n-dodecane (no modifier),MISSING
-Kajan-Florianova-Ekberg,46,Eu;Am,TODGA,HNO3 4,23,Hexane;2-Pentanol;Heptane;2-Hexanol;Octane;2-Heptanol;Nonane;2-Octanol;Decane;2-Nonanol;2-Decanol;1-Pentanol;1-Hexanol;1-Heptanol;1-Octanol;1-Nonanol;1-Decanol;2-Pentanone;2-Hexanone;2-Heptanone;2-Octanone;2-Nonanone;2-Decanone,MISSING;298
+Kajan-Florianova-Ekberg,46,Eu;Am,TODGA,HNO3 4,23,Hexane;2-Pentanol;Heptane;2-Hexanol;Octane;2-Heptanol;Nonane;2-Octanol;Decane;2-Nonanol;2-Decanol;1-Pentanol;1-Hexanol;1-Heptanol;1-Octanol;1-Nonanol;1-Decanol;2-Pentanone;2-Hexanone;2-Heptanone;2-Octanone;2-Nonanone;2-Decanone,298
