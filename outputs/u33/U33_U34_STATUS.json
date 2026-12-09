@@ -1,0 +1,53 @@
+{
+  "status": "PARTIAL_NOT_CLOSED",
+  "u331": "PARTIAL lineage",
+  "u332": "DESCRIPTIVE",
+  "u333": "rank audit done; nullspace basis pending",
+  "u334": "conditional theorem and counterexamples",
+  "u335": "BLOCKED original curves",
+  "u336": "synthetic recovery done",
+  "u337": "BLOCKED matched external domain",
+  "u338": "PARTIAL no gate change",
+  "u341": "conditional determinant identity tested",
+  "u342": "PARTIAL curvature stencil only; six-model comparison pending",
+  "u343": "four-parameter synthetic recovery; eight parameter and intervals pending",
+  "u344": "PARTIAL one-dimensional design only",
+  "u345": "BLOCKED original curves",
+  "u346": "NOT_TESTED power",
+  "u347": "BLOCKED independent matched data",
+  "u348": "PARTIAL no physical adjudication",
+  "grid": {
+    "out": [
+      {
+        "h": 0.1,
+        "xx": 0.21685435428415717,
+        "yy": -0.06793973497640769,
+        "xy": 0.2549272611071143,
+        "det": -0.07972093581412049
+      },
+      {
+        "h": 0.5,
+        "xx": 0.21490210513646257,
+        "yy": -0.06736549839695094,
+        "xy": 0.2490182835352146,
+        "det": -0.07648709295389629
+      },
+      {
+        "h": 1,
+        "xx": 0.20908835344231225,
+        "yy": -0.0655908375823282,
+        "xy": 0.2328274054097511,
+        "det": -0.06792288094082774
+      },
+      {
+        "h": 2,
+        "xx": 0.18948282619548384,
+        "yy": -0.05907072956450832,
+        "xy": 0.18962642179826483,
+        "det": -0.047151068627325605
+      }
+    ],
+    "tests": "PASS",
+    "limits": "one synthetic surface; finite difference bias; no experimental inference"
+  }
+}
