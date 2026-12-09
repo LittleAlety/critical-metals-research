@@ -1,0 +1,207 @@
+{
+  "examples": [
+    {
+      "name": "positive common factor",
+      "N": [
+        1,
+        5,
+        6
+      ],
+      "D": [
+        1,
+        7,
+        12
+      ],
+      "gcd": [
+        0.3333333333333333,
+        1
+      ],
+      "reducedN": [
+        3,
+        6
+      ],
+      "reducedD": [
+        3,
+        12
+      ],
+      "nonnegativeReduced": true,
+      "maxError": 1.1102230246251565e-16
+    },
+    {
+      "name": "reduced polynomial with negative coefficient",
+      "N": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "D": [
+        1,
+        1
+      ],
+      "gcd": [
+        1,
+        1
+      ],
+      "reducedN": [
+        1,
+        -1,
+        1
+      ],
+      "reducedD": [
+        1
+      ],
+      "nonnegativeReduced": false,
+      "maxError": 2.220446049250313e-16
+    }
+  ],
+  "generic": {
+    "ko": 2,
+    "ka": 4,
+    "h": 3,
+    "out": [
+      {
+        "name": "D only",
+        "n": 41,
+        "rank": 3,
+        "nullity": 2
+      },
+      {
+        "name": "D and its derivative",
+        "n": 82,
+        "rank": 3,
+        "nullity": 2
+      },
+      {
+        "name": "D plus one phase occupancy",
+        "n": 42,
+        "rank": 4,
+        "nullity": 1
+      },
+      {
+        "name": "D plus one calibrated phase partition",
+        "n": 42,
+        "rank": 4,
+        "nullity": 1
+      },
+      {
+        "name": "D plus occupancy and calibrated partition at one point",
+        "n": 43,
+        "rank": 5,
+        "nullity": 0
+      },
+      {
+        "name": "D plus phase occupancy across scan",
+        "n": 82,
+        "rank": 4,
+        "nullity": 1
+      },
+      {
+        "name": "D plus calibrated phase partition across scan",
+        "n": 82,
+        "rank": 5,
+        "nullity": 0
+      }
+    ]
+  },
+  "coincident": {
+    "ko": 4,
+    "ka": 4,
+    "h": 3,
+    "out": [
+      {
+        "name": "D only",
+        "n": 41,
+        "rank": 2,
+        "nullity": 3
+      },
+      {
+        "name": "D and its derivative",
+        "n": 82,
+        "rank": 2,
+        "nullity": 3
+      },
+      {
+        "name": "D plus one phase occupancy",
+        "n": 42,
+        "rank": 3,
+        "nullity": 2
+      },
+      {
+        "name": "D plus one calibrated phase partition",
+        "n": 42,
+        "rank": 3,
+        "nullity": 2
+      },
+      {
+        "name": "D plus occupancy and calibrated partition at one point",
+        "n": 43,
+        "rank": 4,
+        "nullity": 1
+      },
+      {
+        "name": "D plus phase occupancy across scan",
+        "n": 82,
+        "rank": 4,
+        "nullity": 1
+      },
+      {
+        "name": "D plus calibrated phase partition across scan",
+        "n": 82,
+        "rank": 5,
+        "nullity": 0
+      }
+    ]
+  },
+  "allCoincident": {
+    "ko": 4,
+    "ka": 4,
+    "h": 4,
+    "out": [
+      {
+        "name": "D only",
+        "n": 41,
+        "rank": 2,
+        "nullity": 3
+      },
+      {
+        "name": "D and its derivative",
+        "n": 82,
+        "rank": 2,
+        "nullity": 3
+      },
+      {
+        "name": "D plus one phase occupancy",
+        "n": 42,
+        "rank": 3,
+        "nullity": 2
+      },
+      {
+        "name": "D plus one calibrated phase partition",
+        "n": 42,
+        "rank": 3,
+        "nullity": 2
+      },
+      {
+        "name": "D plus occupancy and calibrated partition at one point",
+        "n": 43,
+        "rank": 4,
+        "nullity": 1
+      },
+      {
+        "name": "D plus phase occupancy across scan",
+        "n": 82,
+        "rank": 3,
+        "nullity": 2
+      },
+      {
+        "name": "D plus calibrated phase partition across scan",
+        "n": 82,
+        "rank": 4,
+        "nullity": 1
+      }
+    ]
+  },
+  "tests": "PASS",
+  "limits": "Univariate integer exponents and chosen small integer coefficients; floating-point polynomial division with residual tolerance, not general symbolic reduction. Jacobian ranks at fixed synthetic parameters, not global identifiability. Phase occupancy is an idealized derivative of a phase partition with respect to log free activity, not automatically measured acid uptake or spectroscopy; calibrated absolute phase partition requires an independent reference. Equal factors may be representational only. No physical data."
+}
