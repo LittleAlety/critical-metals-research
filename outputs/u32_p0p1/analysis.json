@@ -96,7 +96,24 @@
       "polar_mean": 0.4338889,
       "polar_minus_alkane": 0.4138889,
       "uncertainty": "Table 3 caption: ± values are two standard deviations",
-      "confound": "TODGA concentration ranges differ by diluent family; no causal diluent-only interpretation or pooled p-value"
+      "confound": "TODGA concentration ranges differ by diluent family; no causal diluent-only interpretation or pooled p-value",
+      "common_support": {
+        "alkane_concentrations_mmol_L": [
+          1,
+          2,
+          5
+        ],
+        "polar_concentrations_mmol_L": [
+          5,
+          20,
+          40
+        ],
+        "intersection_mmol_L": [
+          5
+        ],
+        "common_interval": false,
+        "common_range_refit": "NOT POSSIBLE from published Table 3 slopes alone; requires raw D points at >=2 shared concentrations"
+      }
     },
     "mowafy2021": {
       "LaPrNd_mean_n": 2.1366667,
@@ -211,5 +228,68 @@
     "11 Kajan diluents",
     "exact permutation p<0.01",
     "acid_order separated from ligand_order"
-  ]
+  ],
+  "p1_20261209": {
+    "source_blob_sha_before_p1": "50054fdcae6d771ae26244780337b409fd340e06",
+    "new_source_links": {
+      "kajan2021": "https://doi.org/10.1039/D1RA07534A",
+      "zhao2025": "https://doi.org/10.1016/j.net.2024.103379",
+      "liu2020_candidate": "https://doi.org/10.1007/s10967-020-07242-1"
+    },
+    "dataset": {
+      "total_records": 92,
+      "ligand_order_records": 86,
+      "acid_order_records": 6
+    },
+    "identifiability": {
+      "rows": 86,
+      "full_main_effects": {
+        "columns": 66,
+        "rank": 51,
+        "nullity": 15
+      },
+      "source_metal_ligand": {
+        "columns": 33,
+        "rank": 29,
+        "nullity": 4
+      },
+      "source_metal_ligand_acid_acidM_diluent": {
+        "columns": 64,
+        "rank": 51,
+        "nullity": 13
+      }
+    },
+    "kajan_common_support": {
+      "alkanes_mmol_L": [
+        1,
+        2,
+        5
+      ],
+      "polar_mmol_L": [
+        5,
+        20,
+        40
+      ],
+      "intersection_mmol_L": [
+        5
+      ],
+      "common_interval": false,
+      "refit_possible_from_table3_slopes": false
+    },
+    "zhao2025": {
+      "rows": 12,
+      "status": "QUARANTINED",
+      "conflict": "condition record lists [L]=0.02 M while rows are classified ligand_order; Fig6 axis not yet verified from original PDF"
+    },
+    "cross_source_validation": {
+      "priority_candidate_doi": "10.1007/s10967-020-07242-1",
+      "status": "candidate; numeric Ln-specific slope table not yet recovered; same author group as Liu2022"
+    },
+    "limits": [
+      "Rank calculation is structural and not a fit statistic.",
+      "Kajan family differences are range-conditional, not causal diluent-only effects.",
+      "Zhao 2025 values remain quarantined.",
+      "No independent external validation set yet."
+    ]
+  }
 }
