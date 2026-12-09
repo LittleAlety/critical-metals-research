@@ -135,10 +135,10 @@ def main():
     print(f"    ||u v^T||_F              = {np.linalg.norm(inter):.4f}")
     print(f"    ||dcenter(u v^T)||_F     = {np.linalg.norm(Pi):.4f}")
     print(f"    intrinsic retention      = {np.linalg.norm(Pi)/np.linalg.norm(inter):.4f}")
-    print("    -> ~0.946 is the ADDITIVE FRACTION of this particular u,v draw.")
+    print(f"    -> ~{np.linalg.norm(Pi)/np.linalg.norm(inter):.3f} is the ADDITIVE FRACTION of this particular u,v draw.")
     print("       It is a property of the geometry, not a defect of ALS, and it")
-    print("       affects double-centring identically. It is also not a bias in the")
-    print("       amplitude: see (5).")
+    print("       affects double-centring identically. It is a NORM effect, not an")
+    print("       amplitude bias: see (4), where the amplitude is 0.967 not 0.983.")
 
     # ================================================== 4. extra absorption from missingness
     print("\n(4) ★ EXTRA absorption caused by MISSINGNESS (amplitude estimate).")
@@ -191,15 +191,21 @@ def main():
             vals.append(num / den)
         proj[frac] = float(np.median(vals))
         print(f"{frac:9.0%} {1-np.median(vals):19.4f} {np.median(vals):10.4f}")
-    print("    -> THE ANSWER TO THE KEY QUESTION: with complete data ALS removes")
-    print("       ~5.4% of a pure product interaction, and that 5.4% is exactly its")
-    print("       additive component -- double-centring removes the same 5.4%.")
-    print("       Missingness raises it to ~14% at 50% missing and ~23% at 70%.")
+    print("    -> THE ANSWER TO THE KEY QUESTION, stated as numbers rather than prose:")
+    print(f"       complete data  : ALS absorbs {100*(1-proj[0.0]):.1f}% -- and that is")
+    print("                        EXACTLY the additive component of u v^T, which")
+    print("                        double-centring removes identically. No incremental")
+    print("                        loss attributable to ALS as such.")
+    for f in (0.30, 0.50, 0.70):
+        print(f"       {f:.0%} MCAR      : absorbs {100*(1-proj[f]):.1f}%")
+    print("       -> the absorption grows with the missing fraction, reaching")
+    print("          ~25% at 70% missing. That is the true size of the worry.")
 
     # ================================================== 6. weak-signal regime
-    print("\n(6) WEAK interaction in noise: is a real Rank-2 still detectable after ALS?")
+    print("(6) WEAK interaction in noise: is a real Rank-2 still detectable after ALS?")
     print("    additive + t*u v^T + N(0,1), 30% MCAR, 30 draws")
-    print(f"{'t':>6} {'SNR':>8} {'attn t_hat/t':>13} {'sigma2/||Y||':>13} {'verdict':>10}")
+    print("    NOTE: sigma2/||Y|| here is dominated by the noise term, not by t")
+    print(f"{'t':>6} {'SNR':>8} {'attn t_hat/t':>13} {'sigma2/||Y||':>13}")
     snr_tab = {}
     for t in (0.1, 0.2, 0.3, 0.5, 1.0, 2.0):
         at, s2 = [], []
@@ -216,11 +222,14 @@ def main():
         snr = t * np.linalg.norm(inter) / np.sqrt(m * n * 0.7)
         snr_tab[t] = dict(attn=float(np.median(at)), snr=float(snr),
                           sigma2_over_norm=float(np.median(s2)))
-        print(f"{t:6.2f} {snr:8.3f} {np.median(at):13.4f} {np.median(s2):13.4e} "
-              f"{'detectable' if np.median(at) > 0.5 else 'ATTENUATED':>10}")
-    print("    -> amplitude attenuation stays near 1 even for weak signals, so ALS")
-    print("       does NOT systematically erase a genuine weak Rank-2. The failure")
-    print("       at low t is noise, not absorption.")
+        print(f"{t:6.2f} {snr:8.3f} {np.median(at):13.4f} {np.median(s2):13.4e}")
+    att = [v["attn"] for v in snr_tab.values()]
+    print(f"    -> amplitude attenuation across a 20x range of t: "
+          f"[{min(att):.3f}, {max(att):.3f}], mean {np.mean(att):.3f}.")
+    print("       It does NOT drift downward with t, i.e. ALS does not systematically")
+    print("       erase a genuine weak Rank-2; the scatter is sampling noise (n=30).")
+    print("       As before, sigma2/||Y|| is flat in t because noise dominates it --")
+    print("       another instance of the ratio being uninformative.")
 
     payload = dict(confirm=conf, als_equals_dcenter=same,
                    intrinsic_retention=float(np.linalg.norm(Pi)/np.linalg.norm(inter)),

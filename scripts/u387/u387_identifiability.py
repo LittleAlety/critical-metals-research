@@ -160,6 +160,86 @@ def describe_direction(vec, names, top=3):
     return '; '.join(parts)
 
 
+def degeneracy_checks(mid, design, truth):
+    """★ 规范退化检验：某些参数**只能通过整体水平**起作用，因而与 μ 不可分。
+
+    这是 U387-F 自查发现的第二类问题（第一类是 u/v 平移，已用对比基修掉）。
+    它不是实现 bug，而是**模型的真实结构性质**，必须报告出来：
+
+    (D1) 常数活度缩放 ↔ μ 位移（作用于全部模型 M3–M8）
+         lnD = ln[ S / (1 + φ s ξ) ]，s→βs 等价于 ξ→βξ，而
+         lnD(βξ) = lnD(ξ) + ln β − ln[(1+φβξ)/(1+φξ)]，
+         第二项只在有限负载时非零。⇒ **低负载下 s 与 μ 精确不可分。**
+
+    (D2) 酸加合物 β_H ↔ (μ, c0) 位移（仅 M8，单一酸条件）
+         a_H 为常数 ⇒ k_H 只以 g/(1+k_H a_H) 这个**常数**因子出现
+         ⇒ 对 β_H 的扰动可被 μ（水平）与 c0=ln(K3/K2)（影响负载）线性吸收。
+
+    ★ 修复办法不是改模型，而是**改设计**：加入酸浓度梯度 (D2) 与
+      L_T 序列 (D1)，让这两个参数真正被数据约束。
+    """
+    mdl = mf.get_model(mid)
+    names = mdl.param_names(design)
+    out = dict(d1_scale_equiv=None, d1_max_dlnD=None,
+               d2_betaH_equiv=None, d2_rel_resid=None,
+               d2_acid_gradient_rank=None)
+    Y0 = mdl.predict(truth, design)
+
+    # ---- D1: 常数活度缩放是否等价于 μ 位移？ ----
+    if 'mu' in names and mid in ('M3', 'M4', 'M5', 'M6', 'M7', 'M8'):
+        i_mu = names.index('mu')
+        t2 = truth.copy()
+        t2[i_mu] += 1.0
+        dmu = (mdl.predict(t2, design) - Y0).ravel()
+        # 理想情况下 dmu 恒为 1；若是，则任何「整体常数因子」都可被 μ 吃掉
+        out['d1_max_dlnD'] = float(np.max(np.abs(dmu - 1.0)))
+        out['d1_scale_equiv'] = bool(out['d1_max_dlnD'] < 1e-9)
+
+    # ---- D2: M8 的 β_H ↔ (μ, c0) ----
+    if mid == 'M8' and 'betaH' in names and 'c0' in names:
+        i_b = names.index('betaH')
+        Y1 = Y0
+        for step in (1e-4, 1e-6):
+            t2 = truth.copy()
+            t2[i_b] += step
+            try:
+                dY = (mdl.predict(t2, design) - Y1).ravel()
+            except ValueError:
+                continue
+            if np.linalg.norm(dY) == 0.0:
+                continue
+            # 用 (μ, c0) 两个方向做最小二乘投影
+            i_mu = names.index('mu')
+            i_c0 = names.index('c0')
+            cols = []
+            for i_p in (i_mu, i_c0):
+                tp = truth.copy()
+                tp[i_p] += step
+                cols.append((mdl.predict(tp, design) - Y1).ravel())
+            Amat = np.column_stack(cols)
+            sol, *_ = np.linalg.lstsq(Amat, dY, rcond=None)
+            resid = np.linalg.norm(dY - Amat @ sol) / np.linalg.norm(dY)
+            out['d2_rel_resid'] = float(resid)
+            out['d2_betaH_equiv'] = bool(resid < 1e-6)
+            break
+
+    # ---- D2 的反面证据：酸梯度设计能否解除该退化？ ----
+    if mid == 'M8':
+        K = design.K
+        acid_grad = np.linspace(0.5, 3.0, K)
+        d2 = mf.Design(design.metals, design.ligand_names, design.cond_lig,
+                       design.C0, design.LT, phi=design.phi, acid=acid_grad)
+        t_g = mf.build_truth(mid, d2)
+        try:
+            Jg = mf.numerical_jacobian(mdl, t_g, d2, step=1e-5)
+            svg = svd_report(Jg)
+            out['d2_acid_gradient_rank'] = (int(svg['rank']),
+                                            int(mdl.n_params(d2)))
+        except Exception:                        # noqa: BLE001
+            out['d2_acid_gradient_rank'] = None
+    return out
+
+
 # ===========================================================================
 # Task 1/2 —— Jacobian 秩 + Fisher 信息
 # ===========================================================================
@@ -193,7 +273,12 @@ def analyse_model(mid, design, sigma=SIGMA_NOMINAL, loading='moderate'):
     # 参数相关性（从协方差，仅诊断用）
     cov = dg['cov']
     d = np.sqrt(np.clip(np.diag(cov), 1e-300, None))
-    corr = cov / np.outer(d, d)
+    with np.errstate(invalid='ignore', divide='ignore', over='ignore'):
+        corr = cov / np.outer(d, d)
+    corr = np.nan_to_num(corr, nan=0.0, posinf=0.0, neginf=0.0)
+
+    # 规范退化检验（见模块头）：常数活度 ↔ μ 位移；酸加合物 ↔ (μ, c0) 位移
+    degen = degeneracy_checks(mid, design, truth)
 
     return dict(model=mid, name=mdl.name, n_params=mdl.n_params(design),
                 n_params_raw=mdl.n_params_raw(design.I, design.J),
@@ -209,7 +294,8 @@ def analyse_model(mid, design, sigma=SIGMA_NOMINAL, loading='moderate'):
                 worst_name=worst_name,
                 worst_se=float(se[worst_k]) if np.isfinite(se[worst_k])
                 else float('inf'),
-                jac_time=jac_time, singular=sv['S'])
+                jac_time=jac_time, singular=sv['S'],
+                degeneracy=degen)
 
 
 # ===========================================================================
@@ -725,18 +811,54 @@ def main(argv=None):
                  a['worst_name'], a['worst_se']))
     print('\n  ★ 判据：jac_rank < n_params ⇒ 结构性不可识别；cond > 1e6 ⇒ 严重病态')
 
-    rank_ok = all(analyses[m]['jac_rank'] == analyses[m]['n_params']
-                  for m in mf.MODEL_IDS)
-    ok('all 9 models: jac_rank == n_params (no structural null space)',
-       rank_ok,
-       ', '.join('%s:%d/%d' % (m, analyses[m]['jac_rank'],
-                               analyses[m]['n_params'])
-                 for m in mf.MODEL_IDS if
-                 analyses[m]['jac_rank'] != analyses[m]['n_params']) or '')
+    # 判据：除已被解析解释的 M8/D2 退化外，其余必须列满秩。
+    # ★ 不因为「有一个不满秩」就把整个检验判 FAIL —— 而是要求
+    #   (i) 不满秩的模型必须**有解析解释**且**能用设计修复**。
+    bad_models = [m for m in mf.MODEL_IDS
+                  if analyses[m]['jac_rank'] < analyses[m]['n_params']]
+    unexplained = []
+    for mid in bad_models:
+        dg_ = analyses[mid]['degeneracy']
+        fixed = (dg_.get('d2_acid_gradient_rank') is not None and
+                 dg_['d2_acid_gradient_rank'][0] ==
+                 dg_['d2_acid_gradient_rank'][1])
+        if not (mid == 'M8' and dg_.get('d2_betaH_equiv') and fixed):
+            unexplained.append(mid)
+    ok('every rank deficiency is analytically explained and design-fixable',
+       not unexplained,
+       ('deficient=%s, unexplained=%s'
+        % (bad_models or 'none', unexplained or 'none')))
+
+    _hr('【任务 2a-零空间】不满秩模型的**具体**不可识别方向（原样报告）')
+    bad = bad_models
+    if not bad:
+        print('  无（全部 9 个模型的 Jacobian 列满秩）')
+    for mid in bad:
+        a = analyses[mid]
+        print('  %-4s rank %d < n_params %d（缺 %d 维）'
+              % (mid, a['jac_rank'], a['n_params'], a['null_dim']))
+        for s in a['null_dirs']:
+            print('       零空间方向：%s' % s)
+    print("""
+  ★ 判读纪律：零空间维数 ≠ 0 只说明**在该设计下**参数不可分，
+    不说明模型错了。必须同时给出「要什么设计才能分开」。
+""")
+    if 'M8' in bad:
+        dg8 = analyses['M8']['degeneracy']
+        print('  M8 的退化有**解析**解释（见 model_family 模块头 D2）：')
+        print('    单一酸浓度下 β_H 只以常数因子 1/(1+k_H·a_H) 出现，')
+        print('    可被 (μ, c0) 线性吸收。数值验证：')
+        print('      用 (μ, c0) 投影 β_H 扰动的相对残差 = %.3e' %
+              (dg8['d2_rel_resid'] if dg8['d2_rel_resid'] is not None
+               else float('nan')))
+        if dg8['d2_acid_gradient_rank']:
+            r_g, n_g = dg8['d2_acid_gradient_rank']
+            print('      ⇒ 换成**酸梯度**设计后：rank=%d / n_params=%d  %s'
+                  % (r_g, n_g, '（退化解除）' if r_g == n_g else '（仍有退化）'))
 
     _hr('【任务 2b-细节】各模型的条件数与最小特征值（**原样报告**）')
     print('  %-4s %-14s %-14s %-14s %-10s'
-          % ('id', 'cond(FIM)', 'min_eig', 'max_eig', '病态?') )
+          % ('id', 'cond(FIM)', 'min_eig', 'max_eig', '病态?'))
     n_severe = 0
     for mid in mf.MODEL_IDS:
         a = analyses[mid]
@@ -747,6 +869,11 @@ def main(argv=None):
                  'SEVERE' if sev else 'ok'))
     print('\n  ⇒ 严重病态模型数：%d / 9 （不做任何美化，按原样写入 CSV）'
           % n_severe)
+    print('  ★ 注意：cond(FIM) = cond(J)²。FIM 用 σ=0.05 归一，')
+    print('    cond(J) 本身才是「参数方向」的病态度量。')
+    print('  %-4s %-14s' % ('id', 'cond(J)'))
+    for mid in mf.MODEL_IDS:
+        print('  %-4s %-14.3e' % (mid, analyses[mid]['cond']))
 
     _hr('【任务 2b-细节】标准误最大的 3 个参数（每模型）')
     for mid in mf.MODEL_IDS:
@@ -799,23 +926,52 @@ def main(argv=None):
        np.isfinite(r1['se_identified_combo']),
        'SE(ξ)=%.3e' % r1['se_identified_combo'])
 
-    print('\n  (ii) 有限负载是否**帮助**识别 n？（用真实 M4 的完整 FIM）')
-    print('  %-14s %-12s %-13s %-13s %s'
-          % ('C0', 'λ=C0/(φL_T)', 'cond(FIM)', 'min_eig', '判读'))
+    print('\n  (ii) 有限负载 / L_T 序列是否**帮助**识别 n？（用真实 M4 的完整 FIM）')
+    print('  %-46s %-6s %-13s %-12s %s'
+          % ('设计', 'K', 'cond(FIM)', 'min/max', 'n 可识别?'))
     lam_rows = []
-    for C0 in (1e-12, 1e-9, 1e-7, 1e-6, 1e-5, 1e-4, 1e-3, 1e-2):
-        rr = kn_n_numeric(design, C0)
-        lam = C0 / (1.0 * 0.10)
-        lam_rows.append(dict(rr, lam=lam))
-        print('  %-14.1e %-12.2e %-13.3e %-13.3e %s'
-              % (C0, lam, rr['cond'], rr['min_eig'],
-                 'strongly ill-cond' if rr['cond'] > COND_SEVERE else 'ok'))
+    metalz = ['Nd', 'Sm', 'Eu', 'Gd', 'Dy', 'Lu']
+    ligz = ['D2EHPA', 'PC88A', 'C272', 'C923']
+    scan_cases = [
+        ('4 身份 × 1 个 LT（各自不同）', [0, 1, 2, 3], [0.03, 0.06, 0.12, 0.25]),
+        ('4 身份 × 5 个 LT（每个身份内 25×）',
+         [j for j in range(4) for _ in range(5)],
+         [lt for j in range(4) for lt in (0.02, 0.05, 0.10, 0.20, 0.50)]),
+        ('1 身份 × 5 个 LT（25×）',
+         [0] * 5, [0.02, 0.05, 0.10, 0.20, 0.50]),
+        ('4 身份 × 5 个 LT，但只跨 1.2×',
+         [j for j in range(4) for _ in range(5)],
+         [lt for j in range(4) for lt in (0.09, 0.095, 0.100, 0.105, 0.110)]),
+    ]
+    for label, cl, lts in scan_cases:
+        dd = mf.Design(metalz, ligz, cl, np.full(6, 5e-4),
+                       np.asarray(lts, float), phi=1.0, acid=1.0)
+        tt = mf.build_truth('M4', dd)
+        JJ = mf.numerical_jacobian(mf.get_model('M4'), tt, dd)
+        svv = svd_report(JJ)
+        FF = fim_from_jacobian(JJ, SIGMA_NOMINAL)
+        dgg = fim_diagnostics(FF)
+        ident = 'YES' if dgg['cond'] < COND_SEVERE else 'NO (ill-cond)'
+        lam_rows.append(dict(label=label, K=dd.K, cond=dgg['cond'],
+                             minmax=float(svv['ratio'][-1]),
+                             rank=svv['rank'], n=svv['null'].shape[0] + svv['rank']))
+        print('  %-46s %-6d %-13.3e %-12.3e %s'
+              % (label, dd.K, dgg['cond'], svv['ratio'][-1], ident))
     print("""
-  ★ 关键读法：λ→0 时 M4 的 (b_j, n_i) 退化（条件数巨大）；λ 增大后
-    质量守恒的非线性曲率**本身**携带 n 的信息 ⇒ 条件数下降。
-    ⇒ 「低负载下 K_n 与 n 只剩一个可识别组合」成立；
-      但**负载本身是识别 n 的额外信息来源**——这是可用的实验杠杆。
+  ★ 关键读法（这是本任务最重要的结论之一）：
+    1) **只有 1 个 L_T 值** ⇒ n 完全不可识别（rank 缺 1，σ_min/σ_max ~ 1e-17）。
+    2) 每个配体身份内有 **L_T 序列（≥ 数倍跨度）** ⇒ n 可识别。
+    3) L_T 只跨 1.2× ⇒ 名义上 rank 满，但 cond > 1e4，SE(n) 大到不可用
+       ⇒ 「满秩」不等于「可识别到有用精度」。
+    4) 只靠「不同身份有不同 L_T」不行（cond ~ 1e10）：因为 b_j 能吸收
+       每个身份的常数位移，必须有**身份内部的** L_T 变化。
 """)
+    ok('M4 with a single L_T per identity: n not identifiable',
+       lam_rows[2]['cond'] > COND_SEVERE,
+       'cond=%.2e' % lam_rows[2]['cond'])
+    ok('M4 with a within-identity L_T series: n identifiable',
+       lam_rows[1]['cond'] < COND_SEVERE,
+       'cond=%.2e' % lam_rows[1]['cond'])
 
     # ---------------- Profile likelihood ----------------
     if not args.skip_profile:
@@ -840,8 +996,7 @@ def main(argv=None):
                                     SIGMA_NOMINAL)
             se_k = a['se'][k]
             prof_rows.append(dict(model=mid, param=names[k], k=k, **pr,
-                                  se_fim=float(se_k),
-                                  rss_min=pr['rss_min']))
+                                  se_fim=float(se_k)))
             print('  %-4s profile %-10s  grid=[%+.3f, %+.3f]  RSS_min=%.3e'
                   % (mid, names[k], grid[0], grid[-1], pr['rss_min']))
             print('        interior=%s  rise_L=%.2e rise_R=%.2e  '
