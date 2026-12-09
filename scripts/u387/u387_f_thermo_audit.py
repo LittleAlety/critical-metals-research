@@ -35,6 +35,109 @@ T = 298.15
 
 
 # ---------------------------------------------------------------------------
+# 约束 1：化学势平衡（μ_org = μ_aq，逐物种）
+# ---------------------------------------------------------------------------
+def check_chemical_potential():
+    """化学势平衡的**模型内**等价形式。
+
+    对物种 M_n：μ = μ° + RT ln a。平衡时 μ_org = μ_aq。
+    在 1 M 理想标准态 + 活度并入条件常数 K′ 的约定下，这等价于
+        a_org / a_aq = K′_n
+    即 **C_{M,n} / C_{M,aq} = K_{M,n} · L_f^n**（活度按 a = c/c° 近似）。
+    本检查直接验证求解器返回的各物种浓度是否满足该式 —— 若不满足，
+    说明求解器内部化学势未平衡，多金属竞争解无热力学意义。
+    """
+    print('=' * 96)
+    print('【约束 1】化学势平衡 —— μ_org = μ_aq（逐物种，模型内等价形式）')
+    print('=' * 96)
+    print('  等价判据：C_{M,n} / C_{M,aq} = K_{M,n} · L_f^n')
+    print('  （1 M 理想标准态 + 活度并入 K′ ⇒ a = c/c°）\n')
+
+    RNG = np.random.RandomState(20261209)
+    worst = 0.0
+    worst_desc = ''
+    checked = 0
+    bad = 0
+    for _ in range(200):
+        m = RNG.randint(1, cp.MAX_METALS + 1)
+        Ks, ns = [], []
+        for _ in range(m):
+            k = RNG.randint(1, cp.MAX_SPECIES + 1)
+            nvals = np.sort(RNG.choice([1.0, 2.0, 3.0, 4.0], k, replace=False))
+            Ks.append(10.0 ** RNG.uniform(-6, 6, k))
+            ns.append(nvals)
+        C0s = 10.0 ** RNG.uniform(-6, -1, m)
+        LT = 10.0 ** RNG.uniform(-3, np.log10(2.0))
+        phi = 10.0 ** RNG.uniform(-1, 1)
+        s = cp.solve_competition(Ks, ns, C0s, LT, phi=phi)
+        Lf = s['Lf']
+        for mt in s['metals']:
+            if mt['Caq'] <= 0.0:
+                continue
+            for sp in mt['species']:
+                if sp['C'] <= 0.0:
+                    continue
+                # 实测比值
+                ratio = sp['C'] / mt['Caq']
+                # 化学势平衡要求的比值
+                pred = sp['K'] * Lf ** sp['n']
+                checked += 1
+                rel = abs(ratio - pred) / max(abs(pred), 1e-300)
+                if rel > worst:
+                    worst = rel
+                    worst_desc = 'n=%g K=%.3g Lf=%.3e' % (sp['n'], sp['K'], Lf)
+                if rel > 1e-12:
+                    bad += 1
+    print('  检查的物种数 = %d，违反数 = %d' % (checked, bad))
+    print('  最差相对偏差 = %.3e  (%s)' % (worst, worst_desc))
+    ok_model = (bad == 0)
+
+    print('\n  ★ 局限：这是**模型内**一致性，不是对真实体系的证明。')
+    print('    活度按 a = c/c° 近似，而 3 M 介质 γ± 显著偏离 1；')
+    print('    故真实体系的化学势平衡 NOT_VERIFIABLE。')
+    print('  ⇒ 判定：模型内 %s／真实体系 NOT_VERIFIABLE'
+          % ('PASS' if ok_model else '**FAIL**'))
+    return ok_model
+
+
+# ---------------------------------------------------------------------------
+# 约束 2：质量守恒
+# ---------------------------------------------------------------------------
+def check_mass_conservation():
+    print('\n' + '=' * 96)
+    print('【约束 2】质量守恒 —— 总配体 + 逐金属')
+    print('=' * 96)
+    RNG = np.random.RandomState(20261209)
+    worst_lig = 0.0
+    worst_metal = 0.0
+    n_cases = 0
+    for _ in range(500):
+        m = RNG.randint(1, cp.MAX_METALS + 1)
+        Ks, ns = [], []
+        for _ in range(m):
+            k = RNG.randint(1, cp.MAX_SPECIES + 1)
+            nvals = np.sort(RNG.choice([1.0, 2.0, 3.0, 4.0], k, replace=False))
+            Ks.append(10.0 ** RNG.uniform(-6, 6, k))
+            ns.append(nvals)
+        C0s = 10.0 ** RNG.uniform(-6, -1, m)
+        LT = 10.0 ** RNG.uniform(-3, np.log10(2.0))
+        phi = 10.0 ** RNG.uniform(-1, 1)
+        s = cp.solve_competition(Ks, ns, C0s, LT, phi=phi)
+        n_cases += 1
+        lig = sum(mt['ligand_consumed'] for mt in s['metals'])
+        worst_lig = max(worst_lig, abs(s['Lf'] + lig - LT) / LT)
+        for b in cp.per_metal_balance(s):
+            worst_metal = max(worst_metal, b['rel_error'])
+    print('  案例数 = %d' % n_cases)
+    print('  总配体守恒最差归一化残差 = %.3e  (判据 %.1e)'
+          % (worst_lig, cp.RESIDUAL_ACCEPT))
+    print('  逐金属守恒最差相对误差 = %.3e' % worst_metal)
+    ok = (worst_lig <= cp.RESIDUAL_ACCEPT) and (worst_metal <= 1e-14)
+    print('  ⇒ 质量守恒：%s' % ('PASS' if ok else '**FAIL**'))
+    return ok
+
+
+# ---------------------------------------------------------------------------
 # 约束 3：电荷守恒（独立按化学式重算，不信任 CSV 的 lhs_charge 列）
 # ---------------------------------------------------------------------------
 # 每条反应按「净电荷」重算：(阳离子电荷, 阴离子个数与电荷)
