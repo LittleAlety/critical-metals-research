@@ -26,16 +26,30 @@ __all__ = ['algebraic_rank', 'numerical_rank', 'effective_rank_ratio',
 
 
 def algebraic_rank(M, tol=None):
-    """代数秩（numpy 默认容差）—— 仅作参考，**不得单独使用**"""
+    """代数秩（numpy 默认容差）—— 仅作参考，**不得单独使用**
+
+    ★ 含缺失时返回 None：带 NaN 的矩阵其"代数秩"没有良定义，
+      返回任何数字都是编造。（U387-D 发现：直接对含 NaN 矩阵做 SVD 会
+      抛 LinAlgError 或给出无意义结果。）
+    """
     M = np.asarray(M, dtype=float)
+    if M.size == 0:
+        return 0
+    if not np.all(np.isfinite(M)):
+        return None
     return int(np.linalg.matrix_rank(M, tol=tol))
 
 
 def numerical_rank(M, ratio_tol=1e-10):
-    """数值秩：谱比 sigma_i/sigma_0 > ratio_tol（预注册判据）"""
+    """数值秩：谱比 sigma_i/sigma_0 > ratio_tol（预注册判据）
+
+    ★ 含缺失时返回 None（同 algebraic_rank）。
+    """
     M = np.asarray(M, dtype=float)
     if M.size == 0:
         return 0
+    if not np.all(np.isfinite(M)):
+        return None
     s = np.linalg.svd(M, compute_uv=False)
     if s[0] <= 0:
         return 0
@@ -51,8 +65,11 @@ def effective_rank_entropy(M):
     """有效秩（熵法）：exp(-sum p_i ln p_i)，p_i = s_i^2/sum s^2。
 
     ★ 这是 Roy & Vetterli 意义下的"有效维数"，连续取值，**不等价于整数秩**。
+    ★ 含缺失时返回 None。
     """
     M = np.asarray(M, dtype=float)
+    if not np.all(np.isfinite(M)):
+        return None
     s = np.linalg.svd(M, compute_uv=False)
     e = s ** 2
     tot = e.sum()
@@ -80,23 +97,21 @@ def center_rows_cols(Y, row_mask=None, col_mask=None):
         col_mask = np.asarray(col_mask, bool) & ~np.isnan(Y)
 
     W = np.zeros_like(Y)
-    W[row_mask] = 1.0
-    # 掩码下的行列均值
+    W[row_mask & ~np.isnan(Y)] = 1.0
+    # ★ 必须先把缺失填 0 再乘掩码：NaN*0 = NaN，会污染所有均值。
+    Yz = np.where(W > 0, Y, 0.0)
     with np.errstate(invalid='ignore', divide='ignore'):
-        row_mean = np.where(W.sum(axis=1, keepdims=True) > 0,
-                            (Y * W).sum(axis=1, keepdims=True) /
-                            np.maximum(W.sum(axis=1, keepdims=True), 1),
-                            0.0)
-        col_mean = np.where(W.sum(axis=0, keepdims=True) > 0,
-                            (Y * W).sum(axis=0, keepdims=True) /
-                            np.maximum(W.sum(axis=0, keepdims=True), 1),
-                            0.0)
-    R = (Y - row_mean) * W
-    R = (R - col_mean) * W
-    # 可选：修正双重扣减
-    tot = (Y * W).sum() / max(W.sum(), 1)
-    R = (R + tot) * W
-    R[W == 0] = 0.0
+        nr = W.sum(axis=1, keepdims=True)
+        nc = W.sum(axis=0, keepdims=True)
+        row_mean = np.where(nr > 0, (Yz * W).sum(axis=1, keepdims=True)
+                            / np.maximum(nr, 1), 0.0)
+        col_mean = np.where(nc > 0, (Yz * W).sum(axis=0, keepdims=True)
+                            / np.maximum(nc, 1), 0.0)
+    tot = float((Yz * W).sum() / max(W.sum(), 1.0))
+    R = (Yz - row_mean - col_mean + tot) * W
+    # ★ 掩码外置 0，并清除任何残余非有限值（NaN 不得进入 SVD）
+    R = np.where(W > 0, R, 0.0)
+    R = np.nan_to_num(R, nan=0.0, posinf=0.0, neginf=0.0)
     return R
 
 
@@ -119,12 +134,14 @@ def rank_report(Y, ratio_tol=1e-10):
     I = interaction_matrix_masked(Y)
     s = np.linalg.svd(I, compute_uv=False) if I.size else np.array([0.0])
     return dict(
+        # ★ 原始矩阵含缺失时，其代数/数值秩无良定义，返回 None（不编造）
         algebraic_rank_raw=algebraic_rank(Y),
         numerical_rank_raw=numerical_rank(Y, ratio_tol),
         algebraic_rank_interaction=algebraic_rank(I),
         numerical_rank_interaction=numerical_rank(I, ratio_tol),
         effective_rank_ratio=effective_rank_ratio(I),
         effective_rank_entropy=effective_rank_entropy(I),
+        n_observed=int(np.sum(np.isfinite(Y))),
         singular_values=[float(x) for x in s],
         sigma2_over_sigma1=(float(s[1] / s[0]) if len(s) > 1 and s[0] > 0
                             else 0.0),

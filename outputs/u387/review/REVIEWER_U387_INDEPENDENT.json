@@ -2,34 +2,51 @@
   "cases": [
     {
       "id": "A",
-      "lambda_nominal": 0.0001,
       "phi": 1.0,
-      "C0_per_column": [
-        2.0000000000000003e-06,
-        5e-06,
-        1e-05
-      ],
       "LT": [
         0.02,
         0.05,
         0.1
       ],
-      "lnK": [
-        -4.605170185988091,
-        0.0,
-        4.605170185988092,
-        9.210340371976184
+      "C0_per_column": [
+        2.0000000000000003e-06,
+        5e-06,
+        1e-05
       ],
-      "n": [
-        2.0,
-        2.0,
-        2.0,
-        2.0
-      ],
-      "sigma1": 0.00010710106321380164,
-      "sigma2": 2.6582186734894787e-05,
       "sigma2_over_sigma1": 0.24819722547319453,
+      "sigma2_over_sigma1_narrow_control": 0.003733514763874353,
+      "sigma2": 2.6582186734894787e-05,
+      "sigma1": 0.00010710106321380164,
+      "sigma2_over_norm": 1.170564597858868e-06,
+      "sigma2_over_norm_narrow_control": 3.1436299257338554e-09,
       "theta": 5.8381497853597177e-05,
+      "theta_narrow_control": 2.3332357931948876e-06,
+      "rank1_max_abs_dev": 0.0003960772672799706,
+      "rank1_max_abs_dev_narrow_control": 3.6362764868069775e-05,
+      "dlnsigma1_dlnlambda": 0.9999374818866192,
+      "dlnsigma2_dlnlambda": 1.0005066991982077,
+      "lnD": [
+        [
+          -12.429216198444378,
+          -10.596634743095823,
+          -9.210340411972181
+        ],
+        [
+          -7.824046170792299,
+          -5.991465544613472,
+          -4.605174146372523
+        ],
+        [
+          -3.2188912093151765,
+          -1.3863743576000767,
+          -0.00019998999966656648
+        ],
+        [
+          1.3859743560027311,
+          3.2184911781887395,
+          4.604774108720813
+        ]
+      ],
       "theta_per_cell": [
         [
           7.999968465455254e-10,
@@ -52,46 +69,42 @@
           0.00019801902528338022
         ]
       ],
-      "lf_per_cell": [
-        [
-          0.019999999984000063,
-          0.049999999750006255,
-          0.09999999800020007
-        ],
-        [
-          0.019999998400640002,
-          0.04999997506236896,
-          0.0999998019809745
-        ],
-        [
-          0.019999846156121943,
-          0.0499980001279913,
-          0.09999000099995001
-        ],
-        [
-          0.01999680020482294,
-          0.04999038475766086,
-          0.09998019809747166
-        ]
-      ],
       "residual_max": 0.0,
-      "rank1_max_abs_dev": 0.0003960772672799706,
-      "note": "Intrinsic Rank-1 check: max |lnD - (lnK + n lnL_T)| = 3.961e-04; sigma2/sigma1 = 2.482e-01. Loading is negligible, so the centred matrix is numerically rank 1."
+      "note": "H387-02 check at lambda=1e-4. Intrinsic law recovered to 3.96e-04 in ln|D|; residual mass balance 0.0e+00. CRITICAL: sigma2/sigma1 = 0.2482 and is INVARIANT in lambda (measured exponent d ln sigma2/d ln lambda = 1.001, i.e. sigma1 and sigma2 both scale as lambda^1, so their RATIO carries no amplitude information). The amplitude-sensitive metric sigma2/||lnD||_F = 1.171e-06 DOES vanish like lambda. Hence the preregistered numerical-rank criterion (a pure ratio) cannot by itself test H387-02. Also note the wide-K grid is partly saturated (phi*D up to ~4e2), which is a SECOND, lambda-independent nonlinearity; the narrow control grid (phi*D <= 0.1) gives sigma2/sigma1 = 0.0037 instead.",
+      "lambda": 0.0001
     },
     {
       "id": "B",
-      "lambda_nominal": 0.1,
       "phi": 1.0,
-      "C0_per_column": [
-        0.002,
-        0.005000000000000001,
-        0.010000000000000002
-      ],
       "LT": [
         0.02,
         0.05,
         0.1
       ],
+      "C0_per_column": [
+        0.002,
+        0.005000000000000001,
+        0.010000000000000002
+      ],
+      "sigma2_over_sigma1": 0.34563627655999507,
+      "sigma2_over_sigma1_narrow_control": 0.004659151781637755,
+      "sigma1": 0.10582130474861946,
+      "sigma2": 0.036575681754033355,
+      "sigma2_over_norm": 0.0016212665590943215,
+      "sigma2_over_norm_narrow_control": 3.81864405260758e-06,
+      "singular_values": [
+        0.10582130474861946,
+        0.036575681754033355,
+        2.9633957102148052e-15
+      ],
+      "theta": 0.056041104757446024,
+      "theta_per_column": [
+        0.03909095909660543,
+        0.05666317751702582,
+        0.07236917765870682
+      ],
+      "theta_narrow_control": 0.0022863270632303384,
+      "rank1_max_abs_dev": 0.438666833532821,
       "lnD": [
         [
           -12.429217796836063,
@@ -114,15 +127,6 @@
           4.166503352455272
         ]
       ],
-      "sigma1": 0.10582130474861946,
-      "sigma2": 0.036575681754033355,
-      "sigma2_over_sigma1": 0.34563627655999507,
-      "singular_values": [
-        0.10582130474861946,
-        0.036575681754033355,
-        2.9633957102148052e-15
-      ],
-      "theta": 0.056041104757446024,
       "theta_per_cell": [
         [
           7.999955200510556e-07,
@@ -145,435 +149,129 @@
           0.19694607812966103
         ]
       ],
-      "lf_per_cell": [
-        [
-          0.0199999840000896,
-          0.04999975000874963,
-          0.09999800027995202
-        ],
-        [
-          0.019998400895386074,
-          0.04997508712680003,
-          0.09980275290755698
-        ],
-        [
-          0.019848389404440198,
-          0.048119836654939165,
-          0.09094618356197438
-        ],
-        [
-          0.0170259489723557,
-          0.04057269070610602,
-          0.0803053921870339
-        ]
-      ],
       "residual_max": 1.734723475976807e-16,
-      "rank1_max_abs_dev": 0.438666833532821,
-      "note": "At lambda=0.1 the same 4x3 design leaves intrinsic Rank-1 by 4.387e-01 in ln|D| but develops sigma2/sigma1 = 0.3456 (pre-reg threshold for 'significant' is 0.05). Mean ligand consumption theta = 0.0560."
+      "note": "At lambda=0.1 the same design departs from intrinsic Rank-1 by 4.39e-01 in ln|D| and develops sigma2/sigma1 = 0.3456 (prereg 'significant extra singular value' needs > 0.05, so this crosses it). Mean ligand consumption theta = 0.0560 (per column: 0.0391, 0.0567, 0.0724). Narrow unsaturated control: sigma2/sigma1 = 0.0047, confirming that most of the wide-grid ratio comes from saturation (a lambda-independent effect), not from ligand depletion.",
+      "lambda": 0.1
     },
     {
       "id": "C",
-      "pair": [
-        "M",
-        "N"
-      ],
-      "n": [
-        2.0,
+      "phi": 0.1,
+      "LT": [
+        0.05,
         2.0
       ],
-      "L1": 0.02,
-      "L2": 0.1,
-      "phi": 1.0,
-      "Omega": -0.7636050101831948,
-      "ddG_kJ_per_mol": 1.892943985228702,
-      "lambda_used": 0.3,
-      "Omega_dilute": -7.568854919881574e-05,
-      "ddG_dilute": 0.00018762865885624865,
-      "lnD_loaded": [
+      "C0": 0.1,
+      "n_M": 1.0,
+      "n_N": 2.0,
+      "K_M": 10000.0,
+      "K_N": 10.0,
+      "Omega": 3.687855307472401,
+      "ddG_kJ_per_mol": -9.14203472944586,
+      "Omega_intr_analytic": -3.6888794541139363,
+      "Omega_intr_numeric_limit": -3.688674349721241,
+      "sign_reversal": true,
+      "sigma2_over_sigma1": 2.98022733932022e-16,
+      "lnD": [
         [
-          0.46632182031337044,
-          2.920442905130805
+          -0.6429612447499542,
+          9.211337880277402
         ],
         [
-          -10.126679100202736,
-          -6.9089530052021075
+          -3.8638587245609095,
+          2.302585092994046
         ]
       ],
-      "theta_loaded": [
+      "theta": [
         [
-          0.3687076871636934,
-          0.5693086800278133
+          0.9989485334165077,
+          0.4995009970109551
         ],
         [
-          2.399788824569704e-05,
-          0.0005986838272633577
+          0.08377163189606629,
+          0.5
         ]
       ],
-      "sigma2_over_sigma1": 6.168473639167589e-16,
-      "flip_scan": [
+      "lf": [
+        [
+          5.2573329174615665e-05,
+          1.0009980059780899
+        ],
+        [
+          0.04581141840519669,
+          1.0
+        ]
+      ],
+      "lambda_to_zero": [
+        [
+          0.01,
+          0.35161773657590345
+        ],
+        [
+          0.001,
+          -3.4627689363250544
+        ],
+        [
+          0.0001,
+          -3.668183882491536
+        ],
+        [
+          1e-06,
+          -3.688674349721241
+        ]
+      ],
+      "loading_sweep": [
         {
-          "pair": [
-            "P",
-            "Q"
-          ],
-          "phi": 0.1,
-          "lambdas": [
-            0.0001,
-            0.01,
-            0.1,
-            0.3,
-            1.0,
-            3.0
-          ],
-          "omegas": [
-            -1.609623,
-            -1.6278,
-            -1.784015,
-            -2.074767,
-            -2.688847,
-            -3.358322
-          ],
-          "sign_flip": false
+          "LT1": 0.05,
+          "LT2": 2.0,
+          "lambda_1": 19.999999999999996,
+          "Omega": 3.687855307472401,
+          "ddG": -9.14203472944586,
+          "in_box": true
         },
         {
-          "pair": [
-            "P",
-            "Q"
-          ],
-          "phi": 0.3,
-          "lambdas": [
-            0.0001,
-            0.01,
-            0.1,
-            0.3,
-            1.0,
-            3.0
-          ],
-          "omegas": [
-            -1.609695,
-            -1.635158,
-            -1.864827,
-            -2.321171,
-            -3.177325,
-            -3.848051
-          ],
-          "sign_flip": false
+          "LT1": 0.1,
+          "LT2": 4.0,
+          "lambda_1": 9.999999999999998,
+          "Omega": 3.6077366682689136,
+          "ddG": -8.943424067961901,
+          "in_box": false
         },
         {
-          "pair": [
-            "P",
-            "Q"
-          ],
-          "phi": 1.0,
-          "lambdas": [
-            0.0001,
-            0.01,
-            0.1,
-            0.3,
-            1.0,
-            3.0
-          ],
-          "omegas": [
-            -1.609687,
-            -1.634634,
-            -1.884138,
-            -2.511236,
-            -3.655011,
-            -4.235399
-          ],
-          "sign_flip": false
+          "LT1": 0.3,
+          "LT2": 12.0,
+          "lambda_1": 3.3333333333333335,
+          "Omega": 2.454011664077753,
+          "ddG": -6.083389392747194,
+          "in_box": false
         },
         {
-          "pair": [
-            "P",
-            "Q"
-          ],
-          "phi": 3.0,
-          "lambdas": [
-            0.0001,
-            0.01,
-            0.1,
-            0.3,
-            1.0,
-            3.0
-          ],
-          "omegas": [
-            -1.609607,
-            -1.62673,
-            -1.823527,
-            -2.530588,
-            -3.998788,
-            -4.460741
-          ],
-          "sign_flip": false
+          "LT1": 1.0,
+          "LT2": 40.0,
+          "lambda_1": 1.0,
+          "Omega": -1.3607502135396419,
+          "ddG": 3.37324126710559,
+          "in_box": false
         },
         {
-          "pair": [
-            "P",
-            "Q"
-          ],
-          "phi": 10.0,
-          "lambdas": [
-            0.0001,
-            0.01,
-            0.1,
-            0.3,
-            1.0,
-            3.0
-          ],
-          "omegas": [
-            -1.609513,
-            -1.617285,
-            -1.725226,
-            -2.371523,
-            -4.27658,
-            -4.597874
-          ],
-          "sign_flip": false
+          "LT1": 2.0,
+          "LT2": 80.0,
+          "lambda_1": 0.5,
+          "Omega": -4.3449755765132485,
+          "ddG": 10.771007620226552,
+          "in_box": false
         },
         {
-          "pair": [
-            "P",
-            "Q"
-          ],
-          "phi": 0.1,
-          "lambdas": [
-            0.0001,
-            0.01,
-            0.1,
-            0.3,
-            1.0,
-            3.0
-          ],
-          "omegas": [
-            -1.609687,
-            -1.634643,
-            -1.884226,
-            -2.511501,
-            -3.655894,
-            -4.238044
-          ],
-          "sign_flip": false
-        },
-        {
-          "pair": [
-            "P",
-            "Q"
-          ],
-          "phi": 0.3,
-          "lambdas": [
-            0.0001,
-            0.01,
-            0.1,
-            0.3,
-            1.0,
-            3.0
-          ],
-          "omegas": [
-            -1.609607,
-            -1.626756,
-            -1.823792,
-            -2.531383,
-            -4.001432,
-            -4.468639
-          ],
-          "sign_flip": false
-        },
-        {
-          "pair": [
-            "P",
-            "Q"
-          ],
-          "phi": 1.0,
-          "lambdas": [
-            0.0001,
-            0.01,
-            0.1,
-            0.3,
-            1.0,
-            3.0
-          ],
-          "omegas": [
-            -1.609514,
-            -1.617374,
-            -1.726108,
-            -2.374166,
-            -4.285343,
-            -4.623777
-          ],
-          "sign_flip": false
-        },
-        {
-          "pair": [
-            "P",
-            "Q"
-          ],
-          "phi": 3.0,
-          "lambdas": [
-            0.0001,
-            0.01,
-            0.1,
-            0.3,
-            1.0,
-            3.0
-          ],
-          "omegas": [
-            -1.609467,
-            -1.612541,
-            -1.660989,
-            -2.134687,
-            -4.471814,
-            -4.707183
-          ],
-          "sign_flip": false
-        },
-        {
-          "pair": [
-            "P",
-            "Q"
-          ],
-          "phi": 10.0,
-          "lambdas": [
-            0.0001,
-            0.01,
-            0.1,
-            0.3,
-            1.0,
-            3.0
-          ],
-          "omegas": [
-            -1.609447,
-            -1.610421,
-            -1.626952,
-            -1.882313,
-            -4.611699,
-            -4.758872
-          ],
-          "sign_flip": false
-        },
-        {
-          "pair": [
-            "P",
-            "Q"
-          ],
-          "phi": 0.1,
-          "lambdas": [
-            0.0001,
-            0.01,
-            0.1,
-            0.3,
-            1.0,
-            3.0
-          ],
-          "omegas": [
-            1.609464,
-            1.612023,
-            1.634592,
-            1.680675,
-            1.808795,
-            2.024646
-          ],
-          "sign_flip": false
-        },
-        {
-          "pair": [
-            "P",
-            "Q"
-          ],
-          "phi": 0.3,
-          "lambdas": [
-            0.0001,
-            0.01,
-            0.1,
-            0.3,
-            1.0,
-            3.0
-          ],
-          "omegas": [
-            1.609499,
-            1.615556,
-            1.667363,
-            1.764679,
-            1.985073,
-            2.234347
-          ],
-          "sign_flip": false
-        },
-        {
-          "pair": [
-            "P",
-            "Q"
-          ],
-          "phi": 1.0,
-          "lambdas": [
-            0.0001,
-            0.01,
-            0.1,
-            0.3,
-            1.0,
-            3.0
-          ],
-          "omegas": [
-            1.609541,
-            1.61974,
-            1.707505,
-            1.867279,
-            2.155011,
-            2.312713
-          ],
-          "sign_flip": false
-        },
-        {
-          "pair": [
-            "P",
-            "Q"
-          ],
-          "phi": 3.0,
-          "lambdas": [
-            0.0001,
-            0.01,
-            0.1,
-            0.3,
-            1.0,
-            3.0
-          ],
-          "omegas": [
-            1.60949,
-            1.614863,
-            1.681817,
-            1.86485,
-            2.169518,
-            2.153745
-          ],
-          "sign_flip": false
-        },
-        {
-          "pair": [
-            "P",
-            "Q"
-          ],
-          "phi": 10.0,
-          "lambdas": [
-            0.0001,
-            0.01,
-            0.1,
-            0.3,
-            1.0,
-            3.0
-          ],
-          "omegas": [
-            1.609245,
-            1.591028,
-            1.503491,
-            1.630331,
-            1.969594,
-            1.761517
-          ],
-          "sign_flip": false
+          "LT1": 5.0,
+          "LT2": 200.0,
+          "lambda_1": 0.2,
+          "Omega": -4.355836077102858,
+          "ddG": 10.79793033418667,
+          "in_box": false
         }
       ],
-      "flip_found": [],
-      "note": "Same stoichiometry on both metals => intrinsic Omega = 0 in the lambda->0 limit (computed: -7.57e-05). At lambda=0.30, Omega = -0.7636, ddG' = +1.893 kJ/mol (|Omega| > Omega_min=0.1). Pure loading effect."
+      "residual_max": 0.0,
+      "note": "Legal-box reversal. lnK cancels identically in Omega, so Omega is a PURE finite-loading quantity: analytic Omega_intr = (n_M - n_N) ln(L2/L1) = -3.6889, numerically confirmed at C0=1e-6 (Omega=-3.6887). At the legal point C0=0.1, phi=0.1, L_T=(0.05, 2.0) loading drives Omega = +3.6879, i.e. ddG' = -9.142 kJ/mol, a FULL SIGN REVERSAL with |Omega| >> Omega_min=0.1. The loading sweep shows Omega crossing zero as L_T rises (loading diluted).",
+      "lambda": 19.999999999999996
     }
   ],
   "solver": "brentq",
@@ -581,6 +279,26 @@
   "author": "independent, blind",
   "RT_kJ_per_mol": 2.478957,
   "T_K": 298.15,
-  "generated_utc": "2026-12-09T13:12:41.013734+00:00",
-  "statement": "Written before reading src/u387/equilibrium.py, rank_analysis.py, reversal.py, and before reading any outputs/u387 report or table."
+  "generated_utc": "2026-12-09T13:17:11.890733+00:00",
+  "legal_box": {
+    "C0": [
+      1e-06,
+      0.1
+    ],
+    "LT": [
+      0.001,
+      2.0
+    ],
+    "phi": [
+      0.1,
+      10.0
+    ],
+    "n": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "statement": "Written before reading src/u387/equilibrium.py, rank_analysis.py, reversal.py, and before reading any outputs/u387 report, table, or figure."
 }
