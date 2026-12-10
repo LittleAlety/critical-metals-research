@@ -1,0 +1,227 @@
+{
+  "water": [
+    {
+      "metal": "La",
+      "secant_slopes": [
+        3,
+        1.7857142857142851,
+        2.0526315789473686,
+        1.4285714285714293,
+        0.5263157894736833
+      ],
+      "concavity_violations": 1
+    },
+    {
+      "metal": "Pr",
+      "secant_slopes": [
+        3.111111111111111,
+        2.818181818181818,
+        2.7777777777777786,
+        1.7857142857142856,
+        1.5714285714285703
+      ],
+      "concavity_violations": 0
+    },
+    {
+      "metal": "Sm",
+      "secant_slopes": [
+        4.285714285714287,
+        4.499999999999999,
+        6.599999999999999
+      ],
+      "concavity_violations": 2
+    },
+    {
+      "metal": "Gd",
+      "secant_slopes": [
+        4.399999999999999,
+        5.000000000000003,
+        7.6666666666666705
+      ],
+      "concavity_violations": 2
+    },
+    {
+      "metal": "Dy",
+      "secant_slopes": [
+        4.500000000000002,
+        4.399999999999998,
+        5.750000000000004
+      ],
+      "concavity_violations": 1
+    },
+    {
+      "metal": "Tm",
+      "secant_slopes": [
+        4.250000000000001,
+        4.666666666666664,
+        4.999999999999997,
+        4.999999999999997
+      ],
+      "concavity_violations": 2
+    }
+  ],
+  "acid": [
+    {
+      "initial": 0.969,
+      "ligand": 0.05,
+      "minimum_non_HL_M": 0,
+      "minimum_non_HL_fraction": 0
+    },
+    {
+      "initial": 0.969,
+      "ligand": 0.075,
+      "minimum_non_HL_M": 0,
+      "minimum_non_HL_fraction": 0
+    },
+    {
+      "initial": 0.969,
+      "ligand": 0.1,
+      "minimum_non_HL_M": 0,
+      "minimum_non_HL_fraction": 0
+    },
+    {
+      "initial": 0.969,
+      "ligand": 0.15,
+      "minimum_non_HL_M": 0,
+      "minimum_non_HL_fraction": 0
+    },
+    {
+      "initial": 0.969,
+      "ligand": 0.2,
+      "minimum_non_HL_M": 0,
+      "minimum_non_HL_fraction": 0
+    },
+    {
+      "initial": 0.969,
+      "ligand": 0.25,
+      "minimum_non_HL_M": 0,
+      "minimum_non_HL_fraction": 0
+    },
+    {
+      "initial": 0.969,
+      "ligand": 0.3,
+      "minimum_non_HL_M": 0,
+      "minimum_non_HL_fraction": 0
+    },
+    {
+      "initial": 0.969,
+      "ligand": 0.35,
+      "minimum_non_HL_M": 0,
+      "minimum_non_HL_fraction": 0
+    },
+    {
+      "initial": 0.969,
+      "ligand": 0.4,
+      "minimum_non_HL_M": 0,
+      "minimum_non_HL_fraction": 0
+    },
+    {
+      "initial": 2.858,
+      "ligand": 0.05,
+      "minimum_non_HL_M": 0,
+      "minimum_non_HL_fraction": 0
+    },
+    {
+      "initial": 2.858,
+      "ligand": 0.075,
+      "minimum_non_HL_M": 0,
+      "minimum_non_HL_fraction": 0
+    },
+    {
+      "initial": 2.858,
+      "ligand": 0.1,
+      "minimum_non_HL_M": 0,
+      "minimum_non_HL_fraction": 0
+    },
+    {
+      "initial": 2.858,
+      "ligand": 0.15,
+      "minimum_non_HL_M": 0,
+      "minimum_non_HL_fraction": 0
+    },
+    {
+      "initial": 2.858,
+      "ligand": 0.2,
+      "minimum_non_HL_M": 0,
+      "minimum_non_HL_fraction": 0
+    },
+    {
+      "initial": 2.858,
+      "ligand": 0.25,
+      "minimum_non_HL_M": 0,
+      "minimum_non_HL_fraction": 0
+    },
+    {
+      "initial": 2.858,
+      "ligand": 0.3,
+      "minimum_non_HL_M": 0,
+      "minimum_non_HL_fraction": 0
+    },
+    {
+      "initial": 2.858,
+      "ligand": 0.35,
+      "minimum_non_HL_M": 0,
+      "minimum_non_HL_fraction": 0
+    },
+    {
+      "initial": 2.858,
+      "ligand": 0.4,
+      "minimum_non_HL_M": 0,
+      "minimum_non_HL_fraction": 0
+    },
+    {
+      "initial": 5.872,
+      "ligand": 0.05,
+      "minimum_non_HL_M": 0.032536999999999996,
+      "minimum_non_HL_fraction": 0.39421108109090464
+    },
+    {
+      "initial": 5.872,
+      "ligand": 0.075,
+      "minimum_non_HL_M": 0.057485999999999995,
+      "minimum_non_HL_fraction": 0.4339024500701961
+    },
+    {
+      "initial": 5.872,
+      "ligand": 0.1,
+      "minimum_non_HL_M": 0.07482499999999997,
+      "minimum_non_HL_fraction": 0.4279994279994279
+    },
+    {
+      "initial": 5.872,
+      "ligand": 0.15,
+      "minimum_non_HL_M": 0.11947900000000003,
+      "minimum_non_HL_fraction": 0.4433703553894738
+    },
+    {
+      "initial": 5.872,
+      "ligand": 0.2,
+      "minimum_non_HL_M": 0.15258999999999995,
+      "minimum_non_HL_fraction": 0.4327689384270682
+    },
+    {
+      "initial": 5.872,
+      "ligand": 0.25,
+      "minimum_non_HL_M": 0.185979,
+      "minimum_non_HL_fraction": 0.4265778856321062
+    },
+    {
+      "initial": 5.872,
+      "ligand": 0.3,
+      "minimum_non_HL_M": 0.21329800000000004,
+      "minimum_non_HL_fraction": 0.4155441868076635
+    },
+    {
+      "initial": 5.872,
+      "ligand": 0.35,
+      "minimum_non_HL_M": 0.24499300000000002,
+      "minimum_non_HL_fraction": 0.4117577853857105
+    },
+    {
+      "initial": 5.872,
+      "ligand": 0.4,
+      "minimum_non_HL_M": 0.257216,
+      "minimum_non_HL_fraction": 0.3913720907585938
+    }
+  ]
+}
