@@ -21,6 +21,14 @@ class U391C1Tests(unittest.TestCase):
         for metal in ("Sm","Gd","Dy","Tm"):
             row=next(x for x in r["results"] if x["metal"]==metal)
             self.assertTrue(row["saturating_parameter_at_upper_bound"])
+    def test_measurement_error_sensitivity_is_recorded(self):
+        r=m.analyze(n_draws=2000,seed=3912018)
+        self.assertEqual(r["error_sensitivity_model"]["relative_sd"],0.02)
+        self.assertTrue(r["error_sensitivity_model"]["not_a_formal_confidence_interval"])
+        self.assertTrue(r["source_measurement_uncertainties"]["analyses_performed_in_duplicate"])
+        self.assertEqual(r["n_rows"],29)
+        self.assertGreater(r["pairwise_slope_ordering_probability_under_error_sensitivity"]["La_less_than_Pr"],0.99)
+
     def test_no_coordination_or_equilibrium_constant_claim(self):
         r=m.analyze()
         self.assertEqual(r["decision"],"DESCRIPTIVE_ONLY")
