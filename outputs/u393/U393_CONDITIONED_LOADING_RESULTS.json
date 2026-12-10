@@ -1,0 +1,204 @@
+{
+  "classification": "SOURCE_STRATIFIED_DESCRIPTIVE_REANALYSIS",
+  "input_dataset": "outputs/u393/U393_CONDITIONED_LOADING_DATA.json",
+  "source_script_blob_sha": "06902c4ed69c3d6c1606bde3e88fc8dd4e512388",
+  "n_acid_rows": 27,
+  "n_water_rows": 29,
+  "pooling_decision": {
+    "woodhead_vs_baldwin": "DO_NOT_POOL",
+    "reason": [
+      "different diluents: Exxsol D80 vs n-dodecane",
+      "different acid/nitrate regimes",
+      "different ligand concentrations",
+      "different study designs and measured responses"
+    ]
+  },
+  "acid_groups": [
+    {
+      "initial_acid_M": 0.969,
+      "n": 9,
+      "ratio_min": 0.16,
+      "ratio_max": 0.25333333333333335,
+      "n_point_ratio_gt_1": 0,
+      "n_minus_reported_one_sd_gt_1": 0,
+      "minimum_minus_one_sd_ratio": 0.108
+    },
+    {
+      "initial_acid_M": 2.858,
+      "n": 9,
+      "ratio_min": 0.9275,
+      "ratio_max": 1.04,
+      "n_point_ratio_gt_1": 3,
+      "n_minus_reported_one_sd_gt_1": 0,
+      "minimum_minus_one_sd_ratio": 0.816
+    },
+    {
+      "initial_acid_M": 5.872,
+      "n": 9,
+      "ratio_min": 1.68,
+      "ratio_max": 1.8933333333333333,
+      "n_point_ratio_gt_1": 9,
+      "n_minus_reported_one_sd_gt_1": 9,
+      "minimum_minus_one_sd_ratio": 1.64304
+    }
+  ],
+  "water_groups": [
+    {
+      "metal": "La",
+      "n": 6,
+      "organic_metal_range_M": [
+        0.004,
+        0.077
+      ],
+      "ols_free_intercept": {
+        "slope": 1.62301438399,
+        "intercept": 0.06075997498,
+        "r2": 0.9600763424
+      },
+      "through_blank_slope_0_046": 1.89258610625,
+      "through_blank_slope_0_047": 1.87432240847,
+      "leave_one_out_ols_slope_range": [
+        1.49084249084,
+        1.92795190223
+      ],
+      "common_window_n": 1,
+      "rounded_initial_equals_organic_n": 0
+    },
+    {
+      "metal": "Pr",
+      "n": 6,
+      "organic_metal_range_M": [
+        0.004,
+        0.07
+      ],
+      "ols_free_intercept": {
+        "slope": 2.3935991872,
+        "intercept": 0.05662296165,
+        "r2": 0.9855775177
+      },
+      "through_blank_slope_0_046": 2.60382539532,
+      "through_blank_slope_0_047": 2.58403560269,
+      "leave_one_out_ols_slope_range": [
+        2.2691588785,
+        2.60908281389
+      ],
+      "common_window_n": 1,
+      "rounded_initial_equals_organic_n": 0
+    },
+    {
+      "metal": "Sm",
+      "n": 4,
+      "organic_metal_range_M": [
+        0.007,
+        0.025
+      ],
+      "ols_free_intercept": {
+        "slope": 4.91436464088,
+        "intercept": 0.03416298343,
+        "r2": 0.98971582
+      },
+      "through_blank_slope_0_046": 4.29921259843,
+      "through_blank_slope_0_047": 4.24724409449,
+      "leave_one_out_ols_slope_range": [
+        4.38188976378,
+        5.42307692308
+      ],
+      "common_window_n": 2,
+      "rounded_initial_equals_organic_n": 3
+    },
+    {
+      "metal": "Gd",
+      "n": 4,
+      "organic_metal_range_M": [
+        0.005,
+        0.018
+      ],
+      "ols_free_intercept": {
+        "slope": 5.27551020408,
+        "intercept": 0.03844387755,
+        "r2": 0.98721881296
+      },
+      "through_blank_slope_0_046": 4.73738872404,
+      "through_blank_slope_0_047": 4.66617210682,
+      "leave_one_out_ols_slope_range": [
+        4.7,
+        5.89795918367
+      ],
+      "common_window_n": 2,
+      "rounded_initial_equals_organic_n": 3
+    },
+    {
+      "metal": "Dy",
+      "n": 4,
+      "organic_metal_range_M": [
+        0.005,
+        0.018
+      ],
+      "ols_free_intercept": {
+        "slope": 4.78865979381,
+        "intercept": 0.04218041237,
+        "r2": 0.9962299739
+      },
+      "through_blank_slope_0_046": 4.50798722045,
+      "through_blank_slope_0_047": 4.43450479233,
+      "leave_one_out_ols_slope_range": [
+        4.44262295082,
+        4.97540983607
+      ],
+      "common_window_n": 2,
+      "rounded_initial_equals_organic_n": 4
+    },
+    {
+      "metal": "Tm",
+      "n": 5,
+      "organic_metal_range_M": [
+        0.005,
+        0.016
+      ],
+      "ols_free_intercept": {
+        "slope": 4.63903743316,
+        "intercept": 0.04404278075,
+        "r2": 0.99860173075
+      },
+      "through_blank_slope_0_046": 4.48290598291,
+      "through_blank_slope_0_047": 4.40313390313,
+      "leave_one_out_ols_slope_range": [
+        4.54347826087,
+        4.85981308411
+      ],
+      "common_window_n": 4,
+      "rounded_initial_equals_organic_n": 5
+    }
+  ],
+  "six_metal_common_loading_overlap_M": [
+    0.007,
+    0.016
+  ],
+  "common_window_support_counts": {
+    "La": 1,
+    "Pr": 1,
+    "Sm": 2,
+    "Gd": 2,
+    "Dy": 2,
+    "Tm": 4
+  },
+  "water_blank_sensitivity_M": [
+    0.046,
+    0.047
+  ],
+  "key_interpretation": [
+    "Woodhead high-acid rows reject sole 1:1 ligand-bearing HL accounting under the reported basis after the source-estimated one-SD stress test; alternative species not identified.",
+    "Baldwin direct organic water and metal measurements used; derived water-per-nitrate excluded.",
+    "The common loading overlap across all six metals is only 0.007–0.016 M, with highly unbalanced support (1,1,2,2,2,4); a six-metal matched-loading slope ranking is not defensible.",
+    "OLS slopes with free intercept differ from through-blank slopes, demonstrating that slope estimates depend on the assumed blank/intercept model.",
+    "Leave-one-out slopes are reported as sensitivity ranges, not confidence intervals.",
+    "Water slopes are net uptake summaries, not coordination numbers or binding constants.",
+    "Rounded initial and organic metal equality occurs in 15/29 rows; precise aqueous subtraction and absolute D reconstruction are unsafe."
+  ],
+  "limitations": [
+    "Source PDFs are not byte-frozen; SHA256 remains NOT_FROZEN.",
+    "No blind independent second transcription has been completed.",
+    "No matched experiment measures acid loading, water loading, free ligand activity and both metal distributions together.",
+    "No equilibrium constants or activity coefficients are estimated."
+  ]
+}
