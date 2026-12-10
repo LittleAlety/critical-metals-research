@@ -46,7 +46,9 @@ L_T = L_f + Σ_i Σ_s ν_s C_{i,s}^{org} + ν_H C_{HNO3·L}^{org} + L_{other},
 
 with O:A=1, C_{i}^{org}=C_{i,T}D_i/(1+D_i), and D_i depending on free ligand activity, nitrate activity, metal identity, solvent and loading. Current data do not identify these terms separately: only two pairwise ratios are tabulated, the absolute-D points are unlabeled, and no equilibrium free-ligand or acid-loaded ligand measurement is available. Do not fit absolute equilibrium constants from this dataset.
 
-## Proposed discriminating experiment
+## Hypothetical discriminating design (not an execution task)
+
+Project scope is data/computation only; no wet-lab work, synthesis, purchasing or third-party experiments are authorized. The following is a paper-only design specification to identify what future published data would be useful; it is not a recommendation to perform experiments in this project.
 
 Keep 3.1 M HNO3, 25 ± 1 °C, O:A=1, 50 min, pre-equilibration and triplicate protocol fixed. Cross a TODGA grid concentrated around the ideal loading boundary (0.008, 0.012, 0.016, 0.020, 0.024, 0.030, 0.040, 0.050 M) with independently varied total REE feed (0.25×, 0.5×, 1×, 2×). Run both a Nd/Dy/Pr model solution and real magnet leachate. Measure all three metal D values directly, not only SF; measure equilibrium aqueous acidity and organic acid loading; retain replicate-level values and covariance. Include solvent blanks and a ligand-free control. If the selectivity transition shifts with total REE feed at fixed TODGA, loading/exchange is implicated; if it remains tied to free-ligand activity and acid conditions, a speciation/solvation transition becomes more plausible. The nominal 0.016–0.024 M bracket is a design prior, not a guaranteed transition.
 
