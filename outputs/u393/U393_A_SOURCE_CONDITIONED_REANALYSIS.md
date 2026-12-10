@@ -1,39 +1,45 @@
-# U393-A — source-stratified reanalysis and condition compatibility gate
+# U393-A — source-conditioned reanalysis
 
-**Status: EXPERIMENTAL_DESCRIPTIVE / NOT A JOINT EQUILIBRIUM FIT.**
+**Classification: SOURCE_STRATIFIED_DESCRIPTIVE_REANALYSIS.** This is a reproducible reanalysis of previously transcribed source rows, not a joint equilibrium fit.
 
-## Purpose
-The U391-B transcription combines two valuable datasets but they are not one equilibrium experiment. This stage exports the source rows into a machine-readable dataset, preserves experimental conditions, reanalyses each source separately, and makes pooling decisions explicit.
+## 1. Source and condition gate
 
-## Source-stratified data
-- Woodhead 2019, DOI 10.1080/07366299.2019.1625201: 27 Series 4 rows, TODGA/Exxsol D80, ambient approximately 20–25 °C, A/O=1, three initial HNO3 levels. The source estimated error is treated only as a one-SD sensitivity stress test.
-- Baldwin 2018, DOI 10.1021/acscentsci.8b00223: 29 metal rows plus two water blanks, 0.25 M TODGA/n-dodecane, initial aqueous HNO3 0.001 M, equilibrium nitrate 0.5 M, 21 °C, A/O=1. Direct organic metal and Karl-Fischer water values are retained. The source-derived water-per-nitrate quantity is excluded.
+The 27 Woodhead Series 4 rows and 29 Baldwin metal rows are preserved as separate datasets. They are not pooled: Woodhead uses TODGA/Exxsol D80 at ambient temperature and three initial nitric-acid levels; Baldwin uses 0.25 M TODGA/n-dodecane, initial 0.001 M HNO3, equilibrium nitrate 0.5 M and 21 °C. Their response variables and experimental designs differ.
 
-## Explicit no-pooling rule
-The Woodhead and Baldwin rows are not pooled for a joint parameter fit: diluents, acid/nitrate regimes, ligand concentrations, and experimental response variables differ. They may constrain different parts of a future model only through condition-specific observation operators and shared parameters whose transferability is independently justified.
+The data export records the original transcription script blob SHA `06902c4ed69c3d6c1606bde3e88fc8dd4e512388`. Source PDF bytes themselves remain unarchived and un-hashed.
 
-## Analysis
-The reproducible script calculates:
-- acid/TODGA ratio by Woodhead initial-acid group, including a one-SD downward sensitivity diagnostic;
-- per-metal OLS water-versus-organic-metal slope with free intercept;
-- through-baseline slopes for both reported blank values (0.046 and 0.047 M);
-- leave-one-out slope ranges and rank correlations as descriptive sensitivity summaries;
-- support counts in the common six-metal loading interval;
-- rounded aqueous-metal equality counts to flag unsafe reconstruction of D.
+## 2. Acid result
 
-## Main scientific restrictions
-1. A Woodhead acid/TODGA ratio above one rejects a sole 1:1 ligand-bearing acid species as the complete organic-acid inventory under the reported concentration basis. It does not prove a particular higher adduct or aggregate.
-2. Baldwin water slopes are net water uptake responses, not coordination numbers or water-binding constants.
-3. Rounded initial and organic metal concentrations are not precise aqueous equilibrium measurements. Do not calculate absolute D from rounded subtraction.
-4. The six metal loading ranges share only a narrow interval; sample support within it is unbalanced. Avoid a strong La-to-Tm quantitative slope ranking.
-5. These two sources do not jointly identify free ligand activity, acid competition, water competition, and metal distribution constants.
+At initial HNO3 5.872 M, all 9/9 rows have organic acid/TODGA ratios above 1. The minimum ratio after subtracting the source-estimated error once is 1.64304, still above one. This rejects sole 1:1 ligand-bearing HL accounting as a complete organic-acid inventory under the reported concentration basis and one-SD stress test. It does not identify the alternative species or establish a specific aggregate.
 
-## Reproduction
+At 2.858 M, 3/9 point ratios exceed one, but none remain above one after the same one-SD stress test. This distinction is retained.
+
+## 3. Water result and loading-overlap limitation
+
+Baldwin's direct organic water and organic metal values are analyzed without using the SI's derived water-per-nitrate column. For each metal, the script reports an OLS slope with a free intercept, two through-blank slopes (0.046 and 0.047 M), leave-one-out slope sensitivity and Spearman rank correlation.
+
+The common organic-metal loading overlap across all six metals is only **0.007–0.016 M**. Row counts in that window are La 1, Pr 1, Sm 2, Gd 2, Dy 2, Tm 4. Therefore the data do not support a balanced six-metal matched-loading slope comparison. The full-range slopes are descriptive and confounded by different loading ranges. OLS with a free intercept and slopes constrained through the water blank differ, so the slope depends on the blank/intercept assumption.
+
+15/29 rows have rounded initial aqueous metal concentration equal to the reported organic metal concentration. Do not subtract these rounded values to manufacture precise aqueous equilibrium concentrations or absolute distribution ratios.
+
+## 4. Reproduction
+
 ```sh
 python scripts/u393/u393_conditioned_reanalysis.py
+python -m unittest tests.test_u393_conditioned_reanalysis -v
 ```
+
 Input: `outputs/u393/U393_CONDITIONED_LOADING_DATA.json`
 Output: `outputs/u393/U393_CONDITIONED_LOADING_RESULTS.json`
 
-## Closure gates
-Raw source PDF bytes and SHA256, blind second transcription, and repository-wide duplicate audit remain open. U393-A is a data-governance and source-stratified descriptive stage, not a fitted or validated unified extraction model.
+The regression test file is committed. It has not yet been executed in a complete repository checkout in this session.
+
+## 5. Remaining gates
+
+- Raw source PDF bytes and SHA256 for both papers.
+- Blind independent second transcription.
+- Repository-wide semantic duplicate audit.
+- A matched experimental design with free-ligand activity, acid loading, water loading and both metal distributions measured under the same conditions.
+- Activity/equilibrium constraints before claiming a thermodynamic unified model.
+
+No equilibrium constants, coordination numbers or cross-source universal parameters are estimated here.
