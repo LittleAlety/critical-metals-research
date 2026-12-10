@@ -732,7 +732,9 @@
     "shared_Dy_component_dominates_Toluene_concentration_variation": true,
     "cyclohexanone_has_largest_light_REE_contrast_range": true,
     "not_a_stoichiometry_estimate": true,
-    "not_an_absolute_equilibrium_fit": true
+    "not_an_absolute_equilibrium_fit": true,
+    "no_wet_lab_execution": true,
+    "experiment_design_hypothetical_only": true
   },
   "inputs": [
     {
