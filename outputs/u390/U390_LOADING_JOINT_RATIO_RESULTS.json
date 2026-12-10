@@ -722,6 +722,7 @@
       "Pr": 23,
       "Dy": 25
     },
+    "max_abs_logD_difference_between_representations": 0.000048970810062165526,
     "all_diluent_labels_unassigned": true,
     "raw_hash_missing": 73,
     "used_for_named_solvent_fit": false
