@@ -85,14 +85,26 @@
           "name": "Stamberga",
           "rank": 0,
           "n": 185,
-          "rmse": 0.7920367003146216,
-          "mae": 0.6031563913621831,
-          "bias": -0.004958954373929539,
+          "rmse": 0.792036154381346,
+          "mae": 0.6031555949717338,
+          "bias": -0.004977844217125727,
           "baseline": {
             "n": 185,
             "rmse": 2.10583891043141,
             "mae": 1.7010263689026948,
             "bias": 0.005542848821562805
+          },
+          "rectangle": {
+            "n": 185,
+            "rmse": 0.6331169685013565,
+            "mae": 0.42440999505948107,
+            "bias": -0.038820340027288784
+          },
+          "nested_rank_selection": {
+            "n": 185,
+            "rmse": 0.43216166965342084,
+            "mae": 0.282837367118747,
+            "bias": 0.003156203728379297
           },
           "lambda": [
             0.03,
@@ -114,6 +126,18 @@
             "rmse": 0.6914541592019352,
             "mae": 0.5592797181912745,
             "bias": 0.0011082731926629285
+          },
+          "rectangle": {
+            "n": 80,
+            "rmse": 0.23550636703955188,
+            "mae": 0.1836670582109457,
+            "bias": 0.007870577863857104
+          },
+          "nested_rank_selection": {
+            "n": 80,
+            "rmse": 0.25857436045639487,
+            "mae": 0.20236920979270012,
+            "bias": -0.00019028476148042137
           },
           "lambda": [
             0.3,
@@ -207,13 +231,15 @@
         {
           "name": "Stamberga",
           "fitCount": 150,
-          "nonconverged_best_starts": 45,
+          "outer_nonconverged": 0,
+          "nonconverged_best_starts": 4,
           "inner_folds_with_cold_or_empty_validation": 0
         },
         {
           "name": "Mowafy",
           "fitCount": 150,
-          "nonconverged_best_starts": 23,
+          "outer_nonconverged": 0,
+          "nonconverged_best_starts": 0,
           "inner_folds_with_cold_or_empty_validation": 0
         }
       ]
@@ -225,8 +251,8 @@
       "result": [
         {
           "name": "Stamberga",
-          "rank1_relative_rmse_change": -0.1505421778800492,
-          "rank2_relative_rmse_change": -0.4543666101813807
+          "rank1_relative_rmse_change": -0.15054159236726838,
+          "rank2_relative_rmse_change": -0.4543662340881657
         },
         {
           "name": "Mowafy",
@@ -574,7 +600,7 @@
   ],
   "limitations": [
     "Retrospective existing panel only; no source-independent validation.",
-    "ALS local fits, not global optimum. Selected-start convergence reported.",
+    "ALS local fits, not global optimum. Selected-start convergence and outer convergence reported. Nonconverged iterates are retained and interpreted as provisional.",
     "Cell-fold models and cold-metal models use different holdout definitions; do not compare across splits.",
     "Atomic number is a descriptive covariate, not a proven mechanism.",
     "Cross-medium leave-two-metal tests reuse source-side predictor and target-medium calibration; overlapping folds are not independent.",
