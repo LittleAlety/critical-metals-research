@@ -48,3 +48,23 @@ python tests/test_u391_c1_water_response.py -v
 ```
 
 Machine-readable output: `outputs/u391/U391_C1_WATER_RESPONSE_RESULTS.json`.
+
+
+## Measurement-uncertainty sensitivity (U391-C1.1)
+
+The Baldwin SI methods state that metal concentrations were measured by ICP-OES, organic water by a Metrohm 831 Karl-Fischer coulometer, all analyses were performed in duplicate, and estimated uncertainties are 2% for both metal and water concentrations. The SI reports 21 °C and at least one hour of contact to reach equilibrium (Tables S1/S4; source pages S2–S7).
+
+A 50,000-draw sensitivity calculation was added using independent Gaussian 2% relative errors for each rounded metal and water concentration, and propagating the two measured blank-water values (0.046 and 0.047 M) with the same 2% relative uncertainty. This is **not** a reconstruction of replicate-level data and **not** a formal confidence interval; it is an assumption-conditional measurement-error sensitivity screen.
+
+| Metal | Linear slope 95% sensitivity interval (mol/mol) |
+|---|---:|
+| La | 1.806–1.963 |
+| Pr | 2.495–2.694 |
+| Sm | 4.079–4.472 |
+| Gd | 4.470–4.935 |
+| Dy | 4.242–4.704 |
+| Tm | 4.235–4.652 |
+
+Under this assumed error model, the probability of the ordering La < Pr and Pr < Sm is 1.000; Sm < Gd is 0.9987. The Gd/Dy/Tm order is not resolved (P[Gd < Dy] ≈ 0.066; P[Dy < Tm] ≈ 0.421). These are Monte Carlo ordering frequencies under specified error assumptions, **not p-values**. They support a clear descriptive separation between La/Pr and the heavier-element response in this dataset, but do not establish a monotonic trend across the heavy lanthanides.
+
+The SI's calculated “water per nitrate” quantity is explicitly based on subtracting water associated with free TODGA under a constant-average assumption, dividing by three times the metal concentration, and assuming mononuclear neutral Ln-TODGA complexes. We therefore continue to use the directly measured water concentration only and do not use the derived water/nitrate ratio to infer stoichiometry.
