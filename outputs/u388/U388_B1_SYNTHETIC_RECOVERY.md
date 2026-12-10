@@ -1,3 +1,5 @@
+> **SUPERSEDED / PROVISIONAL HISTORICAL RECORD:** The numerical results and PASS decision below are not the frozen output of the current runner. Use [U388_B1_B2_AUDITED_REANALYSIS.md](U388_B1_B2_AUDITED_REANALYSIS.md) and `scripts/u388/u388_b1_reanalysis.py` instead. The legacy runner timed out during the current audit; its original unit test also failed before the precision fix. Historical content is retained for traceability.
+
 # U388-B1 — Synthetic parameter recovery and identifiability stress test
 
 **Status:** computationally supported for the declared synthetic benchmark only.  
