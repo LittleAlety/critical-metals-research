@@ -9,12 +9,138 @@
     "baseline_is_fixed_to_reported_blank_not_fitted": true
   },
   "results": [
-    {"metal":"La","n":6,"Corg_range_M":[0.004,0.077],"baseline_047_linear_slope_mol_per_mol":1.8743224085,"baseline_046_linear_slope_mol_per_mol":1.8925861062,"linear_in_sample_RMSE_M":0.0116662181,"saturating_amplitude_M":0.2752747629,"saturating_half_response_M":0.0859790768,"saturating_parameter_at_upper_bound":false,"saturating_in_sample_RMSE_M":0.0035987894,"linear_LOOCV_RMSE_M":0.0179610026,"saturating_LOOCV_RMSE_M":0.0076994608},
-    {"metal":"Pr","n":6,"Corg_range_M":[0.004,0.070],"baseline_047_linear_slope_mol_per_mol":2.5840356027,"baseline_046_linear_slope_mol_per_mol":2.6038253953,"linear_in_sample_RMSE_M":0.0086377891,"saturating_amplitude_M":0.5512704999,"saturating_half_response_M":0.1567347908,"saturating_parameter_at_upper_bound":false,"saturating_in_sample_RMSE_M":0.0025350867,"linear_LOOCV_RMSE_M":0.0125204676,"saturating_LOOCV_RMSE_M":0.0045652919},
-    {"metal":"Sm","n":4,"Corg_range_M":[0.007,0.025],"baseline_047_linear_slope_mol_per_mol":4.2472440945,"baseline_046_linear_slope_mol_per_mol":4.2992125984,"linear_in_sample_RMSE_M":0.0059026552,"saturating_amplitude_M":9.9998292527,"saturating_half_response_M":2.3341530659,"saturating_parameter_at_upper_bound":true,"saturating_in_sample_RMSE_M":0.0060526036,"linear_LOOCV_RMSE_M":0.0093195405,"saturating_LOOCV_RMSE_M":0.0095174284},
-    {"metal":"Gd","n":4,"Corg_range_M":[0.005,0.018],"baseline_047_linear_slope_mol_per_mol":4.6661721068,"baseline_046_linear_slope_mol_per_mol":4.7373887240,"linear_in_sample_RMSE_M":0.0044127294,"saturating_amplitude_M":9.9999411667,"saturating_half_response_M":2.1282203662,"saturating_parameter_at_upper_bound":true,"saturating_in_sample_RMSE_M":0.0045023149,"linear_LOOCV_RMSE_M":0.0070001238,"saturating_LOOCV_RMSE_M":0.0071155134},
-    {"metal":"Dy","n":4,"Corg_range_M":[0.005,0.018],"baseline_047_linear_slope_mol_per_mol":4.4345047923,"baseline_046_linear_slope_mol_per_mol":4.5079872204,"linear_in_sample_RMSE_M":0.0023882366,"saturating_amplitude_M":9.9997991293,"saturating_half_response_M":2.2402503946,"saturating_parameter_at_upper_bound":true,"saturating_in_sample_RMSE_M":0.0024734910,"linear_LOOCV_RMSE_M":0.0039545277,"saturating_LOOCV_RMSE_M":0.0040760988},
-    {"metal":"Tm","n":5,"Corg_range_M":[0.005,0.016],"baseline_047_linear_slope_mol_per_mol":4.4031339031,"baseline_046_linear_slope_mol_per_mol":4.4829059829,"linear_in_sample_RMSE_M":0.0011758491,"saturating_amplitude_M":9.9995793235,"saturating_half_response_M":2.2577251860,"saturating_parameter_at_upper_bound":true,"saturating_in_sample_RMSE_M":0.0012382200,"linear_LOOCV_RMSE_M":0.0015363861,"saturating_LOOCV_RMSE_M":0.0016157471}
+    {
+      "metal": "La",
+      "n": 6,
+      "Corg_range_M": [
+        0.004,
+        0.077
+      ],
+      "baseline_047_linear_slope_mol_per_mol": 1.8743224085,
+      "baseline_046_linear_slope_mol_per_mol": 1.8925861062,
+      "linear_in_sample_RMSE_M": 0.0116662181,
+      "saturating_amplitude_M": 0.2752747629,
+      "saturating_half_response_M": 0.0859790768,
+      "saturating_parameter_at_upper_bound": false,
+      "saturating_in_sample_RMSE_M": 0.0035987894,
+      "linear_LOOCV_RMSE_M": 0.0179610026,
+      "saturating_LOOCV_RMSE_M": 0.0076994608,
+      "slope_2pct_error_sensitivity_interval_95": [
+        1.8060740487,
+        1.9627884419
+      ],
+      "slope_2pct_error_sensitivity_median": 1.8832806209
+    },
+    {
+      "metal": "Pr",
+      "n": 6,
+      "Corg_range_M": [
+        0.004,
+        0.07
+      ],
+      "baseline_047_linear_slope_mol_per_mol": 2.5840356027,
+      "baseline_046_linear_slope_mol_per_mol": 2.6038253953,
+      "linear_in_sample_RMSE_M": 0.0086377891,
+      "saturating_amplitude_M": 0.5512704999,
+      "saturating_half_response_M": 0.1567347908,
+      "saturating_parameter_at_upper_bound": false,
+      "saturating_in_sample_RMSE_M": 0.0025350867,
+      "linear_LOOCV_RMSE_M": 0.0125204676,
+      "saturating_LOOCV_RMSE_M": 0.0045652919,
+      "slope_2pct_error_sensitivity_interval_95": [
+        2.4948706672,
+        2.6940057708
+      ],
+      "slope_2pct_error_sensitivity_median": 2.5930571454
+    },
+    {
+      "metal": "Sm",
+      "n": 4,
+      "Corg_range_M": [
+        0.007,
+        0.025
+      ],
+      "baseline_047_linear_slope_mol_per_mol": 4.2472440945,
+      "baseline_046_linear_slope_mol_per_mol": 4.2992125984,
+      "linear_in_sample_RMSE_M": 0.0059026552,
+      "saturating_amplitude_M": 9.9998292527,
+      "saturating_half_response_M": 2.3341530659,
+      "saturating_parameter_at_upper_bound": true,
+      "saturating_in_sample_RMSE_M": 0.0060526036,
+      "linear_LOOCV_RMSE_M": 0.0093195405,
+      "saturating_LOOCV_RMSE_M": 0.0095174284,
+      "slope_2pct_error_sensitivity_interval_95": [
+        4.0792780565,
+        4.4717785397
+      ],
+      "slope_2pct_error_sensitivity_median": 4.2727110219
+    },
+    {
+      "metal": "Gd",
+      "n": 4,
+      "Corg_range_M": [
+        0.005,
+        0.018
+      ],
+      "baseline_047_linear_slope_mol_per_mol": 4.6661721068,
+      "baseline_046_linear_slope_mol_per_mol": 4.737388724,
+      "linear_in_sample_RMSE_M": 0.0044127294,
+      "saturating_amplitude_M": 9.9999411667,
+      "saturating_half_response_M": 2.1282203662,
+      "saturating_parameter_at_upper_bound": true,
+      "saturating_in_sample_RMSE_M": 0.0045023149,
+      "linear_LOOCV_RMSE_M": 0.0070001238,
+      "saturating_LOOCV_RMSE_M": 0.0071155134,
+      "slope_2pct_error_sensitivity_interval_95": [
+        4.4704848728,
+        4.9346451672
+      ],
+      "slope_2pct_error_sensitivity_median": 4.7008201913
+    },
+    {
+      "metal": "Dy",
+      "n": 4,
+      "Corg_range_M": [
+        0.005,
+        0.018
+      ],
+      "baseline_047_linear_slope_mol_per_mol": 4.4345047923,
+      "baseline_046_linear_slope_mol_per_mol": 4.5079872204,
+      "linear_in_sample_RMSE_M": 0.0023882366,
+      "saturating_amplitude_M": 9.9997991293,
+      "saturating_half_response_M": 2.2402503946,
+      "saturating_parameter_at_upper_bound": true,
+      "saturating_in_sample_RMSE_M": 0.002473491,
+      "linear_LOOCV_RMSE_M": 0.0039545277,
+      "saturating_LOOCV_RMSE_M": 0.0040760988,
+      "slope_2pct_error_sensitivity_interval_95": [
+        4.2424572604,
+        4.7039581998
+      ],
+      "slope_2pct_error_sensitivity_median": 4.4716026245
+    },
+    {
+      "metal": "Tm",
+      "n": 5,
+      "Corg_range_M": [
+        0.005,
+        0.016
+      ],
+      "baseline_047_linear_slope_mol_per_mol": 4.4031339031,
+      "baseline_046_linear_slope_mol_per_mol": 4.4829059829,
+      "linear_in_sample_RMSE_M": 0.0011758491,
+      "saturating_amplitude_M": 9.9995793235,
+      "saturating_half_response_M": 2.257725186,
+      "saturating_parameter_at_upper_bound": true,
+      "saturating_in_sample_RMSE_M": 0.00123822,
+      "linear_LOOCV_RMSE_M": 0.0015363861,
+      "saturating_LOOCV_RMSE_M": 0.0016157471,
+      "slope_2pct_error_sensitivity_interval_95": [
+        4.2347553188,
+        4.6521879742
+      ],
+      "slope_2pct_error_sensitivity_median": 4.4434047035
+    }
   ],
   "interpretation": {
     "nonlinear_model_is_empirical_shape_only": true,
@@ -22,7 +148,34 @@
     "LOOCV_is_high_variance_for_n_4_to_6": true,
     "slopes_are_not_coordination_numbers": true,
     "no_cross_source_pooling": true,
-    "no_kW_or_species_fraction_estimated": true
+    "no_kW_or_species_fraction_estimated": true,
+    "pairwise_probabilities_are_assumption_conditional_not_p_values": true
   },
-  "decision": "DESCRIPTIVE_ONLY"
+  "decision": "DESCRIPTIVE_ONLY",
+  "source_measurement_uncertainties": {
+    "ICP_OES_metal_concentration_relative_uncertainty": 0.02,
+    "Karl_Fischer_water_concentration_relative_uncertainty": 0.02,
+    "analyses_performed_in_duplicate": true,
+    "source_values_rounded_to_0_001_M": true
+  },
+  "error_sensitivity_model": {
+    "distribution": "independent Gaussian relative errors",
+    "relative_sd": 0.02,
+    "blank_values_M": [
+      0.046,
+      0.047
+    ],
+    "blank_uncertainty_propagated": true,
+    "draws": 50000,
+    "seed": 3912018,
+    "not_a_reconstruction_of_replicate_level_data": true,
+    "not_a_formal_confidence_interval": true
+  },
+  "pairwise_slope_ordering_probability_under_error_sensitivity": {
+    "La_less_than_Pr": 1,
+    "Pr_less_than_Sm": 1,
+    "Sm_less_than_Gd": 0.99868,
+    "Gd_less_than_Dy": 0.06586,
+    "Dy_less_than_Tm": 0.42078
+  }
 }
