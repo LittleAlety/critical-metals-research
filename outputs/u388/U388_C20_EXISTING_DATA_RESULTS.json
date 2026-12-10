@@ -262,13 +262,12 @@
           "La",
           "Nd",
           "Sm",
-          "Eu",
           "Gd",
           "Dy",
           "Er",
           "Lu"
         ],
-        "n": 8
+        "n": 7
       }
     },
     {
@@ -276,11 +275,11 @@
       "task": "All matched double contrasts, shared exponent cancellation diagnostic",
       "status": "DESCRIPTIVE",
       "result": {
-        "n": 28,
-        "opposite_sign": 19,
+        "n": 21,
+        "opposite_sign": 14,
         "zero": 0,
-        "median_abs_change": 1.5519845643696155,
-        "max_abs_change": 3.5188232131508266
+        "median_abs_change": 1.6079765628105105,
+        "max_abs_change": 3.2024344992456477
       }
     },
     {
@@ -290,48 +289,45 @@
       "result": [
         {
           "pair": "Nd-Gd",
-          "s": -1.5542449377709806,
-          "w": 1.022411192618682,
+          "s": 1.5542449377709806,
+          "w": -1.022411192618682,
           "old_s": 1.554245,
           "old_w": -1.022411,
-          "abs_error_s": 3.1084899377709805,
-          "abs_error_w": 2.044822192618682
+          "abs_error_s": 6.222901949293203e-8,
+          "abs_error_w": 1.9261868211550848e-7
         },
         {
           "pair": "Sm-Gd",
-          "s": -1.3032631626346292,
-          "w": 0.7464238254588996,
+          "s": 1.3032631626346292,
+          "w": -0.7464238254588996,
           "old_s": 1.303263,
           "old_w": -0.746424,
-          "abs_error_s": 2.606526162634629,
-          "abs_error_w": 1.4928478254588997
+          "abs_error_s": 1.626346290972691e-7,
+          "abs_error_w": 1.7454110035064474e-7
         },
         {
           "pair": "Eu-Gd",
-          "s": 1.2272778545658265,
-          "w": 0.2851107718046626,
-          "old_s": -1.227278,
-          "old_w": -0.285111,
-          "abs_error_s": 2.4545558545658266,
-          "abs_error_w": 0.5702217718046626
+          "missing": true,
+          "abs_error_s": null,
+          "abs_error_w": null
         },
         {
           "pair": "La-Lu",
-          "s": -1.890422361348111,
-          "w": 0.014278671963022682,
+          "s": 1.890422361348111,
+          "w": -0.014278671963022682,
           "old_s": 1.890422,
           "old_w": -0.014279,
-          "abs_error_s": 3.780844361348111,
-          "abs_error_w": 0.028557671963022682
+          "abs_error_s": 3.613481109887573e-7,
+          "abs_error_w": 3.280369773178693e-7
         },
         {
           "pair": "Nd-Dy",
-          "s": -2.2104816892742845,
-          "w": 0.47815843799716795,
+          "s": 2.2104816892742845,
+          "w": -0.47815843799716795,
           "old_s": 2.210482,
           "old_w": -0.478158,
-          "abs_error_s": 4.420963689274284,
-          "abs_error_w": 0.956316437997168
+          "abs_error_s": 3.107257153800447e-7,
+          "abs_error_w": 4.3799716792358723e-7
         }
       ]
     },
@@ -343,19 +339,19 @@
         {
           "phi": 0.5,
           "lambda": 0.13999999999999999,
-          "upper_n3_metal_bound": 0.41999999999999993,
+          "upper_n3_metal_bound_fraction_assuming_all_metals_extracted": 0.41999999999999993,
           "common_pool_same_n_double_contrast_correction": 0
         },
         {
           "phi": 1,
           "lambda": 0.06999999999999999,
-          "upper_n3_metal_bound": 0.20999999999999996,
+          "upper_n3_metal_bound_fraction_assuming_all_metals_extracted": 0.20999999999999996,
           "common_pool_same_n_double_contrast_correction": 0
         },
         {
           "phi": 2,
           "lambda": 0.034999999999999996,
-          "upper_n3_metal_bound": 0.10499999999999998,
+          "upper_n3_metal_bound_fraction_assuming_all_metals_extracted": 0.10499999999999998,
           "common_pool_same_n_double_contrast_correction": 0
         }
       ]
@@ -365,11 +361,11 @@
       "task": "Within-source held-out-cell prediction: Stamberga",
       "status": "DESCRIPTIVE",
       "result": {
-        "n": 186,
-        "ligand_mean_RMSE": 2.2189897635413662,
-        "naive_row_col_RMSE": 0.9686758700822727,
-        "rectangle_median_RMSE": 0.6873548221361719,
-        "rectangle_median_MAE": 0.466811989135301
+        "n": 185,
+        "ligand_mean_RMSE": 2.2241145293094275,
+        "naive_row_col_RMSE": 0.9677365217342768,
+        "rectangle_median_RMSE": 0.6782133035768613,
+        "rectangle_median_MAE": 0.4581086390555967
       }
     },
     {
@@ -390,16 +386,16 @@
       "status": "DESCRIPTIVE",
       "result": {
         "stam_to_mow": {
-          "n": 8,
-          "constant_RMSE": 0.3413472900494807,
-          "unit_slope_transfer_RMSE": 1.4287650163348613,
-          "fitted_slope_transfer_RMSE": 0.3591148763547442
+          "n": 7,
+          "constant_RMSE": 0.3609726776925375,
+          "unit_slope_transfer_RMSE": 1.4022562313750901,
+          "fitted_slope_transfer_RMSE": 0.4012079466931211
         },
         "mow_to_stam": {
-          "n": 8,
-          "constant_RMSE": 1.2448869069384603,
-          "unit_slope_transfer_RMSE": 1.4287650163348613,
-          "fitted_slope_transfer_RMSE": 1.2950242576015085
+          "n": 7,
+          "constant_RMSE": 1.2238588148534133,
+          "unit_slope_transfer_RMSE": 1.4022562313750901,
+          "fitted_slope_transfer_RMSE": 1.3028064529803993
         }
       }
     },
@@ -413,6 +409,95 @@
         "independent_validation": false,
         "reason": "No matched tracer/loading series or absolute acid/free-ligand values in audited panel; two historical sources already used by project."
       }
+    },
+    {
+      "id": "21",
+      "task": "Quarantine all numeric values conflicting with censoring ledger",
+      "status": "CORRECTED",
+      "result": {
+        "excluded_keys": [
+          "DGA_3|Eu"
+        ],
+        "strict_numeric_stamberga": 185,
+        "all_downstream_analyses_after_exclusion": true
+      }
+    },
+    {
+      "id": "22",
+      "task": "Unit parser correction and five unit regression tests",
+      "status": "PASS",
+      "result": {
+        "tests": 5,
+        "parsed": [
+          {
+            "input": "0.5 mM each Ln",
+            "M": 0.0005,
+            "kind": "PER_METAL"
+          },
+          {
+            "input": "5 mM",
+            "M": 0.005,
+            "kind": "UNSPECIFIED_TOTAL_OR_SINGLE"
+          }
+        ],
+        "legacy_bug": "old parser lowercases M and multiplies by 1e-3 for M and μM; old registry not overwritten"
+      }
+    },
+    {
+      "id": "23",
+      "task": "Historical omega sign/orientation reconciliation",
+      "status": "CORRECTED",
+      "result": {
+        "definition": "Omega=lnD(M,L2)-lnD(M,L1)-lnD(N,L2)+lnD(N,L1)",
+        "eligible": 4,
+        "within_rounding": 4,
+        "excluded": [
+          "Eu-Gd"
+        ],
+        "note": "legacy omega docstring verbal explanation of positive sign is reversed relative to formula; formula retained"
+      }
+    },
+    {
+      "id": "24",
+      "task": "Robustness to deleting one metal from all-pairs reversal summary",
+      "status": "DESCRIPTIVE",
+      "result": [
+        {
+          "removed": "La",
+          "n": 15,
+          "flips": 10
+        },
+        {
+          "removed": "Nd",
+          "n": 15,
+          "flips": 8
+        },
+        {
+          "removed": "Sm",
+          "n": 15,
+          "flips": 8
+        },
+        {
+          "removed": "Gd",
+          "n": 15,
+          "flips": 11
+        },
+        {
+          "removed": "Dy",
+          "n": 15,
+          "flips": 11
+        },
+        {
+          "removed": "Er",
+          "n": 15,
+          "flips": 12
+        },
+        {
+          "removed": "Lu",
+          "n": 15,
+          "flips": 10
+        }
+      ]
     }
   ],
   "input_blobs": [
@@ -436,6 +521,7 @@
   "limitations": [
     "Existing repository transcriptions, not original raw files; no third-party raw data republished.",
     "Alias mapping from scripts/u387/u387_reversal_analysis.py; no new structure verification.",
+    "Censored conflict excluded before all downstream contrasts and predictions; original source needs review.",
     "Pair contrasts overlap; no independent-sample significance claim.",
     "Held-out cells/metals are not independent sources. No mechanistic fit or external validation certified.",
     "Only four accessible source files audited; not an exhaustive inventory of ignored local training datasets."
