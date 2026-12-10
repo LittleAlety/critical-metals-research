@@ -44,3 +44,12 @@ The public KIT postprint/SI was re-opened and Table SI 2 was checked against the
 The article's summary states that the preferred nitric-acid/TODGA model considered 4:1, 3:1, 2:1, 1:1 and 2:2 HNO3:TODGA adducts. Those are model-fitted/predicted species, not direct molecular identification. This independently supports broadening the acid inventory model beyond sole 1:1 HL accounting for the Woodhead solvent conditions, without establishing that the same adduct family applies universally.
 
 Public postprint/SI: https://publikationen.bibliothek.kit.edu/1000096463/80255065
+
+
+## Baldwin SI methods verification addendum (U391-C1.1)
+
+The SI PDF is directly readable at https://s3-eu-west-1.amazonaws.com/pstorage-acs-6854636/11984150/oc8b00223_si_001.pdf. It confirms that the 0.25 M TODGA/n-dodecane phase was pre-equilibrated with water; initial aqueous HNO3 was 0.001 M and equilibrium aqueous nitrate was held at 0.5 M. Equal 1 mL aqueous/organic phases were contacted at 21 °C for at least one hour. Metal concentrations in both phases were measured by ICP-OES; organic water was measured by a Metrohm 831 Karl-Fischer coulometer. All metal and water analyses were performed in duplicate; estimated uncertainties were 2% for ICP-OES metal concentrations and 2% for water concentrations.
+
+The SI Table S4 contains the 29 metal-containing rows plus the two blanks used here. Its “water per nitrate” calculation is not an independent measurement: it subtracts water assigned to free TODGA under a constant-average correction, divides by three times the metal concentration, and assumes mononuclear neutral Ln-TODGA species. The U391-B/C1 analysis therefore uses only the directly measured organic water and metal concentrations, not the calculated water/nitrate column.
+
+Source: Baldwin et al., Supporting Information, Tables S1/S4 and methods, https://s3-eu-west-1.amazonaws.com/pstorage-acs-6854636/11984150/oc8b00223_si_001.pdf .
