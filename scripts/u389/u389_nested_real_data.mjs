@@ -28,7 +28,7 @@ function analyze(wide,mow,ledger){
    const pred=r=>mu+U[r.i][0]+V[r.j][0]+dot(U[r.i].slice(1),V[r.j].slice(1));
    const obj=()=>train.reduce((s,r)=>s+(pred(r)-r.y)**2,0)+lambda*[...U,...V].reduce((s,v)=>s+dot(v,v),0);
    let prev=obj(),converged=false,iterations=0;
-   for(let t=0;t<160;t++){iterations=t+1;
+   for(let t=0;t<800;t++){iterations=t+1;
     U=groupsI.map(rs=>rs.length?reg(rs.map(r=>[1,...V[r.j].slice(1)]),rs.map(r=>r.y-mu-V[r.j][0]),Array(d).fill(lambda)):Array(d).fill(0));
     V=groupsJ.map(rs=>rs.length?reg(rs.map(r=>[1,...U[r.i].slice(1)]),rs.map(r=>r.y-mu-U[r.i][0]),Array(d).fill(lambda)):Array(d).fill(0));
     let next=obj();if(next>prev+1e-8*Math.max(1,prev))throw Error("ALS objective increased");if(prev-next<=1e-7*Math.max(1,prev)){converged=true;prev=next;break;}prev=next;
@@ -44,9 +44,10 @@ function analyze(wide,mow,ledger){
  add("Deterministic five-fold cell split, coverage and target isolation","PASS",packs.map(p=>({name:p.name,folds:Array.from({length:5},(_,f)=>split(p,5,0).filter(r=>r.fold===f).length)})));
  const grid=[.03,.3,3], ranks=[0,1,2], cvResults=[];
  for(const p of packs){
-  let foldRows=split(p,5,0),err=Object.fromEntries(ranks.map(q=>[q,[]])),chosen=[],baseline=[],nonconv=0,fitCount=0,innerCoverage=0;
+  let foldRows=split(p,5,0),err=Object.fromEntries(ranks.map(q=>[q,[]])),chosen=[],baseline=[],rectangle=[],selected=[],outerNonconv=0,nonconv=0,fitCount=0,innerCoverage=0;
   for(let f=0;f<5;f++){let tr=foldRows.filter(r=>r.fold!==f),te=foldRows.filter(r=>r.fold===f);
-   for(const r of te)baseline.push(mean(tr.filter(t=>t.i===r.i).map(t=>t.y))-r.y);
+   const candidatePred=[]; const tm=new Map(tr.map(t=>[t.i+'|'+t.j,t.y]));
+   for(const r of te){baseline.push(mean(tr.filter(t=>t.i===r.i).map(t=>t.y))-r.y);let rect=[];for(let i=0;i<p.ls.length;i++)if(i!==r.i&&tm.has(i+'|'+r.j))for(let j=0;j<p.ms.length;j++)if(j!==r.j&&tm.has(r.i+'|'+j)&&tm.has(i+'|'+j))rect.push(tm.get(r.i+'|'+j)+tm.get(i+'|'+r.j)-tm.get(i+'|'+j));if(!rect.length)throw Error('rectangle empty');rect.sort((a,b)=>a-b);rectangle.push((rect[Math.floor((rect.length-1)/2)]+rect[Math.floor(rect.length/2)])/2-r.y);}
    for(let q of ranks){let scores=[];
     for(let lam of grid){let e=[];
      for(let g=0;g<3;g++){let train=tr.filter(r=>(2*r.i+r.j)%3!==g),val=tr.filter(r=>(2*r.i+r.j)%3===g);if(!val.length||val.some(r=>!train.some(t=>t.i===r.i)||!train.some(t=>t.j===r.j))){ // Cold entities get zero residual coordinates, explicitly track rather than drop.
@@ -56,16 +57,17 @@ function analyze(wide,mow,ledger){
      scores.push({lam,rmse:stats(e).rmse});
     }
     scores.sort((a,b)=>a.rmse-b.rmse||a.lam-b.lam);let a=fit(p,tr,q,scores[0].lam);fitCount++;nonconv+=+!a.converged;
-    err[q].push(...te.map(r=>a.predict(r)-r.y));chosen.push({outer:f,rank:q,lambda:scores[0].lam});
+    const errors=te.map(r=>a.predict(r)-r.y);err[q].push(...errors);outerNonconv+=+!a.converged;candidatePred.push({q,errors,innerRMSE:scores[0].rmse});chosen.push({outer:f,rank:q,lambda:scores[0].lam,outer_converged:a.converged,outer_iterations:a.iterations});
    }
+   candidatePred.sort((a,b)=>a.innerRMSE-b.innerRMSE||a.q-b.q);selected.push(...candidatePred[0].errors);
   }
   if(ranks.some(q=>err[q].length!==p.rows.length))throw Error("outer denominator");
-  cvResults.push({name:p.name,baseline:stats(baseline),models:ranks.map(q=>({rank:q,...stats(err[q])})),chosen,fitCount,nonconverged_best_starts:nonconv,inner_folds_with_cold_or_empty_validation:innerCoverage});
+  cvResults.push({name:p.name,baseline:stats(baseline),rectangle:stats(rectangle),nested_rank_selection:stats(selected),models:ranks.map(q=>({rank:q,...stats(err[q])})),chosen,fitCount,outer_nonconverged:outerNonconv,nonconverged_best_starts:nonconv,inner_folds_with_cold_or_empty_validation:innerCoverage});
  }
- add("Nested tuning: ridge rank 0 (additive)","DESCRIPTIVE",cvResults.map(x=>({name:x.name,...x.models[0],baseline:x.baseline,lambda:x.chosen.filter(y=>y.rank===0).map(y=>y.lambda)})));
+ add("Nested tuning: ridge rank 0 (additive)","DESCRIPTIVE",cvResults.map(x=>({name:x.name,...x.models[0],baseline:x.baseline,rectangle:x.rectangle,nested_rank_selection:x.nested_rank_selection,lambda:x.chosen.filter(y=>y.rank===0).map(y=>y.lambda)})));
  add("Nested tuning: rank 1 interaction","DESCRIPTIVE",cvResults.map(x=>({name:x.name,...x.models[1],lambda:x.chosen.filter(y=>y.rank===1).map(y=>y.lambda)})));
  add("Nested tuning: rank 2 interaction","DESCRIPTIVE",cvResults.map(x=>({name:x.name,...x.models[2],lambda:x.chosen.filter(y=>y.rank===2).map(y=>y.lambda)})));
- add("ALS convergence and inner-fold coverage audit","AUDITED",cvResults.map(({name,fitCount,nonconverged_best_starts,inner_folds_with_cold_or_empty_validation})=>({name,fitCount,nonconverged_best_starts,inner_folds_with_cold_or_empty_validation})));
+ add("ALS convergence and inner-fold coverage audit","AUDITED",cvResults.map(({name,fitCount,outer_nonconverged,nonconverged_best_starts,inner_folds_with_cold_or_empty_validation})=>({name,fitCount,outer_nonconverged,nonconverged_best_starts,inner_folds_with_cold_or_empty_validation})));
  add("Interaction gain relative to fitted additive null","DESCRIPTIVE",cvResults.map(x=>({name:x.name,rank1_relative_rmse_change:x.models[1].rmse/x.models[0].rmse-1,rank2_relative_rmse_change:x.models[2].rmse/x.models[0].rmse-1})));
  // Cold metal: use known Z as fixed external covariate. Per-ligand trend with regularization; no test-metal values.
  function cold(p,axis){let errors={mean:[],linear:[],quadratic:[]},edge={mean:[],linear:[],quadratic:[]},mid={mean:[],linear:[],quadratic:[]};
