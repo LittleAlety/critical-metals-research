@@ -11,7 +11,36 @@
       "different acid/nitrate regimes",
       "different ligand concentrations",
       "different study designs and measured responses"
-    ]
+    ],
+    "woodhead_conditions": {
+      "extractant": "TODGA",
+      "diluent": "Exxsol D80",
+      "temperature_C": "ambient, approximately 20-25",
+      "aqueous_organic_volume_ratio": "1:1",
+      "contact_time_min": 15,
+      "initial_acid_M": [
+        0.969,
+        2.858,
+        5.872
+      ],
+      "note": "Series 4 only; not pooled with Baldwin."
+    },
+    "baldwin_conditions": {
+      "extractant": "TODGA",
+      "extractant_initial_M": 0.25,
+      "diluent": "n-dodecane",
+      "initial_aqueous_HNO3_M": 0.001,
+      "equilibrium_aqueous_nitrate_M": 0.5,
+      "temperature_C": 21,
+      "aqueous_organic_volume_ratio": "1:1",
+      "contact_time_min": 60,
+      "water_pre_equilibration": true,
+      "analytical_uncertainty_percent": {
+        "ICP_OES": 2,
+        "Karl_Fischer": 2
+      },
+      "note": "Baldwin SI; water/nitrate derived column excluded; do not pool with Woodhead."
+    }
   },
   "acid_groups": [
     {
@@ -21,7 +50,8 @@
       "ratio_max": 0.25333333333333335,
       "n_point_ratio_gt_1": 0,
       "n_minus_reported_one_sd_gt_1": 0,
-      "minimum_minus_one_sd_ratio": 0.108
+      "minimum_minus_one_sd_ratio": 0.108,
+      "uncertainty_interpretation": "one-SD sensitivity stress only; not a hard bound/CI"
     },
     {
       "initial_acid_M": 2.858,
@@ -30,7 +60,8 @@
       "ratio_max": 1.04,
       "n_point_ratio_gt_1": 3,
       "n_minus_reported_one_sd_gt_1": 0,
-      "minimum_minus_one_sd_ratio": 0.816
+      "minimum_minus_one_sd_ratio": 0.8160000000000001,
+      "uncertainty_interpretation": "one-SD sensitivity stress only; not a hard bound/CI"
     },
     {
       "initial_acid_M": 5.872,
@@ -39,7 +70,8 @@
       "ratio_max": 1.8933333333333333,
       "n_point_ratio_gt_1": 9,
       "n_minus_reported_one_sd_gt_1": 9,
-      "minimum_minus_one_sd_ratio": 1.64304
+      "minimum_minus_one_sd_ratio": 1.64304,
+      "uncertainty_interpretation": "one-SD sensitivity stress only; not a hard bound/CI"
     }
   ],
   "water_groups": [
@@ -50,18 +82,28 @@
         0.004,
         0.077
       ],
-      "ols_free_intercept": {
-        "slope": 1.62301438399,
-        "intercept": 0.06075997498,
-        "r2": 0.9600763424
-      },
-      "through_blank_slope_0_046": 1.89258610625,
-      "through_blank_slope_0_047": 1.87432240847,
-      "leave_one_out_ols_slope_range": [
-        1.49084249084,
-        1.92795190223
+      "organic_water_range_M": [
+        0.058,
+        0.173
       ],
-      "common_window_n": 1,
+      "ols_free_intercept": {
+        "n": 6,
+        "slope": 1.6230143839899933,
+        "intercept": 0.06075997498436524,
+        "r2": 0.9600763423894128
+      },
+      "through_blank_slope_0_046": 1.8925861062463514,
+      "through_blank_slope_0_047": 1.8743224084730217,
+      "leave_one_out_ols_slope_range": [
+        1.4908424908424909,
+        1.927951902227479
+      ],
+      "common_loading_window_0_007_to_0_016_M_n": 1,
+      "common_window_ols": {
+        "n": 1,
+        "status": "INSUFFICIENT"
+      },
+      "spearman_loading_water": 1,
       "rounded_initial_equals_organic_n": 0
     },
     {
@@ -71,18 +113,28 @@
         0.004,
         0.07
       ],
-      "ols_free_intercept": {
-        "slope": 2.3935991872,
-        "intercept": 0.05662296165,
-        "r2": 0.9855775177
-      },
-      "through_blank_slope_0_046": 2.60382539532,
-      "through_blank_slope_0_047": 2.58403560269,
-      "leave_one_out_ols_slope_range": [
-        2.2691588785,
-        2.60908281389
+      "organic_water_range_M": [
+        0.059,
+        0.215
       ],
-      "common_window_n": 1,
+      "ols_free_intercept": {
+        "n": 6,
+        "slope": 2.3935991871983746,
+        "intercept": 0.05662296164592327,
+        "r2": 0.9855775176734917
+      },
+      "through_blank_slope_0_046": 2.6038253953224126,
+      "through_blank_slope_0_047": 2.584035602689139,
+      "leave_one_out_ols_slope_range": [
+        2.269158878504673,
+        2.609082813891362
+      ],
+      "common_loading_window_0_007_to_0_016_M_n": 1,
+      "common_window_ols": {
+        "n": 1,
+        "status": "INSUFFICIENT"
+      },
+      "spearman_loading_water": 1,
       "rounded_initial_equals_organic_n": 0
     },
     {
@@ -92,18 +144,30 @@
         0.007,
         0.025
       ],
-      "ols_free_intercept": {
-        "slope": 4.91436464088,
-        "intercept": 0.03416298343,
-        "r2": 0.98971582
-      },
-      "through_blank_slope_0_046": 4.29921259843,
-      "through_blank_slope_0_047": 4.24724409449,
-      "leave_one_out_ols_slope_range": [
-        4.38188976378,
-        5.42307692308
+      "organic_water_range_M": [
+        0.071,
+        0.161
       ],
-      "common_window_n": 2,
+      "ols_free_intercept": {
+        "n": 4,
+        "slope": 4.914364640883978,
+        "intercept": 0.03416298342541435,
+        "r2": 0.9897158200184069
+      },
+      "through_blank_slope_0_046": 4.299212598425197,
+      "through_blank_slope_0_047": 4.247244094488188,
+      "leave_one_out_ols_slope_range": [
+        4.381889763779528,
+        5.423076923076923
+      ],
+      "common_loading_window_0_007_to_0_016_M_n": 2,
+      "common_window_ols": {
+        "n": 2,
+        "slope": 4.285714285714288,
+        "intercept": 0.04099999999999997,
+        "r2": 1
+      },
+      "spearman_loading_water": 1,
       "rounded_initial_equals_organic_n": 3
     },
     {
@@ -113,18 +177,30 @@
         0.005,
         0.018
       ],
-      "ols_free_intercept": {
-        "slope": 5.27551020408,
-        "intercept": 0.03844387755,
-        "r2": 0.98721881296
-      },
-      "through_blank_slope_0_046": 4.73738872404,
-      "through_blank_slope_0_047": 4.66617210682,
-      "leave_one_out_ols_slope_range": [
-        4.7,
-        5.89795918367
+      "organic_water_range_M": [
+        0.067,
+        0.137
       ],
-      "common_window_n": 2,
+      "ols_free_intercept": {
+        "n": 4,
+        "slope": 5.275510204081633,
+        "intercept": 0.03844387755102041,
+        "r2": 0.9872188129617968
+      },
+      "through_blank_slope_0_046": 4.737388724035609,
+      "through_blank_slope_0_047": 4.666172106824927,
+      "leave_one_out_ols_slope_range": [
+        4.699999999999999,
+        5.897959183673473
+      ],
+      "common_loading_window_0_007_to_0_016_M_n": 2,
+      "common_window_ols": {
+        "n": 2,
+        "slope": 5.000000000000003,
+        "intercept": 0.038999999999999965,
+        "r2": 1
+      },
+      "spearman_loading_water": 1,
       "rounded_initial_equals_organic_n": 3
     },
     {
@@ -134,18 +210,30 @@
         0.005,
         0.018
       ],
-      "ols_free_intercept": {
-        "slope": 4.78865979381,
-        "intercept": 0.04218041237,
-        "r2": 0.9962299739
-      },
-      "through_blank_slope_0_046": 4.50798722045,
-      "through_blank_slope_0_047": 4.43450479233,
-      "leave_one_out_ols_slope_range": [
-        4.44262295082,
-        4.97540983607
+      "organic_water_range_M": [
+        0.067,
+        0.13
       ],
-      "common_window_n": 2,
+      "ols_free_intercept": {
+        "n": 4,
+        "slope": 4.788659793814433,
+        "intercept": 0.04218041237113403,
+        "r2": 0.9962299739007072
+      },
+      "through_blank_slope_0_046": 4.5079872204472835,
+      "through_blank_slope_0_047": 4.434504792332268,
+      "leave_one_out_ols_slope_range": [
+        4.442622950819672,
+        4.975409836065574
+      ],
+      "common_loading_window_0_007_to_0_016_M_n": 2,
+      "common_window_ols": {
+        "n": 2,
+        "slope": 4.399999999999997,
+        "intercept": 0.04540000000000004,
+        "r2": 1
+      },
+      "spearman_loading_water": 1,
       "rounded_initial_equals_organic_n": 4
     },
     {
@@ -155,18 +243,30 @@
         0.005,
         0.016
       ],
-      "ols_free_intercept": {
-        "slope": 4.63903743316,
-        "intercept": 0.04404278075,
-        "r2": 0.99860173075
-      },
-      "through_blank_slope_0_046": 4.48290598291,
-      "through_blank_slope_0_047": 4.40313390313,
-      "leave_one_out_ols_slope_range": [
-        4.54347826087,
-        4.85981308411
+      "organic_water_range_M": [
+        0.068,
+        0.119
       ],
-      "common_window_n": 4,
+      "ols_free_intercept": {
+        "n": 5,
+        "slope": 4.639037433155079,
+        "intercept": 0.04404278074866312,
+        "r2": 0.9986017303379733
+      },
+      "through_blank_slope_0_046": 4.482905982905983,
+      "through_blank_slope_0_047": 4.403133903133903,
+      "leave_one_out_ols_slope_range": [
+        4.5434782608695645,
+        4.8598130841121465
+      ],
+      "common_loading_window_0_007_to_0_016_M_n": 4,
+      "common_window_ols": {
+        "n": 4,
+        "slope": 4.8598130841121465,
+        "intercept": 0.04103738317757013,
+        "r2": 0.9996450964154738
+      },
+      "spearman_loading_water": 1,
       "rounded_initial_equals_organic_n": 5
     }
   ],
@@ -182,23 +282,23 @@
     "Dy": 2,
     "Tm": 4
   },
+  "common_window_support": "not sufficient for a balanced six-metal slope comparison; sample counts are reported per metal",
   "water_blank_sensitivity_M": [
     0.046,
     0.047
   ],
   "key_interpretation": [
-    "Woodhead high-acid rows reject sole 1:1 ligand-bearing HL accounting under the reported basis after the source-estimated one-SD stress test; alternative species not identified.",
-    "Baldwin direct organic water and metal measurements used; derived water-per-nitrate excluded.",
-    "The common loading overlap across all six metals is only 0.007–0.016 M, with highly unbalanced support (1,1,2,2,2,4); a six-metal matched-loading slope ranking is not defensible.",
-    "OLS slopes with free intercept differ from through-blank slopes, demonstrating that slope estimates depend on the assumed blank/intercept model.",
-    "Leave-one-out slopes are reported as sensitivity ranges, not confidence intervals.",
-    "Water slopes are net uptake summaries, not coordination numbers or binding constants.",
-    "Rounded initial and organic metal equality occurs in 15/29 rows; precise aqueous subtraction and absolute D reconstruction are unsafe."
+    "The high-acid Woodhead Series 4 rows remain incompatible with sole 1:1 ligand-bearing HL accounting under the reported total-organic-acid/TODGA basis, even after a one-SD downward stress test; this does not identify the alternative acid species.",
+    "Baldwin measured water and metal directly, but the published water-per-nitrate column is derived and excluded.",
+    "The six metal loading ranges overlap only over the narrow common interval reported above; sample sizes within that interval are unbalanced, preventing a defensible common-range metal ranking.",
+    "Water-versus-metal slopes are descriptive response summaries, not coordination numbers, binding constants, or proof of outer-sphere hydration.",
+    "Rounded initial and organic metal values frequently coincide; precise aqueous equilibrium concentrations and absolute D must not be reconstructed from rounded differences."
   ],
   "limitations": [
     "Source PDFs are not byte-frozen; SHA256 remains NOT_FROZEN.",
-    "No blind independent second transcription has been completed.",
+    "No independent blind second transcription has been completed.",
     "No matched experiment measures acid loading, water loading, free ligand activity and both metal distributions together.",
-    "No equilibrium constants or activity coefficients are estimated."
+    "No equilibrium constants or activity coefficients are estimated.",
+    "Small, unequal per-metal sample sizes preclude strong inferential claims."
   ]
 }
