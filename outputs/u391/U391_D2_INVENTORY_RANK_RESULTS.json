@@ -1,0 +1,79 @@
+{
+  "classification": "HYPOTHETICAL_STOICHIOMETRIC_OBSERVABILITY_DESIGN_AUDIT",
+  "species_are_hypothetical_candidates_not_experimental_assignments": true,
+  "basis": [
+    "mol HNO3",
+    "mol H2O",
+    "mol TODGA",
+    "mol metal"
+  ],
+  "cases": {
+    "acid_inventory_only": {
+      "observations": [
+        "H_inventory"
+      ],
+      "species_count": 11,
+      "rank": 1,
+      "nullity": 10,
+      "minimum_additional_independent_species_selective_observables_for_full_column_rank": 10,
+      "singular_values": [
+        5.91607978
+      ]
+    },
+    "acid_and_water_inventory": {
+      "observations": [
+        "H_inventory",
+        "W_inventory"
+      ],
+      "species_count": 11,
+      "rank": 2,
+      "nullity": 9,
+      "minimum_additional_independent_species_selective_observables_for_full_column_rank": 9,
+      "singular_values": [
+        5.91607978,
+        3.31662479
+      ]
+    },
+    "acid_water_and_ligand_inventory": {
+      "observations": [
+        "H_inventory",
+        "W_inventory",
+        "L_bound_inventory"
+      ],
+      "species_count": 11,
+      "rank": 3,
+      "nullity": 8,
+      "minimum_additional_independent_species_selective_observables_for_full_column_rank": 8,
+      "singular_values": [
+        7.12809561,
+        4.75868938,
+        1.88285111
+      ]
+    },
+    "all_four_bulk_inventories": {
+      "observations": [
+        "H_inventory",
+        "W_inventory",
+        "L_bound_inventory",
+        "M_inventory"
+      ],
+      "species_count": 11,
+      "rank": 4,
+      "nullity": 7,
+      "minimum_additional_independent_species_selective_observables_for_full_column_rank": 7,
+      "singular_values": [
+        7.17511836,
+        4.91198029,
+        1.89012592,
+        0.90418483
+      ]
+    }
+  },
+  "conclusion": {
+    "bulk_inventories_do_not_resolve_individual_species": true,
+    "even_four_bulk_inventories_have_nonzero_species_nullity": true,
+    "additional_independent_spectroscopic_or_species_selective_observables_required": true,
+    "equilibrium_law_and_activity_design_are_additional_constraints_not_in_this_linear_inventory_matrix": true,
+    "not_a_fitted_extraction_model": true
+  }
+}
