@@ -80,6 +80,7 @@ def main():
     # Exact common loading overlap across all six metals, and per-metal support.
     ranges={r["metal"]:r["organic_metal_range_M"] for r in wg}
     common_lo=max(v[0] for v in ranges.values()); common_hi=min(v[1] for v in ranges.values())
+    common_counts={r["metal"]:r["common_loading_window_0_007_to_0_016_M_n"] for r in wg}
     result={
       "classification":"SOURCE_STRATIFIED_DESCRIPTIVE_REANALYSIS",
       "input_dataset":"outputs/u393/U393_CONDITIONED_LOADING_DATA.json",
@@ -94,6 +95,7 @@ def main():
         "baldwin_conditions":d["water"]["conditions"]},
       "acid_groups":ag,"water_groups":wg,
       "six_metal_common_loading_overlap_M":[common_lo,common_hi],
+      "common_window_support_counts":common_counts,
       "common_window_support":"not sufficient for a balanced six-metal slope comparison; sample counts are reported per metal",
       "water_blank_sensitivity_M":[.046,.047],
       "key_interpretation":[
