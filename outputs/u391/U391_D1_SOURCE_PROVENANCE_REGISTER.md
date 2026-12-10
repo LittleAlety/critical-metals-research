@@ -40,3 +40,7 @@ Relevant source locations:
 - SI Table S4: PDF p. S7, all 29 metal-containing organic water/metal rows and two blanks.
 
 This supersedes the historical SI-access failure noted in PLAN U 2.0 Week 1. The original bytes still have not been retained in the repository, so SHA256 remains NOT_FROZEN.
+
+## Existing checksum-file scope
+
+The existing `outputs/u391/SHA256SUMS` file contains hashes for four earlier U391-A text/code artifacts only. It does not hash the Woodhead or Baldwin source PDFs, nor does it cover all U391-B/C/D artifacts. It must not be cited as evidence that either primary source is byte-frozen.
