@@ -1,6 +1,8 @@
 import unittest
-import numpy as np
-from scripts.u391.u392_g_selectivity_bounds import (
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts' / 'u391'))
+from u392_g_selectivity_bounds import (
     A, NAMES, fractional_bounds, distribution_selectivity_bounds, synthetic_demo
 )
 
