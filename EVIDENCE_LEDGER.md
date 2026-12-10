@@ -1206,3 +1206,8 @@
 | C957 | ★★★ U386-E ML2/ML3 不可检验：单一配体浓度 0.1 M；高 D 配体消耗 14–21% —— 明确否定「实验证明共存」；L_total≠L_free 已量化。 | BLOCKED_INSUFFICIENT_COMPARABLE_DATA | DEC-1481 | ★★★★★ |
 | C958 | ★★★ U386-F 4/4 反应配平；标准态 ΔG° 不可计算；5 循环全阻断 —— 配体计量 3 vs 2 ⇒ 条件常数不可直接相减；无活度系数 ⇒ 只得 K′。 | BLOCKED | DEC-1482 | ★★★★★ |
 | C959 | ★★★ U386 总判定 PARTIALLY_SUPPORTED —— 统一的是热力学约束，不是参数数值；4 个可证伪预测 P1–P4。 | PARTIALLY_SUPPORTED | DEC-1482 | ★★★★★ |
+
+| C960 | ★★★ Gergoric 2017 原文负载/机理边界 —— 3.1 M HNO3、4000 mg/L 磁体粉末、O:A=1、25±1 °C、50 min、三重复；作者明确低 TODGA 有机相饱和、不能做常规斜率分析，并提出低浓度离子交换机制。Table 2 caption 与表体/方法浓度列表不一致。 | PRIMARY_SOURCE_CONFIRMED | DOI 10.1007/s40831-017-0122-8; outputs/u390/U390_LOADING_JOINT_RATIO_REPORT.md; DEC-1483 | ★★★★★ |
+| C961 | ★★★ 由磁体组成表与 4000 mg/L 粉末浓度推算 ΣREE≈8.0478 mM —— Nd 7.0382 mM、Pr 0.74375 mM、Dy 0.26585 mM；0.01 M TODGA 的理想 1:2/1:3 容量不足以覆盖全部估算 REE 进料。属组成换算估计，不是萃取步骤的直接 ICP 测量，也不等于实际负载量。 | DERIVED_CONDITIONAL | outputs/u390/U390_LOADING_JOINT_RATIO_RESULTS.json; DEC-1483 | ★★★★ |
+| C962 | ★★★ Gergoric Table 2 的三金属联合分解 —— Q=SF(Dy/Pr)/SF(Dy/Nd)=D_Nd/D_Pr，精确消去共同 Dy 分子；25 个保守矩形 ±1SD 区间中 11 个排除 Q=1。Toluene 的共同 Dy/轻稀土变化远大于 Nd/Pr 对比变化。两条 SF 不是独立证据，±1SD 矩形包络不是置信区间。 | DERIVED_DESCRIPTIVE | outputs/u390/U390_LOADING_JOINT_RATIO_RESULTS.json; DEC-1483 | ★★★★ |
+| C963 | ★★★ U389 机制解释修正 —— M23 的数学单调性定理不变，但 Gergoric 的高负载、低配体离子交换条件违反其固定系数共同溶剂化前提；10/40 斜率界限违反不能作为新络合计量数证据。绝对平衡常数拟合仍不可识别。 | CORRECTED_INTERPRETATION | outputs/u389/U389_CONCENTRATION_SHAPE_REPORT.md; outputs/u390/U390_LOADING_JOINT_RATIO_REPORT.md; DEC-1483 | ★★★★★ |
