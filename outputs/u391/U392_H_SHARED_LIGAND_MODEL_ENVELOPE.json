@@ -1,0 +1,95 @@
+{
+  "classification": "SYNTHETIC_SHARED_LIGAND_AND_MODEL_ENVELOPE_AUDIT",
+  "seed": 39208,
+  "species_basis": "hypothetical candidates, not species assignments",
+  "observations_without_metal": [
+    "organic H inventory",
+    "organic water inventory",
+    "total TODGA inventory including free L"
+  ],
+  "observations_with_metal": [
+    "same three inventories",
+    "organic metal A inventory",
+    "organic metal B inventory"
+  ],
+  "relative_interval_error": 0.01,
+  "models": {
+    "core": {
+      "species_count": 9,
+      "rank": 3,
+      "shared_free_ligand_explicit": true,
+      "inventory_feasible": true,
+      "selectivity_without_metal_observation": {
+        "status": "DENOMINATOR_NOT_STRICTLY_POSITIVE",
+        "minimum_denominator": 0
+      },
+      "selectivity_with_metal_observations": {
+        "status": "BOUNDED",
+        "lower": 0.7722019641564146,
+        "upper": 0.8037171958330359,
+        "minimum_denominator": 2.7221665202845555
+      }
+    },
+    "acid_rich": {
+      "species_count": 15,
+      "rank": 3,
+      "shared_free_ligand_explicit": true,
+      "inventory_feasible": true,
+      "selectivity_without_metal_observation": {
+        "status": "DENOMINATOR_NOT_STRICTLY_POSITIVE",
+        "minimum_denominator": 0
+      },
+      "selectivity_with_metal_observations": {
+        "status": "BOUNDED",
+        "lower": 0.7722019641564146,
+        "upper": 0.8037171958330359,
+        "minimum_denominator": 2.7221665202845555
+      }
+    },
+    "water_rich": {
+      "species_count": 11,
+      "rank": 3,
+      "shared_free_ligand_explicit": true,
+      "inventory_feasible": true,
+      "selectivity_without_metal_observation": {
+        "status": "DENOMINATOR_NOT_STRICTLY_POSITIVE",
+        "minimum_denominator": 0
+      },
+      "selectivity_with_metal_observations": {
+        "status": "BOUNDED",
+        "lower": 0.7722019641564146,
+        "upper": 0.8037171958330359,
+        "minimum_denominator": 2.7221665202845555
+      }
+    },
+    "combined": {
+      "species_count": 17,
+      "rank": 3,
+      "shared_free_ligand_explicit": true,
+      "inventory_feasible": true,
+      "selectivity_without_metal_observation": {
+        "status": "DENOMINATOR_NOT_STRICTLY_POSITIVE",
+        "minimum_denominator": 0
+      },
+      "selectivity_with_metal_observations": {
+        "status": "BOUNDED",
+        "lower": 0.7722019641564146,
+        "upper": 0.8037171958330359,
+        "minimum_denominator": 2.7221665202845555
+      }
+    }
+  },
+  "key_findings": {
+    "acid_water_total_ligand_alone_identify_finite_A_over_B": false,
+    "all_models_allow_zero_B_loading_without_metal_observation": true,
+    "measured_total_metal_ratio_is_invariant_to_speciation_model": true,
+    "interpretation": "The finite total-metal loading ratio comes from metal inventory observations, not from resolving microscopic species."
+  },
+  "limitations": [
+    "Synthetic stoichiometric design only; no experimental data fitted.",
+    "Free ligand is included in a shared total-ligand balance, but no free-ligand activity law is imposed.",
+    "No equilibrium constants, activity coefficients, phase equilibrium or mass-transfer model.",
+    "The model envelope covers only the four enumerated candidate sets.",
+    "A finite inventory ratio is not a prediction of equilibrium separation factor without thermodynamic or independently measured aqueous constraints."
+  ]
+}
