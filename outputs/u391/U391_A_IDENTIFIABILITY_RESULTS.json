@@ -16,14 +16,14 @@
     "restricted_adduct_factor": "q=1+kH*aH+kW*aW",
     "acid_adduct_assumption": "kH*aH*L_free is a 1:1 ligand-bearing acid adduct; not universal acid co-extraction",
     "water_adduct_assumption": "kW*aW*L_free is optional and only for chemically supported ligand-bearing water adducts",
-    "transformed_balance": "x+(gamma_L/q)*sum_i(C_i,0/c_standard)*S1_i/(1+phi*D_i)=(gamma_L/q)*(L_T-L_other)/c_standard",
+    "transformed_balance": "x+(gamma_L/q)*sum_i(C_i,0/c_standard)*S1_i/(1+phi*D_i)=(gamma_L/q)*((L_T-L_other)/c_standard)",
     "S1": "sum_n n*beta_i,n*x**n",
     "S2": "sum_n n**2*beta_i,n*x**n"
   },
   "uniqueness_proof": {
-    "derivative": "F'(x)=1+(gamma/q)*sum_i(C_i,0/c0)*[S2_i*(1+phi*D_i)-phi*S1_i^2]/[x*(1+phi*D_i)^2]",
+    "derivative": "F'(x)=1+(gamma/q)*sum_i(C_i,0/c_standard)*[S2_i*(1+phi*D_i)-phi*S1_i^2]/[x*(1+phi*D_i)^2]",
     "inequality": "S2_i*D_i-S1_i^2>=0 by Cauchy-Schwarz",
-    "consequence": "F'(x)>=1; F(0)<0 and F((gamma/q)*(L_T-L_other)/c0)>=0; exactly one physical free-activity root",
+    "consequence": "F'(x)>=1; F(0)<0 and F((gamma/q)*(L_T-L_other)/c_standard)>=0; exactly one physical free-activity root",
     "assumptions": [
       "positive conditional species coefficients",
       "positive stoichiometries",
