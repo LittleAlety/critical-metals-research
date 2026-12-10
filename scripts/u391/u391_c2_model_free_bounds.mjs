@@ -40,6 +40,15 @@ function analyze(acidRows,waterRows) {
   const high=acidDiagnostics.filter(r=>r.initial_acid_M===5.872);
   return {
     classification:'MODEL_FREE_INVENTORY_BOUND_AND_SECANT_DIAGNOSTIC',
+    uncertainty_note:'Reported error is the source paper model-estimated one-standard-deviation error, not a hard bound or calibrated joint confidence interval. Subtracting it once is a sensitivity stress test only.',
+    source_provenance:{
+      woodhead_doi:'10.1080/07366299.2019.1625201',
+      woodhead_table:'Supporting information Table SI 2, Series 4, PDF pp. 25-26',
+      woodhead_conditions:'Exxsol D80; ambient approximately 20-25 C; A/O=1',
+      woodhead_error_definition:'one standard deviation from gPROMS heteroscedastic error model',
+      baldwin_doi:'10.1021/acscentsci.8b00223',
+      baldwin_tables:'Supporting Information Tables S1 and S4'
+    },
     source_rows:{woodhead_acid:acidRows.length,baldwin_metal_water:waterRows.length},
     water:waterDiagnostics,
     acid:acidDiagnostics,
@@ -55,6 +64,7 @@ function analyze(acidRows,waterRows) {
       secant_violations_are_not_mechanistic_breakpoints:true,
       secants_use_rounded_source_values:true,
       acid_bound_is_conditional_on_reported_total_organic_acid_and_TODGA_basis:true,
+      one_sigma_adjustment_is_not_a_confidence_bound:true,
       non_HL_inventory_is_not_a_species_assignment:true,
       no_equilibrium_constants_or_coordination_numbers_estimated:true
     }
