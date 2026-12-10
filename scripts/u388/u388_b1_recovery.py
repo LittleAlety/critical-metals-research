@@ -61,7 +61,7 @@ def fit(data, y, ns, seed, starts=4):
     def residual(logk):
         pred = np.array([predict(row, ns, logk) for row in data])
         return np.log(pred) - np.log(y)
-    base = np.log([TRUE_K.get(n, 1.0e4) for n in ns])
+    base = np.full(len(ns), np.log(1.0e4))
     best = None
     for i in range(starts):
         x0 = base if i == 0 else base + rng.normal(0.0, 1.5, len(ns))
@@ -69,9 +69,13 @@ def fit(data, y, ns, seed, starts=4):
             residual, x0, bounds=(-30.0, 30.0), max_nfev=2000,
             xtol=1e-10, ftol=1e-10, gtol=1e-10,
         )
+        if not candidate.success or not np.all(np.isfinite(candidate.fun)):
+            continue
         score = float(np.dot(candidate.fun, candidate.fun))
         if best is None or score < best[0]:
             best = (score, candidate)
+    if best is None:
+        raise RuntimeError('all optimization starts failed')
     return best[1]
 
 
