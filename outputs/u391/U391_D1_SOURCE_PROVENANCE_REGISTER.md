@@ -5,7 +5,7 @@ Status: **PARTIAL**. Bibliographic and table/page provenance is now recorded. Ra
 | Dataset | DOI / primary source | Table and rows | Conditions / source notes | Raw-byte SHA256 |
 |---|---|---|---|---|
 | Woodhead et al. 2019 | 10.1080/07366299.2019.1625201; KIT postprint https://publikationen.bibliothek.kit.edu/1000096463/80255065 | Supporting Information Table SI 2, Series 4; 27 rows | TODGA/Exxsol D80; Series 4 ambient approx. 20–25 °C; A/O=1. Estimated error is one SD from the gPROMS heteroscedastic model. | NOT_FROZEN |
-| Baldwin et al. 2018 | 10.1021/acscentsci.8b00223; ACS article https://doi.org/10.1021/acscentsci.8b00223; SI PDF URL recorded in U391-B report | SI Tables S1/S4; 29 metal-containing rows and two water blanks | 0.25 M TODGA/n-dodecane; initial HNO3 0.001 M; nominal equilibrium nitrate 0.5 M; 21 °C; equal phase volumes. Published water/nitrate ratio is model-derived and excluded from independent observation set. | NOT_FROZEN |
+| Baldwin et al. 2018 | 10.1021/acscentsci.8b00223; ACS article https://doi.org/10.1021/acscentsci.8b00223; SI PDF URL recorded in U391-B report | SI Tables S1/S4; 29 metal-containing rows and two water blanks | 0.25 M TODGA/n-dodecane, pre-equilibrated with water; initial HNO3 0.001 M and equilibrium aqueous nitrate maintained at 0.5 M; 21 °C; equal phase volumes; at least 1 h contact. Metal measured by ICP-OES and organic water by Karl-Fischer; duplicate analyses; source-estimated uncertainties 2% for each. Published water/nitrate ratio is model-derived and excluded from independent observation set. | NOT_FROZEN |
 
 ## Retrieval and transcription status
 
@@ -26,3 +26,17 @@ The Woodhead “estimated error” is a model-estimated one-standard-deviation v
 4. Record every discrepancy and resolve it before adding either dataset to a frozen benchmark.
 
 Until these gates close, use the status **SOURCE_TRANSCRIBED / RAW_BYTES_NOT_FROZEN**.
+
+
+## Baldwin SI direct verification addendum
+
+The exact supporting-information PDF is browser-readable at:
+https://s3-eu-west-1.amazonaws.com/pstorage-acs-6854636/11984150/oc8b00223_si_001.pdf
+
+Relevant source locations:
+- SI Table S1: PDF p. S3, sample IDs and initial aqueous compositions.
+- Methods: PDF pp. S2–S4, pre-equilibration, 21 °C, at least one hour contact, ICP-OES and Karl-Fischer methods, duplicate analyses and 2% estimated uncertainties.
+- Water/nitrate calculation and its assumptions: PDF p. S6.
+- SI Table S4: PDF p. S7, all 29 metal-containing organic water/metal rows and two blanks.
+
+This supersedes the historical SI-access failure noted in PLAN U 2.0 Week 1. The original bytes still have not been retained in the repository, so SHA256 remains NOT_FROZEN.
