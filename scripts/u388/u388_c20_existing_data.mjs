@@ -29,15 +29,17 @@ function audit(inputs){
  add("10","Within-source condition variation screen","AUDITED",[...by].map(([s,r])=>({source:s,levels:Object.fromEntries(["ligand_M","metal_loading","phase_ratio","temperature_C","acid_identity","acid_M","diluent","modifier","contact_min"].map(f=>[f,unique(r.map(x=>x[f]))]))})));
  add("11","Rank-one loading Jacobian / tracer curve eligibility","BLOCKED",{reason:"Both audited sources have one nominal feed and LT level per medium; no isolated loading perturbations. Not a test of the theorem.",eligible:0});
  add("12","Acid vs diluent independent attribution gate","BLOCKED",{condition_blocks:[...by].map(([s,r])=>({source:s,acid:unique(r.map(x=>x.acid_identity)),diluent:unique(r.map(x=>x.diluent))})),reason:"Source, acid, diluent and modifier confounded."});
+ const censoredNumericKeys=cens.filter(r=>r.source_id==="S1_stamberga2020"&&S.has(key(r.ligand_id,r.metal))).map(r=>key(r.ligand_id,r.metal));
+ for(const k of censoredNumericKeys) S.delete(k);
  const aliases=[["DGA_1","TODGA"],["DGA_3","DMDODGA"]]; // only aliases documented in U387 reversal script
  const [a,b]=aliases, pairs=metals.filter(m=>S.has(key(a[0],m))&&S.has(key(b[0],m))&&W.has(key(a[1],m))&&W.has(key(b[1],m)));
  const cs=pairs.map(m=>S.get(key(a[0],m))-S.get(key(b[0],m))),cw=pairs.map(m=>W.get(key(a[1],m))-W.get(key(b[1],m)));
  add("13","Matched ligand identity intersection and common metal coverage","AUDITED",{aliases,common_metals:pairs,n:pairs.length});
- const results=[];for(let i=0;i<pairs.length;i++)for(let j=i+1;j<pairs.length;j++){let s=cs[i]-cs[j],w=cw[i]-cw[j];results.push({pair:[pairs[i],pairs[j]].join("-"),s,w,flip:s*w<0,change:s-w});}
+ const results=[];for(let i=0;i<pairs.length;i++)for(let j=i+1;j<pairs.length;j++){let s=cs[j]-cs[i],w=cw[j]-cw[i];results.push({pair:[pairs[i],pairs[j]].join("-"),s,w,flip:s*w<0,change:s-w});}
  add("14","All matched double contrasts, shared exponent cancellation diagnostic","DESCRIPTIVE",{n:results.length,opposite_sign:results.filter(r=>r.flip).length,zero:results.filter(r=>r.s===0||r.w===0).length,median_abs_change:median(results.map(r=>Math.abs(r.change))),max_abs_change:Math.max(...results.map(r=>Math.abs(r.change)))});
- const old=prior.map(r=>{let [m,n]=r.metal_pair.split("-"),i=pairs.indexOf(m),j=pairs.indexOf(n);if(i<0||j<0)return {pair:r.metal_pair,missing:true};return {pair:r.metal_pair,s:cs[i]-cs[j],w:cw[i]-cw[j],old_s:num(r.omega_stamberga),old_w:num(r.omega_mowafy)};}); 
+ const old=prior.map(r=>{let [m,n]=r.metal_pair.split("-"),i=pairs.indexOf(m),j=pairs.indexOf(n);if(i<0||j<0)return {pair:r.metal_pair,missing:true};return {pair:r.metal_pair,s:cs[j]-cs[i],w:cw[j]-cw[i],old_s:num(r.omega_stamberga),old_w:num(r.omega_mowafy)};}); 
  add("15","Recompute five historical double contrasts with fixed orientation","AUDITED",old.map(r=>({...r,abs_error_s:r.missing?null:Math.abs(r.s-r.old_s),abs_error_w:r.missing?null:Math.abs(r.w-r.old_w)})));
- const sensitivity=[.5,1,2].map(phi=>{let lam=.007/(phi*.1);return {phi,lambda:lam,upper_n3_metal_bound:3*lam,common_pool_same_n_double_contrast_correction:0}});
+ const sensitivity=[.5,1,2].map(phi=>{let lam=.007/(phi*.1);return {phi,lambda:lam,upper_n3_metal_bound_fraction_assuming_all_metals_extracted:3*lam,common_pool_same_n_double_contrast_correction:0}});
  add("16","Phase ratio sensitivity and exact common-exponent cancellation","CONDITIONAL",sensitivity);
  // Held-out prediction: every observed target is removed from all training means.
  function cv(M,ls,ms){let eA=[],eB=[],eC=[],n=0;for(let l of ls)for(let m of ms){let k=key(l,m);if(!M.has(k))continue;let train=new Map(M);let y=train.get(k);train.delete(k);let row=ms.filter(t=>train.has(key(l,t))).map(t=>train.get(key(l,t))),col=ls.filter(t=>train.has(key(t,m))).map(t=>train.get(key(t,m)));if(!row.length||!col.length)continue;
@@ -49,7 +51,15 @@ function audit(inputs){
  function transfer(x,y){let base=[],pred=[],linear=[];for(let i=0;i<x.length;i++){let xx=x.filter((_,j)=>j!==i),yy=y.filter((_,j)=>j!==i),mx=mean(xx),my=mean(yy),den=xx.reduce((s,v,j)=>s+(v-mx)**2,0),slope=xx.reduce((s,v,j)=>s+(v-mx)*(yy[j]-my),0)/den;base.push(my-y[i]);pred.push(x[i]+my-mx-y[i]);linear.push(my+slope*(x[i]-mx)-y[i]);}return {n:x.length,constant_RMSE:rmse(base),unit_slope_transfer_RMSE:rmse(pred),fitted_slope_transfer_RMSE:rmse(linear)};}
  add("19","Cross-medium conditional contrast transfer with held-out metals (not source-independent validation)","DESCRIPTIVE",{stam_to_mow:transfer(cs,cw),mow_to_stam:transfer(cw,cs)});
  add("20","Mechanistic parameter fit gate and external-validation eligibility","BLOCKED",{absolute_k_fit:false,acid_feedback_fit:false,independent_validation:false,reason:"No matched tracer/loading series or absolute acid/free-ligand values in audited panel; two historical sources already used by project."});
- if(steps.length!==20||steps.some((s,i)=>s.id!==String(i+1).padStart(2,"0")))throw Error("acceptance ledger");
+ add("21","Quarantine all numeric values conflicting with censoring ledger","CORRECTED",{excluded_keys:censoredNumericKeys,strict_numeric_stamberga:S.size,all_downstream_analyses_after_exclusion:true});
+ // Strict unit parser; only the explicit supported tokens accepted; do not infer whether an unspecified feed is per-metal.
+ function parseMetal(s){let m=s.trim().match(/^([0-9]+(?:\.[0-9]+)?)\s*(M|mM|uM|μM)(?:\s+each Ln)?$/);if(!m)throw Error("unsupported metal loading "+s);return {M:Number(m[1])*({M:1,mM:.001,uM:.000001,"μM":.000001}[m[2]]),kind:/each Ln$/.test(s.trim())?"PER_METAL":"UNSPECIFIED_TOTAL_OR_SINGLE"};}
+ const unitcases=[["1 M",1],["5 mM",.005],["20 uM",.00002],["20 μM",.00002],["0.5 mM each Ln",.0005]];
+ for(let [label,v] of unitcases)if(Math.abs(parseMetal(label).M-v)>1e-14)throw Error("unit check");
+ add("22","Unit parser correction and five unit regression tests","PASS",{tests:unitcases.length,parsed:unique(ledger.map(r=>r.metal_loading)).map(x=>({input:x,...parseMetal(x)})),legacy_bug:"old parser lowercases M and multiplies by 1e-3 for M and μM; old registry not overwritten"});
+ add("23","Historical omega sign/orientation reconciliation","CORRECTED",{definition:"Omega=lnD(M,L2)-lnD(M,L1)-lnD(N,L2)+lnD(N,L1)",eligible:old.filter(r=>!r.missing).length,within_rounding:old.filter(r=>!r.missing&&Math.abs(r.s-r.old_s)<1e-6&&Math.abs(r.w-r.old_w)<1e-6).length,excluded:old.filter(r=>r.missing).map(r=>r.pair),note:"legacy omega docstring verbal explanation of positive sign is reversed relative to formula; formula retained"});
+ add("24","Robustness to deleting one metal from all-pairs reversal summary","DESCRIPTIVE",pairs.map(m=>{let r=results.filter(t=>!t.pair.split("-").includes(m));return {removed:m,n:r.length,flips:r.filter(t=>t.flip).length};}));
+ if(steps.length!==24||steps.some((s,i)=>s.id!==String(i+1).padStart(2,"0")))throw Error("acceptance ledger");
  return {scope:"EXISTING_REPOSITORY_TRANSCRIPTIONS_ONLY",units:"ln D",steps};
 }
 const paths=["outputs/u386/U386_CONDITION_LEDGER.csv","outputs/u37/U37_DISTRIBUTION_MATRIX_WIDE.csv","PLAN_C/raw/tables/mowafy2014_table1_D_transcribed.csv","outputs/u387/tables/U387_C_REAL_PAIR_FEASIBILITY.csv"];
