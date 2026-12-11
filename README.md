@@ -1,7 +1,7 @@
 # Critical Metals Research Observatory
 
 > **当前研究入口（2026-12-11；分支 `research/u388-independent-parameters`）**
-> - 📌 [U393 最新完成审计](outputs/u393/U393_C17_ONLINE_EXECUTION_RECORD.md) · [阶段状态](outputs/u393/U393_COMPLETION_STATUS.md)
+ > - 📌 [U393 最新完成审计](outputs/u393/U393_C17_ONLINE_EXECUTION_RECORD.md) · [阶段状态](outputs/u393/U393_COMPLETION_STATUS.md)\n> - 🧪 [U394-A01 多储库平衡求解器](outputs/u394/U394_A01_REPORT.md) · [合成验证结果](outputs/u394/U394_A01_MULTIRESERVOIR_SYNTHETIC_VALIDATION.json)
 > - 🧮 [C1.7 稳定 SVD 数值结果](outputs/u393/U393_C17_FINITE_STEP_RANK_NODE_RUN.json)
 > - 🧪 [Woodhead 酸负载留系列验证](outputs/u393/U393_C21_WOODHEAD_LEAVE_SERIES_OUT_REFIT.json)
 > - 💧 [Baldwin 水负载分析](outputs/u393/U393_C22_BALDWIN_GROUPED_LOEO.json)
