@@ -30,3 +30,5 @@ jobs:
         run: node scripts/u393/u393_c22_baldwin_grouped_heldout_element.mjs
       - name: Pair Baldwin D with water loading
         run: node scripts/u393/u393_c31_baldwin_distribution_water_pairing.mjs
+      - name: Validate U394 multi-reservoir solver
+        run: node scripts/u394/u394_a01_multireservoir_equilibrium.mjs
