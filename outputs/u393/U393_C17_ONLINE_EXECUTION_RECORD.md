@@ -117,3 +117,95 @@ The source tables, scripts and JSON outputs were committed and fetched back from
 `C1.7_METHOD_ADDED_WITH_INDEPENDENT_NUMERICAL_CROSSCHECK; C2.2_BALDWIN_SOURCE_TRANSCRIBED_AND_DESCRIPTIVELY_ANALYZED; C2.1_WOODHEAD_PUBLISHED_MODEL_REPRODUCED; C3_PENDING_ROW_LEVEL_LANTHANIDE_D_DATA`.
 
 This is substantial progress in C1/C2, but **not completion of all C tasks**. The remaining decisive gap is C3: independently measured lanthanide partition ratios and separation factors, with condition-matched validation.
+
+
+---
+
+# U393-C1.7/C2/C3 completion audit — 2026-12-11
+
+## C1.7: corrected numerical-rank implementation and actual Node execution
+
+The original finite-step script's singular-value routine formed A^T A and diagonalized that Gram matrix. This squares the condition number and creates a numerical floor for very small singular values. That defect was discovered when the fetched script was executed under Node.js v22.16.0 in an isolated local mirror.
+
+Correction:
+- Replaced the Gram-matrix eigensolver with a one-sided Jacobi SVD.
+- Added assertions for O(h^2) second-singular-value convergence, Richardson cancellation, analytic/finite-difference consistency, and an explicit rank-two response.
+- Recorded the run in `outputs/u393/U393_C17_FINITE_STEP_RANK_NODE_RUN.json`.
+
+Actual Node output:
+- Relative sigma2(h): 1.01405e-8.
+- Relative sigma2(h/2): 2.53468e-9; ratio 0.24997, consistent with O(h^2).
+- Relative sigma2(Richardson): 2.77205e-12.
+- Richardson matrix vs analytic matrix maximum absolute error: 1.99544e-9.
+- Explicit two-state matrix numerical rank: 2.
+- Noise demo (500 replicates per level; illustrative 2% cutoff): false rank-2 fraction 0 at sigma=0, 1e-5, 1e-4; 0.31 at sigma=1e-3.
+
+The updated script passed its assertions in Node v22.16.0. This was an isolated mirror containing the exact fetched solver and script source, not a full git checkout or GitHub Actions run. The noise demonstration is not a calibrated experimental type-I error analysis.
+
+## C2.1: Woodhead independent parameter refit and leave-series-out test
+
+Added:
+- `scripts/u393/u393_c21_woodhead_leave_series_out_refit.mjs`
+- `outputs/u393/U393_C21_WOODHEAD_LEAVE_SERIES_OUT_REFIT.json`
+
+The five positive beta constants were refitted in log space, with the published gamma_s correlation fixed and the row-specific published estimated relative standard deviations used to standardize log residuals. Series 3 remains excluded as specified by the paper.
+
+Three leave-one-series-out folds were evaluated:
+- Hold out Series 1: refitting improves training relative RMSE 8.96% to 7.97%, but worsens held-out relative RMSE 11.70% to 12.30%.
+- Hold out Series 2: refitting worsens training relative RMSE 11.07% to 12.48% and held-out relative RMSE 2.78% to 6.37%.
+- Hold out Series 4: refitting worsens training relative RMSE 9.32% to 12.30% and held-out relative RMSE 10.61% to 21.29%.
+
+Interpretation: minimizing the heteroscedastic weighted objective lowers weighted training SSE, but does not improve held-out series prediction in any fold. The published parameter set remains the better transfer baseline among the tested choices. This is a negative but useful result: the data do not support freely re-estimating the five constants as a more predictive model. It is not an external-source validation; the series are from one paper and have different temperature/lab conditions.
+
+## C2.2: Baldwin pre-specified light/heavy grouped loading model
+
+Added:
+- `scripts/u393/u393_c22_baldwin_grouped_heldout_element.mjs`
+- `outputs/u393/U393_C22_BALDWIN_GROUPED_LOEO.json`
+
+With the published Gd breakpoint used to define light (La/Pr/Sm) and middle-heavy (Gd/Dy/Tm) groups, fixed-baseline slope estimates are:
+- pooled: 2.5099;
+- light group: 2.3362;
+- middle-heavy group: 4.5764.
+
+Leave-one-element-out RMSE improves from 0.03285 M (one pooled slope) to 0.02567 M (two groups), a descriptive 21.9% reduction. This is still one condition block, six elements and rounded data; it is not evidence for a specific coordination number or causal water mechanism.
+
+## C3.1: Baldwin concentrated-system D data recovered by digitization
+
+The main article's Figure 2b contains D versus equilibrium organic metal concentration for La, Pr, Sm and Gd. The SI Table S4 provides matched organic metal concentrations and water/nitrate values for the same loading series. The figure was manually digitized and paired by matching the organic metal concentration points.
+
+Added:
+- `data/transcribed/baldwin2018_figure2b_distribution_digitized.csv`
+- `scripts/u393/u393_c31_baldwin_distribution_water_pairing.mjs`
+- `outputs/u393/U393_C31_BALDWIN_D_WATER_PAIRED_DIGITIZATION.json`
+
+Digitization calibration: image 552x825 px; plot x-axis 0–0.1 M; log10(D) axis −1 to 3; estimated point-center uncertainty ±2 vertical pixels, corresponding to approximately ±5.8% in D. This is figure-derived approximate data, not a raw tabulated D dataset.
+
+At common [Ln]_org = 0.014 M, log-linear interpolation across the measured concentration range gives:
+- La: D ≈ 2.244; H2O/NO3 ≈ 1.109.
+- Pr: D ≈ 3.050; H2O/NO3 ≈ 1.244.
+- Sm: D ≈ 4.129; H2O/NO3 ≈ 1.490.
+- Gd: D ≈ 7.800; H2O/NO3 ≈ 1.664.
+
+Relative to La, digitized separation factors are approximately Pr/La=1.36, Sm/La=1.84 and Gd/La=3.48. D and water/nitrate are monotonically ordered across these four elements (Spearman rho=1), consistent with the paper's qualitative observation.
+
+However, a simple one-variable model ln(D)=a+b(H2O/NO3) gives poor leave-one-element-out prediction (log-RMSE=0.216): held-out Sm is overpredicted by about 28%, and Gd is underpredicted by about 29%. Thus water co-extraction is associated with selectivity but is not, by itself, a validated quantitative predictor. Inner-sphere binding/ionic-radius contributions, nonlinearity, or other metal-specific terms remain necessary candidates.
+
+Limitations:
+- Only four elements have measurable concentrated-system D; Dy/Tm aqueous concentrations were below detection and are censored, not zero.
+- D is digitized from the plotted figure and carries about ±5.8% point-picking uncertainty.
+- This is within-source association and leave-one-element-out interpolation, not leave-source validation.
+- No causal claim that co-extracted water drives D is justified.
+
+## Overall C1.7–C3 status
+
+- C1.7: finite-step SVD method corrected and Node-executed in an isolated mirror; noise threshold remains illustrative.
+- C2.1: published acid model reproduced; new refits fail to improve held-out series performance.
+- C2.2: original water-loading table analyzed; grouped LOEO modestly improves descriptive prediction.
+- C3.1: concentrated-system D digitized and paired with water loading; simple water-only quantitative prediction fails on Sm/Gd leave-one-element-out.
+- C3.2/C3.3: independent cross-source prediction and full acid-water-metal mechanistic model remain open.
+
+Scientific classification:
+`C1.7_METHOD_NODE_VALIDATED_AFTER_STABLE_SVD_FIX; C2.1_PUBLISHED_MODEL_REPRODUCED_BUT_REFIT_NOT_PREDICTIVE; C2.2_GROUPED_LOADING_DESCRIPTIVE_LOEO; C3_WITHIN_SOURCE_D_RECOVERED_AND_WATER_ONLY_MODEL_WEAK`.
+
+This closes the immediate methods and source-recovery tasks but does not establish the unified theory. The next decisive step is a condition-matched, cross-source model with identifiable acid/water/metal terms, while preserving the demonstrated failure of a water-only predictor as a constraint.
