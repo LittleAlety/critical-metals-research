@@ -1,0 +1,32 @@
+name: U393 research validation
+
+on:
+  push:
+    branches:
+      - "research/**"
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  u393-node-validation:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Validate finite-step rank and stable SVD
+        run: node scripts/u393/u393_c17_finite_step_rank.mjs
+      - name: Reproduce published Woodhead acid model
+        run: node scripts/u393/u393_c21_woodhead_published_model_reproduction.mjs
+      - name: Refit Woodhead and test held-out series
+        run: node scripts/u393/u393_c21_woodhead_leave_series_out_refit.mjs
+      - name: Analyze Baldwin water loading
+        run: node scripts/u393/u393_c22_baldwin_water_descriptive.mjs
+      - name: Validate Baldwin grouped held-out-element model
+        run: node scripts/u393/u393_c22_baldwin_grouped_heldout_element.mjs
+      - name: Pair Baldwin D with water loading
+        run: node scripts/u393/u393_c31_baldwin_distribution_water_pairing.mjs
