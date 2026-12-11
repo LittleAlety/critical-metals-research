@@ -209,3 +209,25 @@ Scientific classification:
 `C1.7_METHOD_NODE_VALIDATED_AFTER_STABLE_SVD_FIX; C2.1_PUBLISHED_MODEL_REPRODUCED_BUT_REFIT_NOT_PREDICTIVE; C2.2_GROUPED_LOADING_DESCRIPTIVE_LOEO; C3_WITHIN_SOURCE_D_RECOVERED_AND_WATER_ONLY_MODEL_WEAK`.
 
 This closes the immediate methods and source-recovery tasks but does not establish the unified theory. The next decisive step is a condition-matched, cross-source model with identifiable acid/water/metal terms, while preserving the demonstrated failure of a water-only predictor as a constraint.
+
+
+## Post-run correction: C3 digitized-D interpolation (2026-12-11)
+
+A local Node execution of the committed C31 script exposed an error in the earlier result JSON: the first calculation regressed `log10(D)` but exponentiated with `exp()` rather than `10**()`. The C31 script itself uses natural logarithms and was correct; the previous JSON values and associated separation factors were not.
+
+The corrected natural-log regression gives D at [Ln]org = 0.014 M:
+- La: 6.432
+- Pr: 13.038
+- Sm: 26.180
+- Gd: 113.258
+
+Corrected relative separation factors: Pr/La=2.027, Sm/La=4.070, Gd/La=17.608.
+
+The corrected water/nitrate-only leave-one-element-out test is worse:
+- La: −11.3%
+- Pr: −14.5%
+- Sm: +76.5%
+- Gd: −54.8%
+- log-RMSE = 0.498.
+
+The JSON result was corrected and the C31 script's Node execution was checked against these values. This correction strengthens the conclusion that water/nitrate alone is not a quantitative predictor. Earlier D estimates (La 2.244, Pr 3.050, Sm 4.129, Gd 7.800) and earlier LOEO errors are superseded and must not be cited.
