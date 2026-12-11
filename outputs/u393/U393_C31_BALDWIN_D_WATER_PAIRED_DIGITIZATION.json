@@ -24,9 +24,9 @@
     {
       "element": "La",
       "n": 6,
-      "logD_slope_per_M": -13.2537104,
+      "logD_slope_per_M": -30.5177923,
       "logD_fit_RMSE": 0.0334764,
-      "D_at_0_014M": 2.2442493,
+      "D_at_0_014M": 6.4323681,
       "water_per_nitrate_at_0_014M": 1.1092857,
       "water_M_at_0_014M": 0.0843571,
       "nitrate_M_at_0_014M": 0.0425714
@@ -34,9 +34,9 @@
     {
       "element": "Pr",
       "n": 6,
-      "logD_slope_per_M": -11.8717359,
+      "logD_slope_per_M": -27.3356659,
       "logD_fit_RMSE": 0.0343825,
-      "D_at_0_014M": 3.0502209,
+      "D_at_0_014M": 13.0380901,
       "water_per_nitrate_at_0_014M": 1.2436364,
       "water_M_at_0_014M": 0.0898182,
       "nitrate_M_at_0_014M": 0.0410909
@@ -44,9 +44,9 @@
     {
       "element": "Sm",
       "n": 4,
-      "logD_slope_per_M": -15.9681984,
+      "logD_slope_per_M": -36.7681401,
       "logD_fit_RMSE": 0.0296683,
-      "D_at_0_014M": 4.1287276,
+      "D_at_0_014M": 26.1799784,
       "water_per_nitrate_at_0_014M": 1.49,
       "water_M_at_0_014M": 0.101,
       "nitrate_M_at_0_014M": 0.042
@@ -54,9 +54,9 @@
     {
       "element": "Gd",
       "n": 4,
-      "logD_slope_per_M": -23.2702837,
+      "logD_slope_per_M": -53.5818079,
       "logD_fit_RMSE": 0.0171638,
-      "D_at_0_014M": 7.7995746,
+      "D_at_0_014M": 113.2580808,
       "water_per_nitrate_at_0_014M": 1.664,
       "water_M_at_0_014M": 0.109,
       "nitrate_M_at_0_014M": 0.0426
@@ -64,12 +64,12 @@
   ],
   "separation_factors_relative_to_La": {
     "La": 1,
-    "Pr": 1.3591275,
-    "Sm": 1.839692,
-    "Gd": 3.4753601
+    "Pr": 2.0269502,
+    "Sm": 4.0700374,
+    "Gd": 17.6075248
   },
   "rank_correlation_D_vs_water_per_nitrate_spearman": 1,
-  "interpretation": "Digitized distribution ratios are approximate figure-derived observations, not tabulated raw measurements. At common organic metal loading 0.014 M, D rises La < Pr < Sm < Gd and water/nitrate also rises. This is a source-internal descriptive association, not proof that water causes extraction or an out-of-source predictive validation. The leave-one-element-out prediction check is weak (RMSE_log 0.216; Sm/Gd relative errors about +28%/-29%), so the rank association must not be presented as a quantitative predictive law.",
+  "interpretation": "Digitized D and water/nitrate are monotonically ordered across four elements, but the one-variable water/nitrate model fails leave-one-element-out prediction (log-RMSE 0.498; Sm +76%, Gd −55%). This is a source-internal descriptive association, not causal evidence or out-of-source validation.",
   "limitations": [
     "D points manually digitized from Figure 2b; vertical pixel uncertainty approximately ±2 px (about ±5.8% on log axis).",
     "Figure 2b concentrations paired to Table S4 by matching organic lanthanide concentration; rounded Table S4 concentrations used as x values.",
@@ -79,33 +79,33 @@
   ],
   "exploratory_logD_vs_water_per_nitrate_LOEO": {
     "model": "ln D = a + b * (water/nitrate), fit on three elements and predict the fourth",
-    "RMSE_log": 0.21613885893350857,
+    "RMSE_log": 0.4976779857517367,
     "predictions": [
       {
         "heldout": "La",
-        "observed_D": 2.2442493,
-        "predicted_D": 2.1308349,
-        "relative_error": -0.0505355
+        "observed_D": 6.4323681,
+        "predicted_D": 5.7083946,
+        "relative_error": -0.1125516
       },
       {
         "heldout": "Pr",
-        "observed_D": 3.0502209,
-        "predicted_D": 2.848888,
-        "relative_error": -0.066006
+        "observed_D": 13.0380901,
+        "predicted_D": 11.1411119,
+        "relative_error": -0.1454951
       },
       {
         "heldout": "Sm",
-        "observed_D": 4.1287276,
-        "predicted_D": 5.2835365,
-        "relative_error": 0.2797009
+        "observed_D": 26.1799784,
+        "predicted_D": 46.1950714,
+        "relative_error": 0.7645191
       },
       {
         "heldout": "Gd",
-        "observed_D": 7.7995746,
-        "predicted_D": 5.5265227,
-        "relative_error": -0.2914328
+        "observed_D": 113.2580808,
+        "predicted_D": 51.2340781,
+        "relative_error": -0.5476342
       }
     ],
-    "interpretation": "Despite perfect in-sample rank ordering across four elements, the simple one-variable water/nitrate model has substantial leave-one-element-out errors for Sm and Gd. Water loading alone is therefore not a validated quantitative predictor of D; inner-sphere/ionic-radius terms, metal-specific interactions, or model curvature remain necessary candidates."
+    "interpretation": "The one-variable water/nitrate model has substantial leave-one-element-out errors (Sm +76%, Gd −55%), so water loading alone is not a quantitative predictor of D."
   }
 }
