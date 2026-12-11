@@ -54,3 +54,6 @@ jobs:
 
       - name: Validate general ligand association theorem
         run: node scripts/u394/u394_b03_general_association.mjs
+
+      - name: Audit Woodhead one-site acid capacity
+        run: node scripts/u394/u394_b09_woodhead_capacity_audit.mjs
