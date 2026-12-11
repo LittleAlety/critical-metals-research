@@ -4,11 +4,12 @@
 > - **U393 原有 C 部分已按可执行范围完成**：C1.7 稳定 SVD/有限扰动方法验证；C2.1 Woodhead 酸模型复现及留系列反证；C2.2 Baldwin 水负载；C3.1 同源 D 图像数字化与配对；C3.2 水单变量预测失败。C3.3 跨来源酸-水-金属联合验证仍未完成。
 > - **U394-A01–A06 已完成合成软件验证**：多储库质量守恒、固定活度系数、两相 D/α、硝酸根物种与电荷平衡、自洽离子强度、完整隐式 dγ/dI 响应、Donnan 两相电化学平衡。所有合成参数均不是实验拟合。
 > - **U394-A07 真实来源设计审计**：Baldwin 20 个 D 图像点（La/Pr/Sm/Gd）与直接测得有机水浓度配对；酸效应与截距完全混淆；有机金属负载与有机水浓度 Pearson r=0.9334，不能分离因果贡献。
-> - **U394-A08 独立酸/配体来源约束**：Nobley & Jensen 2025（DOI 10.1039/d5ra06417a）摘要斜率表已转录；DHOA 对 TODGA 计量斜率影响小，TBP 显著降低斜率并有 TBP/TODGA 配位交换证据。SI 原始 D 尚未恢复；无直接水负载表。
+> - **U394-A08 独立酸/配体来源约束**：Nobley & Jensen 2025（DOI 10.1039/d5ra06417a）摘要斜率表已转录；DHOA 对 TODGA 计量斜率影响小，TBP 显著降低斜率并有 TBP/TODGA 配位交换证据。
+> - **U394-A09 官方 SI 定位**：已确认 PMC12624398 的补充文件名 `RA-015-D5RA06417A-s001.pdf`，并恢复官方直链；但当前二进制下载路径返回不可访问，尚未读取 PDF、转录任何原始 D 或速率值。已建立来源清单和防止推断原始数据的 CI 门禁。
 > - **远程验证**：GitHub Actions run `48823577096`，14/14 检查通过（6 个 U393 + 8 个 U394）。
 > - **科学结论边界**：尚未得到经跨来源验证的统一萃取模型；真实体系参数化、活度模型验证、独立酸/水交叉条件及来源级验证仍开放。
 > - **项目范围**：纯数据/计算研究；不执行湿实验、合成、采购或第三方实验。
-> - **交付入口**：[U393/U394 完成状态](outputs/u393/U393_COMPLETION_STATUS.md) · [U394-A07](outputs/u394/U394_A07_REPORT.md) · [U394-A08](outputs/u394/U394_A08_REPORT.md) · [PR #4（仍为 Draft）](https://github.com/LittleAlety/critical-metals-research/pull/4)。
+> - **交付入口**：[U393/U394 完成状态](outputs/u393/U393_COMPLETION_STATUS.md) · [U394-A07](outputs/u394/U394_A07_REPORT.md) · [U394-A08](outputs/u394/U394_A08_REPORT.md) · [U394-A09](outputs/u394/U394_A09_REPORT.md) · [PR #4（仍为 Draft）](https://github.com/LittleAlety/critical-metals-research/pull/4)。
 > - **分支状态**：研究分支与 main 已分叉（本轮比较 ahead 230 / behind 9），尚未合并；合并前必须先审阅并协调 main 上的新增提交，禁止直接强推或覆盖 main。
 > - **默认分支写入纠正记录**：Nobley 两个摘要 CSV 曾因一次漏传 branch 参数短暂写入 main，随后立即删除；已复核两文件均不存在于 main，数据只保留在研究分支。main 当前文件树不含这两份文件，但 Git 历史保留相应新增/删除提交；不做强推改写历史。
 
