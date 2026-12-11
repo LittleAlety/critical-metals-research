@@ -48,3 +48,6 @@ jobs:
         run: node scripts/u394/u394_a08_nobley2025_source_conditioned_slopes.mjs
       - name: Validate Nobley SI locator and provenance gate
         run: node scripts/u394/u394_a09_si_locator_provenance_gate.mjs
+
+      - name: Validate inventory-coordinate curvature
+        run: node scripts/u394/u394_b01_inventory_curvature.mjs
