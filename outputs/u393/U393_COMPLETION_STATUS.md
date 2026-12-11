@@ -154,6 +154,30 @@ Current U394 status:
 - A03 two-phase global balances and D observables: synthetic validation passed.
 - A04 charge-balanced nitrate speciation and self-consistent ionic strength: synthetic validation passed.
 - A05 full implicit (d\gamma/dI) response: synthetic validation passed.
-- A06 electrochemical two-phase charge balance: next open implementation task.
+- A06 electrochemical two-phase charge balance: synthetic validation passed; physical parameterization remains open.
 
-All 11 workflow steps (six U393 and five U394) pass in run `48819160677`.
+All 12 workflow steps (six U393 and six U394) pass in run `48819725853`.
+
+
+## U394-A06 electrochemical two-phase charge balance — 2026-12-11
+
+Added electrochemical-potential partition relations with a shared dimensionless Donnan potential ψ, global component balances, aqueous electroneutrality, and self-consistent aqueous ionic strength. Global inventory electroneutrality plus component conservation makes organic-phase charge balance a dependent check.
+
+Successful GitHub Actions run: `48819725853`.
+- ψ = 0.3124703.
+- Aqueous ionic strength = 0.3941369 M (34 outer iterations).
+- Global inventory residual = (9.68\times10^{-13}\,M).
+- Aqueous charge residual = (3.56\times10^{-12}\,eq\,L^{-1}).
+- Organic charge residual = (7.24\times10^{-17}\,eq\,L^{-1}).
+- Electrochemical partition relation residual = (8.33\times10^{-16}).
+- Analytic augmented Jacobian vs finite difference = (3.29\times10^{-11}).
+- Synthetic (D_{La}=2.93\times10^{-5}), (D_{Pr}=2.00\times10^{-5}), α=1.469.
+
+The low D values are consequences of arbitrary synthetic parameters and are not experimental predictions. Aqueous Davies activity and organic ideality remain approximations; hydrolysis and competing anions remain incomplete.
+
+Latest A06 artifacts:
+- `scripts/u394/u394_a06_two_phase_electrochemical_balance.mjs`
+- `outputs/u394/U394_A06_REPORT.md`
+- `outputs/u394/U394_A06_ELECTROCHEMICAL_TWO_PHASE_VALIDATION.json`
+
+U394-A01 through A06 are now software-validated on synthetic systems. The next decisive step is condition-matched real-data parameterization and identifiability testing, not further synthetic model complexity for its own sake.
