@@ -2,12 +2,12 @@
 
 > **当前研究入口（2026-12-11；分支 `research/u388-independent-parameters`）**
 > - 📌 [U393 最新完成审计](outputs/u393/U393_C17_ONLINE_EXECUTION_RECORD.md) · [阶段状态](outputs/u393/U393_COMPLETION_STATUS.md)
-> - 🧪 [U394-A01 多储库平衡求解器](outputs/u394/U394_A01_REPORT.md) · [U394-A02 活度系数](outputs/u394/U394_A02_REPORT.md) · [U394-A03 两相分配](outputs/u394/U394_A03_REPORT.md) · [U394-A04 硝酸根物种与电荷平衡](outputs/u394/U394_A04_REPORT.md)
+> - 🧪 [U394-A01 多储库平衡求解器](outputs/u394/U394_A01_REPORT.md) · [U394-A02 活度系数](outputs/u394/U394_A02_REPORT.md) · [U394-A03 两相分配](outputs/u394/U394_A03_REPORT.md) · [U394-A04 硝酸根物种与电荷平衡](outputs/u394/U394_A04_REPORT.md) · [U394-A05 全隐式响应](outputs/u394/U394_A05_REPORT.md)
 > - 🧮 [C1.7 稳定 SVD 数值结果](outputs/u393/U393_C17_FINITE_STEP_RANK_NODE_RUN.json)
 > - 🧪 [Woodhead 酸负载留系列验证](outputs/u393/U393_C21_WOODHEAD_LEAVE_SERIES_OUT_REFIT.json)
 > - 💧 [Baldwin 水负载分析](outputs/u393/U393_C22_BALDWIN_GROUPED_LOEO.json)
 > - ⚖️ [Baldwin 金属 D—水负载配对检验](outputs/u393/U393_C31_BALDWIN_D_WATER_PAIRED_DIGITIZATION.json)
-> - 🧭 **当前阶段：U393 原有 C1.7/C2 与 C3 同源数据恢复已验收；U394-A01/A02/A03/A04 合成模型验证通过；真实体系拟合与跨来源预测仍未完成。**
+> - 🧭 **当前阶段：U393 原有 C1.7/C2 与 C3 同源数据恢复已验收；U394-A01/A02/A03/A04/A05 合成模型验证通过；真实体系拟合与跨来源预测仍未完成。**
 > - ⚠️ [研究分支与 main 的差异](https://github.com/LittleAlety/critical-metals-research/compare/main...research/u388-independent-parameters)；尚未合并 main。
 > - ⚖️ [DATA_NOTICE.md](DATA_NOTICE.md)：第三方原始数据不整体再分发；逐表许可与来源信息按研究记录核验。
 
