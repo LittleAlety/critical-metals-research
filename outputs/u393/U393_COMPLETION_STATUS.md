@@ -232,3 +232,17 @@ Scientific classification: independent acid/ligand/modifier constraints recovere
 Latest remote GitHub Actions run `48823577096` completed successfully: all 14 research checks passed (six U393 and eight U394). This run includes the A08 source audit and the final evidence/decision/project-state updates.
 
 Operational note: the two Nobley summary CSVs were briefly created on the default branch after a missing branch argument; they were immediately deleted and verified absent from main. The intended files exist on the research branch. The default branch's current file tree does not contain these transcriptions; the create/delete commits remain in its history and are not rewritten.
+
+
+## U394-A09 official SI locator — 2026-12-12
+
+The official PMC full-text page identifies the Nobley–Jensen SI as `RA-015-D5RA06417A-s001.pdf` (PMC12624398; publisher listing 273 KB, PMC listing 266 KB). The article's data statement says equilibrium D and kinetic rate data are in the SI.
+
+The exact PMC file URL is recorded in `data/source_manifests/nobley2025_si_retrieval_manifest.json`. Available binary retrieval attempts returned access/target-unreachable errors; no SI PDF bytes or raw values have been extracted. This is a locator recovery, not raw-data recovery.
+
+Added:
+- `data/source_manifests/nobley2025_si_retrieval_manifest.json`
+- `outputs/u394/U394_A09_REPORT.md`
+- `scripts/u394/u394_a09_si_locator_provenance_gate.mjs`
+
+A09 adds a CI guard that checks the official locator and explicitly asserts that the binary/raw data are not yet claimed as retrieved.
