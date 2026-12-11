@@ -1,22 +1,22 @@
 import fs from "node:fs";
 import assert from "node:assert/strict";
 const readCSV=path=>{const lines=fs.readFileSync(path,"utf8").trim().split(/\r?\n/),h=lines.shift().split(",");return lines.map(l=>Object.fromEntries(l.split(",").map((v,i)=>[h[i],v])));};
-const water=readCSV("data/transcribed/baldwin2018_table_s4_water_loading.csv").filter(r=>!r.element.startsWith("baseline")).map(r=>({element:r.element,M:+r.organic_lanthanide_conc_M,W:+r.water_conc_M,N:+r.nitrate_conc_M,ratio:+r.water_per_nitrate_reported}));
+const water=readCSV("data/transcribed/baldwin2018_table_s4_water_loading.csv").filter(r=>!r.element.startsWith("baseline")).map(r=>({element:r.element,M:+r.organic_lanthanide_conc_M,W:+r.water_conc_M,N:+r.nitrate_conc_M,ratio:+r.organic_water_concentration_reported}));
 const d=readCSV("data/transcribed/baldwin2018_figure2b_distribution_digitized.csv").map(r=>({element:r.element,M:+r.organic_lanthanide_conc_M_from_TableS4,D:+r.D_digitized_Fig2b,uncertainty:+r.estimated_relative_D_uncertainty_pct/100}));
 const interp=(rs,x,key)=>{const a=rs.slice().sort((p,q)=>p.M-q.M);for(let i=0;i<a.length-1;i++)if(a[i].M<=x&&x<=a[i+1].M){const t=(x-a[i].M)/(a[i+1].M-a[i].M);return a[i][key]+t*(a[i+1][key]-a[i][key]);}throw new Error("interpolation outside observed support");};
-const paired=d.map(r=>{const wr=water.filter(x=>x.element===r.element);return {...r,waterPerNitrate:interp(wr,r.M,"ratio")};});
+const paired=d.map(r=>{const wr=water.filter(x=>x.element===r.element);return {...r,waterConcentration:interp(wr,r.M,"W")};});
 const elements=["La","Pr","Sm","Gd"];
 const mean=x=>x.reduce((s,v)=>s+v,0)/x.length;
 const sd=x=>Math.sqrt(x.reduce((s,v)=>s+(v-mean(x))**2,0)/x.length);
-const lm=paired.map(r=>Math.log10(r.M)),wr=paired.map(r=>r.waterPerNitrate);
+const lm=paired.map(r=>Math.log10(r.M)),wr=paired.map(r=>r.waterConcentration);
 const zlm=lm.map(v=>(v-mean(lm))/sd(lm)),zwr=wr.map(v=>(v-mean(wr))/sd(wr));
 const cols=[
  {name:"intercept",v:paired.map(()=>1)},
  {name:"z_log10_organic_metal_loading",v:zlm},
- {name:"z_water_per_nitrate",v:zwr},
+ {name:"z_organic_water_concentration",v:zwr},
  ...elements.slice(1).map(el=>({name:"element_"+el,v:paired.map(r=>r.element===el?1:0)})),
  ...elements.slice(1).map(el=>({name:"z_loading_x_"+el,v:paired.map((r,i)=>r.element===el?zlm[i]:0)})),
- ...elements.slice(1).map(el=>({name:"z_water_x_"+el,v:paired.map((r,i)=>r.element===el?zwr[i]:0)}))
+ ...elements.slice(1).map(el=>({name:"z_water_concentration_x_"+el,v:paired.map((r,i)=>r.element===el?zwr[i]:0)}))
 ];
 const colsWithAcid=[...cols,{name:"constant_acid_condition",v:paired.map(()=>0.001)}];
 function normalizeColumns(C){return C.map(c=>{const n=Math.sqrt(c.v.reduce((s,v)=>s+v*v,0));return {...c,v:c.v.map(v=>v/n)};});}
@@ -46,12 +46,12 @@ const output={
  observations:paired.length,elements,
  design:{
   base_columns:cols.map(c=>c.name),n_rows:paired.length,n_columns:cols.length,
-  column_normalization:"Each design column scaled to unit Euclidean norm; continuous loading and water/nitrate predictors z-scored before interactions.",
+  column_normalization:"Each design column scaled to unit Euclidean norm; continuous loading and direct organic water-concentration predictor z-scored before interactions.",
   singular_values:sv,rank_at_1e_8:rank(sv),rank_at_1e_6:rank(sv,1e-6),condition_number_nonzero:sv[0]/sv[rank(sv,1e-6)-1],
   added_constant_acid_column:"The only acid condition is fixed across all rows; its design column is exactly proportional to the intercept.",
   with_constant_acid:{n_columns:colsWithAcid.length,singular_values:svAcid,rank_at_1e_8:rank(svAcid),rank_at_1e_6:rank(svAcid,1e-6),nullity_at_1e_6:colsWithAcid.length-rank(svAcid,1e-6),smallest_singular_value:svAcid.at(-1),acid_column_equals_intercept:normalizedAcid.at(-1).v.every((v,i)=>Math.abs(v-normalized[0].v[i])<1e-15)}
  },
- predictor_association:{loading_vs_water_nitrate_pearson:pairCorr(lm,wr),interpretation:"Loading and water/nitrate co-vary within this one source; coefficients cannot be interpreted as independently manipulated causal effects."},
+ predictor_association:{loading_vs_water_concentration_pearson:pairCorr(lm,wr),interpretation:"Organic metal loading and directly measured organic water concentration co-vary within this one source; coefficients cannot be interpreted as independently manipulated causal effects."},
  source_uncertainty:{D_digitization_relative_point_uncertainty:0.058,number_of_elements_without_D_in_Fig2b:2,censored_elements:["Dy","Tm"]},
  interpretation:"This source block can support within-source descriptive shape analysis for La/Pr/Sm/Gd, but the fixed acid condition is perfectly confounded with the intercept. Acid-response parameters are therefore not identifiable from this dataset alone. Water/loading covariation also limits causal separation without crossed condition variation.",
  limitations:[
