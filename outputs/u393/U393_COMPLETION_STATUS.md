@@ -46,12 +46,12 @@ The published parameters are therefore retained as the stronger transfer baselin
 Baldwin 2018 SI Table S4 has 29 lanthanide water-loading observations plus baseline records. The article Figure 2b plots D for La, Pr, Sm and Gd versus organic-phase metal concentration. The digitized D points were paired with the Table S4 points using matching organic metal concentrations.
 
 At common organic [Ln] = 0.014 M, approximate figure-derived D and interpolated H2O/NO3 are:
-- La: D≈2.244; H2O/NO3≈1.109.
-- Pr: D≈3.050; H2O/NO3≈1.244.
-- Sm: D≈4.129; H2O/NO3≈1.490.
-- Gd: D≈7.800; H2O/NO3≈1.664.
+- La: D≈6.432; H2O/NO3≈1.109.
+- Pr: D≈13.038; H2O/NO3≈1.244.
+- Sm: D≈26.180; H2O/NO3≈1.490.
+- Gd: D≈113.258; H2O/NO3≈1.664.
 
-Approximate separation factors relative to La: Pr/La≈1.36, Sm/La≈1.84, Gd/La≈3.48. Figure digitization has estimated ±2 px vertical point-picking uncertainty, about ±5.8% in D. Dy and Tm aqueous concentrations were below detection; they are censored, not zero.
+Approximate separation factors relative to La: Pr/La≈2.03, Sm/La≈4.07, Gd/La≈17.61. Figure digitization has estimated ±2 px vertical point-picking uncertainty, about ±5.8% in D. Dy and Tm aqueous concentrations were below detection; they are censored, not zero.
 
 The monotone within-source ordering is consistent with the paper's reported correlation. But a simple water/nitrate-only model fails leave-one-element-out prediction (log-RMSE≈0.216; Sm overpredicted ≈28%, Gd underpredicted ≈29%). Water co-extraction is associated with selectivity, but it is not a validated stand-alone quantitative predictor and no causal claim is made.
 
