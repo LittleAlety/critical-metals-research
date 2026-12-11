@@ -1,14 +1,16 @@
 # Critical Metals Research Observatory
 
-> **当前入口：Master Research Plan v1.0**
-> - 📋 [**MASTER_RESEARCH_PLAN.md**](MASTER_RESEARCH_PLAN.md) —— 13 阶段总方案（每阶段 9 项：目的/前置/任务/技术路线/文件结构/验收/失败预案/分工/交付物）
-> - ▶️ 第一轮执行 Prompt：[P00](prompts/P00/PROMPT.md) · [P01](prompts/P01/PROMPT.md) · [P02](prompts/P02/PROMPT.md) · [P03](prompts/P03/PROMPT.md)
-> - 📊 已有证据库：[**判定摘要**](reports/VERDICT_SUMMARY.md) · [判定书 v9](reports/decision.md) · [数据需求书](reports/W5_data_requirements.md)
-> - 📜 台账：[DECISIONS](DECISIONS.md)（**1392** 条） · [EVIDENCE_LEDGER](EVIDENCE_LEDGER.md)（**867** 条）
-> - 🧭 当前阶段：**PLAN U 3.0（U2.1.1 → U050/U051 → U052 审查 → U053）**
-> - 📌 历史统计：v0.3 时曾记录 DECISIONS 325 条 / EVIDENCE_LEDGER 236 条（保留以追溯版本演进）
-> - ⚖️ [DATA_NOTICE.md](DATA_NOTICE.md)：本仓库**不重分发**第三方原始数据
+> **当前研究入口（2026-12-11；分支 `research/u388-independent-parameters`）**
+> - 📌 [U393 最新完成审计](outputs/u393/U393_C17_ONLINE_EXECUTION_RECORD.md) · [阶段状态](outputs/u393/U393_COMPLETION_STATUS.md)
+> - 🧮 [C1.7 稳定 SVD 数值结果](outputs/u393/U393_C17_FINITE_STEP_RANK_NODE_RUN.json)
+> - 🧪 [Woodhead 酸负载留系列验证](outputs/u393/U393_C21_WOODHEAD_LEAVE_SERIES_OUT_REFIT.json)
+> - 💧 [Baldwin 水负载分析](outputs/u393/U393_C22_BALDWIN_GROUPED_LOEO.json)
+> - ⚖️ [Baldwin 金属 D—水负载配对检验](outputs/u393/U393_C31_BALDWIN_D_WATER_PAIRED_DIGITIZATION.json)
+> - 🧭 **当前阶段：U393-C1.7/C2 已有可复现交付；C3 已恢复同源图示 D 并完成初步预测反证，跨来源预测仍未完成。**
+> - ⚠️ 研究分支相对 `main`：ahead 153 / behind 0（本轮核验）；不代表已合并 main。
+> - ⚖️ [DATA_NOTICE.md](DATA_NOTICE.md)：第三方原始数据不整体再分发；逐表许可与来源信息按研究记录核验。
 
+---
 ---
 
 ## 项目概况
