@@ -1,94 +1,100 @@
-# U393-C1.7 online execution record
+# U393 online execution record — C1.7 and C2 source recovery
 
 Date: 2026-12-11
 Repository: LittleAlety/critical-metals-research
 Target branch: research/u388-independent-parameters
 
-## Scope and evidence discipline
+## Verified online commits
 
-This work advances the finite-step/rank issue with a reproducible Node.js script. It does **not** claim that the complete C1.7-C3 programme is closed. The GitHub connector exposed branch search and file fetch/create operations, but no repository tree listing or arbitrary branch code-search operation. The known branch was confirmed to exist. The C1.2 solver and C1.6 rank-validation script were fetched from that branch.
+- Finite-step method script: `7cf2fb155f54093d4476c9082abd044ce2da1981`
+- This record: `451d2446c7dd3b21235498115eb96bbb5b71ab11`
+- Baldwin Table S4 transcription: `0046926be001ed3ea5ac7cb2d212de986d40b499`
+- Baldwin descriptive analysis script: `274e8b5160d978555b2aa45751e6ec0b66149e54`
+- Baldwin analysis JSON: `bc783a07057cee29805e16f2c24c188b9c97c4f0`
 
-The following targeted candidate paths were checked and returned 404 on the target branch:
-- data/raw/woodhead_2019.csv
-- data/processed/woodhead_2019.csv
-- outputs/u391/woodhead_2019_raw.csv
-- data/raw/baldwin_2018.csv
-- data/processed/baldwin_2018.csv
-- outputs/u391/baldwin_2018_raw.csv
-- outputs/u391/U391_B8_WOODHEAD_DATA.csv
-- outputs/u391/U391_B8_BALDWIN_DATA.csv
-- outputs/u391/WOODHEAD_2019_DATA.json
-- outputs/u391/BALDWIN_2018_DATA.json
+The branch `research/u388-independent-parameters` was confirmed to exist. The scripts and reports were fetched back from GitHub after creation. No main-branch merge was performed.
 
-These misses do not prove that no relevant data exist elsewhere in the repository. They mean that this online session could not locate the source tables with the available repository operations. No acid-loading or water-loading parameter fit, partition-coefficient fit, or separation-factor prediction is reported. The prior 27-row and 29-row counts are not substituted for source-level measurements.
+## C1.7: finite-step rank method
 
-## C1.7.1-C1.7.2: finite-step rank and Richardson analysis
+Added `scripts/u393/u393_c17_finite_step_rank.mjs`.
 
-Added:
-- `scripts/u393/u393_c17_finite_step_rank.mjs`
+The script imports the existing stable conditional solver, computes four-metal response matrices using central differences at h and h/2, applies Richardson extrapolation, estimates singular values using a symmetric Jacobi eigensolver, constructs an explicit two-state rank-2 example, and runs seeded Gaussian-noise sensitivity trials.
 
-The script imports the existing stable solver, forms a four-metal/three-state synthetic conditional system, computes central-difference response matrices at h and h/2, applies Richardson extrapolation, computes singular values with a symmetric Jacobi eigensolver, constructs an explicit rank-two response example, and performs seeded Gaussian-noise sensitivity trials.
+Independent Python numerical cross-check of the same synthetic equations and parameter values:
+- Relative second singular value at h=0.08: 1.0140e-8.
+- Relative second singular value at h=0.04: 2.5337e-9.
+- Relative second singular value after Richardson extrapolation: approximately 2.76e-12.
+- Maximum absolute difference between Richardson-extrapolated and analytic local rank-one matrices: 1.996e-9.
+- Explicit two-state matrix singular values: 5.91608, 4.12311, 5.36e-16, 1.75e-16 (rank 2).
+- Synthetic Gaussian noise demonstration, 500 replicates per level, 2% relative singular-value cutoff: false rank>1 frequency 0/500 at sigma=0, 1e-5 and 1e-4; 179/500 at sigma=1e-3 (35.8%).
 
-The mathematical distinction is:
-- Local Jacobian of a one-internal-state model: rank <= 1.
-- Finite-amplitude secants: not the same object as the local Jacobian; curvature can produce a small apparent second singular value.
-- Measured response matrix: additionally contains measurement and finite-difference noise.
+These are synthetic-method results, not experimental hypothesis tests. The Node.js script was fetched from GitHub but was not executed in GitHub Actions or a remote shell during this session. The Python check is independent and does not certify Node.js runtime compatibility. The 2% cutoff is illustrative and must not be used as a universal experimental threshold.
 
-For central differences, the leading truncation error is O(h^2). Richardson extrapolation
-`R_ext = (4 R(h/2) - R(h))/3`
-cancels that leading term when the response is sufficiently smooth.
+## C2.2: Baldwin 2018 source recovery and analysis
 
-## Independent numerical cross-check
+Recovered the original supporting-information Table S4 for:
+Baldwin et al., “Outer-Sphere Water Clusters Tune the Lanthanide Selectivity of Diglycolamides,” ACS Central Science (2018), DOI 10.1021/acscentsci.8b00223.
 
-The same synthetic equations and parameter values were independently evaluated in Python (not by executing the committed Node.js script). Results:
-- At h=0.08, relative second singular value: 1.0140e-8.
-- At h=0.04, relative second singular value: 2.5337e-9.
-- After Richardson extrapolation, relative second singular value: approximately 2.76e-12.
-- Richardson matrix vs analytic local rank-one matrix: maximum absolute difference 1.996e-9.
-- Explicit two-state construction singular values: 5.91608, 4.12311, 5.36e-16, 1.75e-16; numerical rank 2.
-- Gaussian-noise demonstration, 500 replicates per level, rank cutoff 2% of the leading singular value: false rank>1 frequency 0/500 at sigma=0, 1e-5, and 1e-4; 179/500 at sigma=1e-3 (35.8%).
+Source: https://pubs.acs.org/doi/suppl/10.1021/acscentsci.8b00223/suppl_file/oc8b00223_si_001.pdf
 
-The noise experiment is synthetic and uses an illustrative threshold. It is not a calibrated experimental hypothesis test. The committed Node.js entry point has not been executed in this session because no remote shell/Actions dispatch capability was exposed. The independent Python cross-check does not certify JavaScript runtime compatibility.
+Transcribed 29 lanthanide-loading observations plus two blank/baseline rows into:
+- `data/transcribed/baldwin2018_table_s4_water_loading.csv`
 
-## C1.7.3: statistical interpretation
+Added reproducible descriptive analysis:
+- `scripts/u393/u393_c22_baldwin_water_descriptive.mjs`
+- `outputs/u393/U393_C22_BALDWIN_TABLE_S4_DESCRIPTIVE.json`
 
-Do not select a fixed universal threshold for sigma_2/sigma_1. The threshold must be calibrated against:
-1. replicate measurement covariance;
-2. uncertainty propagation through the finite-difference stencil;
-3. perturbation-size convergence;
-4. bootstrap or parametric-bootstrap null distributions under the fitted one-state model.
+The analysis conditions on the 0.25 M TODGA blank water concentration 0.046 M and fits the descriptive relation:
+`W_org = 0.046 + h_element * [Ln]_org`
+with unweighted least squares, separately by element. This is a loading-response slope, not a coordination number, equilibrium constant or distribution ratio.
 
-The noise demonstration shows why: a fixed 2% cutoff can have a substantial false-positive rate when the noise scale becomes large relative to the leading response.
+Results (h in mol water per mol organic-phase Ln):
+- La: n=6, h=1.8926, RMSE=0.01207 M.
+- Pr: n=6, h=2.6038, RMSE=0.00899 M.
+- Sm: n=4, h=4.2992, RMSE=0.00560 M.
+- Gd: n=4, h=4.7374, RMSE=0.00414 M.
+- Dy: n=4, h=4.5080, RMSE=0.00209 M.
+- Tm: n=5, h=4.4829, RMSE=0.00093 M.
 
-## C2: experimental parameter inversion status
+A single pooled slope is 2.5099 and gives RMSE 0.02552 M; six element-specific slopes reduce the in-sample RMSE to 0.00737 M. The light-element pooled slope (La/Pr/Sm) is 2.3362; the heavy-element pooled slope (Gd/Dy/Tm) is 4.5764. This supports a descriptive increase in water-loading response from light to middle lanthanides and an approximate heavy-element plateau in this specific 0.25 M TODGA / 0.5 M NaNO3 condition block. It does not establish distinct stoichiometric water coordination or prove causality.
 
-Woodhead acid-loading and Baldwin water-loading fits remain blocked in this execution. The stable solver treats acid and water as fixed conditional reservoirs; it does not close their mass balances or activities. The identified data paths were not found, and no source-level measurement table with the required units, conditions, uncertainties, and independent replicate structure was available through the exposed operations.
+The source paper states that Figure 3a omits error bars. The table concentrations are rounded. Therefore these regressions are unweighted descriptive fits; inferential confidence intervals and formal model selection are not claimed. The leave-one-out errors in the JSON are within-element predictive diagnostics, not external validation.
 
-Do not fit the previously reported inventory inequalities as if they were equilibrium constants or distribution ratios. Required inputs for a defensible fit include, at minimum:
-- per-observation initial and equilibrium phase concentrations;
-- phase volumes/phase ratio and temperature;
-- acid and water analytical concentrations or activities;
-- ligand concentration and identity;
-- source DOI/table/page and transcription provenance;
-- measurement uncertainty or a clearly declared error model.
+## C2.1: Woodhead 2019 acid-loading source recovery
 
-Woodhead and Baldwin must remain separate condition blocks. A combined fit is not justified merely because both involve TODGA.
+Recovered the author manuscript and full Supporting Information tables for:
+Woodhead et al., “Nitric Acid Extraction into a TODGA Solvent Modified with 1-Octanol,” Solvent Extraction and Ion Exchange 37 (2019), DOI 10.1080/07366299.2019.1625201.
 
-## C3: independent prediction status
+Public manuscript/appendix: https://publikationen.bibliothek.kit.edu/1000096463/80255065
 
-No independent distribution-ratio or separation-factor prediction is claimed. Such predictions require independently measured partition data and a parameter set identifiable without using the held-out condition/source. The current loading constraints are not substitutes for D_i or alpha_ij.
+The appendix contains Table SI 2 with equilibrium aqueous and organic HNO3 concentrations, TODGA concentration, mass balance, D, fit-inclusion flags and estimated error for the TODGA/Exxsol D80 condition block. It distinguishes Series 1, 2, 3 and 4; Series 3 is explicitly excluded due to systematic offset, low-acidity points are excluded from fitting, and some rows are excluded for poor mass balance or late receipt. Conditions differ between series (ambient 20–25 °C, 20±0.5 °C, and 22±1 °C). These blocks must not be blindly pooled.
 
-## Reproducibility and remaining checks
+The paper reports a published model with acid/TODGA adduct stoichiometries including 4:1, 3:1, 2:1, 1:1 and 2:2, and gives fitted constants in Table 3: beta41=9.056e-7, beta31=9.009e-5, beta21=0.02193, beta11=0.4482, beta22=0.4987. The reported fitted-data RMSE is 9.9% overall, with larger relative error at low aqueous acidity. This is a literature-reported fit, not a new independent reproduction.
 
-Run from repository root:
+The full Table SI 2 has been located in the public manuscript, but has not yet been transcribed into the repository or independently refitted in this session. Therefore C2.1 remains source-recovered but fit-pending.
+
+## C3: independent partition and separation-factor prediction
+
+Not closed. Baldwin Table S4 contains water and organic lanthanide loading but is not itself a complete partition-ratio dataset. The Baldwin article discusses D for La, Pr, Sm and Gd, but the exact row-level D observations have not yet been transcribed and audited here; Dy and Tm aqueous concentrations were below detection in the concentrated series, preventing direct D calculation in that regime. The Woodhead table concerns nitric-acid distribution, not lanthanide distribution ratios. It cannot serve as the target labels for lanthanide separation-factor prediction.
+
+No cross-source or held-out prediction is claimed. C3 requires row-level metal D_i data, matched acid/TODGA/temperature/phase-ratio conditions, and a declared treatment of censored values.
+
+## Reproducibility
+
+From repository root:
 ```bash
 node scripts/u393/u393_c17_finite_step_rank.mjs
+node scripts/u393/u393_c22_baldwin_water_descriptive.mjs
 ```
 
-The script has been fetched back from GitHub after creation, confirming its remote content and blob SHA. It has not been run by GitHub Actions in this session. Full repository tests have not been run.
+The Baldwin CSV, script and JSON were committed and fetched back from GitHub. The Node.js scripts have not been executed remotely in this session; Python independently reproduced the reported Baldwin regressions and finite-step numerical cross-check. Full repository regression tests have not been run.
 
-## Scientific classification
+## Scientific status
 
-`FINITE_STEP_RANK_METHOD_ADDED; INDEPENDENT_PYTHON_CROSSCHECK; C2_C3_BLOCKED_BY_SOURCE_DATA_AND_RUNTIME_ACCESS`
+- C1.7: method implemented and independently cross-checked in Python; JavaScript execution and calibrated experimental noise test pending.
+- C2.2: Baldwin raw Table S4 transcribed and descriptive loading slopes computed.
+- C2.1: Woodhead raw table located; transcription and independent parameter refit pending.
+- C3: not completed; no new independent Ln distribution/separation-factor prediction.
 
-This is a methods milestone, not a unified extraction theory validation. The next action is to obtain/locate the source tables and make the Node.js script executable in the repository CI, then fit each experimental source independently with explicit identifiability and held-out prediction checks.
+Classification:
+`BALDWIN_SOURCE_RECOVERED_AND_DESCRIPTIVELY_ANALYZED; WOODHEAD_SOURCE_RECOVERED_FIT_PENDING; FINITE_STEP_RANK_METHOD_ADDED; C3_BLOCKED_ON_ROW_LEVEL_METAL_D_DATA`.
