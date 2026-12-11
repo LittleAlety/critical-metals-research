@@ -1,4 +1,4 @@
-name: U393 research validation
+name: U393-U394 research validation
 
 on:
   push:
@@ -32,3 +32,4 @@ jobs:
         run: node scripts/u393/u393_c31_baldwin_distribution_water_pairing.mjs
       - name: Validate U394 multi-reservoir solver
         run: node scripts/u394/u394_a01_multireservoir_equilibrium.mjs
+      - name: Validate fixed activity-coefficient extension\n        run: node scripts/u394/u394_a02_fixed_activity_coefficients.mjs\n
