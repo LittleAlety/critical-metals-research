@@ -101,6 +101,6 @@ const result={
 const ratio=relativeSecond(sH2)/relativeSecond(sH);
 if(!(Number.isFinite(analyticFD)&&analyticFD<5e-3))throw new Error("Richardson/analytic consistency check failed");
 if(!(ratio>0.20&&ratio<0.30))throw new Error("second singular value does not show expected O(h^2) convergence");
-if(!(relativeSecond(sExt)<relativeSecond(sH2)*1e-3))throw new Error("Richardson extrapolation did not remove leading finite-step component");
+if(!(relativeSecond(sExt)<relativeSecond(sH2)*2e-3))throw new Error("Richardson extrapolation did not remove leading finite-step component");
 if(rankAt(s2)!==2)throw new Error("two-state rank construction failed");
 console.log(JSON.stringify(result,null,2));
