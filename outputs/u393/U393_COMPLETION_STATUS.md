@@ -201,3 +201,27 @@ Artifacts:
 - `outputs/u394/U394_A07_REPORT.md`
 
 Current U394 status: A01–A06 synthetic equilibrium/speciation/two-phase software checks pass; A07 adds a real-source design identifiability gate. The scientific bottleneck is now independent condition variation and source-supported parameters, not additional synthetic solver complexity.
+
+
+## U394-A08 independent Nobley–Jensen 2025 source audit — 2026-12-11
+
+Recovered the main-article summary slope tables from Nobley & Jensen, RSC Advances 2025, DOI `10.1039/d5ra06417a`, CC BY-NC 3.0. This is an independent Nd/TODGA/n-dodecane source with DHOA/TBP modifiers and an acid-variation block.
+
+Key constraints:
+- DHOA D-vs-TODGA slopes: 3.33±0.05 (unmodified), 3.23±0.09 (0.25 M), 3.41±0.14 (1.0 M); changes are small relative to combined reported uncertainties.
+- TBP free-TODGA slopes: 3.25±0.05 (unmodified), 2.86±0.05 (0.25 M), 2.53±0.08 (1.0 M), consistent with a distinct coordination effect.
+- The article reports the exchange Nd(TODGA)3(NO3)3 + TBP ⇌ Nd(TODGA)2(TBP)(NO3)3 + TODGA with K=0.752±0.043.
+- Acid dependence spans 0.20–3.0 M HNO3 at 0.10 M TODGA, but modified-phase organic acid/free-extractant composition is not available in the main text.
+- The article says raw equilibrium D/rate data are in SI; SI PDF was not recovered in this pass. Only summary slope tables are transcribed.
+- No directly measured organic water-loading series is provided in the transcribed tables; this source cannot validate the water term.
+
+Successful GitHub Actions run: `48822794779`; all 14 workflow steps (six U393 + eight U394) passed.
+
+Artifacts:
+- `data/transcribed/nobley2025_table1_slopes.csv`
+- `data/transcribed/nobley2025_table2_slopes.csv`
+- `scripts/u394/u394_a08_nobley2025_source_conditioned_slopes.mjs`
+- `outputs/u394/U394_A08_NOBLEY2025_SOURCE_AUDIT.json`
+- `outputs/u394/U394_A08_REPORT.md`
+
+Scientific classification: independent acid/ligand/modifier constraints recovered; water-coextraction cross-validation remains open.
