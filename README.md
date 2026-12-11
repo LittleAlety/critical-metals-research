@@ -7,7 +7,7 @@
 > - 💧 [Baldwin 水负载分析](outputs/u393/U393_C22_BALDWIN_GROUPED_LOEO.json)
 > - ⚖️ [Baldwin 金属 D—水负载配对检验](outputs/u393/U393_C31_BALDWIN_D_WATER_PAIRED_DIGITIZATION.json)
 > - 🧭 **当前阶段：U393-C1.7/C2 已有可复现交付；C3 已恢复同源图示 D 并完成初步预测反证，跨来源预测仍未完成。**
-> - ⚠️ 研究分支相对 `main`：ahead 153 / behind 0（本轮核验）；不代表已合并 main。
+> - ⚠️ 研究分支相对 `main`：ahead 180 / behind 0（本轮核验）；不代表已合并 main。
 > - ⚖️ [DATA_NOTICE.md](DATA_NOTICE.md)：第三方原始数据不整体再分发；逐表许可与来源信息按研究记录核验。
 
 ---
