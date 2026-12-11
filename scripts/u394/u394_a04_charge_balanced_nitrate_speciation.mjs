@@ -5,7 +5,7 @@ import assert from "node:assert/strict";
 // All formation constants and totals are synthetic.
 const components=["L","H","W","La","Pr","NO3","Na"];
 const charges=[0,1,0,3,3,-1,1];
-const totals=[0.12,0.06,0.10,0.02,0.02,0.20,0.08];
+const totals=[0.12,0.06,0.10,0.02,0.02,0.26,0.08];
 const species=[
  {name:"H_L",beta:3.0,nu:[1,1,0,0,0,0,0]},
  {name:"HNO3",beta:8.0,nu:[0,1,0,0,0,1,0]},
