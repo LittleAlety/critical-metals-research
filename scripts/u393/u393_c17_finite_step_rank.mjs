@@ -27,32 +27,35 @@ const maxAbs = a => Math.max(0, ...a.flat().map(Math.abs));
 const subtract = (a,b) => a.map((r,i)=>r.map((v,j)=>v-b[i][j]));
 const scaleAdd = (a,sa,b,sb) => a.map((r,i)=>r.map((v,j)=>sa*v+sb*b[i][j]));
 
-// Jacobi eigenvalues of a real symmetric matrix; singular values are sqrt(eigenvalues(A^T A)).
+// One-sided Jacobi SVD. Avoid forming A^T A: squaring the condition number
+// creates a sqrt(machine-epsilon) floor in tiny singular values.
 function singularValues(A) {
-  const m=A.length,n=A[0].length;
-  const G=Array.from({length:n},(_,i)=>Array.from({length:n},(_,j)=>A.reduce((s,row)=>s+row[i]*row[j],0)));
+  const B=A.map(row=>row.slice()), m=B.length, n=B[0].length;
   for(let sweep=0;sweep<100*n*n;sweep++){
-    let p=0,q=1,best=0;
-    for(let i=0;i<n;i++)for(let j=i+1;j<n;j++)if(Math.abs(G[i][j])>best){best=Math.abs(G[i][j]);p=i;q=j;}
-    if(best<1e-14)break;
-    const tau=(G[q][q]-G[p][p])/(2*G[p][q]);
-    const t=Math.sign(tau||1)/(Math.abs(tau)+Math.sqrt(1+tau*tau));
-    const c=1/Math.sqrt(1+t*t),s=t*c;
-    const app=G[p][p],aqq=G[q][q],apq=G[p][q];
-    G[p][p]=app-t*apq;G[q][q]=aqq+t*apq;G[p][q]=G[q][p]=0;
-    for(let k=0;k<n;k++)if(k!==p&&k!==q){const x=G[k][p],y=G[k][q];G[k][p]=G[p][k]=c*x-s*y;G[k][q]=G[q][k]=s*x+c*y;}
+    let changed=false;
+    for(let p=0;p<n;p++)for(let q=p+1;q<n;q++){
+      let alpha=0,beta=0,gamma=0;
+      for(let i=0;i<m;i++){alpha+=B[i][p]*B[i][p];beta+=B[i][q]*B[i][q];gamma+=B[i][p]*B[i][q];}
+      if(alpha===0||beta===0||Math.abs(gamma)<=1e-14*Math.sqrt(alpha*beta))continue;
+      const zeta=(beta-alpha)/(2*gamma);
+      const t=(zeta===0?1:Math.sign(zeta))/(Math.abs(zeta)+Math.sqrt(1+zeta*zeta));
+      const c=1/Math.sqrt(1+t*t),s=c*t;
+      for(let i=0;i<m;i++){const x=B[i][p],y=B[i][q];B[i][p]=c*x-s*y;B[i][q]=s*x+c*y;}
+      changed=true;
+    }
+    if(!changed)break;
   }
-  return G.map((r,i)=>Math.sqrt(Math.max(0,r[i]))).sort((a,b)=>b-a);
+  return Array.from({length:n},(_,j)=>Math.sqrt(B.reduce((s,row)=>s+row[j]*row[j],0))).sort((a,b)=>b-a);
 }
 const rankAt = (s,tol=1e-8) => s.filter(x=>x>(s[0]||1)*tol).length;
 
-// Local derivatives at h and h/2; Richardson removes O(h^2) central-difference bias.
+// Multi-scale central differences and Richardson extrapolation.
 const h=0.08, R_h=evaluate(h), R_h2=evaluate(h/2);
 const R_ext=scaleAdd(R_h2,4/3,R_h,-1/3);
 const sH=singularValues(R_h),sH2=singularValues(R_h2),sExt=singularValues(R_ext);
 const relativeSecond = s => (s[1]||0)/(s[0]||1);
 
-// A single-state local derivative is rank one by construction. Verify its analytic outer-product form.
+// Analytic rank-one derivative from the shared free-ligand balance.
 const base=solve(LT,phi,metals0,acid);
 const mu=metals0.map(m=>{
   const w=m.states.map(s=>Math.exp(Math.log(s.k)+s.n*base.logL));
@@ -62,17 +65,17 @@ const N=base.metals.map((m,i)=>m.xs.reduce((v,x,j)=>v+x*metals0[i].states[j].n,0
 const R_analytic=mu.map(x=>N.map(y=>-x*y/base.der));
 const analyticFD=maxAbs(subtract(R_ext,R_analytic));
 
-// Construct an explicitly two-state response matrix and verify its rank.
+// Explicit two-state response construction.
 const U=[[1,0],[0,1],[1,1],[2,-1]], V=[[1,2,0,1],[0,1,2,-1]];
 const R2=U.map(row=>V[0].map((_,j)=>row[0]*V[0][j]+row[1]*V[1][j]));
 const s2=singularValues(R2);
 
-// Deterministic noise sensitivity experiment: perturb a rank-one matrix with iid Gaussian noise.
+// Seeded Gaussian-noise sensitivity demonstration; 2% cutoff is illustrative only.
 function gaussian(){const u=Math.max(rand(),1e-12),v=rand();return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*v);}
-function noisyRankOne(sigma){const A=R_analytic.map(r=>r.map(x=>x+sigma*gaussian()));return {rank:rankAt(singularValues(A),0.02),s:singularValues(A)};}
+function noisyRankOne(sigma){const A=R_analytic.map(r=>r.map(x=>x+sigma*gaussian()));return rankAt(singularValues(A),0.02);}
 const noiseLevels=[0,1e-5,1e-4,1e-3].map(sigma=>{
-  let falseRank2=0, reps=500;
-  for(let i=0;i<reps;i++)if(noisyRankOne(sigma).rank>1)falseRank2++;
+  let falseRank2=0,reps=500;
+  for(let i=0;i<reps;i++)if(noisyRankOne(sigma)>1)falseRank2++;
   return {sigma,repetitions:reps,rank2_fraction:falseRank2/reps};
 });
 
@@ -95,6 +98,9 @@ const result={
     "The current solver's acid and water activities remain fixed conditional reservoirs."
   ]
 };
+const ratio=relativeSecond(sH2)/relativeSecond(sH);
 if(!(Number.isFinite(analyticFD)&&analyticFD<5e-3))throw new Error("Richardson/analytic consistency check failed");
+if(!(ratio>0.20&&ratio<0.30))throw new Error("second singular value does not show expected O(h^2) convergence");
+if(!(relativeSecond(sExt)<relativeSecond(sH2)*1e-3))throw new Error("Richardson extrapolation did not remove leading finite-step component");
 if(rankAt(s2)!==2)throw new Error("two-state rank construction failed");
 console.log(JSON.stringify(result,null,2));
