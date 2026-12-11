@@ -51,3 +51,6 @@ jobs:
 
       - name: Validate inventory-coordinate curvature
         run: node scripts/u394/u394_b01_inventory_curvature.mjs
+
+      - name: Validate general ligand association theorem
+        run: node scripts/u394/u394_b03_general_association.mjs
