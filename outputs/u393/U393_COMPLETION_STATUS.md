@@ -156,7 +156,7 @@ Current U394 status:
 - A05 full implicit (d\gamma/dI) response: synthetic validation passed.
 - A06 electrochemical two-phase charge balance: synthetic validation passed; physical parameterization remains open.
 
-All 12 workflow steps (six U393 and six U394) pass in run `48819725853`.
+All 13 workflow steps (six U393 and seven U394) pass in run `48821513081`.
 
 
 ## U394-A06 electrochemical two-phase charge balance — 2026-12-11
@@ -181,3 +181,23 @@ Latest A06 artifacts:
 - `outputs/u394/U394_A06_ELECTROCHEMICAL_TWO_PHASE_VALIDATION.json`
 
 U394-A01 through A06 are now software-validated on synthetic systems. The next decisive step is condition-matched real-data parameterization and identifiability testing, not further synthetic model complexity for its own sake.
+
+
+## U394-A07 Baldwin design identifiability — 2026-12-11
+
+Added a source-conditioned design matrix for the 20 digitized Baldwin Figure 2b D points paired with directly measured organic water concentrations from SI Table S4. The derived water-per-nitrate quantity was not used as an independent predictor.
+
+Successful GitHub Actions run: `48821513081`.
+- 20 observations; La/Pr/Sm/Gd.
+- 12-column descriptive design: numerical rank 12; nonzero singular-value condition number 28.22.
+- Adding a separate acid effect creates an exact structural null direction because acid is fixed across the source block; smallest singular value (9.98\times10^{-17}).
+- Direct organic metal loading and direct organic water concentration are strongly correlated: Pearson (r=0.9334).
+
+Interpretation: Baldwin supports within-source descriptive D/loading/water shape analysis, but cannot identify an acid-response coefficient. It also cannot independently separate loading and water effects from this single loading series. No coefficients were fitted and no causal effect is claimed.
+
+Artifacts:
+- `scripts/u394/u394_a07_baldwin_design_identifiability.mjs`
+- `outputs/u394/U394_A07_BALDWIN_DESIGN_IDENTIFIABILITY.json`
+- `outputs/u394/U394_A07_REPORT.md`
+
+Current U394 status: A01–A06 synthetic equilibrium/speciation/two-phase software checks pass; A07 adds a real-source design identifiability gate. The scientific bottleneck is now independent condition variation and source-supported parameters, not additional synthetic solver complexity.
