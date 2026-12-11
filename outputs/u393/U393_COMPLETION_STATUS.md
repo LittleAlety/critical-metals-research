@@ -225,3 +225,10 @@ Artifacts:
 - `outputs/u394/U394_A08_REPORT.md`
 
 Scientific classification: independent acid/ligand/modifier constraints recovered; water-coextraction cross-validation remains open.
+
+
+## Final U393/U394 workflow verification — 2026-12-11
+
+Latest remote GitHub Actions run `48823577096` completed successfully: all 14 research checks passed (six U393 and eight U394). This run includes the A08 source audit and the final evidence/decision/project-state updates.
+
+Operational note: the two Nobley summary CSVs were briefly created on the default branch after a missing branch argument; they were immediately deleted and verified absent from main. The intended files exist on the research branch. The default branch's current file tree does not contain these transcriptions; the create/delete commits remain in its history and are not rewritten.
