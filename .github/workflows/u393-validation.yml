@@ -40,3 +40,5 @@ jobs:
         run: node scripts/u394/u394_a04_charge_balanced_nitrate_speciation.mjs
       - name: Validate full implicit activity response
         run: node scripts/u394/u394_a05_full_implicit_activity_response.mjs
+      - name: Validate two-phase electrochemical charge balance
+        run: node scripts/u394/u394_a06_two_phase_electrochemical_balance.mjs
