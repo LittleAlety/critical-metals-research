@@ -45,7 +45,7 @@ The published parameters are therefore retained as the stronger transfer baselin
 
 Baldwin 2018 SI Table S4 has 29 lanthanide water-loading observations plus baseline records. The article Figure 2b plots D for La, Pr, Sm and Gd versus organic-phase metal concentration. The digitized D points were paired with the Table S4 points using matching organic metal concentrations.
 
-At common organic [Ln] = 0.014 M, approximate figure-derived D and interpolated H2O/NO3 are:
+At common organic [Ln] = 0.014 M, approximate figure-derived D and interpolated H2O/NO3 are (corrected natural-log interpolation):
 - La: D≈6.432; H2O/NO3≈1.109.
 - Pr: D≈13.038; H2O/NO3≈1.244.
 - Sm: D≈26.180; H2O/NO3≈1.490.
@@ -53,7 +53,7 @@ At common organic [Ln] = 0.014 M, approximate figure-derived D and interpolated 
 
 Approximate separation factors relative to La: Pr/La≈2.03, Sm/La≈4.07, Gd/La≈17.61. Figure digitization has estimated ±2 px vertical point-picking uncertainty, about ±5.8% in D. Dy and Tm aqueous concentrations were below detection; they are censored, not zero.
 
-The monotone within-source ordering is consistent with the paper's reported correlation. But a simple water/nitrate-only model fails leave-one-element-out prediction (log-RMSE≈0.216; Sm overpredicted ≈28%, Gd underpredicted ≈29%). Water co-extraction is associated with selectivity, but it is not a validated stand-alone quantitative predictor and no causal claim is made.
+The monotone within-source ordering is consistent with the paper's reported correlation. But a simple water/nitrate-only model fails leave-one-element-out prediction (log-RMSE≈0.498; Sm overpredicted ≈76.5%, Gd underpredicted ≈54.8%). Water co-extraction is associated with selectivity, but it is not a validated stand-alone quantitative predictor and no causal claim is made.
 
 ## Remaining blockers
 
@@ -101,6 +101,14 @@ Added `.github/workflows/u393-validation.yml` to run all six U393 scripts on res
 - Commit: `57981317b9bdf42bc7b0853fd5e7754c2fca95a3`
 - Job: `u393-node-validation`
 - Conclusion: `success`
-- All six steps passed: C1.7 stable SVD; Woodhead published reproduction; Woodhead leave-series-out refit; Baldwin water loading; Baldwin grouped LOEO; Baldwin D-water pairing.
+- All nine steps passed in the latest run: C1.7 stable SVD; Woodhead published reproduction and refit; Baldwin water loading, grouped LOEO and D-water pairing; U394-A01 multi-reservoir solver; U394-A02 fixed-gamma activity hook; U394-A03 two-phase partition solver.
 
 This is the first actual GitHub-hosted execution of the committed Node scripts, replacing the earlier local-mirror-only status. It is a targeted U393 workflow, not the repository's full test suite.
+
+
+## U394-A02/A03 follow-on completion — 2026-12-11
+
+- **A02 fixed activity coefficients:** Added a Davies activity-coefficient hook at externally fixed (I=0.15\,M). Ideal limit is recovered exactly; mass-balance residual (1.42\times10^{-14}\,M); analytic/finite-difference Jacobian error (1.22\times10^{-11}); symmetric and positive definite. This is fixed-gamma conditional validation, not self-consistent nonideal thermodynamics.
+- **A03 two-phase model:** Added phase volumes, fixed free-component partition coefficients, phase-specific formation constants, global inventories, total-metal (D), and α. Seven Newton iterations; maximum global inventory residual (7.36\times10^{-14}\,mol); Jacobian error (1.80\times10^{-11}). Synthetic outputs (D_{La}=1.747\times10^{-4}), (D_{Pr}=1.269\times10^{-4}), α=1.377 are software-validation results only.
+- GitHub Actions run `48817651561` completed successfully with all 9 research checks passing.
+- Reports/results: `outputs/u394/U394_A02_REPORT.md`, `outputs/u394/U394_A02_FIXED_GAMMA_VALIDATION.json`, `outputs/u394/U394_A03_REPORT.md`, `outputs/u394/U394_A03_TWO_PHASE_VALIDATION.json`.
