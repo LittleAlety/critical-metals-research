@@ -44,3 +44,5 @@ jobs:
         run: node scripts/u394/u394_a06_two_phase_electrochemical_balance.mjs
       - name: Audit Baldwin source design identifiability
         run: node scripts/u394/u394_a07_baldwin_design_identifiability.mjs
+      - name: Audit independent Nobley 2025 modifier slopes
+        run: node scripts/u394/u394_a08_nobley2025_source_conditioned_slopes.mjs
