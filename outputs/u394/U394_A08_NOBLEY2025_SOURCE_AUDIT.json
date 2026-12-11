@@ -1,0 +1,80 @@
+{
+  "status": "INDEPENDENT_SOURCE_CONDITIONED_SUMMARY_SLOPES_RECOVERED",
+  "source": {
+    "citation": "Nobley WS, Jensen MP. RSC Adv. 2025;15:43941–43954. DOI 10.1039/d5ra06417a",
+    "license": "CC BY-NC 3.0",
+    "system": "Nd(III), TODGA/n-dodecane with DHOA or TBP modifier",
+    "temperature_K": 295.15,
+    "phase_ratio": "O/A=1:1",
+    "initial_Nd_M": 0.0049
+  },
+  "conditions": {
+    "DHOA_TODGA_slope": "0.50 M aqueous HNO3; 4.90 mM initial Nd; 0.060–0.40 M TODGA; 0/0.25/1.0 M DHOA",
+    "TBP_TODGA_slope": "0.50 M aqueous HNO3; 4.90 mM initial Nd; 0.060–0.40 M TODGA; 0/0.25/1.0 M TBP",
+    "acid_dependence": "0.20–3.0 M aqueous HNO3; 0.10 M TODGA; 4.90 mM Nd; 0/0.25/1.0 M DHOA"
+  },
+  "DHOA_D_vs_TODGA_slope": [
+    {
+      "modifier": "unmodified",
+      "slope": 3.33,
+      "two_sigma": 0.05
+    },
+    {
+      "modifier": "0.25 M DHOA",
+      "slope": 3.23,
+      "two_sigma": 0.09,
+      "difference_vs_unmodified": -0.1,
+      "relative_change_pct": -3,
+      "difference_over_combined_two_sigma": -0.97
+    },
+    {
+      "modifier": "1.0 M DHOA",
+      "slope": 3.41,
+      "two_sigma": 0.14,
+      "difference_vs_unmodified": 0.08,
+      "relative_change_pct": 2.4,
+      "difference_over_combined_two_sigma": 0.54
+    }
+  ],
+  "TBP_D_vs_free_TODGA_slope": [
+    {
+      "modifier": "unmodified",
+      "slope": 3.25,
+      "two_sigma": 0.05
+    },
+    {
+      "modifier": "0.25 M TBP",
+      "slope": 2.86,
+      "two_sigma": 0.05,
+      "difference_vs_unmodified": -0.39,
+      "relative_change_pct": -12,
+      "difference_over_combined_two_sigma": -5.52
+    },
+    {
+      "modifier": "1.0 M TBP",
+      "slope": 2.53,
+      "two_sigma": 0.08,
+      "difference_vs_unmodified": -0.72,
+      "relative_change_pct": -22.15,
+      "difference_over_combined_two_sigma": -7.63
+    }
+  ],
+  "additional_mechanistic_constraint": {
+    "reported_exchange": "Nd(TODGA)3(NO3)3 + TBP ⇌ Nd(TODGA)2(TBP)(NO3)3 + TODGA",
+    "equilibrium_constant": 0.752,
+    "two_sigma": 0.043,
+    "interpretation": "TBP changes the bulk coordination ensemble; DHOA behaves predominantly as a cosolvent/outer-sphere modifier."
+  },
+  "evidence_boundary": {
+    "supports": "Independent Nd acid/ligand/phase-modifier constraints and an experimentally identified TBP-for-TODGA exchange.",
+    "does_not_support": "No direct organic water-loading series in the transcribed summary tables; no direct validation of coupled acid-water-metal selectivity.",
+    "SI_status": "Paper declares raw equilibrium D and rate data in SI; SI PDF was not recovered in this pass, so only main-article summary tables are transcribed."
+  },
+  "limitations": [
+    "Summary slopes, not row-level raw D values.",
+    "Combined-2sigma difference is descriptive and assumes independent uncertainties; not a formal test.",
+    "Nd only; no Ln-series selectivity.",
+    "No directly measured organic water-loading values in these tables.",
+    "Do not pool with Baldwin 2018 or Woodhead 2019 without explicit condition and observable harmonization."
+  ]
+}
