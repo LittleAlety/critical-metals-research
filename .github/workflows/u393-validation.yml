@@ -34,3 +34,5 @@ jobs:
         run: node scripts/u394/u394_a01_multireservoir_equilibrium.mjs
       - name: Validate fixed activity-coefficient extension
         run: node scripts/u394/u394_a02_fixed_activity_coefficients.mjs
+      - name: Validate two-phase partition and distribution ratios
+        run: node scripts/u394/u394_a03_two_phase_partition.mjs
