@@ -38,3 +38,5 @@ jobs:
         run: node scripts/u394/u394_a03_two_phase_partition.mjs
       - name: Validate charge-balanced nitrate speciation
         run: node scripts/u394/u394_a04_charge_balanced_nitrate_speciation.mjs
+      - name: Validate full implicit activity response
+        run: node scripts/u394/u394_a05_full_implicit_activity_response.mjs
