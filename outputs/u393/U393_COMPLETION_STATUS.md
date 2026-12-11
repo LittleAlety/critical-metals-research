@@ -1,0 +1,93 @@
+# U393 completion status — 2026-12-11
+
+Repository: `LittleAlety/critical-metals-research`
+Branch: `research/u388-independent-parameters`
+Scope: computational and literature-data research only. No wet-lab work, synthesis, procurement, or third-party experiments.
+
+## Executive status
+
+The immediate C1.7/C2/C3 work has been advanced with source recovery, reproducible scripts, results, and a corrected numerical-rank implementation. This is **not** a claim that the unified extraction theory is established.
+
+| Work package | Current status | Evidence |
+|---|---|---|
+| C1.7 finite-step rank | COMPLETE for synthetic method validation; stable SVD fix tested in Node | `scripts/u393/u393_c17_finite_step_rank.mjs`; `outputs/u393/U393_C17_FINITE_STEP_RANK_NODE_RUN.json` |
+| C2.1 Woodhead acid loading | Published model reproduced; independent refit/LOSO performed, but refit did not improve held-out prediction | `outputs/u393/U393_C21_WOODHEAD_MODEL_REPRODUCTION.json`; `outputs/u393/U393_C21_WOODHEAD_LEAVE_SERIES_OUT_REFIT.json` |
+| C2.2 Baldwin water loading | Raw SI table transcribed; per-element and pre-specified light/heavy grouped loading models evaluated with leave-one-element-out | `outputs/u393/U393_C22_BALDWIN_TABLE_S4_DESCRIPTIVE.json`; `outputs/u393/U393_C22_BALDWIN_GROUPED_LOEO.json` |
+| C3.1 concentrated-system Ln D | Figure 2b digitized and paired with Table S4 water loading; uncertainty recorded | `outputs/u393/U393_C31_BALDWIN_D_WATER_PAIRED_DIGITIZATION.json` |
+| C3.2 water-only quantitative prediction | TESTED AND WEAK: LOEO misses Sm/Gd by about +28%/−29% | C31 JSON |
+| C3.3 cross-source prediction | OPEN; no matched independent acid/water/metal dataset yet | Evidence gap below |
+| Coupled acid–water–metal model | OPEN; current solver has acid/water as conditional reservoirs | C1.7 report and current solver |
+
+## Corrected C1.7 result
+
+The initial SVD implementation used the eigenvalues of A^T A. This squares the condition number and creates a numerical floor for small singular values. The implementation was replaced with a one-sided Jacobi SVD.
+
+Node v22.16.0 run in an isolated mirror of the fetched solver/script:
+- Relative second singular value at h=0.08: 1.01405e-8.
+- At h/2: 2.53468e-9 (ratio 0.24997, consistent with O(h^2)).
+- Richardson extrapolated: 2.77205e-12.
+- Analytic-vs-extrapolated max absolute difference: 1.99544e-9.
+- Explicit rank-two construction recovered rank 2.
+- At noise sigma=0.001, the illustrative 2% singular-value cutoff produced rank>1 in 31% of 500 null simulations.
+
+The noise threshold is illustrative, not calibrated to experimental error. The run was not a full repository checkout or GitHub Actions CI run.
+
+## Woodhead C2.1: key negative result
+
+The published 5-beta acid-adduct model reproduces the paper's reported overall error (9.943% vs 9.9%). Re-estimating the five positive beta constants with the paper's gamma_s correlation fixed lowered weighted training SSE, but held-out-series relative RMSE worsened in all three folds:
+- holdout Series 1: 11.70% → 12.30%;
+- holdout Series 2: 2.78% → 6.37%;
+- holdout Series 4: 10.61% → 21.29%.
+
+The published parameters are therefore retained as the stronger transfer baseline among the tested models. This is within-paper leave-series-out, not external-source validation. The Woodhead system concerns nitric acid distribution, not lanthanide D.
+
+## Baldwin C2.2/C3.1: matched same-source D and water evidence
+
+Baldwin 2018 SI Table S4 has 29 lanthanide water-loading observations plus baseline records. The article Figure 2b plots D for La, Pr, Sm and Gd versus organic-phase metal concentration. The digitized D points were paired with the Table S4 points using matching organic metal concentrations.
+
+At common organic [Ln] = 0.014 M, approximate figure-derived D and interpolated H2O/NO3 are:
+- La: D≈2.244; H2O/NO3≈1.109.
+- Pr: D≈3.050; H2O/NO3≈1.244.
+- Sm: D≈4.129; H2O/NO3≈1.490.
+- Gd: D≈7.800; H2O/NO3≈1.664.
+
+Approximate separation factors relative to La: Pr/La≈1.36, Sm/La≈1.84, Gd/La≈3.48. Figure digitization has estimated ±2 px vertical point-picking uncertainty, about ±5.8% in D. Dy and Tm aqueous concentrations were below detection; they are censored, not zero.
+
+The monotone within-source ordering is consistent with the paper's reported correlation. But a simple water/nitrate-only model fails leave-one-element-out prediction (log-RMSE≈0.216; Sm overpredicted ≈28%, Gd underpredicted ≈29%). Water co-extraction is associated with selectivity, but it is not a validated stand-alone quantitative predictor and no causal claim is made.
+
+## Remaining blockers
+
+1. No condition-matched external dataset yet contains row-level lanthanide D plus organic water loading/acid loading, phase ratio, temperature and uncertainties.
+2. Baldwin Figure 2b D is figure-digitized, not a tabulated raw D series; point-picking uncertainty must be propagated in any further fit.
+3. Baldwin Dy/Tm D values are censored by aqueous ICP-OES detection limits.
+4. Woodhead is an acid-distribution dataset and cannot be treated as lanthanide D.
+5. The existing conditional solver does not yet close acid and water mass balances or calculate their activities; a coupled multi-reservoir solver must be implemented and independently tested before interpreting the response rank as a chemical-state count.
+6. The current C31 data provide within-source association, not independent source validation.
+
+## Next stage
+
+Proceed to U394 in this order:
+1. Implement coupled ligand/acid/water mass balances with explicit phase volumes and a documented activity approximation.
+2. Derive the full implicit Jacobian and compare analytic derivatives with multi-scale finite differences.
+3. Fit nested models (ligand-only; ligand+acid; ligand+water; ligand+acid+water) only where the source has sufficient independent condition variation.
+4. Use profile likelihood/SVD to flag non-identifiable parameter combinations; do not report point estimates for unidentifiable constants.
+5. Use Baldwin Figure 2b/Table S4 as a within-source holdout benchmark, not as external validation.
+6. Search and audit an independent source with matched metal D and water/acid loading before any cross-source claim.
+7. Keep all source-condition blocks separate unless their comparability is demonstrated.
+
+## Reproducibility commands
+
+```bash
+node scripts/u393/u393_c17_finite_step_rank.mjs
+node scripts/u393/u393_c21_woodhead_published_model_reproduction.mjs
+node scripts/u393/u393_c21_woodhead_leave_series_out_refit.mjs
+node scripts/u393/u393_c22_baldwin_water_descriptive.mjs
+node scripts/u393/u393_c22_baldwin_grouped_heldout_element.mjs
+node scripts/u393/u393_c31_baldwin_distribution_water_pairing.mjs
+```
+
+All third-party datasets remain attributed to their original sources. This repository stores the permitted transcription/derived data and provenance, not the copyrighted full papers.
+
+## Final scientific classification
+
+`C1.7_METHOD_VALIDATED_SYNTHETICALLY; C2.1_PUBLISHED_MODEL_REPRODUCED_AND_REFIT_NOT_PREDICTIVE; C2.2_WATER_LOADING_DESCRIPTIVE_WITH_GROUPED_LOEO; C3.1_D_RECOVERED_BY_FIGURE_DIGITIZATION; C3.2_WATER_ONLY_PREDICTOR_WEAK; C3.3_CROSS_SOURCE_VALIDATION_OPEN; UNIFIED_THEORY_NOT_YET_ESTABLISHED`.
