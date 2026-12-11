@@ -63,7 +63,8 @@ const result={
   common_organic_lanthanide_concentration_M:target,
   elements:byElement,
   separation_factors_relative_to_La:Object.fromEntries(byElement.map(x=>[x.element,x.D_at_0_014M/base])),
-  rank_correlation_D_vs_water_per_nitrate_spearman:spearman(byElement.map(x=>x.D_at_0_014M),byElement.map(x=>x.water_per_nitrate_at_0_014M)),\n  exploratory_logD_vs_water_per_nitrate_LOEO:{predictions:waterDLeaveOneOut,RMSE_log:waterDLOEORmseLog},
+  rank_correlation_D_vs_water_per_nitrate_spearman:spearman(byElement.map(x=>x.D_at_0_014M),byElement.map(x=>x.water_per_nitrate_at_0_014M)),
+  exploratory_logD_vs_water_per_nitrate_LOEO:{predictions:waterDLeaveOneOut,RMSE_log:waterDLOEORmseLog},
   interpretation:"Digitized distribution ratios are approximate figure-derived observations, not tabulated raw measurements. At a common organic metal loading of 0.014 M, D rises La < Pr < Sm < Gd and water/nitrate also rises. This is a source-internal descriptive association. The exploratory four-element logD-versus-water/nitrate leave-one-element-out relation is weak and is not an out-of-source predictive validation.",
   limitations:[
     "D points were digitized manually from Figure 2b; vertical pixel uncertainty is approximately ±2 px (about ±5.8% on the logarithmic axis).",
