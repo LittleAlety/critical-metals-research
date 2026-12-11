@@ -101,7 +101,7 @@ Added `.github/workflows/u393-validation.yml` to run all six U393 scripts on res
 - Commit: `57981317b9bdf42bc7b0853fd5e7754c2fca95a3`
 - Job: `u393-node-validation`
 - Conclusion: `success`
-- All nine steps passed in the latest run: C1.7 stable SVD; Woodhead published reproduction and refit; Baldwin water loading, grouped LOEO and D-water pairing; U394-A01 multi-reservoir solver; U394-A02 fixed-gamma activity hook; U394-A03 two-phase partition solver.
+- All eleven steps passed in the latest run: C1.7 stable SVD; Woodhead published reproduction and refit; Baldwin water loading, grouped LOEO and D-water pairing; U394-A01 multi-reservoir solver; U394-A02 fixed-gamma activity hook; U394-A03 two-phase partition solver.
 
 This is the first actual GitHub-hosted execution of the committed Node scripts, replacing the earlier local-mirror-only status. It is a targeted U393 workflow, not the repository's full test suite.
 
@@ -133,3 +133,27 @@ Latest U394 references:
 - `outputs/u394/U394_A02_REPORT.md`
 - `outputs/u394/U394_A03_REPORT.md`
 - `outputs/u394/U394_A04_REPORT.md`
+
+
+## U394-A05 full implicit response — 2026-12-11
+
+Added the augmented Jacobian for the coupled component-balance and ionic-strength closure equations. The derivation includes (d\ln\gamma_i/dI), the ionic-strength closure row, and the implicit sensitivity of all log activities and ionic strength to each analytical component inventory.
+
+Successful GitHub Actions run: `48819160677`.
+- (I=0.2987030019\,M); 42 outer iterations.
+- Maximum mass-balance residual (2.20\times10^{-14}\,M).
+- Ionic-strength closure residual (1.84\times10^{-14}\,M).
+- Augmented analytic Jacobian vs central finite difference: (3.75\times10^{-11}).
+- Full inventory sensitivity vs independent re-solved perturbations: maximum absolute difference (2.28\times10^{-6}).
+
+The augmented Jacobian is not assumed symmetric. This closes the mathematical derivative gap for the chosen Davies model, but not the physical-model validity gap. Species, constants and totals remain synthetic.
+
+Current U394 status:
+- A01 ideal multi-reservoir balance: synthetic validation passed.
+- A02 fixed-gamma activity hook: synthetic validation passed.
+- A03 two-phase global balances and D observables: synthetic validation passed.
+- A04 charge-balanced nitrate speciation and self-consistent ionic strength: synthetic validation passed.
+- A05 full implicit (d\gamma/dI) response: synthetic validation passed.
+- A06 electrochemical two-phase charge balance: next open implementation task.
+
+All 11 workflow steps (six U393 and five U394) pass in run `48819160677`.
