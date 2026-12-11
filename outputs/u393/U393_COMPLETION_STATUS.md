@@ -112,3 +112,24 @@ This is the first actual GitHub-hosted execution of the committed Node scripts, 
 - **A03 two-phase model:** Added phase volumes, fixed free-component partition coefficients, phase-specific formation constants, global inventories, total-metal (D), and α. Seven Newton iterations; maximum global inventory residual (7.36\times10^{-14}\,mol); Jacobian error (1.80\times10^{-11}). Synthetic outputs (D_{La}=1.747\times10^{-4}), (D_{Pr}=1.269\times10^{-4}), α=1.377 are software-validation results only.
 - GitHub Actions run `48817651561` completed successfully with all 9 research checks passing.
 - Reports/results: `outputs/u394/U394_A02_REPORT.md`, `outputs/u394/U394_A02_FIXED_GAMMA_VALIDATION.json`, `outputs/u394/U394_A03_REPORT.md`, `outputs/u394/U394_A03_TWO_PHASE_VALIDATION.json`.
+
+
+## U394-A04 charge-balanced aqueous speciation — 2026-12-11
+
+Added a synthetic aqueous speciation solver with explicit (H^+), (NO_3^-), (Na^+), La and Pr nitrate complexes, acid/ligand association, and a self-consistent Davies ionic-strength outer loop.
+
+Corrected fixture after CI caught an initial charge-balance mismatch (the nitrate inventory was corrected from 0.20 M to 0.26 M; the test was not weakened).
+
+Successful remote run: `48818451266`.
+- Self-consistent (I=0.2987030\,M), 36 outer iterations.
+- Ionic-strength fixed-point residual (2.23\times10^{-13}\,M).
+- Maximum component mass-balance residual (3.47\times10^{-17}\,M).
+- Charge-balance reconstruction error (5.55\times10^{-17}\,eq\,L^{-1}).
+- Conditional fixed-I Jacobian vs finite-difference error (2.20\times10^{-11}).
+
+The full response derivative including (d\gamma/dI) remains open. All species constants and totals are synthetic; this is not an experimental fit or validated TODGA model.
+
+Latest U394 references:
+- `outputs/u394/U394_A02_REPORT.md`
+- `outputs/u394/U394_A03_REPORT.md`
+- `outputs/u394/U394_A04_REPORT.md`
