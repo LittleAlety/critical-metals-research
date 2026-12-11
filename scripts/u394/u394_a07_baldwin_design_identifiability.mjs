@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import assert from "node:assert/strict";
 const readCSV=path=>{const lines=fs.readFileSync(path,"utf8").trim().split(/\r?\n/),h=lines.shift().split(",");return lines.map(l=>Object.fromEntries(l.split(",").map((v,i)=>[h[i],v])));};
-const water=readCSV("data/transcribed/baldwin2018_table_s4_water_loading.csv").filter(r=>!r.element.startsWith("baseline")).map(r=>({element:r.element,M:+r.organic_lanthanide_conc_M,W:+r.water_conc_M,N:+r.nitrate_conc_M,ratio:+r.organic_water_concentration_reported}));
+const water=readCSV("data/transcribed/baldwin2018_table_s4_water_loading.csv").filter(r=>!r.element.startsWith("baseline")).map(r=>({element:r.element,M:+r.organic_lanthanide_conc_M,W:+r.water_conc_M}));
 const d=readCSV("data/transcribed/baldwin2018_figure2b_distribution_digitized.csv").map(r=>({element:r.element,M:+r.organic_lanthanide_conc_M_from_TableS4,D:+r.D_digitized_Fig2b,uncertainty:+r.estimated_relative_D_uncertainty_pct/100}));
 const interp=(rs,x,key)=>{const a=rs.slice().sort((p,q)=>p.M-q.M);for(let i=0;i<a.length-1;i++)if(a[i].M<=x&&x<=a[i+1].M){const t=(x-a[i].M)/(a[i+1].M-a[i].M);return a[i][key]+t*(a[i+1][key]-a[i][key]);}throw new Error("interpolation outside observed support");};
 const paired=d.map(r=>{const wr=water.filter(x=>x.element===r.element);return {...r,waterConcentration:interp(wr,r.M,"W")};});
@@ -42,7 +42,7 @@ const rank=(s,tol=1e-8)=>s.filter(v=>v>(s[0]||1)*tol).length;
 const pairCorr=(x,y)=>{const mx=mean(x),my=mean(y),sx=sd(x),sy=sd(y);return x.reduce((s,v,i)=>s+(v-mx)*(y[i]-my),0)/(x.length*sx*sy);};
 const output={
  status:"SOURCE_CONDITIONED_DESIGN_IDENTIFIABILITY_AUDIT",
- source:"Baldwin et al. 2018, DOI 10.1021/acscentsci.8b00223; Figure 2b digitized D paired with SI Table S4 water/nitrate at matching organic metal loading",
+ source:"Baldwin et al. 2018, DOI 10.1021/acscentsci.8b00223; Figure 2b digitized D paired with directly measured SI Table S4 organic water concentration at matching organic metal loading",
  observations:paired.length,elements,
  design:{
   base_columns:cols.map(c=>c.name),n_rows:paired.length,n_columns:cols.length,
@@ -65,5 +65,4 @@ const output={
 assert(paired.length===20,"expected 20 digitized D observations");
 assert(output.design.with_constant_acid.acid_column_equals_intercept,"constant acid column must equal intercept after normalization");
 assert(colsWithAcid.length>cols.length,"acid parameter adds a redundant design column");
-assert(output.design.with_constant_acid.acid_column_equals_intercept,"the added acid column is structurally aliased with the intercept");
 console.log(JSON.stringify(output,null,2));
