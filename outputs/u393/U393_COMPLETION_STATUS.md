@@ -91,3 +91,16 @@ All third-party datasets remain attributed to their original sources. This repos
 ## Final scientific classification
 
 `C1.7_METHOD_VALIDATED_SYNTHETICALLY; C2.1_PUBLISHED_MODEL_REPRODUCED_AND_REFIT_NOT_PREDICTIVE; C2.2_WATER_LOADING_DESCRIPTIVE_WITH_GROUPED_LOEO; C3.1_D_RECOVERED_BY_FIGURE_DIGITIZATION; C3.2_WATER_ONLY_PREDICTOR_WEAK; C3.3_CROSS_SOURCE_VALIDATION_OPEN; UNIFIED_THEORY_NOT_YET_ESTABLISHED`.
+
+
+## GitHub Actions validation — 2026-12-11
+
+Added `.github/workflows/u393-validation.yml` to run all six U393 scripts on research-branch pushes and PRs to main. The first remote GitHub Actions run completed successfully:
+- Workflow: `U393 research validation`
+- Run ID: `48806876517`
+- Commit: `57981317b9bdf42bc7b0853fd5e7754c2fca95a3`
+- Job: `u393-node-validation`
+- Conclusion: `success`
+- All six steps passed: C1.7 stable SVD; Woodhead published reproduction; Woodhead leave-series-out refit; Baldwin water loading; Baldwin grouped LOEO; Baldwin D-water pairing.
+
+This is the first actual GitHub-hosted execution of the committed Node scripts, replacing the earlier local-mirror-only status. It is a targeted U393 workflow, not the repository's full test suite.
