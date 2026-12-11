@@ -47,9 +47,9 @@ const output={
  design:{
   base_columns:cols.map(c=>c.name),n_rows:paired.length,n_columns:cols.length,
   column_normalization:"Each design column scaled to unit Euclidean norm; continuous loading and water/nitrate predictors z-scored before interactions.",
-  singular_values:sv,rank_at_1e_8:rank(sv),condition_number_nonzero:sv[0]/sv[rank(sv)-1],
+  singular_values:sv,rank_at_1e_8:rank(sv),rank_at_1e_6:rank(sv,1e-6),condition_number_nonzero:sv[0]/sv[rank(sv,1e-6)-1],
   added_constant_acid_column:"The only acid condition is fixed across all rows; its design column is exactly proportional to the intercept.",
-  with_constant_acid:{n_columns:colsWithAcid.length,singular_values:svAcid,rank_at_1e_8:rank(svAcid),nullity:colsWithAcid.length-rank(svAcid),smallest_singular_value:svAcid.at(-1)}
+  with_constant_acid:{n_columns:colsWithAcid.length,singular_values:svAcid,rank_at_1e_8:rank(svAcid),rank_at_1e_6:rank(svAcid,1e-6),nullity_at_1e_6:colsWithAcid.length-rank(svAcid,1e-6),smallest_singular_value:svAcid.at(-1),acid_column_equals_intercept:normalizedAcid.at(-1).v.every((v,i)=>Math.abs(v-normalized[0].v[i])<1e-15)}
  },
  predictor_association:{loading_vs_water_nitrate_pearson:pairCorr(lm,wr),interpretation:"Loading and water/nitrate co-vary within this one source; coefficients cannot be interpreted as independently manipulated causal effects."},
  source_uncertainty:{D_digitization_relative_point_uncertainty:0.058,number_of_elements_without_D_in_Fig2b:2,censored_elements:["Dy","Tm"]},
