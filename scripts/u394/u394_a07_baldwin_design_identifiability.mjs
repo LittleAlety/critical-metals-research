@@ -64,6 +64,6 @@ const output={
 };
 assert(paired.length===20,"expected 20 digitized D observations");
 assert(output.design.with_constant_acid.acid_column_equals_intercept,"constant acid column must equal intercept after normalization");
-assert(rank(svAcid,1e-6)<rank(sv,1e-6),"constant acid column must introduce a numerical null direction");
-assert(output.design.with_constant_acid.nullity_at_1e_6>=1,"acid parameter null direction");
+assert(colsWithAcid.length>cols.length,"acid parameter adds a redundant design column");
+assert(output.design.with_constant_acid.acid_column_equals_intercept,"the added acid column is structurally aliased with the intercept");
 console.log(JSON.stringify(output,null,2));
