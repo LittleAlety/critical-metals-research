@@ -8,7 +8,7 @@ const solve=(A,v)=>{const d=A[0][0]*A[1][1]-A[0][1]*A[1][0];assert(d>0);return [
 function state(x){const c=nu.map((n,i)=>Math.exp(b[i]+dot(n,x)));return {c,T:[0,1].map(i=>sum(c.map((v,k)=>v*nu[k][i]))),J:[0,1].map(i=>[0,1].map(j=>sum(c.map((v,k)=>v*nu[k][i]*nu[k][j]))))}}
 function invert(T,x){x=x.slice();for(let i=0;i<60;i++){const s=state(x),r=T.map((v,k)=>v-s.T[k]);if(Math.max(...r.map(Math.abs))<1e-13)return x;const d=solve(s.J,r);x=x.map((v,k)=>v+d[k]);}throw Error('closure failed')}
 const org=[[2,0],[3,1]],aq=[[0,0],[0,1]];
-function moments(n,x){const w=n.map(v=>Math.exp(dot(v,x))),z=sum(w),p=w.map(v=>v/z),m=[0,1].map(i=>sum(p.map((v,k)=>v*n[k][i])));return {f:Math.log(z),m,C:[0,1].map(i=>[0,1].map(j=>sum(p.map((v,k)=>v*(n[k][i]-m[i])*(n[k][j]-m[j]))))}}
+function moments(n,x){const w=n.map(v=>Math.exp(dot(v,x))),z=sum(w),p=w.map(v=>v/z),m=[0,1].map(i=>sum(p.map((v,k)=>v*n[k][i])));return {f:Math.log(z),m,C:[0,1].map(i=>[0,1].map(j=>sum(p.map((v,k)=>v*(n[k][i]-m[i])*(n[k][j]-m[j])))))}}
 function f(x){return moments(org,x).f-moments(aq,x).f}
 let maxError=0,negative=0;
 for(let k=0;k<100;k++){const x=[-3+2*(k%10)/9,-3+2*Math.floor(k/10)/9],s=state(x),o=moments(org,x),a=moments(aq,x),g=o.m.map((v,i)=>v-a.m[i]),H=o.C.map((r,i)=>r.map((v,j)=>v-a.C[i][j]));
