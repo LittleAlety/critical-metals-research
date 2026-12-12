@@ -57,3 +57,7 @@ jobs:
 
       - name: Audit Woodhead one-site acid capacity
         run: node scripts/u394/u394_b09_woodhead_capacity_audit.mjs
+      - name: Validate U394 source-block numerical audit
+        run: |
+          node scripts/u394/u394_a11_a15_source_block_audit.mjs > /tmp/u394-a11-a15.json
+          node --input-type=module -e 'import fs from "node:fs"; import assert from "node:assert/strict"; const actual=JSON.parse(fs.readFileSync("/tmp/u394-a11-a15.json")); const expected=JSON.parse(fs.readFileSync("outputs/u394/U394_A11_A15_SOURCE_BLOCK_AUDIT.json")); delete expected.input_blob_shas; function check(a,b){if(typeof a==="number"){assert(Number.isFinite(a)&&Math.abs(a-b)<=1e-10*Math.max(1,Math.abs(b)));}else if(a!==null&&typeof a==="object"){assert.deepEqual(Object.keys(a),Object.keys(b)); for(const k of Object.keys(a))check(a[k],b[k]);}else assert.equal(a,b);} check(actual,expected); console.log("source-block audit reproduced");'
