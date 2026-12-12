@@ -1,0 +1,563 @@
+{
+  "classification": "P02_P06_CONDITIONAL_THEOREMS_P07_REAL_SOURCE_TEST_P08_TRANSFER_BLOCKED",
+  "P02": {
+    "hydration_moment_counterexamples": [
+      {
+        "element": "La",
+        "descriptive_mean": 2.9171895805344086,
+        "nearby_integer_ensemble": {
+          "h": [
+            2,
+            3
+          ],
+          "p": [
+            0.08281041946559142,
+            0.9171895805344086
+          ]
+        },
+        "wide_ensemble": {
+          "h": [
+            0,
+            8
+          ],
+          "p": [
+            0.6353513024331989,
+            0.36464869756680107
+          ]
+        },
+        "curvature_narrow": 0.07595285389352423,
+        "curvature_wide": 14.827521595496751,
+        "lnZ_change_at_activity_ratio_0_8": [
+          -0.6489394354793833,
+          -0.36164555977087764
+        ]
+      },
+      {
+        "element": "Pr",
+        "descriptive_mean": 3.4433156288156286,
+        "nearby_integer_ensemble": {
+          "h": [
+            3,
+            4
+          ],
+          "p": [
+            0.5566843711843714,
+            0.4433156288156286
+          ]
+        },
+        "wide_ensemble": {
+          "h": [
+            0,
+            8
+          ],
+          "p": [
+            0.5695855463980464,
+            0.4304144536019536
+          ]
+        },
+        "curvature_narrow": 0.2467868820634324,
+        "curvature_wide": 15.690102510879058,
+        "lnZ_change_at_activity_ratio_0_8": [
+          -0.7622733189066451,
+          -0.443483054875476
+        ]
+      },
+      {
+        "element": "Sm",
+        "descriptive_mean": 4.602,
+        "nearby_integer_ensemble": {
+          "h": [
+            4,
+            5
+          ],
+          "p": [
+            0.3979999999999997,
+            0.6020000000000003
+          ]
+        },
+        "wide_ensemble": {
+          "h": [
+            0,
+            8
+          ],
+          "p": [
+            0.42474999999999996,
+            0.57525
+          ]
+        },
+        "curvature_narrow": 0.23959599999999992,
+        "curvature_wide": 15.637595999999998,
+        "lnZ_change_at_activity_ratio_0_8": [
+          -1.0208622255583697,
+          -0.6515045275951665
+        ]
+      },
+      {
+        "element": "Gd",
+        "descriptive_mean": 5.074222222222223,
+        "nearby_integer_ensemble": {
+          "h": [
+            5,
+            6
+          ],
+          "p": [
+            0.9257777777777774,
+            0.07422222222222263
+          ]
+        },
+        "wide_ensemble": {
+          "h": [
+            0,
+            8
+          ],
+          "p": [
+            0.36572222222222217,
+            0.6342777777777778
+          ]
+        },
+        "curvature_narrow": 0.06871328395061764,
+        "curvature_wide": 14.84604661728395,
+        "lnZ_change_at_activity_ratio_0_8": [
+          -1.1306734824279618,
+          -0.7504874049593733
+        ]
+      },
+      {
+        "element": "Dy",
+        "descriptive_mean": 4.941285714285716,
+        "nearby_integer_ensemble": {
+          "h": [
+            4,
+            5
+          ],
+          "p": [
+            0.05871428571428439,
+            0.9412857142857156
+          ]
+        },
+        "wide_ensemble": {
+          "h": [
+            0,
+            8
+          ],
+          "p": [
+            0.38233928571428555,
+            0.6176607142857145
+          ]
+        },
+        "curvature_narrow": 0.05526691836734576,
+        "curvature_wide": 15.11398120408163,
+        "lnZ_change_at_activity_ratio_0_8": [
+          -1.101145872625986,
+          -0.7216175261173334
+        ]
+      },
+      {
+        "element": "Tm",
+        "descriptive_mean": 4.9945,
+        "nearby_integer_ensemble": {
+          "h": [
+            4,
+            5
+          ],
+          "p": [
+            0.005499999999999616,
+            0.9945000000000004
+          ]
+        },
+        "wide_ensemble": {
+          "h": [
+            0,
+            8
+          ],
+          "p": [
+            0.37568749999999995,
+            0.6243125
+          ]
+        },
+        "curvature_narrow": 0.005469749999999621,
+        "curvature_wide": 15.010969749999997,
+        "lnZ_change_at_activity_ratio_0_8": [
+          -1.114343701017905,
+          -0.7330742493124153
+        ]
+      }
+    ],
+    "scope": "synthetic ensembles anchored to descriptive water-excess means; not measured water stoichiometry or activity"
+  },
+  "P03": {
+    "n": 58,
+    "acid_relative_RMSE": 0.09942760114461355,
+    "fixed_ligand_inventory_acid_susceptibility_range": [
+      0.009533774337835369,
+      0.28325816336816656
+    ],
+    "unconstrained_acid_susceptibility_range": [
+      0.012221811425149838,
+      2.3611274008318803
+    ],
+    "competition_reduction_fraction_range": [
+      0.122599549659826,
+      0.8912141618355098
+    ],
+    "max_fd_error": 9.886758078891944e-12
+  },
+  "P04": {
+    "exchange_sensitivity": [
+      {
+        "modifier": "0.25_M_TBP",
+        "apparent_fraction_if_common_offset": 0.3900000000000001,
+        "reported_error_rectangle": [
+          0.29000000000000015,
+          0.4900000000000001
+        ],
+        "implied_activity_ratio_if_local_fraction": 0.8501918381583542,
+        "warning": "slope regression not local; common additive offset and constant TBP activity are unverified; not measured species fraction"
+      },
+      {
+        "modifier": "1.0_M_TBP",
+        "apparent_fraction_if_common_offset": 0.7200000000000002,
+        "reported_error_rectangle": [
+          0.5900000000000002,
+          0.8500000000000002
+        ],
+        "implied_activity_ratio_if_local_fraction": 3.419452887537997,
+        "warning": "slope regression not local; common additive offset and constant TBP activity are unverified; not measured species fraction"
+      }
+    ],
+    "scope": "conditional algebra on published slopes, not a speciation fit"
+  },
+  "P05": {
+    "synthetic_gauge_max_error": 8.881784197001252e-16,
+    "synthetic_transfer_cycle_max_error": 0
+  },
+  "P06": {
+    "synthetic_design_rank": [
+      {
+        "design": "fixed_within_source",
+        "rank": 3,
+        "columns": 5
+      },
+      {
+        "design": "one_activity_perturbed",
+        "rank": 4,
+        "columns": 5
+      },
+      {
+        "design": "two_independent_activities_perturbed",
+        "rank": 5,
+        "columns": 5
+      }
+    ],
+    "scope": "design illustration; not actual multi-source Fisher information"
+  },
+  "P07": {
+    "n": 20,
+    "n_anchored_differences": 16,
+    "scores": [
+      {
+        "name": "linear_loading",
+        "all_coefficients": [
+          -0.3108114246459353
+        ],
+        "train_rmse": 0.15552456349957328,
+        "anchored_held_element_rmse": 0.17917502874336935,
+        "folds": [
+          {
+            "held": "La",
+            "b": [
+              -0.30087459673205463
+            ],
+            "n": 5,
+            "rmse": 0.13362781258670522,
+            "sse": 0.08928196148353806
+          },
+          {
+            "held": "Pr",
+            "b": [
+              -0.3278339917846492
+            ],
+            "n": 5,
+            "rmse": 0.19096691507573793,
+            "sse": 0.18234181326772053
+          },
+          {
+            "held": "Sm",
+            "b": [
+              -0.3100228943393169
+            ],
+            "n": 3,
+            "rmse": 0.09221246335225633,
+            "sse": 0.025509415192473652
+          },
+          {
+            "held": "Gd",
+            "b": [
+              -0.3069294753392022
+            ],
+            "n": 3,
+            "rmse": 0.26865458917803947,
+            "sse": 0.21652586485926345
+          }
+        ],
+        "uses_observed_heldout_water": false
+      },
+      {
+        "name": "depletion_free_exponent",
+        "all_coefficients": [
+          1.1450844347543372
+        ],
+        "train_rmse": 0.3887887671142377,
+        "anchored_held_element_rmse": 0.4149537459616128,
+        "folds": [
+          {
+            "held": "La",
+            "b": [
+              1.2721907717383716
+            ],
+            "n": 5,
+            "rmse": 0.5545062508882788,
+            "sse": 1.5373859113708739
+          },
+          {
+            "held": "Pr",
+            "b": [
+              1.1058628291097323
+            ],
+            "n": 5,
+            "rmse": 0.3214754947352861,
+            "sse": 0.5167324685764848
+          },
+          {
+            "held": "Sm",
+            "b": [
+              1.1346715477382545
+            ],
+            "n": 3,
+            "rmse": 0.24548704982918554,
+            "sse": 0.18079167490151107
+          },
+          {
+            "held": "Gd",
+            "b": [
+              1.1324032282879652
+            ],
+            "n": 3,
+            "rmse": 0.4163635133519446,
+            "sse": 0.5200757257523249
+          }
+        ],
+        "uses_observed_heldout_water": false
+      },
+      {
+        "name": "depletion_restricted",
+        "all_coefficients": [
+          1.5
+        ],
+        "train_rmse": 0.5058355788314833,
+        "anchored_held_element_rmse": 0.5058355788314834,
+        "folds": [
+          {
+            "held": "La",
+            "b": [
+              1.5
+            ],
+            "n": 5,
+            "rmse": 0.7399714636975518,
+            "sse": 2.737788835433486
+          },
+          {
+            "held": "Pr",
+            "b": [
+              1.5
+            ],
+            "n": 5,
+            "rmse": 0.4140909979457901,
+            "sse": 0.8573567728987016
+          },
+          {
+            "held": "Sm",
+            "b": [
+              1.5
+            ],
+            "n": 3,
+            "rmse": 0.17808005096909738,
+            "sse": 0.09513751365946894
+          },
+          {
+            "held": "Gd",
+            "b": [
+              1.5
+            ],
+            "n": 3,
+            "rmse": 0.36680194610391265,
+            "sse": 0.40363100299685284
+          }
+        ],
+        "uses_observed_heldout_water": false
+      },
+      {
+        "name": "water_proxy",
+        "all_coefficients": [
+          -0.12801049238128617
+        ],
+        "train_rmse": 0.3014798348429057,
+        "anchored_held_element_rmse": 0.41809535666199865,
+        "folds": [
+          {
+            "held": "La",
+            "b": [
+              -0.10701218779660049
+            ],
+            "n": 5,
+            "rmse": 0.5840613627077605,
+            "sse": 1.705638377040231
+          },
+          {
+            "held": "Pr",
+            "b": [
+              -0.14351844910791145
+            ],
+            "n": 5,
+            "rmse": 0.3322508949399816,
+            "sse": 0.5519532859420936
+          },
+          {
+            "held": "Sm",
+            "b": [
+              -0.13485773465870637
+            ],
+            "n": 3,
+            "rmse": 0.4047651292475887,
+            "sse": 0.4915044295644515
+          },
+          {
+            "held": "Gd",
+            "b": [
+              -0.12918617223110795
+            ],
+            "n": 3,
+            "rmse": 0.12617916316413652,
+            "sse": 0.04776354365040537
+          }
+        ],
+        "uses_observed_heldout_water": true
+      },
+      {
+        "name": "linear_loading_water",
+        "all_coefficients": [
+          -0.2544675216622078,
+          -0.02497235324537683
+        ],
+        "train_rmse": 0.1428476947330358,
+        "anchored_held_element_rmse": 0.27359250975117244,
+        "folds": [
+          {
+            "held": "La",
+            "b": [
+              -0.13216692770216976,
+              -0.06159626817140008
+            ],
+            "n": 5,
+            "rmse": 0.3552271566204955,
+            "sse": 0.6309316640034102
+          },
+          {
+            "held": "Pr",
+            "b": [
+              -0.24922576056098006,
+              -0.03878848672642821
+            ],
+            "n": 5,
+            "rmse": 0.25990313356647554,
+            "sse": 0.3377481941883661
+          },
+          {
+            "held": "Sm",
+            "b": [
+              -0.24218767951812512,
+              -0.031010112886375996
+            ],
+            "n": 3,
+            "rmse": 0.09736246810985234,
+            "sse": 0.028438350589326047
+          },
+          {
+            "held": "Gd",
+            "b": [
+              -0.2986398204791571,
+              -0.0037431314895357897
+            ],
+            "n": 3,
+            "rmse": 0.2585392126867309,
+            "sse": 0.20052757349002404
+          }
+        ],
+        "uses_observed_heldout_water": true
+      },
+      {
+        "name": "depletion_water",
+        "all_coefficients": [
+          0.5067511707700607,
+          -0.08031168258413068
+        ],
+        "train_rmse": 0.19267767542924938,
+        "anchored_held_element_rmse": 0.29200396741013057,
+        "folds": [
+          {
+            "held": "La",
+            "b": [
+              0.3150226164699691,
+              -0.08403844904249103
+            ],
+            "n": 5,
+            "rmse": 0.3969587969783731,
+            "sse": 0.7878814324925862
+          },
+          {
+            "held": "Pr",
+            "b": [
+              0.521211413674715,
+              -0.09083176300536808
+            ],
+            "n": 5,
+            "rmse": 0.27705953900637703,
+            "sse": 0.3838099407721307
+          },
+          {
+            "held": "Sm",
+            "b": [
+              0.43307948082883013,
+              -0.09073636400670314
+            ],
+            "n": 3,
+            "rmse": 0.21239094649442752,
+            "sse": 0.13532974245839632
+          },
+          {
+            "held": "Gd",
+            "b": [
+              0.5385910294937122,
+              -0.0758726302244032
+            ],
+            "n": 3,
+            "rmse": 0.1381303201195549,
+            "sse": 0.057239956008992135
+          }
+        ],
+        "uses_observed_heldout_water": true
+      }
+    ],
+    "scope": "within-source leave-element-out slopes with one D anchor per held element; water models additionally condition on observed heldout W; no absolute or external blind prediction"
+  },
+  "P08": {
+    "status": "BLOCKED_MATCHED_EXTERNAL_CALIBRATION",
+    "reason": "No second condition-matched D + water activity/load + acid/free ligand calibration in input tables. External source literature identifies candidate acid calibration, not row-level transfer validation."
+  },
+  "input_blob_shas": {
+    "data/transcribed/woodhead2019_table_si2_todga_exxsol_d80.csv": "ccfaa69c3a8c23dc787334b3d1960ad4b743d916",
+    "data/transcribed/baldwin2018_table_s4_water_loading.csv": "3e4467d2a65399565965792a6635fbaf700669d3",
+    "data/transcribed/baldwin2018_figure2b_distribution_digitized.csv": "beb1c5964143330d44f8a99b21c3826ea9d69134",
+    "data/transcribed/nobley2025_table2_slopes.csv": "b925b0a42655f8724f857cb7bbe6cb63b8af66f5"
+  }
+}
