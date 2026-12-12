@@ -1,0 +1,28 @@
+import fs from "node:fs";
+function analyze(raw){
+const csv=s=>{const [h,...ls]=s.trim().split(/\r?\n/);return ls.map(l=>Object.fromEntries(l.split(",").map((v,i)=>[h.split(",")[i],v])))};
+const [acid,water,dist,slopes]=raw.map(csv);
+const fit=acid.filter(r=>r.used_in_fitting==="true"), b=[[4,1,9.056e-7],[3,1,9.009e-5],[2,1,.02193],[1,1,.4482],[2,2,.4987]];
+function acidState(H,T){
+ const g=.108/(.5962+H)**2+.6100+.1131*H-.002716*H*H,q=(g*H)**2;
+ const terms=b.map(([i,j,k])=>({i,j,k:k*q**i}));
+ let lo=0,hi=T;
+ for(let t=0;t<100;t++){const x=(lo+hi)/2; if(x+terms.reduce((s,z)=>s+z.j*z.k*x**z.j,0)>T)hi=x;else lo=x;}
+ const L=(lo+hi)/2,c=terms.map(z=>({...z,c:z.k*L**z.j})),A=c.reduce((s,z)=>s+z.i*z.c,0),U=c.reduce((s,z)=>s+z.j*z.c,0),J=L+c.reduce((s,z)=>s+z.j*z.j*z.c,0),C=c.reduce((s,z)=>s+z.i*z.j*z.c,0);
+ return {L,A,U,J,C,elasticity:T/J,dlogL_dlogq:-C/J,closure:L+U-T};
+}
+const range=a=>[Math.min(...a),Math.max(...a)],rmse=a=>Math.sqrt(a.reduce((s,x)=>s+x*x,0)/a.length);
+let maxFD=0,maxClosure=0;
+const states=fit.map(r=>{const H=+r.hno3_aq_equilibrium_M,T=+r.todga_M,S=acidState(H,T),h=1e-5;maxClosure=Math.max(maxClosure,Math.abs(S.closure));const fd=(Math.log(acidState(H,T*Math.exp(h)).L)-Math.log(acidState(H,T*Math.exp(-h)).L))/(2*h);maxFD=Math.max(maxFD,Math.abs(fd-S.elasticity));return {...S,H,T,obs:+r.hno3_org_equilibrium_M}});
+const bounds=fit.map(r=>{const A=+r.hno3_org_equilibrium_M,T=+r.todga_M;return {min:A/4,max:Math.min(A,T),T,A}});
+const pair=dist.map(r=>{const M=+r.organic_lanthanide_conc_M_from_TableS4,match=water.filter(w=>w.element===r.element&&+w.organic_lanthanide_conc_M===M);if(match.length!==1)throw Error("pair");return {el:r.element,M,W:+match[0].water_conc_M,N:+match[0].nitrate_conc_M,D:+r.D_digitized_Fig2b};});
+const els=[...new Set(pair.map(r=>r.el))];
+const endpoint=els.map(el=>{const p=pair.filter(r=>r.el===el).sort((a,b)=>a.M-b.M),a=p[0],z=p.at(-1),delta=Math.log(z.D/a.D),r=Math.log((.25-3*z.M)/(.25-3*a.M)),eff=delta/r,expected=[3*r,1.5*r],minObs=delta-2*Math.log(1.058),maxObs=delta+2*(-Math.log(1-.058));
+return {element:el,n:p.length,low_M:a.M,high_M:z.M,observed_D_ratio:z.D/a.D,observed_log_ratio:delta,remaining_ligand_ratio:Math.exp(r),monomer_only_pred_D_ratio:Math.exp(3*r),monomer_dimer_envelope_D_ratio:expected.map(Math.exp),effective_exponent:eff,inside_envelope:delta>=expected[0]&&delta<=expected[1],inside_envelope_allowing_illustrative_digitization_bound:maxObs>=expected[0]&&minObs<=expected[1]};});
+const hydration=[.046,.047].map(W0=>({baseline_M:W0,elements:[...new Set(water.filter(r=>!r.element.startsWith("baseline")).map(r=>r.element))].map(el=>{const a=water.filter(r=>r.element===el).map(r=>{const M=+r.organic_lanthanide_conc_M,W=+r.water_conc_M;return (W-W0*(1-3*M/.25))/M;});return {element:el,n:a.length,excess_water_per_metal_range:range(a),mean:a.reduce((s,v)=>s+v,0)/a.length}})}));
+const s=slopes.map(r=>({modifier:r.modifier,overall:+r.D_Nd_vs_free_TODGA_overall_slope,reported_2sigma:+r.overall_2sigma,lower:+r.D_Nd_vs_free_TODGA_overall_slope- +r.overall_2sigma,upper:+r.D_Nd_vs_free_TODGA_overall_slope+ +r.overall_2sigma})).map(r=>({...r,intersects_2_to_3:r.lower<=3&&r.upper>=2,min_additional_slope_beyond_3:Math.max(0,r.lower-3)}));
+if(fit.length!==58||pair.length!==20||maxFD>1e-7||maxClosure>1e-12||states.some(x=>x.elasticity<.5-1e-12||x.elasticity>1+1e-12))throw Error("validation failure");
+return {classification:"CONDITIONAL_PARAMETER_MAP_AND_RESTRICTED_BRIDGE_TEST_NOT_FULL_TRANSFER",woodhead:{n:fit.length,model_acid_relative_RMSE:rmse(states.map(x=>(x.A-x.obs)/x.obs)),free_ligand_fraction_range:range(states.map(x=>x.L/x.T)),acid_ligand_fraction_range:range(states.map(x=>x.U/x.T)),ligand_log_elasticity_range:range(states.map(x=>x.elasticity)),acid_pair_activity_log_response_range:range(states.map(x=>x.dlogL_dlogq)),max_closure:maxClosure,max_elasticity_FD_error:maxFD,observed_acid_per_ligand_above_one:bounds.filter(x=>x.A>x.T).length,acid_per_ligand_range:range(bounds.map(x=>x.A/x.T)),bounds:"Under only listed ligand-bearing acid species, A/4 <= U_H <= min(A,T); not valid if unbound acid or other species contribute."},baldwin:{n:pair.length,endpoint,hydration,assumptions:"3 TODGA per metal, fixed medium/activity coefficients/nitrate/water, no additional loading-dependent metal interaction, ligand reservoir contains only linear/quadratic positive terms; this is a falsifiable restricted architecture, not transfer of Woodhead constants."},nobley:{slope_screen:s,interpretation:"For a pure 2/3 TODGA state model at fixed other activities and constant concentration-to-activity conversion, any local or secant slope lies in [2,3]. Regression slope 3.25±0.05 excludes that bound under these assumptions, not proof of ML4. TBP slope alone cannot recover a species fraction."},mapping:{shared:"mass action, stoichiometric conservation, response identities, activity standard-state convention",conditional:"free ligand susceptibility, effective stoichiometric moments and conditional metal ratios",not_transferred:"Woodhead acid betas in Exxsol D80, Baldwin water excess, Nobley exchange coefficient without matching standard states and medium",unidentified:"absolute activity scale, water activity-to-total concentration relation, cross-source standard-state offsets, aqueous speciation and matrix response"}};
+}
+const paths=["data/transcribed/woodhead2019_table_si2_todga_exxsol_d80.csv","data/transcribed/baldwin2018_table_s4_water_loading.csv","data/transcribed/baldwin2018_figure2b_distribution_digitized.csv","data/transcribed/nobley2025_table2_slopes.csv"];
+console.log(JSON.stringify(analyze(paths.map(p=>fs.readFileSync(p,"utf8"))),null,2));
