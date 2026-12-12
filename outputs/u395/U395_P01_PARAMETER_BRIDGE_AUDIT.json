@@ -46,7 +46,9 @@
         ],
         "effective_exponent": 0.877567205988608,
         "inside_envelope": false,
-        "inside_envelope_allowing_illustrative_digitization_bound": false
+        "inside_envelope_allowing_illustrative_digitization_bound": false,
+        "minimum_missing_log_response": 1.5734053444013192,
+        "minimum_missing_log_response_after_digitization_bound": 1.4572750065594375
       },
       {
         "element": "Pr",
@@ -63,7 +65,9 @@
         ],
         "effective_exponent": 1.0391992977761586,
         "inside_envelope": false,
-        "inside_envelope_allowing_illustrative_digitization_bound": false
+        "inside_envelope_allowing_illustrative_digitization_bound": false,
+        "minimum_missing_log_response": 0.8217879263119472,
+        "minimum_missing_log_response_after_digitization_bound": 0.7056575884700653
       },
       {
         "element": "Sm",
@@ -80,7 +84,9 @@
         ],
         "effective_exponent": 2.6103147177839094,
         "inside_envelope": true,
-        "inside_envelope_allowing_illustrative_digitization_bound": true
+        "inside_envelope_allowing_illustrative_digitization_bound": true,
+        "minimum_missing_log_response": 0,
+        "minimum_missing_log_response_after_digitization_bound": 0
       },
       {
         "element": "Gd",
@@ -97,7 +103,9 @@
         ],
         "effective_exponent": 3.868431959707775,
         "inside_envelope": false,
-        "inside_envelope_allowing_illustrative_digitization_bound": false
+        "inside_envelope_allowing_illustrative_digitization_bound": false,
+        "minimum_missing_log_response": -0.15759509016249917,
+        "minimum_missing_log_response_after_digitization_bound": -0.041464752320617415
       }
     ],
     "hydration": [
