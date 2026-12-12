@@ -1,0 +1,5 @@
+shape,lam,zbase,u,sigma2_over_sigma1,is_global
+with_alpha_beta,0.01,-1.6400,1.939800e-01,7.210729e-04,YES
+with_alpha_beta,0.01,1.1600,3.189933e+00,7.113842e-04,no
+pure_uv,0.01,-1.5200,2.187119e-01,8.858481e-05,YES
+pure_uv,0.01,1.3000,3.669297e+00,8.756939e-05,no

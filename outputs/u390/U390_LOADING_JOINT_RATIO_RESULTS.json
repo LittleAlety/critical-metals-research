@@ -1,0 +1,753 @@
+{
+  "classification": "SOURCE_CONDITIONED_LOADING_AND_THREE_METAL_DECOMPOSITION",
+  "source": {
+    "doi": "10.1007/s40831-017-0122-8",
+    "temperature_C": 25,
+    "temperature_uncertainty_C": 1,
+    "aqueous_HNO3_M": 3.1,
+    "total_dissolved_powder_mg_L": 4000,
+    "phase_ratio_OA": 1,
+    "TODGA_concentrations_M": [
+      0.01,
+      0.05,
+      0.1,
+      0.2,
+      0.4
+    ],
+    "pre_equilibrated_with_equal_volume_3p1M_HNO3": true,
+    "contact_time_min": 50,
+    "triplicate": true,
+    "reported_uncertainty": "±1 SD",
+    "source_caption_claimed_TODGA_levels_M": [
+      0.01,
+      0.05,
+      0.1
+    ],
+    "table_body_and_methods_levels_M": [
+      0.01,
+      0.05,
+      0.1,
+      0.2,
+      0.4
+    ],
+    "caption_body_conflict": true,
+    "source_authors_note_low_concentration_organic_phase_saturation": true,
+    "source_authors_note_low_TODGA_ion_exchange_mechanism": true,
+    "source_authors_say_slope_analysis_not_valid_due_loading": true
+  },
+  "feed": {
+    "composition_mass_percent": {
+      "Al": 0.95,
+      "B": 1,
+      "Co": 1.42,
+      "Cu": 0.22,
+      "Dy": 1.08,
+      "Fe": 61.09,
+      "Mn": 0.15,
+      "Nd": 25.38,
+      "Ni": 2.03,
+      "Pr": 2.62,
+      "Si": 0.02
+    },
+    "composition_sum_wt_percent": 95.96000000000001,
+    "assumed_total_powder_g_L": 4,
+    "estimated_feed": {
+      "Al": {
+        "wt_pct": 0.95,
+        "gL": 0.038,
+        "mM": 1.4083703937045695
+      },
+      "B": {
+        "wt_pct": 1,
+        "gL": 0.04,
+        "mM": 3.7002775208140606
+      },
+      "Co": {
+        "wt_pct": 1.42,
+        "gL": 0.056799999999999996,
+        "mM": 0.9638031836523232
+      },
+      "Cu": {
+        "wt_pct": 0.22,
+        "gL": 0.0088,
+        "mM": 0.13848235923582916
+      },
+      "Dy": {
+        "wt_pct": 1.08,
+        "gL": 0.0432,
+        "mM": 0.26584615384615384
+      },
+      "Fe": {
+        "wt_pct": 61.09,
+        "gL": 2.4436,
+        "mM": 43.756826931685914
+      },
+      "Mn": {
+        "wt_pct": 0.15,
+        "gL": 0.006,
+        "mM": 0.1092139356108128
+      },
+      "Nd": {
+        "wt_pct": 25.38,
+        "gL": 1.0151999999999999,
+        "mM": 7.038171961009969
+      },
+      "Ni": {
+        "wt_pct": 2.03,
+        "gL": 0.0812,
+        "mM": 1.3834604912988513
+      },
+      "Pr": {
+        "wt_pct": 2.62,
+        "gL": 0.1048,
+        "mM": 0.7437494881399634
+      },
+      "Si": {
+        "wt_pct": 0.02,
+        "gL": 0.0008,
+        "mM": 0.02848495638241054
+      }
+    },
+    "total_REE_mM": 8.047767602996085,
+    "Fe_to_REE_molar_ratio": 5.437138482402969,
+    "loading": [
+      {
+        "TODGA_M": 0.01,
+        "L_to_total_REE": 1.2425806128244958,
+        "ideal_capacity_mM_1to2": 5,
+        "ideal_capacity_mM_1to3": 3.3333333333333335,
+        "demand_fraction_1to2": 1.609553520599217,
+        "demand_fraction_1to3": 2.4143302808988256,
+        "ideal_capacity_covers_all_feed_1to2": false,
+        "ideal_capacity_covers_all_feed_1to3": false
+      },
+      {
+        "TODGA_M": 0.05,
+        "L_to_total_REE": 6.212903064122479,
+        "ideal_capacity_mM_1to2": 25,
+        "ideal_capacity_mM_1to3": 16.666666666666668,
+        "demand_fraction_1to2": 0.3219107041198434,
+        "demand_fraction_1to3": 0.48286605617976514,
+        "ideal_capacity_covers_all_feed_1to2": true,
+        "ideal_capacity_covers_all_feed_1to3": true
+      },
+      {
+        "TODGA_M": 0.1,
+        "L_to_total_REE": 12.425806128244957,
+        "ideal_capacity_mM_1to2": 50,
+        "ideal_capacity_mM_1to3": 33.333333333333336,
+        "demand_fraction_1to2": 0.1609553520599217,
+        "demand_fraction_1to3": 0.24143302808988257,
+        "ideal_capacity_covers_all_feed_1to2": true,
+        "ideal_capacity_covers_all_feed_1to3": true
+      },
+      {
+        "TODGA_M": 0.2,
+        "L_to_total_REE": 24.851612256489915,
+        "ideal_capacity_mM_1to2": 100,
+        "ideal_capacity_mM_1to3": 66.66666666666667,
+        "demand_fraction_1to2": 0.08047767602996085,
+        "demand_fraction_1to3": 0.12071651404494128,
+        "ideal_capacity_covers_all_feed_1to2": true,
+        "ideal_capacity_covers_all_feed_1to3": true
+      },
+      {
+        "TODGA_M": 0.4,
+        "L_to_total_REE": 49.70322451297983,
+        "ideal_capacity_mM_1to2": 200,
+        "ideal_capacity_mM_1to3": 133.33333333333334,
+        "demand_fraction_1to2": 0.040238838014980426,
+        "demand_fraction_1to3": 0.06035825702247064,
+        "ideal_capacity_covers_all_feed_1to2": true,
+        "ideal_capacity_covers_all_feed_1to3": true
+      }
+    ],
+    "ideal_1to2_threshold_M": 0.016095535205992172,
+    "ideal_1to3_threshold_M": 0.024143302808988257
+  },
+  "joint_three_metal": {
+    "identity": "SF_Dy/Pr divided by SF_Dy/Nd equals D_Nd/D_Pr; Dy numerator cancels exactly.",
+    "coordinates": "H=sqrt(SF_Dy/Nd*SF_Dy/Pr), Q=SF_Dy/Pr / SF_Dy/Nd = D_Nd/D_Pr; log10 SFs recover as log10H ± 0.5 log10Q.",
+    "per_diluent": {
+      "Solvent 70": {
+        "rows": [
+          {
+            "c": 0.01,
+            "SF_Dy_Nd": 39,
+            "SF_Dy_Pr": 51.7,
+            "H_common_Dy_vs_geomean_LREE": 44.90322928253602,
+            "log10H": 1.6522775750602208,
+            "Nd_over_Pr": 1.3256410256410258,
+            "log10_Nd_over_Pr": 0.12242593606744337,
+            "Nd_over_Pr_interval_1sigma_rectangular": [
+              1.2369077306733167,
+              1.419525065963061
+            ],
+            "ordering_excludes_1": true,
+            "ordering": "Nd_D_greater_than_Pr_D"
+          },
+          {
+            "c": 0.05,
+            "SF_Dy_Nd": 6.2,
+            "SF_Dy_Pr": 9,
+            "H_common_Dy_vs_geomean_LREE": 7.46993975879324,
+            "log10H": 0.8733170994687894,
+            "Nd_over_Pr": 1.4516129032258065,
+            "log10_Nd_over_Pr": 0.161850819941071,
+            "Nd_over_Pr_interval_1sigma_rectangular": [
+              1.2205882352941178,
+              1.7321428571428568
+            ],
+            "ordering_excludes_1": true,
+            "ordering": "Nd_D_greater_than_Pr_D"
+          },
+          {
+            "c": 0.1,
+            "SF_Dy_Nd": 4.8,
+            "SF_Dy_Pr": 5,
+            "H_common_Dy_vs_geomean_LREE": 4.898979485566356,
+            "log10H": 0.690105620855803,
+            "Nd_over_Pr": 1.0416666666666667,
+            "log10_Nd_over_Pr": 0.017728766960431616,
+            "Nd_over_Pr_interval_1sigma_rectangular": [
+              0.9038461538461539,
+              1.2045454545454546
+            ],
+            "ordering_excludes_1": false,
+            "ordering": "unresolved"
+          },
+          {
+            "c": 0.2,
+            "SF_Dy_Nd": 4.4,
+            "SF_Dy_Pr": 5,
+            "H_common_Dy_vs_geomean_LREE": 4.69041575982343,
+            "log10H": 0.6712113404111031,
+            "Nd_over_Pr": 1.1363636363636362,
+            "log10_Nd_over_Pr": 0.05551732784983133,
+            "Nd_over_Pr_interval_1sigma_rectangular": [
+              0.96,
+              1.368421052631579
+            ],
+            "ordering_excludes_1": false,
+            "ordering": "unresolved"
+          },
+          {
+            "c": 0.4,
+            "SF_Dy_Nd": 2.5,
+            "SF_Dy_Pr": 2.7,
+            "H_common_Dy_vs_geomean_LREE": 2.598076211353316,
+            "log10H": 0.4146518864155125,
+            "Nd_over_Pr": 1.08,
+            "log10_Nd_over_Pr": 0.03342375548694973,
+            "Nd_over_Pr_interval_1sigma_rectangular": [
+              0.8275862068965518,
+              1.4285714285714286
+            ],
+            "ordering_excludes_1": false,
+            "ordering": "unresolved"
+          }
+        ],
+        "H_log10_range": 1.2376256886447083,
+        "Q_log10_range": 0.1441220529806394,
+        "H_peak_concentration_M": 0.01,
+        "robust_order_count": 2,
+        "Nd_over_Pr_min": 1.0416666666666667,
+        "Nd_over_Pr_max": 1.4516129032258065,
+        "range_ratio_H_over_Q": 8.587344289433377
+      },
+      "Hexane": {
+        "rows": [
+          {
+            "c": 0.01,
+            "SF_Dy_Nd": 30.8,
+            "SF_Dy_Pr": 37.7,
+            "H_common_Dy_vs_geomean_LREE": 34.07579786299948,
+            "log10H": 1.5324460333531185,
+            "Nd_over_Pr": 1.224025974025974,
+            "log10_Nd_over_Pr": 0.08779063370534859,
+            "Nd_over_Pr_interval_1sigma_rectangular": [
+              1.1948881789137382,
+              1.2541254125412542
+            ],
+            "ordering_excludes_1": true,
+            "ordering": "Nd_D_greater_than_Pr_D"
+          },
+          {
+            "c": 0.05,
+            "SF_Dy_Nd": 9.2,
+            "SF_Dy_Pr": 10.4,
+            "H_common_Dy_vs_geomean_LREE": 9.781615408509987,
+            "log10H": 0.9904105833221678,
+            "Nd_over_Pr": 1.1304347826086958,
+            "log10_Nd_over_Pr": 0.05324551195322513,
+            "Nd_over_Pr_interval_1sigma_rectangular": [
+              1.0319148936170215,
+              1.2333333333333334
+            ],
+            "ordering_excludes_1": true,
+            "ordering": "Nd_D_greater_than_Pr_D"
+          },
+          {
+            "c": 0.1,
+            "SF_Dy_Nd": 3.6,
+            "SF_Dy_Pr": 4.2,
+            "H_common_Dy_vs_geomean_LREE": 3.888444419044716,
+            "log10H": 0.5897758955825938,
+            "Nd_over_Pr": 1.1666666666666667,
+            "log10_Nd_over_Pr": 0.06694678963061322,
+            "Nd_over_Pr_interval_1sigma_rectangular": [
+              0.878048780487805,
+              1.5483870967741935
+            ],
+            "ordering_excludes_1": false,
+            "ordering": "unresolved"
+          },
+          {
+            "c": 0.2,
+            "SF_Dy_Nd": 1.4,
+            "SF_Dy_Pr": 1.5,
+            "H_common_Dy_vs_geomean_LREE": 1.4491376746189437,
+            "log10H": 0.1611096473669596,
+            "Nd_over_Pr": 1.0714285714285714,
+            "log10_Nd_over_Pr": 0.029963223377443202,
+            "Nd_over_Pr_interval_1sigma_rectangular": [
+              0.7999999999999999,
+              1.3846153846153848
+            ],
+            "ordering_excludes_1": false,
+            "ordering": "unresolved"
+          },
+          {
+            "c": 0.4,
+            "SF_Dy_Nd": 1.5,
+            "SF_Dy_Pr": 1.6,
+            "H_common_Dy_vs_geomean_LREE": 1.5491933384829668,
+            "log10H": 0.19010562085580301,
+            "Nd_over_Pr": 1.0666666666666667,
+            "log10_Nd_over_Pr": 0.028028723600243534,
+            "Nd_over_Pr_interval_1sigma_rectangular": [
+              0.7647058823529412,
+              1.4615384615384617
+            ],
+            "ordering_excludes_1": false,
+            "ordering": "unresolved"
+          }
+        ],
+        "H_log10_range": 1.371336385986159,
+        "Q_log10_range": 0.05976191010510506,
+        "H_peak_concentration_M": 0.01,
+        "robust_order_count": 2,
+        "Nd_over_Pr_min": 1.0666666666666667,
+        "Nd_over_Pr_max": 1.224025974025974,
+        "range_ratio_H_over_Q": 22.94666257444497
+      },
+      "Cyclohexanone": {
+        "rows": [
+          {
+            "c": 0.01,
+            "SF_Dy_Nd": 14.4,
+            "SF_Dy_Pr": 14.2,
+            "H_common_Dy_vs_geomean_LREE": 14.299650345375582,
+            "log10H": 1.155325418239153,
+            "Nd_over_Pr": 0.986111111111111,
+            "log10_Nd_over_Pr": -0.006074147712193201,
+            "Nd_over_Pr_interval_1sigma_rectangular": [
+              0.9,
+              1.0797101449275361
+            ],
+            "ordering_excludes_1": false,
+            "ordering": "unresolved"
+          },
+          {
+            "c": 0.05,
+            "SF_Dy_Nd": 11.8,
+            "SF_Dy_Pr": 7.3,
+            "H_common_Dy_vs_geomean_LREE": 9.281163720137686,
+            "log10H": 0.9676024337132907,
+            "Nd_over_Pr": 0.6186440677966101,
+            "log10_Nd_over_Pr": -0.20855914718566954,
+            "Nd_over_Pr_interval_1sigma_rectangular": [
+              0.5289256198347106,
+              0.7130434782608696
+            ],
+            "ordering_excludes_1": true,
+            "ordering": "Pr_D_greater_than_Nd_D"
+          },
+          {
+            "c": 0.1,
+            "SF_Dy_Nd": 12.1,
+            "SF_Dy_Pr": 4.9,
+            "H_common_Dy_vs_geomean_LREE": 7.7,
+            "log10H": 0.8864907251724818,
+            "Nd_over_Pr": 0.40495867768595045,
+            "log10_Nd_over_Pr": -0.3925892902879364,
+            "Nd_over_Pr_interval_1sigma_rectangular": [
+              0.3464566929133859,
+              0.46956521739130436
+            ],
+            "ordering_excludes_1": true,
+            "ordering": "Pr_D_greater_than_Nd_D"
+          },
+          {
+            "c": 0.2,
+            "SF_Dy_Nd": 3.8,
+            "SF_Dy_Pr": 1.8,
+            "H_common_Dy_vs_geomean_LREE": 2.615339366124404,
+            "log10H": 0.4175280508600581,
+            "Nd_over_Pr": 0.4736842105263158,
+            "log10_Nd_over_Pr": -0.32451109151350405,
+            "Nd_over_Pr_interval_1sigma_rectangular": [
+              0.2790697674418605,
+              0.7272727272727273
+            ],
+            "ordering_excludes_1": true,
+            "ordering": "Pr_D_greater_than_Nd_D"
+          },
+          {
+            "c": 0.4,
+            "SF_Dy_Nd": 1.8,
+            "SF_Dy_Pr": 1.4,
+            "H_common_Dy_vs_geomean_LREE": 1.5874507866387544,
+            "log10H": 0.20070027039077207,
+            "Nd_over_Pr": 0.7777777777777777,
+            "log10_Nd_over_Pr": -0.1091444694250681,
+            "Nd_over_Pr_interval_1sigma_rectangular": [
+              0.49999999999999994,
+              1.1249999999999998
+            ],
+            "ordering_excludes_1": false,
+            "ordering": "unresolved"
+          }
+        ],
+        "H_log10_range": 0.9546251478483809,
+        "Q_log10_range": 0.38651514257574315,
+        "H_peak_concentration_M": 0.01,
+        "robust_order_count": 3,
+        "Nd_over_Pr_min": 0.40495867768595045,
+        "Nd_over_Pr_max": 0.986111111111111,
+        "range_ratio_H_over_Q": 2.469825998243545
+      },
+      "1-Octanol": {
+        "rows": [
+          {
+            "c": 0.01,
+            "SF_Dy_Nd": 30,
+            "SF_Dy_Pr": 26.3,
+            "H_common_Dy_vs_geomean_LREE": 28.089143810376278,
+            "log10H": 1.44853850160471,
+            "Nd_over_Pr": 0.8766666666666667,
+            "log10_Nd_over_Pr": -0.05716550622990455,
+            "Nd_over_Pr_interval_1sigma_rectangular": [
+              0.8063492063492064,
+              0.9543859649122807
+            ],
+            "ordering_excludes_1": true,
+            "ordering": "Pr_D_greater_than_Nd_D"
+          },
+          {
+            "c": 0.05,
+            "SF_Dy_Nd": 11.7,
+            "SF_Dy_Pr": 12.9,
+            "H_common_Dy_vs_geomean_LREE": 12.285357137665962,
+            "log10H": 1.0893877860227053,
+            "Nd_over_Pr": 1.1025641025641026,
+            "log10_Nd_over_Pr": 0.042403848553087355,
+            "Nd_over_Pr_interval_1sigma_rectangular": [
+              1.0250000000000001,
+              1.1842105263157896
+            ],
+            "ordering_excludes_1": true,
+            "ordering": "Nd_D_greater_than_Pr_D"
+          },
+          {
+            "c": 0.1,
+            "SF_Dy_Nd": 4.2,
+            "SF_Dy_Pr": 3.9,
+            "H_common_Dy_vs_geomean_LREE": 4.047221268969612,
+            "log10H": 0.6071569487121998,
+            "Nd_over_Pr": 0.9285714285714285,
+            "log10_Nd_over_Pr": -0.03218468337140129,
+            "Nd_over_Pr_interval_1sigma_rectangular": [
+              0.8085106382978723,
+              1.081081081081081
+            ],
+            "ordering_excludes_1": false,
+            "ordering": "unresolved"
+          },
+          {
+            "c": 0.2,
+            "SF_Dy_Nd": 2.5,
+            "SF_Dy_Pr": 2.6,
+            "H_common_Dy_vs_geomean_LREE": 2.5495097567963922,
+            "log10H": 0.40645667832142773,
+            "Nd_over_Pr": 1.04,
+            "log10_Nd_over_Pr": 0.01703333929878037,
+            "Nd_over_Pr_interval_1sigma_rectangular": [
+              0.8571428571428572,
+              1.2727272727272727
+            ],
+            "ordering_excludes_1": false,
+            "ordering": "unresolved"
+          },
+          {
+            "c": 0.4,
+            "SF_Dy_Nd": 2.5,
+            "SF_Dy_Pr": 2.3,
+            "H_common_Dy_vs_geomean_LREE": 2.3979157616563596,
+            "log10H": 0.37983392234481517,
+            "Nd_over_Pr": 0.9199999999999999,
+            "log10_Nd_over_Pr": -0.03621217265444476,
+            "Nd_over_Pr_interval_1sigma_rectangular": [
+              0.7241379310344827,
+              1.1904761904761905
+            ],
+            "ordering_excludes_1": false,
+            "ordering": "unresolved"
+          }
+        ],
+        "H_log10_range": 1.068704579259895,
+        "Q_log10_range": 0.0995693547829919,
+        "H_peak_concentration_M": 0.01,
+        "robust_order_count": 2,
+        "Nd_over_Pr_min": 0.8766666666666667,
+        "Nd_over_Pr_max": 1.1025641025641026,
+        "range_ratio_H_over_Q": 10.733268098292905
+      },
+      "Toluene": {
+        "rows": [
+          {
+            "c": 0.01,
+            "SF_Dy_Nd": 14,
+            "SF_Dy_Pr": 13.2,
+            "H_common_Dy_vs_geomean_LREE": 13.594116374373142,
+            "log10H": 1.1333509834420439,
+            "Nd_over_Pr": 0.9428571428571428,
+            "log10_Nd_over_Pr": -0.025554104472388164,
+            "Nd_over_Pr_interval_1sigma_rectangular": [
+              0.8707482993197279,
+              1.0225563909774436
+            ],
+            "ordering_excludes_1": false,
+            "ordering": "unresolved"
+          },
+          {
+            "c": 0.05,
+            "SF_Dy_Nd": 18.4,
+            "SF_Dy_Pr": 20,
+            "H_common_Dy_vs_geomean_LREE": 19.183326093250876,
+            "log10H": 1.2829239093367588,
+            "Nd_over_Pr": 1.0869565217391306,
+            "log10_Nd_over_Pr": 0.0362121726544448,
+            "Nd_over_Pr_interval_1sigma_rectangular": [
+              1.0267379679144386,
+              1.1491712707182322
+            ],
+            "ordering_excludes_1": true,
+            "ordering": "Nd_D_greater_than_Pr_D"
+          },
+          {
+            "c": 0.1,
+            "SF_Dy_Nd": 14.2,
+            "SF_Dy_Pr": 15.8,
+            "H_common_Dy_vs_geomean_LREE": 14.978651474682225,
+            "log10H": 1.1754727156687395,
+            "Nd_over_Pr": 1.1126760563380282,
+            "log10_Nd_over_Pr": 0.04636874257136617,
+            "Nd_over_Pr_interval_1sigma_rectangular": [
+              1.0555555555555558,
+              1.1714285714285715
+            ],
+            "ordering_excludes_1": true,
+            "ordering": "Nd_D_greater_than_Pr_D"
+          },
+          {
+            "c": 0.2,
+            "SF_Dy_Nd": 7.4,
+            "SF_Dy_Pr": 7.7,
+            "H_common_Dy_vs_geomean_LREE": 7.548509786706248,
+            "log10H": 0.877861222451729,
+            "Nd_over_Pr": 1.0405405405405406,
+            "log10_Nd_over_Pr": 0.01725900544150569,
+            "Nd_over_Pr_interval_1sigma_rectangular": [
+              0.9743589743589743,
+              1.1142857142857143
+            ],
+            "ordering_excludes_1": false,
+            "ordering": "unresolved"
+          },
+          {
+            "c": 0.4,
+            "SF_Dy_Nd": 2.2,
+            "SF_Dy_Pr": 2.3,
+            "H_common_Dy_vs_geomean_LREE": 2.2494443758403984,
+            "log10H": 0.3520752584198995,
+            "Nd_over_Pr": 1.0454545454545452,
+            "log10_Nd_over_Pr": 0.019305155195386534,
+            "Nd_over_Pr_interval_1sigma_rectangular": [
+              0.7083333333333331,
+              1.45
+            ],
+            "ordering_excludes_1": false,
+            "ordering": "unresolved"
+          }
+        ],
+        "H_log10_range": 0.9308486509168593,
+        "Q_log10_range": 0.07192284704375433,
+        "H_peak_concentration_M": 0.05,
+        "robust_order_count": 2,
+        "Nd_over_Pr_min": 0.9428571428571428,
+        "Nd_over_Pr_max": 1.1126760563380282,
+        "range_ratio_H_over_Q": 12.942322073965963
+      }
+    },
+    "robust_ordering_intervals_n": 11,
+    "robust_ordering_intervals_total": 25,
+    "robust_ordering_rows": [
+      {
+        "c": 0.01,
+        "Nd_over_Pr": 1.3256410256410258,
+        "interval": [
+          1.2369077306733167,
+          1.419525065963061
+        ],
+        "ordering": "Nd_D_greater_than_Pr_D",
+        "diluent": "Solvent 70"
+      },
+      {
+        "c": 0.05,
+        "Nd_over_Pr": 1.4516129032258065,
+        "interval": [
+          1.2205882352941178,
+          1.7321428571428568
+        ],
+        "ordering": "Nd_D_greater_than_Pr_D",
+        "diluent": "Solvent 70"
+      },
+      {
+        "c": 0.01,
+        "Nd_over_Pr": 1.224025974025974,
+        "interval": [
+          1.1948881789137382,
+          1.2541254125412542
+        ],
+        "ordering": "Nd_D_greater_than_Pr_D",
+        "diluent": "Hexane"
+      },
+      {
+        "c": 0.05,
+        "Nd_over_Pr": 1.1304347826086958,
+        "interval": [
+          1.0319148936170215,
+          1.2333333333333334
+        ],
+        "ordering": "Nd_D_greater_than_Pr_D",
+        "diluent": "Hexane"
+      },
+      {
+        "c": 0.05,
+        "Nd_over_Pr": 0.6186440677966101,
+        "interval": [
+          0.5289256198347106,
+          0.7130434782608696
+        ],
+        "ordering": "Pr_D_greater_than_Nd_D",
+        "diluent": "Cyclohexanone"
+      },
+      {
+        "c": 0.1,
+        "Nd_over_Pr": 0.40495867768595045,
+        "interval": [
+          0.3464566929133859,
+          0.46956521739130436
+        ],
+        "ordering": "Pr_D_greater_than_Nd_D",
+        "diluent": "Cyclohexanone"
+      },
+      {
+        "c": 0.2,
+        "Nd_over_Pr": 0.4736842105263158,
+        "interval": [
+          0.2790697674418605,
+          0.7272727272727273
+        ],
+        "ordering": "Pr_D_greater_than_Nd_D",
+        "diluent": "Cyclohexanone"
+      },
+      {
+        "c": 0.01,
+        "Nd_over_Pr": 0.8766666666666667,
+        "interval": [
+          0.8063492063492064,
+          0.9543859649122807
+        ],
+        "ordering": "Pr_D_greater_than_Nd_D",
+        "diluent": "1-Octanol"
+      },
+      {
+        "c": 0.05,
+        "Nd_over_Pr": 1.1025641025641026,
+        "interval": [
+          1.0250000000000001,
+          1.1842105263157896
+        ],
+        "ordering": "Nd_D_greater_than_Pr_D",
+        "diluent": "1-Octanol"
+      },
+      {
+        "c": 0.05,
+        "Nd_over_Pr": 1.0869565217391306,
+        "interval": [
+          1.0267379679144386,
+          1.1491712707182322
+        ],
+        "ordering": "Nd_D_greater_than_Pr_D",
+        "diluent": "Toluene"
+      },
+      {
+        "c": 0.1,
+        "Nd_over_Pr": 1.1126760563380282,
+        "interval": [
+          1.0555555555555558,
+          1.1714285714285715
+        ],
+        "ordering": "Nd_D_greater_than_Pr_D",
+        "diluent": "Toluene"
+      }
+    ]
+  },
+  "absolute_D_fig3": {
+    "n": 73,
+    "counts_by_metal": {
+      "Nd": 25,
+      "Pr": 23,
+      "Dy": 25
+    },
+    "max_abs_logD_difference_between_representations": 0.000048970810062165526,
+    "all_diluent_labels_unassigned": true,
+    "raw_hash_missing": 73,
+    "used_for_named_solvent_fit": false
+  },
+  "interpretation": {
+    "two_SF_curves_are_not_independent": true,
+    "shared_Dy_component_dominates_Toluene_concentration_variation": true,
+    "cyclohexanone_has_largest_light_REE_contrast_range": true,
+    "not_a_stoichiometry_estimate": true,
+    "not_an_absolute_equilibrium_fit": true,
+    "no_wet_lab_execution": true,
+    "experiment_design_hypothetical_only": true
+  },
+  "inputs": [
+    {
+      "path": "PLAN_E/g113_chalmers_sf/gergoric_full_matrix.csv",
+      "git_blob_sha": "47aa793a50cc094954e82780d9b7aad73b5ac78a"
+    },
+    {
+      "path": "PLAN_U/december_sprint/outputs_auditor/gregoric_absolute_d_B.csv",
+      "git_blob_sha": "fe58d1ef63d2e86d5e4f43293ecc47ad30bfb86a"
+    },
+    {
+      "path": "PLAN_U/december_sprint/outputs_auditor/gregoric_absolute_d_FINAL.csv",
+      "git_blob_sha": "f338d5e79edb5a928e60b37b1c94d8465eaa3664"
+    }
+  ]
+}

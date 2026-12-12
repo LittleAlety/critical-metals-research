@@ -1,0 +1,7 @@
+# U394-B02 — Single-state negative-curvature counterexample
+2026-12-12. Ideal tracer limit; no experimental fit.
+Let free ligand activity a be dimensionless, dimer activity K a², and normalized total ligand T=a+2Ka², with K>0. A tracer metal has exactly one organic extraction state and one aqueous reference state: D=C a^n, n>0. Intrinsic log-activity curvature is identically zero.
+Writing y=ln T, x=ln a, direct differentiation yields dx/dy=(1+2Ka)/(1+4Ka) and d²x/dy²=-2Ka(1+2Ka)/(1+4Ka)^3. Thus d²ln D/dy²=n d²x/dy²<0 everywhere. This is a counterexample to inferring aqueous competing metal states from negative analytical-concentration curvature. The ligand reservoir contains a dimer, but the metal does not require multiple states.
+The slope lies strictly between n/2 and n, approaching these limits at high and low loading respectively. Consequently fractional apparent ligand orders need not imply mixed metal stoichiometry.
+Numerical check executed in JavaScript: 100 log-spaced a points from exp(-6) to exp(6), K=1, n=2; 100 negative curvatures, minimum -0.19226855520289537, maximum central-difference discrepancy 5.961337978810377e-9 (h=0.001). Repository script additionally checks the closed form.
+Limitations: tracer approximation, ideal activities, one ligand component, no acid/water/charge balance, not evidence that dimerization occurs in TODGA experiments. The result is a structural alternative, not a fitted mechanism. Next distinguish ligand sequestration from metal speciation using independently measured free ligand or reservoir loading.

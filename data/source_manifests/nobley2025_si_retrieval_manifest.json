@@ -1,0 +1,67 @@
+{
+  "status": "OFFICIAL_SUPPLEMENT_LOCATED_BINARY_NOT_YET_RETRIEVED",
+  "source": {
+    "citation": "Nobley WS, Jensen MP. RSC Advances 2025;15:43941–43954. DOI 10.1039/d5ra06417a",
+    "pmcid": "PMC12624398",
+    "pmid": "41262329",
+    "license": "CC BY-NC 3.0",
+    "publisher_landing_page": "https://pubs.rsc.org/en/content/articlelanding/2025/ra/d5ra06417a",
+    "pmc_full_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12624398/"
+  },
+  "supplementary": {
+    "official_filename": "RA-015-D5RA06417A-s001.pdf",
+    "official_pmc_file_url": "https://pmc.ncbi.nlm.nih.gov/articles/instance/12624398/bin/RA-015-D5RA06417A-s001.pdf",
+    "publisher_reported_size": "273 KB",
+    "pmc_reported_size": "266 KB",
+    "publisher_listing": "Supplementary information PDF",
+    "data_scope": "The article's data-availability statement specifies equilibrium distribution ratios and rate-constant data in the SI.",
+    "retrieval_status": "The official file and filename are verified from the publisher/PMC article pages. Binary download attempts via the available fetch/download paths returned access/target-unreachable errors. No PDF bytes, page text, tables or SI numeric observations have been extracted yet."
+  },
+  "source_conditions_recovered_from_main_article": {
+    "solvent_system": "TODGA in n-dodecane with DHOA or TBP",
+    "metal": "Nd(III)",
+    "temperature_C": 22,
+    "phase_ratio": "O/A = 1:1",
+    "initial_Nd_M": 0.0049,
+    "TODGA_dependence": {
+      "aqueous_HNO3_M": 0.5,
+      "TODGA_M": [
+        0.06,
+        0.4
+      ],
+      "modifier_M": [
+        0.25,
+        1
+      ]
+    },
+    "acid_dependence": {
+      "aqueous_HNO3_M": [
+        0.2,
+        3
+      ],
+      "TODGA_M": 0.1,
+      "modifier_M": [
+        0.25,
+        1
+      ]
+    },
+    "modifier_dependence": {
+      "aqueous_HNO3_M": 0.5,
+      "TODGA_M": 0.1,
+      "modifier_M": [
+        0.1,
+        1
+      ]
+    },
+    "replicates": 3,
+    "pre_equilibration": "Organic phases pre-equilibrated twice with equal volume of matching acid solution without Nd."
+  },
+  "guardrails": [
+    "Do not infer SI raw D points from main-text slopes or figures.",
+    "Do not substitute digitized main-text figures for the SI without labeling them as digitized.",
+    "Keep the DHOA, TBP and unmodified blocks separate.",
+    "Keep the equilibrium D observations separate from kinetic rate constants.",
+    "Do not treat this Nd-only source as lanthanide-series selectivity or organic water-loading evidence.",
+    "No model fitting until SI row-level values, uncertainties, replicate structure and condition metadata have been transcribed and validated."
+  ]
+}

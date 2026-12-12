@@ -1,0 +1,86 @@
+{
+  "source": "Baldwin et al., ACS Central Science (2018), DOI 10.1021/acscentsci.8b00223, Supporting Information Table S4",
+  "baseline_M": 0.046,
+  "observations": 29,
+  "element_specific_fixed_baseline_slopes": [
+    {
+      "element": "La",
+      "n": 6,
+      "h": 1.8925861062463514,
+      "rmse_M": 0.012066834056242069,
+      "loo_rmse_M": 0.018437388883515808,
+      "water_per_nitrate_range": [
+        0.73,
+        1.23
+      ]
+    },
+    {
+      "element": "Pr",
+      "n": 6,
+      "h": 2.6038253953224126,
+      "rmse_M": 0.008994493260035784,
+      "loo_rmse_M": 0.012951130024316507,
+      "water_per_nitrate_range": [
+        0.98,
+        1.25
+      ]
+    },
+    {
+      "element": "Sm",
+      "n": 4,
+      "h": 4.299212598425197,
+      "rmse_M": 0.005596856541810445,
+      "loo_rmse_M": 0.008927191747434353,
+      "water_per_nitrate_range": [
+        1.36,
+        1.71
+      ]
+    },
+    {
+      "element": "Gd",
+      "n": 4,
+      "h": 4.737388724035609,
+      "rmse_M": 0.0041387740985194795,
+      "loo_rmse_M": 0.00665026662353206,
+      "water_per_nitrate_range": [
+        1.62,
+        1.88
+      ]
+    },
+    {
+      "element": "Dy",
+      "n": 4,
+      "h": 4.5079872204472835,
+      "rmse_M": 0.0020892620645675073,
+      "loo_rmse_M": 0.0035474414846548633,
+      "water_per_nitrate_range": [
+        1.67,
+        1.74
+      ]
+    },
+    {
+      "element": "Tm",
+      "n": 5,
+      "h": 4.482905982905983,
+      "rmse_M": 0.0009268086959962937,
+      "loo_rmse_M": 0.0012352037969801438,
+      "water_per_nitrate_range": [
+        1.64,
+        1.7
+      ]
+    }
+  ],
+  "pooled_slope": 2.5098745353159853,
+  "pooled_slope_rmse_M": 0.025515027345964676,
+  "pooled_slope_LOO_RMSE_M": 0.02791977075422305,
+  "element_specific_slopes_RMSE_M": 0.0073686856342592925,
+  "light_La_Pr_Sm_slope": 2.3362018302409533,
+  "heavy_Gd_Dy_Tm_slope": 4.5764235764235766,
+  "caveats": [
+    "Baseline 0.046 M is the 0.25 M TODGA blank listed in Table S4.",
+    "OLS slopes are descriptive, unweighted and conditioned on a fixed baseline.",
+    "Table S4 values are rounded; source Figure 3a omits error bars.",
+    "Slopes are not coordination numbers, thermodynamic equilibrium constants, or distribution ratios.",
+    "Group-specific slopes are not evidence for six distinct chemical species."
+  ]
+}

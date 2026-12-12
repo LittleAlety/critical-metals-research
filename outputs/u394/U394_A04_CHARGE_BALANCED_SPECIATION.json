@@ -1,0 +1,140 @@
+{
+  "status": "SYNTHETIC_CHARGE_BALANCED_AQUEOUS_SPECIATION",
+  "components": [
+    {
+      "name": "L",
+      "charge": 0,
+      "total_M": 0.12,
+      "free_M": 0.10378295653515822,
+      "gamma": 1
+    },
+    {
+      "name": "H",
+      "charge": 1,
+      "total_M": 0.06,
+      "free_M": 0.027173915826108994,
+      "gamma": 0.7340646459843623
+    },
+    {
+      "name": "W",
+      "charge": 0,
+      "total_M": 0.1,
+      "free_M": 0.09230253197269693,
+      "gamma": 1
+    },
+    {
+      "name": "La",
+      "charge": 3,
+      "total_M": 0.02,
+      "free_M": 0.013583278880685687,
+      "gamma": 0.06188833127943436
+    },
+    {
+      "name": "Pr",
+      "charge": 3,
+      "total_M": 0.02,
+      "free_M": 0.01289347387888886,
+      "gamma": 0.06188833127943436
+    },
+    {
+      "name": "NO3",
+      "charge": -1,
+      "total_M": 0.26,
+      "free_M": 0.20800069574717078,
+      "gamma": 0.7340646459843623
+    },
+    {
+      "name": "Na",
+      "charge": 1,
+      "total_M": 0.08,
+      "free_M": 0.06848599456957716,
+      "gamma": 0.7340646459843623
+    }
+  ],
+  "species": [
+    {
+      "name": "H_L",
+      "charge": 1,
+      "concentration_M": 0.008460567975213351
+    },
+    {
+      "name": "HNO3",
+      "charge": 0,
+      "concentration_M": 0.02436551619867769
+    },
+    {
+      "name": "NaNO3",
+      "charge": 0,
+      "concentration_M": 0.01151400543042284
+    },
+    {
+      "name": "La_NO3",
+      "charge": 2,
+      "concentration_M": 0.005304647130641114
+    },
+    {
+      "name": "La_NO3_2",
+      "charge": 1,
+      "concentration_M": 0.0009344268690128415
+    },
+    {
+      "name": "La_NO3_3",
+      "charge": 0,
+      "concentration_M": 0.00014961691019581465
+    },
+    {
+      "name": "Pr_NO3",
+      "charge": 2,
+      "concentration_M": 0.00587446900358101
+    },
+    {
+      "name": "Pr_NO3_2",
+      "charge": 1,
+      "concentration_M": 0.0010643682015081285
+    },
+    {
+      "name": "Pr_NO3_3",
+      "charge": 0,
+      "concentration_M": 0.00016474187262573576
+    },
+    {
+      "name": "La_L3_W1",
+      "charge": 3,
+      "concentration_M": 0.000028030209464551377
+    },
+    {
+      "name": "Pr_L3_W2",
+      "charge": 3,
+      "concentration_M": 0.0000029470433962690687
+    },
+    {
+      "name": "L_W",
+      "charge": 0,
+      "concentration_M": 0.007663543731045966
+    }
+  ],
+  "ionic_strength": {
+    "self_consistent_M": 0.29870300191869903,
+    "outer_iterations": 36,
+    "final_absolute_fixed_point_error": 2.23487894857044e-13
+  },
+  "charge_balance": {
+    "input_total_charge_equivalents_per_L": -1.3877787807814457e-17,
+    "reconstructed_free_plus_complex_charge_equivalents_per_L": 4.163336342344337e-17,
+    "absolute_error": 5.551115123125783e-17
+  },
+  "mass_balance": {
+    "max_absolute_residual_M": 3.469446951953614e-17
+  },
+  "response_at_fixed_final_I": {
+    "jacobian_fd_max_abs_error": 2.1959031815121932e-11,
+    "jacobian_asymmetry": 0
+  },
+  "limitations": [
+    "All totals and formation constants are synthetic; no experiment fitted.",
+    "Davies is used as an aqueous approximation with I<=0.5 M; high-charge complexes remain a model limitation.",
+    "The outer fixed-point loop updates ionic strength, but the reported Jacobian is conditional at fixed final I; it is not the full derivative including dgamma/dI.",
+    "No phase transfer, organic phase, solvent-specific activity model, hydrolysis or competing anions beyond nitrate.",
+    "This validates charge bookkeeping and an aqueous speciation solver, not a TODGA extraction mechanism."
+  ]
+}

@@ -1,0 +1,304 @@
+{
+  "cases": [
+    {
+      "id": "A",
+      "phi": 1.0,
+      "LT": [
+        0.02,
+        0.05,
+        0.1
+      ],
+      "C0_per_column": [
+        2.0000000000000003e-06,
+        5e-06,
+        1e-05
+      ],
+      "sigma2_over_sigma1": 0.24819722547319453,
+      "sigma2_over_sigma1_narrow_control": 0.003733514763874353,
+      "sigma2": 2.6582186734894787e-05,
+      "sigma1": 0.00010710106321380164,
+      "sigma2_over_norm": 1.170564597858868e-06,
+      "sigma2_over_norm_narrow_control": 3.1436299257338554e-09,
+      "theta": 5.8381497853597177e-05,
+      "theta_narrow_control": 2.3332357931948876e-06,
+      "rank1_max_abs_dev": 0.0003960772672799706,
+      "rank1_max_abs_dev_narrow_control": 3.6362764868069775e-05,
+      "dlnsigma1_dlnlambda": 0.9999374818866192,
+      "dlnsigma2_dlnlambda": 1.0005066991982077,
+      "lnD": [
+        [
+          -12.429216198444378,
+          -10.596634743095823,
+          -9.210340411972181
+        ],
+        [
+          -7.824046170792299,
+          -5.991465544613472,
+          -4.605174146372523
+        ],
+        [
+          -3.2188912093151765,
+          -1.3863743576000767,
+          -0.00019998999966656648
+        ],
+        [
+          1.3859743560027311,
+          3.2184911781887395,
+          4.604774108720813
+        ]
+      ],
+      "theta_per_cell": [
+        [
+          7.999968465455254e-10,
+          4.999874958500072e-09,
+          1.999799936758251e-08
+        ],
+        [
+          7.996799988863046e-08,
+          4.987526208699578e-07,
+          1.980190255101988e-06
+        ],
+        [
+          7.692193902841815e-06,
+          3.999744017402218e-05,
+          9.999000049998319e-05
+        ],
+        [
+          0.0001599897588531185,
+          0.00019230484678278703,
+          0.00019801902528338022
+        ]
+      ],
+      "residual_max": 0.0,
+      "note": "H387-02 check at lambda=1e-4. Intrinsic law recovered to 3.96e-04 in ln|D|; residual mass balance 0.0e+00. CRITICAL: sigma2/sigma1 = 0.2482 and is INVARIANT in lambda (measured exponent d ln sigma2/d ln lambda = 1.001, i.e. sigma1 and sigma2 both scale as lambda^1, so their RATIO carries no amplitude information). The amplitude-sensitive metric sigma2/||lnD||_F = 1.171e-06 DOES vanish like lambda. Hence the preregistered numerical-rank criterion (a pure ratio) cannot by itself test H387-02. Also note the wide-K grid is partly saturated (phi*D up to ~4e2), which is a SECOND, lambda-independent nonlinearity; the narrow control grid (phi*D <= 0.1) gives sigma2/sigma1 = 0.0037 instead.",
+      "lambda": 0.0001
+    },
+    {
+      "id": "B",
+      "phi": 1.0,
+      "LT": [
+        0.02,
+        0.05,
+        0.1
+      ],
+      "C0_per_column": [
+        0.002,
+        0.005000000000000001,
+        0.010000000000000002
+      ],
+      "sigma2_over_sigma1": 0.34563627655999507,
+      "sigma2_over_sigma1_narrow_control": 0.004659151781637755,
+      "sigma1": 0.10582130474861946,
+      "sigma2": 0.036575681754033355,
+      "sigma2_over_norm": 0.0016212665590943215,
+      "sigma2_over_norm_narrow_control": 3.81864405260758e-06,
+      "singular_values": [
+        0.10582130474861946,
+        0.036575681754033355,
+        2.9633957102148052e-15
+      ],
+      "theta": 0.056041104757446024,
+      "theta_per_column": [
+        0.03909095909660543,
+        0.05666317751702582,
+        0.07236917765870682
+      ],
+      "theta_narrow_control": 0.0022863270632303384,
+      "rank1_max_abs_dev": 0.438666833532821,
+      "lnD": [
+        [
+          -12.429217796836063,
+          -10.596644732771086,
+          -9.210380366777036
+        ],
+        [
+          -7.824205927710865,
+          -5.992461310378977,
+          -4.609119023602198
+        ],
+        [
+          -3.234094640924277,
+          -1.462951378846272,
+          -0.18980448767959515
+        ],
+        [
+          1.06430699484181,
+          2.8010202091625818,
+          4.166503352455272
+        ]
+      ],
+      "theta_per_cell": [
+        [
+          7.999955200510556e-07,
+          4.999825007456771e-06,
+          1.9997200479848765e-05
+        ],
+        [
+          7.995523069637134e-05,
+          0.0004982574639994519,
+          0.001972470924430203
+        ],
+        [
+          0.007580529777990175,
+          0.037603266901216736,
+          0.09053816438025619
+        ],
+        [
+          0.1487025513822151,
+          0.18854618587787964,
+          0.19694607812966103
+        ]
+      ],
+      "residual_max": 1.734723475976807e-16,
+      "note": "At lambda=0.1 the same design departs from intrinsic Rank-1 by 4.39e-01 in ln|D| and develops sigma2/sigma1 = 0.3456 (prereg 'significant extra singular value' needs > 0.05, so this crosses it). Mean ligand consumption theta = 0.0560 (per column: 0.0391, 0.0567, 0.0724). Narrow unsaturated control: sigma2/sigma1 = 0.0047, confirming that most of the wide-grid ratio comes from saturation (a lambda-independent effect), not from ligand depletion.",
+      "lambda": 0.1
+    },
+    {
+      "id": "C",
+      "phi": 0.1,
+      "LT": [
+        0.05,
+        2.0
+      ],
+      "C0": 0.1,
+      "n_M": 1.0,
+      "n_N": 2.0,
+      "K_M": 10000.0,
+      "K_N": 10.0,
+      "Omega": 3.687855307472401,
+      "ddG_kJ_per_mol": -9.14203472944586,
+      "Omega_intr_analytic": -3.6888794541139363,
+      "Omega_intr_numeric_limit": -3.688674349721241,
+      "sign_reversal": true,
+      "sigma2_over_sigma1": 2.98022733932022e-16,
+      "lnD": [
+        [
+          -0.6429612447499542,
+          9.211337880277402
+        ],
+        [
+          -3.8638587245609095,
+          2.302585092994046
+        ]
+      ],
+      "theta": [
+        [
+          0.9989485334165077,
+          0.4995009970109551
+        ],
+        [
+          0.08377163189606629,
+          0.5
+        ]
+      ],
+      "lf": [
+        [
+          5.2573329174615665e-05,
+          1.0009980059780899
+        ],
+        [
+          0.04581141840519669,
+          1.0
+        ]
+      ],
+      "lambda_to_zero": [
+        [
+          0.01,
+          0.35161773657590345
+        ],
+        [
+          0.001,
+          -3.4627689363250544
+        ],
+        [
+          0.0001,
+          -3.668183882491536
+        ],
+        [
+          1e-06,
+          -3.688674349721241
+        ]
+      ],
+      "loading_sweep": [
+        {
+          "LT1": 0.05,
+          "LT2": 2.0,
+          "lambda_1": 19.999999999999996,
+          "Omega": 3.687855307472401,
+          "ddG": -9.14203472944586,
+          "in_box": true
+        },
+        {
+          "LT1": 0.1,
+          "LT2": 4.0,
+          "lambda_1": 9.999999999999998,
+          "Omega": 3.6077366682689136,
+          "ddG": -8.943424067961901,
+          "in_box": false
+        },
+        {
+          "LT1": 0.3,
+          "LT2": 12.0,
+          "lambda_1": 3.3333333333333335,
+          "Omega": 2.454011664077753,
+          "ddG": -6.083389392747194,
+          "in_box": false
+        },
+        {
+          "LT1": 1.0,
+          "LT2": 40.0,
+          "lambda_1": 1.0,
+          "Omega": -1.3607502135396419,
+          "ddG": 3.37324126710559,
+          "in_box": false
+        },
+        {
+          "LT1": 2.0,
+          "LT2": 80.0,
+          "lambda_1": 0.5,
+          "Omega": -4.3449755765132485,
+          "ddG": 10.771007620226552,
+          "in_box": false
+        },
+        {
+          "LT1": 5.0,
+          "LT2": 200.0,
+          "lambda_1": 0.2,
+          "Omega": -4.355836077102858,
+          "ddG": 10.79793033418667,
+          "in_box": false
+        }
+      ],
+      "residual_max": 0.0,
+      "note": "Legal-box reversal. lnK cancels identically in Omega, so Omega is a PURE finite-loading quantity: analytic Omega_intr = (n_M - n_N) ln(L2/L1) = -3.6889, numerically confirmed at C0=1e-6 (Omega=-3.6887). At the legal point C0=0.1, phi=0.1, L_T=(0.05, 2.0) loading drives Omega = +3.6879, i.e. ddG' = -9.142 kJ/mol, a FULL SIGN REVERSAL with |Omega| >> Omega_min=0.1. The loading sweep shows Omega crossing zero as L_T rises (loading diluted).",
+      "lambda": 19.999999999999996
+    }
+  ],
+  "solver": "brentq",
+  "residual_max": 1.734723475976807e-16,
+  "author": "independent, blind",
+  "RT_kJ_per_mol": 2.478957,
+  "T_K": 298.15,
+  "generated_utc": "2026-12-09T13:17:11.890733+00:00",
+  "legal_box": {
+    "C0": [
+      1e-06,
+      0.1
+    ],
+    "LT": [
+      0.001,
+      2.0
+    ],
+    "phi": [
+      0.1,
+      10.0
+    ],
+    "n": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "statement": "Written before reading src/u387/equilibrium.py, rank_analysis.py, reversal.py, and before reading any outputs/u387 report, table, or figure."
+}

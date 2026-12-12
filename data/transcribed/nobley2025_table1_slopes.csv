@@ -1,0 +1,4 @@
+modifier,D_Nd_vs_TODGA_slope,D_Nd_vs_TODGA_2sigma,k_ao_vs_TODGA_slope,k_ao_vs_TODGA_2sigma,k_oa_vs_TODGA_slope,k_oa_vs_TODGA_2sigma,k_ao_vs_nitrate_activity_slope,k_ao_vs_nitrate_activity_2sigma,k_oa_vs_nitrate_activity_slope,k_oa_vs_nitrate_activity_2sigma,source_table
+unmodified,3.33,0.05,2.97,0.05,-3.14,0.20,2.17,0.13,-3.63,0.14,Nobley2025_Table1
+0.25_M_DHOA,3.23,0.09,2.86,0.28,-2.78,0.22,2.80,0.07,-3.44,0.35,Nobley2025_Table1
+1.0_M_DHOA,3.41,0.14,2.97,0.09,-2.85,0.09,3.14,0.13,-2.82,0.24,Nobley2025_Table1

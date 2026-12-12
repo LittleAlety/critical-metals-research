@@ -1,0 +1,46 @@
+﻿plan_item,deliverable,status,evidence,note
+U387-0 基线冻结（远端 main SHA 核验）,BASELINE_MANIFEST.json,PASS,`outputs/u387/BASELINE_MANIFEST.json`,基线 302ec9d5dc 精确匹配；19/19 上游交付物存在
+U387-0 六条历史错误更正 C-01..C-06,U387_00_CORRECTIONS.md,PASS,`§一~§六`,逐条重写并指向被更正原文
+U387-0 预注册（判据/参数范围/负面结果承诺）,PREREGISTRATION.md,PASS,`outputs/u387/PREREGISTRATION.md`,含 σ₂/σ₁>0.05 判据——**该判据后被 C-07 推翻**
+U387-A 质量守恒平衡求解器,src/u387/equilibrium.py,PASS,`tests/u387/test_equilibrium.py`,4000 组随机 + 对抗性拒绝 + 解析极限；残差 ≤1e-10
+U387-A 多金属竞争求解器,src/u387/competition.py,PASS,tests/u387/test_competition.py,600 组随机多金属守恒 + 对抗性拒绝 + 稀释定律，全 PASS（成员交付后遭限流，但产物完整）
+U387-B 秩理论（解析反例 + 30 种子）,U387_B_LOW_RANK_EMERGENCE.md,PASS,`tables/U387_B_SEED_RANKS.csv`、`tables/U387_B_SINGULAR_VALUES.csv`,30/30 种子出现宏观秩 2；内禀 σ₂/σ₁=4.92e-17
+U387-B 独立反例文件,U387_B_ANALYTICAL_COUNTEREXAMPLES.md,PASS,627 行，21 PROVEN / 3 COMPUTATIONALLY_SUPPORTED / 1 NOT_PROVEN,已由 Math Member 交付（此前缺失，后补齐）
+U387-C 翻转理论（含多金属消耗修正）,U387_C_REVERSAL_THEORY.md,PASS,`tables/U387_C_LOADING_BOUNDS.csv`、`tables/U387_C_REAL_PAIR_FEASIBILITY.csv`,θ=16.19%/20.31%；B=1.3623
+U387-C 反例文件,U387_C_COUNTEREXAMPLES.md,PASS,627→ 8 个反例 C1-C8，全部经 u387_c_counterexamples.py 数值核验,含 C1 自我更正（lnK 非恒等消去）
+U387-D 无量纲相图与标度律,U387_D_DIMENSIONLESS_PHASEDAGRAM.md,PASS,`tables/U387_D_LAMBDA_*`、`figures/*.svg`,7/7 量纲为 0；22×22 相图；含 4 项自查纠错
+U387-D 塌缩检验（H387-06）,同 §5,PASS,`tables/U387_D_COLLAPSE_TEST.csv`,REFUTED（跨度 5.7 个数量级）
+U387-E 实验条件登记与数据缺口,U387_E_DATA_GAPS.md + tables/U387_E_*.csv,PASS,271 行登记，8 项缺口定量，Stamberga 核验,★ 发现 Stamberga 的 φ 为 UNKNOWN ⇒ U387-C 判定降级（C-31）
+U387-F 模型族 M0–M8 与可识别性三重检验,U387_F_IDENTIFIABILITY.md + tables/U387_F_IDENTIFIABILITY.csv,PASS,M3/M4/M5 三重检验 + 参数恢复 + D-optimal,M0-M2/M6-M8 未做数值分析（缺活度数据）；含 3 处自我更正
+U387-G 独立盲算复核,review/REVIEWER_U387_INDEPENDENT.json,PASS,3 算例（A/B/C）,与主实现逐位一致；残差 1.73e-16
+U387-G 对抗性检验 6 项,U387_G_REVIEW_AND_ADVERSARIAL.md,PASS,`§7 逐条判定`,2 FAIL→FIXED、2 CONCERN→RESOLVED、2 PASS
+U387-G 追加审查 C-07..C-18,U387_00_CORRECTIONS.md §七~§九,PASS,逐条可复现,含推翻性发现 C-07（判据假阳性 100%）
+全部 FAIL 已处理,C-10 / C-11 / C-12 等,PASS,`U387_00_CORRECTIONS.md`,守恒残差、容量 φ、负载上界三处均已修复并验证
+己方错误已登记（不删不改历史）,"C-09-R, C-09-R2, C-13…C-18",PASS,`U387_00_CORRECTIONS.md §八`,6 处己方错误逐条撤回；另 Synthesis 自身 F-13 亦已登记
+U387-H 统一理论综合,U387_H_UNIFIED_THEORY.md,PASS,`§0~§10`,四层 + 判据层；含完整自我纠错链
+定理与假设登记,THEOREM_AND_HYPOTHESIS_REGISTER.csv,PASS,本文件,34 条（T-01..T-34）；C-01..C-06 全部在册
+统一理论当前状态（四层回答）,UNIFIED_THEORY_CURRENT_STATE.md,PASS,本文件,物理约束/数学结构/适用边界/经验参数 四层 + 判据层
+失败与更正登记,FAILURE_AND_CORRECTION_REGISTER.md,PASS,本文件,F-01..F-13、B-01..B-05、V-1..V-12 独立复算清单
+最终证据矩阵,FINAL_EVIDENCE_MATRIX.csv,PASS,本文件,35 条（E-01..E-35）；verdict 仅用 6 个允许值
+验收清单,ACCEPTANCE_CHECKLIST.csv,PASS,本文件,本文件
+稿本草稿,reports/U387_MANUSCRIPT_DRAFT.md,PASS,`outputs/u387/reports/U387_MANUSCRIPT_DRAFT.md`,IMRaD 结构；只用已证实结论
+分支隔离（不直接推 main）,git branch,PASS,`git log --oneline`,全程 `research/u387-nonlinear-thermodynamic-response`
+每个工作包单独提交,commit 记录,PASS,`git log --oneline`,U387-0+A+B / C / D×2 / G×4 / H
+创建 PR（不合并 main）,PR #3,PASS,https://github.com/LittleAlety/critical-metals-research/pull/3,git push 失败（RPC curl 56），改用 GitHub API 重建提交；远程 1 个压缩提交，本地 16 个
+Reviewer 盲态纪律（先盲算后比对）,review/REVIEWER_U387_INDEPENDENT.json,PASS,`statement` 字段,声明写于读任何 src/ 与 outputs/ 之前
+非 Lead 成员模型核验,team sidecar 记录,PASS,team_overview,workbuddy/deepseek-v4.1-flash；step-5-preview 切换被压缩失败挡回
+禁止编造数字（每个数可指回文件）,全表核查,PASS,本清单逐条 evidence 列,所有数值均标注来源路径；Synthsis 独立的复算亦标注 V-编号
+保留 NOT_IDENTIFIABLE 与 REFUTED,证据矩阵,PASS,`E-10/E-12/E-25/E-26/E-27/E-34/E-35`（REFUTED）；`E-16/E-17/E-28`（NOT_IDENTIFIABLE）,—（这两类结论同样是结果，未因不好看而删除）
+不使用「统一理论解释了 X」,全文核查,PASS,`UNIFIED_THEORY_CURRENT_STATE.md §7.2` 禁止表述表,凡涉及未裁决处一律标 OPEN / NOT_IDENTIFIABLE
+带 CALIBER_CARD,各主交付物,PASS,`THEOREM_AND_HYPOTHESIS_REGISTER.csv` 无（表格）；其余 4 份 MD 均有,—（表格类交付物按格式无卡）
+**最终总判定**,—,PASS,—,最终判定 PARTIALLY_SUPPORTED（非 SUPPORTED）：U387-F 仅部分完成（M0-M2/M6-M8 未分析，缺活度数据）；核心问题机制归因 NOT_IDENTIFIABLE
+U387-A A4 多金属竞争求解器,src/u387/competition.py,PASS,tests/u387/test_competition.py（600 组）,含 Lf 唯一性证明、残差硬门 1e-10、无解抛异常；竞争使 D 下降已定量验证
+U387-B 解析严格化（定理体系）,U387_B_ANALYTICAL_COUNTEREXAMPLES.md,PASS,21 PROVEN / 3 COMPUTATIONALLY_SUPPORTED / 1 NOT_PROVEN,"含 T3（非零指数个数）、T4（秩上限 min(m-1,n-1)）、T5（斜率 1）、T2''（非幂律）"
+负载上界第 2 代宽域验证,tables/U387_BOUND_G2_FINAL.csv,PASS,scripts/u387/u387_bound_g2_final.py（245 格）,"phi in [1e-3,1e3] x n in {1..5 含非整数}，0 违反；标 COMPUTATIONALLY_SUPPORTED 非 PROVEN"
+两轮独立审查（盲态 + 对抗 + 复核）,review/REVIEWER_U387_*.json/.md,PASS,REVIEWER_U387_INDEPENDENT.json、ADVERSARIAL.md、VERIFY.json、verify3/FINAL_SIGNOFF.json,抓到 5 个实质缺陷，含 1 个推翻性（C-07 判据无效）；第 4 轮因 QUOTA 由 Lead 代做
+U387-E 实验条件登记,tables/U387_E_CONDITIONS_REGISTRY.csv,PASS,271 行 × 24 字段，含 value_type 标注,每行可追溯至 U386_CONDITION_LEDGER.csv 的 L 行号
+U387-E 数据缺口（8 项）,tables/U387_E_DATA_GAPS.csv + U387_E_DATA_GAPS.md,PASS,GAP-01..GAP-08 定量,★ φ 缺失 191 行为最关键；酸/稀释剂完全共线
+U387-F 可识别性三重检验,tables/U387_F_IDENTIFIABILITY.csv,PASS,Jacobian 秩 + Fisher 条件数 + Profile likelihood,单格点严格不可分；多金属共享 n 时满秩但条件数差 100 倍
+U387-F 最优实验设计,U387_F_IDENTIFIABILITY.md §5,PASS,D-optimal，前 5 名全部 LT=1.0,★ 结论：增加配体浓度水平优先于改酸/改稀释剂
+U387-C 反例集（8 项）,U387_C_COUNTEREXAMPLES.md + tables/U387_C_COUNTEREXAMPLES.csv,PASS,C1-C8 全部数值核验（26 行数据）,含 C1 自我更正：lnK 非恒等消去
+第 2 代载荷上界第四轮独立验证,review/verify4/BOUND_G2_SIGNOFF.json,PASS,2058 格，0 违反，PASS,发现调用契约缺陷：必须在较小 LT 处求值（C-33），已写入 docstring + 回归测试

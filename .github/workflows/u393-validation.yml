@@ -1,0 +1,59 @@
+name: U393-U394 research validation
+
+on:
+  push:
+    branches:
+      - "research/**"
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  u393-node-validation:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Validate finite-step rank and stable SVD
+        run: node scripts/u393/u393_c17_finite_step_rank.mjs
+      - name: Reproduce published Woodhead acid model
+        run: node scripts/u393/u393_c21_woodhead_published_model_reproduction.mjs
+      - name: Refit Woodhead and test held-out series
+        run: node scripts/u393/u393_c21_woodhead_leave_series_out_refit.mjs
+      - name: Analyze Baldwin water loading
+        run: node scripts/u393/u393_c22_baldwin_water_descriptive.mjs
+      - name: Validate Baldwin grouped held-out-element model
+        run: node scripts/u393/u393_c22_baldwin_grouped_heldout_element.mjs
+      - name: Pair Baldwin D with water loading
+        run: node scripts/u393/u393_c31_baldwin_distribution_water_pairing.mjs
+      - name: Validate U394 multi-reservoir solver
+        run: node scripts/u394/u394_a01_multireservoir_equilibrium.mjs
+      - name: Validate fixed activity-coefficient extension
+        run: node scripts/u394/u394_a02_fixed_activity_coefficients.mjs
+      - name: Validate two-phase partition and distribution ratios
+        run: node scripts/u394/u394_a03_two_phase_partition.mjs
+      - name: Validate charge-balanced nitrate speciation
+        run: node scripts/u394/u394_a04_charge_balanced_nitrate_speciation.mjs
+      - name: Validate full implicit activity response
+        run: node scripts/u394/u394_a05_full_implicit_activity_response.mjs
+      - name: Validate two-phase electrochemical charge balance
+        run: node scripts/u394/u394_a06_two_phase_electrochemical_balance.mjs
+      - name: Audit Baldwin source design identifiability
+        run: node scripts/u394/u394_a07_baldwin_design_identifiability.mjs
+      - name: Audit independent Nobley 2025 modifier slopes
+        run: node scripts/u394/u394_a08_nobley2025_source_conditioned_slopes.mjs
+      - name: Validate Nobley SI locator and provenance gate
+        run: node scripts/u394/u394_a09_si_locator_provenance_gate.mjs
+
+      - name: Validate inventory-coordinate curvature
+        run: node scripts/u394/u394_b01_inventory_curvature.mjs
+
+      - name: Validate general ligand association theorem
+        run: node scripts/u394/u394_b03_general_association.mjs
+
+      - name: Audit Woodhead one-site acid capacity
+        run: node scripts/u394/u394_b09_woodhead_capacity_audit.mjs

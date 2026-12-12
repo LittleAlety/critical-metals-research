@@ -1,0 +1,84 @@
+{
+  "status": "SYNTHETIC_METHOD_VALIDATION_ONLY",
+  "execution": "Node.js v22.16.0; fetched solver and C1.7 script were copied into an isolated local mirror and run with node scripts/u393/u393_c17_finite_step_rank.mjs",
+  "seed": 4172026,
+  "setup": {
+    "metals": 4,
+    "states_per_metal": 3,
+    "acid_states": 1,
+    "LT": 0.18,
+    "phase_ratio": 1,
+    "central_step": 0.08
+  },
+  "singular_values": {
+    "finite_h": [
+      0.13895840642166715,
+      1.4091071788834168e-9,
+      3.1149317155916437e-15,
+      2.329513152863573e-16
+    ],
+    "finite_h_over_2": [
+      0.1388585709657489,
+      3.519618691813996e-10,
+      2.878757359741876e-15,
+      1.3341827462184302e-15
+    ],
+    "richardson_extrapolated": [
+      0.13882529249245623,
+      3.848299969062927e-13,
+      3.257004167530437e-15,
+      1.5991178805208462e-15
+    ],
+    "relative_second": {
+      "finite_h": 1.014049610361465e-8,
+      "finite_h_over_2": 2.5346787507140275e-9,
+      "richardson": 2.7720452807776677e-12
+    },
+    "apparent_rank_at_1e_8": {
+      "finite_h": 2,
+      "finite_h_over_2": 1,
+      "richardson": 1
+    }
+  },
+  "analytic_vs_richardson_max_abs_error": 1.995436690882535e-9,
+  "explicit_two_state": {
+    "singular_values": [
+      5.9160797830996135,
+      4.123105625617661,
+      1.442766175780605e-16,
+      8.866642754653121e-18
+    ],
+    "rank": 2
+  },
+  "noise_sensitivity_500_replicates": [
+    {
+      "sigma": 0,
+      "rank2_fraction": 0
+    },
+    {
+      "sigma": 0.00001,
+      "rank2_fraction": 0
+    },
+    {
+      "sigma": 0.0001,
+      "rank2_fraction": 0
+    },
+    {
+      "sigma": 0.001,
+      "rank2_fraction": 0.31
+    }
+  ],
+  "numerical_correction": "The initial SVD formed A^T A and then diagonalized it, squaring the condition number and producing a spurious ~sqrt(machine-epsilon) singular-value floor. Replaced it with one-sided Jacobi SVD. The corrected result recovers the expected approximately 4-fold reduction in relative sigma2 when h is halved, and Richardson reduces it to 2.77e-12.",
+  "assertions": [
+    "relative sigma2(h/2)/sigma2(h) lies between 0.20 and 0.30",
+    "Richardson relative sigma2 is below 0.2% of the h/2 value",
+    "explicit two-state matrix rank is 2",
+    "analytic vs Richardson max absolute error <0.005"
+  ],
+  "limitations": [
+    "Synthetic model only; no experimental data fitted.",
+    "Noise threshold 2% is illustrative; 31% false-rank-2 frequency at sigma=0.001 demonstrates threshold sensitivity, not an experimental type-I error estimate.",
+    "Acid and water activities remain fixed conditional reservoirs.",
+    "Local mirror run verifies script logic/runtime with fetched source, but not a full checked-out repository CI workflow."
+  ]
+}

@@ -1,0 +1,609 @@
+{
+  "scope": "RETROSPECTIVE_EXISTING_DATA",
+  "units": "ln D",
+  "steps": [
+    {
+      "id": "01",
+      "task": "Frozen censor-aware numeric panel reconciliation",
+      "status": "PASS",
+      "result": [
+        {
+          "name": "Stamberga",
+          "n": 185,
+          "ligands": 15,
+          "metals": 14
+        },
+        {
+          "name": "Mowafy",
+          "n": 80,
+          "ligands": 10,
+          "metals": 8
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "task": "Observation graph and missing-cell inventory",
+      "status": "AUDITED",
+      "result": [
+        {
+          "name": "Stamberga",
+          "missing": 25,
+          "min_ligand_degree": 5,
+          "min_metal_degree": 12
+        },
+        {
+          "name": "Mowafy",
+          "missing": 0,
+          "min_ligand_degree": 8,
+          "min_metal_degree": 10
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "task": "Linear system / regression unit check",
+      "status": "PASS",
+      "result": {
+        "intercept": 2,
+        "slope": 3
+      }
+    },
+    {
+      "id": "04",
+      "task": "Deterministic five-fold cell split, coverage and target isolation",
+      "status": "PASS",
+      "result": [
+        {
+          "name": "Stamberga",
+          "folds": [
+            38,
+            36,
+            36,
+            37,
+            38
+          ]
+        },
+        {
+          "name": "Mowafy",
+          "folds": [
+            16,
+            16,
+            16,
+            16,
+            16
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "task": "Nested tuning: ridge rank 0 (additive)",
+      "status": "DESCRIPTIVE",
+      "result": [
+        {
+          "name": "Stamberga",
+          "rank": 0,
+          "n": 185,
+          "rmse": 0.792036154381346,
+          "mae": 0.6031555949717338,
+          "bias": -0.004977844217125727,
+          "baseline": {
+            "n": 185,
+            "rmse": 2.10583891043141,
+            "mae": 1.7010263689026948,
+            "bias": 0.005542848821562805
+          },
+          "rectangle": {
+            "n": 185,
+            "rmse": 0.6331169685013565,
+            "mae": 0.42440999505948107,
+            "bias": -0.038820340027288784
+          },
+          "nested_rank_selection": {
+            "n": 185,
+            "rmse": 0.43216166965342084,
+            "mae": 0.282837367118747,
+            "bias": 0.003156203728379297
+          },
+          "lambda": [
+            0.03,
+            0.3,
+            0.03,
+            0.03,
+            0.3
+          ]
+        },
+        {
+          "name": "Mowafy",
+          "rank": 0,
+          "n": 80,
+          "rmse": 0.2368249708286345,
+          "mae": 0.18568680680230104,
+          "bias": -0.0000051256307787204965,
+          "baseline": {
+            "n": 80,
+            "rmse": 0.6914541592019352,
+            "mae": 0.5592797181912745,
+            "bias": 0.0011082731926629285
+          },
+          "rectangle": {
+            "n": 80,
+            "rmse": 0.23550636703955188,
+            "mae": 0.1836670582109457,
+            "bias": 0.007870577863857104
+          },
+          "nested_rank_selection": {
+            "n": 80,
+            "rmse": 0.25857436045639487,
+            "mae": 0.20236920979270012,
+            "bias": -0.00019028476148042137
+          },
+          "lambda": [
+            0.3,
+            0.3,
+            0.03,
+            0.03,
+            0.3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "task": "Nested tuning: rank 1 interaction",
+      "status": "DESCRIPTIVE",
+      "result": [
+        {
+          "name": "Stamberga",
+          "rank": 1,
+          "n": 185,
+          "rmse": 0.6728017704883306,
+          "mae": 0.43198238277676715,
+          "bias": -0.01629947073756833,
+          "lambda": [
+            0.3,
+            0.3,
+            3,
+            0.3,
+            0.3
+          ]
+        },
+        {
+          "name": "Mowafy",
+          "rank": 1,
+          "n": 80,
+          "rmse": 0.2803381001295195,
+          "mae": 0.2103123980601785,
+          "bias": -0.0009701777423912379,
+          "lambda": [
+            0.3,
+            0.3,
+            0.3,
+            0.3,
+            0.3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "task": "Nested tuning: rank 2 interaction",
+      "status": "DESCRIPTIVE",
+      "result": [
+        {
+          "name": "Stamberga",
+          "rank": 2,
+          "n": 185,
+          "rmse": 0.43216166965342084,
+          "mae": 0.282837367118747,
+          "bias": 0.003156203728379297,
+          "lambda": [
+            0.3,
+            0.3,
+            0.3,
+            0.3,
+            0.3
+          ]
+        },
+        {
+          "name": "Mowafy",
+          "rank": 2,
+          "n": 80,
+          "rmse": 0.2523708775700471,
+          "mae": 0.18690490261520934,
+          "bias": 0.005757338017830834,
+          "lambda": [
+            0.3,
+            0.3,
+            0.3,
+            0.3,
+            0.3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "task": "ALS convergence and inner-fold coverage audit",
+      "status": "AUDITED",
+      "result": [
+        {
+          "name": "Stamberga",
+          "fitCount": 150,
+          "outer_nonconverged": 0,
+          "nonconverged_best_starts": 4,
+          "inner_folds_with_cold_or_empty_validation": 0
+        },
+        {
+          "name": "Mowafy",
+          "fitCount": 150,
+          "outer_nonconverged": 0,
+          "nonconverged_best_starts": 0,
+          "inner_folds_with_cold_or_empty_validation": 0
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "task": "Interaction gain relative to fitted additive null",
+      "status": "DESCRIPTIVE",
+      "result": [
+        {
+          "name": "Stamberga",
+          "rank1_relative_rmse_change": -0.15054159236726838,
+          "rank2_relative_rmse_change": -0.4543662340881657
+        },
+        {
+          "name": "Mowafy",
+          "rank1_relative_rmse_change": 0.1837353939013926,
+          "rank2_relative_rmse_change": 0.06564302187821891
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "task": "Leave-entire-metal-out: ligand mean baseline",
+      "status": "DESCRIPTIVE",
+      "result": [
+        {
+          "name": "Stamberga",
+          "n": 185,
+          "rmse": 2.224114529309427,
+          "mae": 1.8171565291424994,
+          "bias": 1.200241107702872e-16
+        },
+        {
+          "name": "Mowafy",
+          "n": 80,
+          "rmse": 0.7490826964960787,
+          "mae": 0.6248952824451142,
+          "bias": 1.40165656858926e-16
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "task": "Leave-entire-metal-out: regularized atomic-number linear trend",
+      "status": "DESCRIPTIVE",
+      "result": [
+        {
+          "name": "Stamberga",
+          "n": 185,
+          "rmse": 0.9557134338119526,
+          "mae": 0.7183554514148495,
+          "bias": 0.08534247956270127
+        },
+        {
+          "name": "Mowafy",
+          "n": 80,
+          "rmse": 0.32569493592725784,
+          "mae": 0.2695186907331909,
+          "bias": 0.036959356525875654
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "task": "Leave-entire-metal-out: regularized atomic-number quadratic trend",
+      "status": "DESCRIPTIVE",
+      "result": [
+        {
+          "name": "Stamberga",
+          "n": 185,
+          "rmse": 0.6230440652306232,
+          "mae": 0.3474579084342251,
+          "bias": 0.030571912711410472
+        },
+        {
+          "name": "Mowafy",
+          "n": 80,
+          "rmse": 0.28912088207077546,
+          "mae": 0.23114786655225633,
+          "bias": 0.015426498141900103
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "task": "Separate terminal-metal extrapolation from interior prediction",
+      "status": "DESCRIPTIVE",
+      "result": [
+        {
+          "name": "Stamberga",
+          "edge": {
+            "mean": {
+              "n": 27,
+              "rmse": 3.7317733971039964,
+              "mae": 3.3301931404973506,
+              "bias": 1.5607585420879375
+            },
+            "linear": {
+              "n": 27,
+              "rmse": 1.5968606213110443,
+              "mae": 1.383902655298835,
+              "bias": 1.383902655298835
+            },
+            "quadratic": {
+              "n": 27,
+              "rmse": 1.2036611830231445,
+              "mae": 0.5888277881103157,
+              "bias": 0.23056486650049302
+            }
+          },
+          "interior": {
+            "mean": {
+              "n": 158,
+              "rmse": 1.847220326627618,
+              "mae": 1.5585996398603417,
+              "bias": -0.2667119027618627
+            },
+            "linear": {
+              "n": 158,
+              "rmse": 0.7960654321393614,
+              "mae": 0.6046227013840413,
+              "bias": -0.13656337325296714
+            },
+            "quadratic": {
+              "n": 158,
+              "rmse": 0.4549058621532743,
+              "mae": 0.3062111568440072,
+              "bias": -0.003604098379128975
+            }
+          }
+        },
+        {
+          "name": "Mowafy",
+          "edge": {
+            "mean": {
+              "n": 20,
+              "rmse": 1.159978105210982,
+              "mae": 1.1273495069593493,
+              "bias": 0.22320877582442905
+            },
+            "linear": {
+              "n": 20,
+              "rmse": 0.46604929401932305,
+              "mae": 0.4129761499085417,
+              "bias": 0.3995312861967354
+            },
+            "quadratic": {
+              "n": 20,
+              "rmse": 0.375388340925195,
+              "mae": 0.3071927075253799,
+              "bias": 0.08743124610392086
+            }
+          },
+          "interior": {
+            "mean": {
+              "n": 60,
+              "rmse": 0.5474030630137435,
+              "mae": 0.4574105409403692,
+              "bias": -0.07440292527480973
+            },
+            "linear": {
+              "n": 60,
+              "rmse": 0.26274627856465954,
+              "mae": 0.22169953767474068,
+              "bias": -0.0838979533644109
+            },
+            "quadratic": {
+              "n": 60,
+              "rmse": 0.2539338045600089,
+              "mae": 0.20579958622788191,
+              "bias": -0.008575084512106824
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "task": "Leave-entire-ligand-out: metal mean cold-start baseline",
+      "status": "DESCRIPTIVE",
+      "result": [
+        {
+          "name": "Stamberga",
+          "axis": "ligand",
+          "models": {
+            "mean": {
+              "n": 185,
+              "rmse": 2.309283942867065,
+              "mae": 1.8777531614585556,
+              "bias": -1.1762362855488146e-16
+            }
+          }
+        },
+        {
+          "name": "Mowafy",
+          "axis": "ligand",
+          "models": {
+            "mean": {
+              "n": 80,
+              "rmse": 0.35957849335683456,
+              "mae": 0.2911730905501556,
+              "bias": -8.396061623727746e-17
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "task": "Two-metal held-out cross-medium transfer, both directions",
+      "status": "DESCRIPTIVE",
+      "result": {
+        "common_metals": [
+          "La",
+          "Nd",
+          "Sm",
+          "Gd",
+          "Dy",
+          "Er",
+          "Lu"
+        ],
+        "stam_to_mow": {
+          "folds": 21,
+          "models": {
+            "mean": {
+              "n": 42,
+              "rmse": 0.36609311327111227,
+              "mae": 0.3028360485379198,
+              "bias": -3.172065784643304e-17
+            },
+            "unit": {
+              "n": 42,
+              "rmse": 1.4221473841994792,
+              "mae": 1.3299407255718196,
+              "bias": -6.344131569286608e-17
+            },
+            "ridgeSlope": {
+              "n": 42,
+              "rmse": 0.41680600921695965,
+              "mae": 0.36010906113092017,
+              "bias": 0.0499688100028541
+            }
+          }
+        },
+        "mow_to_stam": {
+          "folds": 21,
+          "models": {
+            "mean": {
+              "n": 42,
+              "rmse": 1.2412193814724346,
+              "mae": 1.143376039653491,
+              "bias": -3.172065784643304e-17
+            },
+            "unit": {
+              "n": 42,
+              "rmse": 1.4221473841994792,
+              "mae": 1.3299407255718196,
+              "bias": 6.344131569286608e-17
+            },
+            "ridgeSlope": {
+              "n": 42,
+              "rmse": 1.288997014815187,
+              "mae": 1.1740808534296405,
+              "bias": -0.10678726235748555
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "16",
+      "task": "Medium-dependent contrast: residual after removing common offset",
+      "status": "DESCRIPTIVE",
+      "result": {
+        "n": 7,
+        "centered_RMS": 1.2019339126072202,
+        "range": 3.2024344992456477
+      }
+    },
+    {
+      "id": "17",
+      "task": "Flip robustness under bounded per-cell logD perturbation",
+      "status": "CONDITIONAL",
+      "result": {
+        "flips": 14,
+        "bounds_lnD": [
+          {
+            "epsilon": 0.001,
+            "certified_sign_flips": 14
+          },
+          {
+            "epsilon": 0.01,
+            "certified_sign_flips": 13
+          },
+          {
+            "epsilon": 0.05,
+            "certified_sign_flips": 10
+          },
+          {
+            "epsilon": 0.1,
+            "certified_sign_flips": 6
+          },
+          {
+            "epsilon": 0.2,
+            "certified_sign_flips": 1
+          }
+        ],
+        "note": "Four cells per contrast per source, independent adversarial bound; not measured noise"
+      }
+    },
+    {
+      "id": "18",
+      "task": "Mechanistic term aliasing at fixed ligand level",
+      "status": "PROVEN_CONDITIONAL",
+      "result": {
+        "reason": "With one scalar x per ligand-medium block and unconstrained intercept, n*ln(x) is absorbed into that intercept. With arbitrary metal-specific n it is absorbed into unconstrained interaction. No separate stoichiometric identification."
+      }
+    },
+    {
+      "id": "19",
+      "task": "Independent DOI lockbox and matched loading-series gate",
+      "status": "BLOCKED",
+      "result": {
+        "source_groups": 2,
+        "already_used": true,
+        "eligible_loading_series": 0,
+        "unseen_source_prediction": false,
+        "reason": "No matched concentration/load variation in these two panels; no independent new source."
+      }
+    },
+    {
+      "id": "20",
+      "task": "Acceptance: denominators, missingness, no target leakage and evidence boundary",
+      "status": "AUDITED",
+      "result": {
+        "outer_predictions": 265,
+        "all_rank_models_same_outer_denominator": true,
+        "all_cold_metal_models_same_denominator": true,
+        "third_party_raw_data_redistributed": false,
+        "full_training_inventory": false
+      }
+    }
+  ],
+  "input_blobs": [
+    {
+      "path": "outputs/u37/U37_DISTRIBUTION_MATRIX_WIDE.csv",
+      "sha": "79e27df48bba93ccb0ca5a778b90e7370f87696f"
+    },
+    {
+      "path": "PLAN_C/raw/tables/mowafy2014_table1_D_transcribed.csv",
+      "sha": "e843530f05faba18a9a6e1fde51204fb724b1f36"
+    },
+    {
+      "path": "outputs/u386/U386_CONDITION_LEDGER.csv",
+      "sha": "8864cbbab5acef62f691e98bddfc70c97764b417"
+    }
+  ],
+  "limitations": [
+    "Retrospective existing panel only; no source-independent validation.",
+    "ALS local fits, not global optimum. Selected-start convergence and outer convergence reported. Nonconverged iterates are retained and interpreted as provisional.",
+    "Cell-fold models and cold-metal models use different holdout definitions; do not compare across splits.",
+    "Atomic number is a descriptive covariate, not a proven mechanism.",
+    "Cross-medium leave-two-metal tests reuse source-side predictor and target-medium calibration; overlapping folds are not independent.",
+    "No complete regression suite or independent agent review."
+  ]
+}

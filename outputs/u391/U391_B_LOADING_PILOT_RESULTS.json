@@ -1,0 +1,123 @@
+{
+  "classification": "EXPERIMENTAL_TABLE_TRANSCRIPTION_DESCRIPTIVE_AUDIT",
+  "acid_groups": [
+    {
+      "initial_acid_M": 0.969,
+      "n": 9,
+      "ratio_range": [
+        0.16,
+        0.25333333333333335
+      ],
+      "above_one": 0,
+      "above_one_at_minus_reported_error": 0,
+      "min_lower_ratio": 0.108
+    },
+    {
+      "initial_acid_M": 2.858,
+      "n": 9,
+      "ratio_range": [
+        0.9275,
+        1.04
+      ],
+      "above_one": 3,
+      "above_one_at_minus_reported_error": 0,
+      "min_lower_ratio": 0.8160000000000001
+    },
+    {
+      "initial_acid_M": 5.872,
+      "n": 9,
+      "ratio_range": [
+        1.68,
+        1.8933333333333333
+      ],
+      "above_one": 9,
+      "above_one_at_minus_reported_error": 9,
+      "min_lower_ratio": 1.64304
+    }
+  ],
+  "water_groups": [
+    {
+      "metal": "La",
+      "n": 6,
+      "org_metal_range": [
+        0.004,
+        0.077
+      ],
+      "slope_fixed_baseline_047": 1.8743224084730217,
+      "slope_fixed_baseline_046": 1.8925861062463514,
+      "low_loading_n": 2,
+      "low_loading_slope": 2.8905109489051095,
+      "rounded_aq_zero": 0
+    },
+    {
+      "metal": "Pr",
+      "n": 6,
+      "org_metal_range": [
+        0.004,
+        0.07
+      ],
+      "slope_fixed_baseline_047": 2.584035602689139,
+      "slope_fixed_baseline_046": 2.6038253953224126,
+      "low_loading_n": 2,
+      "low_loading_slope": 3.0702702702702696,
+      "rounded_aq_zero": 0
+    },
+    {
+      "metal": "Sm",
+      "n": 4,
+      "org_metal_range": [
+        0.007,
+        0.025
+      ],
+      "slope_fixed_baseline_047": 4.247244094488188,
+      "slope_fixed_baseline_046": 4.299212598425197,
+      "low_loading_n": 2,
+      "low_loading_slope": 3.771428571428571,
+      "rounded_aq_zero": 3
+    },
+    {
+      "metal": "Gd",
+      "n": 4,
+      "org_metal_range": [
+        0.005,
+        0.018
+      ],
+      "slope_fixed_baseline_047": 4.666172106824927,
+      "slope_fixed_baseline_046": 4.737388724035609,
+      "low_loading_n": 3,
+      "low_loading_slope": 4.357142857142857,
+      "rounded_aq_zero": 3
+    },
+    {
+      "metal": "Dy",
+      "n": 4,
+      "org_metal_range": [
+        0.005,
+        0.018
+      ],
+      "slope_fixed_baseline_047": 4.434504792332268,
+      "slope_fixed_baseline_046": 4.5079872204472835,
+      "low_loading_n": 3,
+      "low_loading_slope": 4.245033112582782,
+      "rounded_aq_zero": 4
+    },
+    {
+      "metal": "Tm",
+      "n": 5,
+      "org_metal_range": [
+        0.005,
+        0.016
+      ],
+      "slope_fixed_baseline_047": 4.403133903133903,
+      "slope_fixed_baseline_046": 4.482905982905983,
+      "low_loading_n": 5,
+      "low_loading_slope": 4.403133903133903,
+      "rounded_aq_zero": 5
+    }
+  ],
+  "rounded_aq_zero_total": 15,
+  "metal_water_blanks_M": [
+    0.046,
+    0.047
+  ]
+}

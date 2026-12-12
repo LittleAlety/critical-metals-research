@@ -1,0 +1,247 @@
+{
+  "water": [
+    {
+      "metal": "La",
+      "secant_slopes": [
+        3,
+        1.7857142857142851,
+        2.0526315789473686,
+        1.4285714285714293,
+        0.5263157894736833
+      ],
+      "concavity_violations": 1
+    },
+    {
+      "metal": "Pr",
+      "secant_slopes": [
+        3.111111111111111,
+        2.818181818181818,
+        2.7777777777777786,
+        1.7857142857142856,
+        1.5714285714285703
+      ],
+      "concavity_violations": 0
+    },
+    {
+      "metal": "Sm",
+      "secant_slopes": [
+        4.285714285714287,
+        4.499999999999999,
+        6.599999999999999
+      ],
+      "concavity_violations": 2
+    },
+    {
+      "metal": "Gd",
+      "secant_slopes": [
+        4.399999999999999,
+        5.000000000000003,
+        7.6666666666666705
+      ],
+      "concavity_violations": 2
+    },
+    {
+      "metal": "Dy",
+      "secant_slopes": [
+        4.500000000000002,
+        4.399999999999998,
+        5.750000000000004
+      ],
+      "concavity_violations": 1
+    },
+    {
+      "metal": "Tm",
+      "secant_slopes": [
+        4.250000000000001,
+        4.666666666666664,
+        4.999999999999997,
+        4.999999999999997
+      ],
+      "concavity_violations": 2
+    }
+  ],
+  "acid": [
+    {
+      "initial": 0.969,
+      "ligand": 0.05,
+      "minimum_non_HL_M": 0,
+      "minimum_non_HL_fraction": 0
+    },
+    {
+      "initial": 0.969,
+      "ligand": 0.075,
+      "minimum_non_HL_M": 0,
+      "minimum_non_HL_fraction": 0
+    },
+    {
+      "initial": 0.969,
+      "ligand": 0.1,
+      "minimum_non_HL_M": 0,
+      "minimum_non_HL_fraction": 0
+    },
+    {
+      "initial": 0.969,
+      "ligand": 0.15,
+      "minimum_non_HL_M": 0,
+      "minimum_non_HL_fraction": 0
+    },
+    {
+      "initial": 0.969,
+      "ligand": 0.2,
+      "minimum_non_HL_M": 0,
+      "minimum_non_HL_fraction": 0
+    },
+    {
+      "initial": 0.969,
+      "ligand": 0.25,
+      "minimum_non_HL_M": 0,
+      "minimum_non_HL_fraction": 0
+    },
+    {
+      "initial": 0.969,
+      "ligand": 0.3,
+      "minimum_non_HL_M": 0,
+      "minimum_non_HL_fraction": 0
+    },
+    {
+      "initial": 0.969,
+      "ligand": 0.35,
+      "minimum_non_HL_M": 0,
+      "minimum_non_HL_fraction": 0
+    },
+    {
+      "initial": 0.969,
+      "ligand": 0.4,
+      "minimum_non_HL_M": 0,
+      "minimum_non_HL_fraction": 0
+    },
+    {
+      "initial": 2.858,
+      "ligand": 0.05,
+      "minimum_non_HL_M": 0,
+      "minimum_non_HL_fraction": 0
+    },
+    {
+      "initial": 2.858,
+      "ligand": 0.075,
+      "minimum_non_HL_M": 0,
+      "minimum_non_HL_fraction": 0
+    },
+    {
+      "initial": 2.858,
+      "ligand": 0.1,
+      "minimum_non_HL_M": 0,
+      "minimum_non_HL_fraction": 0
+    },
+    {
+      "initial": 2.858,
+      "ligand": 0.15,
+      "minimum_non_HL_M": 0,
+      "minimum_non_HL_fraction": 0
+    },
+    {
+      "initial": 2.858,
+      "ligand": 0.2,
+      "minimum_non_HL_M": 0,
+      "minimum_non_HL_fraction": 0
+    },
+    {
+      "initial": 2.858,
+      "ligand": 0.25,
+      "minimum_non_HL_M": 0,
+      "minimum_non_HL_fraction": 0
+    },
+    {
+      "initial": 2.858,
+      "ligand": 0.3,
+      "minimum_non_HL_M": 0,
+      "minimum_non_HL_fraction": 0
+    },
+    {
+      "initial": 2.858,
+      "ligand": 0.35,
+      "minimum_non_HL_M": 0,
+      "minimum_non_HL_fraction": 0
+    },
+    {
+      "initial": 2.858,
+      "ligand": 0.4,
+      "minimum_non_HL_M": 0,
+      "minimum_non_HL_fraction": 0
+    },
+    {
+      "initial": 5.872,
+      "ligand": 0.05,
+      "minimum_non_HL_M": 0.032536999999999996,
+      "minimum_non_HL_fraction": 0.39421108109090464
+    },
+    {
+      "initial": 5.872,
+      "ligand": 0.075,
+      "minimum_non_HL_M": 0.057485999999999995,
+      "minimum_non_HL_fraction": 0.4339024500701961
+    },
+    {
+      "initial": 5.872,
+      "ligand": 0.1,
+      "minimum_non_HL_M": 0.07482499999999997,
+      "minimum_non_HL_fraction": 0.4279994279994279
+    },
+    {
+      "initial": 5.872,
+      "ligand": 0.15,
+      "minimum_non_HL_M": 0.11947900000000003,
+      "minimum_non_HL_fraction": 0.4433703553894738
+    },
+    {
+      "initial": 5.872,
+      "ligand": 0.2,
+      "minimum_non_HL_M": 0.15258999999999995,
+      "minimum_non_HL_fraction": 0.4327689384270682
+    },
+    {
+      "initial": 5.872,
+      "ligand": 0.25,
+      "minimum_non_HL_M": 0.185979,
+      "minimum_non_HL_fraction": 0.4265778856321062
+    },
+    {
+      "initial": 5.872,
+      "ligand": 0.3,
+      "minimum_non_HL_M": 0.21329800000000004,
+      "minimum_non_HL_fraction": 0.4155441868076635
+    },
+    {
+      "initial": 5.872,
+      "ligand": 0.35,
+      "minimum_non_HL_M": 0.24499300000000002,
+      "minimum_non_HL_fraction": 0.4117577853857105
+    },
+    {
+      "initial": 5.872,
+      "ligand": 0.4,
+      "minimum_non_HL_M": 0.257216,
+      "minimum_non_HL_fraction": 0.3913720907585938
+    }
+  ],
+  "classification": "MODEL_FREE_INVENTORY_BOUND_AND_SECANT_DIAGNOSTIC",
+  "uncertainty_note": "Reported error is the source paper model-estimated one-standard-deviation error, not a hard bound or calibrated joint confidence interval. Subtracting it once is a sensitivity stress test only.",
+  "source_provenance": {
+    "woodhead_doi": "10.1080/07366299.2019.1625201",
+    "woodhead_public_postprint": "https://publikationen.bibliothek.kit.edu/1000096463/80255065",
+    "woodhead_table": "Supporting Information Table SI 2, Series 4, PDF pp. 25-26",
+    "woodhead_conditions": "Exxsol D80; ambient approximately 20-25 C; A/O=1",
+    "woodhead_error_definition": "one standard deviation from gPROMS heteroscedastic error model",
+    "baldwin_doi": "10.1021/acscentsci.8b00223",
+    "baldwin_tables": "Supporting Information Tables S1 and S4",
+    "raw_pdf_sha256": "NOT_FROZEN"
+  },
+  "interpretation": {
+    "secant_violations_are_not_mechanistic_breakpoints": true,
+    "secants_use_rounded_source_values": true,
+    "acid_bound_is_conditional_on_reported_total_organic_acid_and_TODGA_basis": true,
+    "one_sigma_adjustment_is_not_a_confidence_bound": true,
+    "non_HL_inventory_is_not_a_species_assignment": true,
+    "no_equilibrium_constants_or_coordination_numbers_estimated": true
+  }
+}
