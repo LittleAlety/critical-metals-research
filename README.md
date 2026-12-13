@@ -1,5 +1,7 @@
 # Critical Metals Research Observatory
 
+> **最新证据更正（2026-12-14，U396）**：[20轮执行与数据审计](outputs/u396/U396_20_LOOP_REPORT.md)。Baldwin S1/S4 已按样品号关联29/29；旧图像 D 的质量守恒偏差超过10%有11/20，相关 U393–U395 定量反证暂降级为待重新数字化核验。直接水浓度、条件数学结论保留；跨来源验证仍未完成。
+
 > **当前研究入口（2026-12-11；分支 `research/u388-independent-parameters`）**
 > - 📌 [U393 最新完成审计](outputs/u393/U393_C17_ONLINE_EXECUTION_RECORD.md) · [阶段状态](outputs/u393/U393_COMPLETION_STATUS.md)
 > - 🧪 [U394-A01 多储库平衡求解器](outputs/u394/U394_A01_REPORT.md) · [U394-A02 活度系数](outputs/u394/U394_A02_REPORT.md) · [U394-A03 两相分配](outputs/u394/U394_A03_REPORT.md) · [U394-A04 硝酸根物种与电荷平衡](outputs/u394/U394_A04_REPORT.md) · [U394-A05 全隐式响应](outputs/u394/U394_A05_REPORT.md) · [U394-A06 两相电化学平衡](outputs/u394/U394_A06_REPORT.md) · [U394-A07 Baldwin 可辨识性审计](outputs/u394/U394_A07_REPORT.md) · [U394-A08 独立酸/配体来源](outputs/u394/U394_A08_REPORT.md) · [U394-A09 SI 定位与数据提取门禁](outputs/u394/U394_A09_REPORT.md)
