@@ -1,0 +1,922 @@
+{
+  "loops": [
+    {
+      "loop": 11,
+      "name": "direct water differences at equal metal loading",
+      "result": {
+        "values": [
+          {
+            "el": "La",
+            "W": 0.08435714285714285,
+            "interval": [
+              0.08216999999999999,
+              0.08654428571428571
+            ]
+          },
+          {
+            "el": "Pr",
+            "W": 0.08981818181818181,
+            "interval": [
+              0.08752181818181817,
+              0.09211454545454545
+            ]
+          },
+          {
+            "el": "Sm",
+            "W": 0.101,
+            "interval": [
+              0.09848,
+              0.10352000000000001
+            ]
+          },
+          {
+            "el": "Gd",
+            "W": 0.10900000000000001,
+            "interval": [
+              0.10632000000000001,
+              0.11168000000000002
+            ]
+          },
+          {
+            "el": "Dy",
+            "W": 0.107,
+            "interval": [
+              0.10436,
+              0.10964
+            ]
+          },
+          {
+            "el": "Tm",
+            "W": 0.109,
+            "interval": [
+              0.10632,
+              0.11168
+            ]
+          }
+        ],
+        "La_Gd_difference": 0.02464285714285716,
+        "La_Gd_interval": [
+          0.0197757142857143,
+          0.029510000000000022
+        ],
+        "scope": "2% reported analytical uncertainty plus rounding, illustrative independent bounds; M held fixed, not confidence intervals"
+      },
+      "next": "test whether light/heavy response differences survive element holdout"
+    },
+    {
+      "loop": 12,
+      "name": "source-verified water response model holdout",
+      "result": [
+        {
+          "model": "pooled",
+          "b": [
+            2.509874535315984
+          ],
+          "train_rmse": 0.025515027345964673,
+          "loeo_rmse": 0.03285365631475215,
+          "folds": [
+            {
+              "held": "La",
+              "b": [
+                3.0449649389141906
+              ],
+              "rmse": 0.05291096735688828
+            },
+            {
+              "held": "Pr",
+              "b": [
+                2.4448666710345277
+              ],
+              "rmse": 0.011197168486962597
+            },
+            {
+              "held": "Sm",
+              "b": [
+                2.4173250794167944
+              ],
+              "rmse": 0.03399634178125611
+            },
+            {
+              "held": "Gd",
+              "b": [
+                2.450178926441351
+              ],
+              "rmse": 0.029976796525765674
+            },
+            {
+              "held": "Dy",
+              "b": [
+                2.4602349392808947
+              ],
+              "rmse": 0.025702428053793056
+            },
+            {
+              "held": "Tm",
+              "b": [
+                2.4547408645808444
+              ],
+              "rmse": 0.02404969605763379
+            }
+          ]
+        },
+        {
+          "model": "two_groups",
+          "b": [
+            2.3362018302409533,
+            4.5764235764235766
+          ],
+          "train_rmse": 0.018204931819860583,
+          "loeo_rmse": 0.025666103899145323,
+          "folds": [
+            {
+              "held": "La",
+              "b": [
+                2.785816921646522,
+                4.5764235764235766
+              ],
+              "rmse": 0.04171491665300818
+            },
+            {
+              "held": "Pr",
+              "b": [
+                2.1230676419576198,
+                4.5764235764235766
+              ],
+              "rmse": 0.022084490960873525
+            },
+            {
+              "held": "Sm",
+              "b": [
+                2.2256562610854913,
+                4.5764235764235766
+              ],
+              "rmse": 0.03736922793366532
+            },
+            {
+              "held": "Gd",
+              "b": [
+                2.3362018302409533,
+                4.49472891566265
+              ],
+              "rmse": 0.005201093001149706
+            },
+            {
+              "held": "Dy",
+              "b": [
+                2.3362018302409533,
+                4.607558139534884
+              ],
+              "rmse": 0.002432409208000367
+            },
+            {
+              "held": "Tm",
+              "b": [
+                2.3362018302409533,
+                4.6269230769230765
+              ],
+              "rmse": 0.0019419062799218587
+            }
+          ]
+        }
+      ],
+      "next": "test electrolyte proxy rather than interpret group split causally"
+    },
+    {
+      "loop": 13,
+      "name": "nitrate interaction water model",
+      "result": {
+        "model": "nitrate_interaction",
+        "b": [
+          2.839594882275827,
+          -10.293496842197465
+        ],
+        "train_rmse": 0.02131183389353227,
+        "loeo_rmse": 0.029531872926223262,
+        "folds": [
+          {
+            "held": "La",
+            "b": [
+              3.3834768185808755,
+              -22.46266642727607
+            ],
+            "rmse": 0.0498566421257987
+          },
+          {
+            "held": "Pr",
+            "b": [
+              2.880654997798425,
+              -10.613041537325689
+            ],
+            "rmse": 0.0055184615879638865
+          },
+          {
+            "held": "Sm",
+            "b": [
+              2.7271043388194003,
+              -9.251494742428081
+            ],
+            "rmse": 0.02929892218265144
+          },
+          {
+            "held": "Gd",
+            "b": [
+              2.7639941016921448,
+              -9.56028090204238
+            ],
+            "rmse": 0.026276383594065568
+          },
+          {
+            "held": "Dy",
+            "b": [
+              2.7773043128465003,
+              -9.665911826891188
+            ],
+            "rmse": 0.021871771968756403
+          },
+          {
+            "held": "Tm",
+            "b": [
+              2.7704773172943122,
+              -9.597129021606715
+            ],
+            "rmse": 0.020425408704049457
+          }
+        ]
+      },
+      "next": "evaluate robustness of conditional D envelope after accounting for nitrate proxy"
+    },
+    {
+      "loop": 14,
+      "name": "nitrate-adjusted endpoint sensitivity",
+      "result": [
+        {
+          "el": "La",
+          "corrected_envelope": [
+            0.0009020442186342399,
+            0.039991055016252934
+          ],
+          "observational_interval": [
+            0.02486412795605649,
+            0.19874419874419874
+          ],
+          "disjoint": false
+        },
+        {
+          "el": "Pr",
+          "corrected_envelope": [
+            0.005871503022718618,
+            0.085216704938611
+          ],
+          "observational_interval": [
+            0.06369583136037582,
+            0.5408774616479944
+          ],
+          "disjoint": false
+        },
+        {
+          "el": "Sm",
+          "corrected_envelope": [
+            0.462507095108023,
+            0.6923322303412858
+          ],
+          "observational_interval": [
+            0,
+            6.931911402789204
+          ],
+          "disjoint": false
+        },
+        {
+          "el": "Gd",
+          "corrected_envelope": [
+            0.5906674774776052,
+            0.7754624007587941
+          ],
+          "observational_interval": [
+            0,
+            null
+          ],
+          "disjoint": false
+        },
+        {
+          "el": "Dy",
+          "corrected_envelope": [
+            0.5801825029136128,
+            0.7616971201951683
+          ],
+          "observational_interval": [
+            0,
+            null
+          ],
+          "disjoint": false
+        },
+        {
+          "el": "Tm",
+          "corrected_envelope": [
+            0.6351122968898995,
+            0.7969393307460108
+          ],
+          "observational_interval": [
+            0,
+            null
+          ],
+          "disjoint": false
+        }
+      ],
+      "next": "replace ill-conditioned D subtraction with forward mass balance on measured organic M"
+    },
+    {
+      "loop": 15,
+      "name": "forward measured-metal model comparison",
+      "result": [
+        {
+          "name": "fixed_3_no_nitrate",
+          "fit": {
+            "n": 3,
+            "k": {
+              "La": 2.4523039302649448,
+              "Pr": 3.5666777070224365
+            },
+            "sse": 171.9774887296169
+          },
+          "train_M_rmse": 0.006388490549895029,
+          "highest_loading_holdout_M_rmse": 0.016558243351191937,
+          "holdout_fit": {
+            "n": 3,
+            "k": {
+              "La": 2.1274831422822684,
+              "Pr": 3.1383036188478948
+            },
+            "sse": 54.97038483301026
+          },
+          "holdout": [
+            {
+              "id": "1107La28",
+              "observed": 0.077,
+              "pred": 0.057260579272056494
+            },
+            {
+              "id": "1107Pr14",
+              "observed": 0.07,
+              "pred": 0.057402138471954134
+            }
+          ]
+        },
+        {
+          "name": "fixed_3_cubic_nitrate",
+          "fit": {
+            "n": 3,
+            "k": {
+              "La": 2.3588779433203437,
+              "Pr": 3.4594050141834662
+            },
+            "sse": 113.54080444985107
+          },
+          "train_M_rmse": 0.005068344952714782,
+          "highest_loading_holdout_M_rmse": 0.012454832264697823,
+          "holdout_fit": {
+            "n": 3,
+            "k": {
+              "La": 2.128095721135741,
+              "Pr": 3.105914636717295
+            },
+            "sse": 45.08782818338236
+          },
+          "holdout": [
+            {
+              "id": "1107La28",
+              "observed": 0.077,
+              "pred": 0.06260880878306205
+            },
+            {
+              "id": "1107Pr14",
+              "observed": 0.07,
+              "pred": 0.05984424750001047
+            }
+          ]
+        },
+        {
+          "name": "free_exponent_cubic_nitrate",
+          "fit": {
+            "n": 1.1,
+            "k": {
+              "La": 0.9256926780337363,
+              "Pr": 1.7270256106517214
+            },
+            "sse": 3.8340242163792224
+          },
+          "train_M_rmse": 0.0007216616023387237,
+          "highest_loading_holdout_M_rmse": 0.003066405042632691,
+          "holdout_fit": {
+            "n": 1.3,
+            "k": {
+              "La": 1.0475814303582376,
+              "Pr": 1.8636928739088843
+            },
+            "sse": 1.8578672137184262
+          },
+          "holdout": [
+            {
+              "id": "1107La28",
+              "observed": 0.077,
+              "pred": 0.07319451140592878
+            },
+            {
+              "id": "1107Pr14",
+              "observed": 0.07,
+              "pred": 0.06792059231237349
+            }
+          ]
+        }
+      ],
+      "next": "quantify Na extraction as an independent check of nitrate bookkeeping"
+    },
+    {
+      "loop": 16,
+      "name": "S3 sodium tracer cross-check",
+      "result": {
+        "n": 9,
+        "organic_Na_uM": [
+          37,
+          57
+        ],
+        "DNa_range": [
+          0.000073,
+          0.000113
+        ],
+        "max_fraction_of_0_5M_feed": 0.000114,
+        "scope": "different tracer samples; independent order-of-magnitude check, no per-row correction"
+      },
+      "next": "re-examine acid-model architecture with train-only fits"
+    },
+    {
+      "loop": 17,
+      "name": "train-only nested acid model comparison",
+      "result": [
+        {
+          "name": "one_site_1_1",
+          "terms": [
+            [
+              1,
+              1
+            ]
+          ],
+          "all": {
+            "p": [
+              -0.4791107177734375
+            ],
+            "sse": 17.01031733242945,
+            "final_step": 0.00000762939453125,
+            "start_sse": [
+              17.01031733242945,
+              17.01031733242945,
+              17.01031733242945
+            ]
+          },
+          "train_rmse_log": 0.5415545524854807,
+          "leave_series_rmse_log": 0.5471371829334236,
+          "folds": [
+            {
+              "held": "1",
+              "n": 19,
+              "rmse_log": 0.5706443070681486,
+              "sse": 6.187063578596463,
+              "p": [
+                -0.5574951171875
+              ],
+              "start_sse": [
+                10.888381494351039,
+                10.888381494351039,
+                10.888381494351039
+              ],
+              "final_step": 0.00000762939453125
+            },
+            {
+              "held": "4",
+              "n": 27,
+              "rmse_log": 0.41552615258299985,
+              "sse": 4.661873553971623,
+              "p": [
+                -0.3499755859375
+              ],
+              "start_sse": [
+                12.514215384796717,
+                12.514215384796717,
+                12.514215384796717
+              ],
+              "final_step": 0.00000762939453125
+            },
+            {
+              "held": "2",
+              "n": 12,
+              "rmse_log": 0.736766046677111,
+              "sse": 6.513890490434627,
+              "p": [
+                -0.47235107421875
+              ],
+              "start_sse": [
+                10.496899696439108,
+                10.496899696439108,
+                10.496899696439108
+              ],
+              "final_step": 0.00000762939453125
+            }
+          ]
+        },
+        {
+          "name": "multi_acid_one_ligand",
+          "terms": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          "all": {
+            "p": [
+              -0.6647491455078125,
+              -3.831695556640625,
+              -9.922027587890625,
+              -13.762954711914062
+            ],
+            "sse": 0.6582044135795803,
+            "final_step": 0.00000762939453125,
+            "start_sse": [
+              0.6582044135795803,
+              0.6582044135795803,
+              0.6582044135795803
+            ]
+          },
+          "train_rmse_log": 0.10652864383943234,
+          "leave_series_rmse_log": 0.12743247476872188,
+          "folds": [
+            {
+              "held": "1",
+              "n": 19,
+              "rmse_log": 0.1548597202629559,
+              "sse": 0.45564912623849824,
+              "p": [
+                -0.734375,
+                -3.765625,
+                -21.5625,
+                -13.625
+              ],
+              "start_sse": [
+                0.24340937245913735,
+                0.24340937245913735,
+                0.2434093781207249
+              ],
+              "final_step": 0.015625
+            },
+            {
+              "held": "4",
+              "n": 27,
+              "rmse_log": 0.1312691462000898,
+              "sse": 0.46525289609071496,
+              "p": [
+                -0.5281219482421875,
+                -3.9994049072265625,
+                -8.946487426757812,
+                -14.05120849609375
+              ],
+              "start_sse": [
+                0.3386045558598364,
+                0.3386045558598364,
+                0.3386045559070267
+              ],
+              "final_step": 0.00000762939453125
+            },
+            {
+              "held": "2",
+              "n": 12,
+              "rmse_log": 0.04179517910824265,
+              "sse": 0.020962043960280997,
+              "p": [
+                -0.6630706787109375,
+                -3.84954833984375,
+                -9.5399169921875,
+                -13.956390380859375
+              ],
+              "start_sse": [
+                0.6405442580158345,
+                0.6405442580158345,
+                0.6405442580158345
+              ],
+              "final_step": 0.00000762939453125
+            }
+          ]
+        },
+        {
+          "name": "published_architecture_refit",
+          "terms": [
+            [
+              1,
+              1
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              1
+            ],
+            [
+              2,
+              2
+            ]
+          ],
+          "all": {
+            "p": [
+              -0.974822998046875,
+              -3.9427490234375,
+              -9.148239135742188,
+              -14.1104736328125,
+              -0.16839599609375
+            ],
+            "sse": 0.4935189788679933,
+            "final_step": 0.00000762939453125,
+            "start_sse": [
+              0.4935189788679933,
+              0.4935189788679933,
+              0.4935189788679933
+            ]
+          },
+          "train_rmse_log": 0.09224395867219232,
+          "leave_series_rmse_log": 0.12228982053711795,
+          "folds": [
+            {
+              "held": "1",
+              "n": 19,
+              "rmse_log": 0.13919058511727733,
+              "sse": 0.3681063607205105,
+              "p": [
+                -0.9528045654296875,
+                -3.83697509765625,
+                -9.992279052734375,
+                -13.799240112304688,
+                -0.559417724609375
+              ],
+              "start_sse": [
+                0.17117052363079752,
+                0.17117052363079752,
+                0.17117052363079752
+              ],
+              "final_step": 0.00000762939453125
+            },
+            {
+              "held": "4",
+              "n": 27,
+              "rmse_log": 0.13110340194491277,
+              "sse": 0.4640787540412927,
+              "p": [
+                -1.1067657470703125,
+                -4.216217041015625,
+                -8.407684326171875,
+                -15.01513671875,
+                0.529541015625
+              ],
+              "start_sse": [
+                0.2233502502308957,
+                0.22335025048525228,
+                0.22335025048525228
+              ],
+              "final_step": 0.00000762939453125
+            },
+            {
+              "held": "2",
+              "n": 12,
+              "rmse_log": 0.05415509920914406,
+              "sse": 0.03519329724422683,
+              "p": [
+                -1.0005035400390625,
+                -3.9685211181640625,
+                -8.805618286132812,
+                -14.921661376953125,
+                -0.108062744140625
+              ],
+              "start_sse": [
+                0.4805181500854026,
+                0.4805181500854026,
+                0.4805181500854026
+              ],
+              "final_step": 0.00000762939453125
+            }
+          ]
+        }
+      ],
+      "next": "inspect coefficient stability before transferring any acid parameter"
+    },
+    {
+      "loop": 18,
+      "name": "acid coefficient sensitivity across series",
+      "result": [
+        {
+          "model": "one_site_1_1",
+          "log_coefficient_ranges": [
+            {
+              "term": [
+                1,
+                1
+              ],
+              "range": [
+                -0.5574951171875,
+                -0.3499755859375
+              ]
+            }
+          ],
+          "max_multistart_sse_spread": 0,
+          "warning": "bounded coordinate search, not proof of global optimum or profile confidence interval"
+        },
+        {
+          "model": "multi_acid_one_ligand",
+          "log_coefficient_ranges": [
+            {
+              "term": [
+                1,
+                1
+              ],
+              "range": [
+                -0.734375,
+                -0.5281219482421875
+              ]
+            },
+            {
+              "term": [
+                2,
+                1
+              ],
+              "range": [
+                -3.9994049072265625,
+                -3.765625
+              ]
+            },
+            {
+              "term": [
+                3,
+                1
+              ],
+              "range": [
+                -21.5625,
+                -8.946487426757812
+              ]
+            },
+            {
+              "term": [
+                4,
+                1
+              ],
+              "range": [
+                -14.05120849609375,
+                -13.625
+              ]
+            }
+          ],
+          "max_multistart_sse_spread": 5.661587559879777e-9,
+          "warning": "bounded coordinate search, not proof of global optimum or profile confidence interval"
+        },
+        {
+          "model": "published_architecture_refit",
+          "log_coefficient_ranges": [
+            {
+              "term": [
+                1,
+                1
+              ],
+              "range": [
+                -1.1067657470703125,
+                -0.9528045654296875
+              ]
+            },
+            {
+              "term": [
+                2,
+                1
+              ],
+              "range": [
+                -4.216217041015625,
+                -3.83697509765625
+              ]
+            },
+            {
+              "term": [
+                3,
+                1
+              ],
+              "range": [
+                -9.992279052734375,
+                -8.407684326171875
+              ]
+            },
+            {
+              "term": [
+                4,
+                1
+              ],
+              "range": [
+                -15.01513671875,
+                -13.799240112304688
+              ]
+            },
+            {
+              "term": [
+                2,
+                2
+              ],
+              "range": [
+                -0.559417724609375,
+                0.529541015625
+              ]
+            }
+          ],
+          "max_multistart_sse_spread": 2.543565913448731e-10,
+          "warning": "bounded coordinate search, not proof of global optimum or profile confidence interval"
+        }
+      ],
+      "next": "separate kinetic limiting slopes from equilibrium slope constraints"
+    },
+    {
+      "loop": 19,
+      "name": "kinetic versus equilibrium slope alignment",
+      "result": {
+        "DHOA": [
+          {
+            "modifier": "unmodified",
+            "equilibrium": 3.33,
+            "naive_difference": 6.11,
+            "reason": "forward low ligand and reverse high ligand limiting slopes are from different regions"
+          },
+          {
+            "modifier": "0.25_M_DHOA",
+            "equilibrium": 3.23,
+            "naive_difference": 5.64,
+            "reason": "forward low ligand and reverse high ligand limiting slopes are from different regions"
+          },
+          {
+            "modifier": "1.0_M_DHOA",
+            "equilibrium": 3.41,
+            "naive_difference": 5.82,
+            "reason": "forward low ligand and reverse high ligand limiting slopes are from different regions"
+          }
+        ],
+        "TBP": [
+          {
+            "modifier": "unmodified",
+            "forward_limiting": 3.03,
+            "reverse_limiting": -3.01,
+            "naive_difference": 6.039999999999999,
+            "equilibrium": 3.25
+          },
+          {
+            "modifier": "0.25_M_TBP",
+            "forward_limiting": 1.82,
+            "reverse_limiting": -2.42,
+            "naive_difference": 4.24,
+            "equilibrium": 2.86
+          },
+          {
+            "modifier": "1.0_M_TBP",
+            "forward_limiting": 0.98,
+            "reverse_limiting": -2.25,
+            "naive_difference": 3.23,
+            "equilibrium": 2.53
+          }
+        ],
+        "decision": "not a thermodynamic consistency failure: different limiting regions; do not subtract as if co-located derivatives. Need raw matched k_ao,k_oa,D. Table3 transcribed from article."
+      },
+      "next": "reassess scientific gates based on audited observables"
+    },
+    {
+      "loop": 20,
+      "name": "evidence-gated parameter transfer decision",
+      "result": {
+        "legacy_D": "QUARANTINE_PENDING_FIGURE_RECHECK",
+        "nitrate_fixed": "REFUTED_BY_TABLE_S1",
+        "water_order": "DESCRIPTIVE_AT_MATCHED_LOADING",
+        "water_activity": "NOT_IDENTIFIED",
+        "acid_transfer": "NOT_CALIBRATED",
+        "cross_source_D": "BLOCKED",
+        "source_verified_metal_water_rows": 29,
+        "new_S1_rows": 30,
+        "surviving_nitrate_adjusted_endpoint_disjoint": 0,
+        "forward_model_best_holdout": "free_exponent_cubic_nitrate",
+        "acid_model_best_leave_series": "published_architecture_refit"
+      },
+      "next": "prioritize direct figure re-digitization and independently measured aqueous concentrations; no universal coefficient fit"
+    }
+  ]
+}
