@@ -1,0 +1,1469 @@
+{
+  "loops": [
+    {
+      "loop": 1,
+      "name": "S1/S4 exact sample join",
+      "result": {
+        "S1": 30,
+        "S4": 31,
+        "metal_matches": 29,
+        "missing_metal": 0,
+        "paired_previous_D": 20,
+        "unmatched_baseline": [
+          "0.25_M_TODGA"
+        ]
+      },
+      "next": "audit medium variation rather than assume fixed nitrate"
+    },
+    {
+      "loop": 2,
+      "name": "nominal feed nitrate",
+      "result": {
+        "NaNO3_range": [
+          0,
+          0.5
+        ],
+        "total_nitrate_range": [
+          0.516,
+          0.8410000000000001
+        ],
+        "by_element": {
+          "La": [
+            0.516,
+            0.8410000000000001
+          ],
+          "Pr": [
+            0.516,
+            0.751
+          ],
+          "Sm": [
+            0.522,
+            0.582
+          ],
+          "Gd": [
+            0.516,
+            0.5579999999999999
+          ],
+          "Dy": [
+            0.516,
+            0.555
+          ],
+          "Tm": [
+            0.516,
+            0.549
+          ]
+        }
+      },
+      "next": "estimate residual aqueous nitrate using stoichiometry"
+    },
+    {
+      "loop": 3,
+      "name": "nominal equilibrium electrolyte proxy",
+      "result": {
+        "nitrate_range": [
+          0.489,
+          0.61
+        ],
+        "ionic_strength_range": [
+          0.501,
+          1.2189999999999999
+        ],
+        "by_element": {
+          "La": {
+            "nitrate": [
+              0.489,
+              0.61
+            ],
+            "I": [
+              0.507,
+              1.2189999999999999
+            ]
+          },
+          "Pr": {
+            "nitrate": [
+              0.495,
+              0.541
+            ],
+            "I": [
+              0.503,
+              0.751
+            ]
+          },
+          "Sm": {
+            "nitrate": [
+              0.501,
+              0.507
+            ],
+            "I": [
+              0.501,
+              0.513
+            ]
+          },
+          "Gd": {
+            "nitrate": [
+              0.501,
+              0.504
+            ],
+            "I": [
+              0.501,
+              0.507
+            ]
+          },
+          "Dy": {
+            "nitrate": [
+              0.501,
+              0.501
+            ],
+            "I": [
+              0.501,
+              0.501
+            ]
+          },
+          "Tm": {
+            "nitrate": [
+              0.501,
+              0.501
+            ],
+            "I": [
+              0.501,
+              0.501
+            ]
+          }
+        }
+      },
+      "next": "test closure with legacy D"
+    },
+    {
+      "loop": 4,
+      "name": "independent mass-balance discrepancy",
+      "result": {
+        "n": 20,
+        "relative_residual_range": [
+          -0.4576151213441195,
+          0.043067175318718676
+        ],
+        "above_10pct": 11,
+        "above_20pct": 6,
+        "by_element": {
+          "La": {
+            "n": 6,
+            "residual_range": [
+              -0.4576151213441195,
+              -0.11537856983436424
+            ]
+          },
+          "Pr": {
+            "n": 6,
+            "residual_range": [
+              -0.32798954176413936,
+              -0.07145897825449588
+            ]
+          },
+          "Sm": {
+            "n": 4,
+            "residual_range": [
+              -0.01662815722184551,
+              0.043067175318718676
+            ]
+          },
+          "Gd": {
+            "n": 4,
+            "residual_range": [
+              -0.04261062329191766,
+              0.009453872476335978
+            ]
+          },
+          "Dy": null,
+          "Tm": null
+        },
+        "details": [
+          {
+            "id": "1121La005",
+            "legacy_D": 9.45387,
+            "nominal_mass_D": 4,
+            "closureRel": -0.11537856983436424
+          },
+          {
+            "id": "1121La015",
+            "legacy_D": 7.34266,
+            "nominal_mass_D": 2.75,
+            "closureRel": -0.1667936869381579
+          },
+          {
+            "id": "1107La04",
+            "legacy_D": 4.18747,
+            "nominal_mass_D": 1.6666666666666667,
+            "closureRel": -0.2257451993685925
+          },
+          {
+            "id": "1107La09",
+            "legacy_D": 2.32195,
+            "nominal_mass_D": 0.9565217391304347,
+            "closureRel": -0.30056011350612877
+          },
+          {
+            "id": "1107La15",
+            "legacy_D": 1.65772,
+            "nominal_mass_D": 0.6304347826086957,
+            "closureRel": -0.38008123607525185
+          },
+          {
+            "id": "1107La28",
+            "legacy_D": 1.02848,
+            "nominal_mass_D": 0.3793103448275862,
+            "closureRel": -0.4576151213441195
+          },
+          {
+            "id": "1121Pr005",
+            "legacy_D": 18.54781,
+            "nominal_mass_D": 4,
+            "closureRel": -0.15686822325654617
+          },
+          {
+            "id": "1121Pr015",
+            "legacy_D": 14.00688,
+            "nominal_mass_D": 6.5,
+            "closureRel": -0.07145897825449588
+          },
+          {
+            "id": "1107Pr03",
+            "legacy_D": 8.44947,
+            "nominal_mass_D": 4.000000000000001,
+            "closureRel": -0.10531950524707463
+          },
+          {
+            "id": "1107Pr06",
+            "legacy_D": 5.86533,
+            "nominal_mass_D": 2.333333333333334,
+            "closureRel": -0.18065462642340654
+          },
+          {
+            "id": "1107Pr09",
+            "legacy_D": 4.30672,
+            "nominal_mass_D": 1.647058823529412,
+            "closureRel": -0.23330072279806632
+          },
+          {
+            "id": "1107Pr14",
+            "legacy_D": 2.9068,
+            "nominal_mass_D": 1,
+            "closureRel": -0.32798954176413936
+          },
+          {
+            "id": "1107Sm007",
+            "legacy_D": 32.52334,
+            "nominal_mass_D": null,
+            "closureRel": 0.030747149585497624
+          },
+          {
+            "id": "1107Sm014",
+            "legacy_D": 26.71956,
+            "nominal_mass_D": null,
+            "closureRel": 0.0374257659931525
+          },
+          {
+            "id": "1107Sm02",
+            "legacy_D": 23.21954,
+            "nominal_mass_D": null,
+            "closureRel": 0.043067175318718676
+          },
+          {
+            "id": "1114Sm027",
+            "legacy_D": 16.11822,
+            "nominal_mass_D": 12.50000000000001,
+            "closureRel": -0.01662815722184551
+          },
+          {
+            "id": "1109Gd005",
+            "legacy_D": 190.76022,
+            "nominal_mass_D": null,
+            "closureRel": 0.005242183092470792
+          },
+          {
+            "id": "1109Gd01",
+            "legacy_D": 132.41928,
+            "nominal_mass_D": null,
+            "closureRel": 0.007551770406847083
+          },
+          {
+            "id": "1109Gd015",
+            "legacy_D": 105.77676,
+            "nominal_mass_D": null,
+            "closureRel": 0.009453872476335978
+          },
+          {
+            "id": "1114Gd019",
+            "legacy_D": 94.53873,
+            "nominal_mass_D": 17.999999999999982,
+            "closureRel": -0.04261062329191766
+          }
+        ]
+      },
+      "next": "propagate explicit rounding and measurement envelopes"
+    },
+    {
+      "loop": 5,
+      "name": "conditional mass-derived D intervals",
+      "result": {
+        "finite_upper": 13,
+        "unbounded_upper": 16,
+        "legacy_compatible": 10,
+        "legacy_incompatible": [
+          "1121La015",
+          "1107La04",
+          "1107La09",
+          "1107La15",
+          "1107La28",
+          "1121Pr005",
+          "1107Pr03",
+          "1107Pr06",
+          "1107Pr09",
+          "1107Pr14"
+        ],
+        "intervals": [
+          {
+            "id": "1121La005",
+            "D_lower": 2.035714285714285,
+            "D_upper": 14.312500000000043,
+            "legacy_compatible": true
+          },
+          {
+            "id": "1121La015",
+            "D_lower": 2.047808764940239,
+            "D_upper": 3.9328859060402683,
+            "legacy_compatible": false
+          },
+          {
+            "id": "1107La04",
+            "D_lower": 1.4285714285714284,
+            "D_upper": 1.9696969696969704,
+            "legacy_compatible": false
+          },
+          {
+            "id": "1107La09",
+            "D_lower": 0.8666124440829606,
+            "D_upper": 1.0597851471275104,
+            "legacy_compatible": false
+          },
+          {
+            "id": "1107La15",
+            "D_lower": 0.5828677839851024,
+            "D_upper": 0.6830776276620106,
+            "legacy_compatible": false
+          },
+          {
+            "id": "1107La28",
+            "D_lower": 0.3558678313710596,
+            "D_upper": 0.4045864045864045,
+            "legacy_compatible": false
+          },
+          {
+            "id": "1121Pr005",
+            "D_lower": 2.035714285714285,
+            "D_upper": 14.312500000000043,
+            "legacy_compatible": false
+          },
+          {
+            "id": "1121Pr015",
+            "D_lower": 3.9999999999999996,
+            "D_upper": 14.638297872340427,
+            "legacy_compatible": true
+          },
+          {
+            "id": "1107Pr03",
+            "D_lower": 3.0369393139841687,
+            "D_upper": 5.651583710407245,
+            "legacy_compatible": false
+          },
+          {
+            "id": "1107Pr06",
+            "D_lower": 1.9795520934761446,
+            "D_upper": 2.8033635187580868,
+            "legacy_compatible": false
+          },
+          {
+            "id": "1107Pr09",
+            "D_lower": 1.4532335649385357,
+            "D_upper": 1.8842380640941796,
+            "legacy_compatible": false
+          },
+          {
+            "id": "1107Pr14",
+            "D_lower": 0.9116465863453816,
+            "D_upper": 1.1010719754977027,
+            "legacy_compatible": false
+          },
+          {
+            "id": "1107Sm007",
+            "D_lower": 8.15384615384614,
+            "D_upper": null,
+            "legacy_compatible": true
+          },
+          {
+            "id": "1107Sm014",
+            "D_lower": 12.471698113207523,
+            "D_upper": null,
+            "legacy_compatible": true
+          },
+          {
+            "id": "1107Sm02",
+            "D_lower": 14.692307692307663,
+            "D_upper": null,
+            "legacy_compatible": true
+          },
+          {
+            "id": "1114Sm027",
+            "D_lower": 6.779661016949157,
+            "D_upper": 56.52173913043496,
+            "legacy_compatible": true
+          },
+          {
+            "id": "1109Gd005",
+            "D_lower": 6.285714285714276,
+            "D_upper": null,
+            "legacy_compatible": true
+          },
+          {
+            "id": "1109Gd01",
+            "D_lower": 10.333333333333316,
+            "D_upper": null,
+            "legacy_compatible": true
+          },
+          {
+            "id": "1109Gd015",
+            "D_lower": 12.909090909090905,
+            "D_upper": null,
+            "legacy_compatible": true
+          },
+          {
+            "id": "1114Gd019",
+            "D_lower": 7.6517857142857055,
+            "D_upper": null,
+            "legacy_compatible": true
+          },
+          {
+            "id": "1114Dy005",
+            "D_lower": 6.285714285714276,
+            "D_upper": null,
+            "legacy_compatible": null
+          },
+          {
+            "id": "1114Dy009",
+            "D_lower": 9.674418604651166,
+            "D_upper": null,
+            "legacy_compatible": null
+          },
+          {
+            "id": "1114Dy014",
+            "D_lower": 12.471698113207523,
+            "D_upper": null,
+            "legacy_compatible": null
+          },
+          {
+            "id": "1114Dy018",
+            "D_lower": 14.049180327868864,
+            "D_upper": null,
+            "legacy_compatible": null
+          },
+          {
+            "id": "1216Tm005",
+            "D_lower": 6.285714285714276,
+            "D_upper": null,
+            "legacy_compatible": null
+          },
+          {
+            "id": "1216Tm009",
+            "D_lower": 9.674418604651166,
+            "D_upper": null,
+            "legacy_compatible": null
+          },
+          {
+            "id": "1216Tm012",
+            "D_lower": 11.489795918367326,
+            "D_upper": null,
+            "legacy_compatible": null
+          },
+          {
+            "id": "1216Tm014",
+            "D_lower": 12.471698113207523,
+            "D_upper": null,
+            "legacy_compatible": null
+          },
+          {
+            "id": "1216Tm016",
+            "D_lower": 13.315789473684186,
+            "D_upper": null,
+            "legacy_compatible": null
+          }
+        ]
+      },
+      "next": "avoid point estimates near complete extraction; quarantine legacy series"
+    },
+    {
+      "loop": 6,
+      "name": "subtraction condition number",
+      "result": {
+        "finite_nominal": 14,
+        "nonpositive_nominal": 15,
+        "relative_amplification": [
+          {
+            "id": "1121La005",
+            "M_sensitivity": 5
+          },
+          {
+            "id": "1121La015",
+            "M_sensitivity": 3.75
+          },
+          {
+            "id": "1107La04",
+            "M_sensitivity": 2.666666666666667
+          },
+          {
+            "id": "1107La09",
+            "M_sensitivity": 1.9565217391304348
+          },
+          {
+            "id": "1107La15",
+            "M_sensitivity": 1.6304347826086956
+          },
+          {
+            "id": "1107La28",
+            "M_sensitivity": 1.3793103448275863
+          },
+          {
+            "id": "1121Pr005",
+            "M_sensitivity": 5
+          },
+          {
+            "id": "1121Pr015",
+            "M_sensitivity": 7.5
+          },
+          {
+            "id": "1107Pr03",
+            "M_sensitivity": 5.000000000000001
+          },
+          {
+            "id": "1107Pr06",
+            "M_sensitivity": 3.333333333333334
+          },
+          {
+            "id": "1107Pr09",
+            "M_sensitivity": 2.647058823529412
+          },
+          {
+            "id": "1107Pr14",
+            "M_sensitivity": 2
+          },
+          {
+            "id": "1114Sm027",
+            "M_sensitivity": 13.50000000000001
+          },
+          {
+            "id": "1114Gd019",
+            "M_sensitivity": 18.999999999999982
+          }
+        ],
+        "scope": "d ln D/d ln M=C/(C-M); nominal initial concentration and unchanged phase volumes assumed"
+      },
+      "next": "test prior endpoint rejection without legacy figure"
+    },
+    {
+      "loop": 7,
+      "name": "retest restricted endpoint envelope using nominal mass balance",
+      "result": [
+        {
+          "el": "La",
+          "allowed": [
+            0.0005087798836786336,
+            0.022556149575639756
+          ],
+          "nominal_interval": [
+            0.02486412795605649,
+            0.19874419874419874
+          ],
+          "disjoint": true,
+          "warning": "envelope holds rounded M at central values, varies D via conditional mass balance; nitrate varies"
+        },
+        {
+          "el": "Pr",
+          "allowed": [
+            0.004747326513403181,
+            0.06890084552023422
+          ],
+          "nominal_interval": [
+            0.06369583136037582,
+            0.5408774616479944
+          ],
+          "disjoint": false,
+          "warning": "envelope holds rounded M at central values, varies D via conditional mass balance; nitrate varies"
+        },
+        {
+          "el": "Sm",
+          "allowed": [
+            0.4462802822119329,
+            0.6680421260758432
+          ],
+          "nominal_interval": [
+            0,
+            6.931911402789204
+          ],
+          "disjoint": false,
+          "warning": "envelope holds rounded M at central values, varies D via conditional mass balance; nitrate varies"
+        },
+        {
+          "el": "Gd",
+          "allowed": [
+            0.5801825029136128,
+            0.7616971201951683
+          ],
+          "nominal_interval": [
+            0,
+            null
+          ],
+          "disjoint": false,
+          "warning": "envelope holds rounded M at central values, varies D via conditional mass balance; nitrate varies"
+        },
+        {
+          "el": "Dy",
+          "allowed": [
+            0.5801825029136128,
+            0.7616971201951683
+          ],
+          "nominal_interval": [
+            0,
+            null
+          ],
+          "disjoint": false,
+          "warning": "envelope holds rounded M at central values, varies D via conditional mass balance; nitrate varies"
+        },
+        {
+          "el": "Tm",
+          "allowed": [
+            0.6351122968898995,
+            0.7969393307460108
+          ],
+          "nominal_interval": [
+            0,
+            null
+          ],
+          "disjoint": false,
+          "warning": "envelope holds rounded M at central values, varies D via conditional mass balance; nitrate varies"
+        }
+      ],
+      "next": "check whether changing nitrate can account for residual before any water attribution"
+    },
+    {
+      "loop": 8,
+      "name": "nitrate cubic factor sensitivity",
+      "result": [
+        {
+          "el": "La",
+          "nitrate_ratio": 1.2103174603174602,
+          "ideal_cubic_factor": 1.7729557468195976,
+          "log_shift": 0.5726480672879647,
+          "warning": "concentration proxy, not activity or aqueous speciation correction"
+        },
+        {
+          "el": "Pr",
+          "nitrate_ratio": 1.0734126984126984,
+          "ideal_cubic_factor": 1.2368020202826868,
+          "log_shift": 0.21252903232533862,
+          "warning": "concentration proxy, not activity or aqueous speciation correction"
+        },
+        {
+          "el": "Sm",
+          "nitrate_ratio": 1.0119760479041917,
+          "ideal_cubic_factor": 1.0363601385561199,
+          "log_shift": 0.03571470751895538,
+          "warning": "concentration proxy, not activity or aqueous speciation correction"
+        },
+        {
+          "el": "Gd",
+          "nitrate_ratio": 1.0059880239520957,
+          "ideal_cubic_factor": 1.0180718558580066,
+          "log_shift": 0.017910500959511265,
+          "warning": "concentration proxy, not activity or aqueous speciation correction"
+        },
+        {
+          "el": "Dy",
+          "nitrate_ratio": 1,
+          "ideal_cubic_factor": 1,
+          "log_shift": 0,
+          "warning": "concentration proxy, not activity or aqueous speciation correction"
+        },
+        {
+          "el": "Tm",
+          "nitrate_ratio": 1,
+          "ideal_cubic_factor": 1,
+          "log_shift": 0,
+          "warning": "concentration proxy, not activity or aqueous speciation correction"
+        }
+      ],
+      "next": "use source-verified water values without figure"
+    },
+    {
+      "loop": 9,
+      "name": "common loading water comparison",
+      "result": {
+        "support": [
+          0.007,
+          0.016
+        ],
+        "at_0_014": [
+          {
+            "el": "La",
+            "W": 0.08435714285714285,
+            "water_excess_per_metal": [
+              3.2917959183673466,
+              3.232367346938775
+            ]
+          },
+          {
+            "el": "Pr",
+            "W": 0.08981818181818181,
+            "water_excess_per_metal": [
+              3.6818701298701293,
+              3.6224415584415577
+            ]
+          },
+          {
+            "el": "Sm",
+            "W": 0.101,
+            "water_excess_per_metal": [
+              4.480571428571429,
+              4.421142857142858
+            ]
+          },
+          {
+            "el": "Gd",
+            "W": 0.10900000000000001,
+            "water_excess_per_metal": [
+              5.0520000000000005,
+              4.99257142857143
+            ]
+          },
+          {
+            "el": "Dy",
+            "W": 0.107,
+            "water_excess_per_metal": [
+              4.909142857142857,
+              4.849714285714286
+            ]
+          },
+          {
+            "el": "Tm",
+            "W": 0.109,
+            "water_excess_per_metal": [
+              5.052,
+              4.992571428571429
+            ]
+          }
+        ]
+      },
+      "next": "compare derived water/nitrate against printed values and uncertainty"
+    },
+    {
+      "loop": 10,
+      "name": "derived-column dependence audit",
+      "result": {
+        "n": 29,
+        "absolute_difference_max": 0.07714285714285785,
+        "absolute_difference_mean": 0.01155459482143895,
+        "nitrate_vs_3M_max_absolute": 0.0010000000000000148,
+        "warning": "nitrate is calculated in S4, not measured; differences include rounding/baseline choices; do not count it as independent data"
+      },
+      "next": "fit direct water loading with explicit held-element tests and condition corrections"
+    }
+  ],
+  "rows": [
+    {
+      "id": "1121La005",
+      "el": "La",
+      "M": 0.004,
+      "C": 0.005,
+      "N": 0.5,
+      "H": 0.001,
+      "W": 0.058,
+      "D": 9.45387,
+      "Nderived": 0.012,
+      "reportedWaterN": 1.23,
+      "aqNom": 0.001,
+      "Naq": 0.504,
+      "Iproxy": 0.507,
+      "Crecon": 0.004423107150828179,
+      "closureRel": -0.11537856983436424,
+      "Dmass": 4,
+      "Mlo": 0.00342,
+      "Mhi": 0.004580000000000001,
+      "Clo": 0.0049,
+      "Chi": 0.0051,
+      "Dlo": 2.035714285714285,
+      "Dhi": 14.312500000000043,
+      "compatible": true
+    },
+    {
+      "id": "1121La015",
+      "el": "La",
+      "M": 0.011,
+      "C": 0.015,
+      "N": 0.49,
+      "H": 0.001,
+      "W": 0.079,
+      "D": 7.34266,
+      "Nderived": 0.034,
+      "reportedWaterN": 1.15,
+      "aqNom": 0.004,
+      "Naq": 0.503,
+      "Iproxy": 0.515,
+      "Crecon": 0.012498094695927631,
+      "closureRel": -0.1667936869381579,
+      "Dmass": 2.75,
+      "Mlo": 0.01028,
+      "Mhi": 0.01172,
+      "Clo": 0.0147,
+      "Chi": 0.0153,
+      "Dlo": 2.047808764940239,
+      "Dhi": 3.9328859060402683,
+      "compatible": false
+    },
+    {
+      "id": "1107La04",
+      "el": "La",
+      "M": 0.025,
+      "C": 0.04,
+      "N": 0.45,
+      "H": 0.001,
+      "W": 0.104,
+      "D": 4.18747,
+      "Nderived": 0.074,
+      "reportedWaterN": 0.96,
+      "aqNom": 0.015,
+      "Naq": 0.496,
+      "Iproxy": 0.541,
+      "Crecon": 0.0309701920252563,
+      "closureRel": -0.2257451993685925,
+      "Dmass": 1.6666666666666667,
+      "Mlo": 0.024,
+      "Mhi": 0.026000000000000002,
+      "Clo": 0.0392,
+      "Chi": 0.0408,
+      "Dlo": 1.4285714285714284,
+      "Dhi": 1.9696969696969704,
+      "compatible": false
+    },
+    {
+      "id": "1107La09",
+      "el": "La",
+      "M": 0.044,
+      "C": 0.09,
+      "N": 0.35,
+      "H": 0.001,
+      "W": 0.143,
+      "D": 2.32195,
+      "Nderived": 0.132,
+      "reportedWaterN": 0.91,
+      "aqNom": 0.046,
+      "Naq": 0.489,
+      "Iproxy": 0.627,
+      "Crecon": 0.06294958978444841,
+      "closureRel": -0.30056011350612877,
+      "Dmass": 0.9565217391304347,
+      "Mlo": 0.04262,
+      "Mhi": 0.04538,
+      "Clo": 0.0882,
+      "Chi": 0.09179999999999999,
+      "Dlo": 0.8666124440829606,
+      "Dhi": 1.0597851471275104,
+      "compatible": false
+    },
+    {
+      "id": "1107La15",
+      "el": "La",
+      "M": 0.058,
+      "C": 0.15,
+      "N": 0.22,
+      "H": 0.001,
+      "W": 0.163,
+      "D": 1.65772,
+      "Nderived": 0.175,
+      "reportedWaterN": 0.86,
+      "aqNom": 0.092,
+      "Naq": 0.497,
+      "Iproxy": 0.773,
+      "Crecon": 0.09298781458871222,
+      "closureRel": -0.38008123607525185,
+      "Dmass": 0.6304347826086957,
+      "Mlo": 0.05634,
+      "Mhi": 0.059660000000000005,
+      "Clo": 0.147,
+      "Chi": 0.153,
+      "Dlo": 0.5828677839851024,
+      "Dhi": 0.6830776276620106,
+      "compatible": false
+    },
+    {
+      "id": "1107La28",
+      "el": "La",
+      "M": 0.077,
+      "C": 0.28,
+      "N": 0,
+      "H": 0.001,
+      "W": 0.173,
+      "D": 1.02848,
+      "Nderived": 0.231,
+      "reportedWaterN": 0.73,
+      "aqNom": 0.203,
+      "Naq": 0.61,
+      "Iproxy": 1.2189999999999999,
+      "Crecon": 0.15186776602364654,
+      "closureRel": -0.4576151213441195,
+      "Dmass": 0.3793103448275862,
+      "Mlo": 0.07496,
+      "Mhi": 0.07904,
+      "Clo": 0.27440000000000003,
+      "Chi": 0.2856,
+      "Dlo": 0.3558678313710596,
+      "Dhi": 0.4045864045864045,
+      "compatible": false
+    },
+    {
+      "id": "1121Pr005",
+      "el": "Pr",
+      "M": 0.004,
+      "C": 0.005,
+      "N": 0.5,
+      "H": 0.001,
+      "W": 0.059,
+      "D": 18.54781,
+      "Nderived": 0.013,
+      "reportedWaterN": 1.17,
+      "aqNom": 0.001,
+      "Naq": 0.504,
+      "Iproxy": 0.507,
+      "Crecon": 0.004215658883717269,
+      "closureRel": -0.15686822325654617,
+      "Dmass": 4,
+      "Mlo": 0.00342,
+      "Mhi": 0.004580000000000001,
+      "Clo": 0.0049,
+      "Chi": 0.0051,
+      "Dlo": 2.035714285714285,
+      "Dhi": 14.312500000000043,
+      "compatible": false
+    },
+    {
+      "id": "1121Pr015",
+      "el": "Pr",
+      "M": 0.013,
+      "C": 0.015,
+      "N": 0.49,
+      "H": 0.001,
+      "W": 0.087,
+      "D": 14.00688,
+      "Nderived": 0.038,
+      "reportedWaterN": 1.25,
+      "aqNom": 0.002,
+      "Naq": 0.497,
+      "Iproxy": 0.503,
+      "Crecon": 0.013928115326182561,
+      "closureRel": -0.07145897825449588,
+      "Dmass": 6.5,
+      "Mlo": 0.01224,
+      "Mhi": 0.01376,
+      "Clo": 0.0147,
+      "Chi": 0.0153,
+      "Dlo": 3.9999999999999996,
+      "Dhi": 14.638297872340427,
+      "compatible": true
+    },
+    {
+      "id": "1107Pr03",
+      "el": "Pr",
+      "M": 0.024,
+      "C": 0.03,
+      "N": 0.48,
+      "H": 0.001,
+      "W": 0.118,
+      "D": 8.44947,
+      "Nderived": 0.072,
+      "reportedWaterN": 1.18,
+      "aqNom": 0.005999999999999998,
+      "Naq": 0.499,
+      "Iproxy": 0.517,
+      "Crecon": 0.02684041484258776,
+      "closureRel": -0.10531950524707463,
+      "Dmass": 4.000000000000001,
+      "Mlo": 0.02302,
+      "Mhi": 0.024980000000000002,
+      "Clo": 0.0294,
+      "Chi": 0.0306,
+      "Dlo": 3.0369393139841687,
+      "Dhi": 5.651583710407245,
+      "compatible": false
+    },
+    {
+      "id": "1107Pr06",
+      "el": "Pr",
+      "M": 0.042,
+      "C": 0.06,
+      "N": 0.44,
+      "H": 0.001,
+      "W": 0.168,
+      "D": 5.86533,
+      "Nderived": 0.126,
+      "reportedWaterN": 1.16,
+      "aqNom": 0.017999999999999995,
+      "Naq": 0.495,
+      "Iproxy": 0.5489999999999999,
+      "Crecon": 0.049160722414595605,
+      "closureRel": -0.18065462642340654,
+      "Dmass": 2.333333333333334,
+      "Mlo": 0.04066,
+      "Mhi": 0.043340000000000004,
+      "Clo": 0.0588,
+      "Chi": 0.0612,
+      "Dlo": 1.9795520934761446,
+      "Dhi": 2.8033635187580868,
+      "compatible": false
+    },
+    {
+      "id": "1107Pr09",
+      "el": "Pr",
+      "M": 0.056,
+      "C": 0.09,
+      "N": 0.4,
+      "H": 0.001,
+      "W": 0.193,
+      "D": 4.30672,
+      "Nderived": 0.168,
+      "reportedWaterN": 1.06,
+      "aqNom": 0.033999999999999996,
+      "Naq": 0.503,
+      "Iproxy": 0.605,
+      "Crecon": 0.06900293494817403,
+      "closureRel": -0.23330072279806632,
+      "Dmass": 1.647058823529412,
+      "Mlo": 0.05438,
+      "Mhi": 0.057620000000000005,
+      "Clo": 0.0882,
+      "Chi": 0.09179999999999999,
+      "Dlo": 1.4532335649385357,
+      "Dhi": 1.8842380640941796,
+      "compatible": false
+    },
+    {
+      "id": "1107Pr14",
+      "el": "Pr",
+      "M": 0.07,
+      "C": 0.14,
+      "N": 0.33,
+      "H": 0.001,
+      "W": 0.215,
+      "D": 2.9068,
+      "Nderived": 0.211,
+      "reportedWaterN": 0.98,
+      "aqNom": 0.07,
+      "Naq": 0.541,
+      "Iproxy": 0.751,
+      "Crecon": 0.0940814641530205,
+      "closureRel": -0.32798954176413936,
+      "Dmass": 1,
+      "Mlo": 0.06810000000000001,
+      "Mhi": 0.0719,
+      "Clo": 0.13720000000000002,
+      "Chi": 0.1428,
+      "Dlo": 0.9116465863453816,
+      "Dhi": 1.1010719754977027,
+      "compatible": false
+    },
+    {
+      "id": "1107Sm007",
+      "el": "Sm",
+      "M": 0.007,
+      "C": 0.007,
+      "N": 0.5,
+      "H": 0.001,
+      "W": 0.071,
+      "D": 32.52334,
+      "Nderived": 0.021,
+      "reportedWaterN": 1.36,
+      "aqNom": 0,
+      "Naq": 0.501,
+      "Iproxy": 0.501,
+      "Crecon": 0.0072152300470984835,
+      "closureRel": 0.030747149585497624,
+      "Dmass": null,
+      "Mlo": 0.006359999999999999,
+      "Mhi": 0.007640000000000001,
+      "Clo": 0.00686,
+      "Chi": 0.0071400000000000005,
+      "Dlo": 8.15384615384614,
+      "Dhi": null,
+      "compatible": true
+    },
+    {
+      "id": "1107Sm014",
+      "el": "Sm",
+      "M": 0.014,
+      "C": 0.014,
+      "N": 0.5,
+      "H": 0.001,
+      "W": 0.101,
+      "D": 26.71956,
+      "Nderived": 0.042,
+      "reportedWaterN": 1.49,
+      "aqNom": 0,
+      "Naq": 0.501,
+      "Iproxy": 0.501,
+      "Crecon": 0.014523960723904135,
+      "closureRel": 0.0374257659931525,
+      "Dmass": null,
+      "Mlo": 0.013219999999999999,
+      "Mhi": 0.014780000000000001,
+      "Clo": 0.01372,
+      "Chi": 0.014280000000000001,
+      "Dlo": 12.471698113207523,
+      "Dhi": null,
+      "compatible": true
+    },
+    {
+      "id": "1107Sm02",
+      "el": "Sm",
+      "M": 0.02,
+      "C": 0.02,
+      "N": 0.5,
+      "H": 0.001,
+      "W": 0.128,
+      "D": 23.21954,
+      "Nderived": 0.059,
+      "reportedWaterN": 1.58,
+      "aqNom": 0,
+      "Naq": 0.501,
+      "Iproxy": 0.501,
+      "Crecon": 0.020861343506374374,
+      "closureRel": 0.043067175318718676,
+      "Dmass": null,
+      "Mlo": 0.0191,
+      "Mhi": 0.020900000000000002,
+      "Clo": 0.0196,
+      "Chi": 0.0204,
+      "Dlo": 14.692307692307663,
+      "Dhi": null,
+      "compatible": true
+    },
+    {
+      "id": "1114Sm027",
+      "el": "Sm",
+      "M": 0.025,
+      "C": 0.027,
+      "N": 0.5,
+      "H": 0.001,
+      "W": 0.161,
+      "D": 16.11822,
+      "Nderived": 0.076,
+      "reportedWaterN": 1.71,
+      "aqNom": 0.0019999999999999983,
+      "Naq": 0.507,
+      "Iproxy": 0.513,
+      "Crecon": 0.02655103975501017,
+      "closureRel": -0.01662815722184551,
+      "Dmass": 12.50000000000001,
+      "Mlo": 0.024,
+      "Mhi": 0.026000000000000002,
+      "Clo": 0.02646,
+      "Chi": 0.02754,
+      "Dlo": 6.779661016949157,
+      "Dhi": 56.52173913043496,
+      "compatible": true
+    },
+    {
+      "id": "1109Gd005",
+      "el": "Gd",
+      "M": 0.005,
+      "C": 0.005,
+      "N": 0.5,
+      "H": 0.001,
+      "W": 0.067,
+      "D": 190.76022,
+      "Nderived": 0.014,
+      "reportedWaterN": 1.62,
+      "aqNom": 0,
+      "Naq": 0.501,
+      "Iproxy": 0.501,
+      "Crecon": 0.005026210915462354,
+      "closureRel": 0.005242183092470792,
+      "Dmass": null,
+      "Mlo": 0.004399999999999999,
+      "Mhi": 0.005600000000000001,
+      "Clo": 0.0049,
+      "Chi": 0.0051,
+      "Dlo": 6.285714285714276,
+      "Dhi": null,
+      "compatible": true
+    },
+    {
+      "id": "1109Gd01",
+      "el": "Gd",
+      "M": 0.01,
+      "C": 0.01,
+      "N": 0.5,
+      "H": 0.001,
+      "W": 0.089,
+      "D": 132.41928,
+      "Nderived": 0.029,
+      "reportedWaterN": 1.68,
+      "aqNom": 0,
+      "Naq": 0.501,
+      "Iproxy": 0.501,
+      "Crecon": 0.010075517704068471,
+      "closureRel": 0.007551770406847083,
+      "Dmass": null,
+      "Mlo": 0.0093,
+      "Mhi": 0.010700000000000001,
+      "Clo": 0.0098,
+      "Chi": 0.0102,
+      "Dlo": 10.333333333333316,
+      "Dhi": null,
+      "compatible": true
+    },
+    {
+      "id": "1109Gd015",
+      "el": "Gd",
+      "M": 0.015,
+      "C": 0.015,
+      "N": 0.5,
+      "H": 0.001,
+      "W": 0.114,
+      "D": 105.77676,
+      "Nderived": 0.046,
+      "reportedWaterN": 1.66,
+      "aqNom": 0,
+      "Naq": 0.501,
+      "Iproxy": 0.501,
+      "Crecon": 0.015141808087145039,
+      "closureRel": 0.009453872476335978,
+      "Dmass": null,
+      "Mlo": 0.014199999999999999,
+      "Mhi": 0.015799999999999998,
+      "Clo": 0.0147,
+      "Chi": 0.0153,
+      "Dlo": 12.909090909090905,
+      "Dhi": null,
+      "compatible": true
+    },
+    {
+      "id": "1114Gd019",
+      "el": "Gd",
+      "M": 0.018,
+      "C": 0.019,
+      "N": 0.5,
+      "H": 0.001,
+      "W": 0.137,
+      "D": 94.53873,
+      "Nderived": 0.054,
+      "reportedWaterN": 1.88,
+      "aqNom": 0.0010000000000000009,
+      "Naq": 0.504,
+      "Iproxy": 0.507,
+      "Crecon": 0.018190398157453564,
+      "closureRel": -0.04261062329191766,
+      "Dmass": 17.999999999999982,
+      "Mlo": 0.01714,
+      "Mhi": 0.01886,
+      "Clo": 0.018619999999999998,
+      "Chi": 0.01938,
+      "Dlo": 7.6517857142857055,
+      "Dhi": null,
+      "compatible": true
+    },
+    {
+      "id": "1114Dy005",
+      "el": "Dy",
+      "M": 0.005,
+      "C": 0.005,
+      "N": 0.5,
+      "H": 0.001,
+      "W": 0.067,
+      "D": null,
+      "Nderived": 0.014,
+      "reportedWaterN": 1.67,
+      "aqNom": 0,
+      "Naq": 0.501,
+      "Iproxy": 0.501,
+      "Mlo": 0.004399999999999999,
+      "Mhi": 0.005600000000000001,
+      "Clo": 0.0049,
+      "Chi": 0.0051,
+      "Dlo": 6.285714285714276,
+      "Dhi": null
+    },
+    {
+      "id": "1114Dy009",
+      "el": "Dy",
+      "M": 0.009,
+      "C": 0.009,
+      "N": 0.5,
+      "H": 0.001,
+      "W": 0.085,
+      "D": null,
+      "Nderived": 0.026,
+      "reportedWaterN": 1.69,
+      "aqNom": 0,
+      "Naq": 0.501,
+      "Iproxy": 0.501,
+      "Mlo": 0.00832,
+      "Mhi": 0.00968,
+      "Clo": 0.00882,
+      "Chi": 0.009179999999999999,
+      "Dlo": 9.674418604651166,
+      "Dhi": null
+    },
+    {
+      "id": "1114Dy014",
+      "el": "Dy",
+      "M": 0.014,
+      "C": 0.014,
+      "N": 0.5,
+      "H": 0.001,
+      "W": 0.107,
+      "D": null,
+      "Nderived": 0.041,
+      "reportedWaterN": 1.69,
+      "aqNom": 0,
+      "Naq": 0.501,
+      "Iproxy": 0.501,
+      "Mlo": 0.013219999999999999,
+      "Mhi": 0.014780000000000001,
+      "Clo": 0.01372,
+      "Chi": 0.014280000000000001,
+      "Dlo": 12.471698113207523,
+      "Dhi": null
+    },
+    {
+      "id": "1114Dy018",
+      "el": "Dy",
+      "M": 0.018,
+      "C": 0.018,
+      "N": 0.5,
+      "H": 0.001,
+      "W": 0.13,
+      "D": null,
+      "Nderived": 0.054,
+      "reportedWaterN": 1.74,
+      "aqNom": 0,
+      "Naq": 0.501,
+      "Iproxy": 0.501,
+      "Mlo": 0.01714,
+      "Mhi": 0.01886,
+      "Clo": 0.01764,
+      "Chi": 0.018359999999999998,
+      "Dlo": 14.049180327868864,
+      "Dhi": null
+    },
+    {
+      "id": "1216Tm005",
+      "el": "Tm",
+      "M": 0.005,
+      "C": 0.005,
+      "N": 0.5,
+      "H": 0.001,
+      "W": 0.068,
+      "D": null,
+      "Nderived": 0.015,
+      "reportedWaterN": 1.65,
+      "aqNom": 0,
+      "Naq": 0.501,
+      "Iproxy": 0.501,
+      "Mlo": 0.004399999999999999,
+      "Mhi": 0.005600000000000001,
+      "Clo": 0.0049,
+      "Chi": 0.0051,
+      "Dlo": 6.285714285714276,
+      "Dhi": null
+    },
+    {
+      "id": "1216Tm009",
+      "el": "Tm",
+      "M": 0.009,
+      "C": 0.009,
+      "N": 0.5,
+      "H": 0.001,
+      "W": 0.085,
+      "D": null,
+      "Nderived": 0.027,
+      "reportedWaterN": 1.64,
+      "aqNom": 0,
+      "Naq": 0.501,
+      "Iproxy": 0.501,
+      "Mlo": 0.00832,
+      "Mhi": 0.00968,
+      "Clo": 0.00882,
+      "Chi": 0.009179999999999999,
+      "Dlo": 9.674418604651166,
+      "Dhi": null
+    },
+    {
+      "id": "1216Tm012",
+      "el": "Tm",
+      "M": 0.012,
+      "C": 0.012,
+      "N": 0.5,
+      "H": 0.001,
+      "W": 0.099,
+      "D": null,
+      "Nderived": 0.036,
+      "reportedWaterN": 1.67,
+      "aqNom": 0,
+      "Naq": 0.501,
+      "Iproxy": 0.501,
+      "Mlo": 0.01126,
+      "Mhi": 0.012740000000000001,
+      "Clo": 0.01176,
+      "Chi": 0.012240000000000001,
+      "Dlo": 11.489795918367326,
+      "Dhi": null
+    },
+    {
+      "id": "1216Tm014",
+      "el": "Tm",
+      "M": 0.014,
+      "C": 0.014,
+      "N": 0.5,
+      "H": 0.001,
+      "W": 0.109,
+      "D": null,
+      "Nderived": 0.042,
+      "reportedWaterN": 1.7,
+      "aqNom": 0,
+      "Naq": 0.501,
+      "Iproxy": 0.501,
+      "Mlo": 0.013219999999999999,
+      "Mhi": 0.014780000000000001,
+      "Clo": 0.01372,
+      "Chi": 0.014280000000000001,
+      "Dlo": 12.471698113207523,
+      "Dhi": null
+    },
+    {
+      "id": "1216Tm016",
+      "el": "Tm",
+      "M": 0.016,
+      "C": 0.016,
+      "N": 0.5,
+      "H": 0.001,
+      "W": 0.119,
+      "D": null,
+      "Nderived": 0.048,
+      "reportedWaterN": 1.7,
+      "aqNom": 0,
+      "Naq": 0.501,
+      "Iproxy": 0.501,
+      "Mlo": 0.015179999999999999,
+      "Mhi": 0.01682,
+      "Clo": 0.01568,
+      "Chi": 0.01632,
+      "Dlo": 13.315789473684186,
+      "Dhi": null
+    }
+  ]
+}
