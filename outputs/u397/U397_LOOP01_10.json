@@ -1,0 +1,767 @@
+{
+  "loops": [
+    {
+      "loop": 1,
+      "name": "legacy D implied phase ratio",
+      "result": {
+        "range": [
+          0.9569328246812814,
+          2.6640549867058896
+        ],
+        "by_element": {
+          "La": [
+            1.1442232122929552,
+            2.6640549867058896
+          ],
+          "Pr": [
+            1.082452667216726,
+            1.6559790835282786
+          ],
+          "Sm": [
+            0.9569328246812814,
+            1.017958409799593
+          ],
+          "Gd": [
+            0.990546127523664,
+            1.0449778801414686
+          ],
+          "Dy": null,
+          "Tm": null
+        },
+        "rows": [
+          {
+            "id": "1121La005",
+            "el": "La",
+            "phi": 1.1442232122929552
+          },
+          {
+            "id": "1121La015",
+            "el": "La",
+            "phi": 1.2274459367338517
+          },
+          {
+            "id": "1107La04",
+            "el": "La",
+            "phi": 1.361192318989748
+          },
+          {
+            "id": "1107La09",
+            "el": "La",
+            "phi": 1.6147820503534451
+          },
+          {
+            "id": "1107La15",
+            "el": "La",
+            "phi": 1.9829687139877201
+          },
+          {
+            "id": "1107La28",
+            "el": "La",
+            "phi": 2.6640549867058896
+          },
+          {
+            "id": "1121Pr005",
+            "el": "Pr",
+            "phi": 1.1960852790706826
+          },
+          {
+            "id": "1121Pr015",
+            "el": "Pr",
+            "phi": 1.082452667216726
+          },
+          {
+            "id": "1107Pr03",
+            "el": "Pr",
+            "phi": 1.1316493815588433
+          },
+          {
+            "id": "1107Pr06",
+            "el": "Pr",
+            "phi": 1.2580780377477236
+          },
+          {
+            "id": "1107Pr09",
+            "el": "Pr",
+            "phi": 1.374947590211178
+          },
+          {
+            "id": "1107Pr14",
+            "el": "Pr",
+            "phi": 1.6559790835282786
+          },
+          {
+            "id": "1107Sm007",
+            "el": "Sm",
+            "phi": 0.9692528504145024
+          },
+          {
+            "id": "1107Sm014",
+            "el": "Sm",
+            "phi": 0.9625742340068474
+          },
+          {
+            "id": "1107Sm02",
+            "el": "Sm",
+            "phi": 0.9569328246812814
+          },
+          {
+            "id": "1114Sm027",
+            "el": "Sm",
+            "phi": 1.017958409799593
+          },
+          {
+            "id": "1109Gd005",
+            "el": "Gd",
+            "phi": 0.9947578169075293
+          },
+          {
+            "id": "1109Gd01",
+            "el": "Gd",
+            "phi": 0.9924482295931529
+          },
+          {
+            "id": "1109Gd015",
+            "el": "Gd",
+            "phi": 0.990546127523664
+          },
+          {
+            "id": "1114Gd019",
+            "el": "Gd",
+            "phi": 1.0449778801414686
+          }
+        ]
+      },
+      "decision": "test whether a common volume correction could explain discrepancies"
+    },
+    {
+      "loop": 2,
+      "name": "common volume adjustment",
+      "result": {
+        "nominal_relative_rmse": 0.1972585305632038,
+        "best": {
+          "phi": 1.1085331402043948,
+          "relative_rmse": 0.1768793089347819
+        },
+        "by_element": {
+          "La": {
+            "phi": 1.3815197204516017,
+            "relative_rmse": 0.20018753983861337
+          },
+          "Pr": {
+            "phi": 1.2239513535657005,
+            "relative_rmse": 0.11331965895352542
+          },
+          "Sm": {
+            "phi": 0.975152908912007,
+            "relative_rmse": 0.022890590276344148
+          },
+          "Gd": {
+            "phi": 1.0046491599066274,
+            "relative_rmse": 0.021824912636966138
+          }
+        }
+      },
+      "decision": "check transfer of volume adjustment across elements"
+    },
+    {
+      "loop": 3,
+      "name": "leave-element phase ratio correction",
+      "result": [
+        {
+          "element": "La",
+          "trained_phi": 1.057689811677449,
+          "relative_rmse": 0.2749531589946024
+        },
+        {
+          "element": "Pr",
+          "trained_phi": 1.071289114372632,
+          "relative_rmse": 0.15845819027071167
+        },
+        {
+          "element": "Sm",
+          "trained_phi": 1.1651434038440913,
+          "relative_rmse": 0.18797068643312007
+        },
+        {
+          "element": "Gd",
+          "trained_phi": 1.153281294343507,
+          "relative_rmse": 0.1483299749432046
+        }
+      ],
+      "decision": "avoid treating fitted volume ratios as actual volumes"
+    },
+    {
+      "loop": 4,
+      "name": "phase-volume uncertainty screen",
+      "result": [
+        {
+          "phi": 0.9,
+          "compatible": 4
+        },
+        {
+          "phi": 0.95,
+          "compatible": 6
+        },
+        {
+          "phi": 1,
+          "compatible": 10
+        },
+        {
+          "phi": 1.05,
+          "compatible": 9
+        },
+        {
+          "phi": 1.1,
+          "compatible": 6
+        }
+      ],
+      "decision": "vary nominal feed error as a separate nuisance"
+    },
+    {
+      "loop": 5,
+      "name": "feed sensitivity at equal nominal volume",
+      "result": [
+        {
+          "relative_feed_bound": 0,
+          "compatible": 9
+        },
+        {
+          "relative_feed_bound": 0.02,
+          "compatible": 10
+        },
+        {
+          "relative_feed_bound": 0.05,
+          "compatible": 11
+        },
+        {
+          "relative_feed_bound": 0.1,
+          "compatible": 12
+        },
+        {
+          "relative_feed_bound": 0.2,
+          "compatible": 15
+        }
+      ],
+      "decision": "estimate required feed correction rather than declare transcription wrong"
+    },
+    {
+      "loop": 6,
+      "name": "minimum nominal feed correction under measurement bounds",
+      "result": {
+        "range": [
+          -0.426346088607263,
+          0
+        ],
+        "rows": [
+          {
+            "id": "1121La005",
+            "el": "La",
+            "minimum_relative_feed_shift": 0
+          },
+          {
+            "id": "1121La015",
+            "el": "La",
+            "minimum_relative_feed_shift": -0.10570475560527648
+          },
+          {
+            "id": "1107La04",
+            "el": "La",
+            "minimum_relative_feed_shift": -0.18521762987615298
+          },
+          {
+            "id": "1107La09",
+            "el": "La",
+            "minimum_relative_feed_shift": -0.26525267955074383
+          },
+          {
+            "id": "1107La15",
+            "el": "La",
+            "minimum_relative_feed_shift": -0.34756610069519833
+          },
+          {
+            "id": "1107La28",
+            "el": "La",
+            "minimum_relative_feed_shift": -0.426346088607263
+          },
+          {
+            "id": "1121Pr005",
+            "el": "Pr",
+            "minimum_relative_feed_shift": -0.03157337115578063
+          },
+          {
+            "id": "1121Pr015",
+            "el": "Pr",
+            "minimum_relative_feed_shift": -0.013142648547705194
+          },
+          {
+            "id": "1107Pr03",
+            "el": "Pr",
+            "minimum_relative_feed_shift": -0.06271909240410134
+          },
+          {
+            "id": "1107Pr06",
+            "el": "Pr",
+            "minimum_relative_feed_shift": -0.14693093492039333
+          },
+          {
+            "id": "1107Pr09",
+            "el": "Pr",
+            "minimum_relative_feed_shift": -0.20196825571357213
+          },
+          {
+            "id": "1107Pr14",
+            "el": "Pr",
+            "minimum_relative_feed_shift": -0.2988709137525267
+          },
+          {
+            "id": "1107Sm007",
+            "el": "Sm",
+            "minimum_relative_feed_shift": 0
+          },
+          {
+            "id": "1107Sm014",
+            "el": "Sm",
+            "minimum_relative_feed_shift": 0
+          },
+          {
+            "id": "1107Sm02",
+            "el": "Sm",
+            "minimum_relative_feed_shift": 0
+          },
+          {
+            "id": "1114Sm027",
+            "el": "Sm",
+            "minimum_relative_feed_shift": 0
+          },
+          {
+            "id": "1109Gd005",
+            "el": "Gd",
+            "minimum_relative_feed_shift": 0
+          },
+          {
+            "id": "1109Gd01",
+            "el": "Gd",
+            "minimum_relative_feed_shift": 0
+          },
+          {
+            "id": "1109Gd015",
+            "el": "Gd",
+            "minimum_relative_feed_shift": 0
+          },
+          {
+            "id": "1114Gd019",
+            "el": "Gd",
+            "minimum_relative_feed_shift": 0
+          }
+        ]
+      },
+      "decision": "check alternative x-axis interpretation using initial vs equilibrium loading"
+    },
+    {
+      "loop": 7,
+      "name": "forward closure rather than inverse D comparison",
+      "result": {
+        "organic_relative_rmse": 0.30452068617503747,
+        "by_element": {
+          "La": 0.4855416843794315,
+          "Pr": 0.2688923756003275,
+          "Sm": 0.03233411955527493,
+          "Gd": 0.023194630114723655,
+          "Dy": null,
+          "Tm": null
+        }
+      },
+      "decision": "audit rounding-driven partial identification directly from measured M"
+    },
+    {
+      "loop": 8,
+      "name": "conservative D bounds with feed and phase ratio variation",
+      "result": {
+        "finite_upper": 9,
+        "unbounded": 20,
+        "rows": [
+          {
+            "id": "1121La005",
+            "el": "La",
+            "lower": 1.7091454272863562,
+            "upper": null
+          },
+          {
+            "id": "1121La015",
+            "el": "La",
+            "lower": 1.7179144385026732,
+            "upper": 6.028806584362141
+          },
+          {
+            "id": "1107La04",
+            "el": "La",
+            "lower": 1.25,
+            "upper": 2.4299065420560764
+          },
+          {
+            "id": "1107La09",
+            "el": "La",
+            "lower": 0.7890985169687655,
+            "upper": 1.1989115214921666
+          },
+          {
+            "id": "1107La15",
+            "el": "La",
+            "lower": 0.5418506015753484,
+            "upper": 0.7470854151796338
+          },
+          {
+            "id": "1107La28",
+            "el": "La",
+            "lower": 0.3364633642745569,
+            "upper": 0.4318936877076412
+          },
+          {
+            "id": "1121Pr005",
+            "el": "Pr",
+            "lower": 1.7091454272863562,
+            "upper": null
+          },
+          {
+            "id": "1121Pr015",
+            "el": "Pr",
+            "lower": 2.9694323144104797,
+            "upper": null
+          },
+          {
+            "id": "1107Pr03",
+            "el": "Pr",
+            "lower": 2.3901983179316786,
+            "upper": 10.999559665345688
+          },
+          {
+            "id": "1107Pr06",
+            "el": "Pr",
+            "lower": 1.6682394452878186,
+            "upper": 3.770991038023148
+          },
+          {
+            "id": "1107Pr09",
+            "el": "Pr",
+            "lower": 1.269404047713532,
+            "upper": 2.3048921956878288
+          },
+          {
+            "id": "1107Pr14",
+            "el": "Pr",
+            "lower": 0.8274102423911062,
+            "upper": 1.2503260586035998
+          },
+          {
+            "id": "1107Sm007",
+            "el": "Sm",
+            "lower": 4.86238532110091,
+            "upper": null
+          },
+          {
+            "id": "1107Sm014",
+            "el": "Sm",
+            "lower": 6.1746847267631875,
+            "upper": null
+          },
+          {
+            "id": "1107Sm02",
+            "el": "Sm",
+            "lower": 6.690017513134843,
+            "upper": null
+          },
+          {
+            "id": "1114Sm027",
+            "el": "Sm",
+            "lower": 4.324324324324325,
+            "upper": null
+          },
+          {
+            "id": "1109Gd005",
+            "el": "Gd",
+            "lower": 4.112149532710274,
+            "upper": null
+          },
+          {
+            "id": "1109Gd01",
+            "el": "Gd",
+            "lower": 5.58558558558558,
+            "upper": null
+          },
+          {
+            "id": "1109Gd015",
+            "el": "Gd",
+            "lower": 6.28318584070796,
+            "upper": null
+          },
+          {
+            "id": "1114Gd019",
+            "el": "Gd",
+            "lower": 4.674120534496864,
+            "upper": null
+          },
+          {
+            "id": "1114Dy005",
+            "el": "Dy",
+            "lower": 4.112149532710274,
+            "upper": null
+          },
+          {
+            "id": "1114Dy009",
+            "el": "Dy",
+            "lower": 5.381630012936609,
+            "upper": null
+          },
+          {
+            "id": "1114Dy014",
+            "el": "Dy",
+            "lower": 6.1746847267631875,
+            "upper": null
+          },
+          {
+            "id": "1114Dy018",
+            "el": "Dy",
+            "lower": 6.549484142147493,
+            "upper": null
+          },
+          {
+            "id": "1216Tm005",
+            "el": "Tm",
+            "lower": 4.112149532710274,
+            "upper": null
+          },
+          {
+            "id": "1216Tm009",
+            "el": "Tm",
+            "lower": 5.381630012936609,
+            "upper": null
+          },
+          {
+            "id": "1216Tm012",
+            "el": "Tm",
+            "lower": 5.9169732002101885,
+            "upper": null
+          },
+          {
+            "id": "1216Tm014",
+            "el": "Tm",
+            "lower": 6.1746847267631875,
+            "upper": null
+          },
+          {
+            "id": "1216Tm016",
+            "el": "Tm",
+            "lower": 6.380832282471615,
+            "upper": null
+          }
+        ]
+      },
+      "decision": "retain direct M as fit target"
+    },
+    {
+      "loop": 9,
+      "name": "nominal nitrate bounds under same nuisance assumptions",
+      "result": {
+        "range": [
+          0.46057099999999995,
+          0.6693640000000002
+        ],
+        "rows": [
+          {
+            "id": "1121La005",
+            "el": "La",
+            "lo": 0.501,
+            "hi": 0.507003
+          },
+          {
+            "id": "1121La015",
+            "el": "La",
+            "lo": 0.496832,
+            "hi": 0.508952
+          },
+          {
+            "id": "1107La04",
+            "el": "La",
+            "lo": 0.4831,
+            "hi": 0.5086
+          },
+          {
+            "id": "1107La09",
+            "el": "La",
+            "lo": 0.464553,
+            "hi": 0.513033
+          },
+          {
+            "id": "1107La15",
+            "el": "La",
+            "lo": 0.46057099999999995,
+            "hi": 0.532931
+          },
+          {
+            "id": "1107La28",
+            "el": "La",
+            "lo": 0.550024,
+            "hi": 0.6693640000000002
+          },
+          {
+            "id": "1121Pr005",
+            "el": "Pr",
+            "lo": 0.501,
+            "hi": 0.507003
+          },
+          {
+            "id": "1121Pr015",
+            "el": "Pr",
+            "lo": 0.491,
+            "hi": 0.503366
+          },
+          {
+            "id": "1107Pr03",
+            "el": "Pr",
+            "lo": 0.48781299999999994,
+            "hi": 0.509893
+          },
+          {
+            "id": "1107Pr06",
+            "el": "Pr",
+            "lo": 0.475479,
+            "hi": 0.514119
+          },
+          {
+            "id": "1107Pr09",
+            "el": "Pr",
+            "lo": 0.475997,
+            "hi": 0.529517
+          },
+          {
+            "id": "1107Pr14",
+            "el": "Pr",
+            "lo": 0.503515,
+            "hi": 0.5779150000000001
+          },
+          {
+            "id": "1107Sm007",
+            "el": "Sm",
+            "lo": 0.501,
+            "hi": 0.504924
+          },
+          {
+            "id": "1107Sm014",
+            "el": "Sm",
+            "lo": 0.501,
+            "hi": 0.507423
+          },
+          {
+            "id": "1107Sm02",
+            "el": "Sm",
+            "lo": 0.501,
+            "hi": 0.509565
+          },
+          {
+            "id": "1114Sm027",
+            "el": "Sm",
+            "lo": 0.501,
+            "hi": 0.51765
+          },
+          {
+            "id": "1109Gd005",
+            "el": "Gd",
+            "lo": 0.501,
+            "hi": 0.50421
+          },
+          {
+            "id": "1109Gd01",
+            "el": "Gd",
+            "lo": 0.501,
+            "hi": 0.505995
+          },
+          {
+            "id": "1109Gd015",
+            "el": "Gd",
+            "lo": 0.501,
+            "hi": 0.50778
+          },
+          {
+            "id": "1114Gd019",
+            "el": "Gd",
+            "lo": 0.501,
+            "hi": 0.512001
+          },
+          {
+            "id": "1114Dy005",
+            "el": "Dy",
+            "lo": 0.501,
+            "hi": 0.50421
+          },
+          {
+            "id": "1114Dy009",
+            "el": "Dy",
+            "lo": 0.501,
+            "hi": 0.505638
+          },
+          {
+            "id": "1114Dy014",
+            "el": "Dy",
+            "lo": 0.501,
+            "hi": 0.507423
+          },
+          {
+            "id": "1114Dy018",
+            "el": "Dy",
+            "lo": 0.501,
+            "hi": 0.508851
+          },
+          {
+            "id": "1216Tm005",
+            "el": "Tm",
+            "lo": 0.501,
+            "hi": 0.50421
+          },
+          {
+            "id": "1216Tm009",
+            "el": "Tm",
+            "lo": 0.501,
+            "hi": 0.505638
+          },
+          {
+            "id": "1216Tm012",
+            "el": "Tm",
+            "lo": 0.501,
+            "hi": 0.506709
+          },
+          {
+            "id": "1216Tm014",
+            "el": "Tm",
+            "lo": 0.501,
+            "hi": 0.507423
+          },
+          {
+            "id": "1216Tm016",
+            "el": "Tm",
+            "lo": 0.501,
+            "hi": 0.5081370000000001
+          }
+        ]
+      },
+      "decision": "screen whether phase ratio uncertainty alters water comparison"
+    },
+    {
+      "loop": 10,
+      "name": "common metal loading support with measurement envelopes",
+      "result": {
+        "central": [
+          0.007,
+          0.016
+        ],
+        "conservative_support": [
+          0.007640000000000001,
+          0.015179999999999999
+        ],
+        "contains_0_014": true
+      },
+      "decision": "proceed to forward fits and matched-loading water models; no reinstatement of legacy D"
+    }
+  ],
+  "source_rows": 29,
+  "legacy_pairs": 20
+}
