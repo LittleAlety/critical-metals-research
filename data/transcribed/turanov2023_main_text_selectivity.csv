@@ -1,0 +1,6 @@
+condition,aqueous_feed,TODGA_M,medium,IL_added_M,alpha_Lu_La,provenance
+fig7,4M_NH4NO3,0.01,DCE,0,31.6,section3.5
+fig7,4M_NH4NO3,0.01,DCE,0.01,174,section3.5
+fig6,3M_HNO3,0.01,neat_N1888_Tf2N,NA,144,section3.4
+fig10,3M_HNO3,0.01,DCE,0.1,2630,section3.5
+fig10,3M_HNO3,0.01,nonane_1.1M_TBP,0.1,320,section3.5
