@@ -80,3 +80,8 @@ jobs:
             node scripts/u397/u397_loop${range}.mjs > /tmp/u397-${range}.json
           done
           node scripts/u397/u397_verify_reproduction.mjs
+      - name: Validate U398 independent source response audits
+        run: |
+          node scripts/u398/u398_kajan_medium_response.mjs > /tmp/u398-kajan.json
+          node scripts/u398/u398_turanov_selectivity.mjs > /tmp/u398-turanov.json
+          node --input-type=module -e 'import fs from "node:fs"; import assert from "node:assert/strict"; const load=p=>JSON.parse(fs.readFileSync(p)); function check(a,b,p){if(typeof a==="number"){assert(Number.isFinite(a)&&typeof b==="number"&&Math.abs(a-b)<=1e-9*Math.max(1,Math.abs(b)),p);}else if(a!==null&&typeof a==="object"){assert.deepEqual(Object.keys(a).sort(),Object.keys(b).sort(),p);for(const k of Object.keys(a))check(a[k],b[k],p+"."+k);}else assert.equal(a,b,p);} const a=load("/tmp/u398-kajan.json"),b=load("/tmp/u398-turanov.json"); check(a,load("outputs/u398/U398_KAJAN_MEDIUM_RESPONSE.json"),"Kajan"); check(b,load("outputs/u398/U398_TURANOV_SELECTIVITY.json"),"Turanov"); assert.equal(a.source_count,23); assert.equal(a.steps.length,9); assert.equal(a.steps[2].result.polar_robust_positive,18); assert.equal(a.steps[2].result.alkane_zero_compatible,5); assert.equal(a.steps[5].result[1].leave_family.rmse,null); assert.equal(b.n_published_selectivities,5); assert(b.matched_fig7.ratio>5); console.log("U398 source-conditioned summary audits reproduced; no raw D claim");'
