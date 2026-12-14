@@ -1,0 +1,19 @@
+{
+  "n_published_selectivities": 5,
+  "matched_fig7": {
+    "base": 31.6,
+    "modified": 174,
+    "ratio": 5.506329113924051,
+    "log_double_difference": 1.7058981786216627,
+    "conditional_selectivity_free_energy_change_kJmol": -4.172113775057086,
+    "temperature_K_nominal": 294.15,
+    "synergy_ratio_reported_endpoints": 5.526315789473684,
+    "relative_discrepancy_vs_synergy_ratio": -0.003616636528028905
+  },
+  "fig10_and_neat": {
+    "DCE_to_neat": 18.26388888888889,
+    "nonane_TBP_to_neat": 2.2222222222222223,
+    "scope": "cross-medium descriptive only; distinct mechanisms, no identical-species transfer energy"
+  },
+  "scope": "published main-text summaries, no raw D or uncertainty; matched nominal feed and total TODGA only; different organic compositions/activities; conditional -RT ln alpha not standard-state species transfer energy; synergy comparison is internal arithmetic consistency, not independent validation"
+}
