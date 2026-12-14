@@ -1,0 +1,612 @@
+{
+  "steps": [
+    {
+      "step": 1,
+      "name": "independent source scope",
+      "result": {
+        "diluents": 23,
+        "metal_diluent_pairs": 46,
+        "families": {
+          "primary_alcohol": 6,
+          "secondary_alcohol": 6,
+          "ketone": 6,
+          "alkane": 5
+        },
+        "scope": "published regressions and apparent constants, not raw D; 298 K, initial 4 M HNO3, 0.001–0.005 M alkane vs 0.005–0.040 M polar TODGA"
+      },
+      "decision": "compare slope differences, not absolute formation constants"
+    },
+    {
+      "step": 2,
+      "name": "metal-by-medium response interaction",
+      "result": [
+        {
+          "family": "primary_alcohol",
+          "n": 6,
+          "Eu_mean": 2.7750000000000004,
+          "Am_mean": 2.3066666666666666,
+          "difference_mean": 0.46833333333333343,
+          "difference_range": [
+            0.4200000000000004,
+            0.5299999999999998
+          ],
+          "positive_rectangle": 6,
+          "zero_compatible": 0
+        },
+        {
+          "family": "secondary_alcohol",
+          "n": 6,
+          "Eu_mean": 2.813333333333333,
+          "Am_mean": 2.46,
+          "difference_mean": 0.3533333333333333,
+          "difference_range": [
+            0.29000000000000004,
+            0.3799999999999999
+          ],
+          "positive_rectangle": 6,
+          "zero_compatible": 0
+        },
+        {
+          "family": "ketone",
+          "n": 6,
+          "Eu_mean": 2.9299999999999997,
+          "Am_mean": 2.4499999999999997,
+          "difference_mean": 0.48,
+          "difference_range": [
+            0.43999999999999995,
+            0.5
+          ],
+          "positive_rectangle": 6,
+          "zero_compatible": 0
+        },
+        {
+          "family": "alkane",
+          "n": 5,
+          "Eu_mean": 3.5200000000000005,
+          "Am_mean": 3.5,
+          "difference_mean": 0.020000000000000018,
+          "difference_range": [
+            0,
+            0.10000000000000009
+          ],
+          "positive_rectangle": 0,
+          "zero_compatible": 5
+        }
+      ],
+      "decision": "test universal equal ligand response as necessary condition for common additive medium offset"
+    },
+    {
+      "step": 3,
+      "name": "common shift hypothesis",
+      "result": {
+        "polar_robust_positive": 18,
+        "polar_n": 18,
+        "alkane_zero_compatible": 5,
+        "alkane_n": 5,
+        "all_difference_intersection": [
+          0.4999999999999998,
+          0.1
+        ],
+        "interpretation": "reported slope-error rectangles are arithmetic sensitivity bounds, not simultaneous CIs; shared errors unknown"
+      },
+      "decision": "compare changes in metal contrast over a concentration interval to eliminate intercepts"
+    },
+    {
+      "step": 4,
+      "name": "intercept-free selectivity response",
+      "result": [
+        {
+          "family": "primary_alcohol",
+          "factor_range": [
+            2.394957409237859,
+            3.010493494822133
+          ],
+          "lower_bound_min": 2.27363394647203
+        },
+        {
+          "family": "secondary_alcohol",
+          "factor_range": [
+            1.8276629004588012,
+            2.203810231753221
+          ],
+          "lower_bound_min": 1.6132835184442527
+        },
+        {
+          "family": "ketone",
+          "factor_range": [
+            2.4966610978032233,
+            2.82842712474619
+          ],
+          "lower_bound_min": 1.8660659830736146
+        },
+        {
+          "family": "alkane",
+          "factor_range": [
+            1,
+            1.1746189430880192
+          ],
+          "lower_bound_min": 0.7247796636776955
+        }
+      ],
+      "decision": "evaluate apparent constants at common reference ligand concentration, not compare raw lnK alone"
+    },
+    {
+      "step": 5,
+      "name": "conditional common ligand reference",
+      "result": {
+        "L_M": 0.005,
+        "groups": [
+          {
+            "family": "primary_alcohol",
+            "lnK_gap_range": [
+              3.6000000000000005,
+              3.8999999999999995
+            ],
+            "model_ln_alpha_range": [
+              1.0918917957295413,
+              1.4157571850533848
+            ],
+            "model_alpha_range": [
+              2.9799061172113266,
+              4.119604588346607
+            ]
+          },
+          {
+            "family": "secondary_alcohol",
+            "lnK_gap_range": [
+              3.3999999999999995,
+              3.6000000000000005
+            ],
+            "model_ln_alpha_range": [
+              1.492605748042707,
+              1.8634879637010697
+            ],
+            "model_alpha_range": [
+              4.448672548828422,
+              6.446181652823736
+            ]
+          },
+          {
+            "family": "ketone",
+            "lnK_gap_range": [
+              3.6999999999999993,
+              4.2
+            ],
+            "model_ln_alpha_range": [
+              1.1508413167259817,
+              1.550841316725982
+            ],
+            "model_alpha_range": [
+              3.1608510682283955,
+              4.715435689148914
+            ]
+          },
+          {
+            "family": "alkane",
+            "lnK_gap_range": [
+              2.3999999999999986,
+              3.1000000000000014
+            ],
+            "model_ln_alpha_range": [
+              2.070168263345194,
+              3.1000000000000014
+            ],
+            "model_alpha_range": [
+              7.926156687289648,
+              22.197951281441664
+            ]
+          }
+        ],
+        "scope": "D formula uses apparent K and slope from source, assuming common nitrate factor cancels between metals; concentration standard 1 M. 0.005 M is shared range endpoint, not measured paired D or transfer free energy."
+      },
+      "decision": "separate within-family interpolation and out-of-family generalization"
+    },
+    {
+      "step": 6,
+      "name": "transfer test for differential slopes",
+      "result": [
+        {
+          "name": "constant",
+          "leave_diluent": {
+            "rmse": 0.18930822302738232,
+            "n_predicted": 23,
+            "rank_deficient": []
+          },
+          "leave_family": {
+            "rmse": 0.23367795266849153,
+            "n_predicted": 23,
+            "rank_deficient": []
+          }
+        },
+        {
+          "name": "polarity",
+          "leave_diluent": {
+            "rmse": 0.06511230187124527,
+            "n_predicted": 23,
+            "rank_deficient": []
+          },
+          "leave_family": {
+            "rmse": null,
+            "n_predicted": 18,
+            "rank_deficient": [
+              "alkane"
+            ]
+          }
+        },
+        {
+          "name": "polarity_carbon",
+          "leave_diluent": {
+            "rmse": 0.06838206072434648,
+            "n_predicted": 23,
+            "rank_deficient": []
+          },
+          "leave_family": {
+            "rmse": null,
+            "n_predicted": 18,
+            "rank_deficient": [
+              "alkane"
+            ]
+          }
+        },
+        {
+          "name": "family",
+          "leave_diluent": {
+            "rmse": 0.04011071633887119,
+            "n_predicted": 23,
+            "rank_deficient": []
+          },
+          "leave_family": {
+            "rmse": null,
+            "n_predicted": 0,
+            "rank_deficient": [
+              "primary_alcohol",
+              "secondary_alcohol",
+              "ketone",
+              "alkane"
+            ]
+          }
+        }
+      ],
+      "decision": "held-family failure cannot be hidden by fitting family offsets; unknown polar/alkane category has no training support"
+    },
+    {
+      "step": 7,
+      "name": "matched chain-length isomer contrasts",
+      "result": {
+        "pairs": [
+          {
+            "carbon": "5",
+            "primary_minus_secondary": 0.08999999999999986,
+            "rectangle": [
+              0.009999999999999856,
+              0.16999999999999987
+            ]
+          },
+          {
+            "carbon": "6",
+            "primary_minus_secondary": 0.08000000000000052,
+            "rectangle": [
+              0.010000000000000515,
+              0.15000000000000052
+            ]
+          },
+          {
+            "carbon": "7",
+            "primary_minus_secondary": 0.0600000000000005,
+            "rectangle": [
+              -0.014999999999999507,
+              0.1350000000000005
+            ]
+          },
+          {
+            "carbon": "8",
+            "primary_minus_secondary": 0.13000000000000034,
+            "rectangle": [
+              0.05500000000000034,
+              0.20500000000000035
+            ]
+          },
+          {
+            "carbon": "9",
+            "primary_minus_secondary": 0.08999999999999986,
+            "rectangle": [
+              -0.010000000000000148,
+              0.18999999999999986
+            ]
+          },
+          {
+            "carbon": "10",
+            "primary_minus_secondary": 0.23999999999999977,
+            "rectangle": [
+              0.14999999999999977,
+              0.3299999999999998
+            ]
+          }
+        ],
+        "mean": 0.11500000000000014,
+        "robust_positive": 4
+      },
+      "decision": "examine whether temperature response is also metal-specific"
+    },
+    {
+      "step": 8,
+      "name": "enthalpy difference sensitivity",
+      "result": [
+        {
+          "family": "primary_alcohol",
+          "deltaH_range_kJmol": [
+            -11.899999999999999,
+            -8.700000000000003
+          ],
+          "deltaH_mean": -10.433333333333334,
+          "conditional_lnK_ratio_change_288_to_308_range": [
+            -0.32270044756376615,
+            -0.23592385662224935
+          ]
+        },
+        {
+          "family": "secondary_alcohol",
+          "deltaH_range_kJmol": [
+            -17.7,
+            -11.299999999999997
+          ],
+          "deltaH_mean": -13.283333333333333,
+          "conditional_lnK_ratio_change_288_to_308_range": [
+            -0.47998301864526566,
+            -0.3064298367622317
+          ]
+        },
+        {
+          "family": "ketone",
+          "deltaH_range_kJmol": [
+            -11.7,
+            -9.2
+          ],
+          "deltaH_mean": -10.666666666666666,
+          "conditional_lnK_ratio_change_288_to_308_range": [
+            -0.31727691062992136,
+            -0.2494826989568613
+          ]
+        },
+        {
+          "family": "alkane",
+          "deltaH_range_kJmol": [
+            -9.700000000000003,
+            -5.6000000000000085
+          ],
+          "deltaH_mean": -7.44,
+          "conditional_lnK_ratio_change_288_to_308_range": [
+            -0.26304154129147334,
+            -0.1518590341476549
+          ]
+        }
+      ],
+      "decision": "derived van't Hoff change conditional on published apparent enthalpy and constant architecture; not independent validation"
+    },
+    {
+      "step": 9,
+      "name": "cross-medium thermodynamic gate",
+      "result": {
+        "source": "Kajan2021",
+        "new_diluent_pairs": 23,
+        "shared_medium_intercept_only": "INSUFFICIENT_FOR_DIFFERENTIAL_LIGAND_SLOPES",
+        "water_activity": "NOT_MEASURED",
+        "transfer_free_energy": "NOT_ISOLATED",
+        "old_Baldwin_D": "QUARANTINED",
+        "Nobley_SI": "BLOCKED",
+        "scope": "independent literature supports medium-dependent response structure, but no common calibrated activity map"
+      },
+      "decision": "next recover independent acid/water calibration and raw D at matched conditions"
+    }
+  ],
+  "rows": [
+    {
+      "diluent": "1-Pentanol",
+      "family": "primary_alcohol",
+      "ln_alpha_model": 1.4157571850533848,
+      "lnK_gap": 3.8,
+      "delta_slope": 0.44999999999999973,
+      "source_reference_L": 0.02,
+      "deltaH_kJmol": -10.199999999999996
+    },
+    {
+      "diluent": "1-Hexanol",
+      "family": "primary_alcohol",
+      "ln_alpha_model": 1.2627740113879002,
+      "lnK_gap": 3.6999999999999993,
+      "delta_slope": 0.4600000000000004,
+      "source_reference_L": 0.02,
+      "deltaH_kJmol": -9.899999999999999
+    },
+    {
+      "diluent": "1-Heptanol",
+      "family": "primary_alcohol",
+      "ln_alpha_model": 1.3747067060498233,
+      "lnK_gap": 3.6000000000000005,
+      "delta_slope": 0.4200000000000004,
+      "source_reference_L": 0.02,
+      "deltaH_kJmol": -10.800000000000004
+    },
+    {
+      "diluent": "1-Octanol",
+      "family": "primary_alcohol",
+      "ln_alpha_model": 1.20382449039146,
+      "lnK_gap": 3.799999999999999,
+      "delta_slope": 0.4900000000000002,
+      "source_reference_L": 0.02,
+      "deltaH_kJmol": -11.899999999999999
+    },
+    {
+      "diluent": "1-Nonanol",
+      "family": "primary_alcohol",
+      "ln_alpha_model": 1.3627740113879043,
+      "lnK_gap": 3.8000000000000007,
+      "delta_slope": 0.45999999999999996,
+      "source_reference_L": 0.02,
+      "deltaH_kJmol": -11.100000000000001
+    },
+    {
+      "diluent": "1-Decanol",
+      "family": "primary_alcohol",
+      "ln_alpha_model": 1.0918917957295413,
+      "lnK_gap": 3.8999999999999995,
+      "delta_slope": 0.5299999999999998,
+      "source_reference_L": 0.02,
+      "deltaH_kJmol": -8.700000000000003
+    },
+    {
+      "diluent": "2-Pentanol",
+      "family": "secondary_alcohol",
+      "ln_alpha_model": 1.5926057480427076,
+      "lnK_gap": 3.5,
+      "delta_slope": 0.3599999999999999,
+      "source_reference_L": 0.02,
+      "deltaH_kJmol": -11.299999999999997
+    },
+    {
+      "diluent": "2-Hexanol",
+      "family": "secondary_alcohol",
+      "ln_alpha_model": 1.5866394007117472,
+      "lnK_gap": 3.6000000000000005,
+      "delta_slope": 0.3799999999999999,
+      "source_reference_L": 0.02,
+      "deltaH_kJmol": -13.3
+    },
+    {
+      "diluent": "2-Heptanol",
+      "family": "secondary_alcohol",
+      "ln_alpha_model": 1.492605748042707,
+      "lnK_gap": 3.3999999999999995,
+      "delta_slope": 0.3599999999999999,
+      "source_reference_L": 0.02,
+      "deltaH_kJmol": -12.599999999999998
+    },
+    {
+      "diluent": "2-Octanol",
+      "family": "secondary_alcohol",
+      "ln_alpha_model": 1.5926057480427076,
+      "lnK_gap": 3.5,
+      "delta_slope": 0.3599999999999999,
+      "source_reference_L": 0.02,
+      "deltaH_kJmol": -12.599999999999998
+    },
+    {
+      "diluent": "2-Nonanol",
+      "family": "secondary_alcohol",
+      "ln_alpha_model": 1.539622574377226,
+      "lnK_gap": 3.5,
+      "delta_slope": 0.3700000000000001,
+      "source_reference_L": 0.02,
+      "deltaH_kJmol": -12.2
+    },
+    {
+      "diluent": "2-Decanol",
+      "family": "secondary_alcohol",
+      "ln_alpha_model": 1.8634879637010697,
+      "lnK_gap": 3.4000000000000004,
+      "delta_slope": 0.29000000000000004,
+      "source_reference_L": 0.02,
+      "deltaH_kJmol": -17.7
+    },
+    {
+      "diluent": "2-Pentanone",
+      "family": "ketone",
+      "ln_alpha_model": 1.3687403587188656,
+      "lnK_gap": 3.700000000000001,
+      "delta_slope": 0.43999999999999995,
+      "source_reference_L": 0.02,
+      "deltaH_kJmol": -10.5
+    },
+    {
+      "diluent": "2-Hexanone",
+      "family": "ketone",
+      "ln_alpha_model": 1.3687403587188638,
+      "lnK_gap": 3.6999999999999993,
+      "delta_slope": 0.43999999999999995,
+      "source_reference_L": 0.02,
+      "deltaH_kJmol": -11.7
+    },
+    {
+      "diluent": "2-Heptanone",
+      "family": "ketone",
+      "ln_alpha_model": 1.2508413167259813,
+      "lnK_gap": 3.8999999999999995,
+      "delta_slope": 0.5,
+      "source_reference_L": 0.02,
+      "deltaH_kJmol": -11.3
+    },
+    {
+      "diluent": "2-Octanone",
+      "family": "ketone",
+      "ln_alpha_model": 1.1508413167259817,
+      "lnK_gap": 3.8,
+      "delta_slope": 0.5,
+      "source_reference_L": 0.02,
+      "deltaH_kJmol": -9.900000000000002
+    },
+    {
+      "diluent": "2-Nonanone",
+      "family": "ketone",
+      "ln_alpha_model": 1.1508413167259817,
+      "lnK_gap": 3.8,
+      "delta_slope": 0.5,
+      "source_reference_L": 0.02,
+      "deltaH_kJmol": -11.399999999999999
+    },
+    {
+      "diluent": "2-Decanone",
+      "family": "ketone",
+      "ln_alpha_model": 1.550841316725982,
+      "lnK_gap": 4.2,
+      "delta_slope": 0.5,
+      "source_reference_L": 0.02,
+      "deltaH_kJmol": -9.2
+    },
+    {
+      "diluent": "Hexane",
+      "family": "alkane",
+      "ln_alpha_model": 2.6999999999999993,
+      "lnK_gap": 2.6999999999999993,
+      "delta_slope": 0,
+      "source_reference_L": 0.002,
+      "deltaH_kJmol": -5.6000000000000085
+    },
+    {
+      "diluent": "Heptane",
+      "family": "alkane",
+      "ln_alpha_model": 2.8999999999999986,
+      "lnK_gap": 2.8999999999999986,
+      "delta_slope": 0,
+      "source_reference_L": 0.002,
+      "deltaH_kJmol": -9.700000000000003
+    },
+    {
+      "diluent": "Octane",
+      "family": "alkane",
+      "ln_alpha_model": 2.3999999999999986,
+      "lnK_gap": 2.3999999999999986,
+      "delta_slope": 0,
+      "source_reference_L": 0.002,
+      "deltaH_kJmol": -8.299999999999997
+    },
+    {
+      "diluent": "Nonane",
+      "family": "alkane",
+      "ln_alpha_model": 2.070168263345194,
+      "lnK_gap": 2.599999999999998,
+      "delta_slope": 0.10000000000000009,
+      "source_reference_L": 0.002,
+      "deltaH_kJmol": -5.700000000000003
+    },
+    {
+      "diluent": "Decane",
+      "family": "alkane",
+      "ln_alpha_model": 3.1000000000000014,
+      "lnK_gap": 3.1000000000000014,
+      "delta_slope": 0,
+      "source_reference_L": 0.002,
+      "deltaH_kJmol": -7.8999999999999915
+    }
+  ],
+  "source_count": 23
+}
