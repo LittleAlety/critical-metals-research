@@ -27,7 +27,30 @@ if blob is None:
     except Exception as e:
         attempts.append({"route":"PMC","status":"BLOCKED","error":str(e)[:250]});blob=None
 if blob is None:
-    print("U403_D16_RESULT="+json.dumps({"status":"BLOCKED","attempts":attempts}));raise SystemExit(0)
+    def observed_brackets():
+    groups=collections.defaultdict(list)
+    for r in rows:
+        k=(r["fp"],r["ref"],r["lig"],r["T"],r["ra"],r["rb"],r["sol"])
+        groups[k].append(r)
+    out=[]
+    eps=__import__("math").log10(1.1)
+    for key,rs in groups.items():
+        fp,ref,lig,T,ra,rb,sol=key
+        for a,b,label in pairs:
+            d=collections.defaultdict(lambda:collections.defaultdict(list))
+            for r in rs:
+                if r["acid"] is None: continue
+                d[round(float(r["acid"]),3)][r["el"]].append(r["D"])
+            obs={x:statistics.mean(p[a])-statistics.mean(p[b]) for x,p in d.items() if a in p and b in p}
+            points=sorted(obs)
+            for x,y in zip(points,points[1:]):
+                dx,dy=obs[x],obs[y]
+                if abs(dx)<=eps or abs(dy)<=eps or dx*dy>=0: continue
+                rt=.008314462618*float(T)
+                # interpolation is descriptive only; no independent prediction, activity or monotonicity.
+                out.append({"reference":ref,"fingerprint_id":hashlib.sha256(repr(fp).encode()).hexdigest()[:16],"pair":label,"ligand_mM":lig,"T_K":T,"solvent_blend_ratio":[ra,rb],"nominal_acid_M_bracket":[x,y],"log10_alpha":[dx,dy],"g_kJmol":[-rt*__import__("math").log(10)*dx,-rt*__import__("math").log(10)*dy],"nominal_linear_interpolation_M":x+(y-x)*(-dx)/(dy-dx),"status":"RETROSPECTIVE_OBSERVED_BRACKET_ONLY"})
+    return out
+print("U403_D16_RESULT="+json.dumps({"status":"BLOCKED","attempts":attempts}));raise SystemExit(0)
 wb=openpyxl.load_workbook(io.BytesIO(blob),read_only=True,data_only=True)
 rows=[]; headers=None
 for sheet in ["training set","validation set"]:
@@ -66,4 +89,4 @@ def audit(mode,eps):
                 tot+=1;flips+=(dx>0)!=(dy>0)
         out.append({"pair":label,"groups":usable,"comparisons":tot,"flips":flips,"source_refs":len(refs)})
     return out
-print("U403_D16_RESULT="+json.dumps({"status":"RECOVERED_DESCRIPTIVE","attempts":attempts,"sha256":hashlib.sha256(blob).hexdigest(),"bytes":len(blob),"rows":len(rows),"references":len(set(r["ref"] for r in rows)),"solvent_headers":[headers[i] for i in sol],"legacy":audit("legacy",.02),"reference_condition_matched":audit("matched",.02),"matched_practical_threshold":audit("matched",__import__("math").log10(1.1)),"scope":"Fingerprint/reference/recorded condition matching only; actual acid chemistry, O/A, activities, molecular identity and equilibrium uncertainty not independently certified. No source-family blind use."},ensure_ascii=True))
+print("U403_D16_RESULT="+json.dumps({"status":"RECOVERED_DESCRIPTIVE","attempts":attempts,"sha256":hashlib.sha256(blob).hexdigest(),"bytes":len(blob),"rows":len(rows),"references":len(set(r["ref"] for r in rows)),"solvent_headers":[headers[i] for i in sol],"legacy":audit("legacy",.02),"reference_condition_matched":audit("matched",.02),"matched_practical_threshold":audit("matched",__import__("math").log10(1.1)),"observed_brackets":observed_brackets(),"scope":"Fingerprint/reference/recorded condition matching only; actual acid chemistry, O/A, activities, molecular identity and equilibrium uncertainty not independently certified. No source-family blind use."},ensure_ascii=True))
