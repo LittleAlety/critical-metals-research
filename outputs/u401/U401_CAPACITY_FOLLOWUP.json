@@ -1,0 +1,38 @@
+{
+  "water": {
+    "three_site_violations_even_with_illustrative_bounds": 22,
+    "ids": [
+      "1121La015",
+      "1121Pr015",
+      "1107Pr03",
+      "1107Pr06",
+      "1107Pr09",
+      "1107Sm007",
+      "1107Sm014",
+      "1107Sm02",
+      "1114Sm027",
+      "1109Gd005",
+      "1109Gd01",
+      "1109Gd015",
+      "1114Gd019",
+      "1114Dy005",
+      "1114Dy009",
+      "1114Dy014",
+      "1114Dy018",
+      "1216Tm005",
+      "1216Tm009",
+      "1216Tm012",
+      "1216Tm014",
+      "1216Tm016"
+    ],
+    "source_informed_fixed_Gd_plateau_loeo": 0.008872107900943683,
+    "scope": "fixed Gd breakpoint informed by original source, not selected blind; same W data; assumed baseline [0.045,0.047], M and W sensitivity not confidence interval"
+  },
+  "acid": {
+    "minimum_Pq_coefficient_required_if_max_two_bound_exact": 0.0016893306687142148,
+    "minimum_after_reported_error_subtraction": 0.0015604576592581822,
+    "fit_P": 0.0007454467692450823,
+    "rows_exceeding_max_two_plus_fitted_free": 6,
+    "scope": "necessary capacity bound only, conditional on q model; no direct blank measurement"
+  }
+}
