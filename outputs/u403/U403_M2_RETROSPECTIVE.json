@@ -1,0 +1,1941 @@
+{
+  "classification": "M2_RETROSPECTIVE_CONDITIONAL_NOT_VALIDATED",
+  "U040": {
+    "n": 14,
+    "identity": "VERIFIED file uses visual assignment; FINAL retains conflict; no new image inspection",
+    "observed_pairs": [
+      {
+        "pair": "Nd/Dy",
+        "D_A": 0.8659,
+        "D_B": 1.1541,
+        "g": 0.7122208891671123,
+        "duplicate_alternative_g": 0.7122208891671123,
+        "illustrative_digitization_halfwidth": 0.11678587441971897,
+        "direction_digitization_only": "B",
+        "scope": "digitization-only sensitivity, not source measurement interval; provisional 298.15 K"
+      },
+      {
+        "pair": "La/Lu",
+        "D_A": 0.1056,
+        "D_B": 0.5941,
+        "g": 4.282123808574666,
+        "duplicate_alternative_g": 4.282123808574666,
+        "illustrative_digitization_halfwidth": 0.11678587441971897,
+        "direction_digitization_only": "B",
+        "scope": "digitization-only sensitivity, not source measurement interval; provisional 298.15 K"
+      },
+      {
+        "pair": "Nd/Sm",
+        "D_A": 0.8659,
+        "D_B": 1.1362,
+        "g": 0.673471175723844,
+        "duplicate_alternative_g": 0.673471175723844,
+        "illustrative_digitization_halfwidth": 0.11678587441971897,
+        "direction_digitization_only": "B",
+        "scope": "digitization-only sensitivity, not source measurement interval; provisional 298.15 K"
+      },
+      {
+        "pair": "Eu/Gd",
+        "D_A": 1.2098,
+        "D_B": 0.9711,
+        "g": -0.5448273724916378,
+        "duplicate_alternative_g": -0.2724162499463494,
+        "illustrative_digitization_halfwidth": 0.11678587441971897,
+        "direction_digitization_only": "A",
+        "scope": "digitization-only sensitivity, not source measurement interval; provisional 298.15 K"
+      }
+    ],
+    "all_DGaps": [
+      {
+        "A": "La",
+        "B": "Ce",
+        "g": 3.527032355708257
+      },
+      {
+        "A": "La",
+        "B": "Pr",
+        "g": 4.624538720368829
+      },
+      {
+        "A": "La",
+        "B": "Nd",
+        "g": 5.216000896168293
+      },
+      {
+        "A": "La",
+        "B": "Sm",
+        "g": 5.889472071892135
+      },
+      {
+        "A": "La",
+        "B": "Eu",
+        "g": 6.045065534090297
+      },
+      {
+        "A": "La",
+        "B": "Gd",
+        "g": 5.500238161598659
+      },
+      {
+        "A": "La",
+        "B": "Tb",
+        "g": 5.753137675945747
+      },
+      {
+        "A": "La",
+        "B": "Dy",
+        "g": 5.9282217853354044
+      },
+      {
+        "A": "La",
+        "B": "Ho",
+        "g": 5.885541724329441
+      },
+      {
+        "A": "La",
+        "B": "Er",
+        "g": 5.694828537682754
+      },
+      {
+        "A": "La",
+        "B": "Tm",
+        "g": 5.231696871777115
+      },
+      {
+        "A": "La",
+        "B": "Yb",
+        "g": 4.772322035521174
+      },
+      {
+        "A": "La",
+        "B": "Lu",
+        "g": 4.282123808574666
+      },
+      {
+        "A": "Ce",
+        "B": "Pr",
+        "g": 1.0975063646605725
+      },
+      {
+        "A": "Ce",
+        "B": "Nd",
+        "g": 1.688968540460035
+      },
+      {
+        "A": "Ce",
+        "B": "Sm",
+        "g": 2.362439716183879
+      },
+      {
+        "A": "Ce",
+        "B": "Eu",
+        "g": 2.5180331783820398
+      },
+      {
+        "A": "Ce",
+        "B": "Gd",
+        "g": 1.9732058058904023
+      },
+      {
+        "A": "Ce",
+        "B": "Tb",
+        "g": 2.22610532023749
+      },
+      {
+        "A": "Ce",
+        "B": "Dy",
+        "g": 2.4011894296271477
+      },
+      {
+        "A": "Ce",
+        "B": "Ho",
+        "g": 2.358509368621184
+      },
+      {
+        "A": "Ce",
+        "B": "Er",
+        "g": 2.1677961819744964
+      },
+      {
+        "A": "Ce",
+        "B": "Tm",
+        "g": 1.7046645160688583
+      },
+      {
+        "A": "Ce",
+        "B": "Yb",
+        "g": 1.245289679812917
+      },
+      {
+        "A": "Ce",
+        "B": "Lu",
+        "g": 0.7550914528664094
+      },
+      {
+        "A": "Pr",
+        "B": "Nd",
+        "g": 0.5914621757994629
+      },
+      {
+        "A": "Pr",
+        "B": "Sm",
+        "g": 1.264933351523307
+      },
+      {
+        "A": "Pr",
+        "B": "Eu",
+        "g": 1.4205268137214675
+      },
+      {
+        "A": "Pr",
+        "B": "Gd",
+        "g": 0.8756994412298296
+      },
+      {
+        "A": "Pr",
+        "B": "Tb",
+        "g": 1.1285989555769178
+      },
+      {
+        "A": "Pr",
+        "B": "Dy",
+        "g": 1.3036830649665752
+      },
+      {
+        "A": "Pr",
+        "B": "Ho",
+        "g": 1.261003003960612
+      },
+      {
+        "A": "Pr",
+        "B": "Er",
+        "g": 1.0702898173139241
+      },
+      {
+        "A": "Pr",
+        "B": "Tm",
+        "g": 0.6071581514082859
+      },
+      {
+        "A": "Pr",
+        "B": "Yb",
+        "g": 0.14778331515234452
+      },
+      {
+        "A": "Pr",
+        "B": "Lu",
+        "g": -0.3424149117941629
+      },
+      {
+        "A": "Nd",
+        "B": "Sm",
+        "g": 0.673471175723844
+      },
+      {
+        "A": "Nd",
+        "B": "Eu",
+        "g": 0.8290646379220046
+      },
+      {
+        "A": "Nd",
+        "B": "Gd",
+        "g": 0.284237265430367
+      },
+      {
+        "A": "Nd",
+        "B": "Tb",
+        "g": 0.537136779777455
+      },
+      {
+        "A": "Nd",
+        "B": "Dy",
+        "g": 0.7122208891671123
+      },
+      {
+        "A": "Nd",
+        "B": "Ho",
+        "g": 0.6695408281611488
+      },
+      {
+        "A": "Nd",
+        "B": "Er",
+        "g": 0.4788276415144611
+      },
+      {
+        "A": "Nd",
+        "B": "Tm",
+        "g": 0.015695975608822934
+      },
+      {
+        "A": "Nd",
+        "B": "Yb",
+        "g": -0.44367886064711815
+      },
+      {
+        "A": "Nd",
+        "B": "Lu",
+        "g": -0.9338770875936259
+      },
+      {
+        "A": "Sm",
+        "B": "Eu",
+        "g": 0.15559346219816064
+      },
+      {
+        "A": "Sm",
+        "B": "Gd",
+        "g": -0.3892339102934769
+      },
+      {
+        "A": "Sm",
+        "B": "Tb",
+        "g": -0.13633439594638908
+      },
+      {
+        "A": "Sm",
+        "B": "Dy",
+        "g": 0.038749713443268524
+      },
+      {
+        "A": "Sm",
+        "B": "Ho",
+        "g": -0.003930347562695258
+      },
+      {
+        "A": "Sm",
+        "B": "Er",
+        "g": -0.19464353420938266
+      },
+      {
+        "A": "Sm",
+        "B": "Tm",
+        "g": -0.6577752001150211
+      },
+      {
+        "A": "Sm",
+        "B": "Yb",
+        "g": -1.117150036370962
+      },
+      {
+        "A": "Sm",
+        "B": "Lu",
+        "g": -1.6073482633174694
+      },
+      {
+        "A": "Eu",
+        "B": "Gd",
+        "g": -0.5448273724916378
+      },
+      {
+        "A": "Eu",
+        "B": "Tb",
+        "g": -0.29192785814454986
+      },
+      {
+        "A": "Eu",
+        "B": "Dy",
+        "g": -0.1168437487548922
+      },
+      {
+        "A": "Eu",
+        "B": "Ho",
+        "g": -0.15952380976085606
+      },
+      {
+        "A": "Eu",
+        "B": "Er",
+        "g": -0.35023699640754324
+      },
+      {
+        "A": "Eu",
+        "B": "Tm",
+        "g": -0.8133686623131815
+      },
+      {
+        "A": "Eu",
+        "B": "Yb",
+        "g": -1.272743498569123
+      },
+      {
+        "A": "Eu",
+        "B": "Lu",
+        "g": -1.76294172551563
+      },
+      {
+        "A": "Gd",
+        "B": "Tb",
+        "g": 0.25289951434708774
+      },
+      {
+        "A": "Gd",
+        "B": "Dy",
+        "g": 0.4279836237367453
+      },
+      {
+        "A": "Gd",
+        "B": "Ho",
+        "g": 0.3853035627307817
+      },
+      {
+        "A": "Gd",
+        "B": "Er",
+        "g": 0.19459037608409432
+      },
+      {
+        "A": "Gd",
+        "B": "Tm",
+        "g": -0.2685412898215439
+      },
+      {
+        "A": "Gd",
+        "B": "Yb",
+        "g": -0.7279161260774851
+      },
+      {
+        "A": "Gd",
+        "B": "Lu",
+        "g": -1.2181143530239924
+      },
+      {
+        "A": "Tb",
+        "B": "Dy",
+        "g": 0.17508410938965743
+      },
+      {
+        "A": "Tb",
+        "B": "Ho",
+        "g": 0.13240404838369405
+      },
+      {
+        "A": "Tb",
+        "B": "Er",
+        "g": -0.058309138262993714
+      },
+      {
+        "A": "Tb",
+        "B": "Tm",
+        "g": -0.5214408041686316
+      },
+      {
+        "A": "Tb",
+        "B": "Yb",
+        "g": -0.9808156404245729
+      },
+      {
+        "A": "Tb",
+        "B": "Lu",
+        "g": -1.4710138673710804
+      },
+      {
+        "A": "Dy",
+        "B": "Ho",
+        "g": -0.04268006100596352
+      },
+      {
+        "A": "Dy",
+        "B": "Er",
+        "g": -0.2333932476526509
+      },
+      {
+        "A": "Dy",
+        "B": "Tm",
+        "g": -0.6965249135582893
+      },
+      {
+        "A": "Dy",
+        "B": "Yb",
+        "g": -1.1558997498142305
+      },
+      {
+        "A": "Dy",
+        "B": "Lu",
+        "g": -1.646097976760738
+      },
+      {
+        "A": "Ho",
+        "B": "Er",
+        "g": -0.19071318664668752
+      },
+      {
+        "A": "Ho",
+        "B": "Tm",
+        "g": -0.6538448525523257
+      },
+      {
+        "A": "Ho",
+        "B": "Yb",
+        "g": -1.113219688808267
+      },
+      {
+        "A": "Ho",
+        "B": "Lu",
+        "g": -1.6034179157547743
+      },
+      {
+        "A": "Er",
+        "B": "Tm",
+        "g": -0.46313166590563803
+      },
+      {
+        "A": "Er",
+        "B": "Yb",
+        "g": -0.9225065021615796
+      },
+      {
+        "A": "Er",
+        "B": "Lu",
+        "g": -1.4127047291080868
+      },
+      {
+        "A": "Tm",
+        "B": "Yb",
+        "g": -0.45937483625594144
+      },
+      {
+        "A": "Tm",
+        "B": "Lu",
+        "g": -0.9495730632024486
+      },
+      {
+        "A": "Yb",
+        "B": "Lu",
+        "g": -0.4901982269465074
+      }
+    ],
+    "historical_synthetic_depletion": 0.000004924,
+    "measured_D_anchored_depletion_2": 0.0012395461377940672,
+    "measured_D_anchored_depletion_3": 0.001859319206691101,
+    "inventory_max_depletion": 0.0042,
+    "max_g_change_bound_n2to3": 0.010433545338955833,
+    "bound_scope": "q=1, fixed gamma, all 14 at 1e-5 M and L_T .1 M, phi=1 assumed per historical U045; not independently verified simultaneous feed; bound does not include acid/water sinks",
+    "old_predictions": [
+      {
+        "model": "B0",
+        "absolute_log10D_rmse": 1.7770511239225535,
+        "pair_g_rmse": 2.2399539628715943,
+        "four_pairs": [
+          {
+            "pair": "Nd/Dy",
+            "pred_g": 0,
+            "obs_g": 0.7122208891671123
+          },
+          {
+            "pair": "La/Lu",
+            "pred_g": 0,
+            "obs_g": 4.282123808574666
+          },
+          {
+            "pair": "Nd/Sm",
+            "pred_g": 0,
+            "obs_g": 0.673471175723844
+          },
+          {
+            "pair": "Eu/Gd",
+            "pred_g": 0,
+            "obs_g": -0.5448273724916378
+          }
+        ]
+      },
+      {
+        "model": "B1",
+        "absolute_log10D_rmse": 1.8978572788302568,
+        "pair_g_rmse": 6.0706561530859275,
+        "four_pairs": [
+          {
+            "pair": "Nd/Dy",
+            "pred_g": 6.59731738290866,
+            "obs_g": 0.7122208891671123
+          },
+          {
+            "pair": "La/Lu",
+            "pred_g": 14.795731431248951,
+            "obs_g": 4.282123808574666
+          },
+          {
+            "pair": "Nd/Sm",
+            "pred_g": 2.2974738247280984,
+            "obs_g": 0.673471175723844
+          },
+          {
+            "pair": "Eu/Gd",
+            "pred_g": 1.0611189665017473,
+            "obs_g": -0.5448273724916378
+          }
+        ]
+      },
+      {
+        "model": "B2",
+        "absolute_log10D_rmse": 1.4360330233096752,
+        "pair_g_rmse": 7.372635536105686,
+        "four_pairs": [
+          {
+            "pair": "Nd/Dy",
+            "pred_g": 10.02897269576961,
+            "obs_g": 0.7122208891671123
+          },
+          {
+            "pair": "La/Lu",
+            "pred_g": 18.248506379268893,
+            "obs_g": 4.282123808574666
+          },
+          {
+            "pair": "Nd/Sm",
+            "pred_g": 4.828976039055829,
+            "obs_g": 0.673471175723844
+          },
+          {
+            "pair": "Eu/Gd",
+            "pred_g": 0.8790334633742283,
+            "obs_g": -0.5448273724916378
+          }
+        ]
+      },
+      {
+        "model": "B3",
+        "absolute_log10D_rmse": 1.9649514720292907,
+        "pair_g_rmse": 7.372635536105688,
+        "four_pairs": [
+          {
+            "pair": "Nd/Dy",
+            "pred_g": 10.02897269576961,
+            "obs_g": 0.7122208891671123
+          },
+          {
+            "pair": "La/Lu",
+            "pred_g": 18.248506379268893,
+            "obs_g": 4.282123808574666
+          },
+          {
+            "pair": "Nd/Sm",
+            "pred_g": 4.828976039055829,
+            "obs_g": 0.673471175723844
+          },
+          {
+            "pair": "Eu/Gd",
+            "pred_g": 0.8790334633742283,
+            "obs_g": -0.5448273724916378
+          }
+        ]
+      },
+      {
+        "model": "M1",
+        "absolute_log10D_rmse": 1.0851072091387968,
+        "pair_g_rmse": 7.372635536105686,
+        "four_pairs": [
+          {
+            "pair": "Nd/Dy",
+            "pred_g": 10.02897269576961,
+            "obs_g": 0.7122208891671123
+          },
+          {
+            "pair": "La/Lu",
+            "pred_g": 18.248506379268893,
+            "obs_g": 4.282123808574666
+          },
+          {
+            "pair": "Nd/Sm",
+            "pred_g": 4.828976039055829,
+            "obs_g": 0.673471175723844
+          },
+          {
+            "pair": "Eu/Gd",
+            "pred_g": 0.8790334633742289,
+            "obs_g": -0.5448273724916378
+          }
+        ]
+      }
+    ],
+    "nonidentifiable_root_witnesses": [
+      {
+        "ratio": 0.5,
+        "weights_Nd": 0.6005254648342766,
+        "weights_Dy": 0.95,
+        "Lfree_ref": 0.09984217926818191,
+        "Ltotal_at_root": 0.049965234367872556,
+        "anchor_max_D_error": 0,
+        "anchor_inventory_error": 0,
+        "root_g": 5.504390342540466e-16,
+        "neighbor_signs": [
+          -1,
+          1
+        ]
+      },
+      {
+        "ratio": 1.5,
+        "weights_Nd": 0.7323074257997457,
+        "weights_Dy": 0.05,
+        "Lfree_ref": 0.09984638963442409,
+        "Ltotal_at_root": 0.15001229063688556,
+        "anchor_max_D_error": 0,
+        "anchor_inventory_error": 0,
+        "root_g": -5.504390342540464e-16,
+        "neighbor_signs": [
+          1,
+          -1
+        ]
+      },
+      {
+        "ratio": 3,
+        "weights_Nd": 0.23305808984871235,
+        "weights_Dy": 0.05,
+        "Lfree_ref": 0.09984870647884234,
+        "Ltotal_at_root": 0.2998899398801299,
+        "anchor_max_D_error": 0,
+        "anchor_inventory_error": 0,
+        "root_g": 0,
+        "neighbor_signs": [
+          1,
+          -1
+        ]
+      },
+      {
+        "ratio": 5,
+        "weights_Nd": 0.1498498671902067,
+        "weights_Dy": 0.05,
+        "Lfree_ref": 0.09984909261957871,
+        "Ltotal_at_root": 0.4996227478826892,
+        "anchor_max_D_error": 0,
+        "anchor_inventory_error": 0,
+        "root_g": 0,
+        "neighbor_signs": [
+          1,
+          -1
+        ]
+      }
+    ],
+    "no_root_witness_g": 0.7122208891671123
+  },
+  "tables": [
+    {
+      "source": "Mowafy2014",
+      "ligand": "TBDGA",
+      "pair": "Nd/Dy",
+      "g": 1.67033170205405,
+      "alpha": 0.509765625,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "OBSERVED_ONLY",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Mowafy2014",
+      "ligand": "TBDGA",
+      "pair": "La/Lu",
+      "g": 4.8460938736886705,
+      "alpha": 0.14157973174366617,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "OBSERVED_ONLY",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Mowafy2014",
+      "ligand": "TBDGA",
+      "pair": "Nd/Sm",
+      "g": 0.4344930080021326,
+      "alpha": 0.8392282958199356,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "OBSERVED_ONLY",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "AMBIGUOUS"
+    },
+    {
+      "source": "Mowafy2014",
+      "ligand": "TBDGA",
+      "pair": "Eu/Gd",
+      "g": 0.15173877200805086,
+      "alpha": 0.9406249999999999,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "OBSERVED_ONLY",
+      "direction_central": "AMBIGUOUS",
+      "sensitivity_margin_0_025": "AMBIGUOUS"
+    },
+    {
+      "source": "Mowafy2014",
+      "ligand": "THDGA",
+      "pair": "Nd/Dy",
+      "g": 2.2040013771633338,
+      "alpha": 0.4110320284697509,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "OBSERVED_ONLY",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Mowafy2014",
+      "ligand": "THDGA",
+      "pair": "La/Lu",
+      "g": 5.122950700418446,
+      "alpha": 0.12661870503597122,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "OBSERVED_ONLY",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Mowafy2014",
+      "ligand": "THDGA",
+      "pair": "Nd/Sm",
+      "g": 1.181163885968485,
+      "alpha": 0.6209677419354839,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "OBSERVED_ONLY",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Mowafy2014",
+      "ligand": "THDGA",
+      "pair": "Eu/Gd",
+      "g": 0.46284789450718056,
+      "alpha": 0.829683698296837,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "OBSERVED_ONLY",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "AMBIGUOUS"
+    },
+    {
+      "source": "Mowafy2014",
+      "ligand": "TODGA",
+      "pair": "Nd/Dy",
+      "g": 2.5091501879847233,
+      "alpha": 0.36342592592592593,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "OBSERVED_ONLY",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Mowafy2014",
+      "ligand": "TODGA",
+      "pair": "La/Lu",
+      "g": 4.851997912274778,
+      "alpha": 0.14124293785310735,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "OBSERVED_ONLY",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Mowafy2014",
+      "ligand": "TODGA",
+      "pair": "Nd/Sm",
+      "g": 0.9680118133066166,
+      "alpha": 0.6767241379310346,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "OBSERVED_ONLY",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Mowafy2014",
+      "ligand": "TODGA",
+      "pair": "Eu/Gd",
+      "g": -0.391950575803234,
+      "alpha": 1.171296296296296,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "OBSERVED_ONLY",
+      "direction_central": "A",
+      "sensitivity_margin_0_025": "AMBIGUOUS"
+    },
+    {
+      "source": "Mowafy2014",
+      "ligand": "TDDGA",
+      "pair": "Nd/Dy",
+      "g": 3.026436777096951,
+      "alpha": 0.2949790794979079,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "OBSERVED_ONLY",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Mowafy2014",
+      "ligand": "TDDGA",
+      "pair": "La/Lu",
+      "g": 5.049342771960753,
+      "alpha": 0.13043478260869565,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "OBSERVED_ONLY",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Mowafy2014",
+      "ligand": "TDDGA",
+      "pair": "Nd/Sm",
+      "g": -0.5708071718888745,
+      "alpha": 1.2589285714285712,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "OBSERVED_ONLY",
+      "direction_central": "A",
+      "sensitivity_margin_0_025": "A"
+    },
+    {
+      "source": "Mowafy2014",
+      "ligand": "TDDGA",
+      "pair": "Eu/Gd",
+      "g": -1.5487146551155513,
+      "alpha": 1.867768595041322,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "OBSERVED_ONLY",
+      "direction_central": "A",
+      "sensitivity_margin_0_025": "A"
+    },
+    {
+      "source": "Mowafy2014",
+      "ligand": "TIBDGA",
+      "pair": "Nd/Dy",
+      "g": 3.055196232310276,
+      "alpha": 0.29157667386609076,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "OBSERVED_ONLY",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Mowafy2014",
+      "ligand": "TIBDGA",
+      "pair": "La/Lu",
+      "g": 5.207833585722813,
+      "alpha": 0.12235649546827795,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "OBSERVED_ONLY",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Mowafy2014",
+      "ligand": "TIBDGA",
+      "pair": "Nd/Sm",
+      "g": 1.8609952646298733,
+      "alpha": 0.4720279720279721,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "OBSERVED_ONLY",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Mowafy2014",
+      "ligand": "TIBDGA",
+      "pair": "Eu/Gd",
+      "g": -0.26695928271735825,
+      "alpha": 1.1137026239067054,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "OBSERVED_ONLY",
+      "direction_central": "A",
+      "sensitivity_margin_0_025": "AMBIGUOUS"
+    },
+    {
+      "source": "Mowafy2014",
+      "ligand": "T2EHDGA",
+      "pair": "Nd/Dy",
+      "g": 2.7742127332255997,
+      "alpha": 0.32657200811359033,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "OBSERVED_ONLY",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Mowafy2014",
+      "ligand": "T2EHDGA",
+      "pair": "La/Lu",
+      "g": 5.396587518326067,
+      "alpha": 0.11338582677165354,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "OBSERVED_ONLY",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Mowafy2014",
+      "ligand": "T2EHDGA",
+      "pair": "Nd/Sm",
+      "g": 0.4493997675665094,
+      "alpha": 0.8341968911917099,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "OBSERVED_ONLY",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "AMBIGUOUS"
+    },
+    {
+      "source": "Mowafy2014",
+      "ligand": "T2EHDGA",
+      "pair": "Eu/Gd",
+      "g": 0.19005142648616186,
+      "alpha": 0.9261992619926198,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "OBSERVED_ONLY",
+      "direction_central": "AMBIGUOUS",
+      "sensitivity_margin_0_025": "AMBIGUOUS"
+    },
+    {
+      "source": "Mowafy2014",
+      "ligand": "DMDPhDGA",
+      "pair": "Nd/Dy",
+      "g": 3.1055455671199104,
+      "alpha": 0.28571428571428575,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "OBSERVED_ONLY",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Mowafy2014",
+      "ligand": "DMDPhDGA",
+      "pair": "La/Lu",
+      "g": 4.997399223713003,
+      "alpha": 0.13319672131147542,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "OBSERVED_ONLY",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Mowafy2014",
+      "ligand": "DMDPhDGA",
+      "pair": "Nd/Sm",
+      "g": 1.005130579984701,
+      "alpha": 0.6666666666666667,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "OBSERVED_ONLY",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Mowafy2014",
+      "ligand": "DMDPhDGA",
+      "pair": "Eu/Gd",
+      "g": 0.7904909165256364,
+      "alpha": 0.7269624573378839,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "OBSERVED_ONLY",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Mowafy2014",
+      "ligand": "DMDODGA",
+      "pair": "Nd/Dy",
+      "g": 3.6944844090996534,
+      "alpha": 0.22529644268774704,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "OBSERVED_ONLY",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Mowafy2014",
+      "ligand": "DMDODGA",
+      "pair": "La/Lu",
+      "g": 4.887394126510247,
+      "alpha": 0.13924050632911392,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "OBSERVED_ONLY",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Mowafy2014",
+      "ligand": "DMDODGA",
+      "pair": "Nd/Sm",
+      "g": 1.6521726371962053,
+      "alpha": 0.5135135135135134,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "OBSERVED_ONLY",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Mowafy2014",
+      "ligand": "DMDODGA",
+      "pair": "Eu/Gd",
+      "g": 0.31482677616427035,
+      "alpha": 0.8807339449541284,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "OBSERVED_ONLY",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "AMBIGUOUS"
+    },
+    {
+      "source": "Mowafy2014",
+      "ligand": "DIBDODGA",
+      "pair": "Nd/Dy",
+      "g": 2.8834008764023604,
+      "alpha": 0.3125,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "OBSERVED_ONLY",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Mowafy2014",
+      "ligand": "DIBDODGA",
+      "pair": "La/Lu",
+      "g": 3.892050203648637,
+      "alpha": 0.20803782505910162,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "OBSERVED_ONLY",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Mowafy2014",
+      "ligand": "DIBDODGA",
+      "pair": "Nd/Sm",
+      "g": 1.5025846111266328,
+      "alpha": 0.5454545454545454,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "OBSERVED_ONLY",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Mowafy2014",
+      "ligand": "DIBDODGA",
+      "pair": "Eu/Gd",
+      "g": 1.2776213220047372,
+      "alpha": 0.5972696245733788,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "OBSERVED_ONLY",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Mowafy2014",
+      "ligand": "D2EHDODGA",
+      "pair": "Nd/Dy",
+      "g": 2.9155406534917025,
+      "alpha": 0.3084745762711864,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "OBSERVED_ONLY",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Mowafy2014",
+      "ligand": "D2EHDODGA",
+      "pair": "La/Lu",
+      "g": 4.654742322009358,
+      "alpha": 0.15294117647058825,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "OBSERVED_ONLY",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Mowafy2014",
+      "ligand": "D2EHDODGA",
+      "pair": "Nd/Sm",
+      "g": 1.1204516997579061,
+      "alpha": 0.6363636363636365,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "OBSERVED_ONLY",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Mowafy2014",
+      "ligand": "D2EHDODGA",
+      "pair": "Eu/Gd",
+      "g": 1.6145448884252425,
+      "alpha": 0.5213675213675214,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "OBSERVED_ONLY",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Stamberga2020",
+      "ligand": "DGA_1",
+      "pair": "Nd/Dy",
+      "g": 9.91481250572101,
+      "alpha": 0.01832314422371212,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "DIGITIZED_PROVISIONAL_OTHER_MEDIUM",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Stamberga2020",
+      "ligand": "DGA_1",
+      "pair": "La/Lu",
+      "g": 18.18001026523973,
+      "alpha": 0.000653130552647473,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "DIGITIZED_PROVISIONAL_OTHER_MEDIUM",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Stamberga2020",
+      "ligand": "DGA_1",
+      "pair": "Nd/Sm",
+      "g": 4.7547719155242385,
+      "alpha": 0.14689262776438666,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "DIGITIZED_PROVISIONAL_OTHER_MEDIUM",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Stamberga2020",
+      "ligand": "DGA_1",
+      "pair": "Eu/Gd",
+      "g": 0.8961574918815192,
+      "alpha": 0.6966265141107687,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "DIGITIZED_PROVISIONAL_OTHER_MEDIUM",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Stamberga2020",
+      "ligand": "DGA_2",
+      "pair": "Nd/Dy",
+      "g": 2.8368807227077393,
+      "alpha": 0.31841975217261237,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "DIGITIZED_PROVISIONAL_OTHER_MEDIUM",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Stamberga2020",
+      "ligand": "DGA_2",
+      "pair": "La/Lu",
+      "g": 4.235343050803103,
+      "alpha": 0.18113400926196022,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "DIGITIZED_PROVISIONAL_OTHER_MEDIUM",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Stamberga2020",
+      "ligand": "DGA_2",
+      "pair": "Nd/Sm",
+      "g": 0.8562014253645094,
+      "alpha": 0.7079457843841377,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "DIGITIZED_PROVISIONAL_OTHER_MEDIUM",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Stamberga2020",
+      "ligand": "DGA_2",
+      "pair": "Eu/Gd",
+      "g": 0.5080128457162749,
+      "alpha": 0.8147042840208396,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "DIGITIZED_PROVISIONAL_OTHER_MEDIUM",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "AMBIGUOUS"
+    },
+    {
+      "source": "Stamberga2020",
+      "ligand": "DGA_4",
+      "pair": "Nd/Dy",
+      "g": 4.2810071268225425,
+      "alpha": 0.1778279410038923,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "DIGITIZED_PROVISIONAL_OTHER_MEDIUM",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Stamberga2020",
+      "ligand": "DGA_4",
+      "pair": "La/Lu",
+      "g": 11.604383318440306,
+      "alpha": 0.009268298233793494,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "DIGITIZED_PROVISIONAL_OTHER_MEDIUM",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Stamberga2020",
+      "ligand": "DGA_4",
+      "pair": "Nd/Sm",
+      "g": 2.97958096026849,
+      "alpha": 0.30060763026282306,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "DIGITIZED_PROVISIONAL_OTHER_MEDIUM",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Stamberga2020",
+      "ligand": "DGA_4",
+      "pair": "Eu/Gd",
+      "g": 0.4623487696968344,
+      "alpha": 0.8298507675144225,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "DIGITIZED_PROVISIONAL_OTHER_MEDIUM",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "AMBIGUOUS"
+    },
+    {
+      "source": "Stamberga2020",
+      "ligand": "DGA_5",
+      "pair": "Nd/Dy",
+      "g": 9.246975393936692,
+      "alpha": 0.02398832919019491,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "DIGITIZED_PROVISIONAL_OTHER_MEDIUM",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Stamberga2020",
+      "ligand": "DGA_5",
+      "pair": "La/Lu",
+      "g": 15.211845323976103,
+      "alpha": 0.00216271852372702,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "DIGITIZED_PROVISIONAL_OTHER_MEDIUM",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Stamberga2020",
+      "ligand": "DGA_5",
+      "pair": "Nd/Sm",
+      "g": 3.6645421005600967,
+      "alpha": 0.2280342072000418,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "DIGITIZED_PROVISIONAL_OTHER_MEDIUM",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Stamberga2020",
+      "ligand": "DGA_5",
+      "pair": "Eu/Gd",
+      "g": 0.7363332258134774,
+      "alpha": 0.7430191378967014,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "DIGITIZED_PROVISIONAL_OTHER_MEDIUM",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Stamberga2020",
+      "ligand": "DGA_6",
+      "pair": "Nd/Dy",
+      "g": 4.9431362291044305,
+      "alpha": 0.13614446824659496,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "DIGITIZED_PROVISIONAL_OTHER_MEDIUM",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Stamberga2020",
+      "ligand": "DGA_6",
+      "pair": "La/Lu",
+      "g": 8.778918614737428,
+      "alpha": 0.028973435877013228,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "DIGITIZED_PROVISIONAL_OTHER_MEDIUM",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Stamberga2020",
+      "ligand": "DGA_6",
+      "pair": "Nd/Sm",
+      "g": 3.06520110280494,
+      "alpha": 0.2904022654464451,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "DIGITIZED_PROVISIONAL_OTHER_MEDIUM",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Stamberga2020",
+      "ligand": "DGA_6",
+      "pair": "Eu/Gd",
+      "g": 0.24544440860449268,
+      "alpha": 0.9057326008982001,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "DIGITIZED_PROVISIONAL_OTHER_MEDIUM",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "AMBIGUOUS"
+    },
+    {
+      "source": "Stamberga2020",
+      "ligand": "DGA_7",
+      "pair": "Nd/Dy",
+      "g": 7.711520837783006,
+      "alpha": 0.04456562483975035,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "DIGITIZED_PROVISIONAL_OTHER_MEDIUM",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Stamberga2020",
+      "ligand": "DGA_7",
+      "pair": "Nd/Sm",
+      "g": 4.497911487914886,
+      "alpha": 0.16292960326397224,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "DIGITIZED_PROVISIONAL_OTHER_MEDIUM",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Stamberga2020",
+      "ligand": "DGA_7",
+      "pair": "Eu/Gd",
+      "g": 0.856201425364508,
+      "alpha": 0.707945784384138,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "DIGITIZED_PROVISIONAL_OTHER_MEDIUM",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Stamberga2020",
+      "ligand": "DGA_8",
+      "pair": "Nd/Dy",
+      "g": 8.459270082601343,
+      "alpha": 0.03296097121774579,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "DIGITIZED_PROVISIONAL_OTHER_MEDIUM",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Stamberga2020",
+      "ligand": "DGA_8",
+      "pair": "La/Lu",
+      "g": 18.105806141708143,
+      "alpha": 0.0006729766562843175,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "DIGITIZED_PROVISIONAL_OTHER_MEDIUM",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Stamberga2020",
+      "ligand": "DGA_8",
+      "pair": "Nd/Sm",
+      "g": 4.714815849007228,
+      "alpha": 0.14927944095789958,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "DIGITIZED_PROVISIONAL_OTHER_MEDIUM",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Stamberga2020",
+      "ligand": "DGA_8",
+      "pair": "Eu/Gd",
+      "g": 0.96465360591068,
+      "alpha": 0.677641507610675,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "DIGITIZED_PROVISIONAL_OTHER_MEDIUM",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Stamberga2020",
+      "ligand": "DGA_13",
+      "pair": "Nd/Dy",
+      "g": 8.995822975829771,
+      "alpha": 0.02654605561975539,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "DIGITIZED_PROVISIONAL_OTHER_MEDIUM",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Stamberga2020",
+      "ligand": "DGA_13",
+      "pair": "La/Lu",
+      "g": 14.298563803587292,
+      "alpha": 0.0031260793671239557,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "DIGITIZED_PROVISIONAL_OTHER_MEDIUM",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Stamberga2020",
+      "ligand": "DGA_13",
+      "pair": "Nd/Sm",
+      "g": 4.2810071268225425,
+      "alpha": 0.1778279410038923,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "DIGITIZED_PROVISIONAL_OTHER_MEDIUM",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Stamberga2020",
+      "ligand": "DGA_13",
+      "pair": "Eu/Gd",
+      "g": 0.7477492448183372,
+      "alpha": 0.7396052750582379,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "DIGITIZED_PROVISIONAL_OTHER_MEDIUM",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Stamberga2020",
+      "ligand": "DGA_14",
+      "pair": "Nd/Dy",
+      "g": 10.656853741036917,
+      "alpha": 0.013583134465871541,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "DIGITIZED_PROVISIONAL_OTHER_MEDIUM",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Stamberga2020",
+      "ligand": "DGA_14",
+      "pair": "La/Lu",
+      "g": 20.417549990192313,
+      "alpha": 0.0002648500138606701,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "DIGITIZED_PROVISIONAL_OTHER_MEDIUM",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Stamberga2020",
+      "ligand": "DGA_14",
+      "pair": "Nd/Sm",
+      "g": 5.0515884096506,
+      "alpha": 0.13031667784522993,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "DIGITIZED_PROVISIONAL_OTHER_MEDIUM",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Stamberga2020",
+      "ligand": "DGA_14",
+      "pair": "Eu/Gd",
+      "g": 0.7648732733256277,
+      "alpha": 0.734513868157115,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "DIGITIZED_PROVISIONAL_OTHER_MEDIUM",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Stamberga2020",
+      "ligand": "DGA_15",
+      "pair": "Nd/Dy",
+      "g": 11.15915857725076,
+      "alpha": 0.011091748152624014,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "DIGITIZED_PROVISIONAL_OTHER_MEDIUM",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Stamberga2020",
+      "ligand": "DGA_15",
+      "pair": "La/Lu",
+      "g": 20.914146816903727,
+      "alpha": 0.00021677041048196962,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "DIGITIZED_PROVISIONAL_OTHER_MEDIUM",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Stamberga2020",
+      "ligand": "DGA_15",
+      "pair": "Nd/Sm",
+      "g": 5.217120685221072,
+      "alpha": 0.12189895989248667,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "DIGITIZED_PROVISIONAL_OTHER_MEDIUM",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    },
+    {
+      "source": "Stamberga2020",
+      "ligand": "DGA_15",
+      "pair": "Eu/Gd",
+      "g": 1.0046096724276903,
+      "alpha": 0.666806769213622,
+      "spec": null,
+      "sub": null,
+      "tr": null,
+      "status": "DIGITIZED_PROVISIONAL_OTHER_MEDIUM",
+      "direction_central": "B",
+      "sensitivity_margin_0_025": "B"
+    }
+  ],
+  "summaries": [
+    {
+      "source": "Mowafy2014",
+      "pair": "Nd/Dy",
+      "n": 10,
+      "g_range": [
+        1.67033170205405,
+        3.6944844090996534
+      ],
+      "central_A": 0,
+      "central_B": 10,
+      "central_ties": 0,
+      "sensitivity_A": 0,
+      "sensitivity_B": 10
+    },
+    {
+      "source": "Mowafy2014",
+      "pair": "La/Lu",
+      "n": 10,
+      "g_range": [
+        3.892050203648637,
+        5.396587518326067
+      ],
+      "central_A": 0,
+      "central_B": 10,
+      "central_ties": 0,
+      "sensitivity_A": 0,
+      "sensitivity_B": 10
+    },
+    {
+      "source": "Mowafy2014",
+      "pair": "Nd/Sm",
+      "n": 10,
+      "g_range": [
+        -0.5708071718888745,
+        1.8609952646298733
+      ],
+      "central_A": 1,
+      "central_B": 9,
+      "central_ties": 0,
+      "sensitivity_A": 1,
+      "sensitivity_B": 7
+    },
+    {
+      "source": "Mowafy2014",
+      "pair": "Eu/Gd",
+      "n": 10,
+      "g_range": [
+        -1.5487146551155513,
+        1.6145448884252425
+      ],
+      "central_A": 3,
+      "central_B": 7,
+      "central_ties": 0,
+      "sensitivity_A": 1,
+      "sensitivity_B": 3
+    },
+    {
+      "source": "Stamberga2020",
+      "pair": "Nd/Dy",
+      "n": 10,
+      "g_range": [
+        2.8368807227077393,
+        11.15915857725076
+      ],
+      "central_A": 0,
+      "central_B": 10,
+      "central_ties": 0,
+      "sensitivity_A": 0,
+      "sensitivity_B": 10
+    },
+    {
+      "source": "Stamberga2020",
+      "pair": "La/Lu",
+      "n": 9,
+      "g_range": [
+        4.235343050803103,
+        20.914146816903727
+      ],
+      "central_A": 0,
+      "central_B": 9,
+      "central_ties": 0,
+      "sensitivity_A": 0,
+      "sensitivity_B": 9
+    },
+    {
+      "source": "Stamberga2020",
+      "pair": "Nd/Sm",
+      "n": 10,
+      "g_range": [
+        0.8562014253645094,
+        5.217120685221072
+      ],
+      "central_A": 0,
+      "central_B": 10,
+      "central_ties": 0,
+      "sensitivity_A": 0,
+      "sensitivity_B": 10
+    },
+    {
+      "source": "Stamberga2020",
+      "pair": "Eu/Gd",
+      "n": 10,
+      "g_range": [
+        0.24544440860449268,
+        1.0046096724276903
+      ],
+      "central_A": 0,
+      "central_B": 10,
+      "central_ties": 0,
+      "sensitivity_A": 0,
+      "sensitivity_B": 7
+    }
+  ],
+  "baseline": [
+    {
+      "pair": "Nd/Dy",
+      "n": 10,
+      "loeo_target_mean_g_rmse": 0.5820539703116967,
+      "correct_central": 10
+    },
+    {
+      "pair": "La/Lu",
+      "n": 10,
+      "loeo_target_mean_g_rmse": 0.43082814671123587,
+      "correct_central": 10
+    },
+    {
+      "pair": "Nd/Sm",
+      "n": 10,
+      "loeo_target_mean_g_rmse": 0.7488503252459605,
+      "correct_central": 9
+    },
+    {
+      "pair": "Eu/Gd",
+      "n": 10,
+      "loeo_target_mean_g_rmse": 0.9419380780399794,
+      "correct_central": 7
+    }
+  ],
+  "aqueous_sensitivity": {
+    "values": [
+      {
+        "nominal_activity_scenario": 0.01,
+        "Nd_Dy_equal_common_beta": 0,
+        "Nd_Dy_independent_rectangle": [
+          -0.02936944778729986,
+          0.02936944778729967
+        ],
+        "Nd_Gd_borrowed_example": -0.03808221584671437
+      },
+      {
+        "nominal_activity_scenario": 0.1,
+        "Nd_Dy_equal_common_beta": 0,
+        "Nd_Dy_independent_rectangle": [
+          -0.21166884195802585,
+          0.21166884195802574
+        ],
+        "Nd_Gd_borrowed_example": -0.33533056502636316
+      },
+      {
+        "nominal_activity_scenario": 1,
+        "Nd_Dy_equal_common_beta": 0,
+        "Nd_Dy_independent_rectangle": [
+          -0.5594608808537376,
+          0.5594608808537377
+        ],
+        "Nd_Gd_borrowed_example": -1.5666828886020496
+      },
+      {
+        "nominal_activity_scenario": 3,
+        "Nd_Dy_equal_common_beta": 0,
+        "Nd_Dy_independent_rectangle": [
+          -0.6372747973792854,
+          0.6372747973792853
+        ],
+        "Nd_Gd_borrowed_example": -2.184562464610951
+      },
+      {
+        "nominal_activity_scenario": 7.4,
+        "Nd_Dy_equal_common_beta": 0,
+        "Nd_Dy_independent_rectangle": [
+          -0.6647890214705774,
+          0.6647890214705774
+        ],
+        "Nd_Gd_borrowed_example": -2.4837108098980627
+      }
+    ],
+    "scope": "borrowed Luo Byrne 2007 extrapolated zero-I common log10 beta=0.65±0.06; independent rectangle is illustrative, not actual cross-metal errors; second example uses published secondary 2017 table values Nd .77/Gd 2.33 without certified scale transfer; activities are hypothetical, not measured high acid; no certified spec"
+  },
+  "gate": {
+    "certified_reversal_candidates": 0,
+    "independent_three_term_rows": 0,
+    "D1_numeric_domain": "EMPTY_WITH_CURRENT_CALIBRATION",
+    "M2": "GATE_NOT_MET",
+    "M3": "NO_VALID_PARAMETERIZATION_FOR_BLIND_PREDICTIONS"
+  },
+  "input_blob_shas": {
+    "PLAN_U_2_0/week6/u040_figure4_14points_VERIFIED.csv": "29d06d4f1f756bc31a655af1ed82a2c62c618b47",
+    "PLAN_U_2_0/week6/u040_figure4_14points_FINAL.csv": "9e4c5d7652e74fab3f2a245abc0989b051f11106",
+    "PLAN_U_2_0/week6/u047/U047_prediction.csv": "5edabd2e2bf6e52ccd258e3186c56fc7d392ba33",
+    "PLAN_C/raw/tables/mowafy2014_table1_D_transcribed.csv": "e843530f05faba18a9a6e1fde51204fb724b1f36",
+    "outputs/u37/U37_DISTRIBUTION_MATRIX_WIDE.csv": "79e27df48bba93ccb0ca5a778b90e7370f87696f"
+  }
+}
