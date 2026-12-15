@@ -1,0 +1,10 @@
+import fs from "node:fs";
+function analyze(raw){const o=JSON.parse(raw),RT=.008314462618*298.15,k=RT*Math.LN10,eps=RT*Math.log(1.1);
+function band(g,e){let margin=Math.max(0,Math.abs(g)-e-eps);return {g,assumed_error_halfwidth:e,margin_kJmol:margin,conditional_activity_ratio_interval:[Math.exp(-margin/RT),Math.exp(margin/RT)],sign:margin>0?(g>0?"B":"A"):"AMBIGUOUS"};}
+const u=o.U040.observed_pairs.map(x=>({pair:x.pair,central:band(x.g,0),digitization_sensitivity:band(x.g,x.illustrative_digitization_halfwidth),duplicate_alternative:band(x.duplicate_alternative_g,x.illustrative_digitization_halfwidth)}));
+const all=o.tables.map(x=>({source:x.source,ligand:x.ligand,pair:x.pair,...band(x.g,2*k*.025)}));const summarize=(r)=>({n:r.length,nonzero_protected_windows:r.filter(x=>x.margin_kJmol>0).length,minimum_margin:Math.min(...r.map(x=>x.margin_kJmol)),max_factor:Math.max(...r.map(x=>x.conditional_activity_ratio_interval[1]))});
+const a=o.U040.observed_pairs.find(x=>x.pair==="Nd/Dy");const rootMin=Math.exp(-Math.abs(a.g)/RT),rootMax=1/rootMin;
+const da=.8659,dyAlternates=[1.0754,1.1541],identity_sensitivity=dyAlternates.map(db=>({D_Dy_candidate:db,g:-RT*Math.log(da/db),...band(-RT*Math.log(da/db),2*k*.01023)}));
+if(!o.U040.nonidentifiable_root_witnesses.every(x=>x.ratio<=rootMin+1e-10||x.ratio>=rootMax-1e-10))throw Error("root inside forbidden interval");
+return {classification:"CONDITIONAL_ANCHORED_SLOPE_BOUND_NOT_M3_VALIDATION",derivation:"For D_i=sum K_i,n l^n with fixed positive K, n in [2,3], d ln alpha/d ln l in [-1,1]. At known observed anchor and fixed other activities, |g(l)-g(l0)|<=RT|ln(l/l0)|. An error-bounded anchor yields strict sign margin epsilon; no root inside |ln(l/l0)|<(|g0|-E)/RT. These are worst-case conditional bounds, not true concentration or acid-path windows.",root_forbidden_central_open_interval:[rootMin,rootMax],u040:u,identity_sensitivity,source_summaries:["Mowafy2014","Stamberga2020"].map(s=>({source:s,...summarize(all.filter(x=>x.source===s))})),rows:all};}
+console.log(JSON.stringify(analyze(fs.readFileSync("outputs/u403/U403_M2_RETROSPECTIVE.json","utf8")),null,2));
