@@ -1,0 +1,583 @@
+{
+  "classification": "CONSTRAINT_THEORY_FORMAL_AND_RETROSPECTIVE_ONLY",
+  "cases": {
+    "two_blocks": {
+      "n": 2,
+      "p": 3,
+      "rank": 2,
+      "nullity": 1,
+      "residual_dof": 0,
+      "rtol": 1e-9,
+      "scaled_pivots": [
+        1.5811388300841898,
+        0.6324555320336759
+      ],
+      "targets": [
+        {
+          "name": "acid",
+          "relative_null_projection": 0.7071067811865476,
+          "estimable_at_tolerance": false,
+          "witness_null_direction": [
+            -4.1439767813273666e-18,
+            0.5,
+            -0.5
+          ],
+          "witness_max_observation_change": 4.1439767813273666e-18,
+          "witness_target_change": 0.5
+        },
+        {
+          "name": "diluent",
+          "relative_null_projection": 0.7071067811865476,
+          "estimable_at_tolerance": false,
+          "witness_null_direction": [
+            -4.1439767813273666e-18,
+            -0.5,
+            0.5
+          ],
+          "witness_max_observation_change": 4.1439767813273666e-18,
+          "witness_target_change": 0.5
+        },
+        {
+          "name": "sum",
+          "relative_null_projection": 6.162975822039155e-33,
+          "estimable_at_tolerance": true,
+          "witness_null_direction": null,
+          "witness_max_observation_change": null,
+          "witness_target_change": null
+        }
+      ]
+    },
+    "repeat_blocks": {
+      "n": 40,
+      "p": 3,
+      "rank": 2,
+      "nullity": 1,
+      "residual_dof": 38,
+      "rtol": 1e-9,
+      "scaled_pivots": [
+        0.3535533905932738,
+        0.1414213562373095
+      ],
+      "targets": [
+        {
+          "name": "acid",
+          "relative_null_projection": 0.7071067811865476,
+          "estimable_at_tolerance": false,
+          "witness_null_direction": [
+            0,
+            0.025,
+            -0.024999999999999998
+          ],
+          "witness_max_observation_change": 3.469446951953614e-18,
+          "witness_target_change": 0.025
+        },
+        {
+          "name": "diluent",
+          "relative_null_projection": 0.7071067811865476,
+          "estimable_at_tolerance": false,
+          "witness_null_direction": [
+            1.2129631311830786e-18,
+            -0.024999999999999998,
+            0.025
+          ],
+          "witness_max_observation_change": 3.469446951953614e-18,
+          "witness_target_change": 0.025
+        },
+        {
+          "name": "sum",
+          "relative_null_projection": 7.160730816550983e-32,
+          "estimable_at_tolerance": true,
+          "witness_null_direction": null,
+          "witness_max_observation_change": null,
+          "witness_target_change": null
+        }
+      ]
+    },
+    "three_crossed": {
+      "n": 3,
+      "p": 3,
+      "rank": 3,
+      "nullity": 0,
+      "residual_dof": 0,
+      "rtol": 1e-9,
+      "scaled_pivots": [
+        1.35400640077266,
+        0.674199862463242,
+        0.4472135954999579
+      ],
+      "targets": [
+        {
+          "name": "acid",
+          "relative_null_projection": 1.3968447529837521e-32,
+          "estimable_at_tolerance": true,
+          "witness_null_direction": null,
+          "witness_max_observation_change": null,
+          "witness_target_change": null
+        },
+        {
+          "name": "diluent",
+          "relative_null_projection": 1.5070707620660094e-32,
+          "estimable_at_tolerance": true,
+          "witness_null_direction": null,
+          "witness_max_observation_change": null,
+          "witness_target_change": null
+        },
+        {
+          "name": "sum",
+          "relative_null_projection": 1.5300949295830255e-32,
+          "estimable_at_tolerance": true,
+          "witness_null_direction": null,
+          "witness_max_observation_change": null,
+          "witness_target_change": null
+        }
+      ]
+    },
+    "three_confounded": {
+      "n": 3,
+      "p": 3,
+      "rank": 2,
+      "nullity": 1,
+      "residual_dof": 1,
+      "rtol": 1e-9,
+      "scaled_pivots": [
+        1.1547005383792515,
+        0.5
+      ],
+      "targets": [
+        {
+          "name": "acid",
+          "relative_null_projection": 0.7071067811865475,
+          "estimable_at_tolerance": false,
+          "witness_null_direction": [
+            -8.012344526598181e-18,
+            0.24999999999999997,
+            -0.24999999999999997
+          ],
+          "witness_max_observation_change": 8.012344526598181e-18,
+          "witness_target_change": 0.24999999999999997
+        },
+        {
+          "name": "diluent",
+          "relative_null_projection": 0.7071067811865475,
+          "estimable_at_tolerance": false,
+          "witness_null_direction": [
+            -8.012344526598181e-18,
+            -0.24999999999999997,
+            0.24999999999999997
+          ],
+          "witness_max_observation_change": 8.012344526598181e-18,
+          "witness_target_change": 0.24999999999999997
+        },
+        {
+          "name": "sum",
+          "relative_null_projection": 7.226729730775803e-33,
+          "estimable_at_tolerance": true,
+          "witness_null_direction": null,
+          "witness_max_observation_change": null,
+          "witness_target_change": null
+        }
+      ]
+    },
+    "four_factorial": {
+      "n": 4,
+      "p": 4,
+      "rank": 4,
+      "nullity": 0,
+      "residual_dof": 0,
+      "rtol": 1e-9,
+      "scaled_pivots": [
+        1.5,
+        0.7071067811865475,
+        0.7071067811865475,
+        0.3333333333333333
+      ],
+      "targets": [
+        {
+          "name": "acid",
+          "relative_null_projection": 3.499897483074346e-32,
+          "estimable_at_tolerance": true,
+          "witness_null_direction": null,
+          "witness_max_observation_change": null,
+          "witness_target_change": null
+        },
+        {
+          "name": "interaction",
+          "relative_null_projection": 2.9915836275087833e-32,
+          "estimable_at_tolerance": true,
+          "witness_null_direction": null,
+          "witness_max_observation_change": null,
+          "witness_target_change": null
+        }
+      ]
+    },
+    "three_with_interaction": {
+      "n": 3,
+      "p": 4,
+      "rank": 3,
+      "nullity": 1,
+      "residual_dof": 0,
+      "rtol": 1e-9,
+      "scaled_pivots": [
+        1.6832508230603462,
+        0.7669649888473704,
+        0.4472135954999579
+      ],
+      "targets": [
+        {
+          "name": "acid",
+          "relative_null_projection": 2.4652193417883536e-32,
+          "estimable_at_tolerance": true,
+          "witness_null_direction": null,
+          "witness_max_observation_change": null,
+          "witness_target_change": null
+        },
+        {
+          "name": "diluent",
+          "relative_null_projection": 0.7071067811865475,
+          "estimable_at_tolerance": false,
+          "witness_null_direction": [
+            4.977860355129957e-19,
+            7.466790532694909e-19,
+            0.49999999999999994,
+            -0.5
+          ],
+          "witness_max_observation_change": 5.551115123125783e-17,
+          "witness_target_change": 0.49999999999999994
+        },
+        {
+          "name": "interaction",
+          "relative_null_projection": 0.7071067811865475,
+          "estimable_at_tolerance": false,
+          "witness_null_direction": [
+            4.977860355129965e-19,
+            7.466790532694936e-19,
+            -0.5,
+            0.49999999999999994
+          ],
+          "witness_max_observation_change": 5.551115123125783e-17,
+          "witness_target_change": 0.49999999999999994
+        }
+      ]
+    },
+    "source_fixed_effects": {
+      "n": 2,
+      "p": 4,
+      "rank": 2,
+      "nullity": 2,
+      "residual_dof": 0,
+      "rtol": 1e-9,
+      "scaled_pivots": [
+        1.7320508075688772,
+        1
+      ],
+      "targets": [
+        {
+          "name": "acid",
+          "relative_null_projection": 0.816496580927726,
+          "estimable_at_tolerance": false,
+          "witness_null_direction": [
+            -0.3333333333333333,
+            0,
+            0.6666666666666666,
+            -0.3333333333333333
+          ],
+          "witness_max_observation_change": 0,
+          "witness_target_change": 0.6666666666666666
+        },
+        {
+          "name": "diluent",
+          "relative_null_projection": 0.816496580927726,
+          "estimable_at_tolerance": false,
+          "witness_null_direction": [
+            -0.3333333333333333,
+            0,
+            -0.3333333333333333,
+            0.6666666666666666
+          ],
+          "witness_max_observation_change": 0,
+          "witness_target_change": 0.6666666666666666
+        }
+      ]
+    },
+    "within_source_crossed": {
+      "n": 4,
+      "p": 4,
+      "rank": 4,
+      "nullity": 0,
+      "residual_dof": 0,
+      "rtol": 1e-9,
+      "scaled_pivots": [
+        1.224744871391589,
+        1.224744871391589,
+        0.5773502691896257,
+        0.5773502691896257
+      ],
+      "targets": [
+        {
+          "name": "acid",
+          "relative_null_projection": 0,
+          "estimable_at_tolerance": true,
+          "witness_null_direction": null,
+          "witness_max_observation_change": null,
+          "witness_target_change": null
+        },
+        {
+          "name": "diluent",
+          "relative_null_projection": 0,
+          "estimable_at_tolerance": true,
+          "witness_null_direction": null,
+          "witness_max_observation_change": null,
+          "witness_target_change": null
+        }
+      ]
+    },
+    "single_activity": {
+      "n": 1,
+      "p": 2,
+      "rank": 1,
+      "nullity": 1,
+      "residual_dof": 0,
+      "rtol": 1e-9,
+      "scaled_pivots": [
+        1.4142135623730951
+      ],
+      "targets": [
+        {
+          "name": "logK",
+          "relative_null_projection": 0.7071067811865475,
+          "estimable_at_tolerance": false,
+          "witness_null_direction": [
+            0.5,
+            0.2171472409516259
+          ],
+          "witness_max_observation_change": 5.551115123125783e-17,
+          "witness_target_change": 0.5
+        },
+        {
+          "name": "nu",
+          "relative_null_projection": 0.7071067811865475,
+          "estimable_at_tolerance": false,
+          "witness_null_direction": [
+            0.21714724095162594,
+            0.09430584850580698
+          ],
+          "witness_max_observation_change": 2.7755575615628914e-17,
+          "witness_target_change": 0.09430584850580698
+        },
+        {
+          "name": "combination",
+          "relative_null_projection": 4.930380657631324e-32,
+          "estimable_at_tolerance": true,
+          "witness_null_direction": null,
+          "witness_max_observation_change": null,
+          "witness_target_change": null
+        }
+      ]
+    },
+    "two_activities": {
+      "n": 2,
+      "p": 2,
+      "rank": 2,
+      "nullity": 0,
+      "residual_dof": 0,
+      "rtol": 1e-9,
+      "scaled_pivots": [
+        1.0824927748356636,
+        0.16117093745398212
+      ],
+      "targets": [
+        {
+          "name": "logK",
+          "relative_null_projection": 1.2325951644078312e-31,
+          "estimable_at_tolerance": true,
+          "witness_null_direction": null,
+          "witness_max_observation_change": null,
+          "witness_target_change": null
+        },
+        {
+          "name": "nu",
+          "relative_null_projection": 5.807182171490501e-32,
+          "estimable_at_tolerance": true,
+          "witness_null_direction": null,
+          "witness_max_observation_change": null,
+          "witness_target_change": null
+        }
+      ]
+    },
+    "near_collinear_strict": {
+      "n": 3,
+      "p": 3,
+      "rank": 3,
+      "nullity": 0,
+      "residual_dof": 0,
+      "rtol": 1e-10,
+      "scaled_pivots": [
+        1.3904435800611732,
+        0.525225731891671,
+        1.5811387588030673e-8
+      ],
+      "targets": [
+        {
+          "name": "acid",
+          "relative_null_projection": 3.1975327110889786e-32,
+          "estimable_at_tolerance": true,
+          "witness_null_direction": null,
+          "witness_max_observation_change": null,
+          "witness_target_change": null
+        },
+        {
+          "name": "diluent",
+          "relative_null_projection": 5.00083993531247e-32,
+          "estimable_at_tolerance": true,
+          "witness_null_direction": null,
+          "witness_max_observation_change": null,
+          "witness_target_change": null
+        },
+        {
+          "name": "sum",
+          "relative_null_projection": 1.601841957538135e-32,
+          "estimable_at_tolerance": true,
+          "witness_null_direction": null,
+          "witness_max_observation_change": null,
+          "witness_target_change": null
+        }
+      ]
+    },
+    "near_collinear_loose": {
+      "n": 3,
+      "p": 3,
+      "rank": 2,
+      "nullity": 1,
+      "residual_dof": 1,
+      "rtol": 0.00001,
+      "scaled_pivots": [
+        1.3904435800611732,
+        0.525225731891671
+      ],
+      "targets": [
+        {
+          "name": "acid",
+          "relative_null_projection": 0.7071067847220811,
+          "estimable_at_tolerance": false,
+          "witness_null_direction": [
+            -6.350813262816602e-19,
+            0.10000000099999991,
+            -0.09999999600000012
+          ],
+          "witness_max_observation_change": 4.999999789201404e-9,
+          "witness_target_change": 0.10000000099999991
+        },
+        {
+          "name": "diluent",
+          "relative_null_projection": 0.7071067776510137,
+          "estimable_at_tolerance": false,
+          "witness_null_direction": [
+            4.66035401135015e-18,
+            -0.09999999600000012,
+            0.09999999100000058
+          ],
+          "witness_max_observation_change": 4.999999539401223e-9,
+          "witness_target_change": 0.09999999100000058
+        },
+        {
+          "name": "sum",
+          "relative_null_projection": 2.4999999310883106e-8,
+          "estimable_at_tolerance": true,
+          "witness_null_direction": null,
+          "witness_max_observation_change": null,
+          "witness_target_change": null
+        }
+      ]
+    }
+  },
+  "P6": [
+    {
+      "pair": "Lu/La",
+      "ratio": 9.473636819886046,
+      "illustrative_reported_error_rectangle": [
+        8.737439681589235,
+        10.278643111018189
+      ],
+      "energy_double_difference": -5.573966783563294,
+      "energy_interval": [
+        -5.776139088070201,
+        -5.3734299055944845
+      ],
+      "required_joint_ready_probability_cross_ratio_if_all_other_terms_cancel": 9.473636819886046,
+      "scope": "known target, conditional required ratio, not prediction"
+    },
+    {
+      "pair": "Dy/Nd",
+      "ratio": 5.415526227672699,
+      "illustrative_reported_error_rectangle": [
+        5.106689175280903,
+        5.75189646784081
+      ],
+      "energy_double_difference": -4.1876278785467065,
+      "energy_interval": [
+        -4.337008752208433,
+        -4.042066565855432
+      ],
+      "required_joint_ready_probability_cross_ratio_if_all_other_terms_cancel": 5.415526227672699,
+      "scope": "known target, conditional required ratio, not prediction"
+    },
+    {
+      "pair": "Sm/Nd",
+      "ratio": 3.3559903382912237,
+      "illustrative_reported_error_rectangle": [
+        3.269473140495868,
+        3.4451733030851055
+      ],
+      "energy_double_difference": -3.0013895627279696,
+      "energy_interval": [
+        -3.066405910496836,
+        -2.936644022098135
+      ],
+      "required_joint_ready_probability_cross_ratio_if_all_other_terms_cancel": 3.3559903382912237,
+      "scope": "known target, conditional required ratio, not prediction"
+    },
+    {
+      "pair": "Gd/Eu",
+      "ratio": 1.999020403815543,
+      "illustrative_reported_error_rectangle": [
+        1.8938588728905998,
+        2.10919478132105
+      ],
+      "energy_double_difference": -1.717067589891972,
+      "energy_interval": [
+        -1.8500611356101122,
+        -1.5831028104481606
+      ],
+      "required_joint_ready_probability_cross_ratio_if_all_other_terms_cancel": 1.999020403815543,
+      "scope": "known target, conditional required ratio, not prediction"
+    }
+  ],
+  "relative": [
+    {
+      "rho": 0,
+      "equal_variance_difference_sd_over_single": 1.4142135623730951
+    },
+    {
+      "rho": 0.25,
+      "equal_variance_difference_sd_over_single": 1.224744871391589
+    },
+    {
+      "rho": 0.5,
+      "equal_variance_difference_sd_over_single": 1
+    },
+    {
+      "rho": 0.75,
+      "equal_variance_difference_sd_over_single": 0.7071067811865476
+    },
+    {
+      "rho": 0.9508,
+      "equal_variance_difference_sd_over_single": 0.3136877428271625
+    },
+    {
+      "rho": 1,
+      "equal_variance_difference_sd_over_single": 0
+    }
+  ],
+  "notes": "All designs are explicit illustrative matrices, not re-fit of 1970 raw scan. Source fixed effects are unrestricted; full rank is not causal identification. LI/LII printed errors rectangles not confidence intervals; 298.15 K reference, LII T not established.",
+  "input_blob_sha": "52169a0a2057c666896221e911a1c6b353c1def1"
+}
