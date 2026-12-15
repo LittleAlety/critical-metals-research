@@ -1,0 +1,155 @@
+{
+  "status": "RECOVERED_DESCRIPTIVE",
+  "attempts": [
+    {
+      "route": "figshare",
+      "status": "OK",
+      "license": "CC BY-NC 4.0",
+      "file_id": 35908323
+    }
+  ],
+  "sha256": "e0e5df5a89f724969147062baa5ad89627173fafe92a8326c1c61578c096cde1",
+  "bytes": 9901597,
+  "rows": 1202,
+  "references": 45,
+  "solvent_headers": [
+    "volume ratio of solvent a",
+    "volume ratio of solvent b"
+  ],
+  "legacy": [
+    {
+      "pair": "Nd/Dy",
+      "groups": 6,
+      "comparisons": 38,
+      "flips": 6,
+      "source_refs": 11
+    },
+    {
+      "pair": "La/Ce",
+      "groups": 6,
+      "comparisons": 25,
+      "flips": 6,
+      "source_refs": 11
+    },
+    {
+      "pair": "Nd/Tb",
+      "groups": 5,
+      "comparisons": 25,
+      "flips": 8,
+      "source_refs": 10
+    },
+    {
+      "pair": "Gd/Tb",
+      "groups": 5,
+      "comparisons": 24,
+      "flips": 3,
+      "source_refs": 10
+    },
+    {
+      "pair": "Er/Ho",
+      "groups": 5,
+      "comparisons": 21,
+      "flips": 4,
+      "source_refs": 10
+    },
+    {
+      "pair": "Pr/Nd",
+      "groups": 6,
+      "comparisons": 16,
+      "flips": 4,
+      "source_refs": 12
+    }
+  ],
+  "reference_condition_matched": [
+    {
+      "pair": "Nd/Dy",
+      "groups": 5,
+      "comparisons": 30,
+      "flips": 6,
+      "source_refs": 5
+    },
+    {
+      "pair": "La/Ce",
+      "groups": 4,
+      "comparisons": 23,
+      "flips": 6,
+      "source_refs": 4
+    },
+    {
+      "pair": "Nd/Tb",
+      "groups": 4,
+      "comparisons": 24,
+      "flips": 6,
+      "source_refs": 4
+    },
+    {
+      "pair": "Gd/Tb",
+      "groups": 4,
+      "comparisons": 23,
+      "flips": 0,
+      "source_refs": 4
+    },
+    {
+      "pair": "Er/Ho",
+      "groups": 5,
+      "comparisons": 22,
+      "flips": 4,
+      "source_refs": 5
+    },
+    {
+      "pair": "Pr/Nd",
+      "groups": 3,
+      "comparisons": 13,
+      "flips": 2,
+      "source_refs": 3
+    }
+  ],
+  "matched_practical_threshold": [
+    {
+      "pair": "Nd/Dy",
+      "groups": 5,
+      "comparisons": 30,
+      "flips": 6,
+      "source_refs": 5
+    },
+    {
+      "pair": "La/Ce",
+      "groups": 4,
+      "comparisons": 17,
+      "flips": 3,
+      "source_refs": 4
+    },
+    {
+      "pair": "Nd/Tb",
+      "groups": 4,
+      "comparisons": 24,
+      "flips": 6,
+      "source_refs": 4
+    },
+    {
+      "pair": "Gd/Tb",
+      "groups": 4,
+      "comparisons": 19,
+      "flips": 0,
+      "source_refs": 4
+    },
+    {
+      "pair": "Er/Ho",
+      "groups": 5,
+      "comparisons": 16,
+      "flips": 4,
+      "source_refs": 5
+    },
+    {
+      "pair": "Pr/Nd",
+      "groups": 3,
+      "comparisons": 10,
+      "flips": 0,
+      "source_refs": 3
+    }
+  ],
+  "scope": "Fingerprint/reference/recorded condition matching only; actual acid chemistry, O/A, activities, molecular identity and equilibrium uncertainty not independently certified. No source-family blind use.",
+  "run_id": 49444618475,
+  "job_id": 152202424824,
+  "script_commit": "466f679e1cd1557c566a9ee52d58b18a3152eee8"
+}
