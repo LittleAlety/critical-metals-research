@@ -1,0 +1,153 @@
+{
+  "classification": "SYNTHETIC_FORMULA_CHECKS_ONLY",
+  "temperature_K": 298.15,
+  "checks": [
+    {
+      "id": "M1-C01",
+      "label": "three-part cycle closure",
+      "actual": -3.436564151532965,
+      "expected": -3.436564151532967,
+      "tolerance": 1e-10,
+      "status": "PASS"
+    },
+    {
+      "id": "M1-C02",
+      "label": "sign convention A favored",
+      "actual": true,
+      "expected": true,
+      "tolerance": null,
+      "status": "PASS"
+    },
+    {
+      "id": "M1-C03",
+      "label": "A/B swap antisymmetry",
+      "actual": 0,
+      "expected": 0,
+      "tolerance": 1e-10,
+      "status": "PASS"
+    },
+    {
+      "id": "M1-C04",
+      "label": "virtual intermediate gauge invariance",
+      "actual": -3.4365641515329655,
+      "expected": -3.436564151532965,
+      "tolerance": 1e-10,
+      "status": "PASS"
+    },
+    {
+      "id": "M1-C05",
+      "label": "common multiplicative D offset cancellation",
+      "actual": -3.436564151532967,
+      "expected": -3.436564151532967,
+      "tolerance": 1e-10,
+      "status": "PASS"
+    },
+    {
+      "id": "M1-C06",
+      "label": "dominant contribution with conservative bound",
+      "actual": "A",
+      "expected": "A",
+      "tolerance": null,
+      "status": "PASS"
+    },
+    {
+      "id": "M1-C07",
+      "label": "missing margin forces abstention",
+      "actual": "AMBIGUOUS",
+      "expected": "AMBIGUOUS",
+      "tolerance": null,
+      "status": "PASS"
+    },
+    {
+      "id": "M1-C08",
+      "label": "analytic local reversal root",
+      "actual": 0,
+      "expected": 0,
+      "tolerance": 1e-10,
+      "status": "PASS"
+    },
+    {
+      "id": "M1-C09",
+      "label": "continuous opposite endpoint signs",
+      "actual": true,
+      "expected": true,
+      "tolerance": null,
+      "status": "PASS"
+    },
+    {
+      "id": "M1-C10",
+      "label": "bounded additive energy error moves root by at most E/m",
+      "actual": 0.12101863663754098,
+      "expected": 0.12101863663754092,
+      "tolerance": 1e-10,
+      "status": "PASS"
+    },
+    {
+      "id": "M1-C11",
+      "label": "log-partition derivative = occupancy mean",
+      "actual": 1.3398283296051083,
+      "expected": 1.3398283295835385,
+      "tolerance": 1e-8,
+      "status": "PASS"
+    },
+    {
+      "id": "M1-C12",
+      "label": "log-partition curvature = occupancy variance",
+      "actual": 0.6210698348829702,
+      "expected": 0.621069834865438,
+      "tolerance": 1e-8,
+      "status": "PASS"
+    },
+    {
+      "id": "M1-C13",
+      "label": "preorganization 1% reference energy",
+      "actual": 11.416019004860111,
+      "expected": 11.416019004860116,
+      "tolerance": 0.000001,
+      "status": "PASS"
+    },
+    {
+      "id": "M1-C14",
+      "label": "finite-time kinetic inversion despite equilibrium A selectivity",
+      "actual": true,
+      "expected": true,
+      "tolerance": null,
+      "status": "PASS"
+    },
+    {
+      "id": "M1-C15",
+      "label": "equilibrium limit recovers alpha",
+      "actual": 3.9999999999999996,
+      "expected": 4,
+      "tolerance": 1e-10,
+      "status": "PASS"
+    },
+    {
+      "id": "M1-C16",
+      "label": "early time alpha limit",
+      "actual": 0.14285714193877566,
+      "expected": 0.14285714285714288,
+      "tolerance": 1e-7,
+      "status": "PASS"
+    },
+    {
+      "id": "M1-C17",
+      "label": "equal relaxation times preserve direction but not magnitude",
+      "actual": true,
+      "expected": true,
+      "tolerance": null,
+      "status": "PASS"
+    },
+    {
+      "id": "M1-C18",
+      "label": "selectivity alone does not identify single metal recovery",
+      "actual": true,
+      "expected": true,
+      "tolerance": null,
+      "status": "PASS"
+    }
+  ],
+  "passed": 18,
+  "failed": 0,
+  "notes": "No experimental data or fitted constants; checks do not establish novelty, empirical prediction or identifiable decomposition."
+}
