@@ -13,7 +13,7 @@ try:
     meta=json.loads(get("https://api.figshare.com/v2/articles/20073528"))
     assert meta["doi"].lower()=="10.1021/jacsau.2c00122.s002"
     f=next(x for x in meta["files"] if x["name"]=="au2c00122_si_002.xlsx")
-    blob=get(f["downloadUrl"])
+    blob=get(f.get("downloadUrl") or f.get("download_url") or ("https://api.figshare.com/v2/file/download/"+str(f["id"])))
     assert len(blob)==f["size"] and blob[:4]==b"PK\x03\x04"
     if f.get("computed_md5"): assert hashlib.md5(blob).hexdigest()==f["computed_md5"]
     attempts.append({"route":"figshare","status":"OK","license":meta.get("license",{}).get("name"),"file_id":f["id"]})
