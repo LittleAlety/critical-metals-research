@@ -1,0 +1,117 @@
+{
+  "source": "Woodhead et al. 2019, DOI 10.1080/07366299.2019.1625201, Table SI2",
+  "objective": "Weighted least squares on log(predicted organic HNO3 / observed organic HNO3), standardized by reported rowwise relative standard deviation; positive beta optimized in log space; gamma_s fixed to published correlation.",
+  "rows": 58,
+  "folds": [
+    {
+      "heldout_series": 1,
+      "training_series": [
+        2,
+        4
+      ],
+      "train_n": 39,
+      "test_n": 19,
+      "published_train": {
+        "RMSE_log": 0.0791528,
+        "RMSE_relative": 0.0896448
+      },
+      "refit_train": {
+        "RMSE_log": 0.0721336,
+        "RMSE_relative": 0.0797174
+      },
+      "published_test": {
+        "RMSE_log": 0.1239497,
+        "RMSE_relative": 0.1169723
+      },
+      "refit_test": {
+        "RMSE_log": 0.1353809,
+        "RMSE_relative": 0.1230014
+      },
+      "published_weighted_SSE": 15.4371,
+      "refit_weighted_SSE": 11.8177,
+      "fitted_beta": [
+        0.00000104371385,
+        0.0000506807758,
+        0.0217343,
+        0.450174,
+        0.326664
+      ]
+    },
+    {
+      "heldout_series": 2,
+      "training_series": [
+        1,
+        4
+      ],
+      "train_n": 46,
+      "test_n": 12,
+      "published_train": {
+        "RMSE_log": 0.1070666,
+        "RMSE_relative": 0.1107407
+      },
+      "refit_train": {
+        "RMSE_log": 0.1137182,
+        "RMSE_relative": 0.1248441
+      },
+      "published_test": {
+        "RMSE_log": 0.0272922,
+        "RMSE_relative": 0.0277763
+      },
+      "refit_test": {
+        "RMSE_log": 0.0634254,
+        "RMSE_relative": 0.0637176
+      },
+      "published_weighted_SSE": 58.2308,
+      "refit_weighted_SSE": 50.9532,
+      "fitted_beta": [
+        4.50850639e-7,
+        0.000154552,
+        0.0216374,
+        0.469893,
+        0.634394
+      ]
+    },
+    {
+      "heldout_series": 4,
+      "training_series": [
+        1,
+        2
+      ],
+      "train_n": 31,
+      "test_n": 27,
+      "published_train": {
+        "RMSE_log": 0.0985124,
+        "RMSE_relative": 0.0931918
+      },
+      "refit_train": {
+        "RMSE_log": 0.1108503,
+        "RMSE_relative": 0.123041
+      },
+      "published_test": {
+        "RMSE_log": 0.0933736,
+        "RMSE_relative": 0.1061364
+      },
+      "refit_test": {
+        "RMSE_log": 0.174259,
+        "RMSE_relative": 0.212874
+      },
+      "published_weighted_SSE": 48.5842,
+      "refit_weighted_SSE": 37.4543,
+      "fitted_beta": [
+        9.03637871e-7,
+        0.000155902,
+        0.022718,
+        0.619816,
+        0.340667
+      ]
+    }
+  ],
+  "conclusion": "Refitting the five beta parameters lowers the weighted training objective in each fold, but does not improve unweighted relative RMSE on held-out series in any of the three folds. This is a concrete warning that optimizing the heteroscedastic weighted objective can trade off median-scale predictive accuracy and that the published parameter set is a stronger baseline for transfer in these splits.",
+  "limitations": [
+    "Only three series folds; Series 3 is excluded by the source authors due to systematic offset.",
+    "Series 1/4 are ambient 20–25 C; Series 2 is 20±0.5 C; all same paper and not independent external sources.",
+    "Gamma_s is fixed to published coefficients; no joint activity-model uncertainty is propagated.",
+    "Local Levenberg–Marquardt-style optimization from published starting values; no global multi-start or profile-likelihood identifiability analysis.",
+    "Not a lanthanide extraction model; nitric acid distribution only."
+  ]
+}

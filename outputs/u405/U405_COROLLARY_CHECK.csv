@@ -1,0 +1,17 @@
+﻿check,metric,value,note
+i_factorable,F_minus_1,2.22044604925e-16,should be ~1e-16
+ii_general_h,abs(F - crossratio),0,should be ~1e-16
+ii_single_cell_x4,F,4,should be exactly 4
+iii_lnF_eq_Omega_factorable,abs(lnF - Omega),2.22044604925e-16,should be ~1e-16
+iii_lnF_eq_Omega_with_h,abs(lnF - Omega),6.66133814775e-16,should be ~1e-16
+iv_gauge_invariance,rel_diff,2.96059473233e-16,should be ~1e-16
+v_additive_all_minors,max|F-1|,2.22044604925e-16,should be ~1e-15
+v_nonadditive_one_minor,F,2.45960311116,should be exp(0.9)=2.4596
+vi_anchor_Nd-Gd,F,4.73151288405,Omega=1.554245
+vi_anchor_Sm-Gd,F,3.68128913772,Omega=1.303263
+vi_anchor_Eu-Gd,F,0.2930892819,Omega=-1.227278
+vi_anchor_La-Lu,F,6.62216264411,Omega=1.890422
+vi_anchor_Nd-Dy,F,9.12011122741,Omega=2.210482
+vii_sigma1_vs_lnF_factorable(F=1),sigma1,2.22044604925e-16,|lnF|/2=1.11022302e-16
+vii_sigma1_vs_lnF_single x4,sigma1,0.69314718056,|lnF|/2=0.693147181
+vii_sigma1_vs_lnF_with_h(F=3),sigma1,0.549306144334,|lnF|/2=0.549306144

@@ -1,0 +1,177 @@
+{
+  "scope": "repository transcriptions; no new SI values; conditional descriptive regression not physical parameterization",
+  "counts": {
+    "woodhead_all": 74,
+    "woodhead_fit": 58,
+    "baldwin_water": 29,
+    "baldwin_D_pairs": 20,
+    "nobley_table1": 3,
+    "nobley_table2": 3
+  },
+  "woodhead_fit_acid_M": [
+    0.677,
+    8.41
+  ],
+  "woodhead_fit_TODGA_M": [
+    0.05,
+    0.4
+  ],
+  "models": [
+    {
+      "name": "intercept",
+      "p": 4,
+      "beta": [
+        1.1746924312534708,
+        1.9983820395910954,
+        3.1730745854026017,
+        4.836832731578854
+      ],
+      "sse": 6.798803096122859,
+      "rmse_log": 0.5830438703958245,
+      "loo_rmse_log": 0.7062712240389609,
+      "hold_lowest_each_rmse_log": 0.9155092743614383,
+      "hold_highest_each_rmse_log": 0.9439589113559059
+    },
+    {
+      "name": "linear_loading",
+      "p": 5,
+      "beta": [
+        2.2545496766682946,
+        3.028930734986978,
+        3.661229230590125,
+        5.191854291715234,
+        -0.29585130011365035
+      ],
+      "sse": 0.18402099741597944,
+      "rmse_log": 0.09592210313999049,
+      "loo_rmse_log": 0.12744129796427592,
+      "hold_lowest_each_rmse_log": 0.177175269555088,
+      "hold_highest_each_rmse_log": 0.15520099612705246
+    },
+    {
+      "name": "depletion_proxy",
+      "p": 5,
+      "beta": [
+        1.9372749123738033,
+        2.6316612724769977,
+        3.3769174976878897,
+        4.979424434339875,
+        0.9031851412436694
+      ],
+      "sse": 1.2160751871460855,
+      "rmse_log": 0.24658418310448113,
+      "loo_rmse_log": 0.37655318595135956,
+      "hold_lowest_each_rmse_log": 0.4509361332915321,
+      "hold_highest_each_rmse_log": 0.9441551562192565
+    },
+    {
+      "name": "water_only",
+      "p": 5,
+      "beta": [
+        2.7180961486804645,
+        3.799019709922588,
+        4.655385239014777,
+        6.145510466980491,
+        -0.12861697645224943
+      ],
+      "sse": 0.6418318354304139,
+      "rmse_log": 0.17914126205740735,
+      "loo_rmse_log": 0.24035503488489232,
+      "hold_lowest_each_rmse_log": 0.25692488179390954,
+      "hold_highest_each_rmse_log": 0.3295825176745924
+    },
+    {
+      "name": "linear_loading_water",
+      "p": 6,
+      "beta": [
+        2.38235688447458,
+        3.2250074282535066,
+        3.896429828588454,
+        5.415062870691832,
+        -0.23524706248888116,
+        -0.0290843895947244
+      ],
+      "sse": 0.14675190967893362,
+      "rmse_log": 0.08565976584106848,
+      "loo_rmse_log": 0.12071629839730716,
+      "hold_lowest_each_rmse_log": 0.14672392205008264,
+      "hold_highest_each_rmse_log": 0.12689783214706302
+    },
+    {
+      "name": "depletion_proxy_water",
+      "p": 6,
+      "beta": [
+        2.5331694770026676,
+        3.4708729702608743,
+        4.246074825205218,
+        5.767761676481034,
+        0.3959318913887203,
+        -0.08534846254202573
+      ],
+      "sse": 0.26580473050282905,
+      "rmse_log": 0.11528328814334475,
+      "loo_rmse_log": 0.1570271269830089,
+      "hold_lowest_each_rmse_log": 0.18225150005619814,
+      "hold_highest_each_rmse_log": 0.33637963254250547
+    }
+  ],
+  "water_profiles": [
+    {
+      "name": "linear_loading_water",
+      "water_coefficient_per_0_01M": -0.0290843895947244,
+      "profile_SSE_formula": "SSE_min + curvature*(water_coefficient-center)^2",
+      "curvature": 44.05841357180666,
+      "SSE_at_zero": 0.18402099741597944,
+      "SSE_min": 0.14675190967893362,
+      "df": 14,
+      "conditional_iid_95_interval": [
+        -0.062166834953491845,
+        0.003998055764043041
+      ],
+      "illustrative_digitization_only_95_interval": [
+        -0.046210615185871905,
+        -0.011958164003576896
+      ],
+      "variance_inflation": 8.447762182662217
+    },
+    {
+      "name": "depletion_proxy_water",
+      "water_coefficient_per_0_01M": -0.08534846254202573,
+      "profile_SSE_formula": "SSE_min + curvature*(water_coefficient-center)^2",
+      "curvature": 130.45352632756325,
+      "SSE_at_zero": 1.2160751871460855,
+      "SSE_min": 0.26580473050282905,
+      "df": 14,
+      "conditional_iid_95_interval": [
+        -0.11122305941009979,
+        -0.05947386567395167
+      ],
+      "illustrative_digitization_only_95_interval": [
+        -0.09530132898748138,
+        -0.07539559609657008
+      ],
+      "variance_inflation": 2.85308500642163
+    }
+  ],
+  "structural_alias": {
+    "baldwin": "acid is constant, so beta_acid * acid is exactly absorbed into each element intercept; profile flat over the real line",
+    "woodhead": "acid-only observations do not identify metal response without a separately justified transfer relation",
+    "nobley": "summary ligand slopes lack independent water perturbation and raw D; no valid shared water coefficient",
+    "joint": "a sum of likelihoods on different observables does not itself supply a cross-source parameter map; no joint physical Fisher matrix or blind prediction claimed"
+  },
+  "limitations": [
+    "D is digitized, not raw; pairing inherits digitization and transcription uncertainty",
+    "M and water are equilibrium outputs, hence predictors are endogenous",
+    "depletion proxy 0.25-3M ignores acid and other complexes; not measured free ligand",
+    "LOO and extreme loading holdouts are within-source only",
+    "conditional iid intervals ignore source, systematic and predictor errors; not mechanistic confidence intervals",
+    "no direct causal interpretation"
+  ],
+  "input_blob_shas": {
+    "data/transcribed/baldwin2018_table_s4_water_loading.csv": "3e4467d2a65399565965792a6635fbaf700669d3",
+    "data/transcribed/baldwin2018_figure2b_distribution_digitized.csv": "beb1c5964143330d44f8a99b21c3826ea9d69134",
+    "data/transcribed/woodhead2019_table_si2_todga_exxsol_d80.csv": "ccfaa69c3a8c23dc787334b3d1960ad4b743d916",
+    "data/transcribed/nobley2025_table1_slopes.csv": "ad6ef09f379785d838364ee3c053ab4bceae9623",
+    "data/transcribed/nobley2025_table2_slopes.csv": "b925b0a42655f8724f857cb7bbe6cb63b8af66f5"
+  }
+}

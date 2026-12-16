@@ -1,0 +1,28 @@
+{
+  "status": "SYNTHETIC_FULL_IMPLICIT_ACTIVITY_RESPONSE_VALIDATION",
+  "equilibrium": {
+    "ionic_strength_M": 0.29870300191878085,
+    "outer_iterations": 42,
+    "inner_newton_iterations": 0,
+    "mass_balance_residual_max_abs": 2.2037927038809357e-14,
+    "ionic_strength_residual": 1.837419105754634e-14
+  },
+  "full_augmented_jacobian": {
+    "definition": "d(F_1..F_n,G_I)/d(ln a_1..ln a_n,I)",
+    "max_analytic_vs_central_FD_error": 3.7541525443884893e-11
+  },
+  "inventory_sensitivity": {
+    "definition": "d(ln activities,I)/d(analytical component totals)",
+    "max_analytic_vs_full_resolve_FD_error": 0.000002277523718119401
+  },
+  "charge_balance": {
+    "total_charge": -1.3877787807814457e-17,
+    "species_charge_reconstruction": 6.041694922132024e-14
+  },
+  "limitations": [
+    "Synthetic species, constants and inventories only.",
+    "Davies aqueous activity model; no organic phase or solvent-specific nonideality.",
+    "The augmented derivative includes dgamma/dI and ionic-strength closure but does not establish that Davies is accurate for concentrated nitrate/lanthanide solutions.",
+    "No experimental fitting, uncertainty propagation or cross-source validation."
+  ]
+}

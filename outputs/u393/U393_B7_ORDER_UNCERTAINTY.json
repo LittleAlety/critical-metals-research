@@ -1,0 +1,130 @@
+{
+  "source_blob": "522c139cffc782daff69fd8b43b053f38bba2248",
+  "classification": "CONDITIONAL_NECESSARY_BOUNDS",
+  "results": [
+    {
+      "k": 1,
+      "e": 0,
+      "qmin": 1.4158000000000002,
+      "witness": [
+        26,
+        19
+      ],
+      "forced_pairs": 378,
+      "min_required_L_lipschitz_lower_bound": 0.4851000000000001,
+      "coupling_witness": [
+        26,
+        19
+      ]
+    },
+    {
+      "k": 1,
+      "e": 0.0025,
+      "qmin": 1.4158000000000002,
+      "witness": [
+        26,
+        19
+      ],
+      "forced_pairs": 346,
+      "min_required_L_lipschitz_lower_bound": 0.4851000000000001,
+      "coupling_witness": [
+        26,
+        19
+      ]
+    },
+    {
+      "k": 1,
+      "e": 0.005,
+      "qmin": 1.4158000000000002,
+      "witness": [
+        26,
+        19
+      ],
+      "forced_pairs": 339,
+      "min_required_L_lipschitz_lower_bound": 0.4851000000000001,
+      "coupling_witness": [
+        26,
+        19
+      ]
+    },
+    {
+      "k": 1,
+      "e": 0.01,
+      "qmin": 1.4158000000000002,
+      "witness": [
+        26,
+        19
+      ],
+      "forced_pairs": 316,
+      "min_required_L_lipschitz_lower_bound": 0.4851000000000001,
+      "coupling_witness": [
+        26,
+        19
+      ]
+    },
+    {
+      "k": 1,
+      "e": 0.02,
+      "qmin": 1.4158000000000002,
+      "witness": [
+        26,
+        19
+      ],
+      "forced_pairs": 286,
+      "min_required_L_lipschitz_lower_bound": 0.4851000000000001,
+      "coupling_witness": [
+        26,
+        19
+      ]
+    },
+    {
+      "k": 1,
+      "e": 0.03,
+      "qmin": 1.4158000000000002,
+      "witness": [
+        26,
+        19
+      ],
+      "forced_pairs": 260,
+      "min_required_L_lipschitz_lower_bound": 0.4851000000000001,
+      "coupling_witness": [
+        26,
+        19
+      ]
+    },
+    {
+      "k": 1,
+      "e": 0.04,
+      "qmin": 1.3943825,
+      "witness": [
+        27,
+        19
+      ],
+      "forced_pairs": 246,
+      "min_required_L_lipschitz_lower_bound": 0.4507228571428571,
+      "coupling_witness": [
+        27,
+        19
+      ]
+    },
+    {
+      "k": 1,
+      "e": 0.05,
+      "qmin": 0.6642771428571429,
+      "witness": [
+        17,
+        19
+      ],
+      "forced_pairs": 243,
+      "min_required_L_lipschitz_lower_bound": 0,
+      "coupling_witness": null
+    }
+  ],
+  "threshold": 0.04253232278198844,
+  "notes": [
+    "Independent symmetric relative aqueous concentration intervals are assumed, not measured uncertainties.",
+    "Only forced order pairs are used; absence of rejection is not a feasibility certificate.",
+    "For B(c,L) monotone in c and Lipschitz in L, the pairwise coupling bound is necessary, not sufficient.",
+    "Threshold is the largest order-overlap breakpoint among violating pairs; equality retains forced order."
+  ]
+}

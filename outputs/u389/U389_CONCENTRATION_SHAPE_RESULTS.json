@@ -1,0 +1,1050 @@
+{
+  "classification": "RETROSPECTIVE_CONCENTRATION_SERIES",
+  "tasks": [
+    {
+      "id": "01",
+      "task": "Reconcile existing absolute-D tables",
+      "status": "AUDITED",
+      "result": {
+        "n": 73,
+        "maxLog": 0.000048970810062165526,
+        "maxX": 2.4424906541753444e-15,
+        "maxC": 0.00004606230728398941,
+        "raw_hash_missing": 73,
+        "all_diluents_unassigned": true
+      }
+    },
+    {
+      "id": "02",
+      "task": "Nominal concentration and missingness audit",
+      "status": "AUDITED",
+      "result": {
+        "Nd": [
+          {
+            "c": 0.01,
+            "n": 5,
+            "min_c": 0.0112,
+            "max_c": 0.0112
+          },
+          {
+            "c": 0.05,
+            "n": 5,
+            "min_c": 0.0527,
+            "max_c": 0.0527
+          },
+          {
+            "c": 0.1,
+            "n": 5,
+            "min_c": 0.1028,
+            "max_c": 0.103
+          },
+          {
+            "c": 0.2,
+            "n": 5,
+            "min_c": 0.2003,
+            "max_c": 0.2003
+          },
+          {
+            "c": 0.4,
+            "n": 5,
+            "min_c": 0.3863,
+            "max_c": 0.3906
+          }
+        ],
+        "Dy": [
+          {
+            "c": 0.01,
+            "n": 5,
+            "min_c": 0.01,
+            "max_c": 0.01
+          },
+          {
+            "c": 0.05,
+            "n": 5,
+            "min_c": 0.0499,
+            "max_c": 0.0499
+          },
+          {
+            "c": 0.1,
+            "n": 5,
+            "min_c": 0.0996,
+            "max_c": 0.0999
+          },
+          {
+            "c": 0.2,
+            "n": 5,
+            "min_c": 0.1997,
+            "max_c": 0.1997
+          },
+          {
+            "c": 0.4,
+            "n": 5,
+            "min_c": 0.3975,
+            "max_c": 0.3993
+          }
+        ],
+        "Pr": [
+          {
+            "c": 0.01,
+            "n": 5,
+            "min_c": 0.0099,
+            "max_c": 0.01
+          },
+          {
+            "c": 0.05,
+            "n": 5,
+            "min_c": 0.0499,
+            "max_c": 0.05
+          },
+          {
+            "c": 0.1,
+            "n": 5,
+            "min_c": 0.0998,
+            "max_c": 0.1
+          },
+          {
+            "c": 0.2,
+            "n": 4,
+            "min_c": 0.1997,
+            "max_c": 0.2002
+          },
+          {
+            "c": 0.4,
+            "n": 4,
+            "min_c": 0.4005,
+            "max_c": 0.4005
+          }
+        ]
+      }
+    },
+    {
+      "id": "03",
+      "task": "Label-invariant log10D aggregation",
+      "status": "DESCRIPTIVE",
+      "result": {
+        "Nd": [
+          {
+            "c": 0.01,
+            "n": 5,
+            "mean": -1.0378,
+            "min": -1.4881,
+            "max": -0.6782,
+            "min_c": 0.0112,
+            "max_c": 0.0112
+          },
+          {
+            "c": 0.05,
+            "n": 5,
+            "mean": 0.57078,
+            "min": -0.041,
+            "max": 1.2472,
+            "min_c": 0.0527,
+            "max_c": 0.0527
+          },
+          {
+            "c": 0.1,
+            "n": 5,
+            "mean": 1.58034,
+            "min": 0.8239,
+            "max": 2.2986,
+            "min_c": 0.1028,
+            "max_c": 0.103
+          },
+          {
+            "c": 0.2,
+            "n": 5,
+            "mean": 2.2412199999999998,
+            "min": 1.6386,
+            "max": 2.6991,
+            "min_c": 0.2003,
+            "max_c": 0.2003
+          },
+          {
+            "c": 0.4,
+            "n": 5,
+            "mean": 2.3514,
+            "min": 1.6386,
+            "max": 2.6946,
+            "min_c": 0.3863,
+            "max_c": 0.3906
+          }
+        ],
+        "Dy": [
+          {
+            "c": 0.01,
+            "n": 5,
+            "mean": 0.5721400000000001,
+            "min": 0.2004,
+            "max": 0.937,
+            "min_c": 0.01,
+            "max_c": 0.01
+          },
+          {
+            "c": 0.05,
+            "n": 5,
+            "mean": 1.7580200000000001,
+            "min": 1.1644,
+            "max": 2.3451,
+            "min_c": 0.0499,
+            "max_c": 0.0499
+          },
+          {
+            "c": 0.1,
+            "n": 5,
+            "mean": 2.534,
+            "min": 1.576,
+            "max": 3.0643,
+            "min_c": 0.0996,
+            "max_c": 0.0999
+          },
+          {
+            "c": 0.2,
+            "n": 5,
+            "mean": 2.8360200000000004,
+            "min": 2.1675,
+            "max": 3.0318,
+            "min_c": 0.1997,
+            "max_c": 0.1997
+          },
+          {
+            "c": 0.4,
+            "n": 5,
+            "mean": 2.82172,
+            "min": 2.1675,
+            "max": 3.0275,
+            "min_c": 0.3975,
+            "max_c": 0.3993
+          }
+        ],
+        "Pr": [
+          {
+            "c": 0.01,
+            "n": 5,
+            "mean": -0.9766,
+            "min": -1.3354,
+            "max": -0.6038,
+            "min_c": 0.0099,
+            "max_c": 0.01
+          },
+          {
+            "c": 0.05,
+            "n": 5,
+            "mean": 0.6281399999999999,
+            "min": -0.0066,
+            "max": 1.2668,
+            "min_c": 0.0499,
+            "max_c": 0.05
+          },
+          {
+            "c": 0.1,
+            "n": 5,
+            "mean": 1.71448,
+            "min": 0.9288,
+            "max": 2.3105,
+            "min_c": 0.0998,
+            "max_c": 0.1
+          },
+          {
+            "c": 0.2,
+            "n": 4,
+            "mean": 2.1881999999999997,
+            "min": 1.6902,
+            "max": 2.7601,
+            "min_c": 0.1997,
+            "max_c": 0.2002
+          },
+          {
+            "c": 0.4,
+            "n": 4,
+            "mean": 2.36215,
+            "min": 1.7361,
+            "max": 2.7306,
+            "min_c": 0.4005,
+            "max_c": 0.4005
+          }
+        ]
+      }
+    },
+    {
+      "id": "04",
+      "task": "Nominal log-concentration secants",
+      "status": "DESCRIPTIVE",
+      "result": {
+        "Nd": [
+          {
+            "from": 0.01,
+            "to": 0.05,
+            "slope": 2.3013576977856984,
+            "complete_both": true
+          },
+          {
+            "from": 0.05,
+            "to": 0.1,
+            "slope": 3.3536857274744856,
+            "complete_both": true
+          },
+          {
+            "from": 0.1,
+            "to": 0.2,
+            "slope": 2.195395839349159,
+            "complete_both": true
+          },
+          {
+            "from": 0.2,
+            "to": 0.4,
+            "slope": 0.36601003749469013,
+            "complete_both": true
+          }
+        ],
+        "Dy": [
+          {
+            "from": 0.01,
+            "to": 0.05,
+            "slope": 1.6966107166880753,
+            "complete_both": true
+          },
+          {
+            "from": 0.05,
+            "to": 0.1,
+            "slope": 2.5777497630706945,
+            "complete_both": true
+          },
+          {
+            "from": 0.1,
+            "to": 0.2,
+            "slope": 1.0032887232178833,
+            "complete_both": true
+          },
+          {
+            "from": 0.2,
+            "to": 0.4,
+            "slope": -0.04750357175689069,
+            "complete_both": true
+          }
+        ],
+        "Pr": [
+          {
+            "from": 0.01,
+            "to": 0.05,
+            "slope": 2.2958638998026966,
+            "complete_both": true
+          },
+          {
+            "from": 0.05,
+            "to": 0.1,
+            "slope": 3.6087433665999376,
+            "complete_both": true
+          },
+          {
+            "from": 0.1,
+            "to": 0.2,
+            "slope": 1.5736637771100404,
+            "complete_both": false
+          },
+          {
+            "from": 0.2,
+            "to": 0.4,
+            "slope": 0.5778493921056583,
+            "complete_both": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "05",
+      "task": "Conditional convexity screen using nominal total ligand as proxy",
+      "status": "CONDITIONAL",
+      "result": [
+        {
+          "metal": "Nd",
+          "mid": 0.05,
+          "chord_excess_log10D": -0.22142132715230423,
+          "min_uniform_log10_error_to_remove": 0
+        },
+        {
+          "metal": "Nd",
+          "mid": 0.1,
+          "chord_excess_log10D": 0.17434000000000016,
+          "min_uniform_log10_error_to_remove": 0.08717000000000008
+        },
+        {
+          "metal": "Nd",
+          "mid": 0.2,
+          "chord_excess_log10D": 0.27534999999999976,
+          "min_uniform_log10_error_to_remove": 0.13767499999999988
+        },
+        {
+          "metal": "Dy",
+          "mid": 0.05,
+          "chord_excess_log10D": -0.1854012927066615,
+          "min_uniform_log10_error_to_remove": 0
+        },
+        {
+          "metal": "Dy",
+          "mid": 0.1,
+          "chord_excess_log10D": 0.23697999999999952,
+          "min_uniform_log10_error_to_remove": 0.11848999999999976
+        },
+        {
+          "metal": "Dy",
+          "mid": 0.2,
+          "chord_excess_log10D": 0.15816000000000052,
+          "min_uniform_log10_error_to_remove": 0.07908000000000026
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "task": "Necessary finite-load capacity for observed plateau under fixed acid fraction",
+      "status": "CONDITIONAL",
+      "result": [
+        {
+          "metal": "Nd",
+          "nmin": 1,
+          "epsilon_log10": 0,
+          "min_max_Bmax_over_a_M": 0.12815664549774058
+        },
+        {
+          "metal": "Nd",
+          "nmin": 1,
+          "epsilon_log10": 0.05,
+          "min_max_Bmax_over_a_M": 0.061316771131315395
+        },
+        {
+          "metal": "Nd",
+          "nmin": 1,
+          "epsilon_log10": 0.25,
+          "min_max_Bmax_over_a_M": 0
+        },
+        {
+          "metal": "Nd",
+          "nmin": 2,
+          "epsilon_log10": 0,
+          "min_max_Bmax_over_a_M": 0.15891021591372542
+        },
+        {
+          "metal": "Nd",
+          "nmin": 2,
+          "epsilon_log10": 0.05,
+          "min_max_Bmax_over_a_M": 0.131164465935461
+        },
+        {
+          "metal": "Nd",
+          "nmin": 2,
+          "epsilon_log10": 0.25,
+          "min_max_Bmax_over_a_M": 0
+        },
+        {
+          "metal": "Nd",
+          "nmin": 3,
+          "epsilon_log10": 0,
+          "min_max_Bmax_over_a_M": 0.1683245334153111
+        },
+        {
+          "metal": "Nd",
+          "nmin": 3,
+          "epsilon_log10": 0.05,
+          "min_max_Bmax_over_a_M": 0.1509355051850593
+        },
+        {
+          "metal": "Nd",
+          "nmin": 3,
+          "epsilon_log10": 0.25,
+          "min_max_Bmax_over_a_M": 0.06635576978741475
+        },
+        {
+          "metal": "Dy",
+          "nmin": 1,
+          "epsilon_log10": 0,
+          "min_max_Bmax_over_a_M": 0.20426843785182797
+        },
+        {
+          "metal": "Dy",
+          "nmin": 1,
+          "epsilon_log10": 0.05,
+          "min_max_Bmax_over_a_M": 0.1542358760509823
+        },
+        {
+          "metal": "Dy",
+          "nmin": 1,
+          "epsilon_log10": 0.25,
+          "min_max_Bmax_over_a_M": 0
+        },
+        {
+          "metal": "Dy",
+          "nmin": 2,
+          "epsilon_log10": 0,
+          "min_max_Bmax_over_a_M": 0.20106084157940926
+        },
+        {
+          "metal": "Dy",
+          "nmin": 2,
+          "epsilon_log10": 0.05,
+          "min_max_Bmax_over_a_M": 0.17709163910455025
+        },
+        {
+          "metal": "Dy",
+          "nmin": 2,
+          "epsilon_log10": 0.25,
+          "min_max_Bmax_over_a_M": 0.048176289255289384
+        },
+        {
+          "metal": "Dy",
+          "nmin": 3,
+          "epsilon_log10": 0,
+          "min_max_Bmax_over_a_M": 0.1999798538796064
+        },
+        {
+          "metal": "Dy",
+          "nmin": 3,
+          "epsilon_log10": 0.05,
+          "min_max_Bmax_over_a_M": 0.18422265215985906
+        },
+        {
+          "metal": "Dy",
+          "nmin": 3,
+          "epsilon_log10": 0.25,
+          "min_max_Bmax_over_a_M": 0.1075800741838821
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "task": "Complete printed SF panel admission",
+      "status": "PASS",
+      "result": {
+        "cells": 25,
+        "values": 50,
+        "solvents": 5,
+        "concentrations": 5,
+        "doi": "10.1007/s40831-017-0122-8"
+      }
+    },
+    {
+      "id": "08",
+      "task": "Historical SF transcription overlap",
+      "status": "AUDITED",
+      "result": {
+        "matched": 20,
+        "missing_uncertainty_in_subset": 1,
+        "uncertainty_conflicts": 0
+      }
+    },
+    {
+      "id": "09",
+      "task": "Two-shared-exponent monotonicity falsification",
+      "status": "CONDITIONAL",
+      "result": [
+        {
+          "solvent": "Solvent 70",
+          "pair": "SF_Dy_Nd",
+          "peaks": [],
+          "troughs": []
+        },
+        {
+          "solvent": "Solvent 70",
+          "pair": "SF_Dy_Pr",
+          "peaks": [],
+          "troughs": []
+        },
+        {
+          "solvent": "Hexane",
+          "pair": "SF_Dy_Nd",
+          "peaks": [],
+          "troughs": []
+        },
+        {
+          "solvent": "Hexane",
+          "pair": "SF_Dy_Pr",
+          "peaks": [],
+          "troughs": []
+        },
+        {
+          "solvent": "Cyclohexanone",
+          "pair": "SF_Dy_Nd",
+          "peaks": [],
+          "troughs": []
+        },
+        {
+          "solvent": "Cyclohexanone",
+          "pair": "SF_Dy_Pr",
+          "peaks": [],
+          "troughs": []
+        },
+        {
+          "solvent": "1-Octanol",
+          "pair": "SF_Dy_Nd",
+          "peaks": [],
+          "troughs": []
+        },
+        {
+          "solvent": "1-Octanol",
+          "pair": "SF_Dy_Pr",
+          "peaks": [],
+          "troughs": []
+        },
+        {
+          "solvent": "Toluene",
+          "pair": "SF_Dy_Nd",
+          "peaks": [
+            [
+              0.01,
+              0.05,
+              0.1
+            ],
+            [
+              0.01,
+              0.05,
+              0.2
+            ],
+            [
+              0.01,
+              0.05,
+              0.4
+            ]
+          ],
+          "troughs": []
+        },
+        {
+          "solvent": "Toluene",
+          "pair": "SF_Dy_Pr",
+          "peaks": [
+            [
+              0.01,
+              0.05,
+              0.1
+            ],
+            [
+              0.01,
+              0.05,
+              0.2
+            ],
+            [
+              0.01,
+              0.05,
+              0.4
+            ],
+            [
+              0.01,
+              0.1,
+              0.2
+            ],
+            [
+              0.01,
+              0.1,
+              0.4
+            ]
+          ],
+          "troughs": []
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "task": "Three-adjacent-exponent ratio: at most one turning point",
+      "status": "CONDITIONAL",
+      "result": {
+        "sign_order_checks": 27,
+        "double_turn_violations": []
+      }
+    },
+    {
+      "id": "11",
+      "task": "Stoichiometric contrast bound under proportional free ligand",
+      "status": "CONDITIONAL",
+      "result": {
+        "n": 40,
+        "M23_violations": [
+          {
+            "solvent": "Solvent 70",
+            "pair": "SF_Dy_Nd",
+            "from": 0.01,
+            "to": 0.05,
+            "slope": -1.142642620675745,
+            "lo": -1.223166001846018,
+            "hi": -1.0674711255608411,
+            "M23": true,
+            "M234": false
+          },
+          {
+            "solvent": "Solvent 70",
+            "pair": "SF_Dy_Pr",
+            "from": 0.01,
+            "to": 0.05,
+            "slope": -1.0862383635129802,
+            "lo": -1.161286147123563,
+            "hi": -1.0139347008133577,
+            "M23": true,
+            "M234": false
+          },
+          {
+            "solvent": "Hexane",
+            "pair": "SF_Dy_Nd",
+            "from": 0.05,
+            "to": 0.1,
+            "slope": -1.3536369546147005,
+            "lo": -1.600392541290762,
+            "hi": -1.1343010917115912,
+            "M23": true,
+            "M234": false
+          },
+          {
+            "solvent": "Hexane",
+            "pair": "SF_Dy_Nd",
+            "from": 0.1,
+            "to": 0.2,
+            "slope": -1.3625700793847084,
+            "lo": -1.6571122864769914,
+            "hi": -1.0473057147783569,
+            "M23": true,
+            "M234": false
+          },
+          {
+            "solvent": "Hexane",
+            "pair": "SF_Dy_Pr",
+            "from": 0.05,
+            "to": 0.1,
+            "slope": -1.308122295362332,
+            "lo": -1.6244908649077934,
+            "hi": -1.014950341465972,
+            "M23": true,
+            "M234": false
+          },
+          {
+            "solvent": "Cyclohexanone",
+            "pair": "SF_Dy_Nd",
+            "from": 0.1,
+            "to": 0.2,
+            "slope": -1.670935723831009,
+            "lo": -1.9442905674137128,
+            "hi": -1.4192252962422773,
+            "M23": true,
+            "M234": false
+          },
+          {
+            "solvent": "1-Octanol",
+            "pair": "SF_Dy_Nd",
+            "from": 0.05,
+            "to": 0.1,
+            "slope": -1.478047296804644,
+            "lo": -1.6974372299795686,
+            "hi": -1.2783011624871041,
+            "M23": true,
+            "M234": false
+          },
+          {
+            "solvent": "1-Octanol",
+            "pair": "SF_Dy_Pr",
+            "from": 0.05,
+            "to": 0.1,
+            "slope": -1.7258250365610057,
+            "lo": -1.8288880836072456,
+            "hi": -1.6205864104518777,
+            "M23": true,
+            "M234": false
+          },
+          {
+            "solvent": "Toluene",
+            "pair": "SF_Dy_Nd",
+            "from": 0.2,
+            "to": 0.4,
+            "slope": -1.7500217469916526,
+            "lo": -1.9634741239748863,
+            "hi": -1.54432051622381,
+            "M23": true,
+            "M234": false
+          },
+          {
+            "solvent": "Toluene",
+            "pair": "SF_Dy_Pr",
+            "from": 0.2,
+            "to": 0.4,
+            "slope": -1.7432245846378887,
+            "lo": -2.197939377611909,
+            "hi": -1.3899465183160136,
+            "M23": true,
+            "M234": false
+          }
+        ],
+        "M234_violations": []
+      }
+    },
+    {
+      "id": "12",
+      "task": "Required free-ligand span for M23",
+      "status": "CONDITIONAL",
+      "result": [
+        {
+          "solvent": "Solvent 70",
+          "pair": "SF_Dy_Nd",
+          "from": 0.01,
+          "to": 0.05,
+          "min_x_ratio": 5.573529411764706,
+          "nominal_L_ratio": 5
+        },
+        {
+          "solvent": "Solvent 70",
+          "pair": "SF_Dy_Pr",
+          "from": 0.01,
+          "to": 0.05,
+          "min_x_ratio": 5.113402061855669,
+          "nominal_L_ratio": 5
+        },
+        {
+          "solvent": "Hexane",
+          "pair": "SF_Dy_Nd",
+          "from": 0.05,
+          "to": 0.1,
+          "min_x_ratio": 2.1951219512195124,
+          "nominal_L_ratio": 2
+        },
+        {
+          "solvent": "Hexane",
+          "pair": "SF_Dy_Nd",
+          "from": 0.1,
+          "to": 0.2,
+          "min_x_ratio": 2.066666666666667,
+          "nominal_L_ratio": 2
+        },
+        {
+          "solvent": "Hexane",
+          "pair": "SF_Dy_Pr",
+          "from": 0.05,
+          "to": 0.1,
+          "min_x_ratio": 2.020833333333334,
+          "nominal_L_ratio": 2
+        },
+        {
+          "solvent": "Cyclohexanone",
+          "pair": "SF_Dy_Nd",
+          "from": 0.1,
+          "to": 0.2,
+          "min_x_ratio": 2.674418604651163,
+          "nominal_L_ratio": 2
+        },
+        {
+          "solvent": "1-Octanol",
+          "pair": "SF_Dy_Nd",
+          "from": 0.05,
+          "to": 0.1,
+          "min_x_ratio": 2.4255319148936167,
+          "nominal_L_ratio": 2
+        },
+        {
+          "solvent": "1-Octanol",
+          "pair": "SF_Dy_Pr",
+          "from": 0.05,
+          "to": 0.1,
+          "min_x_ratio": 3.075,
+          "nominal_L_ratio": 2
+        },
+        {
+          "solvent": "Toluene",
+          "pair": "SF_Dy_Nd",
+          "from": 0.2,
+          "to": 0.4,
+          "min_x_ratio": 2.916666666666666,
+          "nominal_L_ratio": 2
+        },
+        {
+          "solvent": "Toluene",
+          "pair": "SF_Dy_Pr",
+          "from": 0.2,
+          "to": 0.4,
+          "min_x_ratio": 2.620689655172414,
+          "nominal_L_ratio": 2
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "task": "Leave-concentration-out empirical baselines",
+      "status": "DESCRIPTIVE",
+      "result": [
+        {
+          "pair": "SF_Dy_Nd",
+          "n": 25,
+          "RMSE": {
+            "mean": 1.1759730119770608,
+            "shared": 0.5668658668278218,
+            "separate": 0.7820855298533468,
+            "M23": 0.6603012017042345
+          }
+        },
+        {
+          "pair": "SF_Dy_Pr",
+          "n": 25,
+          "RMSE": {
+            "mean": 1.219396004989721,
+            "shared": 0.5360613251304664,
+            "separate": 0.7107875618047439,
+            "M23": 0.6408963491427306
+          }
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "task": "Constrained fractional-linear M23 predictive benchmark",
+      "status": "DESCRIPTIVE",
+      "result": [
+        {
+          "pair": "SF_Dy_Nd",
+          "RMSE": 0.6603012017042345,
+          "grid_boundary_fits": 20,
+          "grid_points": 50
+        },
+        {
+          "pair": "SF_Dy_Pr",
+          "RMSE": 0.6408963491427306,
+          "grid_boundary_fits": 15,
+          "grid_points": 50
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "task": "Endpoint vs interior prediction",
+      "status": "DESCRIPTIVE",
+      "result": [
+        {
+          "pair": "SF_Dy_Nd",
+          "edge": {
+            "mean": 1.6185236412656754,
+            "shared": 0.6784497989099016,
+            "separate": 1.1061190325719115,
+            "M23": 0.9366918953980298
+          },
+          "interior": {
+            "mean": 0.7472895623117368,
+            "shared": 0.4782245970219841,
+            "separate": 0.4514016140845121,
+            "M23": 0.37647707812099845
+          }
+        },
+        {
+          "pair": "SF_Dy_Pr",
+          "edge": {
+            "mean": 1.670893257776534,
+            "shared": 0.6415369112825726,
+            "separate": 0.9933230982698491,
+            "M23": 0.8986339470004011
+          },
+          "interior": {
+            "mean": 0.7854647301986893,
+            "shared": 0.4522792295426912,
+            "separate": 0.42922924526366185,
+            "M23": 0.3823849327224095
+          }
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "task": "Prediction denominator and grid search sanity test",
+      "status": "PASS",
+      "result": {
+        "n_each": 25,
+        "edge": 10,
+        "interior": 15,
+        "grid_candidates": 2500,
+        "all_models_same_folds": true
+      }
+    },
+    {
+      "id": "17",
+      "task": "Potential duplicate curve screen; no independence assumption",
+      "status": "AUDITED",
+      "result": [
+        {
+          "ligand": "TODGA",
+          "n": 14,
+          "RMSE_log10": 0.06621825384935144,
+          "centered_RMSE_log10": 0.059737179480160434,
+          "within_0p05": 13,
+          "max_abs": 0.2410000000000001
+        },
+        {
+          "ligand": "DMDODGA",
+          "n": 13,
+          "RMSE_log10": 0.0738985791473693,
+          "centered_RMSE_log10": 0.04665649367844594,
+          "within_0p05": 6,
+          "max_abs": 0.17500000000000004
+        }
+      ]
+    },
+    {
+      "id": "18",
+      "task": "Liu exact duplicate measurements and uncertainties",
+      "status": "AUDITED",
+      "result": {
+        "values": 28,
+        "uncertainties": 28
+      }
+    },
+    {
+      "id": "19",
+      "task": "Independent data and mechanism fit gate",
+      "status": "BLOCKED",
+      "result": {
+        "reason": "Existing project data only; solvent labels unassigned in absolute-D table and raw hashes absent. SF does not determine absolute k. No independent free ligand or acid loading."
+      }
+    },
+    {
+      "id": "20",
+      "task": "Final evidence boundary",
+      "status": "PASS",
+      "result": {
+        "absolute_points": 73,
+        "SF_values": 50,
+        "all_raw_files_unchanged": true,
+        "independent_validation": false
+      }
+    }
+  ],
+  "inputs": [
+    {
+      "path": "PLAN_U/december_sprint/outputs_auditor/gregoric_absolute_d_FINAL.csv",
+      "sha": "f338d5e79edb5a928e60b37b1c94d8465eaa3664"
+    },
+    {
+      "path": "PLAN_U/december_sprint/outputs_auditor/gregoric_absolute_d_B.csv",
+      "sha": "fe58d1ef63d2e86d5e4f43293ecc47ad30bfb86a"
+    },
+    {
+      "path": "PLAN_E/g113_chalmers_sf/gergoric_full_matrix.csv",
+      "sha": "47aa793a50cc094954e82780d9b7aad73b5ac78a"
+    },
+    {
+      "path": "PLAN_E/g113_chalmers_sf/gergoric_sf_matrix.csv",
+      "sha": "b5c6efd3770cb5c11a06dfada3fd2bd0da9dcbf0"
+    },
+    {
+      "path": "PLAN_E/g99_osti_dga/fig2_logD.csv",
+      "sha": "a8fe6fc4e474d112062ddfacbd9a19575cfe974f"
+    },
+    {
+      "path": "outputs/u37/U37_DISTRIBUTION_MATRIX_WIDE.csv",
+      "sha": "79e27df48bba93ccb0ca5a778b90e7370f87696f"
+    },
+    {
+      "path": "PLAN_E/g129_d1ra07020g/table1_D_full.csv",
+      "sha": "511ef49883ee0731fbc30cff5f8a3c8b7fbfa258"
+    },
+    {
+      "path": "PLAN_D/normalized/li_lii_table1.csv",
+      "sha": "3dabc4d5a7dbcdfb07f89fa7ec8bf834e27fadb4"
+    },
+    {
+      "path": "scripts/u388/u388_c20_existing_data.mjs",
+      "sha": "6900e1f3113f474f2fbeb313a94859208c2cf4c7"
+    }
+  ],
+  "limitations": [
+    "Existing repository transcriptions; no new original data.",
+    "Reported plus/minus treated as hypothetical intervals, not confidence limits.",
+    "Proportional free ligand and capacity constraints are conditional. Nominal concentration is not measured free ligand activity.",
+    "No independent validation or full regression suite. JS function executed on fetched data."
+  ]
+}

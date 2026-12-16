@@ -1,0 +1,417 @@
+{
+  "source_blob": "06902c4ed69c3d6c1606bde3e88fc8dd4e512388",
+  "classification": "CONDITIONAL_EXPERIMENTAL_MODEL_EXCLUSION",
+  "water_counts": {
+    "La": 0,
+    "Pr": 0,
+    "Sm": 4,
+    "Gd": 4,
+    "Dy": 4,
+    "Tm": 5
+  },
+  "water_total": 17,
+  "water_rows": [
+    {
+      "metal": "La",
+      "id": "1121La005",
+      "minimum_background_if_max2": 0.05,
+      "minimum_background_if_max3": 0.046,
+      "excess_per_metal": 2.7500000000000004,
+      "excludes_max3_fixed_background": false
+    },
+    {
+      "metal": "La",
+      "id": "1121La015",
+      "minimum_background_if_max2": 0.057,
+      "minimum_background_if_max3": 0.046,
+      "excess_per_metal": 2.909090909090909,
+      "excludes_max3_fixed_background": false
+    },
+    {
+      "metal": "La",
+      "id": "1107La04",
+      "minimum_background_if_max2": 0.05399999999999999,
+      "minimum_background_if_max3": 0.028999999999999984,
+      "excess_per_metal": 2.28,
+      "excludes_max3_fixed_background": false
+    },
+    {
+      "metal": "La",
+      "id": "1107La09",
+      "minimum_background_if_max2": 0.05499999999999999,
+      "minimum_background_if_max3": 0.010999999999999982,
+      "excess_per_metal": 2.1818181818181817,
+      "excludes_max3_fixed_background": false
+    },
+    {
+      "metal": "La",
+      "id": "1107La15",
+      "minimum_background_if_max2": 0.047,
+      "minimum_background_if_max3": -0.01100000000000001,
+      "excess_per_metal": 2,
+      "excludes_max3_fixed_background": false
+    },
+    {
+      "metal": "La",
+      "id": "1107La28",
+      "minimum_background_if_max2": 0.01899999999999999,
+      "minimum_background_if_max3": -0.057999999999999996,
+      "excess_per_metal": 1.6363636363636365,
+      "excludes_max3_fixed_background": false
+    },
+    {
+      "metal": "Pr",
+      "id": "1121Pr005",
+      "minimum_background_if_max2": 0.051,
+      "minimum_background_if_max3": 0.047,
+      "excess_per_metal": 2.999999999999999,
+      "excludes_max3_fixed_background": false
+    },
+    {
+      "metal": "Pr",
+      "id": "1121Pr015",
+      "minimum_background_if_max2": 0.061,
+      "minimum_background_if_max3": 0.047999999999999994,
+      "excess_per_metal": 3.0769230769230766,
+      "excludes_max3_fixed_background": false
+    },
+    {
+      "metal": "Pr",
+      "id": "1107Pr03",
+      "minimum_background_if_max2": 0.06999999999999999,
+      "minimum_background_if_max3": 0.045999999999999985,
+      "excess_per_metal": 2.958333333333333,
+      "excludes_max3_fixed_background": false
+    },
+    {
+      "metal": "Pr",
+      "id": "1107Pr06",
+      "minimum_background_if_max2": 0.084,
+      "minimum_background_if_max3": 0.04200000000000001,
+      "excess_per_metal": 2.880952380952381,
+      "excludes_max3_fixed_background": false
+    },
+    {
+      "metal": "Pr",
+      "id": "1107Pr09",
+      "minimum_background_if_max2": 0.081,
+      "minimum_background_if_max3": 0.024999999999999994,
+      "excess_per_metal": 2.607142857142857,
+      "excludes_max3_fixed_background": false
+    },
+    {
+      "metal": "Pr",
+      "id": "1107Pr14",
+      "minimum_background_if_max2": 0.07499999999999998,
+      "minimum_background_if_max3": 0.004999999999999977,
+      "excess_per_metal": 2.3999999999999995,
+      "excludes_max3_fixed_background": false
+    },
+    {
+      "metal": "Sm",
+      "id": "1107Sm007",
+      "minimum_background_if_max2": 0.056999999999999995,
+      "minimum_background_if_max3": 0.04999999999999999,
+      "excess_per_metal": 3.4285714285714275,
+      "excludes_max3_fixed_background": true
+    },
+    {
+      "metal": "Sm",
+      "id": "1107Sm014",
+      "minimum_background_if_max2": 0.07300000000000001,
+      "minimum_background_if_max3": 0.059000000000000004,
+      "excess_per_metal": 3.8571428571428577,
+      "excludes_max3_fixed_background": true
+    },
+    {
+      "metal": "Sm",
+      "id": "1107Sm02",
+      "minimum_background_if_max2": 0.088,
+      "minimum_background_if_max3": 0.068,
+      "excess_per_metal": 4.05,
+      "excludes_max3_fixed_background": true
+    },
+    {
+      "metal": "Sm",
+      "id": "1114Sm027",
+      "minimum_background_if_max2": 0.111,
+      "minimum_background_if_max3": 0.086,
+      "excess_per_metal": 4.56,
+      "excludes_max3_fixed_background": true
+    },
+    {
+      "metal": "Gd",
+      "id": "1109Gd005",
+      "minimum_background_if_max2": 0.057,
+      "minimum_background_if_max3": 0.052000000000000005,
+      "excess_per_metal": 4.000000000000001,
+      "excludes_max3_fixed_background": true
+    },
+    {
+      "metal": "Gd",
+      "id": "1109Gd01",
+      "minimum_background_if_max2": 0.06899999999999999,
+      "minimum_background_if_max3": 0.059,
+      "excess_per_metal": 4.199999999999999,
+      "excludes_max3_fixed_background": true
+    },
+    {
+      "metal": "Gd",
+      "id": "1109Gd015",
+      "minimum_background_if_max2": 0.084,
+      "minimum_background_if_max3": 0.069,
+      "excess_per_metal": 4.466666666666667,
+      "excludes_max3_fixed_background": true
+    },
+    {
+      "metal": "Gd",
+      "id": "1114Gd019",
+      "minimum_background_if_max2": 0.101,
+      "minimum_background_if_max3": 0.08300000000000002,
+      "excess_per_metal": 5.000000000000001,
+      "excludes_max3_fixed_background": true
+    },
+    {
+      "metal": "Dy",
+      "id": "1114Dy005",
+      "minimum_background_if_max2": 0.057,
+      "minimum_background_if_max3": 0.052000000000000005,
+      "excess_per_metal": 4.000000000000001,
+      "excludes_max3_fixed_background": true
+    },
+    {
+      "metal": "Dy",
+      "id": "1114Dy009",
+      "minimum_background_if_max2": 0.067,
+      "minimum_background_if_max3": 0.05800000000000001,
+      "excess_per_metal": 4.222222222222223,
+      "excludes_max3_fixed_background": true
+    },
+    {
+      "metal": "Dy",
+      "id": "1114Dy014",
+      "minimum_background_if_max2": 0.079,
+      "minimum_background_if_max3": 0.065,
+      "excess_per_metal": 4.285714285714286,
+      "excludes_max3_fixed_background": true
+    },
+    {
+      "metal": "Dy",
+      "id": "1114Dy018",
+      "minimum_background_if_max2": 0.094,
+      "minimum_background_if_max3": 0.07600000000000001,
+      "excess_per_metal": 4.611111111111112,
+      "excludes_max3_fixed_background": true
+    },
+    {
+      "metal": "Tm",
+      "id": "1216Tm005",
+      "minimum_background_if_max2": 0.058,
+      "minimum_background_if_max3": 0.053000000000000005,
+      "excess_per_metal": 4.200000000000001,
+      "excludes_max3_fixed_background": true
+    },
+    {
+      "metal": "Tm",
+      "id": "1216Tm009",
+      "minimum_background_if_max2": 0.067,
+      "minimum_background_if_max3": 0.05800000000000001,
+      "excess_per_metal": 4.222222222222223,
+      "excludes_max3_fixed_background": true
+    },
+    {
+      "metal": "Tm",
+      "id": "1216Tm012",
+      "minimum_background_if_max2": 0.07500000000000001,
+      "minimum_background_if_max3": 0.063,
+      "excess_per_metal": 4.333333333333334,
+      "excludes_max3_fixed_background": true
+    },
+    {
+      "metal": "Tm",
+      "id": "1216Tm014",
+      "minimum_background_if_max2": 0.081,
+      "minimum_background_if_max3": 0.067,
+      "excess_per_metal": 4.428571428571429,
+      "excludes_max3_fixed_background": true
+    },
+    {
+      "metal": "Tm",
+      "id": "1216Tm016",
+      "minimum_background_if_max2": 0.087,
+      "minimum_background_if_max3": 0.071,
+      "excess_per_metal": 4.5,
+      "excludes_max3_fixed_background": true
+    }
+  ],
+  "acid_rows": [
+    {
+      "initial": 0.969,
+      "L": 0.05,
+      "minimum_capacity": 0.108,
+      "minimum_integer_capacity": 1
+    },
+    {
+      "initial": 0.969,
+      "L": 0.075,
+      "minimum_capacity": 0.14293333333333333,
+      "minimum_integer_capacity": 1
+    },
+    {
+      "initial": 0.969,
+      "L": 0.1,
+      "minimum_capacity": 0.13489999999999996,
+      "minimum_integer_capacity": 1
+    },
+    {
+      "initial": 0.969,
+      "L": 0.15,
+      "minimum_capacity": 0.1216,
+      "minimum_integer_capacity": 1
+    },
+    {
+      "initial": 0.969,
+      "L": 0.2,
+      "minimum_capacity": 0.19974999999999998,
+      "minimum_integer_capacity": 1
+    },
+    {
+      "initial": 0.969,
+      "L": 0.25,
+      "minimum_capacity": 0.20879999999999999,
+      "minimum_integer_capacity": 1
+    },
+    {
+      "initial": 0.969,
+      "L": 0.3,
+      "minimum_capacity": 0.2254666666666667,
+      "minimum_integer_capacity": 1
+    },
+    {
+      "initial": 0.969,
+      "L": 0.35,
+      "minimum_capacity": 0.1754571428571429,
+      "minimum_integer_capacity": 1
+    },
+    {
+      "initial": 0.969,
+      "L": 0.4,
+      "minimum_capacity": 0.1845,
+      "minimum_integer_capacity": 1
+    },
+    {
+      "initial": 2.858,
+      "L": 0.05,
+      "minimum_capacity": 0.8160000000000001,
+      "minimum_integer_capacity": 1
+    },
+    {
+      "initial": 2.858,
+      "L": 0.075,
+      "minimum_capacity": 0.936,
+      "minimum_integer_capacity": 1
+    },
+    {
+      "initial": 2.858,
+      "L": 0.1,
+      "minimum_capacity": 0.914,
+      "minimum_integer_capacity": 1
+    },
+    {
+      "initial": 2.858,
+      "L": 0.15,
+      "minimum_capacity": 0.9619866666666668,
+      "minimum_integer_capacity": 1
+    },
+    {
+      "initial": 2.858,
+      "L": 0.2,
+      "minimum_capacity": 0.9185899999999999,
+      "minimum_integer_capacity": 1
+    },
+    {
+      "initial": 2.858,
+      "L": 0.25,
+      "minimum_capacity": 0.97512,
+      "minimum_integer_capacity": 1
+    },
+    {
+      "initial": 2.858,
+      "L": 0.3,
+      "minimum_capacity": 0.8950666666666668,
+      "minimum_integer_capacity": 1
+    },
+    {
+      "initial": 2.858,
+      "L": 0.35,
+      "minimum_capacity": 0.9484571428571429,
+      "minimum_integer_capacity": 1
+    },
+    {
+      "initial": 2.858,
+      "L": 0.4,
+      "minimum_capacity": 0.8968925,
+      "minimum_integer_capacity": 1
+    },
+    {
+      "initial": 5.872,
+      "L": 0.05,
+      "minimum_capacity": 1.6507399999999999,
+      "minimum_integer_capacity": 2
+    },
+    {
+      "initial": 5.872,
+      "L": 0.075,
+      "minimum_capacity": 1.76648,
+      "minimum_integer_capacity": 2
+    },
+    {
+      "initial": 5.872,
+      "L": 0.1,
+      "minimum_capacity": 1.7482499999999996,
+      "minimum_integer_capacity": 2
+    },
+    {
+      "initial": 5.872,
+      "L": 0.15,
+      "minimum_capacity": 1.7965266666666668,
+      "minimum_integer_capacity": 2
+    },
+    {
+      "initial": 5.872,
+      "L": 0.2,
+      "minimum_capacity": 1.7629499999999998,
+      "minimum_integer_capacity": 2
+    },
+    {
+      "initial": 5.872,
+      "L": 0.25,
+      "minimum_capacity": 1.743916,
+      "minimum_integer_capacity": 2
+    },
+    {
+      "initial": 5.872,
+      "L": 0.3,
+      "minimum_capacity": 1.7109933333333336,
+      "minimum_integer_capacity": 2
+    },
+    {
+      "initial": 5.872,
+      "L": 0.35,
+      "minimum_capacity": 1.69998,
+      "minimum_integer_capacity": 2
+    },
+    {
+      "initial": 5.872,
+      "L": 0.4,
+      "minimum_capacity": 1.64304,
+      "minimum_integer_capacity": 2
+    }
+  ],
+  "acid_excludes_capacity_one": 9,
+  "limitations": [
+    "Water background cap 0.047 M plus 0.002 M sensitivity allowance is assumed, not measured at each loading.",
+    "Acid one-sigma subtraction is sensitivity only, not a confidence bound.",
+    "No species assignments or cross-source joint fit."
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "status": "SYNTHETIC_TWO_PHASE_PARTITION_VALIDATION",
+  "phases": {
+    "aqueous_volume_L": 0.7,
+    "organic_volume_L": 0.3,
+    "phase_ratio_organic_to_aqueous": 0.4285714285714286
+  },
+  "free_component_partition_coefficients": {
+    "L": 100,
+    "H": 0.05,
+    "W": 0.02,
+    "La": 0.002,
+    "Pr": 0.0015
+  },
+  "activity_coefficients": {
+    "aqueous": [
+      1,
+      0.7599852679918513,
+      1,
+      0.08457588747697531,
+      0.08457588747697531
+    ],
+    "organic": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "aqueous_ionic_strength_fixed_M": 0.15
+  },
+  "equilibrium": {
+    "aqueous_component_concentrations": [
+      0.0038936995336493743,
+      0.08280290077377561,
+      0.14127192648630701,
+      0.028569289967226706,
+      0.028569875001179416
+    ],
+    "organic_component_concentrations": [
+      0.390914701088397,
+      0.006793231527859133,
+      0.003698838198617641,
+      0.000004990076471008461,
+      0.0000036249972480139042
+    ],
+    "global_component_inventory": [
+      0.12000000000007364,
+      0.060000000000000664,
+      0.1000000000000002,
+      0.019999999999999993,
+      0.019999999999999993
+    ],
+    "global_mass_balance_residual": [
+      7.364941989607132e-14,
+      6.661338147750939e-16,
+      1.942890293094024e-16,
+      -6.938893903907228e-18,
+      -6.938893903907228e-18
+    ],
+    "iterations": 7
+  },
+  "distribution_ratios": {
+    "La": 0.00017466575041706785,
+    "Pr": 0.00012688180287328025
+  },
+  "separation_factor_La_over_Pr": 1.3766020537358736,
+  "response": {
+    "jacobian_fd_max_abs_error": 1.8026385939506895e-11,
+    "jacobian_asymmetry": 0
+  },
+  "interpretation": "The synthetic two-phase solver closes global component inventories and computes D and alpha as derived observables. The very small D values are a consequence of deliberately synthetic free-metal partition coefficients and formation constants; they are not estimates for a real extraction system.",
+  "limitations": [
+    "Synthetic partition coefficients, formation constants and inventories; no fit to experimental data.",
+    "Free-component partition coefficients are imposed as fixed conditional inputs; they are not predicted by molecular thermodynamics.",
+    "The aqueous Davies coefficients use fixed I=0.15 M; organic activity coefficients are set to unity.",
+    "No electroneutrality/counterion balances, nitrate speciation, aqueous hydrolysis, or self-consistent ionic strength.",
+    "The computed D and separation factor are solver observables for software validation, not predictions for TODGA systems."
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "status": "SYNTHETIC_IDEAL_MULTIRESERVOIR_MODEL_VALIDATION",
+  "components": [
+    "L",
+    "H",
+    "W",
+    "La",
+    "Pr"
+  ],
+  "totals": [
+    0.12,
+    0.06,
+    0.1,
+    0.02,
+    0.02
+  ],
+  "free_activities": {
+    "L": 0.09794855850682398,
+    "H": 0.04634480052105432,
+    "W": 0.09232591020024547,
+    "La": 0.019658166010635202,
+    "Pr": 0.019943687900825808
+  },
+  "species_concentrations": {
+    "H_L": 0.013618219215970728,
+    "H2_L2": 0.000010303105256346354,
+    "La_L3_W1": 0.00034110708388467313,
+    "La_L3_W3": 7.269054801705045e-7,
+    "Pr_L3_W2": 0.00003993804669967555,
+    "Pr_L2_H1_W1": 0.00001637405247452738,
+    "L_W": 0.007234551853555616
+  },
+  "mass_balance_residual_max_abs": 1.226796442210798e-14,
+  "iterations": 4,
+  "susceptibility": {
+    "max_asymmetry": 0,
+    "max_analytic_vs_central_FD_error": 1.714912933881152e-11,
+    "positive_definite_by_Cholesky": true
+  },
+  "interpretation": "Synthetic ideal conditional multi-reservoir model. The loading susceptibility J_ij = d(total_i)/d(ln activity_j) is symmetric positive definite for positive beta and nonnegative stoichiometry. This is a solver/theorem demonstration, not a fit to real TODGA extraction data.",
+  "limitations": [
+    "Synthetic coefficients and totals only.",
+    "Free component concentration is identified with activity (ideal solution).",
+    "No aqueous speciation, ionic-strength activity model, phase-volume correction, or third-phase separation.",
+    "Not a validated TODGA parameterization."
+  ]
+}

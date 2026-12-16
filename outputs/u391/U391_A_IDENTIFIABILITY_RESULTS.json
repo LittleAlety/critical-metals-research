@@ -1,0 +1,249 @@
+{
+  "classification": "STRUCTURAL_PROOF_PLUS_SYNTHETIC_LOCAL_RANK_SCREEN",
+  "scope": {
+    "experimental_fitting": false,
+    "experimental_parameter_estimates": false,
+    "wet_lab_execution": false,
+    "synthetic_coefficients_are_not_literature_estimates": true,
+    "standard_concentration_M": 1,
+    "conditional_coefficients_are_not_standard_state_K0": true
+  },
+  "model": {
+    "free_ligand_activity": "x = gamma_L * L_free / c_standard",
+    "distribution": "D_i = sum_n beta_i,n*x**n",
+    "metal_balance": "C_i,aq=C_i,0/(1+phi*D_i); C_i,org=D_i*C_i,aq",
+    "ligand_balance": "L_T=q*L_free+sum_i C_i,aq*sum_n(n*beta_i,n*x**n)+L_other; numerical screen sets L_other=0 unless a known fixed value is passed",
+    "restricted_adduct_factor": "q=1+kH*aH+kW*aW",
+    "acid_adduct_assumption": "kH*aH*L_free is a 1:1 ligand-bearing acid adduct; not universal acid co-extraction",
+    "water_adduct_assumption": "kW*aW*L_free is optional and only for chemically supported ligand-bearing water adducts",
+    "transformed_balance": "x+(gamma_L/q)*sum_i(C_i,0/c_standard)*S1_i/(1+phi*D_i)=(gamma_L/q)*((L_T-L_other)/c_standard)",
+    "S1": "sum_n n*beta_i,n*x**n",
+    "S2": "sum_n n**2*beta_i,n*x**n"
+  },
+  "uniqueness_proof": {
+    "derivative": "F'(x)=1+(gamma/q)*sum_i(C_i,0/c_standard)*[S2_i*(1+phi*D_i)-phi*S1_i^2]/[x*(1+phi*D_i)^2]",
+    "inequality": "S2_i*D_i-S1_i^2>=0 by Cauchy-Schwarz",
+    "consequence": "F'(x)>=1; F(0)<0 and F((gamma/q)*(L_T-L_other)/c_standard)>=0; exactly one physical free-activity root",
+    "assumptions": [
+      "positive conditional species coefficients",
+      "positive stoichiometries",
+      "one shared free-ligand activity pool",
+      "fixed positive phi and medium within each condition",
+      "q positive and independent of free ligand",
+      "L_other known/fixed or zero"
+    ]
+  },
+  "structural_identifiability": {
+    "single_known_x_M2_M3": "one D value is one equation beta2*x^2+beta3*x^3; Jacobian rank 1 for two species coefficients",
+    "multiple_known_x": "two or more distinct x values can give rank 2; practical conditioning depends on span and crossover",
+    "unknown_free_activity_scale_gauge": "for any c>0: x'=c*x, beta_n'=beta_n/c^n, gamma'=c*gamma leaves D and mass balance invariant; absolute gamma and beta_n cannot all be recovered from D and L_T alone",
+    "fixed_acid_gauge": "at one fixed aH, q is constant; with gamma fixed but kH unknown, x'=c*x, beta_n'=beta_n/c^n, q'=q/c leaves observables invariant for admissible c",
+    "acid_crossing": "known independent aH levels and one shared kH; two distinct acid activities break fixed-acid q scale gauge if gamma known/fixed and acid-only submodel valid",
+    "gamma_remaining_gauge": "even with acid crossing, gamma remains confounded with absolute beta_n scale unless gamma or free activity independently known",
+    "acid_water": "to separate kH and kW in q=1+kH*aH+kW*aW, activity design [1,aH,aW] must have rank 3; correlated variation cannot separate them",
+    "acid_effect_on_extraction": "if beta_i,n=K0_i,n*Psi_i,n(acid,nitrate,water,I), one medium identifies only beta product; K0 and unknown Psi cannot be separated without a specified/validated speciation model or independent activities",
+    "aggregate_species_loading": "for m metals with ML2/ML3 fractions f_i, one total metal-bound ligand measurement gives sum_i Corg_i*f_i; rank 1, nullity m-1 at one condition",
+    "other_ligand_sinks": "L_T-L_free-U_metal identifies only the sum of unmeasured non-metal ligand sinks, not acid, water, aggregation or other species separately"
+  },
+  "synthetic_local_rank_screens": {
+    "parameter_truth": {
+      "K2": [
+        2000,
+        1200,
+        500
+      ],
+      "K3": [
+        20000,
+        8000,
+        12000
+      ],
+      "gamma": 0.85,
+      "kH": 0.7,
+      "C0_M": [
+        0.0005,
+        0.0008,
+        0.0003
+      ],
+      "phi": 1,
+      "LT_levels_M": [
+        0.06,
+        0.1,
+        0.16,
+        0.24,
+        0.32,
+        0.4
+      ],
+      "acid_activities_dimensionless": [
+        0.5,
+        1,
+        2
+      ]
+    },
+    "jacobian_screens": {
+      "fixed_acid_gamma_unknown": {
+        "shape": [
+          18,
+          8
+        ],
+        "rank": 6,
+        "n_parameters": 8,
+        "nullity": 2,
+        "relative_tolerance": 1e-8,
+        "singular_values": [
+          11.5444883111475,
+          1.8056921390957537,
+          1.7570574953303204,
+          0.5445085309687364,
+          0.4969670713835186,
+          0.4794962023981302,
+          6.285533065183891e-11,
+          3.571224332375926e-11
+        ],
+        "condition_number_identifiable_subspace": 24.076287264444282
+      },
+      "fixed_acid_gamma_fixed": {
+        "shape": [
+          18,
+          7
+        ],
+        "rank": 6,
+        "n_parameters": 7,
+        "nullity": 1,
+        "relative_tolerance": 1e-8,
+        "singular_values": [
+          4.68902483004817,
+          1.8055876117762228,
+          1.7569337272630943,
+          0.543399831286713,
+          0.4955363030381236,
+          0.47949249116721465,
+          4.0183906565011853e-11
+        ],
+        "condition_number_identifiable_subspace": 9.779141313837496
+      },
+      "crossed_acid_gamma_unknown": {
+        "shape": [
+          54,
+          8
+        ],
+        "rank": 7,
+        "n_parameters": 8,
+        "nullity": 1,
+        "relative_tolerance": 1e-8,
+        "singular_values": [
+          19.964803944950873,
+          3.12463321755946,
+          3.047553878130266,
+          2.2410209767068983,
+          0.9653709723172027,
+          0.8967152507368055,
+          0.8391483835563918,
+          1.0384618214619943e-10
+        ],
+        "condition_number_identifiable_subspace": 23.791744506898898
+      },
+      "crossed_acid_gamma_fixed": {
+        "shape": [
+          54,
+          7
+        ],
+        "rank": 7,
+        "n_parameters": 7,
+        "nullity": 0,
+        "relative_tolerance": 1e-8,
+        "singular_values": [
+          8.424054800508003,
+          3.124214164684359,
+          3.047512752642364,
+          0.9755486395592301,
+          0.9653262936991853,
+          0.8647275587246306,
+          0.7492195343350424
+        ],
+        "condition_number_identifiable_subspace": 11.24377357296835
+      }
+    },
+    "exact_gamma_beta_scale_gauge_max_abs_delta_lnD": 1.234568003383174e-13,
+    "exact_fixed_acid_kH_scale_gauge_max_abs_delta_lnD": 9.769962616701378e-15,
+    "kH_values_required_by_fixed_acid_gauge_at_crossed_acid_levels": [
+      1,
+      0.8888888888888888,
+      0.8333333333333334
+    ],
+    "acid_water_design_rank_collinear": 2,
+    "acid_water_design_rank_independent": 3,
+    "aggregate_species_fraction_jacobian_rank": 1,
+    "aggregate_species_fraction_n_metals": 3,
+    "aggregate_species_fraction_nullity": 2,
+    "known_free_activity_species_fraction_screens": {
+      "narrow_1p4x": {
+        "shape": [
+          5,
+          2
+        ],
+        "rank": 2,
+        "n_parameters": 2,
+        "nullity": 0,
+        "relative_tolerance": 1e-8,
+        "singular_values": [
+          1.5871493196759776,
+          0.0928362022655514
+        ],
+        "condition_number_identifiable_subspace": 17.096232729728097
+      },
+      "fivefold": {
+        "shape": [
+          5,
+          2
+        ],
+        "rank": 2,
+        "n_parameters": 2,
+        "nullity": 0,
+        "relative_tolerance": 1e-8,
+        "singular_values": [
+          1.6840306797782423,
+          0.35281583686869356
+        ],
+        "condition_number_identifiable_subspace": 4.773115330435242
+      },
+      "fortyfold": {
+        "shape": [
+          6,
+          2
+        ],
+        "rank": 2,
+        "n_parameters": 2,
+        "nullity": 0,
+        "relative_tolerance": 1e-8,
+        "singular_values": [
+          1.7634564259439836,
+          0.863454414764004
+        ],
+        "condition_number_identifiable_subspace": 2.042327186926208
+      }
+    },
+    "random_balance_checks": {
+      "n": 250,
+      "worst_relative_ligand_balance_residual": 5.894335822451564e-13,
+      "minimum_transformed_balance_derivative": 1.0000015353821776
+    }
+  },
+  "current_repository_data_gates": {
+    "U386_condition_ledger_rows": 271,
+    "acid_loading_missing_fraction": 1,
+    "water_loading_missing_fraction": 1,
+    "Stamberga_ligand_concentration_levels": 1,
+    "Stamberga_ligand_concentration_M": 0.1,
+    "Gergoric_absolute_D_rows": 73,
+    "Gergoric_diluent_labels_unassigned": true,
+    "Gergoric_raw_source_hashes_missing": 73,
+    "implication": "current literature tables do not supply independent free-activity, acid-loading, water-loading and medium variation needed to break principal degeneracies"
+  },
+  "decision": {
+    "formal_derivation": "PASS",
+    "synthetic_local_rank_tests": "PASS",
+    "real_parameter_recovery": "NOT_IDENTIFIABLE_FROM_CURRENT_DATA",
+    "absolute_K0_or_DeltaG_standard_state": "NOT_COMPUTABLE",
+    "overall": "PARTIALLY_SUPPORTED"
+  }
+}

@@ -1,0 +1,270 @@
+{
+  "input_blob": "522c139cffc782daff69fd8b43b053f38bba2248",
+  "assumptions": "Initial organic acid zero; one initial aqueous volume unit; vary one final phase volume at a time; organic error stress only; not inferred physical volumes.",
+  "groups": [
+    {
+      "a": 0.969,
+      "rows": [
+        {
+          "l": 0.05,
+          "res": 0.03500000000000003,
+          "required_org_volume_ratio": -2.500000000000002,
+          "required_aq_volume_ratio": 0.9647887323943661,
+          "organic_error": 0.0046,
+          "remaining_residual": 0.030399999999999983
+        },
+        {
+          "l": 0.075,
+          "res": 0.03300000000000003,
+          "required_org_volume_ratio": -1.0625000000000009,
+          "required_aq_volume_ratio": 0.9665314401622718,
+          "organic_error": 0.00528,
+          "remaining_residual": 0.027719999999999967
+        },
+        {
+          "l": 0.1,
+          "res": 0.029000000000000026,
+          "required_org_volume_ratio": -0.5263157894736847,
+          "required_aq_volume_ratio": 0.9703779366700714,
+          "organic_error": 0.005509999999999999,
+          "remaining_residual": 0.02349000000000001
+        },
+        {
+          "l": 0.15,
+          "res": 0.027000000000000024,
+          "required_org_volume_ratio": -0.1250000000000001,
+          "required_aq_volume_ratio": 0.9722222222222222,
+          "organic_error": 0.00576,
+          "remaining_residual": 0.021240000000000037
+        },
+        {
+          "l": 0.2,
+          "res": 0.039000000000000035,
+          "required_org_volume_ratio": 0.17021276595744697,
+          "required_aq_volume_ratio": 0.959417273673257,
+          "organic_error": 0.00705,
+          "remaining_residual": 0.031950000000000034
+        },
+        {
+          "l": 0.25,
+          "res": 0.04500000000000004,
+          "required_org_volume_ratio": 0.2500000000000002,
+          "required_aq_volume_ratio": 0.9528301886792454,
+          "organic_error": 0.0078000000000000005,
+          "remaining_residual": 0.03720000000000001
+        },
+        {
+          "l": 0.3,
+          "res": 0.04999999999999993,
+          "required_org_volume_ratio": 0.342105263157895,
+          "required_aq_volume_ratio": 0.9469777306468717,
+          "organic_error": 0.00836,
+          "remaining_residual": 0.04164000000000001
+        },
+        {
+          "l": 0.35,
+          "res": 0.030000000000000138,
+          "required_org_volume_ratio": 0.5652173913043467,
+          "required_aq_volume_ratio": 0.9677419354838708,
+          "organic_error": 0.007590000000000001,
+          "remaining_residual": 0.02241000000000004
+        },
+        {
+          "l": 0.4,
+          "res": 0.03200000000000014,
+          "required_org_volume_ratio": 0.6097560975609748,
+          "required_aq_volume_ratio": 0.9651795429815015,
+          "organic_error": 0.0082,
+          "remaining_residual": 0.023800000000000043
+        }
+      ],
+      "positive": 9,
+      "positive_after_org_error": 9,
+      "negative_required_org_volume": 4,
+      "aq_ratio_range": [
+        0.9469777306468717,
+        0.9722222222222222
+      ],
+      "org_ratio_range": [
+        -2.500000000000002,
+        0.6097560975609748
+      ]
+    },
+    {
+      "a": 2.858,
+      "rows": [
+        {
+          "l": 0.05,
+          "res": 0.06599999999999984,
+          "required_org_volume_ratio": -0.3749999999999957,
+          "required_aq_volume_ratio": 0.9770514603616134,
+          "organic_error": 0.0072,
+          "remaining_residual": 0.05879999999999974
+        },
+        {
+          "l": 0.075,
+          "res": 0.04499999999999993,
+          "required_org_volume_ratio": 0.423076923076922,
+          "required_aq_volume_ratio": 0.984070796460177,
+          "organic_error": 0.0078000000000000005,
+          "remaining_residual": 0.0371999999999999
+        },
+        {
+          "l": 0.1,
+          "res": 0.06499999999999995,
+          "required_org_volume_ratio": 0.3500000000000014,
+          "required_aq_volume_ratio": 0.9769748494509387,
+          "organic_error": 0.0086,
+          "remaining_residual": 0.056400000000000006
+        },
+        {
+          "l": 0.15,
+          "res": 0.08199999999999985,
+          "required_org_volume_ratio": 0.46753246753246797,
+          "required_aq_volume_ratio": 0.9705671213208902,
+          "organic_error": 0.009701999999999999,
+          "remaining_residual": 0.07229799999999997
+        },
+        {
+          "l": 0.2,
+          "res": 0.09199999999999964,
+          "required_org_volume_ratio": 0.5257731958762902,
+          "required_aq_volume_ratio": 0.9666182873730045,
+          "organic_error": 0.010282,
+          "remaining_residual": 0.08171799999999951
+        },
+        {
+          "l": 0.25,
+          "res": 0.10399999999999965,
+          "required_org_volume_ratio": 0.592156862745099,
+          "required_aq_volume_ratio": 0.9615810860731439,
+          "organic_error": 0.01122,
+          "remaining_residual": 0.09277999999999986
+        },
+        {
+          "l": 0.3,
+          "res": 0.08899999999999997,
+          "required_org_volume_ratio": 0.682142857142858,
+          "required_aq_volume_ratio": 0.966629171353581,
+          "organic_error": 0.011479999999999999,
+          "remaining_residual": 0.07751999999999981
+        },
+        {
+          "l": 0.35,
+          "res": 0.1379999999999999,
+          "required_org_volume_ratio": 0.5988372093023255,
+          "required_aq_volume_ratio": 0.9479638009049774,
+          "organic_error": 0.01204,
+          "remaining_residual": 0.12596000000000007
+        },
+        {
+          "l": 0.4,
+          "res": 0.17499999999999982,
+          "required_org_volume_ratio": 0.5283018867924533,
+          "required_aq_volume_ratio": 0.934259954921112,
+          "organic_error": 0.012242999999999999,
+          "remaining_residual": 0.1627569999999996
+        }
+      ],
+      "positive": 9,
+      "positive_after_org_error": 9,
+      "negative_required_org_volume": 1,
+      "aq_ratio_range": [
+        0.934259954921112,
+        0.984070796460177
+      ],
+      "org_ratio_range": [
+        -0.3749999999999957,
+        0.682142857142858
+      ]
+    },
+    {
+      "a": 5.872,
+      "rows": [
+        {
+          "l": 0.05,
+          "res": 0.06500000000000039,
+          "required_org_volume_ratio": 0.28571428571428353,
+          "required_aq_volume_ratio": 0.9888812863496407,
+          "organic_error": 0.008463,
+          "remaining_residual": 0.056537000000000504
+        },
+        {
+          "l": 0.075,
+          "res": 0.09100000000000019,
+          "required_org_volume_ratio": 0.3591549295774659,
+          "required_aq_volume_ratio": 0.9843669472599209,
+          "organic_error": 0.009514,
+          "remaining_residual": 0.08148599999999995
+        },
+        {
+          "l": 0.1,
+          "res": 0.11799999999999944,
+          "required_org_volume_ratio": 0.36216216216216307,
+          "required_aq_volume_ratio": 0.9796726959517658,
+          "organic_error": 0.010175,
+          "remaining_residual": 0.10782500000000006
+        },
+        {
+          "l": 0.15,
+          "res": 0.11699999999999999,
+          "required_org_volume_ratio": 0.5836298932384331,
+          "required_aq_volume_ratio": 0.9795024526979678,
+          "organic_error": 0.011521000000000002,
+          "remaining_residual": 0.10547900000000077
+        },
+        {
+          "l": 0.2,
+          "res": 0.15200000000000014,
+          "required_org_volume_ratio": 0.5835616438356167,
+          "required_aq_volume_ratio": 0.9731401307651528,
+          "organic_error": 0.01241,
+          "remaining_residual": 0.1395900000000001
+        },
+        {
+          "l": 0.25,
+          "res": 0.15399999999999991,
+          "required_org_volume_ratio": 0.6570155902004453,
+          "required_aq_volume_ratio": 0.9723865877712031,
+          "organic_error": 0.013021,
+          "remaining_residual": 0.14097899999999974
+        },
+        {
+          "l": 0.3,
+          "res": 0.17400000000000038,
+          "required_org_volume_ratio": 0.6698292220113847,
+          "required_aq_volume_ratio": 0.9684725493748867,
+          "organic_error": 0.013702,
+          "remaining_residual": 0.16029800000000005
+        },
+        {
+          "l": 0.35,
+          "res": 0.17900000000000027,
+          "required_org_volume_ratio": 0.7060755336617401,
+          "required_aq_volume_ratio": 0.9671076809996324,
+          "organic_error": 0.014006999999999999,
+          "remaining_residual": 0.16499299999999995
+        },
+        {
+          "l": 0.4,
+          "res": 0.1689999999999996,
+          "required_org_volume_ratio": 0.7485119047619049,
+          "required_aq_volume_ratio": 0.9685230024213076,
+          "organic_error": 0.014784000000000002,
+          "remaining_residual": 0.1542159999999999
+        }
+      ],
+      "positive": 9,
+      "positive_after_org_error": 9,
+      "negative_required_org_volume": 0,
+      "aq_ratio_range": [
+        0.9671076809996324,
+        0.9888812863496407
+      ],
+      "org_ratio_range": [
+        0.28571428571428353,
+        0.7485119047619049
+      ]
+    }
+  ]
+}

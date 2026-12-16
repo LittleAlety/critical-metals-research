@@ -1,0 +1,71 @@
+{
+  "status": "SOURCE_CONDITIONED_DESIGN_IDENTIFIABILITY_AUDIT",
+  "source": "Baldwin et al. 2018, DOI 10.1021/acscentsci.8b00223; Figure 2b digitized D paired with directly measured SI Table S4 organic water concentration at matching organic metal loading",
+  "observations": 20,
+  "elements": [
+    "La",
+    "Pr",
+    "Sm",
+    "Gd"
+  ],
+  "design": {
+    "base_columns": [
+      "intercept",
+      "z_log10_organic_metal_loading",
+      "z_organic_water_concentration",
+      "element_Pr",
+      "element_Sm",
+      "element_Gd",
+      "z_loading_x_Pr",
+      "z_loading_x_Sm",
+      "z_loading_x_Gd",
+      "z_water_concentration_x_Pr",
+      "z_water_concentration_x_Sm",
+      "z_water_concentration_x_Gd"
+    ],
+    "n_rows": 20,
+    "n_columns": 12,
+    "singular_values": [
+      1.931901351553782,
+      1.6620145896851475,
+      1.482877236350566,
+      1.1180389196482532,
+      0.9484368585609796,
+      0.7179465997996388,
+      0.5967886631041092,
+      0.41979170000799465,
+      0.23155842632827378,
+      0.17642983631957257,
+      0.14047838847308383,
+      0.06845584987440179
+    ],
+    "rank_at_1e_8": 12,
+    "rank_at_1e_6": 12,
+    "condition_number_nonzero": 28.221128728929745,
+    "with_constant_acid": {
+      "n_columns": 13,
+      "smallest_singular_value": 9.976548896083848e-17,
+      "structural_nullity": 1,
+      "acid_column_equals_intercept": true
+    }
+  },
+  "predictor_association": {
+    "loading_vs_water_concentration_pearson": 0.9333538117695332
+  },
+  "source_uncertainty": {
+    "D_digitization_relative_point_uncertainty": 0.058,
+    "censored_elements": [
+      "Dy",
+      "Tm"
+    ]
+  },
+  "interpretation": "The 20-point Baldwin D block has a full-rank 12-column descriptive design for the four plotted elements, but adding a separate acid effect creates an exact null direction because acid is fixed throughout the source block. Direct organic water concentration and organic metal loading are strongly correlated (Pearson r=0.933), so their independent causal contributions are not identifiable from this loading series alone.",
+  "limitations": [
+    "20 D points are digitized from Figure 2b, not a tabulated raw D series.",
+    "Direct organic water concentrations are transcribed from SI Table S4; no derived water-per-nitrate variable is used as an independent observation.",
+    "Only four elements have measurable plotted D; Dy/Tm are censored/not plotted in Figure 2b.",
+    "One solvent, acid/salt condition block and temperature only; no acid titration or independent crossed acid-water design.",
+    "Design-matrix rank is a structural identifiability diagnostic, not a fitted mechanistic model or confidence interval.",
+    "No parameter estimates or causal effects are fitted."
+  ]
+}

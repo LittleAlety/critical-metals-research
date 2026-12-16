@@ -1,0 +1,58 @@
+{
+  "rows": [
+    {
+      "kind": "structured",
+      "matrix": "additive(rank0)",
+      "n_obs": 24,
+      "als_resid": 4.440892098500626e-16,
+      "als": 0.646434533711951,
+      "lead": 0.22900003890002188,
+      "zerofill": 5.9385312708331125e-16
+    },
+    {
+      "kind": "structured",
+      "matrix": "rank1_interaction",
+      "n_obs": 24,
+      "als_resid": 0.11578449160781523,
+      "als": 1.939708897400226e-15,
+      "lead": 3.283490430488964e-15,
+      "zerofill": 0.07153846167179635
+    },
+    {
+      "kind": "scattered",
+      "matrix": "additive(rank0)",
+      "n_obs": 13,
+      "als_resid": 2.220446049250313e-16,
+      "als": 0.5773502691896258,
+      "lead": 0.9104933548360647,
+      "zerofill": 0.5324356927025828
+    },
+    {
+      "kind": "scattered",
+      "matrix": "rank1_interaction",
+      "n_obs": 13,
+      "als_resid": 0.1503021572603167,
+      "als": 0.13490453648820286,
+      "lead": 0.859661083340465,
+      "zerofill": 0.5498257447412009
+    },
+    {
+      "kind": "complete",
+      "matrix": "additive(rank0)",
+      "n_obs": 30,
+      "als_resid": 4.440892098500626e-16,
+      "als": 0.5296205479190923,
+      "lead": 0.2772047654537377,
+      "zerofill": 0.2772047654537377
+    },
+    {
+      "kind": "complete",
+      "matrix": "rank1_interaction",
+      "n_obs": 30,
+      "als_resid": 0.14296816913628152,
+      "als": 2.4534746431758037e-15,
+      "lead": 5.165573459836331e-15,
+      "zerofill": 5.165573459836331e-15
+    }
+  ]
+}

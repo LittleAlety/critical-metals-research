@@ -1,0 +1,516 @@
+{
+  "loops": [
+    {
+      "loop": 41,
+      "name": "expanded nitrate exponent profile",
+      "result": {
+        "best": {
+          "n": 1.3,
+          "p": 6,
+          "k": {
+            "La": 1.0855346747582346,
+            "Pr": 1.8766903844831513
+          },
+          "sse": 1.2801870566558726
+        },
+        "p_profile": [
+          {
+            "p": 0,
+            "n": 0.9,
+            "sse": 15.999923577443841
+          },
+          {
+            "p": 2,
+            "n": 1.1,
+            "sse": 6.342702007666489
+          },
+          {
+            "p": 4,
+            "n": 1.1,
+            "sse": 2.69784835194503
+          },
+          {
+            "p": 6,
+            "n": 1.3,
+            "sse": 1.2801870566558726
+          },
+          {
+            "p": 8,
+            "n": 1.3,
+            "sse": 1.4579338907586532
+          },
+          {
+            "p": 10,
+            "n": 1.5,
+            "sse": 2.028612957103086
+          },
+          {
+            "p": 12,
+            "n": 1.5,
+            "sse": 2.9897443396429653
+          },
+          {
+            "p": 14,
+            "n": 1.7000000000000002,
+            "sse": 4.2837566978631365
+          },
+          {
+            "p": 16,
+            "n": 1.7000000000000002,
+            "sse": 5.345108164152531
+          }
+        ],
+        "boundary": false
+      },
+      "decision": "test cutoff sensitivity of prediction rather than interpret large p as stoichiometry"
+    },
+    {
+      "loop": 42,
+      "name": "nitrate exponent cutoff stress",
+      "result": [
+        {
+          "pmax": 3,
+          "train": {
+            "n": 1.1,
+            "p": 3,
+            "k": {
+              "La": 0.925692497836,
+              "Pr": 1.727025814620599
+            },
+            "sse": 3.834024216389802
+          },
+          "held": {
+            "n": 1.3,
+            "p": 3,
+            "k": {
+              "La": 1.0475811481687778,
+              "Pr": 1.8636934166297685
+            },
+            "sse": 1.857867213756494
+          },
+          "held_rmse": 0.003066404706672623
+        },
+        {
+          "pmax": 6,
+          "train": {
+            "n": 1.3,
+            "p": 6,
+            "k": {
+              "La": 1.0855346747582346,
+              "Pr": 1.8766903844831513
+            },
+            "sse": 1.2801870566558726
+          },
+          "held": {
+            "n": 1.3,
+            "p": 6,
+            "k": {
+              "La": 1.082061995929647,
+              "Pr": 1.8714314368231921
+            },
+            "sse": 1.2236847229086703
+          },
+          "held_rmse": 0.00034768909516076933
+        },
+        {
+          "pmax": 10,
+          "train": {
+            "n": 1.3,
+            "p": 6,
+            "k": {
+              "La": 1.0855346747582346,
+              "Pr": 1.8766903844831513
+            },
+            "sse": 1.2801870566558726
+          },
+          "held": {
+            "n": 1.3,
+            "p": 10,
+            "k": {
+              "La": 1.1236512708807624,
+              "Pr": 1.8832565803506858
+            },
+            "sse": 0.9823240290431001
+          },
+          "held_rmse": 0.0019418816390282003
+        },
+        {
+          "pmax": 16,
+          "train": {
+            "n": 1.3,
+            "p": 6,
+            "k": {
+              "La": 1.0855346747582346,
+              "Pr": 1.8766903844831513
+            },
+            "sse": 1.2801870566558726
+          },
+          "held": {
+            "n": 1.3,
+            "p": 10,
+            "k": {
+              "La": 1.1236512708807624,
+              "Pr": 1.8832565803506858
+            },
+            "sse": 0.9823240290431001
+          },
+          "held_rmse": 0.0019418816390282003
+        }
+      ],
+      "decision": "compare association hypothesis at the expanded p bound"
+    },
+    {
+      "loop": 43,
+      "name": "fixed ML3 association with enlarged nitrate range",
+      "result": [
+        {
+          "d": 0,
+          "train": {
+            "n": 3,
+            "p": 16,
+            "k": {
+              "La": 2.2021254243016193,
+              "Pr": 3.1682010810409236
+            },
+            "sse": 31.116667752208464
+          },
+          "held": {
+            "n": 3,
+            "p": 16,
+            "k": {
+              "La": 2.157926873934863,
+              "Pr": 3.019081718814832
+            },
+            "sse": 25.506086590503546
+          },
+          "held_rmse": 0.003437068084949159
+        },
+        {
+          "d": 1,
+          "train": {
+            "n": 3,
+            "p": 16,
+            "k": {
+              "La": 1.6389327195910148,
+              "Pr": 2.4607811730908664
+            },
+            "sse": 9.638973970938277
+          },
+          "held": {
+            "n": 3,
+            "p": 16,
+            "k": {
+              "La": 1.6338605926791756,
+              "Pr": 2.4171071059802074
+            },
+            "sse": 9.073318313976703
+          },
+          "held_rmse": 0.0010718900659184303
+        },
+        {
+          "d": 10,
+          "train": {
+            "n": 3,
+            "p": 10,
+            "k": {
+              "La": 1.299975057122136,
+              "Pr": 2.0904446169994837
+            },
+            "sse": 2.641721502532392
+          },
+          "held": {
+            "n": 3,
+            "p": 14,
+            "k": {
+              "La": 1.331960402562216,
+              "Pr": 2.0852383269846224
+            },
+            "sse": 2.433661265367781
+          },
+          "held_rmse": 0.0015624606885963521
+        },
+        {
+          "d": 100,
+          "train": {
+            "n": 3,
+            "p": 10,
+            "k": {
+              "La": 1.2448829692305439,
+              "Pr": 2.019956770141438
+            },
+            "sse": 2.0427639440792134
+          },
+          "held": {
+            "n": 3,
+            "p": 12,
+            "k": {
+              "La": 1.2695266191661736,
+              "Pr": 2.0290823254192514
+            },
+            "sse": 1.782710091522012
+          },
+          "held_rmse": 0.0015454586664985937
+        }
+      ],
+      "decision": "quantify conditional profile correlation after eliminating element intercepts"
+    },
+    {
+      "loop": 44,
+      "name": "profiled local forward response sensitivity",
+      "result": {
+        "correlation": -0.6827096961058956,
+        "variance_inflation": 1.872983718360567,
+        "gram_determinant": 6.8628547437194065,
+        "scope": "project element-intercept columns; local unweighted parameter space after residual scaling, not confidence interval"
+      },
+      "decision": "test whether fixed two/three ligand mass-action species can reproduce M without an effective inventory exponent"
+    },
+    {
+      "loop": 45,
+      "name": "consistent two/three species inventory forward model",
+      "result": {
+        "train": {
+          "t": 1,
+          "p": 3,
+          "k": {
+            "La": 0.610352343107915,
+            "Pr": 1.4666104651200444
+          },
+          "sse": 2.4412780192956673
+        },
+        "held": {
+          "t": 1,
+          "p": 6,
+          "k": {
+            "La": 0.6593418938961043,
+            "Pr": 1.4668189138725944
+          },
+          "sse": 1.678994689803606
+        },
+        "held_rmse": 0.00527564486543822,
+        "scope": "shared concentration-based conditional ratio, not independent spectroscopic fit; no association"
+      },
+      "decision": "use Nobley only as separately conditioned slope and spectral constraints"
+    },
+    {
+      "loop": 46,
+      "name": "TBP within-source curvature contrast",
+      "result": [
+        {
+          "modifier": "unmodified",
+          "high_minus_low": 0.1200000000000001,
+          "error_rectangle": [
+            -0.1399999999999999,
+            0.3800000000000001
+          ]
+        },
+        {
+          "modifier": "0.25_M_TBP",
+          "high_minus_low": 0.46999999999999975,
+          "error_rectangle": [
+            0.27999999999999975,
+            0.6599999999999997
+          ]
+        },
+        {
+          "modifier": "1.0_M_TBP",
+          "high_minus_low": 0.5699999999999998,
+          "error_rectangle": [
+            0.30999999999999983,
+            0.8299999999999998
+          ]
+        }
+      ],
+      "decision": "test sign of modifier effect with reported uncertainty without assuming independence"
+    },
+    {
+      "loop": 47,
+      "name": "modifier-specific equilibrium slope contrast",
+      "result": {
+        "DHOA": [
+          {
+            "modifier": "0.25_M_DHOA",
+            "difference": -0.10000000000000009,
+            "rectangle": [
+              -0.2400000000000001,
+              0.039999999999999925
+            ]
+          },
+          {
+            "modifier": "1.0_M_DHOA",
+            "difference": 0.08000000000000007,
+            "rectangle": [
+              -0.10999999999999993,
+              0.2700000000000001
+            ]
+          }
+        ],
+        "TBP": [
+          {
+            "modifier": "0.25_M_TBP",
+            "difference": -0.3900000000000001,
+            "rectangle": [
+              -0.4900000000000001,
+              -0.29000000000000015
+            ]
+          },
+          {
+            "modifier": "1.0_M_TBP",
+            "difference": -0.7200000000000002,
+            "rectangle": [
+              -0.8500000000000002,
+              -0.5900000000000002
+            ]
+          }
+        ],
+        "scope": "different concentration definitions between tables, compare each to its own baseline; rectangles not formal CIs"
+      },
+      "decision": "test the two-state exchange model under deliberately naive initial-activity map"
+    },
+    {
+      "loop": 48,
+      "name": "exchange model initial-concentration secant sensitivity",
+      "result": {
+        "secants": [
+          {
+            "B": 0,
+            "ideal_initial_concentration_secant": 3,
+            "observed_regression": 3.25,
+            "required_additive_offset": [
+              0.20000000000000018,
+              0.2999999999999998
+            ]
+          },
+          {
+            "B": 0.25,
+            "ideal_initial_concentration_secant": 2.455057249204813,
+            "observed_regression": 2.86,
+            "required_additive_offset": [
+              0.3549427507951872,
+              0.45494275079518687
+            ]
+          },
+          {
+            "B": 1,
+            "ideal_initial_concentration_secant": 2.1843607699463448,
+            "observed_regression": 2.53,
+            "required_additive_offset": [
+              0.265639230053655,
+              0.4256392300536551
+            ]
+          }
+        ],
+        "common_offset_interval": [
+          0.3549427507951872,
+          0.2999999999999998
+        ],
+        "common_offset_feasible": false,
+        "scope": "initial concentrations substituted for activities only as counterexample; regression weights and free concentration ranges unknown, no physical rejection"
+      },
+      "decision": "bound required activity correction rather than infer species populations"
+    },
+    {
+      "loop": 49,
+      "name": "conditional exchange activity sensitivity",
+      "result": {
+        "cases": [
+          {
+            "TBP_activity_scale": 0.5,
+            "K": 0.709,
+            "common_offset": [
+              0.20000000000000018,
+              0.2826443353166366
+            ]
+          },
+          {
+            "TBP_activity_scale": 0.5,
+            "K": 0.752,
+            "common_offset": [
+              0.20000000000000018,
+              0.2956040081490112
+            ]
+          },
+          {
+            "TBP_activity_scale": 0.5,
+            "K": 0.795,
+            "common_offset": [
+              0.20798356998671874,
+              0.2999999999999998
+            ]
+          },
+          {
+            "TBP_activity_scale": 1,
+            "K": 0.709,
+            "common_offset": [
+              0.34131008168782007,
+              0.2999999999999998
+            ]
+          },
+          {
+            "TBP_activity_scale": 1,
+            "K": 0.752,
+            "common_offset": [
+              0.3549427507951872,
+              0.2999999999999998
+            ]
+          },
+          {
+            "TBP_activity_scale": 1,
+            "K": 0.795,
+            "common_offset": [
+              0.3677602835721463,
+              0.2999999999999998
+            ]
+          },
+          {
+            "TBP_activity_scale": 2,
+            "K": 0.709,
+            "common_offset": [
+              0.494267569576742,
+              0.2999999999999998
+            ]
+          },
+          {
+            "TBP_activity_scale": 2,
+            "K": 0.752,
+            "common_offset": [
+              0.5061129072345607,
+              0.2999999999999998
+            ]
+          },
+          {
+            "TBP_activity_scale": 2,
+            "K": 0.795,
+            "common_offset": [
+              0.5170797027227292,
+              0.2999999999999998
+            ]
+          }
+        ],
+        "feasible": 3,
+        "scope": "hypothetical scales, not measured activities; spectral K uncertainty convention not assumed Gaussian"
+      },
+      "decision": "summarize transfer gates without borrowing unverified data"
+    },
+    {
+      "loop": 50,
+      "name": "cross-source evidence decision",
+      "result": {
+        "legacy_D": "QUARANTINED",
+        "forward_concentration": "EXPLORATORY_SOURCE_INTERNAL",
+        "previous_nitrate_boundary": 6,
+        "extended_best_p": 6,
+        "water": {
+          "name": "plateau_Gd",
+          "rmse": 0.008872107900943687
+        },
+        "acid_best": "1_2_4_plus_2_2",
+        "modifier": "SOURCE_CONDITIONAL_CONTRAST_SUPPORTED",
+        "water_activity": "NOT_CALIBRATED",
+        "cross_source_D": "BLOCKED",
+        "next": "obtain directly measured equilibrium aqueous concentrations, independent water activities and matched medium transfer parameters"
+      },
+      "decision": "no certified universal numerical model; preserve source-specific models and request raw source only if needed"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "status": "SYNTHETIC_TWO_PHASE_ELECTROCHEMICAL_CHARGE_BALANCE",
+  "phases": {
+    "aqueous_volume_L": 0.7,
+    "organic_volume_L": 0.3,
+    "phase_ratio_organic_to_aqueous": 0.4285714285714286
+  },
+  "partition_standard_state_coefficients": {
+    "L": 100,
+    "H": 0.05,
+    "W": 0.02,
+    "La": 0.002,
+    "Pr": 0.0015,
+    "NO3": 0.01,
+    "Na": 0.01
+  },
+  "donnan_dimensionless_potential": 0.31247032019696913,
+  "ionic_strength_aqueous_M": 0.3941368878324636,
+  "ionic_strength_outer_iterations": 34,
+  "charge_balance": {
+    "global_inventory_charge": -1.3877787807814457e-17,
+    "aqueous_phase_charge": 3.563017936247803e-12,
+    "organic_phase_charge": 7.24247051220317e-17,
+    "volume_weighted_charge": 2.4941342827849987e-12
+  },
+  "global_mass_balance_max_abs_residual": 9.675038548095927e-13,
+  "distribution_ratios": {
+    "La": 0.000029338444459290684,
+    "Pr": 0.0000199660703523135
+  },
+  "separation_factor_La_over_Pr": 1.4694150597286255,
+  "electrochemical_partition_residual_max_abs": 8.326672684688674e-16,
+  "analytic_augmented_jacobian_fd_max_abs_error": 3.2948310746405696e-11,
+  "limitations": [
+    "Synthetic inventories, partition standard-state coefficients and formation constants only.",
+    "Aqueous Davies coefficients use self-consistent aqueous ionic strength; organic activity coefficients are set to unity.",
+    "The Donnan potential is a simplified electrochemical partition term; interfacial Galvani potentials and phase-specific standard chemical potentials are not experimentally calibrated.",
+    "Aqueous hydrolysis and competing anions beyond nitrate are omitted.",
+    "No fit to Baldwin or another experimental source; D and alpha are software-validation observables only."
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "source": "Baldwin et al. 2018, DOI 10.1021/acscentsci.8b00223, Supporting Information Table S4",
+  "n": 29,
+  "baseline_water_M": 0.046,
+  "group_definition": "Light = La/Pr/Sm; middle-heavy = Gd/Dy/Tm. Split follows the article's reported break/plateau at Gd and was not selected by minimizing this dataset.",
+  "slopes": {
+    "pooled": 2.5098745,
+    "light": 2.3362018,
+    "heavy": 4.5764236
+  },
+  "in_sample_RMSE_M": {
+    "pooled": 0.025515,
+    "two_group": 0.0182049
+  },
+  "leave_one_element_out_RMSE_M": {
+    "pooled": 0.0328537,
+    "two_group": 0.0256661
+  },
+  "improvement": {
+    "in_sample_fraction": 0.2861,
+    "LOEO_fraction": 0.2188
+  },
+  "interpretation": "Two-group model is descriptively more predictive than a single pooled slope in leave-one-element-out validation, but remains an empirical loading interpolation, not a speciation or coordination model.",
+  "limitations": [
+    "Rounded concentrations; no pointwise uncertainty estimates supplied for Figure 3a.",
+    "Only six elements and one solvent/acid/salt condition block.",
+    "Split follows the published Gd breakpoint; not an independent replication.",
+    "No water activity or free TODGA activity is measured; h is not a stoichiometric coordination number."
+  ]
+}

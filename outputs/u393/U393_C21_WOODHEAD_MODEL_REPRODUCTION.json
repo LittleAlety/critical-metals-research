@@ -1,0 +1,67 @@
+{
+  "source": "Woodhead et al., Solvent Extraction and Ion Exchange 37 (2019), DOI 10.1080/07366299.2019.1625201, Table SI 2 and published Table 3 constants",
+  "n_rows_transcribed": 74,
+  "n_rows_flagged_for_fit": 58,
+  "published_beta": {
+    "beta41": 9.056e-7,
+    "beta31": 0.00009009,
+    "beta21": 0.02193,
+    "beta11": 0.4482,
+    "beta22": 0.4987
+  },
+  "gamma_s": {
+    "A": 0.108,
+    "B": 0.5962,
+    "C": 0.61,
+    "D": 0.1131,
+    "E": -0.002716
+  },
+  "reproduction": {
+    "all": {
+      "n": 58,
+      "rmse_relative": 0.0994276011446136,
+      "mean_absolute_relative_error": 0.057092498986078474
+    },
+    "by_series": {
+      "series1": {
+        "n": 19,
+        "rmse_relative": 0.1169723096244153,
+        "mean_absolute_relative_error": 0.07293470709099228
+      },
+      "series2": {
+        "n": 12,
+        "rmse_relative": 0.02777628866062355,
+        "mean_absolute_relative_error": 0.022407888302577183
+      },
+      "series4": {
+        "n": 27,
+        "rmse_relative": 0.10613635651821542,
+        "mean_absolute_relative_error": 0.06135966099380635
+      }
+    },
+    "by_equilibrium_acidity": {
+      "below_1_5_M": {
+        "n": 15,
+        "rmse_relative": 0.170752495388805,
+        "mean_absolute_relative_error": 0.1262738739523631
+      },
+      "at_or_above_1_5_M": {
+        "n": 43,
+        "rmse_relative": 0.05624550756242144,
+        "mean_absolute_relative_error": 0.032959461207141987
+      }
+    }
+  },
+  "comparison_to_paper": {
+    "reported_overall_rmse": 0.099,
+    "reported_below_1_5_rmse": 0.17,
+    "reported_at_or_above_1_5_rmse": 0.056
+  },
+  "classification": "PUBLISHED_MODEL_REPRODUCTION_NOT_NEW_FIT",
+  "caveats": [
+    "Uses published Table 3 equilibrium constants and published gamma_s coefficients; no parameter refit.",
+    "Table SI2 series have different temperatures/conditions; the paper's fit flags were retained.",
+    "This is acid distribution, not lanthanide distribution or separation factor.",
+    "The manuscript reports error model sigma=omega*|x|^gamma; this reproduction uses unweighted relative RMSE for comparison to reported percentages."
+  ]
+}

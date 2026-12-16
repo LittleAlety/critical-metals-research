@@ -1,0 +1,8 @@
+{
+  "source_blob": "522c139cffc782daff69fd8b43b053f38bba2248",
+  "synthetic_cases": 1000,
+  "max_relative_ligand_residual": 5.085953963224914e-16,
+  "max_absolute_metal_residual": 5.551115123125783e-17,
+  "water_rows": 29,
+  "classification": "SYNTHETIC_SOLVER_VALIDATION_ONLY"
+}

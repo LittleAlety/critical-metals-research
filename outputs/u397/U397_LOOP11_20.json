@@ -1,0 +1,797 @@
+{
+  "loops": [
+    {
+      "loop": 11,
+      "name": "joint exponent and nitrate profile",
+      "result": {
+        "best": {
+          "n": 1.3,
+          "p": 6,
+          "sse": 1.2801870566558726
+        },
+        "near_best": [
+          {
+            "n": 1.3,
+            "p": 6,
+            "sse": 1.2801870566558726
+          },
+          {
+            "n": 1.3,
+            "p": 5,
+            "sse": 1.9656491714473332
+          },
+          {
+            "n": 1.1,
+            "p": 5,
+            "sse": 2.452092261900127
+          },
+          {
+            "n": 1.1,
+            "p": 4,
+            "sse": 2.69784835194503
+          },
+          {
+            "n": 1.1,
+            "p": 6,
+            "sse": 2.783292651061733
+          }
+        ],
+        "p_grid": [
+          {
+            "p": 0,
+            "n": 0.9,
+            "sse": 15.999923577443841
+          },
+          {
+            "p": 1,
+            "n": 0.9,
+            "sse": 10.699095389183078
+          },
+          {
+            "p": 2,
+            "n": 1.1,
+            "sse": 6.342702007666489
+          },
+          {
+            "p": 3,
+            "n": 1.1,
+            "sse": 3.834024216389802
+          },
+          {
+            "p": 4,
+            "n": 1.1,
+            "sse": 2.69784835194503
+          },
+          {
+            "p": 5,
+            "n": 1.3,
+            "sse": 1.9656491714473332
+          },
+          {
+            "p": 6,
+            "n": 1.3,
+            "sse": 1.2801870566558726
+          }
+        ]
+      },
+      "decision": "test whether a mechanistic exponent survives nitrate uncertainty"
+    },
+    {
+      "loop": 12,
+      "name": "fixed exponent competing models",
+      "result": [
+        {
+          "n": 1,
+          "p": 4,
+          "sse": 4.3112280181290625,
+          "train_rmse": 0.0006045170358553877,
+          "held_n": 1,
+          "held_p": 6,
+          "held_rmse": 0.002032880148911203,
+          "held": [
+            {
+              "id": "1107La28",
+              "observed": 0.077,
+              "predicted": 0.07898046104905054
+            },
+            {
+              "id": "1107Pr14",
+              "observed": 0.07,
+              "predicted": 0.07208398114983512
+            }
+          ]
+        },
+        {
+          "n": 1.5,
+          "p": 6,
+          "sse": 3.6306207238174437,
+          "train_rmse": 0.0008322806995405528,
+          "held_n": 1.5,
+          "held_p": 6,
+          "held_rmse": 0.0017635532932589286,
+          "held": [
+            {
+              "id": "1107La28",
+              "observed": 0.077,
+              "predicted": 0.07506177188180466
+            },
+            {
+              "id": "1107Pr14",
+              "observed": 0.07,
+              "predicted": 0.0684304420373348
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "p": 6,
+          "sse": 20.908439028399066,
+          "train_rmse": 0.0021341949303430104,
+          "held_n": 2,
+          "held_p": 6,
+          "held_rmse": 0.0048398145174791095,
+          "held": [
+            {
+              "id": "1107La28",
+              "observed": 0.077,
+              "predicted": 0.0716972666885547
+            },
+            {
+              "id": "1107Pr14",
+              "observed": 0.07,
+              "predicted": 0.06567234144659131
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "p": 6,
+          "sse": 78.40027239181305,
+          "train_rmse": 0.004072775975918377,
+          "held_n": 3,
+          "held_p": 6,
+          "held_rmse": 0.009443009912405478,
+          "held": [
+            {
+              "id": "1107La28",
+              "observed": 0.077,
+              "predicted": 0.06648043081188648
+            },
+            {
+              "id": "1107Pr14",
+              "observed": 0.07,
+              "predicted": 0.06177324264925306
+            }
+          ]
+        }
+      ],
+      "decision": "test association as alternative to small empirical exponent"
+    },
+    {
+      "loop": 13,
+      "name": "monomer-dimer depletion bridge",
+      "result": [
+        {
+          "dimer": 0,
+          "n": 3,
+          "p": 6,
+          "sse": 78.40027239181305,
+          "train_rmse": 0.004072775975918377,
+          "held_n": 3,
+          "held_p": 6,
+          "held_rmse": 0.009443009912405478,
+          "held": [
+            {
+              "id": "1107La28",
+              "observed": 0.077,
+              "predicted": 0.06648043081188648
+            },
+            {
+              "id": "1107Pr14",
+              "observed": 0.07,
+              "predicted": 0.06177324264925306
+            }
+          ]
+        },
+        {
+          "dimer": 0.3,
+          "n": 3,
+          "p": 6,
+          "sse": 57.46291651810626,
+          "train_rmse": 0.003568173544723482,
+          "held_n": 3,
+          "held_p": 6,
+          "held_rmse": 0.008281735378007672,
+          "held": [
+            {
+              "id": "1107La28",
+              "observed": 0.077,
+              "predicted": 0.0677870696630817
+            },
+            {
+              "id": "1107Pr14",
+              "observed": 0.07,
+              "predicted": 0.06276838909026639
+            }
+          ]
+        },
+        {
+          "dimer": 1,
+          "n": 3,
+          "p": 6,
+          "sse": 32.86267266955811,
+          "train_rmse": 0.0027546821132662836,
+          "held_n": 3,
+          "held_p": 6,
+          "held_rmse": 0.006396267039827854,
+          "held": [
+            {
+              "id": "1107La28",
+              "observed": 0.077,
+              "predicted": 0.06987669348994603
+            },
+            {
+              "id": "1107Pr14",
+              "observed": 0.07,
+              "predicted": 0.06442478982876887
+            }
+          ]
+        },
+        {
+          "dimer": 3,
+          "n": 3,
+          "p": 6,
+          "sse": 14.511529030320212,
+          "train_rmse": 0.0018331390168204742,
+          "held_n": 3,
+          "held_p": 6,
+          "held_rmse": 0.004222198389933487,
+          "held": [
+            {
+              "id": "1107La28",
+              "observed": 0.077,
+              "predicted": 0.07228940127636448
+            },
+            {
+              "id": "1107Pr14",
+              "observed": 0.07,
+              "predicted": 0.06633064335982489
+            }
+          ]
+        },
+        {
+          "dimer": 10,
+          "n": 3,
+          "p": 6,
+          "sse": 6.607531695865401,
+          "train_rmse": 0.0011980219864357637,
+          "held_n": 3,
+          "held_p": 6,
+          "held_rmse": 0.0026824753325669698,
+          "held": [
+            {
+              "id": "1107La28",
+              "observed": 0.077,
+              "predicted": 0.07401825931298396
+            },
+            {
+              "id": "1107Pr14",
+              "observed": 0.07,
+              "predicted": 0.067654670535926
+            }
+          ]
+        },
+        {
+          "dimer": 100,
+          "n": 3,
+          "p": 6,
+          "sse": 3.898499762174666,
+          "train_rmse": 0.0008717195280405227,
+          "held_n": 3,
+          "held_p": 6,
+          "held_rmse": 0.0018647351076422237,
+          "held": [
+            {
+              "id": "1107La28",
+              "observed": 0.077,
+              "predicted": 0.07494636848684329
+            },
+            {
+              "id": "1107Pr14",
+              "observed": 0.07,
+              "predicted": 0.06834559024074549
+            }
+          ]
+        }
+      ],
+      "decision": "screen consumption stoichiometry separately from response exponent"
+    },
+    {
+      "loop": 14,
+      "name": "ligand inventory stoichiometry sensitivity",
+      "result": [
+        {
+          "stoich": 2,
+          "n": 3,
+          "p": 3,
+          "sse": 2.518263781687179,
+          "train_rmse": 0.0005620747742723312,
+          "held_n": 3,
+          "held_p": 6,
+          "held_rmse": 0.004077375344733989,
+          "held": [
+            {
+              "id": "1107La28",
+              "observed": 0.077,
+              "predicted": 0.08259376072593816
+            },
+            {
+              "id": "1107Pr14",
+              "observed": 0.07,
+              "predicted": 0.07139993583590143
+            }
+          ]
+        },
+        {
+          "stoich": 2.5,
+          "n": 2,
+          "p": 3,
+          "sse": 2.7418944737374735,
+          "train_rmse": 0.0006658487305647723,
+          "held_n": 2,
+          "held_p": 6,
+          "held_rmse": 0.0023260234544290655,
+          "held": [
+            {
+              "id": "1107La28",
+              "observed": 0.077,
+              "predicted": 0.08020699380304616
+            },
+            {
+              "id": "1107Pr14",
+              "observed": 0.07,
+              "predicted": 0.07073209355162559
+            }
+          ]
+        },
+        {
+          "stoich": 3,
+          "n": 2,
+          "p": 6,
+          "sse": 20.908439028399066,
+          "train_rmse": 0.0021341949303430104,
+          "held_n": 2,
+          "held_p": 6,
+          "held_rmse": 0.0048398145174791095,
+          "held": [
+            {
+              "id": "1107La28",
+              "observed": 0.077,
+              "predicted": 0.0716972666885547
+            },
+            {
+              "id": "1107Pr14",
+              "observed": 0.07,
+              "predicted": 0.06567234144659131
+            }
+          ]
+        }
+      ],
+      "decision": "separate physical inventory coefficient from effective response"
+    },
+    {
+      "loop": 15,
+      "name": "phase ratio sensitivity of direct M model",
+      "result": [
+        {
+          "phi": 0.95,
+          "n": 1.3,
+          "p": 6,
+          "sse": 1.3169134831234004,
+          "train_rmse": 0.0003320080835990602,
+          "held_n": 1.3,
+          "held_p": 6,
+          "held_rmse": 0.00046656385615875026,
+          "held": [
+            {
+              "id": "1107La28",
+              "observed": 0.077,
+              "predicted": 0.07656847886612257
+            },
+            {
+              "id": "1107Pr14",
+              "observed": 0.07,
+              "predicted": 0.06950084754356552
+            }
+          ]
+        },
+        {
+          "phi": 1,
+          "n": 1.3,
+          "p": 6,
+          "sse": 1.2801870566558726,
+          "train_rmse": 0.00030693403841784266,
+          "held_n": 1.3,
+          "held_p": 6,
+          "held_rmse": 0.00034768909516076933,
+          "held": [
+            {
+              "id": "1107La28",
+              "observed": 0.077,
+              "predicted": 0.07657094427003204
+            },
+            {
+              "id": "1107Pr14",
+              "observed": 0.07,
+              "predicted": 0.06975981966281752
+            }
+          ]
+        },
+        {
+          "phi": 1.05,
+          "n": 1.3,
+          "p": 6,
+          "sse": 1.482256645264464,
+          "train_rmse": 0.0003156164198750099,
+          "held_n": 1.3,
+          "held_p": 6,
+          "held_rmse": 0.00029679194240805825,
+          "held": [
+            {
+              "id": "1107La28",
+              "observed": 0.077,
+              "predicted": 0.07658730722993375
+            },
+            {
+              "id": "1107Pr14",
+              "observed": 0.07,
+              "predicted": 0.0700765218380055
+            }
+          ]
+        }
+      ],
+      "decision": "vary nominal feed scale"
+    },
+    {
+      "loop": 16,
+      "name": "nominal feed concentration sensitivity",
+      "result": [
+        {
+          "feed": 0.95,
+          "n": 1.1,
+          "p": 6,
+          "sse": 2.184141790539313,
+          "train_rmse": 0.0004130858296447741,
+          "held_n": 1.3,
+          "held_p": 6,
+          "held_rmse": 0.0010379941061780947,
+          "held": [
+            {
+              "id": "1107La28",
+              "observed": 0.077,
+              "predicted": 0.07558926842751375
+            },
+            {
+              "id": "1107Pr14",
+              "observed": 0.07,
+              "predicted": 0.06959416757237576
+            }
+          ]
+        },
+        {
+          "feed": 1,
+          "n": 1.3,
+          "p": 6,
+          "sse": 1.2801870566558726,
+          "train_rmse": 0.00030693403841784266,
+          "held_n": 1.3,
+          "held_p": 6,
+          "held_rmse": 0.00034768909516076933,
+          "held": [
+            {
+              "id": "1107La28",
+              "observed": 0.077,
+              "predicted": 0.07657094427003204
+            },
+            {
+              "id": "1107Pr14",
+              "observed": 0.07,
+              "predicted": 0.06975981966281752
+            }
+          ]
+        },
+        {
+          "feed": 1.05,
+          "n": 1.3,
+          "p": 6,
+          "sse": 1.4585198934551822,
+          "train_rmse": 0.0003085950691767526,
+          "held_n": 1.3,
+          "held_p": 6,
+          "held_rmse": 0.0003127169690853922,
+          "held": [
+            {
+              "id": "1107La28",
+              "observed": 0.077,
+              "predicted": 0.07743923015031025
+            },
+            {
+              "id": "1107Pr14",
+              "observed": 0.07,
+              "predicted": 0.07005158178521867
+            }
+          ]
+        }
+      ],
+      "decision": "check loss dependence"
+    },
+    {
+      "loop": 17,
+      "name": "weighted vs unweighted concentration fit",
+      "result": [
+        {
+          "weighted": true,
+          "n": 1.3,
+          "p": 6,
+          "sse": 1.2801870566558726,
+          "train_rmse": 0.00030693403841784266,
+          "held_n": 1.3,
+          "held_p": 6,
+          "held_rmse": 0.00034768909516076933,
+          "held": [
+            {
+              "id": "1107La28",
+              "observed": 0.077,
+              "predicted": 0.07657094427003204
+            },
+            {
+              "id": "1107Pr14",
+              "observed": 0.07,
+              "predicted": 0.06975981966281752
+            }
+          ]
+        },
+        {
+          "weighted": false,
+          "n": 1.3,
+          "p": 6,
+          "sse": 0.0000011161132220799227,
+          "train_rmse": 0.00030497448282327963,
+          "held_n": 1.3,
+          "held_p": 6,
+          "held_rmse": 0.00033876931602204886,
+          "held": [
+            {
+              "id": "1107La28",
+              "observed": 0.077,
+              "predicted": 0.07657900280973158
+            },
+            {
+              "id": "1107Pr14",
+              "observed": 0.07,
+              "predicted": 0.06977132847850642
+            }
+          ]
+        }
+      ],
+      "decision": "test generalization across loading rather than only terminal points"
+    },
+    {
+      "loop": 18,
+      "name": "leave-one-concentration-out",
+      "result": {
+        "rmse": 0.0007133082741288524,
+        "n_range": [
+          1.1,
+          1.5
+        ],
+        "p_range": [
+          6,
+          6
+        ],
+        "folds": [
+          {
+            "id": "1121La005",
+            "el": "La",
+            "n": 1.1,
+            "p": 6,
+            "predicted": 0.003602970061436864,
+            "observed": 0.004,
+            "error": -0.0003970299385631362
+          },
+          {
+            "id": "1121La015",
+            "el": "La",
+            "n": 1.1,
+            "p": 6,
+            "predicted": 0.010442646566540745,
+            "observed": 0.011,
+            "error": -0.0005573534334592546
+          },
+          {
+            "id": "1107La04",
+            "el": "La",
+            "n": 1.5,
+            "p": 6,
+            "predicted": 0.02612223916449445,
+            "observed": 0.025,
+            "error": 0.0011222391644944499
+          },
+          {
+            "id": "1107La09",
+            "el": "La",
+            "n": 1.1,
+            "p": 6,
+            "predicted": 0.044376360213556953,
+            "observed": 0.044,
+            "error": 0.00037636021355695604
+          },
+          {
+            "id": "1107La15",
+            "el": "La",
+            "n": 1.1,
+            "p": 6,
+            "predicted": 0.05869524006024014,
+            "observed": 0.058,
+            "error": 0.000695240060240139
+          },
+          {
+            "id": "1107La28",
+            "el": "La",
+            "n": 1.1,
+            "p": 6,
+            "predicted": 0.07816306612985016,
+            "observed": 0.077,
+            "error": 0.0011630661298501627
+          },
+          {
+            "id": "1121Pr005",
+            "el": "Pr",
+            "n": 1.1,
+            "p": 6,
+            "predicted": 0.004222130887860987,
+            "observed": 0.004,
+            "error": 0.00022213088786098706
+          },
+          {
+            "id": "1121Pr015",
+            "el": "Pr",
+            "n": 1.1,
+            "p": 6,
+            "predicted": 0.012243619998658925,
+            "observed": 0.013,
+            "error": -0.000756380001341074
+          },
+          {
+            "id": "1107Pr03",
+            "el": "Pr",
+            "n": 1.1,
+            "p": 6,
+            "predicted": 0.02368158647041914,
+            "observed": 0.024,
+            "error": -0.00031841352958086183
+          },
+          {
+            "id": "1107Pr06",
+            "el": "Pr",
+            "n": 1.1,
+            "p": 6,
+            "predicted": 0.04225541166592693,
+            "observed": 0.042,
+            "error": 0.0002554116659269287
+          },
+          {
+            "id": "1107Pr09",
+            "el": "Pr",
+            "n": 1.1,
+            "p": 6,
+            "predicted": 0.056166924441359026,
+            "observed": 0.056,
+            "error": 0.00016692444135902457
+          },
+          {
+            "id": "1107Pr14",
+            "el": "Pr",
+            "n": 1.1,
+            "p": 6,
+            "predicted": 0.07125870587793073,
+            "observed": 0.07,
+            "error": 0.001258705877930727
+          }
+        ]
+      },
+      "decision": "audit local response parameter collinearity"
+    },
+    {
+      "loop": 19,
+      "name": "conditional local exponent sensitivity",
+      "result": {
+        "correlation": -0.3977680027344086,
+        "two_parameter_gram_determinant": 39.15005068383587,
+        "scope": "k fixed; not profiled covariance or confidence interval"
+      },
+      "decision": "retain predictive response, not microscopic stoichiometry"
+    },
+    {
+      "loop": 20,
+      "name": "forward model evidence decision",
+      "result": {
+        "joint_grid": {
+          "n": 1.3,
+          "p": 6,
+          "sse": 1.2801870566558726,
+          "train_rmse": 0.00030693403841784266,
+          "held_n": 1.3,
+          "held_p": 6,
+          "held_rmse": 0.00034768909516076933,
+          "held": [
+            {
+              "id": "1107La28",
+              "observed": 0.077,
+              "predicted": 0.07657094427003204
+            },
+            {
+              "id": "1107Pr14",
+              "observed": 0.07,
+              "predicted": 0.06975981966281752
+            }
+          ]
+        },
+        "association_best": {
+          "dimer": 100,
+          "n": 3,
+          "p": 6,
+          "sse": 3.898499762174666,
+          "train_rmse": 0.0008717195280405227,
+          "held_n": 3,
+          "held_p": 6,
+          "held_rmse": 0.0018647351076422237,
+          "held": [
+            {
+              "id": "1107La28",
+              "observed": 0.077,
+              "predicted": 0.07494636848684329
+            },
+            {
+              "id": "1107Pr14",
+              "observed": 0.07,
+              "predicted": 0.06834559024074549
+            }
+          ]
+        },
+        "fixed_best": {
+          "n": 1.5,
+          "p": 6,
+          "sse": 3.6306207238174437,
+          "train_rmse": 0.0008322806995405528,
+          "held_n": 1.5,
+          "held_p": 6,
+          "held_rmse": 0.0017635532932589286,
+          "held": [
+            {
+              "id": "1107La28",
+              "observed": 0.077,
+              "predicted": 0.07506177188180466
+            },
+            {
+              "id": "1107Pr14",
+              "observed": 0.07,
+              "predicted": 0.0684304420373348
+            }
+          ]
+        },
+        "status": "EXPLORATORY_SOURCE_INTERNAL",
+        "nuisance_n_range": [
+          1.1,
+          1.3
+        ],
+        "nuisance_p_range": [
+          6,
+          6
+        ]
+      },
+      "decision": "use direct W data to examine whether hydration is separable from loading/element"
+    }
+  ],
+  "rows": 12
+}

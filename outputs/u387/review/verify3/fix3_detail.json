@@ -1,0 +1,82 @@
+{
+  "algebraic_defect": {
+    "code_argument": "n * lam * phi  (= n*C0/LT, phi cancels)",
+    "correct_argument": "n * lam  (= n*C0/(phi*LT))",
+    "explanation": "lam = C0/(phi*LT) already contains phi; multiplying by phi again removes it, so the bound is computed for the wrong physical quantity."
+  },
+  "n_configs_scanned": 600,
+  "n_exceeded_finite": 73,
+  "worst_exceeded": [
+    {
+      "phi": 0.02,
+      "C0": 0.003,
+      "L1": 0.1,
+      "L2": 1.0,
+      "n": 1.0,
+      "B": 0.06091841496941709,
+      "achieved": 20.560746910459038,
+      "ratio": 337.51283451450865,
+      "exceeded": true
+    },
+    {
+      "phi": 0.05,
+      "C0": 0.01,
+      "L1": 0.1,
+      "L2": 1.0,
+      "n": 1.0,
+      "B": 0.21072103131565256,
+      "achieved": 22.10956019847257,
+      "ratio": 104.92336745141134,
+      "exceeded": true
+    },
+    {
+      "phi": 0.02,
+      "C0": 0.01,
+      "L1": 0.1,
+      "L2": 1.0,
+      "n": 1.0,
+      "B": 0.21072103131565262,
+      "achieved": 22.109560198322548,
+      "ratio": 104.92336745069936,
+      "exceeded": true
+    },
+    {
+      "phi": 0.02,
+      "C0": 0.003,
+      "L1": 0.03,
+      "L2": 1.0,
+      "n": 1.0,
+      "B": 0.21072103131565265,
+      "achieved": 21.436215645333757,
+      "ratio": 101.72793627430129,
+      "exceeded": true
+    },
+    {
+      "phi": 0.05,
+      "C0": 0.003,
+      "L1": 0.03,
+      "L2": 1.0,
+      "n": 1.0,
+      "B": 0.21072103131565262,
+      "achieved": 21.06685554267116,
+      "ratio": 99.97509698551997,
+      "exceeded": true
+    },
+    {
+      "phi": 0.02,
+      "C0": 0.003,
+      "L1": 0.1,
+      "L2": 1.0,
+      "n": 2.0,
+      "B": 0.24750161487234987,
+      "achieved": 19.365577720069872,
+      "ratio": 78.24424794180742,
+      "exceeded": true
+    }
+  ],
+  "correct_bound_violations": 0,
+  "inf_returns_are_correct": true,
+  "verdict": "FAIL",
+  "verdict_reason": "The bound formula multiplies by phi although lam already contains 1/phi. For phi<1 the resulting value is far too small and is exceeded by achievable four-cell configurations, so it is not an upper bound; for phi>1 it declares 'unbounded' too early. The inf return VALUE is right.",
+  "required_fix": "arg = n * C0 / (phi * LT)   # i.e. n*lam, not n*lam*phi"
+}

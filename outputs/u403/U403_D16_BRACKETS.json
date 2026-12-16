@@ -1,0 +1,232 @@
+{
+  "status": "RECOVERED_DESCRIPTIVE",
+  "attempts": [
+    {
+      "route": "figshare",
+      "status": "OK",
+      "license": "CC BY-NC 4.0",
+      "file_id": 35908323
+    }
+  ],
+  "sha256": "e0e5df5a89f724969147062baa5ad89627173fafe92a8326c1c61578c096cde1",
+  "bytes": 9901597,
+  "rows": 1202,
+  "references": 45,
+  "solvent_headers": [
+    "volume ratio of solvent a",
+    "volume ratio of solvent b"
+  ],
+  "legacy": [
+    {
+      "pair": "Nd/Dy",
+      "groups": 6,
+      "comparisons": 38,
+      "flips": 6,
+      "source_refs": 11
+    },
+    {
+      "pair": "La/Ce",
+      "groups": 6,
+      "comparisons": 25,
+      "flips": 6,
+      "source_refs": 11
+    },
+    {
+      "pair": "Nd/Tb",
+      "groups": 5,
+      "comparisons": 25,
+      "flips": 8,
+      "source_refs": 10
+    },
+    {
+      "pair": "Gd/Tb",
+      "groups": 5,
+      "comparisons": 24,
+      "flips": 3,
+      "source_refs": 10
+    },
+    {
+      "pair": "Er/Ho",
+      "groups": 5,
+      "comparisons": 21,
+      "flips": 4,
+      "source_refs": 10
+    },
+    {
+      "pair": "Pr/Nd",
+      "groups": 6,
+      "comparisons": 16,
+      "flips": 4,
+      "source_refs": 12
+    }
+  ],
+  "reference_condition_matched": [
+    {
+      "pair": "Nd/Dy",
+      "groups": 5,
+      "comparisons": 30,
+      "flips": 6,
+      "source_refs": 5
+    },
+    {
+      "pair": "La/Ce",
+      "groups": 4,
+      "comparisons": 23,
+      "flips": 6,
+      "source_refs": 4
+    },
+    {
+      "pair": "Nd/Tb",
+      "groups": 4,
+      "comparisons": 24,
+      "flips": 6,
+      "source_refs": 4
+    },
+    {
+      "pair": "Gd/Tb",
+      "groups": 4,
+      "comparisons": 23,
+      "flips": 0,
+      "source_refs": 4
+    },
+    {
+      "pair": "Er/Ho",
+      "groups": 5,
+      "comparisons": 22,
+      "flips": 4,
+      "source_refs": 5
+    },
+    {
+      "pair": "Pr/Nd",
+      "groups": 3,
+      "comparisons": 13,
+      "flips": 2,
+      "source_refs": 3
+    }
+  ],
+  "matched_practical_threshold": [
+    {
+      "pair": "Nd/Dy",
+      "groups": 5,
+      "comparisons": 30,
+      "flips": 6,
+      "source_refs": 5
+    },
+    {
+      "pair": "La/Ce",
+      "groups": 4,
+      "comparisons": 17,
+      "flips": 3,
+      "source_refs": 4
+    },
+    {
+      "pair": "Nd/Tb",
+      "groups": 4,
+      "comparisons": 24,
+      "flips": 6,
+      "source_refs": 4
+    },
+    {
+      "pair": "Gd/Tb",
+      "groups": 4,
+      "comparisons": 19,
+      "flips": 0,
+      "source_refs": 4
+    },
+    {
+      "pair": "Er/Ho",
+      "groups": 5,
+      "comparisons": 16,
+      "flips": 4,
+      "source_refs": 5
+    },
+    {
+      "pair": "Pr/Nd",
+      "groups": 3,
+      "comparisons": 10,
+      "flips": 0,
+      "source_refs": 3
+    }
+  ],
+  "observed_brackets": [
+    {
+      "reference": 1,
+      "fingerprint_id": "4d744900c1336bf8",
+      "pair": "Nd/Dy",
+      "ligand_mM": 500,
+      "T_K": 273,
+      "solvent_blend_ratio": [
+        10,
+        0
+      ],
+      "nominal_acid_M_bracket": [
+        3,
+        4
+      ],
+      "log10_alpha": [
+        0.15126767500000005,
+        -0.335792102
+      ],
+      "g_kJmol": [
+        -0.7906033542940367,
+        1.7550237496983094
+      ],
+      "nominal_linear_interpolation_M": 3.3105731208840923,
+      "status": "RETROSPECTIVE_OBSERVED_BRACKET_ONLY"
+    },
+    {
+      "reference": 1,
+      "fingerprint_id": "4d744900c1336bf8",
+      "pair": "Nd/Tb",
+      "ligand_mM": 500,
+      "T_K": 273,
+      "solvent_blend_ratio": [
+        10,
+        0
+      ],
+      "nominal_acid_M_bracket": [
+        3,
+        4
+      ],
+      "log10_alpha": [
+        0.23044892100000003,
+        -0.11115045200000001
+      ],
+      "g_kJmol": [
+        -1.2044456288234842,
+        0.5809299322046055
+      ],
+      "nominal_linear_interpolation_M": 3.674617517521029,
+      "status": "RETROSPECTIVE_OBSERVED_BRACKET_ONLY"
+    },
+    {
+      "reference": 20,
+      "fingerprint_id": "477f8d7a9be8c27e",
+      "pair": "Er/Ho",
+      "ligand_mM": 24,
+      "T_K": 298,
+      "solvent_blend_ratio": [
+        5,
+        5
+      ],
+      "nominal_acid_M_bracket": [
+        1,
+        2
+      ],
+      "log10_alpha": [
+        -0.1326255649999999,
+        0.0791812460000001
+      ],
+      "g_kJmol": [
+        0.7566471226395307,
+        -0.4517399187171265
+      ],
+      "nominal_linear_interpolation_M": 1.6261628904841965,
+      "status": "RETROSPECTIVE_OBSERVED_BRACKET_ONLY"
+    }
+  ],
+  "scope": "Fingerprint/reference/recorded condition matching only; actual acid chemistry, O/A, activities, molecular identity and equilibrium uncertainty not independently certified. No source-family blind use.",
+  "run_id": 49444994035,
+  "job_id": 152203732367,
+  "script_commit": "93bb14bfe099de8cb56d0fe13e4c8f63708eb779"
+}

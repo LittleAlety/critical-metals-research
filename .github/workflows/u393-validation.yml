@@ -1,0 +1,113 @@
+name: U393-U394 research validation
+
+on:
+  push:
+    branches:
+      - "research/**"
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  u393-node-validation:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Validate finite-step rank and stable SVD
+        run: node scripts/u393/u393_c17_finite_step_rank.mjs
+      - name: Reproduce published Woodhead acid model
+        run: node scripts/u393/u393_c21_woodhead_published_model_reproduction.mjs
+      - name: Refit Woodhead and test held-out series
+        run: node scripts/u393/u393_c21_woodhead_leave_series_out_refit.mjs
+      - name: Analyze Baldwin water loading
+        run: node scripts/u393/u393_c22_baldwin_water_descriptive.mjs
+      - name: Validate Baldwin grouped held-out-element model
+        run: node scripts/u393/u393_c22_baldwin_grouped_heldout_element.mjs
+      - name: Pair Baldwin D with water loading
+        run: node scripts/u393/u393_c31_baldwin_distribution_water_pairing.mjs
+      - name: Validate U394 multi-reservoir solver
+        run: node scripts/u394/u394_a01_multireservoir_equilibrium.mjs
+      - name: Validate fixed activity-coefficient extension
+        run: node scripts/u394/u394_a02_fixed_activity_coefficients.mjs
+      - name: Validate two-phase partition and distribution ratios
+        run: node scripts/u394/u394_a03_two_phase_partition.mjs
+      - name: Validate charge-balanced nitrate speciation
+        run: node scripts/u394/u394_a04_charge_balanced_nitrate_speciation.mjs
+      - name: Validate full implicit activity response
+        run: node scripts/u394/u394_a05_full_implicit_activity_response.mjs
+      - name: Validate two-phase electrochemical charge balance
+        run: node scripts/u394/u394_a06_two_phase_electrochemical_balance.mjs
+      - name: Audit Baldwin source design identifiability
+        run: node scripts/u394/u394_a07_baldwin_design_identifiability.mjs
+      - name: Audit independent Nobley 2025 modifier slopes
+        run: node scripts/u394/u394_a08_nobley2025_source_conditioned_slopes.mjs
+      - name: Validate Nobley SI locator and provenance gate
+        run: node scripts/u394/u394_a09_si_locator_provenance_gate.mjs
+
+      - name: Validate inventory-coordinate curvature
+        run: node scripts/u394/u394_b01_inventory_curvature.mjs
+
+      - name: Validate general ligand association theorem
+        run: node scripts/u394/u394_b03_general_association.mjs
+
+      - name: Audit Woodhead one-site acid capacity
+        run: node scripts/u394/u394_b09_woodhead_capacity_audit.mjs
+      - name: Validate U394 source-block numerical audit
+        run: |
+          node scripts/u394/u394_a11_a15_source_block_audit.mjs > /tmp/u394-a11-a15.json
+          node --input-type=module -e 'import fs from "node:fs"; import assert from "node:assert/strict"; const actual=JSON.parse(fs.readFileSync("/tmp/u394-a11-a15.json")); const expected=JSON.parse(fs.readFileSync("outputs/u394/U394_A11_A15_SOURCE_BLOCK_AUDIT.json")); delete expected.input_blob_shas; function check(a,b){if(typeof a==="number"){assert(Number.isFinite(a)&&Math.abs(a-b)<=1e-10*Math.max(1,Math.abs(b)));}else if(a!==null&&typeof a==="object"){assert.deepEqual(Object.keys(a),Object.keys(b)); for(const k of Object.keys(a))check(a[k],b[k]);}else assert.equal(a,b);} check(actual,expected); console.log("source-block audit reproduced");'
+      - name: Validate U395 physical parameter bridge
+        run: |
+          node scripts/u395/u395_p01_parameter_bridge_audit.mjs > /tmp/u395-p01.json
+          node --input-type=module -e 'import fs from "node:fs"; import assert from "node:assert/strict"; const a=JSON.parse(fs.readFileSync("/tmp/u395-p01.json")); const b=JSON.parse(fs.readFileSync("outputs/u395/U395_P01_PARAMETER_BRIDGE_AUDIT.json")); delete b.input_blob_shas; function check(x,y){if(typeof x==="number"){assert(Number.isFinite(x)&&Math.abs(x-y)<=1e-10*Math.max(1,Math.abs(y)));}else if(x!==null&&typeof x==="object"){assert.deepEqual(Object.keys(x).sort(),Object.keys(y).sort());for(const k of Object.keys(x))check(x[k],y[k]);}else assert.equal(x,y);} check(a,b); assert.equal(a.baldwin.endpoint.filter(r=>!r.inside_envelope_allowing_illustrative_digitization_bound).length,3); console.log("physical bridge audit reproduced");'
+      - name: Validate U395 P02-P08 mapping audit
+        run: |
+          node scripts/u395/u395_p02_p08_mapping_audit.mjs > /tmp/u395-p02-p08.json
+          node --input-type=module -e 'import fs from "node:fs"; import assert from "node:assert/strict"; const a=JSON.parse(fs.readFileSync("/tmp/u395-p02-p08.json")); const b=JSON.parse(fs.readFileSync("outputs/u395/U395_P02_P08_MAPPING_AUDIT.json")); delete b.input_blob_shas; function check(x,y){if(typeof x==="number"){assert(Number.isFinite(x)&&Math.abs(x-y)<=1e-10*Math.max(1,Math.abs(y)));}else if(x!==null&&typeof x==="object"){assert.deepEqual(Object.keys(x).sort(),Object.keys(y).sort());for(const k of Object.keys(x))check(x[k],y[k]);}else assert.equal(x,y);} check(a,b); assert.equal(a.P08.status,"BLOCKED_MATCHED_EXTERNAL_CALIBRATION"); console.log("P02-P08 mapping audit reproduced");'
+      - name: Validate U396 twenty-loop source and model audit
+        run: |
+          node scripts/u396/u396_loop01_10_source_audit.mjs > /tmp/u396-a.json
+          node scripts/u396/u396_loop11_20_followup.mjs > /tmp/u396-b.json
+          node --input-type=module -e 'import fs from "node:fs"; import assert from "node:assert/strict"; const load=p=>JSON.parse(fs.readFileSync(p)); const diffs=[]; function check(a,b,p){if(typeof a==="number"){if(!Number.isFinite(a)||typeof b!=="number"||Math.abs(a-b)>(/^B\.loops\.4\.result\.\d+\.(fit|holdout_fit)\.k\.(La|Pr)$/.test(p)?5e-8:1e-9*Math.max(1,Math.abs(b))))diffs.push({p,a,b});}else if(a!==null&&typeof a==="object"){assert.deepEqual(Object.keys(a).sort(),Object.keys(b).sort());for(const k of Object.keys(a))check(a[k],b[k],p+"."+k);}else assert.equal(a,b,p);} const a=load("/tmp/u396-a.json"),b=load("/tmp/u396-b.json"); check(a,load("outputs/u396/U396_LOOP01_10.json"),"A"); check(b,load("outputs/u396/U396_LOOP11_20.json"),"B"); if(diffs.length)console.log(JSON.stringify(diffs)); assert.equal(diffs.length,0); assert.deepEqual([...a.loops,...b.loops].map(x=>x.loop),Array.from({length:20},(_,i)=>i+1)); assert.equal(b.loops.at(-1).result.legacy_D,"QUARANTINE_PENDING_FIGURE_RECHECK"); console.log("20-loop audit reproduced; digitized D quarantined");'
+      - name: Validate U397 fifty-loop follow-up
+        run: |
+          for range in 01_10 11_20 21_30 31_40 41_50; do
+            node scripts/u397/u397_loop${range}.mjs > /tmp/u397-${range}.json
+          done
+          node scripts/u397/u397_verify_reproduction.mjs
+      - name: Validate U398 independent source response audits
+        run: |
+          node scripts/u398/u398_kajan_medium_response.mjs > /tmp/u398-kajan.json
+          node scripts/u398/u398_turanov_selectivity.mjs > /tmp/u398-turanov.json
+          node --input-type=module -e 'import fs from "node:fs"; import assert from "node:assert/strict"; const load=p=>JSON.parse(fs.readFileSync(p)); function check(a,b,p){if(typeof a==="number"){assert(Number.isFinite(a)&&typeof b==="number"&&Math.abs(a-b)<=1e-9*Math.max(1,Math.abs(b)),p);}else if(a!==null&&typeof a==="object"){assert.deepEqual(Object.keys(a).sort(),Object.keys(b).sort(),p);for(const k of Object.keys(a))check(a[k],b[k],p+"."+k);}else assert.equal(a,b,p);} const a=load("/tmp/u398-kajan.json"),b=load("/tmp/u398-turanov.json"); check(a,load("outputs/u398/U398_KAJAN_MEDIUM_RESPONSE.json"),"Kajan"); check(b,load("outputs/u398/U398_TURANOV_SELECTIVITY.json"),"Turanov"); assert.equal(a.source_count,23); assert.equal(a.steps.length,9); assert.equal(a.steps[2].result.polar_robust_positive,18); assert.equal(a.steps[2].result.alkane_zero_compatible,5); assert.equal(a.steps[5].result[1].leave_family.rmse,null); assert.equal(b.n_published_selectivities,5); assert(b.matched_fig7.ratio>5); console.log("U398 source-conditioned summary audits reproduced; no raw D claim");'
+      - name: Validate U399 selectivity transfer and held-corner audit
+        run: |
+          node scripts/u399/u399_selectivity_transfer.mjs > /tmp/u399.json
+          node --input-type=module -e 'import fs from "node:fs"; import assert from "node:assert/strict"; const a=JSON.parse(fs.readFileSync("/tmp/u399.json")); const b=JSON.parse(fs.readFileSync("outputs/u399/U399_SELECTIVITY_TRANSFER.json")); delete b.input_blob_shas; function check(x,y,p){if(typeof x==="number"){assert(Number.isFinite(x)&&typeof y==="number"&&Math.abs(x-y)<=1e-8*Math.max(1,Math.abs(y)),p);}else if(x!==null&&typeof x==="object"){assert.deepEqual(Object.keys(x).sort(),Object.keys(y).sort(),p);for(const k of Object.keys(x))check(x[k],y[k],p+"."+k);}else assert.equal(x,y,p);} check(a,b,"U399"); assert.equal(a.source_counts.pairs,28); assert.equal(a.cross_source.sign_flips,19); assert.equal(a.bicross_validation.n_single,140); assert.equal(a.bicross_validation.n_block,140); assert(a.cross_source.delete_one.every(x=>x.rho<0)); assert.equal(a.kajan.empty,true); console.log("U399 full result reproduced; cross-source calibration remains conditional");'
+      - name: Validate U400 physical descriptor search
+        run: |
+          node scripts/u400/u400_physical_descriptor_search.mjs > /tmp/u400.json
+          node --input-type=module -e 'import fs from "node:fs"; import assert from "node:assert/strict"; const a=JSON.parse(fs.readFileSync("/tmp/u400.json")); const b=JSON.parse(fs.readFileSync("outputs/u400/U400_PHYSICAL_DESCRIPTOR_SEARCH.json")); delete b.input_blob_shas; function check(x,y,p){if(typeof x==="number"){assert(Number.isFinite(x)&&typeof y==="number"&&Math.abs(x-y)<=1e-8*Math.max(1,Math.abs(y)),p);}else if(x!==null&&typeof x==="object"){assert.deepEqual(Object.keys(x).sort(),Object.keys(y).sort(),p);for(const k of Object.keys(x))check(x[k],y[k],p+"."+k);}else assert.equal(x,y,p);} check(a,b,"U400"); assert.deepEqual(a.tests.map(t=>t.test),Array.from({length:50},(_,i)=>i+1)); assert.equal(a.tests.reduce((s,t)=>s+t.folds,0),680); assert.equal(a.tests.reduce((s,t)=>s+t.n,0),6100); assert.equal(a.identity.matched_T2EHDGA.flips,21); assert.equal(a.identity.matched_T2EHDGA.robust_flips_0_025,6); console.log("50 descriptor evaluations reproduced; identity recheck gate retained");'
+      - name: Validate U401 two theory competitions
+        run: |
+          node scripts/u401/u401_two_theories.mjs > /tmp/u401.json
+          node scripts/u401/u401_capacity_followup.mjs > /tmp/u401-capacity.json
+          node --input-type=module -e 'import fs from "node:fs"; import assert from "node:assert/strict"; const load=p=>JSON.parse(fs.readFileSync(p)); const a=load("/tmp/u401.json"),b=load("outputs/u401/U401_TWO_THEORIES.json"),c=load("/tmp/u401-capacity.json"),d=load("outputs/u401/U401_CAPACITY_FOLLOWUP.json"); function close(x,y,p){assert(Number.isFinite(x)&&Number.isFinite(y)&&Math.abs(x-y)<=1e-7*Math.max(1,Math.abs(y)),p);} for(const k of ["hydration","acid"]){assert.equal(a[k].n,b[k].n);assert.deepEqual(a[k].models.map(x=>x.model??x.name),b[k].models.map(x=>x.model??x.name));for(let i=0;i<a[k].models.length;i++)for(const m of (k==="hydration"?["train","loeo","high"]:["train","loso","block"]))close(a[k].models[i][m],b[k].models[i][m],k+"."+i+"."+m);} assert.equal(c.water.three_site_violations_even_with_illustrative_bounds,22); assert.deepEqual(c.water.ids,d.water.ids); close(c.water.source_informed_fixed_Gd_plateau_loeo,d.water.source_informed_fixed_Gd_plateau_loeo,"Gd plateau"); for(const k of ["minimum_Pq_coefficient_required_if_max_two_bound_exact","minimum_after_reported_error_subtraction","fit_P"])close(c.acid[k],d.acid[k],k);assert.equal(c.acid.rows_exceeding_max_two_plus_fitted_free,6);assert(a.acid.max_analytic_gradient_error<1e-7); console.log("U401 two theory metrics reproduced, capacity counterexamples retained");'
+      - name: Validate U402 unified theory M1 formal checks
+        run: |
+          node scripts/u402/u402_unified_checks.mjs > /tmp/u402-m1.json
+          node --input-type=module -e 'import fs from "node:fs"; import assert from "node:assert/strict"; const a=JSON.parse(fs.readFileSync("/tmp/u402-m1.json")),b=JSON.parse(fs.readFileSync("outputs/u402/U402_M1_FORMULA_CHECKS.json")); assert.equal(a.classification,"SYNTHETIC_FORMULA_CHECKS_ONLY"); assert.equal(a.passed,18); assert.equal(a.failed,0); assert.equal(a.checks.length,18); for(let i=0;i<a.checks.length;i++){const x=a.checks[i],y=b.checks[i]; assert.equal(x.id,y.id); assert.equal(x.status,"PASS"); assert.equal(x.label,y.label); if(typeof x.actual==="number"){assert(Number.isFinite(x.actual)&&Math.abs(x.actual-y.actual)<=1e-8*Math.max(1,Math.abs(y.actual)),x.id);}else assert.equal(x.actual,y.actual);} const theory=fs.readFileSync("theory/UNIFIED.md","utf8"); const ids=[...theory.matchAll(/^\| (P\d{2}) /gm)].map(x=>x[1]); assert.deepEqual(ids,Array.from({length:12},(_,i)=>"P"+String(i+1).padStart(2,"0"))); assert(theory.includes("NOVELTY_PENDING")); assert(theory.includes("EMPIRICAL_VALIDATION_PENDING")); console.log("M1 formal checks and 12 prediction entries verified; not empirical validation");'
+      - name: Validate U403 M2 retrospective and M3 gate
+        run: |
+          node scripts/u403/u403_m2_retrospective.mjs > /tmp/u403-m2.json
+          node scripts/u403/u403_m2_direction_bounds.mjs > /tmp/u403-bounds.json
+          node --input-type=module -e 'import fs from "node:fs"; import assert from "node:assert/strict"; const load=p=>JSON.parse(fs.readFileSync(p)); const a=load("/tmp/u403-m2.json"),b=load("outputs/u403/U403_M2_RETROSPECTIVE.json"),c=load("/tmp/u403-bounds.json"),d=load("outputs/u403/U403_M2_DIRECTION_BOUNDS.json"),e=load("outputs/u403/U403_D16_BRACKETS.json");delete b.input_blob_shas;function compare(x,y,p){if(typeof x==="number"){assert(Number.isFinite(x)&&typeof y==="number"&&Math.abs(x-y)<=1e-8*Math.max(1,Math.abs(y)),p);}else if(x!==null&&typeof x==="object"){assert.deepEqual(Object.keys(x).sort(),Object.keys(y).sort(),p);for(const k of Object.keys(x))compare(x[k],y[k],p+"."+k);}else assert.equal(x,y,p);} compare(a,b,"M2");compare(c,d,"bounds");assert.equal(a.U040.nonidentifiable_root_witnesses.length,4);assert.equal(a.gate.certified_reversal_candidates,0);assert.equal(a.gate.independent_three_term_rows,0);assert.equal(e.rows,1202);assert.equal(e.observed_brackets.length,3);assert.equal(e.status,"RECOVERED_DESCRIPTIVE");assert(e.observed_brackets.every(r=>r.status==="RETROSPECTIVE_OBSERVED_BRACKET_ONLY"));assert(fs.readFileSync("outputs/u403/U403_M3_GATE_REPORT.md","utf8").includes("GATE_NOT_MET / BLOCKED"));console.log("U403 retrospective and negative-readiness gates reproduced; no blind validation claimed");'
+      - name: Validate U404 target identifiability calculus and P6 benchmark
+        run: |
+          node scripts/u404/u404_identifiability_calculus.mjs > /tmp/u404.json
+          node --input-type=module -e 'import fs from "node:fs"; import assert from "node:assert/strict"; const a=JSON.parse(fs.readFileSync("/tmp/u404.json")),b=JSON.parse(fs.readFileSync("outputs/u404/U404_CONSTRAINT_AUDIT.json"));delete b.input_blob_sha;function check(x,y){if(typeof x==="number"){assert(Number.isFinite(x)&&typeof y==="number"&&Math.abs(x-y)<=1e-8*Math.max(1,Math.abs(y)));}else if(x!==null&&typeof x==="object"){assert.deepEqual(Object.keys(x).sort(),Object.keys(y).sort());for(const k of Object.keys(x))check(x[k],y[k]);}else assert.equal(x,y);}check(a,b);assert.equal(Object.keys(a.cases).length,12);assert.equal(a.cases.repeat_blocks.rank,2);assert.equal(a.cases.three_crossed.rank,3);assert.equal(a.cases.three_confounded.rank,2);assert.equal(a.cases.single_activity.targets[2].estimable_at_tolerance,true);assert(a.P6[0].ratio>9&&a.P6[0].ratio<10);assert(fs.readFileSync("theory/UNIFIED_CONSTRAINTS_v0.1.md","utf8").includes("PROSPECTIVE_BLOCKED"));console.log("U404 12 design diagnostics and 4 target-aware contrasts reproduced");'

@@ -1,0 +1,95 @@
+{
+  "classification": "SYNTHETIC_TWO_METAL_LINEAR_FRACTIONAL_BOUND",
+  "seed": 39207,
+  "species": [
+    "HL",
+    "H2L",
+    "HL2",
+    "H3L",
+    "H4L",
+    "H2L2",
+    "LW",
+    "LW2",
+    "A_L2W",
+    "A_L2W2",
+    "A_L3W",
+    "B_L2W",
+    "B_L2W2",
+    "B_L3W"
+  ],
+  "matrix_shape": [
+    5,
+    14
+  ],
+  "rank": 5,
+  "synthetic_true_concentrations": [
+    0.35619078,
+    0.40584556,
+    1.14828599,
+    1.21995059,
+    0.49300921,
+    0.39610595,
+    0.54139422,
+    0.26718156,
+    0.38049269,
+    1.01755952,
+    1.00049948,
+    1.32854794,
+    1.28516937,
+    0.97968953
+  ],
+  "organic_inventory": [
+    8.7402684,
+    9.37044476,
+    20.33646187,
+    2.39855169,
+    3.59340684
+  ],
+  "relative_inventory_error": 0.02,
+  "aq_num_interval": [
+    0.08,
+    0.084
+  ],
+  "aq_den_interval": [
+    0.095,
+    0.101
+  ],
+  "organic_loading_ratio": [
+    0.6413108625173525,
+    0.6947311759298765
+  ],
+  "true_organic_loading_ratio": 0.6674868160894892,
+  "aqueous_factor_interval": [
+    1.130952380952381,
+    1.2625
+  ],
+  "alpha_interval": [
+    0.7252920468946248,
+    0.8770981096114691
+  ],
+  "true_alpha_using_midpoints": 0.8705792906402791,
+  "minimum_organic_denominator": 3.521538702230341,
+  "zero_denominator_counterexample": {
+    "status": "DENOMINATOR_NOT_STRICTLY_POSITIVE",
+    "minimum_denominator": 0
+  },
+  "test_validation": {
+    "assertions_checked": 6,
+    "cases": [
+      "generating ratio inclusion",
+      "distribution selectivity inclusion",
+      "zero denominator detection",
+      "infeasible interval detection",
+      "non-positive aqueous interval rejection",
+      "deterministic seeded demo and scope labels"
+    ],
+    "execution": "Equivalent implementation logic was independently exercised in the available Python runtime; repository test file has been committed but not run from a checkout of the repository."
+  },
+  "limitations": [
+    "No experimental D values are fitted.",
+    "Aqueous concentration intervals are assumed independent and strictly positive.",
+    "Candidate species list is hypothetical and source-independent.",
+    "This is a mass-balance bound, not a thermodynamic equilibrium prediction.",
+    "Model incompleteness is not covered by within-model LP bounds."
+  ]
+}

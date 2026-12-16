@@ -1,0 +1,518 @@
+{
+  "classification": "CONDITIONAL_INVENTORY_BOUNDS",
+  "rows": [
+    {
+      "metal": "La",
+      "id": "1121La005",
+      "m": 0.004,
+      "w": 0.058,
+      "pmax": 63.775510204081634,
+      "free3max": 0.23824,
+      "free4max": 0.23432,
+      "netWaterPerMetalMin": 2.4117647058823533,
+      "netWaterPerMetalMax": 3.3571428571428585
+    },
+    {
+      "metal": "La",
+      "id": "1121La015",
+      "m": 0.011,
+      "w": 0.079,
+      "pmax": 23.19109461966605,
+      "free3max": 0.21766,
+      "free4max": 0.20688,
+      "netWaterPerMetalMin": 2.711229946524065,
+      "netWaterPerMetalMax": 3.207792207792208
+    },
+    {
+      "metal": "La",
+      "id": "1107La04",
+      "m": 0.025,
+      "w": 0.104,
+      "pmax": 10.204081632653061,
+      "free3max": 0.1765,
+      "free4max": 0.152,
+      "netWaterPerMetalMin": 2.153725490196078,
+      "netWaterPerMetalMax": 2.4522448979591833
+    },
+    {
+      "metal": "La",
+      "id": "1107La09",
+      "m": 0.044,
+      "w": 0.143,
+      "pmax": 5.797773654916512,
+      "free3max": 0.12064,
+      "free4max": 0.07752,
+      "netWaterPerMetalMin": 2.0753119429590017,
+      "netWaterPerMetalMax": 2.3158627087198513
+    },
+    {
+      "metal": "La",
+      "id": "1107La15",
+      "m": 0.058,
+      "w": 0.163,
+      "pmax": 4.398311048557354,
+      "free3max": 0.07948,
+      "free4max": 0.022639999999999993,
+      "netWaterPerMetalMin": 1.9056795131845838,
+      "netWaterPerMetalMax": 2.11576354679803
+    },
+    {
+      "metal": "La",
+      "id": "1107La28",
+      "m": 0.077,
+      "w": 0.173,
+      "pmax": 3.3130135170951496,
+      "free3max": 0.023620000000000002,
+      "free4max": -0.05184,
+      "netWaterPerMetalMin": 1.5602240896358543,
+      "netWaterPerMetalMax": 1.7288629737609325
+    },
+    {
+      "metal": "Pr",
+      "id": "1121Pr005",
+      "m": 0.004,
+      "w": 0.059,
+      "pmax": 63.775510204081634,
+      "free3max": 0.23824,
+      "free4max": 0.23432,
+      "netWaterPerMetalMin": 2.6519607843137245,
+      "netWaterPerMetalMax": 3.6173469387755097
+    },
+    {
+      "metal": "Pr",
+      "id": "1121Pr015",
+      "m": 0.013,
+      "w": 0.087,
+      "pmax": 19.623233908948194,
+      "free3max": 0.21178,
+      "free4max": 0.19904,
+      "netWaterPerMetalMin": 2.8853695324283555,
+      "netWaterPerMetalMax": 3.3547880690737837
+    },
+    {
+      "metal": "Pr",
+      "id": "1107Pr03",
+      "m": 0.024,
+      "w": 0.118,
+      "pmax": 10.629251700680273,
+      "free3max": 0.17944,
+      "free4max": 0.15592,
+      "netWaterPerMetalMin": 2.8039215686274503,
+      "netWaterPerMetalMax": 3.1615646258503403
+    },
+    {
+      "metal": "Pr",
+      "id": "1107Pr06",
+      "m": 0.042,
+      "w": 0.168,
+      "pmax": 6.073858114674441,
+      "free3max": 0.12652,
+      "free4max": 0.08535999999999999,
+      "netWaterPerMetalMin": 2.746031746031746,
+      "netWaterPerMetalMax": 3.0456754130223525
+    },
+    {
+      "metal": "Pr",
+      "id": "1107Pr09",
+      "m": 0.056,
+      "w": 0.193,
+      "pmax": 4.555393586005831,
+      "free3max": 0.08535999999999999,
+      "free4max": 0.030480000000000007,
+      "netWaterPerMetalMin": 2.48844537815126,
+      "netWaterPerMetalMax": 2.748906705539359
+    },
+    {
+      "metal": "Pr",
+      "id": "1107Pr14",
+      "m": 0.07,
+      "w": 0.215,
+      "pmax": 3.6443148688046643,
+      "free3max": 0.04419999999999996,
+      "free4max": -0.024400000000000033,
+      "netWaterPerMetalMin": 2.2927170868347337,
+      "netWaterPerMetalMax": 2.5262390670553936
+    },
+    {
+      "metal": "Sm",
+      "id": "1107Sm007",
+      "m": 0.007,
+      "w": 0.071,
+      "pmax": 36.44314868804665,
+      "free3max": 0.22942,
+      "free4max": 0.22256,
+      "netWaterPerMetalMin": 3.162464985994396,
+      "netWaterPerMetalMax": 3.8513119533527695
+    },
+    {
+      "metal": "Sm",
+      "id": "1107Sm014",
+      "m": 0.014,
+      "w": 0.101,
+      "pmax": 18.221574344023324,
+      "free3max": 0.20884,
+      "free4max": 0.19512000000000002,
+      "netWaterPerMetalMin": 3.640056022408963,
+      "netWaterPerMetalMax": 4.1559766763848405
+    },
+    {
+      "metal": "Sm",
+      "id": "1107Sm02",
+      "m": 0.02,
+      "w": 0.128,
+      "pmax": 12.755102040816327,
+      "free3max": 0.1912,
+      "free4max": 0.1716,
+      "netWaterPerMetalMin": 3.845098039215686,
+      "netWaterPerMetalMax": 4.314285714285715
+    },
+    {
+      "metal": "Sm",
+      "id": "1114Sm027",
+      "m": 0.025,
+      "w": 0.161,
+      "pmax": 10.204081632653061,
+      "free3max": 0.1765,
+      "free4max": 0.152,
+      "netWaterPerMetalMin": 4.344313725490196,
+      "netWaterPerMetalMax": 4.825306122448979
+    },
+    {
+      "metal": "Gd",
+      "id": "1109Gd005",
+      "m": 0.005,
+      "w": 0.067,
+      "pmax": 51.02040816326531,
+      "free3max": 0.2353,
+      "free4max": 0.2304,
+      "netWaterPerMetalMin": 3.6588235294117637,
+      "netWaterPerMetalMax": 4.5591836734693905
+    },
+    {
+      "metal": "Gd",
+      "id": "1109Gd01",
+      "m": 0.01,
+      "w": 0.089,
+      "pmax": 25.510204081632654,
+      "free3max": 0.2206,
+      "free4max": 0.2108,
+      "netWaterPerMetalMin": 3.9431372549019597,
+      "netWaterPerMetalMax": 4.569387755102041
+    },
+    {
+      "metal": "Gd",
+      "id": "1109Gd015",
+      "m": 0.015,
+      "w": 0.114,
+      "pmax": 17.006802721088437,
+      "free3max": 0.2059,
+      "free4max": 0.1912,
+      "netWaterPerMetalMin": 4.230065359477124,
+      "netWaterPerMetalMax": 4.780952380952382
+    },
+    {
+      "metal": "Gd",
+      "id": "1114Gd019",
+      "m": 0.018,
+      "w": 0.137,
+      "pmax": 14.17233560090703,
+      "free3max": 0.19708,
+      "free4max": 0.17944,
+      "netWaterPerMetalMin": 4.752723311546842,
+      "netWaterPerMetalMax": 5.3140589569161
+    },
+    {
+      "metal": "Dy",
+      "id": "1114Dy005",
+      "m": 0.005,
+      "w": 0.067,
+      "pmax": 51.02040816326531,
+      "free3max": 0.2353,
+      "free4max": 0.2304,
+      "netWaterPerMetalMin": 3.6588235294117637,
+      "netWaterPerMetalMax": 4.5591836734693905
+    },
+    {
+      "metal": "Dy",
+      "id": "1114Dy009",
+      "m": 0.009,
+      "w": 0.085,
+      "pmax": 28.34467120181406,
+      "free3max": 0.22354000000000002,
+      "free4max": 0.21472,
+      "netWaterPerMetalMin": 3.954248366013072,
+      "netWaterPerMetalMax": 4.61451247165533
+    },
+    {
+      "metal": "Dy",
+      "id": "1114Dy014",
+      "m": 0.014,
+      "w": 0.107,
+      "pmax": 18.221574344023324,
+      "free3max": 0.20884,
+      "free4max": 0.19512000000000002,
+      "netWaterPerMetalMin": 4.0518207282913155,
+      "netWaterPerMetalMax": 4.6020408163265305
+    },
+    {
+      "metal": "Dy",
+      "id": "1114Dy018",
+      "m": 0.018,
+      "w": 0.13,
+      "pmax": 14.17233560090703,
+      "free3max": 0.19708,
+      "free4max": 0.17944,
+      "netWaterPerMetalMin": 4.379084967320263,
+      "netWaterPerMetalMax": 4.909297052154195
+    },
+    {
+      "metal": "Tm",
+      "id": "1216Tm005",
+      "m": 0.005,
+      "w": 0.068,
+      "pmax": 51.02040816326531,
+      "free3max": 0.2353,
+      "free4max": 0.2304,
+      "netWaterPerMetalMin": 3.8509803921568633,
+      "netWaterPerMetalMax": 4.767346938775511
+    },
+    {
+      "metal": "Tm",
+      "id": "1216Tm009",
+      "m": 0.009,
+      "w": 0.085,
+      "pmax": 28.34467120181406,
+      "free3max": 0.22354000000000002,
+      "free4max": 0.21472,
+      "netWaterPerMetalMin": 3.954248366013072,
+      "netWaterPerMetalMax": 4.61451247165533
+    },
+    {
+      "metal": "Tm",
+      "id": "1216Tm012",
+      "m": 0.012,
+      "w": 0.099,
+      "pmax": 21.258503401360546,
+      "free3max": 0.21472,
+      "free4max": 0.20296,
+      "netWaterPerMetalMin": 4.086601307189543,
+      "netWaterPerMetalMax": 4.675170068027211
+    },
+    {
+      "metal": "Tm",
+      "id": "1216Tm014",
+      "m": 0.014,
+      "w": 0.109,
+      "pmax": 18.221574344023324,
+      "free3max": 0.20884,
+      "free4max": 0.19512000000000002,
+      "netWaterPerMetalMin": 4.1890756302521,
+      "netWaterPerMetalMax": 4.750728862973761
+    },
+    {
+      "metal": "Tm",
+      "id": "1216Tm016",
+      "m": 0.016,
+      "w": 0.119,
+      "pmax": 15.943877551020408,
+      "free3max": 0.20296,
+      "free4max": 0.18728,
+      "netWaterPerMetalMin": 4.265931372549018,
+      "netWaterPerMetalMax": 4.807397959183674
+    }
+  ],
+  "groups": [
+    {
+      "metal": "La",
+      "n": 6,
+      "pmax": 3.3130135170951496,
+      "netWaterPerMetalMin": 1.5602240896358543,
+      "netWaterPerMetalMax": 3.3571428571428585
+    },
+    {
+      "metal": "Pr",
+      "n": 6,
+      "pmax": 3.6443148688046643,
+      "netWaterPerMetalMin": 2.2927170868347337,
+      "netWaterPerMetalMax": 3.6173469387755097
+    },
+    {
+      "metal": "Sm",
+      "n": 4,
+      "pmax": 10.204081632653061,
+      "netWaterPerMetalMin": 3.162464985994396,
+      "netWaterPerMetalMax": 4.825306122448979
+    },
+    {
+      "metal": "Gd",
+      "n": 4,
+      "pmax": 14.17233560090703,
+      "netWaterPerMetalMin": 3.6588235294117637,
+      "netWaterPerMetalMax": 5.3140589569161
+    },
+    {
+      "metal": "Dy",
+      "n": 4,
+      "pmax": 14.17233560090703,
+      "netWaterPerMetalMin": 3.6588235294117637,
+      "netWaterPerMetalMax": 4.909297052154195
+    },
+    {
+      "metal": "Tm",
+      "n": 5,
+      "pmax": 15.943877551020408,
+      "netWaterPerMetalMin": 3.8509803921568633,
+      "netWaterPerMetalMax": 4.807397959183674
+    }
+  ],
+  "scenarios": [
+    {
+      "h": 0,
+      "violations": [
+        "1121La005",
+        "1121La015",
+        "1107La04",
+        "1107La09",
+        "1107La15",
+        "1107La28",
+        "1121Pr005",
+        "1121Pr015",
+        "1107Pr03",
+        "1107Pr06",
+        "1107Pr09",
+        "1107Pr14",
+        "1107Sm007",
+        "1107Sm014",
+        "1107Sm02",
+        "1114Sm027",
+        "1109Gd005",
+        "1109Gd01",
+        "1109Gd015",
+        "1114Gd019",
+        "1114Dy005",
+        "1114Dy009",
+        "1114Dy014",
+        "1114Dy018",
+        "1216Tm005",
+        "1216Tm009",
+        "1216Tm012",
+        "1216Tm014",
+        "1216Tm016"
+      ]
+    },
+    {
+      "h": 1,
+      "violations": [
+        "1121La005",
+        "1121La015",
+        "1107La04",
+        "1107La09",
+        "1107La15",
+        "1107La28",
+        "1121Pr005",
+        "1121Pr015",
+        "1107Pr03",
+        "1107Pr06",
+        "1107Pr09",
+        "1107Pr14",
+        "1107Sm007",
+        "1107Sm014",
+        "1107Sm02",
+        "1114Sm027",
+        "1109Gd005",
+        "1109Gd01",
+        "1109Gd015",
+        "1114Gd019",
+        "1114Dy005",
+        "1114Dy009",
+        "1114Dy014",
+        "1114Dy018",
+        "1216Tm005",
+        "1216Tm009",
+        "1216Tm012",
+        "1216Tm014",
+        "1216Tm016"
+      ]
+    },
+    {
+      "h": 2,
+      "violations": [
+        "1121La005",
+        "1121La015",
+        "1107La04",
+        "1107La09",
+        "1121Pr005",
+        "1121Pr015",
+        "1107Pr03",
+        "1107Pr06",
+        "1107Pr09",
+        "1107Pr14",
+        "1107Sm007",
+        "1107Sm014",
+        "1107Sm02",
+        "1114Sm027",
+        "1109Gd005",
+        "1109Gd01",
+        "1109Gd015",
+        "1114Gd019",
+        "1114Dy005",
+        "1114Dy009",
+        "1114Dy014",
+        "1114Dy018",
+        "1216Tm005",
+        "1216Tm009",
+        "1216Tm012",
+        "1216Tm014",
+        "1216Tm016"
+      ]
+    },
+    {
+      "h": 3,
+      "violations": [
+        "1107Sm007",
+        "1107Sm014",
+        "1107Sm02",
+        "1114Sm027",
+        "1109Gd005",
+        "1109Gd01",
+        "1109Gd015",
+        "1114Gd019",
+        "1114Dy005",
+        "1114Dy009",
+        "1114Dy014",
+        "1114Dy018",
+        "1216Tm005",
+        "1216Tm009",
+        "1216Tm012",
+        "1216Tm014",
+        "1216Tm016"
+      ]
+    },
+    {
+      "h": 4,
+      "violations": [
+        "1114Sm027",
+        "1109Gd015",
+        "1114Gd019",
+        "1114Dy014",
+        "1114Dy018",
+        "1216Tm012",
+        "1216Tm014",
+        "1216Tm016"
+      ]
+    },
+    {
+      "h": 5,
+      "violations": []
+    },
+    {
+      "h": 6,
+      "violations": []
+    }
+  ],
+  "p4violations": [
+    "1107La28",
+    "1107Pr14"
+  ],
+  "p3violations": []
+}

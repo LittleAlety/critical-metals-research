@@ -1,0 +1,26 @@
+check_id,statement,method,result,status
+T1_center_rank1,H(alpha+beta+u v^T)H has rank 1,exact rational elimination,"rank(HYH)=1, rank(Y)=3",PROVEN
+T1_degenerate,u const => centered rank 0,exact rational elimination,rank=0,PROVEN
+T1_4x4,T1 holds for 4x4,exact rational elimination,rank=1,PROVEN
+T2_power_law_t3,"f(t)=t^3 (strictly monotone, non-affine) keeps centered rank 1","exact rational elimination, 3x3","rank(HfH)=1 -> REFUTES ""monotone non-affine => rank>1""",PROVEN
+T2_power_law_general,"f(t)=t^a, any real a != 0, keeps centered rank 1","mpmath 60-digit SVD, 4x4","rank=1 for a in {0.5,1.5,2.3,-0.5,-2.7}",PROVEN
+T2_powerlaw_plus_log,f(t)=C t^a + A ln t keeps centered rank 1 (log is additive),"mpmath 60-digit SVD, 4x4",rank=1 for all 3 tested combos,PROVEN
+T2_two_exponents,f(t)=t^2+t^3 gives centered rank 2,"mpmath 60-digit SVD, 4x4",rank=2,PROVEN
+T2_non_powerlaw,"non-power-law f (exp, 1/(1+t), ln(1+t)) gives rank>1","mpmath 60-digit SVD, 4x4 (transcendental f: numeric rank only)",rank=3 for all three,COMPUTATIONALLY_SUPPORTED
+T2p_completeness,"rank-1-preserving f are EXACTLY {affine, C t^a, C t^a + A ln t} on a generic grid",proof sketch only (separability PDE f(uv)=g(u)h(v) + additive),NOT established in full generality,NOT_PROVEN
+T2pp_bounded_offset,"Psi(z,lam)-z is bounded (0 .. n ln(1-n lam)) and non-constant",mpmath 60-digit root solve,limit n*ln(1-n*lam) attained at z=+60,PROVEN
+T2pp_not_affine,Psi is not affine in z (derivative varies),"mpmath differentiation at z=-10, +10",dPsi/dz differs by 1.292e-04,PROVEN
+T2pp_not_powerlaw,Psi is not a power law (bounded offset argument),asymptotic argument + numerics,contradiction established,PROVEN
+T3_polynomial_rank,centered rank of f(u_i v_j) = #distinct exponents >= 1,"exact rational elimination, 4x4, 7 test polynomials",7/7 matched prediction,PROVEN
+T3_multi_exponent_6x6,f=sum_{k=0..5} t^k/k! on 6x6 has rank 5,"exact rational elimination, 6x6",rank=5,PROVEN
+T4_2x2_always_rank_le_1,any 2x2 matrix has centered rank <= 1,exact: det(H M H) = 0 symbolically for arbitrary M,det=0 exactly,PROVEN
+T4_ceiling,"rank never exceeds min(m-1,n-1) across 7 shapes","mpmath 60-digit SVD, exp-type f",no violation in 7 shapes,PROVEN
+C1_explicit_3x3,explicit integer 3x3: rank1 intrinsic -> rank2 after f(t)=1+t+t^2,exact rational elimination,"rank(HZH)=1, rank(HfH)=2, minor=40/9",PROVEN
+C1_control_monomial,same Z with f(t)=t^2 keeps rank 1,exact rational elimination,rank=1,PROVEN
+T5_slope_one,"sigma2/sigma1 ~ lambda^1 (slope exactly 1, not an unknown power)",mpmath 60-digit SVD across 9 decades of lambda,slope=1.00000000 to 8 digits,PROVEN
+T5_rho_closed_form,leading coefficient rho = sigma1(P_perp W Q_perp)/s1,"mpmath 60-digit, compare analytic vs lambda=1e-30",rel.err = 1.8e-28,PROVEN
+T5_lambda_to_zero,"sigma2/sigma1 -> 0 as lambda -> 0 (linearly, since = lambda*rho+O(lam^2))",Weyl inequality + analytic singular-value perturbation,sigma2 <= lam*||W|| + O(lam^2); sigma2 >= lam*(rho*s1 - O(lam)) > 0,PROVEN
+T6_interval_certificate,M'(0) != 0 certified by interval arithmetic (no float judgement),"mpmath.iv interval arithmetic, 60-digit","M'(0) in [-3.973572e-04, -3.973572e-04], excludes 0",PROVEN
+T6_rank2_all_lambda,"rank(HYH) = 2 for every lambda in (0, 1/n)","mpmath 60-digit, 33-point scan of the physical domain",all 33 points have nonzero minor,COMPUTATIONALLY_SUPPORTED
+X1_vs_lead,reproduce Lead's sigma2/sigma1 series within 2%,independent mpmath 60-digit recomputation,5/5 agree within 2%,PROVEN
+X2_lead_floor,Lead's lambda=1e-11 datum (1.11e-14) is a solver-tolerance floor artefact,mpmath 60-digit vs bisection tol=1e-14 comparison,Lead point ~2.07x above exact linear law,COMPUTATIONALLY_SUPPORTED

@@ -1,0 +1,30 @@
+# U400 — physical descriptor search, chemical identity audit and independent spectroscopy
+Date: 2026-12-15. Pure data/computation. No wet experiment or main modification.
+
+## 1. Identity correction gate (high priority)
+Frozen U37 ligand audit contains identical InChIKey PVOQYKCILMNUBT-UHFFFAOYSA-N for #3 and #10. Primary article text reproduced at https://www.academia.edu/111765065/Structure_Activity_Relationship_Approach_toward_the_Improved_Separation_of_Rare_Earth_Elements_Using_Diglycolamides (DOI 10.1021/acs.inorgchem.0c02861) states #10 has only one N-methyl substituent; #9 is a structural isomer of #3 and exhibited third phase. #11 is described as N-heterocyclic, inconsistent with legacy acyclic SMILES. Table 1 and abstract naming of #3 need explicit positional-isomer reconciliation; Mowafy 2014 DOI 10.1016/j.seppur.2014.03.005 lists N,N'-dimethyl-N,N'-dioctyl substitution, so name-only #3 mapping is not certified. The original Figure 2 structure panel has not been independently visually revalidated this turn. Historical data are preserved; U386/U399 DMDODGA cross-source contrasts (4/5, 19/28 flips) downgraded to CONDITIONAL_IDENTITY_RECHECK, not withdrawn numerically nor certified as same-ligand comparisons. Do not automatically substitute #9 because third phase invalidates simple two-phase interpretation.
+
+New name-supported common ligand mapping TEHDGA (Stamberga #2) = T2EHDGA (Mowafy), both tetra(2-ethylhexyl). TODGA anchor. Eight common elements, 21/28 sign flips; six flips survive illustrative +/-0.025 log10D per-cell worst-case errors in both sources. Not calibrated uncertainty, independent pairs or acid-only attribution. Prior data digitization remains inherited.
+
+## 2. Fifty actual model/protocol evaluations
+Nine selected ligands (#2,4,5,6,7,8,13,14,15), 122 observed log10D contrasts against observed TODGA at each element. Exclude #3,9,10,11 for identity or phase concerns and #12 for incomplete coverage. Use coarse substituent-length and branch-position descriptors from original Table 1 names, not disputed SMILES. Branch grouping is an exploratory design; not unrelated chemical scaffolds. CN8/CN9 radius values are conventional descriptor values, cross-checked with Maniaki et al. 2022 SI Table S4 (Baloch et al. radius compilation), https://pmc.ncbi.nlm.nih.gov/articles/instance/9116281/bin/SC-013-D2SC00436D-s001.pdf ; PDF text table obtained but screenshot returned download challenge, no image verification claimed. Do not equate these with actual solution coordination numbers.
+
+Ten models x five blocked protocols = 50 evaluations, 680 fold fits, 6100 held-out predictions (same 122 cells reused, NOT independent observations or 50 sequential research discoveries). Fixed feature scaling, ridge lambda=1 except intercept, all fits train-only; no nested hyperparameter tuning, no post hoc claim of optimum. Five protocols: leave ligand (9), leave coarse branch group (5), leave element (14), leave contiguous element block (4), and simultaneously leave ligand and contiguous element block (36); no overlap between training and test target cells. TODGA reference is known for each held element, so conditional response not zero-shot absolute extraction.
+
+| Protocol | Mean baseline | Z+size additive | Radius/branch interactions | Plateau/branch interactions | Best of explored models |
+|---|---:|---:|---:|---:|---|
+| leave ligand | 1.021754 | 0.785670 | 0.927033 | 0.938253 | Z+size |
+| leave branch group | 1.032744 | 0.830246 | 1.008565 | 1.012380 | Z+size |
+| leave element | 0.932828 | 0.669087 | 0.505513 | 0.503976 | plateau/branch |
+| leave element block | 0.959773 | 0.680523 | 0.537934 | 0.529386 | plateau/branch |
+| double cold | 1.048334 | 0.805159 | 0.923343 | 0.937305 | Z+size |
+
+RMSE in log10(D_ligand/D_TODGA). Interactions help held elements of known ligands, not unknown ligands. CN8/CN9 inverse radius vs atomic number in matched interaction architecture give nearly identical errors; cannot distinguish physics from correlated descriptors. Even best double cold RMSE 0.805 (~6.38 multiplicative error scale, not mean multiplicative error) too large for reliable quantitative selectivity prediction. Fixed rank/descriptor search exploratory, not independent validation. No universal numerical coefficient or external prediction.
+
+## 3. Independent Nd spectroscopy
+Kolesar et al. 2025 DOI 10.1039/D5RA00815H, https://pmc.ncbi.nlm.nih.gov/articles/PMC11956679/ , Table 2: 7 ligands, carbonyl peak shift 41–47 cm^-1, mean 43.285714285714285 cm^-1; source reports similar Nd UV-vis triplets at 575/582/587 nm and MS consistent with ML3-dominated inner coordination. Two ligands show different ether response including split peak; source discusses possible acid interaction and separate phase behavior. This is orthogonal qualitative structural evidence, not quantitative species fractions or transfer energy. No new D values digitized from this article, no numerical shift-versus-D correlation asserted. Table 2 data saved data/transcribed/kolesar2025_table2_nd_ftir.csv. The source notes differences in extraction despite broadly similar inner-shell signatures, motivating independent outer-sphere/solvent/association descriptors. Do not infer equal binding Gibbs energies from similar IR bands.
+
+## 4. Decision
+U399 rank results remain matrix-completion evidence on anonymous labels, not physical descriptor validation. Current evidence favors source-conditioned response with inner-shell reference + outer-shell/medium contribution, but the latter is not separately identifiable. Next priority: independently correct ligand structures (including #3/#9/#10/#11), recover raw paired D and activity/outer-shell descriptors across media, evaluate nested grouped models. Overall PARTIALLY_SUPPORTED. No new raw D or water-activity calibration. Source independent spectroscopy and name-supported branched ligand cross-check are additions, not independent reproduction of historical digitization.
+
+Reproduce: node scripts/u400/u400_physical_descriptor_search.mjs ; numeric output outputs/u400/U400_PHYSICAL_DESCRIPTOR_SEARCH.json .

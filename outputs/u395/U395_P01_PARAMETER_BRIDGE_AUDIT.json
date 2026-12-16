@@ -1,0 +1,277 @@
+{
+  "classification": "CONDITIONAL_PARAMETER_MAP_AND_RESTRICTED_BRIDGE_TEST_NOT_FULL_TRANSFER",
+  "woodhead": {
+    "n": 58,
+    "model_acid_relative_RMSE": 0.09942760114461355,
+    "free_ligand_fraction_range": [
+      0.0010611802066679947,
+      0.88535777697686
+    ],
+    "acid_ligand_fraction_range": [
+      0.1146422230231402,
+      0.9989388197933321
+    ],
+    "ligand_log_elasticity_range": [
+      0.7555681138177543,
+      0.9980222674066938
+    ],
+    "acid_pair_activity_log_response_range": [
+      -2.7515885436032925,
+      -0.12513616267076078
+    ],
+    "max_closure": 1.1102230246251565e-16,
+    "max_elasticity_FD_error": 3.996158959296281e-11,
+    "observed_acid_per_ligand_above_one": 30,
+    "acid_per_ligand_range": [
+      0.10999999999999999,
+      2.8199999999999994
+    ],
+    "bounds": "Under only listed ligand-bearing acid species, A/4 <= U_H <= min(A,T); not valid if unbound acid or other species contribute."
+  },
+  "baldwin": {
+    "n": 20,
+    "endpoint": [
+      {
+        "element": "La",
+        "n": 6,
+        "low_M": 0.004,
+        "high_M": 0.077,
+        "observed_D_ratio": 0.10878931062094148,
+        "observed_log_ratio": -2.2183421973562307,
+        "remaining_ligand_ratio": 0.07983193277310931,
+        "monomer_only_pred_D_ratio": 0.0005087798836786335,
+        "monomer_dimer_envelope_D_ratio": [
+          0.0005087798836786335,
+          0.022556149575639756
+        ],
+        "effective_exponent": 0.877567205988608,
+        "inside_envelope": false,
+        "inside_envelope_allowing_illustrative_digitization_bound": false,
+        "minimum_missing_log_response": 1.5734053444013192,
+        "minimum_missing_log_response_after_digitization_bound": 1.4572750065594375
+      },
+      {
+        "element": "Pr",
+        "n": 6,
+        "low_M": 0.004,
+        "high_M": 0.07,
+        "observed_D_ratio": 0.15671931079733945,
+        "observed_log_ratio": -1.8532989030243612,
+        "remaining_ligand_ratio": 0.16806722689075623,
+        "monomer_only_pred_D_ratio": 0.004747326513403179,
+        "monomer_dimer_envelope_D_ratio": [
+          0.004747326513403179,
+          0.0689008455202342
+        ],
+        "effective_exponent": 1.0391992977761586,
+        "inside_envelope": false,
+        "inside_envelope_allowing_illustrative_digitization_bound": false,
+        "minimum_missing_log_response": 0.8217879263119472,
+        "minimum_missing_log_response_after_digitization_bound": 0.7056575884700653
+      },
+      {
+        "element": "Sm",
+        "n": 4,
+        "low_M": 0.007,
+        "high_M": 0.025,
+        "observed_D_ratio": 0.49558932139196044,
+        "observed_log_ratio": -0.7020076762874529,
+        "remaining_ligand_ratio": 0.7641921397379912,
+        "monomer_only_pred_D_ratio": 0.44628028221193294,
+        "monomer_dimer_envelope_D_ratio": [
+          0.44628028221193294,
+          0.6680421260758433
+        ],
+        "effective_exponent": 2.6103147177839094,
+        "inside_envelope": true,
+        "inside_envelope_allowing_illustrative_digitization_bound": true,
+        "minimum_missing_log_response": 0,
+        "minimum_missing_log_response_after_digitization_bound": 0
+      },
+      {
+        "element": "Gd",
+        "n": 4,
+        "low_M": 0.005,
+        "high_M": 0.018,
+        "observed_D_ratio": 0.49558933198965693,
+        "observed_log_ratio": -0.702007654903424,
+        "remaining_ligand_ratio": 0.8340425531914895,
+        "monomer_only_pred_D_ratio": 0.5801825029136128,
+        "monomer_dimer_envelope_D_ratio": [
+          0.5801825029136128,
+          0.7616971201951684
+        ],
+        "effective_exponent": 3.868431959707775,
+        "inside_envelope": false,
+        "inside_envelope_allowing_illustrative_digitization_bound": false,
+        "minimum_missing_log_response": -0.15759509016249917,
+        "minimum_missing_log_response_after_digitization_bound": -0.041464752320617415
+      }
+    ],
+    "hydration": [
+      {
+        "baseline_M": 0.046,
+        "elements": [
+          {
+            "element": "La",
+            "n": 6,
+            "excess_water_per_metal_range": [
+              2.2013506493506494,
+              3.5520000000000014
+            ],
+            "mean": 2.9171895805344086
+          },
+          {
+            "element": "Pr",
+            "n": 6,
+            "excess_water_per_metal_range": [
+              2.9662857142857137,
+              3.8019999999999996
+            ],
+            "mean": 3.4433156288156286
+          },
+          {
+            "element": "Sm",
+            "n": 4,
+            "excess_water_per_metal_range": [
+              4.123428571428571,
+              5.151999999999999
+            ],
+            "mean": 4.602
+          },
+          {
+            "element": "Gd",
+            "n": 4,
+            "excess_water_per_metal_range": [
+              4.752000000000002,
+              5.607555555555557
+            ],
+            "mean": 5.074222222222223
+          },
+          {
+            "element": "Dy",
+            "n": 4,
+            "excess_water_per_metal_range": [
+              4.752000000000002,
+              5.2186666666666675
+            ],
+            "mean": 4.941285714285716
+          },
+          {
+            "element": "Tm",
+            "n": 5,
+            "excess_water_per_metal_range": [
+              4.885333333333334,
+              5.114499999999999
+            ],
+            "mean": 4.9945
+          }
+        ]
+      },
+      {
+        "baseline_M": 0.047,
+        "elements": [
+          {
+            "element": "La",
+            "n": 6,
+            "excess_water_per_metal_range": [
+              2.2003636363636363,
+              3.4730909090909097
+            ],
+            "mean": 2.856878787878788
+          },
+          {
+            "element": "Pr",
+            "n": 6,
+            "excess_water_per_metal_range": [
+              2.9639999999999995,
+              3.6409230769230767
+            ],
+            "mean": 3.3845586080586076
+          },
+          {
+            "element": "Sm",
+            "n": 4,
+            "excess_water_per_metal_range": [
+              3.9925714285714275,
+              5.124
+            ],
+            "mean": 4.537928571428571
+          },
+          {
+            "element": "Gd",
+            "n": 4,
+            "excess_water_per_metal_range": [
+              4.564000000000001,
+              5.564000000000002
+            ],
+            "mean": 4.980666666666667
+          },
+          {
+            "element": "Dy",
+            "n": 4,
+            "excess_water_per_metal_range": [
+              4.564000000000001,
+              5.1751111111111125
+            ],
+            "mean": 4.843761904761905
+          },
+          {
+            "element": "Tm",
+            "n": 5,
+            "excess_water_per_metal_range": [
+              4.764000000000001,
+              5.063999999999999
+            ],
+            "mean": 4.900825396825398
+          }
+        ]
+      }
+    ],
+    "assumptions": "3 TODGA per metal, fixed medium/activity coefficients/nitrate/water, no additional loading-dependent metal interaction, ligand reservoir contains only linear/quadratic positive terms; this is a falsifiable restricted architecture, not transfer of Woodhead constants."
+  },
+  "nobley": {
+    "slope_screen": [
+      {
+        "modifier": "unmodified",
+        "overall": 3.25,
+        "reported_2sigma": 0.05,
+        "lower": 3.2,
+        "upper": 3.3,
+        "intersects_2_to_3": false,
+        "min_additional_slope_beyond_3": 0.20000000000000018
+      },
+      {
+        "modifier": "0.25_M_TBP",
+        "overall": 2.86,
+        "reported_2sigma": 0.05,
+        "lower": 2.81,
+        "upper": 2.9099999999999997,
+        "intersects_2_to_3": true,
+        "min_additional_slope_beyond_3": 0
+      },
+      {
+        "modifier": "1.0_M_TBP",
+        "overall": 2.53,
+        "reported_2sigma": 0.08,
+        "lower": 2.4499999999999997,
+        "upper": 2.61,
+        "intersects_2_to_3": true,
+        "min_additional_slope_beyond_3": 0
+      }
+    ],
+    "interpretation": "For a pure 2/3 TODGA state model at fixed other activities and constant concentration-to-activity conversion, any local or secant slope lies in [2,3]. Regression slope 3.25±0.05 excludes that bound under these assumptions, not proof of ML4. TBP slope alone cannot recover a species fraction."
+  },
+  "mapping": {
+    "shared": "mass action, stoichiometric conservation, response identities, activity standard-state convention",
+    "conditional": "free ligand susceptibility, effective stoichiometric moments and conditional metal ratios",
+    "not_transferred": "Woodhead acid betas in Exxsol D80, Baldwin water excess, Nobley exchange coefficient without matching standard states and medium",
+    "unidentified": "absolute activity scale, water activity-to-total concentration relation, cross-source standard-state offsets, aqueous speciation and matrix response"
+  },
+  "input_blob_shas": {
+    "data/transcribed/woodhead2019_table_si2_todga_exxsol_d80.csv": "ccfaa69c3a8c23dc787334b3d1960ad4b743d916",
+    "data/transcribed/baldwin2018_table_s4_water_loading.csv": "3e4467d2a65399565965792a6635fbaf700669d3",
+    "data/transcribed/baldwin2018_figure2b_distribution_digitized.csv": "beb1c5964143330d44f8a99b21c3826ea9d69134",
+    "data/transcribed/nobley2025_table2_slopes.csv": "b925b0a42655f8724f857cb7bbe6cb63b8af66f5"
+  }
+}

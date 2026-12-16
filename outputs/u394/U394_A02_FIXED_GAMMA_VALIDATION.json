@@ -1,0 +1,59 @@
+{
+  "status": "SYNTHETIC_FIXED_ACTIVITY_COEFFICIENT_VALIDATION",
+  "activity_model": "Davies equation; log10(gamma_i)=-0.509 z_i^2(sqrt(I)/(1+sqrt(I))-0.3I); externally fixed I=0.15 M",
+  "component_gamma": {
+    "L": 1,
+    "H": 0.7599852679918513,
+    "W": 1,
+    "La": 0.08457588747697531,
+    "Pr": 0.08457588747697531
+  },
+  "species_gamma": {
+    "H_L": 0.7599852679918513,
+    "H2_L2": 0.3335958927601002,
+    "La_L3_W1": 0.08457588747697531,
+    "La_L3_W3": 0.08457588747697531,
+    "Pr_L3_W2": 0.08457588747697531,
+    "Pr_L2_H1_W1": 0.012384622687640075,
+    "L_W": 1
+  },
+  "ideal_limit": {
+    "max_free_activity_difference": 0,
+    "max_species_concentration_difference": 0
+  },
+  "ideal": {
+    "iterations": 4,
+    "mass_balance_residual_max_abs": 1.226796442210798e-14
+  },
+  "fixed_gamma_nonideal": {
+    "iterations": 4,
+    "mass_balance_residual_max_abs": 1.4203915821298096e-14,
+    "free_concentrations": [
+      0.09784434369473195,
+      0.046291908719719575,
+      0.09227174786357921,
+      0.01965943472474639,
+      0.019876003805616008
+    ],
+    "species_concentrations": [
+      0.013588204281172205,
+      0.000017759931322418355,
+      0.0003398419153263133,
+      7.233599273630293e-7,
+      0.000039629057906450606,
+      0.00008436713647758864,
+      0.007222614889022156
+    ],
+    "jacobian_fd_max_abs_error": 1.2188763887088783e-11,
+    "jacobian_asymmetry": 0,
+    "jacobian_positive_definite": true
+  },
+  "interpretation": "The fixed-gamma activity-coefficient extension preserves exact ideal-limit recovery, mass balance, symmetric susceptibility and positive definiteness when activity coefficients are held fixed. This is a conditional numerical validation only.",
+  "limitations": [
+    "Synthetic totals and formation coefficients; no experimental fit.",
+    "Davies gamma values use externally fixed I=0.15 M and are held constant during equilibrium solving.",
+    "This is not a self-consistent ionic-strength solve: species contributions to I are not fed back into gamma.",
+    "Composition-dependent activity coefficients require derivatives from a consistent excess-Gibbs model; the fixed-gamma Jacobian must not be reused for that case.",
+    "Davies is an approximate aqueous electrolyte model and is not automatically appropriate for concentrated organic extraction phases."
+  ]
+}

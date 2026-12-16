@@ -1,0 +1,10 @@
+# U394-B09 — Real-source capacity falsification and nuisance identifiability
+
+Woodhead 2019 DOI 10.1080/07366299.2019.1625201 Table SI2, repository transcription data/transcribed/woodhead2019_table_si2_todga_exxsol_d80.csv. Use the existing 58 author-fit rows, no new exclusions. Test the restricted B07 mechanism A with one acid per ligand and zero background organic acid: B/T <= 1. Organic total acid is not necessarily ligand-bound acid; the test is conditional on that observation mapping.
+
+Executed directly on the remote CSV: 30/58 exceed unity; 27/58 still exceed unity after subtracting one reported relative SD from organic acid (not a confidence interval or independent hypothesis test). Maximum ratio 2.82. Series 1: 11/19 (11 after subtraction); series 2: 7/12 (7); series 4: 12/27 (9). No zero-ligand rows in this fit subset. The restricted observation model fails; this does not establish a specific multi-acid complex or reject the general reservoir theory. Background acid partition, multiple acid binding, concentration/volume conventions and activity effects need independent constraints.
+
+## Nuisance-aware information
+For B = b(h) + T f(Kh), f=z/(1+z), the sensitivity to log K is T f(1-f). With one unknown independent background intercept per acid condition, a single T at each h gives zero profiled information for log K from B. With repeated T at exactly matched h and common background, weighted projection removes the intercept and yields I = sum_h f^2(1-f)^2 sum_i w_i (T_i - weighted_mean_T_h)^2, assuming independent Gaussian errors with known fixed variances. This follows by the Schur complement of the intercept block. Unknown gain, correlated errors, acid activity uncertainty and unmatched h require separate treatment. Do not round acid concentrations to manufacture matched groups.
+
+Next: compare source-conditioned multi-acid and background models using leave-series-out, retain published five-species model as baseline, profile nuisance parameters, and do not transfer acid parameters to Baldwin without matched chemistry. No new fit or cross-source validation in this step.

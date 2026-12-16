@@ -1,0 +1,17 @@
+name: U403 D16 public data recovery
+on:
+  push:
+    branches: [research/u388-independent-parameters]
+    paths: ['.github/workflows/u403-d16-recovery.yml','scripts/u403/u403_d16_recovery.py']
+jobs:
+  recover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install openpyxl
+      - name: Recover and audit original public D16 dataset
+        run: python scripts/u403/u403_d16_recovery.py

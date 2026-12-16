@@ -1,0 +1,1588 @@
+{
+  "classification": "CONDITIONAL_INVENTORY_BOUNDS",
+  "acid": [
+    {
+      "a": 0.969,
+      "L": 0.05,
+      "aq": 0.994,
+      "H": 0.01,
+      "e": 46,
+      "closure_residual_M": 0.03500000000000003,
+      "ratio": 0.19999999999999998,
+      "bounds": [
+        {
+          "q": 2,
+          "feasible": true,
+          "ligand_fraction_lower": 0,
+          "stress_fraction_lower": 0,
+          "acid_fraction_lower": 0
+        },
+        {
+          "q": 3,
+          "feasible": true,
+          "ligand_fraction_lower": 0,
+          "stress_fraction_lower": 0,
+          "acid_fraction_lower": 0
+        },
+        {
+          "q": 4,
+          "feasible": true,
+          "ligand_fraction_lower": 0,
+          "stress_fraction_lower": 0,
+          "acid_fraction_lower": 0
+        }
+      ]
+    },
+    {
+      "a": 0.969,
+      "L": 0.075,
+      "aq": 0.986,
+      "H": 0.016,
+      "e": 33,
+      "closure_residual_M": 0.03300000000000003,
+      "ratio": 0.21333333333333335,
+      "bounds": [
+        {
+          "q": 2,
+          "feasible": true,
+          "ligand_fraction_lower": 0,
+          "stress_fraction_lower": 0,
+          "acid_fraction_lower": 0
+        },
+        {
+          "q": 3,
+          "feasible": true,
+          "ligand_fraction_lower": 0,
+          "stress_fraction_lower": 0,
+          "acid_fraction_lower": 0
+        },
+        {
+          "q": 4,
+          "feasible": true,
+          "ligand_fraction_lower": 0,
+          "stress_fraction_lower": 0,
+          "acid_fraction_lower": 0
+        }
+      ]
+    },
+    {
+      "a": 0.969,
+      "L": 0.1,
+      "aq": 0.979,
+      "H": 0.019,
+      "e": 29,
+      "closure_residual_M": 0.029000000000000026,
+      "ratio": 0.18999999999999997,
+      "bounds": [
+        {
+          "q": 2,
+          "feasible": true,
+          "ligand_fraction_lower": 0,
+          "stress_fraction_lower": 0,
+          "acid_fraction_lower": 0
+        },
+        {
+          "q": 3,
+          "feasible": true,
+          "ligand_fraction_lower": 0,
+          "stress_fraction_lower": 0,
+          "acid_fraction_lower": 0
+        },
+        {
+          "q": 4,
+          "feasible": true,
+          "ligand_fraction_lower": 0,
+          "stress_fraction_lower": 0,
+          "acid_fraction_lower": 0
+        }
+      ]
+    },
+    {
+      "a": 0.969,
+      "L": 0.15,
+      "aq": 0.972,
+      "H": 0.024,
+      "e": 24,
+      "closure_residual_M": 0.027000000000000024,
+      "ratio": 0.16,
+      "bounds": [
+        {
+          "q": 2,
+          "feasible": true,
+          "ligand_fraction_lower": 0,
+          "stress_fraction_lower": 0,
+          "acid_fraction_lower": 0
+        },
+        {
+          "q": 3,
+          "feasible": true,
+          "ligand_fraction_lower": 0,
+          "stress_fraction_lower": 0,
+          "acid_fraction_lower": 0
+        },
+        {
+          "q": 4,
+          "feasible": true,
+          "ligand_fraction_lower": 0,
+          "stress_fraction_lower": 0,
+          "acid_fraction_lower": 0
+        }
+      ]
+    },
+    {
+      "a": 0.969,
+      "L": 0.2,
+      "aq": 0.961,
+      "H": 0.047,
+      "e": 15,
+      "closure_residual_M": 0.039000000000000035,
+      "ratio": 0.235,
+      "bounds": [
+        {
+          "q": 2,
+          "feasible": true,
+          "ligand_fraction_lower": 0,
+          "stress_fraction_lower": 0,
+          "acid_fraction_lower": 0
+        },
+        {
+          "q": 3,
+          "feasible": true,
+          "ligand_fraction_lower": 0,
+          "stress_fraction_lower": 0,
+          "acid_fraction_lower": 0
+        },
+        {
+          "q": 4,
+          "feasible": true,
+          "ligand_fraction_lower": 0,
+          "stress_fraction_lower": 0,
+          "acid_fraction_lower": 0
+        }
+      ]
+    },
+    {
+      "a": 0.969,
+      "L": 0.25,
+      "aq": 0.954,
+      "H": 0.06,
+      "e": 13,
+      "closure_residual_M": 0.04500000000000004,
+      "ratio": 0.24,
+      "bounds": [
+        {
+          "q": 2,
+          "feasible": true,
+          "ligand_fraction_lower": 0,
+          "stress_fraction_lower": 0,
+          "acid_fraction_lower": 0
+        },
+        {
+          "q": 3,
+          "feasible": true,
+          "ligand_fraction_lower": 0,
+          "stress_fraction_lower": 0,
+          "acid_fraction_lower": 0
+        },
+        {
+          "q": 4,
+          "feasible": true,
+          "ligand_fraction_lower": 0,
+          "stress_fraction_lower": 0,
+          "acid_fraction_lower": 0
+        }
+      ]
+    },
+    {
+      "a": 0.969,
+      "L": 0.3,
+      "aq": 0.943,
+      "H": 0.076,
+      "e": 11,
+      "closure_residual_M": 0.04999999999999993,
+      "ratio": 0.25333333333333335,
+      "bounds": [
+        {
+          "q": 2,
+          "feasible": true,
+          "ligand_fraction_lower": 0,
+          "stress_fraction_lower": 0,
+          "acid_fraction_lower": 0
+        },
+        {
+          "q": 3,
+          "feasible": true,
+          "ligand_fraction_lower": 0,
+          "stress_fraction_lower": 0,
+          "acid_fraction_lower": 0
+        },
+        {
+          "q": 4,
+          "feasible": true,
+          "ligand_fraction_lower": 0,
+          "stress_fraction_lower": 0,
+          "acid_fraction_lower": 0
+        }
+      ]
+    },
+    {
+      "a": 0.969,
+      "L": 0.35,
+      "aq": 0.93,
+      "H": 0.069,
+      "e": 11,
+      "closure_residual_M": 0.030000000000000138,
+      "ratio": 0.19714285714285718,
+      "bounds": [
+        {
+          "q": 2,
+          "feasible": true,
+          "ligand_fraction_lower": 0,
+          "stress_fraction_lower": 0,
+          "acid_fraction_lower": 0
+        },
+        {
+          "q": 3,
+          "feasible": true,
+          "ligand_fraction_lower": 0,
+          "stress_fraction_lower": 0,
+          "acid_fraction_lower": 0
+        },
+        {
+          "q": 4,
+          "feasible": true,
+          "ligand_fraction_lower": 0,
+          "stress_fraction_lower": 0,
+          "acid_fraction_lower": 0
+        }
+      ]
+    },
+    {
+      "a": 0.969,
+      "L": 0.4,
+      "aq": 0.919,
+      "H": 0.082,
+      "e": 10,
+      "closure_residual_M": 0.03200000000000014,
+      "ratio": 0.205,
+      "bounds": [
+        {
+          "q": 2,
+          "feasible": true,
+          "ligand_fraction_lower": 0,
+          "stress_fraction_lower": 0,
+          "acid_fraction_lower": 0
+        },
+        {
+          "q": 3,
+          "feasible": true,
+          "ligand_fraction_lower": 0,
+          "stress_fraction_lower": 0,
+          "acid_fraction_lower": 0
+        },
+        {
+          "q": 4,
+          "feasible": true,
+          "ligand_fraction_lower": 0,
+          "stress_fraction_lower": 0,
+          "acid_fraction_lower": 0
+        }
+      ]
+    },
+    {
+      "a": 2.858,
+      "L": 0.05,
+      "aq": 2.876,
+      "H": 0.048,
+      "e": 15,
+      "closure_residual_M": 0.06599999999999984,
+      "ratio": 0.96,
+      "bounds": [
+        {
+          "q": 2,
+          "feasible": true,
+          "ligand_fraction_lower": 0,
+          "stress_fraction_lower": 0,
+          "acid_fraction_lower": 0
+        },
+        {
+          "q": 3,
+          "feasible": true,
+          "ligand_fraction_lower": 0,
+          "stress_fraction_lower": 0,
+          "acid_fraction_lower": 0
+        },
+        {
+          "q": 4,
+          "feasible": true,
+          "ligand_fraction_lower": 0,
+          "stress_fraction_lower": 0,
+          "acid_fraction_lower": 0
+        }
+      ]
+    },
+    {
+      "a": 2.858,
+      "L": 0.075,
+      "aq": 2.825,
+      "H": 0.078,
+      "e": 10,
+      "closure_residual_M": 0.04499999999999993,
+      "ratio": 1.04,
+      "bounds": [
+        {
+          "q": 2,
+          "feasible": true,
+          "ligand_fraction_lower": 0.040000000000000036,
+          "stress_fraction_lower": 0,
+          "acid_fraction_lower": 0.076923076923077
+        },
+        {
+          "q": 3,
+          "feasible": true,
+          "ligand_fraction_lower": 0.020000000000000018,
+          "stress_fraction_lower": 0,
+          "acid_fraction_lower": 0.057692307692307744
+        },
+        {
+          "q": 4,
+          "feasible": true,
+          "ligand_fraction_lower": 0.013333333333333345,
+          "stress_fraction_lower": 0,
+          "acid_fraction_lower": 0.05128205128205133
+        }
+      ]
+    },
+    {
+      "a": 2.858,
+      "L": 0.1,
+      "aq": 2.823,
+      "H": 0.1,
+      "e": 8.6,
+      "closure_residual_M": 0.06499999999999995,
+      "ratio": 1,
+      "bounds": [
+        {
+          "q": 2,
+          "feasible": true,
+          "ligand_fraction_lower": 0,
+          "stress_fraction_lower": 0,
+          "acid_fraction_lower": 0
+        },
+        {
+          "q": 3,
+          "feasible": true,
+          "ligand_fraction_lower": 0,
+          "stress_fraction_lower": 0,
+          "acid_fraction_lower": 0
+        },
+        {
+          "q": 4,
+          "feasible": true,
+          "ligand_fraction_lower": 0,
+          "stress_fraction_lower": 0,
+          "acid_fraction_lower": 0
+        }
+      ]
+    },
+    {
+      "a": 2.858,
+      "L": 0.15,
+      "aq": 2.786,
+      "H": 0.154,
+      "e": 6.3,
+      "closure_residual_M": 0.08199999999999985,
+      "ratio": 1.0266666666666666,
+      "bounds": [
+        {
+          "q": 2,
+          "feasible": true,
+          "ligand_fraction_lower": 0.026666666666666616,
+          "stress_fraction_lower": 0,
+          "acid_fraction_lower": 0.05194805194805199
+        },
+        {
+          "q": 3,
+          "feasible": true,
+          "ligand_fraction_lower": 0.013333333333333308,
+          "stress_fraction_lower": 0,
+          "acid_fraction_lower": 0.038961038961038995
+        },
+        {
+          "q": 4,
+          "feasible": true,
+          "ligand_fraction_lower": 0.008888888888888872,
+          "stress_fraction_lower": 0,
+          "acid_fraction_lower": 0.03463203463203467
+        }
+      ]
+    },
+    {
+      "a": 2.858,
+      "L": 0.2,
+      "aq": 2.756,
+      "H": 0.194,
+      "e": 5.3,
+      "closure_residual_M": 0.09199999999999964,
+      "ratio": 0.97,
+      "bounds": [
+        {
+          "q": 2,
+          "feasible": true,
+          "ligand_fraction_lower": 0,
+          "stress_fraction_lower": 0,
+          "acid_fraction_lower": 0
+        },
+        {
+          "q": 3,
+          "feasible": true,
+          "ligand_fraction_lower": 0,
+          "stress_fraction_lower": 0,
+          "acid_fraction_lower": 0
+        },
+        {
+          "q": 4,
+          "feasible": true,
+          "ligand_fraction_lower": 0,
+          "stress_fraction_lower": 0,
+          "acid_fraction_lower": 0
+        }
+      ]
+    },
+    {
+      "a": 2.858,
+      "L": 0.25,
+      "aq": 2.707,
+      "H": 0.255,
+      "e": 4.4,
+      "closure_residual_M": 0.10399999999999965,
+      "ratio": 1.02,
+      "bounds": [
+        {
+          "q": 2,
+          "feasible": true,
+          "ligand_fraction_lower": 0.020000000000000018,
+          "stress_fraction_lower": 0,
+          "acid_fraction_lower": 0.03921568627450984
+        },
+        {
+          "q": 3,
+          "feasible": true,
+          "ligand_fraction_lower": 0.010000000000000009,
+          "stress_fraction_lower": 0,
+          "acid_fraction_lower": 0.029411764705882377
+        },
+        {
+          "q": 4,
+          "feasible": true,
+          "ligand_fraction_lower": 0.006666666666666672,
+          "stress_fraction_lower": 0,
+          "acid_fraction_lower": 0.026143790849673224
+        }
+      ]
+    },
+    {
+      "a": 2.858,
+      "L": 0.3,
+      "aq": 2.667,
+      "H": 0.28,
+      "e": 4.1,
+      "closure_residual_M": 0.08899999999999997,
+      "ratio": 0.9333333333333335,
+      "bounds": [
+        {
+          "q": 2,
+          "feasible": true,
+          "ligand_fraction_lower": 0,
+          "stress_fraction_lower": 0,
+          "acid_fraction_lower": 0
+        },
+        {
+          "q": 3,
+          "feasible": true,
+          "ligand_fraction_lower": 0,
+          "stress_fraction_lower": 0,
+          "acid_fraction_lower": 0
+        },
+        {
+          "q": 4,
+          "feasible": true,
+          "ligand_fraction_lower": 0,
+          "stress_fraction_lower": 0,
+          "acid_fraction_lower": 0
+        }
+      ]
+    },
+    {
+      "a": 2.858,
+      "L": 0.35,
+      "aq": 2.652,
+      "H": 0.344,
+      "e": 3.5,
+      "closure_residual_M": 0.1379999999999999,
+      "ratio": 0.9828571428571429,
+      "bounds": [
+        {
+          "q": 2,
+          "feasible": true,
+          "ligand_fraction_lower": 0,
+          "stress_fraction_lower": 0,
+          "acid_fraction_lower": 0
+        },
+        {
+          "q": 3,
+          "feasible": true,
+          "ligand_fraction_lower": 0,
+          "stress_fraction_lower": 0,
+          "acid_fraction_lower": 0
+        },
+        {
+          "q": 4,
+          "feasible": true,
+          "ligand_fraction_lower": 0,
+          "stress_fraction_lower": 0,
+          "acid_fraction_lower": 0
+        }
+      ]
+    },
+    {
+      "a": 2.858,
+      "L": 0.4,
+      "aq": 2.662,
+      "H": 0.371,
+      "e": 3.3,
+      "closure_residual_M": 0.17499999999999982,
+      "ratio": 0.9275,
+      "bounds": [
+        {
+          "q": 2,
+          "feasible": true,
+          "ligand_fraction_lower": 0,
+          "stress_fraction_lower": 0,
+          "acid_fraction_lower": 0
+        },
+        {
+          "q": 3,
+          "feasible": true,
+          "ligand_fraction_lower": 0,
+          "stress_fraction_lower": 0,
+          "acid_fraction_lower": 0
+        },
+        {
+          "q": 4,
+          "feasible": true,
+          "ligand_fraction_lower": 0,
+          "stress_fraction_lower": 0,
+          "acid_fraction_lower": 0
+        }
+      ]
+    },
+    {
+      "a": 5.872,
+      "L": 0.05,
+      "aq": 5.846,
+      "H": 0.091,
+      "e": 9.3,
+      "closure_residual_M": 0.06500000000000039,
+      "ratio": 1.8199999999999998,
+      "bounds": [
+        {
+          "q": 2,
+          "feasible": true,
+          "ligand_fraction_lower": 0.8199999999999998,
+          "stress_fraction_lower": 0.6507399999999999,
+          "acid_fraction_lower": 0.901098901098901
+        },
+        {
+          "q": 3,
+          "feasible": true,
+          "ligand_fraction_lower": 0.4099999999999999,
+          "stress_fraction_lower": 0.32536999999999994,
+          "acid_fraction_lower": 0.6758241758241758
+        },
+        {
+          "q": 4,
+          "feasible": true,
+          "ligand_fraction_lower": 0.27333333333333326,
+          "stress_fraction_lower": 0.2169133333333333,
+          "acid_fraction_lower": 0.6007326007326006
+        }
+      ]
+    },
+    {
+      "a": 5.872,
+      "L": 0.075,
+      "aq": 5.821,
+      "H": 0.142,
+      "e": 6.7,
+      "closure_residual_M": 0.09100000000000019,
+      "ratio": 1.8933333333333333,
+      "bounds": [
+        {
+          "q": 2,
+          "feasible": true,
+          "ligand_fraction_lower": 0.8933333333333333,
+          "stress_fraction_lower": 0.76648,
+          "acid_fraction_lower": 0.9436619718309859
+        },
+        {
+          "q": 3,
+          "feasible": true,
+          "ligand_fraction_lower": 0.44666666666666666,
+          "stress_fraction_lower": 0.38324,
+          "acid_fraction_lower": 0.7077464788732394
+        },
+        {
+          "q": 4,
+          "feasible": true,
+          "ligand_fraction_lower": 0.29777777777777775,
+          "stress_fraction_lower": 0.25549333333333335,
+          "acid_fraction_lower": 0.6291079812206573
+        }
+      ]
+    },
+    {
+      "a": 5.872,
+      "L": 0.1,
+      "aq": 5.805,
+      "H": 0.185,
+      "e": 5.5,
+      "closure_residual_M": 0.11799999999999944,
+      "ratio": 1.8499999999999999,
+      "bounds": [
+        {
+          "q": 2,
+          "feasible": true,
+          "ligand_fraction_lower": 0.8499999999999999,
+          "stress_fraction_lower": 0.7482499999999996,
+          "acid_fraction_lower": 0.9189189189189189
+        },
+        {
+          "q": 3,
+          "feasible": true,
+          "ligand_fraction_lower": 0.42499999999999993,
+          "stress_fraction_lower": 0.3741249999999998,
+          "acid_fraction_lower": 0.6891891891891893
+        },
+        {
+          "q": 4,
+          "feasible": true,
+          "ligand_fraction_lower": 0.28333333333333327,
+          "stress_fraction_lower": 0.24941666666666654,
+          "acid_fraction_lower": 0.6126126126126126
+        }
+      ]
+    },
+    {
+      "a": 5.872,
+      "L": 0.15,
+      "aq": 5.708,
+      "H": 0.281,
+      "e": 4.1,
+      "closure_residual_M": 0.11699999999999999,
+      "ratio": 1.8733333333333335,
+      "bounds": [
+        {
+          "q": 2,
+          "feasible": true,
+          "ligand_fraction_lower": 0.8733333333333335,
+          "stress_fraction_lower": 0.7965266666666668,
+          "acid_fraction_lower": 0.9323843416370108
+        },
+        {
+          "q": 3,
+          "feasible": true,
+          "ligand_fraction_lower": 0.43666666666666676,
+          "stress_fraction_lower": 0.3982633333333334,
+          "acid_fraction_lower": 0.6992882562277581
+        },
+        {
+          "q": 4,
+          "feasible": true,
+          "ligand_fraction_lower": 0.29111111111111115,
+          "stress_fraction_lower": 0.26550888888888896,
+          "acid_fraction_lower": 0.6215895610913406
+        }
+      ]
+    },
+    {
+      "a": 5.872,
+      "L": 0.2,
+      "aq": 5.659,
+      "H": 0.365,
+      "e": 3.4,
+      "closure_residual_M": 0.15200000000000014,
+      "ratio": 1.825,
+      "bounds": [
+        {
+          "q": 2,
+          "feasible": true,
+          "ligand_fraction_lower": 0.825,
+          "stress_fraction_lower": 0.7629499999999998,
+          "acid_fraction_lower": 0.9041095890410958
+        },
+        {
+          "q": 3,
+          "feasible": true,
+          "ligand_fraction_lower": 0.4125,
+          "stress_fraction_lower": 0.3814749999999999,
+          "acid_fraction_lower": 0.6780821917808219
+        },
+        {
+          "q": 4,
+          "feasible": true,
+          "ligand_fraction_lower": 0.27499999999999997,
+          "stress_fraction_lower": 0.2543166666666666,
+          "acid_fraction_lower": 0.6027397260273972
+        }
+      ]
+    },
+    {
+      "a": 5.872,
+      "L": 0.25,
+      "aq": 5.577,
+      "H": 0.449,
+      "e": 2.9,
+      "closure_residual_M": 0.15399999999999991,
+      "ratio": 1.796,
+      "bounds": [
+        {
+          "q": 2,
+          "feasible": true,
+          "ligand_fraction_lower": 0.796,
+          "stress_fraction_lower": 0.743916,
+          "acid_fraction_lower": 0.8864142538975501
+        },
+        {
+          "q": 3,
+          "feasible": true,
+          "ligand_fraction_lower": 0.398,
+          "stress_fraction_lower": 0.371958,
+          "acid_fraction_lower": 0.6648106904231625
+        },
+        {
+          "q": 4,
+          "feasible": true,
+          "ligand_fraction_lower": 0.26533333333333337,
+          "stress_fraction_lower": 0.247972,
+          "acid_fraction_lower": 0.5909428359317002
+        }
+      ]
+    },
+    {
+      "a": 5.872,
+      "L": 0.3,
+      "aq": 5.519,
+      "H": 0.527,
+      "e": 2.6,
+      "closure_residual_M": 0.17400000000000038,
+      "ratio": 1.7566666666666668,
+      "bounds": [
+        {
+          "q": 2,
+          "feasible": true,
+          "ligand_fraction_lower": 0.7566666666666668,
+          "stress_fraction_lower": 0.7109933333333336,
+          "acid_fraction_lower": 0.8614800759013284
+        },
+        {
+          "q": 3,
+          "feasible": true,
+          "ligand_fraction_lower": 0.3783333333333334,
+          "stress_fraction_lower": 0.3554966666666668,
+          "acid_fraction_lower": 0.6461100569259962
+        },
+        {
+          "q": 4,
+          "feasible": true,
+          "ligand_fraction_lower": 0.2522222222222223,
+          "stress_fraction_lower": 0.23699777777777786,
+          "acid_fraction_lower": 0.5743200506008856
+        }
+      ]
+    },
+    {
+      "a": 5.872,
+      "L": 0.35,
+      "aq": 5.442,
+      "H": 0.609,
+      "e": 2.3,
+      "closure_residual_M": 0.17900000000000027,
+      "ratio": 1.74,
+      "bounds": [
+        {
+          "q": 2,
+          "feasible": true,
+          "ligand_fraction_lower": 0.74,
+          "stress_fraction_lower": 0.69998,
+          "acid_fraction_lower": 0.8505747126436782
+        },
+        {
+          "q": 3,
+          "feasible": true,
+          "ligand_fraction_lower": 0.37,
+          "stress_fraction_lower": 0.34999,
+          "acid_fraction_lower": 0.6379310344827587
+        },
+        {
+          "q": 4,
+          "feasible": true,
+          "ligand_fraction_lower": 0.24666666666666667,
+          "stress_fraction_lower": 0.23332666666666668,
+          "acid_fraction_lower": 0.5670498084291188
+        }
+      ]
+    },
+    {
+      "a": 5.872,
+      "L": 0.4,
+      "aq": 5.369,
+      "H": 0.672,
+      "e": 2.2,
+      "closure_residual_M": 0.1689999999999996,
+      "ratio": 1.68,
+      "bounds": [
+        {
+          "q": 2,
+          "feasible": true,
+          "ligand_fraction_lower": 0.6799999999999999,
+          "stress_fraction_lower": 0.6430400000000001,
+          "acid_fraction_lower": 0.8095238095238095
+        },
+        {
+          "q": 3,
+          "feasible": true,
+          "ligand_fraction_lower": 0.33999999999999997,
+          "stress_fraction_lower": 0.32152000000000003,
+          "acid_fraction_lower": 0.6071428571428571
+        },
+        {
+          "q": 4,
+          "feasible": true,
+          "ligand_fraction_lower": 0.22666666666666666,
+          "stress_fraction_lower": 0.21434666666666669,
+          "acid_fraction_lower": 0.5396825396825398
+        }
+      ]
+    }
+  ],
+  "water": [
+    {
+      "metal": "La",
+      "id": "1121La005",
+      "M": 0.004,
+      "W": 0.058,
+      "bounds": [
+        {
+          "p": 2,
+          "feasible": true,
+          "free_ligand_upper_M": 0.242
+        },
+        {
+          "p": 3,
+          "feasible": true,
+          "free_ligand_upper_M": 0.238
+        },
+        {
+          "p": 4,
+          "feasible": true,
+          "free_ligand_upper_M": 0.23399999999999999
+        }
+      ]
+    },
+    {
+      "metal": "La",
+      "id": "1121La015",
+      "M": 0.011,
+      "W": 0.079,
+      "bounds": [
+        {
+          "p": 2,
+          "feasible": true,
+          "free_ligand_upper_M": 0.228
+        },
+        {
+          "p": 3,
+          "feasible": true,
+          "free_ligand_upper_M": 0.217
+        },
+        {
+          "p": 4,
+          "feasible": true,
+          "free_ligand_upper_M": 0.20600000000000002
+        }
+      ]
+    },
+    {
+      "metal": "La",
+      "id": "1107La04",
+      "M": 0.025,
+      "W": 0.104,
+      "bounds": [
+        {
+          "p": 2,
+          "feasible": true,
+          "free_ligand_upper_M": 0.2
+        },
+        {
+          "p": 3,
+          "feasible": true,
+          "free_ligand_upper_M": 0.175
+        },
+        {
+          "p": 4,
+          "feasible": true,
+          "free_ligand_upper_M": 0.15
+        }
+      ]
+    },
+    {
+      "metal": "La",
+      "id": "1107La09",
+      "M": 0.044,
+      "W": 0.143,
+      "bounds": [
+        {
+          "p": 2,
+          "feasible": true,
+          "free_ligand_upper_M": 0.162
+        },
+        {
+          "p": 3,
+          "feasible": true,
+          "free_ligand_upper_M": 0.118
+        },
+        {
+          "p": 4,
+          "feasible": true,
+          "free_ligand_upper_M": 0.07400000000000001
+        }
+      ]
+    },
+    {
+      "metal": "La",
+      "id": "1107La15",
+      "M": 0.058,
+      "W": 0.163,
+      "bounds": [
+        {
+          "p": 2,
+          "feasible": true,
+          "free_ligand_upper_M": 0.134
+        },
+        {
+          "p": 3,
+          "feasible": true,
+          "free_ligand_upper_M": 0.07599999999999998
+        },
+        {
+          "p": 4,
+          "feasible": true,
+          "free_ligand_upper_M": 0.017999999999999988
+        }
+      ]
+    },
+    {
+      "metal": "La",
+      "id": "1107La28",
+      "M": 0.077,
+      "W": 0.173,
+      "bounds": [
+        {
+          "p": 2,
+          "feasible": true,
+          "free_ligand_upper_M": 0.096
+        },
+        {
+          "p": 3,
+          "feasible": true,
+          "free_ligand_upper_M": 0.019000000000000017
+        },
+        {
+          "p": 4,
+          "feasible": false,
+          "free_ligand_upper_M": null
+        }
+      ]
+    },
+    {
+      "metal": "Pr",
+      "id": "1121Pr005",
+      "M": 0.004,
+      "W": 0.059,
+      "bounds": [
+        {
+          "p": 2,
+          "feasible": true,
+          "free_ligand_upper_M": 0.242
+        },
+        {
+          "p": 3,
+          "feasible": true,
+          "free_ligand_upper_M": 0.238
+        },
+        {
+          "p": 4,
+          "feasible": true,
+          "free_ligand_upper_M": 0.23399999999999999
+        }
+      ]
+    },
+    {
+      "metal": "Pr",
+      "id": "1121Pr015",
+      "M": 0.013,
+      "W": 0.087,
+      "bounds": [
+        {
+          "p": 2,
+          "feasible": true,
+          "free_ligand_upper_M": 0.224
+        },
+        {
+          "p": 3,
+          "feasible": true,
+          "free_ligand_upper_M": 0.211
+        },
+        {
+          "p": 4,
+          "feasible": true,
+          "free_ligand_upper_M": 0.198
+        }
+      ]
+    },
+    {
+      "metal": "Pr",
+      "id": "1107Pr03",
+      "M": 0.024,
+      "W": 0.118,
+      "bounds": [
+        {
+          "p": 2,
+          "feasible": true,
+          "free_ligand_upper_M": 0.202
+        },
+        {
+          "p": 3,
+          "feasible": true,
+          "free_ligand_upper_M": 0.178
+        },
+        {
+          "p": 4,
+          "feasible": true,
+          "free_ligand_upper_M": 0.154
+        }
+      ]
+    },
+    {
+      "metal": "Pr",
+      "id": "1107Pr06",
+      "M": 0.042,
+      "W": 0.168,
+      "bounds": [
+        {
+          "p": 2,
+          "feasible": true,
+          "free_ligand_upper_M": 0.16599999999999998
+        },
+        {
+          "p": 3,
+          "feasible": true,
+          "free_ligand_upper_M": 0.124
+        },
+        {
+          "p": 4,
+          "feasible": true,
+          "free_ligand_upper_M": 0.08199999999999999
+        }
+      ]
+    },
+    {
+      "metal": "Pr",
+      "id": "1107Pr09",
+      "M": 0.056,
+      "W": 0.193,
+      "bounds": [
+        {
+          "p": 2,
+          "feasible": true,
+          "free_ligand_upper_M": 0.138
+        },
+        {
+          "p": 3,
+          "feasible": true,
+          "free_ligand_upper_M": 0.08199999999999999
+        },
+        {
+          "p": 4,
+          "feasible": true,
+          "free_ligand_upper_M": 0.025999999999999995
+        }
+      ]
+    },
+    {
+      "metal": "Pr",
+      "id": "1107Pr14",
+      "M": 0.07,
+      "W": 0.215,
+      "bounds": [
+        {
+          "p": 2,
+          "feasible": true,
+          "free_ligand_upper_M": 0.10999999999999999
+        },
+        {
+          "p": 3,
+          "feasible": true,
+          "free_ligand_upper_M": 0.03999999999999998
+        },
+        {
+          "p": 4,
+          "feasible": false,
+          "free_ligand_upper_M": null
+        }
+      ]
+    },
+    {
+      "metal": "Sm",
+      "id": "1107Sm007",
+      "M": 0.007,
+      "W": 0.071,
+      "bounds": [
+        {
+          "p": 2,
+          "feasible": true,
+          "free_ligand_upper_M": 0.236
+        },
+        {
+          "p": 3,
+          "feasible": true,
+          "free_ligand_upper_M": 0.229
+        },
+        {
+          "p": 4,
+          "feasible": true,
+          "free_ligand_upper_M": 0.222
+        }
+      ]
+    },
+    {
+      "metal": "Sm",
+      "id": "1107Sm014",
+      "M": 0.014,
+      "W": 0.101,
+      "bounds": [
+        {
+          "p": 2,
+          "feasible": true,
+          "free_ligand_upper_M": 0.222
+        },
+        {
+          "p": 3,
+          "feasible": true,
+          "free_ligand_upper_M": 0.208
+        },
+        {
+          "p": 4,
+          "feasible": true,
+          "free_ligand_upper_M": 0.194
+        }
+      ]
+    },
+    {
+      "metal": "Sm",
+      "id": "1107Sm02",
+      "M": 0.02,
+      "W": 0.128,
+      "bounds": [
+        {
+          "p": 2,
+          "feasible": true,
+          "free_ligand_upper_M": 0.21
+        },
+        {
+          "p": 3,
+          "feasible": true,
+          "free_ligand_upper_M": 0.19
+        },
+        {
+          "p": 4,
+          "feasible": true,
+          "free_ligand_upper_M": 0.16999999999999998
+        }
+      ]
+    },
+    {
+      "metal": "Sm",
+      "id": "1114Sm027",
+      "M": 0.025,
+      "W": 0.161,
+      "bounds": [
+        {
+          "p": 2,
+          "feasible": true,
+          "free_ligand_upper_M": 0.2
+        },
+        {
+          "p": 3,
+          "feasible": true,
+          "free_ligand_upper_M": 0.175
+        },
+        {
+          "p": 4,
+          "feasible": true,
+          "free_ligand_upper_M": 0.15
+        }
+      ]
+    },
+    {
+      "metal": "Gd",
+      "id": "1109Gd005",
+      "M": 0.005,
+      "W": 0.067,
+      "bounds": [
+        {
+          "p": 2,
+          "feasible": true,
+          "free_ligand_upper_M": 0.24
+        },
+        {
+          "p": 3,
+          "feasible": true,
+          "free_ligand_upper_M": 0.235
+        },
+        {
+          "p": 4,
+          "feasible": true,
+          "free_ligand_upper_M": 0.23
+        }
+      ]
+    },
+    {
+      "metal": "Gd",
+      "id": "1109Gd01",
+      "M": 0.01,
+      "W": 0.089,
+      "bounds": [
+        {
+          "p": 2,
+          "feasible": true,
+          "free_ligand_upper_M": 0.23
+        },
+        {
+          "p": 3,
+          "feasible": true,
+          "free_ligand_upper_M": 0.22
+        },
+        {
+          "p": 4,
+          "feasible": true,
+          "free_ligand_upper_M": 0.21
+        }
+      ]
+    },
+    {
+      "metal": "Gd",
+      "id": "1109Gd015",
+      "M": 0.015,
+      "W": 0.114,
+      "bounds": [
+        {
+          "p": 2,
+          "feasible": true,
+          "free_ligand_upper_M": 0.22
+        },
+        {
+          "p": 3,
+          "feasible": true,
+          "free_ligand_upper_M": 0.20500000000000002
+        },
+        {
+          "p": 4,
+          "feasible": true,
+          "free_ligand_upper_M": 0.19
+        }
+      ]
+    },
+    {
+      "metal": "Gd",
+      "id": "1114Gd019",
+      "M": 0.018,
+      "W": 0.137,
+      "bounds": [
+        {
+          "p": 2,
+          "feasible": true,
+          "free_ligand_upper_M": 0.214
+        },
+        {
+          "p": 3,
+          "feasible": true,
+          "free_ligand_upper_M": 0.196
+        },
+        {
+          "p": 4,
+          "feasible": true,
+          "free_ligand_upper_M": 0.178
+        }
+      ]
+    },
+    {
+      "metal": "Dy",
+      "id": "1114Dy005",
+      "M": 0.005,
+      "W": 0.067,
+      "bounds": [
+        {
+          "p": 2,
+          "feasible": true,
+          "free_ligand_upper_M": 0.24
+        },
+        {
+          "p": 3,
+          "feasible": true,
+          "free_ligand_upper_M": 0.235
+        },
+        {
+          "p": 4,
+          "feasible": true,
+          "free_ligand_upper_M": 0.23
+        }
+      ]
+    },
+    {
+      "metal": "Dy",
+      "id": "1114Dy009",
+      "M": 0.009,
+      "W": 0.085,
+      "bounds": [
+        {
+          "p": 2,
+          "feasible": true,
+          "free_ligand_upper_M": 0.232
+        },
+        {
+          "p": 3,
+          "feasible": true,
+          "free_ligand_upper_M": 0.223
+        },
+        {
+          "p": 4,
+          "feasible": true,
+          "free_ligand_upper_M": 0.214
+        }
+      ]
+    },
+    {
+      "metal": "Dy",
+      "id": "1114Dy014",
+      "M": 0.014,
+      "W": 0.107,
+      "bounds": [
+        {
+          "p": 2,
+          "feasible": true,
+          "free_ligand_upper_M": 0.222
+        },
+        {
+          "p": 3,
+          "feasible": true,
+          "free_ligand_upper_M": 0.208
+        },
+        {
+          "p": 4,
+          "feasible": true,
+          "free_ligand_upper_M": 0.194
+        }
+      ]
+    },
+    {
+      "metal": "Dy",
+      "id": "1114Dy018",
+      "M": 0.018,
+      "W": 0.13,
+      "bounds": [
+        {
+          "p": 2,
+          "feasible": true,
+          "free_ligand_upper_M": 0.214
+        },
+        {
+          "p": 3,
+          "feasible": true,
+          "free_ligand_upper_M": 0.196
+        },
+        {
+          "p": 4,
+          "feasible": true,
+          "free_ligand_upper_M": 0.178
+        }
+      ]
+    },
+    {
+      "metal": "Tm",
+      "id": "1216Tm005",
+      "M": 0.005,
+      "W": 0.068,
+      "bounds": [
+        {
+          "p": 2,
+          "feasible": true,
+          "free_ligand_upper_M": 0.24
+        },
+        {
+          "p": 3,
+          "feasible": true,
+          "free_ligand_upper_M": 0.235
+        },
+        {
+          "p": 4,
+          "feasible": true,
+          "free_ligand_upper_M": 0.23
+        }
+      ]
+    },
+    {
+      "metal": "Tm",
+      "id": "1216Tm009",
+      "M": 0.009,
+      "W": 0.085,
+      "bounds": [
+        {
+          "p": 2,
+          "feasible": true,
+          "free_ligand_upper_M": 0.232
+        },
+        {
+          "p": 3,
+          "feasible": true,
+          "free_ligand_upper_M": 0.223
+        },
+        {
+          "p": 4,
+          "feasible": true,
+          "free_ligand_upper_M": 0.214
+        }
+      ]
+    },
+    {
+      "metal": "Tm",
+      "id": "1216Tm012",
+      "M": 0.012,
+      "W": 0.099,
+      "bounds": [
+        {
+          "p": 2,
+          "feasible": true,
+          "free_ligand_upper_M": 0.226
+        },
+        {
+          "p": 3,
+          "feasible": true,
+          "free_ligand_upper_M": 0.214
+        },
+        {
+          "p": 4,
+          "feasible": true,
+          "free_ligand_upper_M": 0.202
+        }
+      ]
+    },
+    {
+      "metal": "Tm",
+      "id": "1216Tm014",
+      "M": 0.014,
+      "W": 0.109,
+      "bounds": [
+        {
+          "p": 2,
+          "feasible": true,
+          "free_ligand_upper_M": 0.222
+        },
+        {
+          "p": 3,
+          "feasible": true,
+          "free_ligand_upper_M": 0.208
+        },
+        {
+          "p": 4,
+          "feasible": true,
+          "free_ligand_upper_M": 0.194
+        }
+      ]
+    },
+    {
+      "metal": "Tm",
+      "id": "1216Tm016",
+      "M": 0.016,
+      "W": 0.119,
+      "bounds": [
+        {
+          "p": 2,
+          "feasible": true,
+          "free_ligand_upper_M": 0.218
+        },
+        {
+          "p": 3,
+          "feasible": true,
+          "free_ligand_upper_M": 0.202
+        },
+        {
+          "p": 4,
+          "feasible": true,
+          "free_ligand_upper_M": 0.186
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "closure_residual_range_M": [
+      0.027000000000000024,
+      0.17900000000000027
+    ],
+    "positive_closure_count": 27,
+    "high_acid": [
+      {
+        "q": 2,
+        "minimum_ligand_fraction": 0.6799999999999999,
+        "minimum_stress_fraction": 0.6430400000000001,
+        "minimum_acid_fraction": 0.8095238095238095
+      },
+      {
+        "q": 3,
+        "minimum_ligand_fraction": 0.33999999999999997,
+        "minimum_stress_fraction": 0.32152000000000003,
+        "minimum_acid_fraction": 0.6071428571428571
+      },
+      {
+        "q": 4,
+        "minimum_ligand_fraction": 0.22666666666666666,
+        "minimum_stress_fraction": 0.21434666666666669,
+        "minimum_acid_fraction": 0.5396825396825398
+      }
+    ],
+    "water": [
+      {
+        "p": 2,
+        "feasible_count": 29,
+        "infeasible_ids": [],
+        "minimum_feasible_free_ligand_upper_M": 0.096
+      },
+      {
+        "p": 3,
+        "feasible_count": 29,
+        "infeasible_ids": [],
+        "minimum_feasible_free_ligand_upper_M": 0.019000000000000017
+      },
+      {
+        "p": 4,
+        "feasible_count": 27,
+        "infeasible_ids": [
+          "1107La28",
+          "1107Pr14"
+        ],
+        "minimum_feasible_free_ligand_upper_M": 0.017999999999999988
+      }
+    ]
+  }
+}
