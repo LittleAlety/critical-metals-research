@@ -1,0 +1,5 @@
+state,metal,ligand,stoich_n,counterions,water_count,CN,min_energy_kcal,conformer_count,checks_passed
+A_I,Lu,LI,,,,,,,,
+A_II,Lu,LII,,,,,,,,
+B_I,La,LI,,,,,,,,
+B_II,La,LII,,,,,,,,
