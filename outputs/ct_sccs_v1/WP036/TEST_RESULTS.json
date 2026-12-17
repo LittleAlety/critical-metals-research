@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "checks": [
+    "comparison_reported",
+    "retrospective_status_stated"
+  ]
+}

@@ -28,5 +28,8 @@ prediction gates.
 |---|---|---|---|---|
 | 2026-12-17 | u405_v8 four-state single point | 5172808 | COMPLETED | 4 energies, ORCA NORMALLY |
 | 2026-12-17 | opt_La_LI (v9) | 5173006 | TERMINATED NORMALLY, NOT CONVERGED | max cycles 252, 6h49m, gradients ~1e-3 |
-| 2026-12-18 | opt_La_LI_r2 (restart) | 5182892 | SUBMITTED PENDING | started 00:58, MaxIter 200 from last geometry |
+| 2026-12-18 | opt_La_LI_r2 (restart) | 5182892 | COMPLETED converged | HURRAY=1, 24 cycles, 36 min, E=-2069.050076126507 |
+| 2026-12-17 | opt_La_LII | (v9) | COMPLETED converged | E=-2069.056809922623 |
+| 2026-12-17 | opt_Lu_LI | (v9) | COMPLETED converged | E=-3273.976420466720 |
+| 2026-12-17 | opt_Lu_LII | (v9) | COMPLETED converged | E=-3273.982504091456 |
 

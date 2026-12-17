@@ -1,0 +1,1 @@
+Not a solution free energy; ASSUMPTION geometry; singleton structure per state; method-level not ensemble-level; no uncertainty budget.

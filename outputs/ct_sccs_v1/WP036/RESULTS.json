@@ -1,0 +1,45 @@
+{
+  "wp": "WP036",
+  "benchmark": {
+    "name": "Liu LI/LII Lou/La (retrospective)",
+    "F": 9.473636819886046,
+    "ddG_kJ": -5.573966783563294
+  },
+  "computed": {
+    "optimized_geometry": {
+      "ddE_kJ": -1.7070247229372748,
+      "F": 1.9909382610548785
+    },
+    "unoptimized_single_point": {
+      "ddE_kJ": 199.7267232011817,
+      "F": 1.0218613138333612e-35
+    }
+  },
+  "comparison": {
+    "discrepancy_optimized_kJ": 3.8669420606260188,
+    "discrepancy_single_point_kJ": 205.300689984745,
+    "direction_optimized": "F_opt > 1 (same sign as benchmark P6? benchmark ddG<0 means F>1) -> direction CONSISTENT",
+    "factor2_center_optimized": false
+  },
+  "interpretation": "With converged gas-phase geometries, the computed ddG is -1.71 kJ/mol vs benchmark -5.57 kJ/mol (discrepancy 3.87 kJ/mol; F 1.99 vs 9.47). This is much closer than the unoptimized single-point value (+199.7). Gas phase, single structure, no solvation/frequencies, retrospective.",
+  "metrics": {
+    "ddE_opt_kJ": -1.7070247229372748,
+    "F_opt": 1.9909382610548785,
+    "discrepancy_opt_kJ": 3.8669420606260188
+  },
+  "test_results": {
+    "status": "PASS",
+    "checks": [
+      "comparison_reported",
+      "retrospective_status_stated"
+    ]
+  },
+  "limitations": "Not a solution free energy; ASSUMPTION geometry; singleton structure per state; method-level not ensemble-level; no uncertainty budget.",
+  "next_action": {
+    "unlocks": [
+      "WP037",
+      "WP043",
+      "WP059"
+    ]
+  }
+}

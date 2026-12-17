@@ -255,8 +255,8 @@ work_packages:
     dependencies: [WP030]
     output_dir: "outputs/ct_sccs_v1/WP032"
     gate: "G05"
-    engineering_status: PLANNED
-    scientific_status: NOT_TESTED
+    engineering_status: EXECUTED_PASS
+    scientific_status: SUPPORTED
   - id: WP033
     title: "High-level relative-energy refinement"
     stage: "V"
@@ -287,8 +287,8 @@ work_packages:
     dependencies: [WP034, WP025]
     output_dir: "outputs/ct_sccs_v1/WP036"
     gate: "G15"
-    engineering_status: PLANNED
-    scientific_status: NOT_TESTED
+    engineering_status: NEEDS_REVIEW
+    scientific_status: INCONCLUSIVE
   - id: WP037
     title: "Standard-state and reference-state conversion"
     stage: "VI"

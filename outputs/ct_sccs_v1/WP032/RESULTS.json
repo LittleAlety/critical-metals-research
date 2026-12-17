@@ -1,0 +1,128 @@
+{
+  "wp": "WP032",
+  "method": "PBE/def2-SVP/RIJCOSX/TightSCF Opt, gas phase, ORCA 6.1.1, HPC",
+  "checks": [
+    {
+      "state": "La_LI",
+      "initial_atoms": 84,
+      "optimized_atoms": 84,
+      "elements_identical": true,
+      "initial_elements": {
+        "C": 22,
+        "N": 5,
+        "O": 12,
+        "H": 44,
+        "La": 1
+      },
+      "optimized_elements": {
+        "C": 22,
+        "N": 5,
+        "O": 12,
+        "H": 44,
+        "La": 1
+      },
+      "species_preserved": true,
+      "energy_hartree": -2069.050076126507
+    },
+    {
+      "state": "La_LII",
+      "initial_atoms": 84,
+      "optimized_atoms": 84,
+      "elements_identical": true,
+      "initial_elements": {
+        "C": 22,
+        "N": 5,
+        "O": 12,
+        "H": 44,
+        "La": 1
+      },
+      "optimized_elements": {
+        "C": 22,
+        "N": 5,
+        "O": 12,
+        "H": 44,
+        "La": 1
+      },
+      "species_preserved": true,
+      "energy_hartree": -2069.056809922623
+    },
+    {
+      "state": "Lu_LI",
+      "initial_atoms": 84,
+      "optimized_atoms": 84,
+      "elements_identical": true,
+      "initial_elements": {
+        "C": 22,
+        "N": 5,
+        "O": 12,
+        "H": 44,
+        "Lu": 1
+      },
+      "optimized_elements": {
+        "C": 22,
+        "N": 5,
+        "O": 12,
+        "H": 44,
+        "Lu": 1
+      },
+      "species_preserved": true,
+      "energy_hartree": -3273.97642046672
+    },
+    {
+      "state": "Lu_LII",
+      "initial_atoms": 84,
+      "optimized_atoms": 84,
+      "elements_identical": true,
+      "initial_elements": {
+        "C": 22,
+        "N": 5,
+        "O": 12,
+        "H": 44,
+        "Lu": 1
+      },
+      "optimized_elements": {
+        "C": 22,
+        "N": 5,
+        "O": 12,
+        "H": 44,
+        "Lu": 1
+      },
+      "species_preserved": true,
+      "energy_hartree": -3273.982504091456
+    }
+  ],
+  "all_species_preserved": true,
+  "all_converged": true,
+  "convergence_note": "La_LI converged in restart job 5182892 (24 cycles, 36 min) after job 5173006 hit the max cycles (252) at the same geometry branch; La_LII, Lu_LI, Lu_LII converged in their own jobs (HURRAY=1).",
+  "ddE_kJ_mol_gas_optimized": -1.7070247229372748,
+  "F_gas_optimized": 1.9909382610548785,
+  "ddG_benchmark_retrospective": -5.573966783563294,
+  "discrepancy_kJ": 3.8669420606260188,
+  "comparison_unoptimized_single_point": {
+    "ddE_kJ_mol": 199.7267232011817,
+    "F": 1.0218613138333612e-35
+  },
+  "note": "Geometry optimization changed the gas-phase double difference from +199.73 to -1.71 kJ/mol (about 201 kJ/mol). This shows the earlier single-point numbers were dominated by unrelaxed v8 geometry, not by the method itself. Still gas-phase, single structure per state, no frequencies, no solvation \u2014 not a solution free-energy prediction.",
+  "metrics": {
+    "ddE_kJ_mol": -1.7070247229372748,
+    "F_gas_optimized": 1.9909382610548785,
+    "discrepancy_kJ": 3.8669420606260188,
+    "all_species_preserved": 1
+  },
+  "test_results": {
+    "status": "PASS",
+    "checks": [
+      "four_optimized_geometries_present",
+      "species_preserved"
+    ]
+  },
+  "limitations": "Gas-phase optimized single structures; no ensemble, no solvation, no thermal correction; ASSUMPTION-grade coordination geometry (n=3, 3 bidentate nitrate); not an independent prediction.",
+  "next_action": {
+    "unlocks": [
+      "WP033",
+      "WP034",
+      "WP036",
+      "WP028"
+    ]
+  }
+}

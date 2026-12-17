@@ -1,0 +1,1 @@
+Gas-phase optimized single structures; no ensemble, no solvation, no thermal correction; ASSUMPTION-grade coordination geometry (n=3, 3 bidentate nitrate); not an independent prediction.
