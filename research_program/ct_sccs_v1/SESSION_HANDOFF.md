@@ -77,6 +77,18 @@ Scientific status highlights:
 - Bridge: `E:/软件/超算连接/hpc/hpc.ps1`.
 - Background sleep job `j-r4c0vb` (3h) and HPC monitor `j-7m90oo` running.
 
+## 5b. Latest HPC result (2026-12-18 02:17)
+
+- **All four geometries converged** (HURRAY=1):
+  La_LI -2069.050076126507, La_LII -2069.056809922623,
+  Lu_LI -3273.976420466720, Lu_LII -3273.982504091456 Eh.
+- Gas-phase optimized ddE(Lu/La x LI/LII) = -1.707 kJ/mol (F 1.991),
+  vs +199.73 kJ/mol for unoptimized single points (relaxation ~201 kJ/mol).
+  Retrospective benchmark -5.574 kJ/mol (F 9.474): discrepancy 3.87 kJ/mol.
+- WP032 executed PASS (species preserved); WP036 preliminary NEEDS_REVIEW.
+- Converged xyz in structures/ct_sccs_v1/WP019/*_opt.xyz.
+- **5185227 u405_freq** submitted (PBE/def2-SVP Freq for 4 states) PENDING.
+
 ## 6. Blockers
 
 - GitHub fetch/push: connection reset. Local work committed; push pending.

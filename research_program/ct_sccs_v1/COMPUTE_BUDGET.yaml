@@ -32,4 +32,4 @@ prediction gates.
 | 2026-12-17 | opt_La_LII | (v9) | COMPLETED converged | E=-2069.056809922623 |
 | 2026-12-17 | opt_Lu_LI | (v9) | COMPLETED converged | E=-3273.976420466720 |
 | 2026-12-17 | opt_Lu_LII | (v9) | COMPLETED converged | E=-3273.982504091456 |
-
+| 2026-12-18 | u405_freq (4 states) | 5185227 | SUBMITTED PENDING | PBE/def2-SVP Freq on converged geometries |
