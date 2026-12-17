@@ -1,0 +1,1 @@
+No calibrated uncertainty model; ranking is heuristic and not a validated value-of-information calculation.

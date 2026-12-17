@@ -1,0 +1,1 @@
+In-sample conformal-style interval, NOT a calibrated CI; coverage not tested out-of-sample.

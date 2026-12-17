@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "checks": [
+    "interval_computed",
+    "domain_declared"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "wp": "WP055",
+  "residual_abs_quantiles": {
+    "median": 0.19602266013334896,
+    "q90": 0.4895542217256506,
+    "q95": 0.6439076577236591
+  },
+  "interval_90_nominal_conformal_insample": [
+    -0.4895542217256506,
+    0.4895542217256506
+  ],
+  "applicability_domain": "log10 D additive model valid only within the 14-metal x 15-ligand Stamberga matrix cells; not for other ligands/conditions.",
+  "abstention_rule": "abstain if metal or ligand is outside the matrix; if |prediction| near measurement noise.",
+  "metrics": {
+    "q90": 0.4895542217256506,
+    "q95": 0.6439076577236591
+  },
+  "test_results": {
+    "status": "PASS",
+    "checks": [
+      "interval_computed",
+      "domain_declared"
+    ]
+  },
+  "limitations": "In-sample conformal-style interval, NOT a calibrated CI; coverage not tested out-of-sample.",
+  "next_action": {
+    "unlocks": [
+      "WP056"
+    ]
+  }
+}

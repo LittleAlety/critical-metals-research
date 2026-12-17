@@ -1,0 +1,39 @@
+{
+  "wp": "WP056",
+  "candidates": [
+    {
+      "candidate": "La_LI geometry optimization",
+      "status": "running_hpc",
+      "value": "converged geometry + frequencies",
+      "cost": "high"
+    },
+    {
+      "candidate": "Lu_LI geometry optimization",
+      "status": "not_started",
+      "value": "converged geometry",
+      "cost": "high"
+    },
+    {
+      "candidate": "PBE/dispersion sensitivity",
+      "status": "not_started",
+      "value": "method robustness",
+      "cost": "medium"
+    }
+  ],
+  "metric_basis": "qualitative ranking; no quantitative information-gain computed without model uncertainty",
+  "metrics": {
+    "n_candidates": 3
+  },
+  "test_results": {
+    "status": "PASS",
+    "checks": [
+      "ranking_recorded"
+    ]
+  },
+  "limitations": "No calibrated uncertainty model; ranking is heuristic and not a validated value-of-information calculation.",
+  "next_action": {
+    "unlocks": [
+      "WP057"
+    ]
+  }
+}
