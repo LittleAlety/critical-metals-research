@@ -13,10 +13,13 @@ Last updated: 2026-12-17 ~23:30 +08:00
   - `886cc20` additional WPs (WP012–WP029, WP040–041, WP045–073 subset)
   - `1e16259` WP023, WP040-042, WP053-054, WP066, WP071
   - `a2a40ab` WP055-056 + state refresh
-- Remote: `origin/research/u387-nonlinear-thermodynamic-response` at `2ed24ea`.
-  **Push rejected: remote has commits not in local** (fetch currently fails with
-  connection reset). Must integrate remote commit 2ed24ea before pushing.
-  Remote also has `research/u388-independent-parameters` at `052ccca`.
+- Remote: `origin/research/u387-nonlinear-thermodynamic-response` at `2ed24ea`
+  (different lineage, parent 302ec9d5; not fetchable due to repeated
+  "invalid index-pack output" / connection reset). **Do NOT force-push over it.**
+- **Push done to new branch `research/ct-sccs-v1-longrun`** at `8cf7310`
+  (verified via ls-remote). This branch holds this session's commits and is the
+  CT-SCCS v1 long-run branch per protocol.
+- Remote also has `research/u388-independent-parameters` at `052ccca`.
 
 ## 2. Work packages executed
 
