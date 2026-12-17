@@ -1,6 +1,6 @@
 {
   "wp": "WP027",
-  "method": "PBE/def2-SVP/RIJCOSX/TightSCF Freq, ORCA 6.1.1",
+  "method": "PBE/def2-SVP/RIJCOSX/TightSCF Freq, ORCA 6.1.1, gas phase, 298.15 K",
   "states_parsed": {
     "La_LI": {
       "final_gibbs_eh": -2068.45409313,
@@ -28,19 +28,45 @@
       "terminated_normally": true,
       "lowest_freq_cm-1": 5.25,
       "n_freq_values": 252
+    },
+    "Lu_LII": {
+      "final_gibbs_eh": -3273.38351248,
+      "G_minus_Eel_eh": 0.5989916,
+      "n_imaginary": 0,
+      "final_single_point_eh": -3273.9825040739,
+      "terminated_normally": true,
+      "lowest_freq_cm-1": 8.7,
+      "n_freq_values": 252
     }
   },
-  "status": "PARTIAL",
+  "all_four_done": true,
+  "all_imaginary_zero": true,
+  "gas_gibbs_double_difference": {
+    "ddG_eh": -0.0018367599996054196,
+    "ddG_kJ_mol": -4.822412716775131,
+    "F": 6.996005716684844,
+    "benchmark_ddG_kJ": -5.573966783563294,
+    "benchmark_F": 9.473636819886046,
+    "discrepancy_kJ": 0.751554066788163,
+    "factor_ratio_F_over_bench": 0.7384709641813139
+  },
+  "status": "COMPLETE",
   "metrics": {
-    "n_states_parsed": 3
+    "n_states_parsed": 4,
+    "n_imaginary_total": 0,
+    "ddG_kJ_mol": -4.822412716775131,
+    "F": 6.996005716684844,
+    "discrepancy_kJ": 0.751554066788163
   },
   "test_results": {
     "status": "PASS",
     "checks": [
-      "freq_parsed_where_present"
+      "four_states_parsed",
+      "all_terminated_normally",
+      "no_imaginary_modes"
     ]
   },
-  "limitations": "Only the states with downloaded frequency outputs are parsed. Low-frequency modes < 10 cm^-1; quasi-RRHO not applied; harmonic.",
+  "limitations": "Harmonic frequencies at PBE/def2-SVP; low-frequency modes 5.25-8.7 cm^-1 are soft (quasi-RRHO not applied); gas phase (no solvation); single conformer per state; standard state is ideal gas 1 atm; this is a retrospective benchmark comparison, not a solution free energy.",
   "next_action": {
     "unlocks": [
       "WP028"

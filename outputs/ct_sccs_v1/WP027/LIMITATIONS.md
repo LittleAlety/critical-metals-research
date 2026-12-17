@@ -1,1 +1,1 @@
-No thermal correction numbers yet.
+Harmonic frequencies at PBE/def2-SVP; low-frequency modes 5.25-8.7 cm^-1 are soft (quasi-RRHO not applied); gas phase (no solvation); single conformer per state; standard state is ideal gas 1 atm; this is a retrospective benchmark comparison, not a solution free energy.

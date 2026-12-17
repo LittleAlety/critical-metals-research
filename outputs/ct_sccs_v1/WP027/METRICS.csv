@@ -1,2 +1,6 @@
 metric,value
-frequencies_computed,0
+n_states_parsed,4
+n_imaginary_total,0
+ddG_kJ_mol,-4.822412716775131
+F,6.996005716684844
+discrepancy_kJ,0.751554066788163

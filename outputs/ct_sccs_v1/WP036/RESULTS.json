@@ -13,15 +13,21 @@
     "unoptimized_single_point": {
       "ddE_kJ": 199.7267232011817,
       "F": 1.0218613138333612e-35
+    },
+    "gas_gibbs_freq": {
+      "ddG_kJ": -4.822412716775131,
+      "F": 6.996005716684844,
+      "note": "PBE/def2-SVP Freq Gibbs at 298.15 K gas phase from converged geometries"
     }
   },
   "comparison": {
     "discrepancy_optimized_kJ": 3.8669420606260188,
     "discrepancy_single_point_kJ": 205.300689984745,
     "direction_optimized": "F_opt > 1 (same sign as benchmark P6? benchmark ddG<0 means F>1) -> direction CONSISTENT",
-    "factor2_center_optimized": false
+    "factor2_center_optimized": false,
+    "discrepancy_gas_gibbs_kJ": 0.751554066788163
   },
-  "interpretation": "With converged gas-phase geometries, the computed ddG is -1.71 kJ/mol vs benchmark -5.57 kJ/mol (discrepancy 3.87 kJ/mol; F 1.99 vs 9.47). This is much closer than the unoptimized single-point value (+199.7). Gas phase, single structure, no solvation/frequencies, retrospective.",
+  "interpretation": "Gas-phase Gibbs (PBE/def2-SVP + harmonic frequencies, 298.15 K): ddG = -4.82 kJ/mol (F 7.00) vs retrospective benchmark -5.57 kJ/mol (F 9.47), discrepancy 0.75 kJ/mol. Still gas phase, single conformer, no solvation.",
   "metrics": {
     "ddE_opt_kJ": -1.7070247229372748,
     "F_opt": 1.9909382610548785,
