@@ -239,8 +239,8 @@ work_packages:
     dependencies: [WP029, WP028]
     output_dir: "outputs/ct_sccs_v1/WP030"
     gate: "G06"
-    engineering_status: PLANNED
-    scientific_status: NOT_TESTED
+    engineering_status: WAITING_HPC
+    scientific_status: NOT_COMPUTABLE
   - id: WP031
     title: "Conformer clustering, basin identification and symmetry handling"
     stage: "V"
@@ -479,8 +479,8 @@ work_packages:
     dependencies: [WP059]
     output_dir: "outputs/ct_sccs_v1/WP060"
     gate: "G12"
-    engineering_status: PLANNED
-    scientific_status: NOT_TESTED
+    engineering_status: EXECUTED_PASS
+    scientific_status: PROSPECTIVE_BLOCKED
   - id: WP061
     title: "Unblind and compare with frozen baselines"
     stage: "IX"

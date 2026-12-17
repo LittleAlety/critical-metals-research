@@ -1,0 +1,1 @@
+Multi-conformer diversity not sampled; single-conformer results only.

@@ -1,0 +1,22 @@
+{
+  "wp": "WP060",
+  "status": "PROSPECTIVE_BLOCKED",
+  "reason": "WP059 is PROSPECTIVE_BLOCKED (no unseen target, no sealed answer); no prediction can be generated.",
+  "prediction": null,
+  "metrics": {
+    "predictions_generated": 0
+  },
+  "test_results": {
+    "status": "PASS",
+    "checks": [
+      "no_fabricated_prediction"
+    ]
+  },
+  "limitations": "Requires WP057/WP058/WP059 first.",
+  "next_action": {
+    "status": "PROSPECTIVE_BLOCKED",
+    "unlocks": [
+      "WP061"
+    ]
+  }
+}
