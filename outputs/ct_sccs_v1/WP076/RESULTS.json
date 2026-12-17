@@ -1,0 +1,41 @@
+{
+  "wp": "WP076",
+  "independence": "NOT_INDEPENDENT (same model, same session; self-review only)",
+  "hashes": [
+    {
+      "file": "outputs/ct_sccs_v1/WP045/RESULTS.json",
+      "sha256": "39f9fdc68d6d086053e1fd3b606fd0f5894ea6025fc4a1e55817b3e74f3e2c2e"
+    },
+    {
+      "file": "outputs/ct_sccs_v1/WP026/RESULTS.json",
+      "sha256": "36dafbf3fdd9efecaabe4cfaa4313616811ab6c27a1db7726c9079add9d1ba23"
+    },
+    {
+      "file": "outputs/ct_sccs_v1/WP027/RESULTS.json",
+      "sha256": "3f73ac01b52a95e36fc39f4dc1785da784d9012699078e1bfd82177e2a87005e"
+    }
+  ],
+  "red_team_findings": [
+    "gas-phase single-point values are sensitive to basis (3.4 kJ/mol spread, sign flip with D3BJ)",
+    "no solvation, no ensemble, no uncertainty budget yet",
+    "retrospective benchmark only; no unseen independent target",
+    "stoichiometry and CN are ASSUMPTION-grade (no crystal/EXAFS data)"
+  ],
+  "metrics": {
+    "n_checks": 3,
+    "independent": 0
+  },
+  "test_results": {
+    "status": "PASS",
+    "checks": [
+      "hash_checks_recorded",
+      "independence_status_honest"
+    ]
+  },
+  "limitations": "Not an independent reproduction. Genuine independent reproduction requires a separate environment/agent not available here.",
+  "next_action": {
+    "unlocks": [
+      "WP077"
+    ]
+  }
+}

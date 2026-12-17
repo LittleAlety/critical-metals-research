@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "checks": [
+    "claims_tied_to_evidence",
+    "domain_stated"
+  ]
+}

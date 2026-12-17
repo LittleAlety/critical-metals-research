@@ -607,16 +607,16 @@ work_packages:
     dependencies: [WP074, WP075]
     output_dir: "outputs/ct_sccs_v1/WP076"
     gate: "G14"
-    engineering_status: PLANNED
-    scientific_status: NOT_TESTED
+    engineering_status: EXECUTED_PASS
+    scientific_status: INCONCLUSIVE
   - id: WP077
     title: "Integrate all scientific evidence and domain of validity"
     stage: "XII"
     dependencies: [WP050, WP076]
     output_dir: "outputs/ct_sccs_v1/WP077"
     gate: "G15"
-    engineering_status: PLANNED
-    scientific_status: NOT_TESTED
+    engineering_status: EXECUTED_PASS
+    scientific_status: SUPPORTED_CONDITIONALLY
   - id: WP078
     title: "Manuscript main text, figures and result tables"
     stage: "XII"

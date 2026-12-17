@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "checks": [
+    "hash_checks_recorded",
+    "independence_status_honest"
+  ]
+}
