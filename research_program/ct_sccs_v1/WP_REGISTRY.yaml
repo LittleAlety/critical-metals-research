@@ -215,7 +215,7 @@ work_packages:
     dependencies: [WP025]
     output_dir: "outputs/ct_sccs_v1/WP027"
     gate: "G05"
-    engineering_status: WAITING_HPC
+    engineering_status: RUNNING
     scientific_status: NOT_COMPUTABLE
   - id: WP028
     title: "Freeze production method and fallback route"
