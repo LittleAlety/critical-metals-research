@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "checks": [
+    "uncertainty_present_or_marked",
+    "no_ci_reinterpretation"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "wp": "WP013",
+  "input": "outputs/u386/U386_CONDITION_LEDGER.csv",
+  "n_rows": 271,
+  "uncertainty_counts": {
+    "Table 1 prints +-1 sigma; Figure 4 points carry error bars": 191,
+    "UNKNOWN": 80
+  },
+  "provenance_counts": {
+    "U37 Fig.4 digitization + Table1 cross-check; U3.7 commit 79055e8": 191,
+    "repo transcription PLAN_C/raw/tables/mowafy2014_table1_D_transcribed.csv": 80
+  },
+  "uncertainty_type_rule": "uncertainty column values are recorded as-is; unknown-meaning errors are NOT reinterpreted as 95% CI",
+  "metrics": {
+    "n_rows": 271,
+    "n_distinct_uncertainty_strings": 2
+  },
+  "test_results": {
+    "status": "PASS",
+    "checks": [
+      "uncertainty_present_or_marked",
+      "no_ci_reinterpretation"
+    ]
+  },
+  "limitations": "Only binary presence/absence of uncertainty is available in this transcription; numeric uncertainty magnitudes are not in the ledger.",
+  "next_action": {
+    "unlocks": [
+      "WP014"
+    ]
+  }
+}

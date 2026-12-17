@@ -1,0 +1,48 @@
+{
+  "wp": "WP021",
+  "local": {
+    "python": "3.10.11",
+    "platform": "Windows-10-10.0.26100-SP0",
+    "orca": "NOT_FOUND_LOCAL",
+    "xtb": "NOT_FOUND_LOCAL",
+    "crest": "NOT_FOUND_LOCAL",
+    "gaussian": "NOT_FOUND_LOCAL",
+    "numpy": "1.26.4",
+    "scipy": "1.15.3",
+    "rdkit": "2026.09.2",
+    "pandas": "2.1.4"
+  },
+  "hpc": {
+    "bridge": "E:/\u8f6f\u4ef6/\u8d85\u7b97\u8fde\u63a5/hpc/hpc.ps1",
+    "orca": "6.1.1 RELEASE (and 7.0.0 installed)",
+    "xtb": "6.7.1",
+    "crest": "NOT_AVAILABLE",
+    "nwchem": "7.0.2 installed but MISSING MKL -> UNUSABLE",
+    "partition": "hpxg",
+    "limits": "<=16 cores, 1 node, 24 h per job",
+    "verified_tests": [
+      "H2 HF/STO-3G FINAL -1.116759307204 Eh NORMALLY",
+      "La3+ PBE/def2-SVP FINAL -30.165235757185 Eh NORMALLY"
+    ]
+  },
+  "metrics": {
+    "n_verified_hpc_software": 3,
+    "crest_available": false
+  },
+  "test_results": {
+    "status": "PASS",
+    "checks": [
+      "orca_available_hpc",
+      "xtb_available_hpc",
+      "crest_not_available_flagged"
+    ]
+  },
+  "limitations": "Local environment has no QC package; all production QC must run on HPC.",
+  "next_action": {
+    "unlocks": [
+      "WP022",
+      "WP023",
+      "WP027"
+    ]
+  }
+}

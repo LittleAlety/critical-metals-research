@@ -1,0 +1,88 @@
+# CT-SCCS v1 pre-registered acceptance gates.
+# Frozen before execution; do not move a gate after seeing results.
+# A work package is adjudicated only by the gates applicable to it.
+
+gates:
+  G00:
+    name: File integrity
+    check: >-
+      All declared outputs exist, are non-empty (or explicitly NOT_APPLICABLE),
+      and SHA256SUMS.txt verifies. No empty file is counted as completion.
+  G01:
+    name: Data provenance and traceability
+    check: >-
+      Every datum has source_id, original table/page where available,
+      digitization method, DOI (real, resolvable) and access status.
+  G02:
+    name: Chemical structure identity
+    check: >-
+      Ligand/metal identities are RDKit/InChIKey/charge/multiplicity verified;
+      no unverified alias is used as identity.
+  G03:
+    name: Element, charge and inventory conservation
+    check: >-
+      Element counts, total charge and metal/ligand inventories conserved in
+      every complex/species record.
+  G04:
+    name: Electronic-structure method applicability
+    check: >-
+      Method validated per element (ECP, relativistic treatment, explicit
+      electron count, multiplicity); not assumed from organic-molecule success.
+  G05:
+    name: Computational convergence
+    check: >-
+      SCF converged, geometry optimization converged, frequencies has no
+      untreated imaginary mode; convergence evidence recorded.
+  G06:
+    name: Ensemble sufficiency
+    check: >-
+      Multiple seeds/starts, basin clustering, degeneracy from symmetry not
+      from search count, convergence diagnostic passed or marked INCONCLUSIVE.
+  G07:
+    name: Thermodynamic cycle consistency
+    check: >-
+      Cycle closes to tolerance; standard states explicit; no double counting.
+  G08:
+    name: Uncertainty quantifiable
+    check: >-
+      Every conclusion carries uncertainty; components explicit and
+      propagation reproducible.
+  G09:
+    name: Target identifiability
+    check: >-
+      Rank/null-space computed; no target claimed estimable while in the null
+      space; partial identification reported where needed.
+  G10:
+    name: Source independence
+    check: >-
+      Source family graph; reprints and same-group reuse not counted as
+      independent.
+  G11:
+    name: No target leakage
+    check: >-
+      Features derived from the target D or selectivity are not predictors;
+      audit recorded.
+  G12:
+    name: Prediction pre-frozen
+    check: >-
+      Target, structures, methods, parameters, interval and acceptance frozen
+      and hash-recorded before target access.
+  G13:
+    name: Formal prediction numerical acceptance
+    check: >-
+      Signed interval excludes 1; direction correct; central magnitude within
+      factor 2; prediction and observation intervals compatible; interval
+      width ratio <= 4 (see U404 P6 protocol).
+  G14:
+    name: Independent reproduction
+    check: >-
+      Re-run from frozen inputs in an independent environment; hash-checked.
+      Same-context re-run is self-review only.
+  G15:
+    name: Conclusion-evidence consistency
+    check: >-
+      Every claim is tied to evidence, within domain of validity, and does not
+      exceed what the evidence supports.
+
+applicable_by_wp:
+  default: [G00, G01, G15]

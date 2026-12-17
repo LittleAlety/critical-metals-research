@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "checks": [
+    "li_lii_marked_retrospective",
+    "no_independent_overclaim"
+  ]
+}

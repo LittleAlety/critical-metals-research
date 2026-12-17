@@ -1,0 +1,1 @@
+Local environment has no QC package; all production QC must run on HPC.

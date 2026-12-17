@@ -1,0 +1,48 @@
+{
+  "wp": "WP011",
+  "isomer_pair": [
+    {
+      "ligand_id": "LI",
+      "smiles": "CCCCCCCCN(C)C(=O)COCC(=O)N(C)CCCCCCCC",
+      "inchi_key": "BQZNDIBVRLFRSD-UHFFFAOYSA-N",
+      "formula": "C22H44N2O3",
+      "charge": 0,
+      "n_atoms_heavy": 27,
+      "aromatic_rings": 0,
+      "source": "Liu DOI 10.1039/d1ra07020g LI/LII (from _u405_hpc/build_ligands.py SMILES)"
+    },
+    {
+      "ligand_id": "LII",
+      "smiles": "CN(C)C(=O)COCC(=O)N(CCCCCCCC)CCCCCCCC",
+      "inchi_key": "PVOQYKCILMNUBT-UHFFFAOYSA-N",
+      "formula": "C22H44N2O3",
+      "charge": 0,
+      "n_atoms_heavy": 27,
+      "aromatic_rings": 0,
+      "source": "Liu DOI 10.1039/d1ra07020g LI/LII (from _u405_hpc/build_ligands.py SMILES)"
+    }
+  ],
+  "distinct_structures": true,
+  "same_formula": true,
+  "note": "LI and LII differ in the placement of the two N-methyl / N-octyl groups on the two amide N atoms (constitutional isomers).",
+  "metrics": {
+    "n_pair": 2,
+    "distinct": 1,
+    "same_formula": 1
+  },
+  "test_results": {
+    "status": "PASS",
+    "checks": [
+      "rdkit_parse_both",
+      "distinct_inchikey",
+      "same_formula"
+    ]
+  },
+  "limitations": "Identity verified from SMILES in the repository; original paper structure drawing not re-checked in this run.",
+  "next_action": {
+    "unlocks": [
+      "WP015",
+      "WP057"
+    ]
+  }
+}

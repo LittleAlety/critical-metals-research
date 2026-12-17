@@ -1,0 +1,28 @@
+{
+  "wp": "WP051",
+  "baseline_F_equals_1": {
+    "n_double_ratios": 6359,
+    "fraction_F_gt_2": 0.381192011322535,
+    "median_F": 1.3867558288718889,
+    "F_min": 0.0036057864302164273,
+    "F_max": 835.6030182312475
+  },
+  "metrics": {
+    "n_double_ratios": 6359,
+    "fraction_F_gt_2": 0.381192011322535
+  },
+  "test_results": {
+    "status": "PASS",
+    "checks": [
+      "double_ratios_computed_from_wide_matrix"
+    ]
+  },
+  "limitations": "Uses log10 D from Stamberga; all-metal/all-ligand double ratios are observational, not a thermodynamic baseline. F=1 is a null baseline.",
+  "next_action": {
+    "unlocks": [
+      "WP052",
+      "WP053",
+      "WP073"
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+The theorem holds only under the stated separable model D = a_M b_L h_{M,L}. If a or b depend on loading/conditions or stoichiometry differs, the factorization need not hold.

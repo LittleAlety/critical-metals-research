@@ -1,0 +1,1 @@
+Holds for positive k_n and x = free-ligand activity; loading/acid speciation can break it.

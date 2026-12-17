@@ -1,0 +1,1 @@
+Only binary presence/absence of uncertainty is available in this transcription; numeric uncertainty magnitudes are not in the ledger.

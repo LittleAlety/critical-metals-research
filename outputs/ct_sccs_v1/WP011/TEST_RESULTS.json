@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "checks": [
+    "rdkit_parse_both",
+    "distinct_inchikey",
+    "same_formula"
+  ]
+}

@@ -1,0 +1,1 @@
+Identity verified from SMILES in the repository; original paper structure drawing not re-checked in this run.

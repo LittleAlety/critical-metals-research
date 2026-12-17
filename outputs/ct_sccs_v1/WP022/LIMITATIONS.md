@@ -1,0 +1,1 @@
+Explicit ECP core-electron count is not parsed from the basis file in this local run; the validation is algebraic + input review.

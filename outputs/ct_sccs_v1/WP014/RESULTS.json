@@ -1,0 +1,39 @@
+{
+  "wp": "WP014",
+  "splits": {
+    "retrospective_benchmark": {
+      "name": "Liu LI/LII (DOI 10.1039/d1ra07020g)",
+      "F_Lu_La": 9.473636819886046,
+      "ddG_kJ": -5.573966783563294,
+      "status": "RETROSPECTIVE_ONLY",
+      "reason": "value already seen by analyst; used for theoretical framing"
+    },
+    "training": {
+      "name": "in-repo transcriptions (Stamberga, Mowafy)",
+      "status": "TRAINING_RETROSPECTIVE"
+    },
+    "independent": {
+      "status": "PROSPECTIVE_BLOCKED",
+      "reason": "no unseen isomer target selected yet"
+    }
+  },
+  "rule": "A seen target is never called an independent prediction (U404 protocol).",
+  "metrics": {
+    "n_splits": 3,
+    "independent_available": 0
+  },
+  "test_results": {
+    "status": "PASS",
+    "checks": [
+      "li_lii_marked_retrospective",
+      "no_independent_overclaim"
+    ]
+  },
+  "limitations": "No independent target exists yet; WP057 must select one.",
+  "next_action": {
+    "unlocks": [
+      "WP057",
+      "WP058"
+    ]
+  }
+}

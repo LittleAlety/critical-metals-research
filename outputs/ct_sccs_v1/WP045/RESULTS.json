@@ -1,0 +1,34 @@
+{
+  "wp": "WP045",
+  "theorem": "For D_{M,L} = a_M b_L h_{M,L}, the double ratio F = D_{A,I} D_{B,II} / (D_{B,I} D_{A,II}) equals (h_{A,I} h_{B,II}) / (h_{B,I} h_{A,II}); a_M and b_L cancel exactly.",
+  "proven": true,
+  "max_abs_error_random": 1.1368683772161603e-13,
+  "n_random_cases": 2000,
+  "swap_tests": {
+    "metal_pair_product": 1.0,
+    "ligand_pair_product": 1.0,
+    "both_invariant": 0.0
+  },
+  "metrics": {
+    "max_abs_error": 1.1368683772161603e-13,
+    "n_random_cases": 2000
+  },
+  "test_results": {
+    "status": "PASS",
+    "checks": [
+      "numeric_cancellation_error_below_1e-9",
+      "swap_metal_reciprocal",
+      "swap_ligand_reciprocal",
+      "swap_both_invariant"
+    ]
+  },
+  "limitations": "The theorem holds only under the stated separable model D = a_M b_L h_{M,L}. If a or b depend on loading/conditions or stoichiometry differs, the factorization need not hold.",
+  "next_action": {
+    "unlocks": [
+      "WP046",
+      "WP050",
+      "WP063",
+      "WP067"
+    ]
+  }
+}

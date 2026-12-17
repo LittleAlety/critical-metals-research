@@ -1,0 +1,1 @@
+Index reflects in-repo citation matrix; DOIs must be re-resolved before being reported as formal references. No external network lookup in this run.

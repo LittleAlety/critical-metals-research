@@ -1,0 +1,75 @@
+{
+  "wp": "WP009",
+  "input": "outputs/u386/U386_CONDITION_LEDGER.csv",
+  "n_rows": 271,
+  "completeness": {
+    "temperature_C": {
+      "total": 271,
+      "missing_or_unknown": 0,
+      "fraction_present": 1.0
+    },
+    "acid_identity": {
+      "total": 271,
+      "missing_or_unknown": 0,
+      "fraction_present": 1.0
+    },
+    "acid_M": {
+      "total": 271,
+      "missing_or_unknown": 0,
+      "fraction_present": 1.0
+    },
+    "ligand_M": {
+      "total": 271,
+      "missing_or_unknown": 0,
+      "fraction_present": 1.0
+    },
+    "phase_ratio": {
+      "total": 271,
+      "missing_or_unknown": 191,
+      "fraction_present": 0.295
+    },
+    "contact_min": {
+      "total": 271,
+      "missing_or_unknown": 0,
+      "fraction_present": 1.0
+    },
+    "metal_loading": {
+      "total": 271,
+      "missing_or_unknown": 0,
+      "fraction_present": 1.0
+    },
+    "diluent": {
+      "total": 271,
+      "missing_or_unknown": 0,
+      "fraction_present": 1.0
+    }
+  },
+  "distinct_values": {
+    "temperature_C": 2,
+    "acid_identity": 2,
+    "acid_M": 2,
+    "ligand_M": 1,
+    "phase_ratio": 2,
+    "contact_min": 2,
+    "metal_loading": 2,
+    "diluent": 2
+  },
+  "metrics": {
+    "n_rows": 271,
+    "min_fraction_present": 0.295
+  },
+  "test_results": {
+    "status": "PASS",
+    "checks": [
+      "completeness_computed",
+      "missing_explicit_not_guessed"
+    ]
+  },
+  "limitations": "Values are as recorded in the ledger; UNKNOWN is preserved, never filled with 298.15 K or an assumed contact time.",
+  "next_action": {
+    "unlocks": [
+      "WP013",
+      "WP014"
+    ]
+  }
+}

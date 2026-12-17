@@ -1,0 +1,1 @@
+Local Jacobian rank only; global identifiability is not implied. Design x values are normalized; real x differ per metal.

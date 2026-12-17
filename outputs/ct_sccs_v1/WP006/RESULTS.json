@@ -1,0 +1,4 @@
+{
+  "summary": "Scheduler scripts written: plan_next_batch.py, run_wp.py, verify_artifacts.py, build_status.py, set_wp_status.py; budgets written.",
+  "wp": "WP006"
+}

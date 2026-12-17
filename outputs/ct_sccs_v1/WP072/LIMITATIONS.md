@@ -1,0 +1,1 @@
+Synthetic only; no statistical interval calibration; linear model.

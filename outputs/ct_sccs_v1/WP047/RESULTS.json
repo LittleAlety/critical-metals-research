@@ -1,0 +1,93 @@
+{
+  "wp": "WP047",
+  "model": "D(x) = sum_{n=1..N} k_n x^n  (positive k_n, free-ligand activity x)",
+  "derivation": "d ln D / d ln x = (1/D) sum n k_n x^n = sum n w_n, a convex combination of species indices n, hence in [1, N].",
+  "boundary": {
+    "monotonic": "always strictly increasing for positive k_n and x>0",
+    "boundary_when": "boundary arises only if k_n can be negative, x is not the free activity, or coefficients depend on x (common in extraction).",
+    "min_response": 1.0,
+    "max_response": 3.0
+  },
+  "rows": [
+    {
+      "x": 1e-05,
+      "dlnD_dlnx": 1.0000999999995,
+      "D": 0.0200020001,
+      "weights": [
+        0.999900005,
+        9.999000050000001e-05,
+        4.999500025000002e-09
+      ]
+    },
+    {
+      "x": 0.0001,
+      "dlnD_dlnx": 1.0009999995004997,
+      "D": 0.20020010000000002,
+      "weights": [
+        0.9990004999997502,
+        0.0009990004999997503,
+        4.995002499998752e-07
+      ]
+    },
+    {
+      "x": 0.001,
+      "dlnD_dlnx": 1.0099995049750012,
+      "D": 2.0201000000000002,
+      "weights": [
+        0.9900499975248749,
+        0.00990049997524875,
+        4.9502499876243746e-05
+      ]
+    },
+    {
+      "x": 0.01,
+      "dlnD_dlnx": 1.099547511312217,
+      "D": 22.1,
+      "weights": [
+        0.9049773755656108,
+        0.09049773755656108,
+        0.004524886877828055
+      ]
+    },
+    {
+      "x": 0.1,
+      "dlnD_dlnx": 1.8000000000000003,
+      "D": 500.0,
+      "weights": [
+        0.4,
+        0.4000000000000001,
+        0.20000000000000007
+      ]
+    },
+    {
+      "x": 1.0,
+      "dlnD_dlnx": 2.8032786885245904,
+      "D": 122000.0,
+      "weights": [
+        0.01639344262295082,
+        0.16393442622950818,
+        0.819672131147541
+      ]
+    }
+  ],
+  "metrics": {
+    "n_x_points": 6,
+    "response_min": 1.0000999999995,
+    "response_max": 2.8032786885245904
+  },
+  "test_results": {
+    "status": "PASS",
+    "checks": [
+      "response_within_species_index_bounds",
+      "response_increases_with_domination"
+    ]
+  },
+  "limitations": "Assumes x is the free-ligand activity and k_n are positive constants. Real extraction has loading, acid and speciation dependence.",
+  "next_action": {
+    "unlocks": [
+      "WP063",
+      "WP064",
+      "WP065"
+    ]
+  }
+}

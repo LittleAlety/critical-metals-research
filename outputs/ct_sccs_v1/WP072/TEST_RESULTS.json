@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "checks": [
+    "rank_equals_half_parameters",
+    "parameter_recovery_fails"
+  ]
+}

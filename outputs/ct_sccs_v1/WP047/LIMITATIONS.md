@@ -1,0 +1,1 @@
+Assumes x is the free-ligand activity and k_n are positive constants. Real extraction has loading, acid and speciation dependence.

@@ -1,0 +1,40 @@
+{
+  "wp": "WP008",
+  "inputs": {
+    "ledger": "outputs/u386/U386_CONDITION_LEDGER.csv",
+    "wide_matrix": "outputs/u37/U37_DISTRIBUTION_MATRIX_WIDE.csv"
+  },
+  "ledger_rows": 271,
+  "source_counts": {
+    "S1_stamberga2020": 191,
+    "S0_mowafy2014": 80
+  },
+  "wide_matrix_rows": 14,
+  "wide_matrix_numeric_cells": 186,
+  "quarantine": [
+    {
+      "key": "DGA_3|Eu",
+      "reason": "ledger describes lower bound on D with no numeric measurement; wide table has numeric entry (U388 C20)"
+    }
+  ],
+  "metrics": {
+    "ledger_rows": 271,
+    "wide_cells": 186
+  },
+  "test_results": {
+    "status": "PASS",
+    "checks": [
+      "two_source_counts_271",
+      "wide_matrix_cells_positive"
+    ]
+  },
+  "limitations": "Counts are from existing transcriptions; original paper tables not re-retrieved in this run. Stamberga D is log10 D; Mowafy D is linear.",
+  "next_action": {
+    "unlocks": [
+      "WP009",
+      "WP010",
+      "WP013",
+      "WP051"
+    ]
+  }
+}

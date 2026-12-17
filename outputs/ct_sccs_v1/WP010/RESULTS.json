@@ -1,0 +1,40 @@
+{
+  "wp": "WP010",
+  "source_graph": {
+    "nodes": [
+      {
+        "source_id": "S0_mowafy2014",
+        "doi": "10.1016/j.seppur.2014.03.005",
+        "n_ligands": 10,
+        "family": "mowafy2014"
+      },
+      {
+        "source_id": "S1_stamberga2020",
+        "doi": "10.1021/acs.inorgchem.0c02861",
+        "n_ligands": 15,
+        "family": "stamberga2020"
+      }
+    ],
+    "edges": [],
+    "notes": [
+      "Same-group papers are not independent sources (U050).",
+      "Reprints/same DOI are not independent sources."
+    ]
+  },
+  "metrics": {
+    "n_sources": 2
+  },
+  "test_results": {
+    "status": "PASS",
+    "checks": [
+      "every_source_assigned_family"
+    ]
+  },
+  "limitations": "Family assignments here cover only the two ledger sources; the broader Liu2020/Liu2022 same-group dependence is recorded as a note, not yet enumerated as graph edges.",
+  "next_action": {
+    "unlocks": [
+      "WP014",
+      "WP071"
+    ]
+  }
+}

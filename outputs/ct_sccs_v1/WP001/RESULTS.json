@@ -1,0 +1,11 @@
+{
+  "summary": "Historical repository/evidence audit executed on 2026-12-17.",
+  "findings": [
+    "Local repo branch research/u387-nonlinear-thermodynamic-response at 546ff31 before recovery.",
+    "Remote research/u388-independent-parameters branch exists (052ccca); local working tree had untracked u388/u404 artifacts restored into commit 1ec7dbd.",
+    "u404/U404_CONSTRAINT_AUDIT.json classified CONSTRAINT_THEORY_FORMAL_AND_RETROSPECTIVE_ONLY.",
+    "u388 B1/B2 audited reanalysis runs locally; 2/2 unit tests pass.",
+    "HPC ORCA 6.1.1 verified; v8 four-state single points converged; v9 La_LI opt running."
+  ],
+  "wp": "WP001"
+}

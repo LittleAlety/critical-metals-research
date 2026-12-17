@@ -1,0 +1,1 @@
+Uses log10 D from Stamberga; all-metal/all-ligand double ratios are observational, not a thermodynamic baseline. F=1 is a null baseline.

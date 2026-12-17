@@ -1,0 +1,126 @@
+{
+  "wp": "WP046",
+  "model": "ln D_i = logK_i + nu_i ln x (two parameters per metal)",
+  "cases": [
+    {
+      "name": "M3_d1",
+      "n_metals": 3,
+      "n_design": 1,
+      "p": 6,
+      "rank": 3,
+      "nullity": 3,
+      "estimable_combinations": 3,
+      "null_space_dim": 3,
+      "singular_values": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "M5_d1",
+      "n_metals": 5,
+      "n_design": 1,
+      "p": 10,
+      "rank": 5,
+      "nullity": 5,
+      "estimable_combinations": 5,
+      "null_space_dim": 5,
+      "singular_values": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "M14_d1",
+      "n_metals": 14,
+      "n_design": 1,
+      "p": 28,
+      "rank": 14,
+      "nullity": 14,
+      "estimable_combinations": 14,
+      "null_space_dim": 14,
+      "singular_values": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "M3_d2",
+      "n_metals": 3,
+      "n_design": 2,
+      "p": 6,
+      "rank": 6,
+      "nullity": 0,
+      "estimable_combinations": 6,
+      "null_space_dim": 0,
+      "singular_values": [
+        1.5062125353734457,
+        1.5062125353734457,
+        1.5062125353734455,
+        0.4601921470452299,
+        0.4601921470452299,
+        0.4601921470452299
+      ]
+    },
+    {
+      "name": "M3_d3",
+      "n_metals": 3,
+      "n_design": 3,
+      "p": 6,
+      "rank": 6,
+      "nullity": 0,
+      "estimable_combinations": 6,
+      "null_space_dim": 0,
+      "singular_values": [
+        2.062007664816191,
+        2.062007664816191,
+        2.062007664816191,
+        0.6599442135287354,
+        0.6599442135287353,
+        0.6599442135287353
+      ]
+    }
+  ],
+  "structural_statement": "With one design point (fixed x), J columns per metal are identical (1, c), so the null space contains (1, -1) per metal: only logK_i + c*nu_i is estimable.",
+  "metrics": {
+    "case_rank_over_p": [
+      "3/6",
+      "5/10",
+      "14/28",
+      "6/6",
+      "6/6"
+    ]
+  },
+  "test_results": {
+    "status": "PASS",
+    "checks": [
+      "rank_equals_half_parameters_for_one_design",
+      "nullity_equals_number_of_metals",
+      "adding_design_points_increases_rank"
+    ]
+  },
+  "limitations": "Local Jacobian rank only; global identifiability is not implied. Design x values are normalized; real x differ per metal.",
+  "next_action": {
+    "unlocks": [
+      "WP047",
+      "WP048",
+      "WP049"
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+Family assignments here cover only the two ledger sources; the broader Liu2020/Liu2022 same-group dependence is recorded as a note, not yet enumerated as graph edges.

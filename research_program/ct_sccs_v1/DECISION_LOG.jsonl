@@ -1,0 +1,2 @@
+{"ts": "2026-12-17T21:35:00+08:00", "decision": "restore_u388_u404_into_git", "detail": "Restored on-disk untracked u388/u404 artifacts from interrupted session into commit 1ec7dbd; tests 2/2 pass.", "actor": "deepseek-v4.1-flash"}
+{"ts": "2026-12-17T21:36:00+08:00", "decision": "create_ct_sccs_v1_infrastructure", "detail": "Created research_program/ct_sccs_v1 control files and 80 WP specs; no historical branch rewritten.", "actor": "deepseek-v4.1-flash"}

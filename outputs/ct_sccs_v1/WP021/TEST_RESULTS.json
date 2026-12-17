@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "checks": [
+    "orca_available_hpc",
+    "xtb_available_hpc",
+    "crest_not_available_flagged"
+  ]
+}

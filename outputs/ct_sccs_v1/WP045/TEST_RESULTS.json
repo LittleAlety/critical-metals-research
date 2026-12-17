@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "checks": [
+    "numeric_cancellation_error_below_1e-9",
+    "swap_metal_reciprocal",
+    "swap_ligand_reciprocal",
+    "swap_both_invariant"
+  ]
+}

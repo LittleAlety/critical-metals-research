@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "checks": [
+    "rank_equals_half_parameters_for_one_design",
+    "nullity_equals_number_of_metals",
+    "adding_design_points_increases_rank"
+  ]
+}

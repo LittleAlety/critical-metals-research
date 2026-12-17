@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "checks": [
+    "response_within_species_index_bounds",
+    "response_increases_with_domination"
+  ]
+}

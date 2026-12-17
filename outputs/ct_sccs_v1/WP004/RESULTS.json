@@ -1,0 +1,10 @@
+{
+  "summary": "Canonical schema implemented in src/ct_sccs/schema.py; validation rejects negative D, missing keys.",
+  "schema_keys": [
+    "experiment",
+    "structure",
+    "species",
+    "compute"
+  ],
+  "wp": "WP004"
+}

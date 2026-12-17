@@ -1,0 +1,17 @@
+{
+  "summary": "CT-SCCS v1 skeleton directories created under research_program/ct_sccs_v1, data, structures, calculations, theory, src, configs, scripts, tests, outputs, manuscripts; no historical branch rewritten.",
+  "dirs": [
+    "research_program/ct_sccs_v1",
+    "data/ct_sccs_v1",
+    "structures/ct_sccs_v1",
+    "calculations/ct_sccs_v1",
+    "theory/ct_sccs_v1",
+    "src/ct_sccs",
+    "configs/ct_sccs_v1",
+    "scripts/ct_sccs_v1",
+    "tests/ct_sccs",
+    "outputs/ct_sccs_v1",
+    "manuscripts/ct_sccs_v1"
+  ],
+  "wp": "WP002"
+}

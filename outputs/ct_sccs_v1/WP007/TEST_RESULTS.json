@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "checks": [
+    "entries_have_id_and_level",
+    "no_fabricated_doi"
+  ]
+}

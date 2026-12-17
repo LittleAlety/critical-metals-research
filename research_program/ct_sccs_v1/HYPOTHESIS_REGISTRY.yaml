@@ -1,0 +1,38 @@
+# CT-SCCS v1 hypothesis registry.
+# Each hypothesis: id, statement, expected, falsifier, frozen_time, status.
+- id: H-INTERACTION
+  statement: >-
+    The double ratio F is determined by the non-separable metal-ligand
+    interaction h_M,L after pure metal a_M and ligand b_L factors cancel.
+  expected: F = h_AI h_BII / (h_BI h_AII).
+  falsifier: A metal- or ligand-only factor does not cancel in a controlled
+    double-ratio experiment.
+  frozen_time: "2026-12-17"
+  status: OPEN
+- id: H-ENSEMBLE
+  statement: >-
+    A metal-specific coordination-conformer ensemble (not free-ligand
+    preorganization) accounts for the selectivity double difference.
+  expected: Ensemble free energy ddG agrees with retrospective benchmark
+    within stated uncertainty.
+  falsifier: Ensemble ddG cannot approach the benchmark even after
+    convergence and method validation.
+  frozen_time: "2026-12-17"
+  status: OPEN
+- id: H-IDENTIFIABLE
+  statement: >-
+    Some CT-SCCS parameter combinations are identifiable while individual
+    parameters are not.
+  expected: Jacobian rank < n; estimable combinations exist.
+  falsifier: Full parameter set identifiable, or no estimable combination.
+  frozen_time: "2026-12-17"
+  status: OPEN
+- id: H-TRANSFER
+  statement: >-
+    Metal-ligand interaction directions are transferable across source
+    conditions.
+  expected: Direction consistent across independent sources.
+  falsifier: Direction reverse across sources (U388 C20 shows reversal
+    for common aliases; mark likely NOT_SUPPORTED).
+  frozen_time: "2026-12-17"
+  status: TESTED_IN_U388_NOT_SUPPORTED

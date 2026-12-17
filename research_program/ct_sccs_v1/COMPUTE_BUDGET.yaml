@@ -1,0 +1,30 @@
+# CT-SCCS v1 compute budget
+
+## Available resources (verified 2026-12-17)
+
+- Local: Python 3.10 (CPU), numpy 1.26.4, scipy 1.15.3, rdkit 2026.09.2,
+  pandas 2.1.4. No GPU.
+- HPC: WHU supercomputer via `E:\软件\超算连接\hpc\hpc.ps1` bridge; ORCA 6.1.1
+  and ORCA 7.0.0, xTB 6.7.1; partition `hpxg`; <=16 cores / 1 node / 24 h per
+  job; project disk ~377 GB free; home quota 1 GB (do not work in home).
+- Current running jobs: see `jobs` via bridge.
+
+## Authorized autonomy
+
+Within existing budget may adjust: concurrency, cores, memory, walltime, SCF
+iteration caps, opt iteration caps, pre-registered convergence recovery.
+May NOT change: research objective, chemical species, coordination
+stoichiometry, charge, multiplicity, frozen production method, formal
+prediction gates.
+
+## Recorded consumption (this batch)
+
+- local: WP spec generation, tests, analyses (negligible).
+- HPC: see HPC job ledger below.
+
+## HPC job ledger (append-only)
+
+| date | job name | job id | state | result |
+|---|---|---|---|---|
+| 2026-12-17 | u405_v8 four-state single point | 5172808 | COMPLETED | 4 energies, ORCA NORMALLY |
+| 2026-12-17 | opt_La_LI (v9) | 5173006 | RUNNING (checked 21:04) | see next check |

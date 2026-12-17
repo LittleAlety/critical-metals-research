@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "checks": [
+    "La(III) 4f0 singlet",
+    "Lu(III) 4f14 singlet",
+    "charge +3 for all"
+  ]
+}

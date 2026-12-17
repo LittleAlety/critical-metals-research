@@ -1,0 +1,1 @@
+Linearization around theta0; direction certificate only for a unit perturbation radius; no statistical confidence interpretation.

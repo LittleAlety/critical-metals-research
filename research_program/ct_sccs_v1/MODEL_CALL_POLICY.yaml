@@ -1,0 +1,28 @@
+# CT-SCCS v1 model-call policy
+
+- Model: deepseek-v4.1-flash (DeepSeek)
+- Policy: minimal model calls, long context, batch research, deterministic
+  programs first.
+- Planned launch budget: 40 research sessions (planning target, not a hard
+  promise). Actual call counts are recorded only when observable.
+
+## Observability categories
+
+- user_level_sessions: 1 (this session; continue within it).
+- explicit_submodel_calls: 0.
+- platform_internal_calls: NOT_OBSERVABLE (do not fabricate numbers).
+
+## Current call
+
+- call_date: 2026-12-17
+- objective: restore state, build CT-SCCS v1 control files and WP specifications,
+  implement scheduler/schema/tests, advance executable WPs, archive.
+- completed_batches: 1 (recovery commit 1ec7dbd; infrastructure batch).
+- high_level_adjudications: 0.
+- independent_audits: 0 (none truly independent possible in this context).
+- escalations: 0.
+
+## Next-call necessity
+
+YES — remaining READY work packages and running HPC job require continuation.
+Next call should read `SESSION_HANDOFF.md` and `CURRENT_STATE.json` first.

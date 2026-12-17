@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "checks": [
+    "rdkit_parse_all",
+    "unique_ids",
+    "unique_inchikey"
+  ]
+}

@@ -1,0 +1,1 @@
+Values are as recorded in the ledger; UNKNOWN is preserved, never filled with 298.15 K or an assumed contact time.

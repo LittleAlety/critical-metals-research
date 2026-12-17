@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "checks": [
+    "electron_count_equals_Z_minus_charge"
+  ]
+}

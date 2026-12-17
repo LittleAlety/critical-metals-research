@@ -1,0 +1,98 @@
+{
+  "wp": "WP022",
+  "method_record": {
+    "basis": "def2-SVP (def2/J auxiliary)",
+    "ecp": "def2-SVP ECP for La/Lu (verified NORMALLY on HPC)",
+    "relativistic": "ECP (implicit scalar relativistic) + non-relativistic 4f for open-shell",
+    "note": "Open-shell lanthanides need unrestricted treatment; no spin-orbital coupling at this level"
+  },
+  "electron_count_checks": [
+    {
+      "symbol": "La",
+      "Z": 57,
+      "charge": 3,
+      "electron_count_neutral_balance": 54,
+      "multiplicity": 1,
+      "n_4f": 0,
+      "radial_4f_present": false,
+      "requires_unrestricted": false
+    },
+    {
+      "symbol": "Lu",
+      "Z": 71,
+      "charge": 3,
+      "electron_count_neutral_balance": 68,
+      "multiplicity": 1,
+      "n_4f": 14,
+      "radial_4f_present": true,
+      "requires_unrestricted": false
+    },
+    {
+      "symbol": "Dy",
+      "Z": 66,
+      "charge": 3,
+      "electron_count_neutral_balance": 63,
+      "multiplicity": 6,
+      "n_4f": 9,
+      "radial_4f_present": true,
+      "requires_unrestricted": true
+    },
+    {
+      "symbol": "Nd",
+      "Z": 60,
+      "charge": 3,
+      "electron_count_neutral_balance": 57,
+      "multiplicity": 4,
+      "n_4f": 3,
+      "radial_4f_present": true,
+      "requires_unrestricted": true
+    },
+    {
+      "symbol": "Sm",
+      "Z": 62,
+      "charge": 3,
+      "electron_count_neutral_balance": 59,
+      "multiplicity": 6,
+      "n_4f": 5,
+      "radial_4f_present": true,
+      "requires_unrestricted": true
+    },
+    {
+      "symbol": "Gd",
+      "Z": 64,
+      "charge": 3,
+      "electron_count_neutral_balance": 61,
+      "multiplicity": 8,
+      "n_4f": 7,
+      "radial_4f_present": true,
+      "requires_unrestricted": true
+    },
+    {
+      "symbol": "Eu",
+      "Z": 63,
+      "charge": 3,
+      "electron_count_neutral_balance": 60,
+      "multiplicity": 7,
+      "n_4f": 6,
+      "radial_4f_present": true,
+      "requires_unrestricted": true
+    }
+  ],
+  "conservation_ok": true,
+  "metrics": {
+    "n_check_elements": 7,
+    "conservation_ok": 1
+  },
+  "test_results": {
+    "status": "PASS",
+    "checks": [
+      "electron_count_equals_Z_minus_charge"
+    ]
+  },
+  "limitations": "Explicit ECP core-electron count is not parsed from the basis file in this local run; the validation is algebraic + input review.",
+  "next_action": {
+    "unlocks": [
+      "WP023"
+    ]
+  }
+}

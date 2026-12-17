@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "checks": [
+    "every_source_assigned_family"
+  ]
+}

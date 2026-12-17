@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "checks": [
+    "double_ratios_computed_from_wide_matrix"
+  ]
+}

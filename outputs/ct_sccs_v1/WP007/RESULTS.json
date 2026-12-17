@@ -1,0 +1,183 @@
+{
+  "wp": "WP007",
+  "source": "literature/citation_matrix.md (in-repo); scihub/ PDFs scanned",
+  "n_entries": 18,
+  "n_marked_unverified": 17,
+  "entries": [
+    {
+      "id": "R01",
+      "level": "UNVERIFIED",
+      "claim": "IUPAC 1993 \u672f\u8bed\u6807\u51c6\uff1aD \u4e3a\u4e24\u76f8\u603b\u5206\u6790\u6d53\u5ea6\u6bd4\uff0cKD \u6307\u5b9a\u7269\u79cd",
+      "grade": "STANDARD",
+      "limitation": "\u4ec5\u6761\u76ee\u5728\u5e93\uff1b\u7b26\u53f7\u4e0e\u5b9a\u4e49\u9700\u56de\u539f\u6587",
+      "verified_date": "\u5f85\u590d\u6838"
+    },
+    {
+      "id": "R02",
+      "level": "UNVERIFIED",
+      "claim": "Wilson et al. 2014 \u7efc\u8ff0\uff1a\u5546\u4e1a\u8403\u53d6\u5242\u7684\u9633\u79bb\u5b50/\u9634\u79bb\u5b50/\u76d0\u8f6c\u79fb\u673a\u5236\uff0c\u5185\u5916\u914d\u4f4d\u5c42\u5206\u5c42",
+      "grade": "AUTHOR_INTERPRETATION",
+      "limitation": "\u7efc\u8ff0\uff0c\u975e\u5355\u4e00\u5b9e\u9a8c\uff1b\u7ed3\u8bba\u4e3a\u9886\u57df\u5171\u8bc6\u6027\u63cf\u8ff0",
+      "verified_date": "\u5f85\u590d\u6838"
+    },
+    {
+      "id": "R03",
+      "level": "UNVERIFIED",
+      "claim": "Xie et al. 2014\uff1a\u7a00\u571f\u6eb6\u5242\u8403\u53d6\u5de5\u4e1a\u80cc\u666f\u4e0e\u9178\u6027\u6709\u673a\u78f7\u4f53\u7cfb\u6279\u5224\u6027\u7efc\u8ff0",
+      "grade": "AUTHOR_INTERPRETATION",
+      "limitation": "\u7efc\u8ff0\uff1b\u5177\u4f53\u6761\u4ef6\u9700\u56de\u539f\u6587",
+      "verified_date": "\u5f85\u590d\u6838"
+    },
+    {
+      "id": "R04",
+      "level": "UNVERIFIED",
+      "claim": "\u4e8c\u805a\u89e3\u79bb\u3001\u9178\u7535\u79bb\u4e0e\u914d\u4f4d\u5747\u53ef\u80fd\u91cd\u8981\uff08\u91cf\u5b50\u5316\u5b66\uff0cJPCA 2017\uff09",
+      "grade": "COMPUTATIONAL",
+      "limitation": "\u4ec5\u9650\u8bba\u6587\u6a21\u578b\u4f53\u7cfb\uff0c\u672a\u590d\u7b97",
+      "verified_date": "\u5f85\u590d\u6838"
+    },
+    {
+      "id": "R05",
+      "level": "UNVERIFIED",
+      "claim": "\u4e09\u7c7b\u8403\u53d6\u5242\u7684\u6784\u578b\u91c7\u6837\u5f71\u54cd\u7a00\u571f\u9009\u62e9\u6027\u9884\u6d4b\uff08JACS Au 2025\uff09",
+      "grade": "COMPUTATIONAL",
+      "limitation": "\u9650\u8bba\u6587\u4f53\u7cfb\uff1bC005 \u672a\u590d\u7b97",
+      "verified_date": "\u5f85\u590d\u6838"
+    },
+    {
+      "id": "R06",
+      "level": "ABSTRACT_ONLY",
+      "claim": "Liu et al., JACS Au 2022, 2(6):1428\u20131434\uff1a\u7a00\u571f logD \u539f\u59cb\u6d4b\u91cf\u4e0e ML \u5efa\u6a21\u3001\u542b\u65b0\u914d\u4f53\u5b9e\u9a8c",
+      "grade": "AUTHOR_REPORTED",
+      "limitation": "\u672c\u8f6e\u4ec5 Crossref \u5143\u6570\u636e\uff082022-06-15 \u5728\u7ebf / 2022-06-27 \u5370\u5237\uff0cv2 i6\uff0c43 \u6761\u53c2\u8003\u6587\u732e\uff0c\u88ab\u5f15 78\uff09\uff1b\u539f\u6587\u5168\u6587\u672c\u8f6e\u672a\u91cd\u53d6\uff0cMethods/\u7ed3\u679c\u9700\u590d\u6838",
+      "verified_date": "2026-11-28"
+    },
+    {
+      "id": "R07",
+      "level": "FORMAL",
+      "claim": "Krishna Harish, ACS Omega 2026, 11(32):48692\u201348699\uff1a\u4e3b\u52a8\u5b66\u4e60\u5728 1,202 \u6761\u5b9e\u9a8c logD \u4e0a\u7684\u57fa\u51c6\uff0c\u542b\u524d\u77bb\u9a8c\u8bc1",
+      "grade": "AUTHOR_REPORTED",
+      "limitation": "\u89c1\u4e0b\u300c\u6346\u7ed1\u590d\u6838\u4e8c\u300d\uff1b\u539f\u6587\u5168\u6587\u672c\u8f6e\u672a\u91cd\u53d6",
+      "verified_date": "2026-11-28"
+    },
+    {
+      "id": "R08",
+      "level": "UNVERIFIED",
+      "claim": "3,343 \u6570\u636e\u70b9 CatBatch/CatBoost\uff082026\uff09",
+      "grade": "AUTHOR_REPORTED",
+      "limitation": "\u539f\u59cb\u8868\u4e0e\u72ec\u7acb\u6027\u5f85\u786e\u8ba4\uff1bR09 \u6570\u636e\u89c4\u6a21\u540c\u6837\u9700\u5ba1\u8ba1\u539f\u6587",
+      "verified_date": "\u5f85\u590d\u6838"
+    },
+    {
+      "id": "R09",
+      "level": "UNVERIFIED",
+      "claim": "\u6709\u673a\u78f7\u4f53\u7cfb\u6c47\u7f16 >3,500 \u6761\u6d4b\u91cf\u7684\u62a5\u9053\uff08J. Rare Earths 2025\uff09",
+      "grade": "AUTHOR_REPORTED",
+      "limitation": "\u539f\u59cb\u8868\u4e0e\u6b63\u5f0f\u5377\u671f\u987b\u786e\u8ba4",
+      "verified_date": "\u5f85\u590d\u6838"
+    },
+    {
+      "id": "R10",
+      "level": "**ABSTRACT_ONLY**",
+      "claim": "Zhang et al., PCCP 2026, 28(25):15215\u201315221\uff1a**\u914d\u4f53\u4e3a Cyanex 272 \u4e0e D2EHPA \u4e24\u79cd\u6709\u673a\u78f7\u8403\u53d6\u5242**\uff0c\u4e0e Co\u00b2\u207a/Ni\u00b2\u207a \u5728\u6db2\u2013\u6db2\u754c\u9762\u7684\u9996\u5c42\u6c34\u7f6e\u6362\u81ea\u7531\u80fd\u7531 WT-MetaD \u7ed9\u51fa",
+      "grade": "COMPUTATIONAL\uff08\u8f85\u4ee5\u5149\u8c31\u6d4b\u91cf\u4e0e MD\uff09",
+      "limitation": "\u89c1\u4e0b\u300c\u6346\u7ed1\u590d\u6838\u4e00\u300d\uff1b\u4ec5\u9650\u8be5\u4f53\u7cfb\uff0c\u4e0d\u5916\u63a8\u81f3\u5176\u4ed6\u8403\u53d6\u5242\u3002**\u5c42\u7ea7\u7ecf Lead \u590d\u6838\u4e0b\u8c03\uff1a\u51fa\u7248\u65b9\u5168\u6587 403\uff0c\u53ea\u5230\u6458\u8981/\u5143\u6570\u636e\u7ea7\uff0c\u4e0d\u6ee1\u8db3\u672c\u6587\u81ea\u5b9a\u7684 FORMAL \u6807\u51c6\uff08\u5143\u6570\u636e+\u6458\u8981+\u5177\u4f53\u7ed3\u8bba\u987b\u6765\u81ea\u53ef\u6838\u6b63\u6587\uff09**",
+      "verified_date": "2026-11-28"
+    },
+    {
+      "id": "R11",
+      "level": "UNVERIFIED",
+      "claim": "\u9ad8\u901a\u91cf DFT + \u81ea\u52a8\u5b9e\u9a8c + \u81ea\u9002\u5e94\u8bbe\u8ba1\uff0c\u5b9e\u73b0 Nd/Eu/Dy/Ho \u9009\u62e9\u6027\u5206\u79bb\uff08JACS 2026\uff09",
+      "grade": "AUTHOR_REPORTED",
+      "limitation": "\u6c34\u76f8 holdback agent \u4e0e D2EHPA \u8054\u5408\uff1bC007 \u9700\u6838\u5177\u4f53\u6761\u4ef6",
+      "verified_date": "\u5f85\u590d\u6838"
+    },
+    {
+      "id": "R12",
+      "level": "UNVERIFIED",
+      "claim": "Shannon 1976 \u4fee\u6b63\u6709\u6548\u79bb\u5b50\u534a\u5f84",
+      "grade": "STANDARD",
+      "limitation": "\u5f15\u7528\u987b\u6ce8\u4ef7\u6001\u3001\u914d\u4f4d\u6570\u3001\u81ea\u65cb\u4e0e\u534a\u5f84\u5b9a\u4e49",
+      "verified_date": "\u5f85\u590d\u6838"
+    },
+    {
+      "id": "R13",
+      "level": "UNVERIFIED",
+      "claim": "GFN2-xTB \u534a\u7ecf\u9a8c\u7d27\u675f\u7f1a\u65b9\u6cd5\uff08JCTC 2019\uff09",
+      "grade": "COMPUTATIONAL",
+      "limitation": "\u7528\u4e8e\u5019\u9009\u6784\u578b\u9884\u7b5b\uff0c\u4e0d\u4fdd\u8bc1\u91d1\u5c5e\u9009\u62e9\u6027\u7cbe\u5ea6",
+      "verified_date": "\u5f85\u590d\u6838"
+    },
+    {
+      "id": "R14",
+      "level": "UNVERIFIED",
+      "claim": "tmQM\uff1a86k \u8fc7\u6e21\u91d1\u5c5e\u914d\u5408\u7269\u7684\u91cf\u5b50\u51e0\u4f55\u4e0e\u6027\u8d28\uff08JCIM 2020\uff09",
+      "grade": "DATASET_METADATA",
+      "limitation": "\u8f85\u52a9\u96c6\uff0c\u975e\u6db2\u2013\u6db2\u8403\u53d6\u5b9e\u9a8c\u96c6",
+      "verified_date": "\u5f85\u590d\u6838"
+    },
+    {
+      "id": "R15",
+      "level": "UNVERIFIED",
+      "claim": "AqSolDB\uff1a9,982 \u4e2a\u6709\u673a\u5316\u5408\u7269\u6c34\u6eb6\u89e3\u5ea6\u4e0e 2D \u63cf\u8ff0\u7b26\uff082019\uff09",
+      "grade": "DATASET_METADATA",
+      "limitation": "\u975e\u91d1\u5c5e\u8403\u53d6 logD",
+      "verified_date": "\u5f85\u590d\u6838"
+    },
+    {
+      "id": "R16",
+      "level": "UNVERIFIED",
+      "claim": "Wilson & Tasker 2013\uff1a\u5916\u914d\u4f4d\u5c42\u76f8\u4e92\u4f5c\u7528\u589e\u5f3a\u6eb6\u5242\u8403\u53d6\u56de\u6536",
+      "grade": "AUTHOR_INTERPRETATION",
+      "limitation": "\u5355\u4e2a\u91d1\u5c5e\u2013\u914d\u4f53\u952e\u4e0d\u662f\u5168\u8c8c",
+      "verified_date": "\u5f85\u590d\u6838"
+    },
+    {
+      "id": "R17",
+      "level": "UNVERIFIED",
+      "claim": "\u53cc\u7f9f\u9170\u80fa\u4f53\u7cfb\u7b2c\u4e09\u76f8\uff1a\u8403\u53d6\u914d\u4f4d\u5316\u5b66\u3001\u80f6\u4f53\u5316\u5b66\u4e0e\u4e34\u754c\u7406\u8bba\u7efc\u8ff0\uff082026\uff09",
+      "grade": "AUTHOR_INTERPRETATION",
+      "limitation": "\u7efc\u8ff0\u5165\u53e3",
+      "verified_date": "\u5f85\u590d\u6838"
+    },
+    {
+      "id": "R18",
+      "level": "UNVERIFIED",
+      "claim": "tmQM-RDF\uff1a\u8fc7\u6e21\u91d1\u5c5e\u914d\u5408\u7269\u77e5\u8bc6\u56fe\u8c31\uff08JCIM 2026\uff0c~60k \u590d\u5408\u7269\uff09",
+      "grade": "AUTHOR_REPORTED",
+      "limitation": "\u56fe\u8c31\u6807\u7b7e\u4e0d\u7b49\u4e8e\u8403\u53d6\u6027\u80fd",
+      "verified_date": "\u5f85\u590d\u6838"
+    }
+  ],
+  "scihub_pdfs": [
+    {
+      "file": "scihub/10_1016_j_net_2024_103379.pdf",
+      "doi_guess": "10/1016/j/net/2024/103379"
+    },
+    {
+      "file": "scihub/10_1016_j_net_2025_103927.pdf",
+      "doi_guess": "10/1016/j/net/2025/103927"
+    }
+  ],
+  "metrics": {
+    "n_entries": 18,
+    "n_unverified": 17,
+    "n_scihub_pdfs": 2
+  },
+  "test_results": {
+    "status": "PASS",
+    "checks": [
+      "entries_have_id_and_level",
+      "no_fabricated_doi"
+    ]
+  },
+  "limitations": "Index reflects in-repo citation matrix; DOIs must be re-resolved before being reported as formal references. No external network lookup in this run.",
+  "next_action": {
+    "unlocks": [
+      "WP008",
+      "WP011",
+      "WP012",
+      "WP015"
+    ]
+  }
+}

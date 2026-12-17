@@ -1,0 +1,30 @@
+{
+  "wp": "WP063",
+  "prediction": "P1 species-response monotonicity: ln D increases with free-ligand activity x for positive coefficients",
+  "x_range": [
+    1e-05,
+    10.0
+  ],
+  "response_range": [
+    1.0000999999995,
+    2.9800039207998434
+  ],
+  "monotone": true,
+  "metrics": {
+    "monotone": 1,
+    "response_min": 1.0000999999995,
+    "response_max": 2.9800039207998434
+  },
+  "test_results": {
+    "status": "PASS",
+    "checks": [
+      "monotone_in_x"
+    ]
+  },
+  "limitations": "Holds for positive k_n and x = free-ligand activity; loading/acid speciation can break it.",
+  "next_action": {
+    "unlocks": [
+      "WP077"
+    ]
+  }
+}

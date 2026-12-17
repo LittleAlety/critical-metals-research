@@ -1,0 +1,46 @@
+{
+  "wp": "WP072",
+  "n_metals": 3,
+  "p": 6,
+  "n_obs": 3,
+  "rank": 3,
+  "nullity": 3,
+  "theta_true": [
+    1.0,
+    2.0,
+    1.5,
+    0.5,
+    2.5,
+    1.0
+  ],
+  "theta_lstsq_minnorm": [
+    -0.5720729722568081,
+    1.317246698023323,
+    0.05628183097143434,
+    -0.1295937050012353,
+    0.030456244536797183,
+    -0.07012809465901053
+  ],
+  "parameter_recovery_error_inf": 2.469543755463203,
+  "prediction_error_on_design": 0.008109302638355626,
+  "structural_resolution": "With one design point the Jacobian rank is n_metals = p/2: parameters are not recoverable, but the prediction on the design is exact in the noiseless limit.",
+  "metrics": {
+    "rank": 3,
+    "p": 6,
+    "param_error_inf": 2.469543755463203,
+    "prediction_error": 0.008109302638355626
+  },
+  "test_results": {
+    "status": "PASS",
+    "checks": [
+      "rank_equals_half_parameters",
+      "parameter_recovery_fails"
+    ]
+  },
+  "limitations": "Synthetic only; no statistical interval calibration; linear model.",
+  "next_action": {
+    "unlocks": [
+      "WP076"
+    ]
+  }
+}

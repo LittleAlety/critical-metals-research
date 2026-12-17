@@ -1,0 +1,1 @@
+Only the LI/LII pair is in this DB; other extractants are not yet structure-certified.

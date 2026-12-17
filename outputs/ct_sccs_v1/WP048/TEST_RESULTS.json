@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "checks": [
+    "estimable_sum_identifiable",
+    "individual_not_identifiable"
+  ]
+}

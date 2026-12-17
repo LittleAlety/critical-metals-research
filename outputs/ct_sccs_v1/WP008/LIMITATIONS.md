@@ -1,0 +1,1 @@
+Counts are from existing transcriptions; original paper tables not re-retrieved in this run. Stamberga D is log10 D; Mowafy D is linear.
