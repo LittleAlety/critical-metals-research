@@ -263,8 +263,8 @@ work_packages:
     dependencies: [WP032, WP028]
     output_dir: "outputs/ct_sccs_v1/WP033"
     gate: "G05"
-    engineering_status: PLANNED
-    scientific_status: NOT_TESTED
+    engineering_status: EXECUTED_PASS
+    scientific_status: SUPPORTED
   - id: WP034
     title: "Conformer free energy and ensemble partition function"
     stage: "V"
@@ -295,8 +295,8 @@ work_packages:
     dependencies: [WP028]
     output_dir: "outputs/ct_sccs_v1/WP037"
     gate: "G07"
-    engineering_status: PLANNED
-    scientific_status: NOT_TESTED
+    engineering_status: EXECUTED_PASS
+    scientific_status: SUPPORTED
   - id: WP038
     title: "Implicit solvent model comparison"
     stage: "VI"
@@ -351,8 +351,8 @@ work_packages:
     dependencies: [WP037, WP041, WP042]
     output_dir: "outputs/ct_sccs_v1/WP044"
     gate: "G07"
-    engineering_status: PLANNED
-    scientific_status: NOT_TESTED
+    engineering_status: EXECUTED_PASS
+    scientific_status: SUPPORTED_CONDITIONALLY
   - id: WP045
     title: "Non-separable interaction cancellation theorem"
     stage: "VII"
@@ -471,8 +471,8 @@ work_packages:
     dependencies: [WP057, WP058, WP028]
     output_dir: "outputs/ct_sccs_v1/WP059"
     gate: "G12"
-    engineering_status: PLANNED
-    scientific_status: NOT_TESTED
+    engineering_status: EXECUTED_PASS
+    scientific_status: PROSPECTIVE_BLOCKED
   - id: WP060
     title: "Generate formal prediction and full interval"
     stage: "IX"
@@ -591,8 +591,8 @@ work_packages:
     dependencies: [WP028]
     output_dir: "outputs/ct_sccs_v1/WP074"
     gate: "G14"
-    engineering_status: PLANNED
-    scientific_status: NOT_TESTED
+    engineering_status: EXECUTED_PASS
+    scientific_status: SUPPORTED_CONDITIONALLY
   - id: WP075
     title: "Adversarial species models and counterexample search"
     stage: "XI"

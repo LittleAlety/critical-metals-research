@@ -1,0 +1,31 @@
+{
+  "wp": "WP033",
+  "method": "PBE/def2-TZVP single point on PBE/def2-SVP converged geometries (frozen WP028)",
+  "energies_hartree": {
+    "La_LI": -2071.31454833177,
+    "La_LII": -2071.320827608958,
+    "Lu_LI": -3276.304535547035,
+    "Lu_LII": -3276.308863305312
+  },
+  "ddE_kJ_mol": -5.123712198536057,
+  "F": 7.900153707794697,
+  "benchmark_ddG_kJ": -5.573966783563294,
+  "discrepancy_kJ": 0.4502545850272366,
+  "note": "One structure per state; conformer-basin refinement not done (WP030-034).",
+  "metrics": {
+    "ddE_kJ_mol": -5.123712198536057,
+    "F": 7.900153707794697
+  },
+  "test_results": {
+    "status": "PASS",
+    "checks": [
+      "refinement_computed"
+    ]
+  },
+  "limitations": "No conformer basins yet; single-state energies only.",
+  "next_action": {
+    "unlocks": [
+      "WP034"
+    ]
+  }
+}

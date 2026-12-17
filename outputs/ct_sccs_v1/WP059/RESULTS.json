@@ -1,0 +1,27 @@
+{
+  "wp": "WP059",
+  "status": "PROSPECTIVE_BLOCKED",
+  "reason": "WP057 found no eligible unseen isomer target and WP058 has no seal; per the U404 P6 protocol there is nothing to freeze a prediction for.",
+  "protocol_ready": {
+    "frozen_method": "WP028 production method (gas-phase single point/freq)",
+    "prediction_format": "F_pred with interval; baseline F=1 and fixed 2D comparator",
+    "acceptance": "pre-registered G13 checks (U404 protocol)"
+  },
+  "note": "Frozen protocol is not to be called a prediction without WP057/WP058.",
+  "metrics": {
+    "sealed_targets": 0
+  },
+  "test_results": {
+    "status": "PASS",
+    "checks": [
+      "no_fabricated_prediction"
+    ]
+  },
+  "limitations": "Blocked until an unseen target exists.",
+  "next_action": {
+    "status": "PROSPECTIVE_BLOCKED",
+    "unlocks": [
+      "WP060"
+    ]
+  }
+}

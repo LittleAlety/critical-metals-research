@@ -1,0 +1,1 @@
+Only the algebraic identity closes exactly; the physical solution cycle is NOT closed because solvation/speciation legs are missing.

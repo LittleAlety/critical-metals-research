@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "checks": [
+    "method_replacement_tested",
+    "sign_flip_reported"
+  ]
+}

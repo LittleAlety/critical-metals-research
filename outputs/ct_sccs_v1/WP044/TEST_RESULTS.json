@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "checks": [
+    "algebraic_round_trip_closure"
+  ]
+}

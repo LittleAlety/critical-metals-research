@@ -1,0 +1,1 @@
+No conformer basins yet; single-state energies only.

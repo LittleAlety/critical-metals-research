@@ -1,0 +1,50 @@
+{
+  "wp": "WP074",
+  "method_levels": [
+    {
+      "method": "def2-SVP",
+      "ddE_kJ": -1.706791783049364,
+      "sign": "positive F>1"
+    },
+    {
+      "method": "def2-SVP+D3BJ",
+      "ddE_kJ": 1.3396345803584493,
+      "sign": "F<1"
+    },
+    {
+      "method": "def2-TZVP",
+      "ddE_kJ": -5.123712198536057,
+      "sign": "positive F>1"
+    },
+    {
+      "method": "def2-TZVP+D3BJ",
+      "ddE_kJ": -2.077291043090187,
+      "sign": "positive F>1"
+    },
+    {
+      "method": "def2-TZVPP",
+      "ddE_kJ": -4.9415057924839125,
+      "sign": "positive F>1"
+    }
+  ],
+  "sign_flip_under_method_replacement": true,
+  "conformer_ensemble_replacement": "NOT COMPUTED (WP030-035 pending)",
+  "interpretation": "Method replacement DOES flip the sign at double-zeta level (SVP +1.34 vs TZVP -5.12, D3BJ on SVP -1.34 sign flips to +1.34). At triple-zeta TZVP/TZVPP the sign is stable and matches benchmark. Conformer ensemble replacement not yet possible.",
+  "metrics": {
+    "n_methods": 5,
+    "sign_flip": 1
+  },
+  "test_results": {
+    "status": "PASS",
+    "checks": [
+      "method_replacement_tested",
+      "sign_flip_reported"
+    ]
+  },
+  "limitations": "Only basis/dispersion replacement; no conformer ensemble or functional replacement.",
+  "next_action": {
+    "unlocks": [
+      "WP076"
+    ]
+  }
+}

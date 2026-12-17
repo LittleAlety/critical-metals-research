@@ -1,0 +1,24 @@
+{
+  "wp": "WP037",
+  "standard_states": {
+    "gas": "ideal gas 1 atm at 298.15 K (ORCA default)",
+    "solution": "1 M standard state; conversion between gas 1 atm and 1 M: RT ln(RT/p0) at 298.15 K = 7.95 kJ/mol per species (for the net stoichiometric change of the double ratio, same number of species on both sides -> cancels in ddG)"
+  },
+  "ddG_standard_state_note": "The 2x2 double difference compares species count equal on both sides (both states have same stoichiometry), so standard-state translation terms cancel. Chemical potential of solvent not yet included.",
+  "conditional_vs_standard": "conditional constants (K) are not standard-state formation constants; activity coefficients unknown (U386).",
+  "metrics": {
+    "n_terms": 2
+  },
+  "test_results": {
+    "status": "PASS",
+    "checks": [
+      "conversion_documented"
+    ]
+  },
+  "limitations": "No activity coefficients; solution standard state not quantified.",
+  "next_action": {
+    "unlocks": [
+      "WP044"
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+No activity coefficients; solution standard state not quantified.

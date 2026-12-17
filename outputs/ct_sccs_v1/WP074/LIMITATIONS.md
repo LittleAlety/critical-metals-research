@@ -1,0 +1,1 @@
+Only basis/dispersion replacement; no conformer ensemble or functional replacement.
