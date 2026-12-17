@@ -66,11 +66,16 @@ Scientific status highlights:
 
 ## 5. HPC
 
-- Job 5173006 `opt_La_LI` RUNNING on n0334, ~5.5h elapsed at 23:31.
-  Optimization cycle ~199 (converging, gradients ~1e-5).
+- **5173006 `opt_La_LI` TERMINATED NORMALLY but NOT CONVERGED** (6h49m, 252
+  cycles, "reached the maximum number of iterations"; last cycle RMS grad
+  1.27e-4, MAX gradient 9.24e-4, MAX step 0.055 — near but not converged).
+  Last geometry in `~/project/u405_v9/La_LI.xyz` (E -2069.049794990608).
+- **5182892 `opt_La_LI_r2` SUBMITTED** (2026-12-18 00:58) restarting Opt from the
+  last geometry with `%geom MaxIter 200`; sbatch+inp in
+  `calculations/ct_sccs_v1/WP032/`. PENDING at last check.
 - Completed: 5172808 u405_v8_sp (four single points).
 - Bridge: `E:/软件/超算连接/hpc/hpc.ps1`.
-- Background sleep-monitor job `j-r4c0vb` sleeps 3h then checks queue.
+- Background sleep job `j-r4c0vb` (3h) and HPC monitor `j-7m90oo` running.
 
 ## 6. Blockers
 

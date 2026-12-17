@@ -27,4 +27,6 @@ prediction gates.
 | date | job name | job id | state | result |
 |---|---|---|---|---|
 | 2026-12-17 | u405_v8 four-state single point | 5172808 | COMPLETED | 4 energies, ORCA NORMALLY |
-| 2026-12-17 | opt_La_LI (v9) | 5173006 | RUNNING (checked 21:04) | see next check |
+| 2026-12-17 | opt_La_LI (v9) | 5173006 | TERMINATED NORMALLY, NOT CONVERGED | max cycles 252, 6h49m, gradients ~1e-3 |
+| 2026-12-18 | opt_La_LI_r2 (restart) | 5182892 | SUBMITTED PENDING | started 00:58, MaxIter 200 from last geometry |
+

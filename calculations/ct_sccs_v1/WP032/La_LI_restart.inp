@@ -1,0 +1,7 @@
+! PBE def2-SVP def2/J RIJCOSX TightSCF Opt
+%pal nprocs 8 end
+%maxcore 1800
+%geom
+  MaxIter 200
+end
+* xyzfile 0 1 La_LI.xyz
