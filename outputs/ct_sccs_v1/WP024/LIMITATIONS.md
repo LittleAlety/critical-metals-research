@@ -1,0 +1,1 @@
+Geometry validation cannot be performed until data exist.

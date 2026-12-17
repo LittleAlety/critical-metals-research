@@ -1,0 +1,1 @@
+Stoichiometry is not unique; U382 records different n for different metals. Production must fix one n.

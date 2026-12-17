@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "checks": [
+    "reversal_descriptive_only"
+  ]
+}

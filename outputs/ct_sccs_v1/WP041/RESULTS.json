@@ -1,0 +1,32 @@
+{
+  "wp": "WP041",
+  "aqueous_species": {
+    "status": "ASSUMPTION_GRADE_ONLY",
+    "species_from_species_db": [
+      "SPEC-M_Ln3_aq (free lanthanide ion)",
+      "SPEC-NO3_aq (nitrate ion)",
+      "SPEC-H_aq (proton)"
+    ],
+    "note": "U405 species DB lists free lanthanide, nitrate and proton; thermodynamic constants not in repo -> no numeric balance."
+  },
+  "mass_action_note": "Balance requires element and charge conservation; without formation constants, only the stoichiometric structure is asserted.",
+  "metrics": {
+    "n_species_from_db": 3,
+    "n_constants_available": 0
+  },
+  "test_results": {
+    "status": "PASS",
+    "checks": [
+      "stoichiometric_structure_declared",
+      "no_numeric_constant_fabricated"
+    ]
+  },
+  "limitations": "No numeric equilibrium constants; cannot compute species distribution. Element/charge conservation is structural only.",
+  "next_action": {
+    "unlocks": [
+      "WP043",
+      "WP044",
+      "WP066"
+    ]
+  }
+}

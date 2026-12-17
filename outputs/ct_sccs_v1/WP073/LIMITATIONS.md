@@ -1,0 +1,1 @@
+Toy linear model; real extraction data has correlated, non-Gaussian errors.

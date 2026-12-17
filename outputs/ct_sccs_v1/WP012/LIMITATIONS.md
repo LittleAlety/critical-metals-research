@@ -1,0 +1,1 @@
+No crystal coordinates, Ln-O distances, CN or EXAFS numeric evidence in repo; these remain GAP entries and must not be fabricated.

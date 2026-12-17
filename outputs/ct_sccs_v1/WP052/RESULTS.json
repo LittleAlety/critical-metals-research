@@ -1,0 +1,62 @@
+{
+  "wp": "WP052",
+  "features": [
+    {
+      "feature": "metal_atomic_number",
+      "source": "WP016 registry",
+      "leakage": false,
+      "available_at_prediction": true
+    },
+    {
+      "feature": "metal_4f_count",
+      "source": "WP016",
+      "leakage": false,
+      "available_at_prediction": true
+    },
+    {
+      "feature": "metal_multiplicity",
+      "source": "WP016",
+      "leakage": false,
+      "available_at_prediction": true
+    },
+    {
+      "feature": "ligand_formula_atoms",
+      "source": "WP015 RDKit",
+      "leakage": false,
+      "available_at_prediction": true
+    },
+    {
+      "feature": "target_D",
+      "source": "D measurement",
+      "leakage": true,
+      "available_at_prediction": false
+    },
+    {
+      "feature": "target_F",
+      "source": "derived from target D",
+      "leakage": true,
+      "available_at_prediction": false
+    }
+  ],
+  "leaky_features_excluded": [
+    "target_D",
+    "target_F"
+  ],
+  "rule": "features derived from target D or selectivity are never predictors",
+  "metrics": {
+    "n_features": 6,
+    "n_leaky_excluded": 2
+  },
+  "test_results": {
+    "status": "PASS",
+    "checks": [
+      "leaky_features_identified_and_excluded"
+    ]
+  },
+  "limitations": "Only a small feature set is available in-repo; physics features beyond element identity require WP024 geometry data.",
+  "next_action": {
+    "unlocks": [
+      "WP053"
+    ]
+  }
+}

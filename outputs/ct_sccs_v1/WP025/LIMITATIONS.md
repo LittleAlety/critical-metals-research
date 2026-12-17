@@ -1,0 +1,1 @@
+No solvation, no thermal correction, no ensemble, ASSUMPTION geometry, single structure per state. The sign of the discrepancy shows the gas-phase single-point model is not directly comparable to the solution benchmark.

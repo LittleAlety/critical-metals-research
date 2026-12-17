@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "checks": [
+    "four_state_geometry_present",
+    "collision_criteria_documented"
+  ]
+}

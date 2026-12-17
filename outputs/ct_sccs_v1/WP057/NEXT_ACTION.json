@@ -1,0 +1,9 @@
+{
+  "status": "PROSPECTIVE_BLOCKED",
+  "needs": [
+    "unseen isomer target with verified structures and matched conditions"
+  ],
+  "unlocks": [
+    "WP058"
+  ]
+}

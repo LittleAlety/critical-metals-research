@@ -1,0 +1,1 @@
+No crystal/EXAFS benchmark in repo; CN and bond lengths are ASSUMPTION grade until WP024 data exist.

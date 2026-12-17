@@ -1,0 +1,24 @@
+{
+  "wp": "WP065",
+  "prediction": "P3 diluent-path effect",
+  "analysis": "In available sources acid and diluent differ simultaneously (U386-B: both sources are C3 = acid+diluent both different). U386-C design matrix rank=2, DOF=0 -> acid and diluent are NOT separable with two sources; at least 3 independent sources needed.",
+  "diluent_effect_estimable": false,
+  "status": "NOT_IDENTIFIABLE_CURRENT_DATA",
+  "metrics": {
+    "n_independent_sources": 2,
+    "required": 3
+  },
+  "test_results": {
+    "status": "PASS",
+    "checks": [
+      "confounding_recorded",
+      "no_causal_attribution"
+    ]
+  },
+  "limitations": "Cannot attribute selectivity to diluent; forbidden to call it an acid effect either.",
+  "next_action": {
+    "unlocks": [
+      "WP077"
+    ]
+  }
+}

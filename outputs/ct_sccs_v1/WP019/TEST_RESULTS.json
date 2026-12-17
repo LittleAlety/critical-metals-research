@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "checks": [
+    "four_states_present",
+    "same_atom_count",
+    "metal_present"
+  ]
+}

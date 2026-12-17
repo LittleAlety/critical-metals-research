@@ -1,0 +1,23 @@
+{
+  "wp": "WP064",
+  "prediction": "P2 acid-path protection and reversal interval",
+  "derivation": "If D = k0 x^n0 + k1 x^n1 h, then d ln D/d ln h = k1 x^n1 h / D in [0,1] is always positive (monotone in acid) for positive k0,k1; a reversal requires an acid-consuming competing species or loading-dependent coefficients. Under the tested restricted model there is NO reversal interval.",
+  "reversal_interval": null,
+  "status": "NO_REVERSAL_IN_RESTRICTED_MODEL",
+  "metrics": {
+    "model_terms": 2,
+    "reversal_found": 0
+  },
+  "test_results": {
+    "status": "PASS",
+    "checks": [
+      "reversal_condition_checked"
+    ]
+  },
+  "limitations": "Restricted to positive-coefficient single-ligand model; U386 notes acid and diluent are confounded in available sources.",
+  "next_action": {
+    "unlocks": [
+      "WP077"
+    ]
+  }
+}

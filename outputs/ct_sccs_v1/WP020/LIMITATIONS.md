@@ -1,0 +1,1 @@
+All candidates are ASSUMPTION/mechanistic grade; none is a verified equilibrium species.

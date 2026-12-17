@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "checks": [
+    "no_unseen_target_fabricated",
+    "seen_target_excluded"
+  ]
+}

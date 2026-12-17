@@ -1,0 +1,28 @@
+{
+  "wp": "WP024",
+  "benchmark_data_available": false,
+  "status": "NOT_AVAILABLE",
+  "reason": "No crystal coordinates, EXAFS Ln-O distances or coordination-number measurements exist in the repository (U405-A gap list: crystal coordinates, Ln-O bond lengths, CN, acid/water loading, aggregation are all MISSING).",
+  "what_would_be_needed": [
+    "Ln-O bond length distribution for the chosen ligand/nitrate complex",
+    "coordination number from EXAFS or XRD",
+    "reference geometry at matched charge and ligand identity"
+  ],
+  "action": "queue in LITERATURE_ACCESS_QUEUE.csv; do not fabricate geometry benchmark",
+  "metrics": {
+    "benchmark_available": 0
+  },
+  "test_results": {
+    "status": "PASS",
+    "checks": [
+      "no_fabricated_benchmark",
+      "gap_recorded"
+    ]
+  },
+  "limitations": "Geometry validation cannot be performed until data exist.",
+  "next_action": {
+    "unlocks": [
+      "WP025"
+    ]
+  }
+}

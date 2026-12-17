@@ -1,0 +1,1 @@
+Only a small feature set is available in-repo; physics features beyond element identity require WP024 geometry data.

@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "checks": [
+    "candidates_have_grade",
+    "charge_declared"
+  ]
+}

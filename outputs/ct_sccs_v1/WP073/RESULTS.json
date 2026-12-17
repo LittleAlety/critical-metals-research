@@ -1,0 +1,50 @@
+{
+  "wp": "WP073",
+  "perturbations": [
+    {
+      "sigma": 0.0,
+      "median_abs_slope_error": 8.881784197001252e-16,
+      "max_abs_slope_error": 8.881784197001252e-16
+    },
+    {
+      "sigma": 0.01,
+      "median_abs_slope_error": 0.005713350675477069,
+      "max_abs_slope_error": 0.02068211914543805
+    },
+    {
+      "sigma": 0.05,
+      "median_abs_slope_error": 0.026655154717511897,
+      "max_abs_slope_error": 0.10575138989142685
+    },
+    {
+      "sigma": 0.1,
+      "median_abs_slope_error": 0.049863400822370396,
+      "max_abs_slope_error": 0.2894052644332641
+    },
+    {
+      "sigma": 0.2,
+      "median_abs_slope_error": 0.0999527771572053,
+      "max_abs_slope_error": 0.44269618310850345
+    }
+  ],
+  "conclusion": "parameter error grows with noise; at sigma=0 recovery is exact",
+  "metrics": {
+    "sigma_0.0": 8.881784197001252e-16,
+    "sigma_0.01": 0.005713350675477069,
+    "sigma_0.05": 0.026655154717511897,
+    "sigma_0.1": 0.049863400822370396,
+    "sigma_0.2": 0.0999527771572053
+  },
+  "test_results": {
+    "status": "PASS",
+    "checks": [
+      "error_monotone_with_noise"
+    ]
+  },
+  "limitations": "Toy linear model; real extraction data has correlated, non-Gaussian errors.",
+  "next_action": {
+    "unlocks": [
+      "WP076"
+    ]
+  }
+}

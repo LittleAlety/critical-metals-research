@@ -1,0 +1,38 @@
+{
+  "wp": "WP025",
+  "method": "PBE/def2-SVP/RIJCOSX/TightSCF, gas phase, ORCA 6.1.1",
+  "energies_hartree": {
+    "La_LI": -2068.887076326459,
+    "La_LII": -2068.781818369008,
+    "Lu_LI": -3273.775282787936,
+    "Lu_LII": -3273.746096721792
+  },
+  "ddE_hartree": 0.07607189130703773,
+  "ddE_kJ_mol": 199.7267232011817,
+  "F_computed_gas": 1.0218613138333612e-35,
+  "F_benchmark_retrospective": 9.473636819886046,
+  "ddG_benchmark_kJ": -5.573966783563294,
+  "discrepancy_kJ": 205.300689984745,
+  "interpretation": "Gas-phase PBE/def2-SVP single-point double difference is +199.7 kJ/mol vs the retrospective benchmark -5.57 kJ/mol: discrepancy ~205 kJ/mol. This is a method/structure/solvation gap, not a prediction; the structures are ASSUMPTION-grade and the calculation is gas-phase.",
+  "metrics": {
+    "ddE_kJ_mol": 199.7267232011817,
+    "F_computed_gas": 1.0218613138333612e-35,
+    "discrepancy_kJ": 205.300689984745
+  },
+  "test_results": {
+    "status": "PASS",
+    "checks": [
+      "ddE_arithmetic_correct",
+      "comparison_reported_with_caveat"
+    ]
+  },
+  "limitations": "No solvation, no thermal correction, no ensemble, ASSUMPTION geometry, single structure per state. The sign of the discrepancy shows the gas-phase single-point model is not directly comparable to the solution benchmark.",
+  "next_action": {
+    "unlocks": [
+      "WP026",
+      "WP027",
+      "WP028",
+      "WP036"
+    ]
+  }
+}

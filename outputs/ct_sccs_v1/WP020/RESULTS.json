@@ -1,0 +1,53 @@
+{
+  "wp": "WP020",
+  "candidates": [
+    {
+      "id": "ML3_NO3_3",
+      "description": "ML3 with 3 bidentate nitrate",
+      "charge": 0,
+      "evidence_grade": "ASSUMPTION",
+      "source": "U405-C v8 construction"
+    },
+    {
+      "id": "ML3_aq",
+      "description": "ML3 with water competition",
+      "charge": 0,
+      "evidence_grade": "ASSUMPTION",
+      "source": "generic aquo competition"
+    },
+    {
+      "id": "M_NO3_3",
+      "description": "metal trinitrate without ligand",
+      "charge": 0,
+      "evidence_grade": "ASSUMPTION",
+      "source": "reference species"
+    },
+    {
+      "id": "ML3_HNO3_adduct",
+      "description": "ML3 with HNO3 adduct",
+      "charge": 0,
+      "evidence_grade": "MECHANISTIC_MODEL_NOT_EQUILIBRIUM_SPECIES",
+      "source": "U386 acid-path mechanism"
+    }
+  ],
+  "reaction_balance_note": "U386 has 4 balanced reactions (R1 stoich 3, R4 stoich 2); states must share one n before comparing conditional constants.",
+  "metrics": {
+    "n_candidates": 4
+  },
+  "test_results": {
+    "status": "PASS",
+    "checks": [
+      "candidates_have_grade",
+      "charge_declared"
+    ]
+  },
+  "limitations": "All candidates are ASSUMPTION/mechanistic grade; none is a verified equilibrium species.",
+  "next_action": {
+    "unlocks": [
+      "WP029",
+      "WP039",
+      "WP040",
+      "WP041"
+    ]
+  }
+}

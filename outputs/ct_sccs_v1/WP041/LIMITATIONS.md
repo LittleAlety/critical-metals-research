@@ -1,0 +1,1 @@
+No numeric equilibrium constants; cannot compute species distribution. Element/charge conservation is structural only.

@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "checks": [
+    "every_n_has_evidence_grade",
+    "shared_n_constraint_explicit"
+  ]
+}

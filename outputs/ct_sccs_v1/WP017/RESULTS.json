@@ -1,0 +1,67 @@
+{
+  "wp": "WP017",
+  "stoichiometries": [
+    {
+      "n": 1,
+      "label": "ML",
+      "evidence": "not reported as major species for these DGA extractants",
+      "grade": "ASSUMPTION",
+      "use_in_production": false
+    },
+    {
+      "n": 2,
+      "label": "ML2",
+      "evidence": "U382 reports La-Ce-Pr M:L=1:2; U386 R4 stoich 2",
+      "grade": "SOURCE_SPECIFIC_INFERRED",
+      "use_in_production": true
+    },
+    {
+      "n": 3,
+      "label": "ML3",
+      "evidence": "U382 reports 1:3 for others; U386 R1 stoich 3; U405 species DB has ML3",
+      "grade": "SOURCE_SPECIFIC_INFERRED",
+      "use_in_production": true
+    },
+    {
+      "n": 4,
+      "label": "ML4",
+      "evidence": "no evidence in repo",
+      "grade": "ASSUMPTION",
+      "use_in_production": false
+    }
+  ],
+  "shared_n_constraint": "All four P6 states MUST share one n. If La is ML2 and Lu is ML3, F measures a stoichiometry difference, not selectivity.",
+  "x_terms": [
+    {
+      "n": 2,
+      "label": "ML2",
+      "evidence": "U382 La-Ce-Pr",
+      "use": true
+    },
+    {
+      "n": 3,
+      "label": "ML3",
+      "evidence": "U382 others",
+      "use": true
+    }
+  ],
+  "metrics": {
+    "n_enum": 4,
+    "n_supported": 2
+  },
+  "test_results": {
+    "status": "PASS",
+    "checks": [
+      "every_n_has_evidence_grade",
+      "shared_n_constraint_explicit"
+    ]
+  },
+  "limitations": "Stoichiometry is not unique; U382 records different n for different metals. Production must fix one n.",
+  "next_action": {
+    "unlocks": [
+      "WP019",
+      "WP020",
+      "WP036"
+    ]
+  }
+}

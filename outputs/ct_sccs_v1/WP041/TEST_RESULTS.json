@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "checks": [
+    "stoichiometric_structure_declared",
+    "no_numeric_constant_fabricated"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "checks": [
+    "no_fabricated_aggregation_constant"
+  ]
+}

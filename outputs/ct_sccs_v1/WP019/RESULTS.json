@@ -1,0 +1,102 @@
+{
+  "wp": "WP019",
+  "four_states": [
+    {
+      "state": "La_LI",
+      "present": true,
+      "n_atoms": 84,
+      "elements": {
+        "C": 22,
+        "N": 5,
+        "O": 12,
+        "H": 44,
+        "La": 1
+      },
+      "comment": "La-LI n=3 3NO3-bidentate v8 R=2.37 h=0.93",
+      "has_metal": true,
+      "n_nitrate_N": 5,
+      "charge": 0,
+      "multiplicity": 1
+    },
+    {
+      "state": "La_LII",
+      "present": true,
+      "n_atoms": 84,
+      "elements": {
+        "C": 22,
+        "N": 5,
+        "O": 12,
+        "H": 44,
+        "La": 1
+      },
+      "comment": "La-LII n=3 3NO3-bidentate v8 R=2.49 h=0.55",
+      "has_metal": true,
+      "n_nitrate_N": 5,
+      "charge": 0,
+      "multiplicity": 1
+    },
+    {
+      "state": "Lu_LI",
+      "present": true,
+      "n_atoms": 84,
+      "elements": {
+        "C": 22,
+        "N": 5,
+        "O": 12,
+        "H": 44,
+        "Lu": 1
+      },
+      "comment": "Lu-LI n=3 3NO3-bidentate v8 R=2.37 h=0.61",
+      "has_metal": true,
+      "n_nitrate_N": 5,
+      "charge": 0,
+      "multiplicity": 1
+    },
+    {
+      "state": "Lu_LII",
+      "present": true,
+      "n_atoms": 84,
+      "elements": {
+        "C": 22,
+        "N": 5,
+        "O": 12,
+        "H": 44,
+        "Lu": 1
+      },
+      "comment": "Lu-LII n=3 3NO3-bidentate v8 R=2.33 h=0.76",
+      "has_metal": true,
+      "n_nitrate_N": 5,
+      "charge": 0,
+      "multiplicity": 1
+    }
+  ],
+  "all_present": true,
+  "same_atom_count": true,
+  "stoichiometry": {
+    "shared_n": 3,
+    "note": "all four states use n=3 per U405-C"
+  },
+  "geometry_grade": "ASSUMPTION",
+  "metrics": {
+    "n_states": 4,
+    "all_present": 1,
+    "same_n_atoms": 1
+  },
+  "test_results": {
+    "status": "PASS",
+    "checks": [
+      "four_states_present",
+      "same_atom_count",
+      "metal_present"
+    ]
+  },
+  "limitations": "Coordinates are the v8 ASSUMPTION-grade construction (metal out of O3 plane, bidentate nitrate); not crystal/EXAFS verified. Geometry derived in external _u405_hpc, copied here.",
+  "next_action": {
+    "unlocks": [
+      "WP020",
+      "WP025",
+      "WP029",
+      "WP036"
+    ]
+  }
+}

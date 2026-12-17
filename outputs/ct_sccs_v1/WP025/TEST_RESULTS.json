@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "checks": [
+    "ddE_arithmetic_correct",
+    "comparison_reported_with_caveat"
+  ]
+}

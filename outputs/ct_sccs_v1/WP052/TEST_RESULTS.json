@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "checks": [
+    "leaky_features_identified_and_excluded"
+  ]
+}

@@ -1,0 +1,1 @@
+Coordinates are the v8 ASSUMPTION-grade construction (metal out of O3 plane, bidentate nitrate); not crystal/EXAFS verified. Geometry derived in external _u405_hpc, copied here.

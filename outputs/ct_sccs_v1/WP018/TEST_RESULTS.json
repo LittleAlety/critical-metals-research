@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "checks": [
+    "templates_documented",
+    "assumptions_flagged"
+  ]
+}

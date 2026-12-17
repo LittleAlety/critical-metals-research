@@ -1,0 +1,43 @@
+{
+  "wp": "WP012",
+  "input": "outputs/u405/species_db/SPECIES_DATABASE.csv",
+  "n_rows": 30,
+  "record_type_counts": {
+    "STOICHIOMETRY_EVIDENCE": 5,
+    "SPECIES": 13,
+    "REACTION": 4,
+    "GAP": 8
+  },
+  "n_species": 13,
+  "n_gaps": 8,
+  "gap_ids": [
+    "GAP-NO-CRYSTAL",
+    "GAP-NO-BONDLEN",
+    "GAP-NO-COORDNUM",
+    "GAP-NO-MIXED",
+    "GAP-NO-ACIDLOAD",
+    "GAP-NO-WATER",
+    "GAP-NO-AGG",
+    "GAP-NO-LN-DFT"
+  ],
+  "evidence_note": "Species entries carry evidence grades; crystal/EXAFS/numeric Ln-O data are NOT present in repo (U405-A gap list).",
+  "metrics": {
+    "n_rows": 30,
+    "n_species": 13,
+    "n_gaps": 8
+  },
+  "test_results": {
+    "status": "PASS",
+    "checks": [
+      "species_db_parsed",
+      "gaps_recorded"
+    ]
+  },
+  "limitations": "No crystal coordinates, Ln-O distances, CN or EXAFS numeric evidence in repo; these remain GAP entries and must not be fabricated.",
+  "next_action": {
+    "unlocks": [
+      "WP017",
+      "WP024"
+    ]
+  }
+}

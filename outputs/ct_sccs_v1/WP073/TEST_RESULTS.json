@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "checks": [
+    "error_monotone_with_noise"
+  ]
+}

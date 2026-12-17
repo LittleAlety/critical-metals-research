@@ -95,8 +95,8 @@ work_packages:
     dependencies: [WP007]
     output_dir: "outputs/ct_sccs_v1/WP012"
     gate: "G01"
-    engineering_status: PLANNED
-    scientific_status: NOT_TESTED
+    engineering_status: EXECUTED_PASS
+    scientific_status: SUPPORTED
   - id: WP013
     title: "Experimental error, digitization error and data-quality grade"
     stage: "II"
@@ -135,32 +135,32 @@ work_packages:
     dependencies: [WP012, WP015, WP016]
     output_dir: "outputs/ct_sccs_v1/WP017"
     gate: "G02"
-    engineering_status: PLANNED
-    scientific_status: NOT_TESTED
+    engineering_status: EXECUTED_PASS
+    scientific_status: SUPPORTED
   - id: WP018
     title: "Polydentate ligand coordination-geometry templates"
     stage: "III"
     dependencies: [WP015]
     output_dir: "outputs/ct_sccs_v1/WP018"
     gate: "G02"
-    engineering_status: PLANNED
-    scientific_status: NOT_TESTED
+    engineering_status: EXECUTED_PASS
+    scientific_status: SUPPORTED
   - id: WP019
     title: "LI/LII x La/Lu four-state initial complexes"
     stage: "III"
     dependencies: [WP016, WP017, WP018]
     output_dir: "outputs/ct_sccs_v1/WP019"
     gate: "G03"
-    engineering_status: PLANNED
-    scientific_status: NOT_TESTED
+    engineering_status: EXECUTED_PASS
+    scientific_status: SUPPORTED
   - id: WP020
     title: "Nitrate, water and competing-coordination candidate species"
     stage: "III"
     dependencies: [WP017, WP019]
     output_dir: "outputs/ct_sccs_v1/WP020"
     gate: "G03"
-    engineering_status: PLANNED
-    scientific_status: NOT_TESTED
+    engineering_status: EXECUTED_PASS
+    scientific_status: SUPPORTED
   - id: WP021
     title: "Audit ORCA, xTB, CREST, MD software capability"
     stage: "IV"
@@ -191,16 +191,16 @@ work_packages:
     dependencies: [WP018, WP012]
     output_dir: "outputs/ct_sccs_v1/WP024"
     gate: "G04"
-    engineering_status: PLANNED
-    scientific_status: NOT_TESTED
+    engineering_status: EXECUTED_PASS
+    scientific_status: INCONCLUSIVE
   - id: WP025
     title: "Coordination relative energy and double-difference method benchmark"
     stage: "IV"
     dependencies: [WP019, WP022, WP024]
     output_dir: "outputs/ct_sccs_v1/WP025"
     gate: "G04"
-    engineering_status: PLANNED
-    scientific_status: NOT_TESTED
+    engineering_status: EXECUTED_PASS
+    scientific_status: INCONCLUSIVE
   - id: WP026
     title: "Basis set, BSSE, dispersion and numerical sensitivity"
     stage: "IV"
@@ -231,8 +231,8 @@ work_packages:
     dependencies: [WP019, WP020]
     output_dir: "outputs/ct_sccs_v1/WP029"
     gate: "G03"
-    engineering_status: PLANNED
-    scientific_status: NOT_TESTED
+    engineering_status: EXECUTED_PASS
+    scientific_status: SUPPORTED
   - id: WP030
     title: "Multi-seed, multi-start conformer search"
     stage: "V"
@@ -319,16 +319,16 @@ work_packages:
     dependencies: [WP020]
     output_dir: "outputs/ct_sccs_v1/WP040"
     gate: "G07"
-    engineering_status: PLANNED
-    scientific_status: NOT_TESTED
+    engineering_status: EXECUTED_PASS
+    scientific_status: INCONCLUSIVE
   - id: WP041
     title: "Aqueous-phase competing-species equilibrium"
     stage: "VI"
     dependencies: [WP020]
     output_dir: "outputs/ct_sccs_v1/WP041"
     gate: "G07"
-    engineering_status: PLANNED
-    scientific_status: NOT_TESTED
+    engineering_status: EXECUTED_PASS
+    scientific_status: INCONCLUSIVE
   - id: WP042
     title: "Organic-phase multi-species equilibrium"
     stage: "VI"
@@ -415,8 +415,8 @@ work_packages:
     dependencies: [WP051, WP015]
     output_dir: "outputs/ct_sccs_v1/WP052"
     gate: "G11"
-    engineering_status: PLANNED
-    scientific_status: NOT_TESTED
+    engineering_status: EXECUTED_PASS
+    scientific_status: SUPPORTED
   - id: WP053
     title: "Low-rank interaction, Ridge and hierarchical models"
     stage: "VIII"
@@ -455,16 +455,16 @@ work_packages:
     dependencies: [WP011, WP014]
     output_dir: "outputs/ct_sccs_v1/WP057"
     gate: "G12"
-    engineering_status: PLANNED
-    scientific_status: NOT_TESTED
+    engineering_status: EXECUTED_PASS
+    scientific_status: PROSPECTIVE_BLOCKED
   - id: WP058
     title: "Independent answer sealing and access isolation"
     stage: "IX"
     dependencies: [WP057]
     output_dir: "outputs/ct_sccs_v1/WP058"
     gate: "G12"
-    engineering_status: PLANNED
-    scientific_status: NOT_TESTED
+    engineering_status: EXECUTED_PASS
+    scientific_status: PROSPECTIVE_BLOCKED
   - id: WP059
     title: "Freeze prediction protocol, structures, methods and parameters"
     stage: "IX"
@@ -511,16 +511,16 @@ work_packages:
     dependencies: [WP047]
     output_dir: "outputs/ct_sccs_v1/WP064"
     gate: "G15"
-    engineering_status: PLANNED
-    scientific_status: NOT_TESTED
+    engineering_status: EXECUTED_PASS
+    scientific_status: SUPPORTED_CONDITIONALLY
   - id: WP065
     title: "P3 diluent-path effect"
     stage: "X"
     dependencies: [WP047]
     output_dir: "outputs/ct_sccs_v1/WP065"
     gate: "G15"
-    engineering_status: PLANNED
-    scientific_status: NOT_TESTED
+    engineering_status: EXECUTED_PASS
+    scientific_status: NOT_IDENTIFIABLE
   - id: WP066
     title: "P4 acid, water and aggregate physical explanation increment"
     stage: "X"
@@ -535,8 +535,8 @@ work_packages:
     dependencies: [WP046, WP048]
     output_dir: "outputs/ct_sccs_v1/WP067"
     gate: "G15"
-    engineering_status: PLANNED
-    scientific_status: NOT_TESTED
+    engineering_status: EXECUTED_PASS
+    scientific_status: SUPPORTED_CONDITIONALLY
   - id: WP068
     title: "Metal-ligand interaction transferability candidate hypothesis"
     stage: "X"
@@ -583,8 +583,8 @@ work_packages:
     dependencies: [WP051]
     output_dir: "outputs/ct_sccs_v1/WP073"
     gate: "G14"
-    engineering_status: PLANNED
-    scientific_status: NOT_TESTED
+    engineering_status: EXECUTED_PASS
+    scientific_status: SUPPORTED
   - id: WP074
     title: "Electronic-structure method and conformer-ensemble replacement tests"
     stage: "XI"

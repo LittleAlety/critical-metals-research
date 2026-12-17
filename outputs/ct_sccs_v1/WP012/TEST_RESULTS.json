@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "checks": [
+    "species_db_parsed",
+    "gaps_recorded"
+  ]
+}
