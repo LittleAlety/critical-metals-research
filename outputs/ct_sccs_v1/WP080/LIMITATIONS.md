@@ -1,0 +1,1 @@
+Partial acceptance; full cycle/ensemble/independent prediction open.

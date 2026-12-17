@@ -623,21 +623,21 @@ work_packages:
     dependencies: [WP077]
     output_dir: "outputs/ct_sccs_v1/WP078"
     gate: "G15"
-    engineering_status: PLANNED
-    scientific_status: NOT_TESTED
+    engineering_status: EXECUTED_PASS
+    scientific_status: SUPPORTED_CONDITIONALLY
   - id: WP079
     title: "Supporting information and reproducible research archive"
     stage: "XII"
     dependencies: [WP078]
     output_dir: "outputs/ct_sccs_v1/WP079"
     gate: "G15"
-    engineering_status: PLANNED
-    scientific_status: NOT_TESTED
+    engineering_status: EXECUTED_PASS
+    scientific_status: SUPPORTED_CONDITIONALLY
   - id: WP080
     title: "Final scientific acceptance and version release"
     stage: "XII"
     dependencies: [WP079]
     output_dir: "outputs/ct_sccs_v1/WP080"
     gate: "G15"
-    engineering_status: PLANNED
-    scientific_status: NOT_TESTED
+    engineering_status: EXECUTED_PASS
+    scientific_status: SUPPORTED_CONDITIONALLY

@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "checks": [
+    "manifest_hashes_recorded"
+  ]
+}

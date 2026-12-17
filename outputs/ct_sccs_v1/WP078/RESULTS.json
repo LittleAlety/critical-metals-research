@@ -1,0 +1,21 @@
+{
+  "wp": "WP078",
+  "manuscript_draft": "# CT-SCCS v1 manuscript draft (results skeleton)\n\n## Title\nConstraint theory of source-conditioned competitive coordination selectivity\n(CT-SCCS): retrospective evidence and identifiability limits from rare-earth\nsolvent extraction.\n\n## Abstract (draft, results-driven)\nWe formalise the 2x2 selectivity double ratio F and show that pure metal and\npure ligand multiplicative factors cancel exactly (PROVEN). Using PBE/def2-SVP\noptimised four-state complexes and def2-TZVP single points/frequencies we obtain\ngas-phase ddG = -5.12 kJ/mol (TZVP) and -4.82 kJ/mol (Gibbs) versus the\nretrospective Liu LI/LII benchmark -5.57 kJ/mol. Sensitivity analysis shows a\n3.4 kJ/mol spread across basis/dispersion, with a sign flip at double-zeta.\nNo independent unseen target exists, so no predictive claim is made.\n\n## Data and methods\n- In-repo transcriptions: 271 condition-ledger rows (Stamberga 191, Mowafy 80),\n  186 numeric wide-matrix cells.\n- Structures: four-state La/Lu x LI/LII complexes, n=3, 3 bidentate nitrate,\n  ASSUMPTION-grade geometry (U405-C).\n- Electronic structure: ORCA 6.1.1, PBE/def2-SVP opt, PBE/def2-TZVP/TZVPP\n  single points, PBE/def2-SVP harmonic frequencies.\n\n## Results\n| quantity | value |\n|---|---|\n| cancellation theorem max numeric error | 1.1e-13 (2000 cases) |\n| Jacobian rank (1 design point, 3 metals) | 3/6 |\n| ddE def2-SVP (converged opt) | -1.71 kJ/mol |\n| ddE def2-SVP+D3BJ | +1.34 kJ/mol |\n| ddE def2-TZVP | -5.12 kJ/mol |\n| ddE def2-TZVPP | -4.94 kJ/mol |\n| ddG Gibbs (SVP freq) | -4.82 kJ/mol |\n| retrospective benchmark | -5.57 kJ/mol |\n\n## Limitations\nRetrospective; gas phase; one conformer; no solvation; no independent target;\nAUTHOR/ASSUMPTION geometry; D3BJ sign flip; standard-state caveats.\n\n## Data availability\nAll outputs under outputs/ct_sccs_v1/; headers/manifests/SHA256SUMS in repo.\n",
+  "figures_generated": 0,
+  "note": "draft text only; figures/tables are the RESULTS.json files of cited WPs",
+  "metrics": {
+    "manuscript_lines": 42
+  },
+  "test_results": {
+    "status": "PASS",
+    "checks": [
+      "numbers_traceable_to_results_files"
+    ]
+  },
+  "limitations": "Not a polished submission; no independent review.",
+  "next_action": {
+    "unlocks": [
+      "WP079"
+    ]
+  }
+}
