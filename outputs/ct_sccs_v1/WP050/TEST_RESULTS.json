@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "checks": [
+    "components_cite_validated_results"
+  ]
+}

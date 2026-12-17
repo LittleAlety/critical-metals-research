@@ -1,0 +1,14 @@
+{
+  "finding": "under separable model D=a b h the double ratio cancels a,b exactly; an adversarial species model with a metal-ligand coupling in acid term could mimic F changes. Complete search requires species constants not in repo.",
+  "status": "PARTIAL_CANDIDATE_COUNTEREXAMPLE",
+  "metrics": {
+    "counterexamples_found": 0,
+    "search_complete": false
+  },
+  "wp": "WP075",
+  "next_action": {
+    "unlocks": [
+      "WP076"
+    ]
+  }
+}

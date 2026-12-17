@@ -1,0 +1,1 @@
+Integration cites validated components; solution-phase cycle, ensemble, and independent target remain incomplete; not a final theory.

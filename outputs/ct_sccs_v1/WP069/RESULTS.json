@@ -1,0 +1,15 @@
+{
+  "prediction": "near species-switching conditions selectivity changes locally",
+  "finding": "requires species constants (not in repo); candidate only",
+  "status": "CANDIDATE_ONLY",
+  "falsifier": "no local selectivity change where species switches",
+  "metrics": {
+    "species_constants_available": 0
+  },
+  "wp": "WP069",
+  "next_action": {
+    "unlocks": [
+      "WP077"
+    ]
+  }
+}

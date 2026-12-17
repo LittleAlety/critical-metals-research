@@ -399,8 +399,8 @@ work_packages:
     dependencies: [WP045, WP046, WP047, WP048, WP049]
     output_dir: "outputs/ct_sccs_v1/WP050"
     gate: "G15"
-    engineering_status: PLANNED
-    scientific_status: NOT_TESTED
+    engineering_status: EXECUTED_PASS
+    scientific_status: SUPPORTED_CONDITIONALLY
   - id: WP051
     title: "Fixed 2D descriptors and naive baselines"
     stage: "VIII"
@@ -543,24 +543,24 @@ work_packages:
     dependencies: [WP050]
     output_dir: "outputs/ct_sccs_v1/WP068"
     gate: "G15"
-    engineering_status: PLANNED
-    scientific_status: NOT_TESTED
+    engineering_status: EXECUTED_PASS
+    scientific_status: NOT_SUPPORTED
   - id: WP069
     title: "Species switching and local selectivity change candidate hypothesis"
     stage: "X"
     dependencies: [WP050]
     output_dir: "outputs/ct_sccs_v1/WP069"
     gate: "G15"
-    engineering_status: PLANNED
-    scientific_status: NOT_TESTED
+    engineering_status: EXECUTED_PASS
+    scientific_status: INCONCLUSIVE
   - id: WP070
     title: "P9-P12 new candidate hypothesis registration and screening"
     stage: "X"
     dependencies: [WP050]
     output_dir: "outputs/ct_sccs_v1/WP070"
     gate: "G15"
-    engineering_status: PLANNED
-    scientific_status: NOT_TESTED
+    engineering_status: EXECUTED_PASS
+    scientific_status: SUPPORTED_CONDITIONALLY
   - id: WP071
     title: "Source, ligand-family and metal-pair deletion tests"
     stage: "XI"
@@ -599,8 +599,8 @@ work_packages:
     dependencies: [WP050]
     output_dir: "outputs/ct_sccs_v1/WP075"
     gate: "G14"
-    engineering_status: PLANNED
-    scientific_status: NOT_TESTED
+    engineering_status: EXECUTED_PASS
+    scientific_status: INCONCLUSIVE
   - id: WP076
     title: "Independent reproduction and red-team audit"
     stage: "XI"

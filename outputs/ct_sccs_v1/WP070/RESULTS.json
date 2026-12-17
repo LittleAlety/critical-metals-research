@@ -1,0 +1,34 @@
+{
+  "hypotheses": [
+    {
+      "id": "P9",
+      "statement": "nitrate co-extraction modulates selectivity via inner-sphere replacement",
+      "falsifier": "no effect in matched condition"
+    },
+    {
+      "id": "P10",
+      "statement": "ligand isomer geometry (LI/LII) maps to interaction sign",
+      "falsifier": "same sign across isomers"
+    },
+    {
+      "id": "P11",
+      "statement": "water loading predicts acid-path reversal",
+      "falsifier": "no correlation"
+    },
+    {
+      "id": "P12",
+      "statement": "aggregation state correlates with reversal risk",
+      "falsifier": "no correlation"
+    }
+  ],
+  "status": "REGISTERED_SCREENING_PENDING",
+  "metrics": {
+    "n_hypotheses": 4
+  },
+  "wp": "WP070",
+  "next_action": {
+    "unlocks": [
+      "WP077"
+    ]
+  }
+}
