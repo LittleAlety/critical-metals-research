@@ -1,0 +1,529 @@
+{
+  "scope": "EXISTING_REPOSITORY_TRANSCRIPTIONS_ONLY",
+  "units": "ln D",
+  "steps": [
+    {
+      "id": "01",
+      "task": "Strict CSV parsing + parser self-test",
+      "status": "PASS",
+      "result": {
+        "ledger": 271,
+        "wide_rows": 14,
+        "mow": 80,
+        "prior": 5
+      }
+    },
+    {
+      "id": "02",
+      "task": "Original DOI/source grouping (no external-validation claim)",
+      "status": "AUDITED",
+      "result": [
+        {
+          "source": "S1_stamberga2020",
+          "n": 191,
+          "doi": [
+            "10.1021/acs.inorgchem.0c02861"
+          ]
+        },
+        {
+          "source": "S0_mowafy2014",
+          "n": 80,
+          "doi": [
+            "10.1016/j.seppur.2014.03.005"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "task": "Duplicate condition-key screen",
+      "status": "AUDITED",
+      "result": {
+        "duplicate_groups": 0,
+        "replicate_identity_unverified": true
+      }
+    },
+    {
+      "id": "04",
+      "task": "Explicit log10-to-ln conversion and missingness",
+      "status": "AUDITED",
+      "result": {
+        "metals": 14,
+        "ligands": 15,
+        "observed": 186,
+        "missing": 24,
+        "negative_log10": 46
+      }
+    },
+    {
+      "id": "05",
+      "task": "Positive linear D conversion and transcription uniqueness",
+      "status": "AUDITED",
+      "result": {
+        "observed": 80,
+        "invalid": 0,
+        "ligands": 10,
+        "metals": 8
+      }
+    },
+    {
+      "id": "06",
+      "task": "Ledger vs wide matrix numeric reconciliation",
+      "status": "AUDITED",
+      "result": {
+        "matched": 185,
+        "max_abs_lnD": 0,
+        "unmatched": [],
+        "wide_unaccounted": 1
+      }
+    },
+    {
+      "id": "07",
+      "task": "Ledger vs Mowafy transcription numeric reconciliation",
+      "status": "AUDITED",
+      "result": {
+        "matched": 80,
+        "max_abs_lnD": 0,
+        "unmatched": [],
+        "transcription_unaccounted": 0
+      }
+    },
+    {
+      "id": "08",
+      "task": "Censoring direction audit; do not impute",
+      "status": "AUDITED",
+      "result": {
+        "n": 6,
+        "lower_bound_text": 6,
+        "labels": [
+          "RIGHT_CENSORED"
+        ],
+        "numeric_limits_available": 0,
+        "any_numeric_matrix": 1
+      }
+    },
+    {
+      "id": "09",
+      "task": "Critical condition and uncertainty completeness",
+      "status": "AUDITED",
+      "result": [
+        {
+          "source": "S1_stamberga2020",
+          "missing": {
+            "ligand_M": 0,
+            "metal_loading": 0,
+            "phase_ratio": 191,
+            "temperature_C": 0,
+            "acid_loading": 191,
+            "water_loading": 191,
+            "uncertainty": 0,
+            "equilibrium_min": 191
+          }
+        },
+        {
+          "source": "S0_mowafy2014",
+          "missing": {
+            "ligand_M": 0,
+            "metal_loading": 0,
+            "phase_ratio": 0,
+            "temperature_C": 0,
+            "acid_loading": 80,
+            "water_loading": 80,
+            "uncertainty": 80,
+            "equilibrium_min": 80
+          }
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "task": "Within-source condition variation screen",
+      "status": "AUDITED",
+      "result": [
+        {
+          "source": "S1_stamberga2020",
+          "levels": {
+            "ligand_M": [
+              "0.1"
+            ],
+            "metal_loading": [
+              "0.5 mM each Ln"
+            ],
+            "phase_ratio": [
+              "UNKNOWN"
+            ],
+            "temperature_C": [
+              "25"
+            ],
+            "acid_identity": [
+              "HCl"
+            ],
+            "acid_M": [
+              "3.0"
+            ],
+            "diluent": [
+              "Isopar L"
+            ],
+            "modifier": [
+              "30 vol% Exxal 13"
+            ],
+            "contact_min": [
+              "60"
+            ]
+          }
+        },
+        {
+          "source": "S0_mowafy2014",
+          "levels": {
+            "ligand_M": [
+              "0.1"
+            ],
+            "metal_loading": [
+              "5 mM"
+            ],
+            "phase_ratio": [
+              "1:1"
+            ],
+            "temperature_C": [
+              "25 +- 0.5"
+            ],
+            "acid_identity": [
+              "HNO3"
+            ],
+            "acid_M": [
+              "1.5"
+            ],
+            "diluent": [
+              "toluene"
+            ],
+            "modifier": [
+              "none reported"
+            ],
+            "contact_min": [
+              "15"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "task": "Rank-one loading Jacobian / tracer curve eligibility",
+      "status": "BLOCKED",
+      "result": {
+        "reason": "Both audited sources have one nominal feed and LT level per medium; no isolated loading perturbations. Not a test of the theorem.",
+        "eligible": 0
+      }
+    },
+    {
+      "id": "12",
+      "task": "Acid vs diluent independent attribution gate",
+      "status": "BLOCKED",
+      "result": {
+        "condition_blocks": [
+          {
+            "source": "S1_stamberga2020",
+            "acid": [
+              "HCl"
+            ],
+            "diluent": [
+              "Isopar L"
+            ]
+          },
+          {
+            "source": "S0_mowafy2014",
+            "acid": [
+              "HNO3"
+            ],
+            "diluent": [
+              "toluene"
+            ]
+          }
+        ],
+        "reason": "Source, acid, diluent and modifier confounded."
+      }
+    },
+    {
+      "id": "13",
+      "task": "Matched ligand identity intersection and common metal coverage",
+      "status": "AUDITED",
+      "result": {
+        "aliases": [
+          [
+            "DGA_1",
+            "TODGA"
+          ],
+          [
+            "DGA_3",
+            "DMDODGA"
+          ]
+        ],
+        "common_metals": [
+          "La",
+          "Nd",
+          "Sm",
+          "Gd",
+          "Dy",
+          "Er",
+          "Lu"
+        ],
+        "n": 7
+      }
+    },
+    {
+      "id": "14",
+      "task": "All matched double contrasts, shared exponent cancellation diagnostic",
+      "status": "DESCRIPTIVE",
+      "result": {
+        "n": 21,
+        "opposite_sign": 14,
+        "zero": 0,
+        "median_abs_change": 1.6079765628105105,
+        "max_abs_change": 3.2024344992456477
+      }
+    },
+    {
+      "id": "15",
+      "task": "Recompute five historical double contrasts with fixed orientation",
+      "status": "AUDITED",
+      "result": [
+        {
+          "pair": "Nd-Gd",
+          "s": 1.5542449377709806,
+          "w": -1.022411192618682,
+          "old_s": 1.554245,
+          "old_w": -1.022411,
+          "abs_error_s": 6.222901949293203e-8,
+          "abs_error_w": 1.9261868211550848e-7
+        },
+        {
+          "pair": "Sm-Gd",
+          "s": 1.3032631626346292,
+          "w": -0.7464238254588996,
+          "old_s": 1.303263,
+          "old_w": -0.746424,
+          "abs_error_s": 1.626346290972691e-7,
+          "abs_error_w": 1.7454110035064474e-7
+        },
+        {
+          "pair": "Eu-Gd",
+          "missing": true,
+          "abs_error_s": null,
+          "abs_error_w": null
+        },
+        {
+          "pair": "La-Lu",
+          "s": 1.890422361348111,
+          "w": -0.014278671963022682,
+          "old_s": 1.890422,
+          "old_w": -0.014279,
+          "abs_error_s": 3.613481109887573e-7,
+          "abs_error_w": 3.280369773178693e-7
+        },
+        {
+          "pair": "Nd-Dy",
+          "s": 2.2104816892742845,
+          "w": -0.47815843799716795,
+          "old_s": 2.210482,
+          "old_w": -0.478158,
+          "abs_error_s": 3.107257153800447e-7,
+          "abs_error_w": 4.3799716792358723e-7
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "task": "Phase ratio sensitivity and exact common-exponent cancellation",
+      "status": "CONDITIONAL",
+      "result": [
+        {
+          "phi": 0.5,
+          "lambda": 0.13999999999999999,
+          "upper_n3_metal_bound_fraction_assuming_all_metals_extracted": 0.41999999999999993,
+          "common_pool_same_n_double_contrast_correction": 0
+        },
+        {
+          "phi": 1,
+          "lambda": 0.06999999999999999,
+          "upper_n3_metal_bound_fraction_assuming_all_metals_extracted": 0.20999999999999996,
+          "common_pool_same_n_double_contrast_correction": 0
+        },
+        {
+          "phi": 2,
+          "lambda": 0.034999999999999996,
+          "upper_n3_metal_bound_fraction_assuming_all_metals_extracted": 0.10499999999999998,
+          "common_pool_same_n_double_contrast_correction": 0
+        }
+      ]
+    },
+    {
+      "id": "17",
+      "task": "Within-source held-out-cell prediction: Stamberga",
+      "status": "DESCRIPTIVE",
+      "result": {
+        "n": 185,
+        "ligand_mean_RMSE": 2.2241145293094275,
+        "naive_row_col_RMSE": 0.9677365217342768,
+        "rectangle_median_RMSE": 0.6782133035768613,
+        "rectangle_median_MAE": 0.4581086390555967
+      }
+    },
+    {
+      "id": "18",
+      "task": "Within-source held-out-cell prediction: Mowafy",
+      "status": "DESCRIPTIVE",
+      "result": {
+        "n": 80,
+        "ligand_mean_RMSE": 0.7490826964960788,
+        "naive_row_col_RMSE": 0.24505511548120398,
+        "rectangle_median_RMSE": 0.23146464463114194,
+        "rectangle_median_MAE": 0.1762238320054389
+      }
+    },
+    {
+      "id": "19",
+      "task": "Cross-medium conditional contrast transfer with held-out metals (not source-independent validation)",
+      "status": "DESCRIPTIVE",
+      "result": {
+        "stam_to_mow": {
+          "n": 7,
+          "constant_RMSE": 0.3609726776925375,
+          "unit_slope_transfer_RMSE": 1.4022562313750901,
+          "fitted_slope_transfer_RMSE": 0.4012079466931211
+        },
+        "mow_to_stam": {
+          "n": 7,
+          "constant_RMSE": 1.2238588148534133,
+          "unit_slope_transfer_RMSE": 1.4022562313750901,
+          "fitted_slope_transfer_RMSE": 1.3028064529803993
+        }
+      }
+    },
+    {
+      "id": "20",
+      "task": "Mechanistic parameter fit gate and external-validation eligibility",
+      "status": "BLOCKED",
+      "result": {
+        "absolute_k_fit": false,
+        "acid_feedback_fit": false,
+        "independent_validation": false,
+        "reason": "No matched tracer/loading series or absolute acid/free-ligand values in audited panel; two historical sources already used by project."
+      }
+    },
+    {
+      "id": "21",
+      "task": "Quarantine all numeric values conflicting with censoring ledger",
+      "status": "CORRECTED",
+      "result": {
+        "excluded_keys": [
+          "DGA_3|Eu"
+        ],
+        "strict_numeric_stamberga": 185,
+        "all_downstream_analyses_after_exclusion": true
+      }
+    },
+    {
+      "id": "22",
+      "task": "Unit parser correction and five unit regression tests",
+      "status": "PASS",
+      "result": {
+        "tests": 5,
+        "parsed": [
+          {
+            "input": "0.5 mM each Ln",
+            "M": 0.0005,
+            "kind": "PER_METAL"
+          },
+          {
+            "input": "5 mM",
+            "M": 0.005,
+            "kind": "UNSPECIFIED_TOTAL_OR_SINGLE"
+          }
+        ],
+        "legacy_bug": "old parser lowercases M and multiplies by 1e-3 for M and μM; old registry not overwritten"
+      }
+    },
+    {
+      "id": "23",
+      "task": "Historical omega sign/orientation reconciliation",
+      "status": "CORRECTED",
+      "result": {
+        "definition": "Omega=lnD(M,L2)-lnD(M,L1)-lnD(N,L2)+lnD(N,L1)",
+        "eligible": 4,
+        "within_rounding": 4,
+        "excluded": [
+          "Eu-Gd"
+        ],
+        "note": "legacy omega docstring verbal explanation of positive sign is reversed relative to formula; formula retained"
+      }
+    },
+    {
+      "id": "24",
+      "task": "Robustness to deleting one metal from all-pairs reversal summary",
+      "status": "DESCRIPTIVE",
+      "result": [
+        {
+          "removed": "La",
+          "n": 15,
+          "flips": 10
+        },
+        {
+          "removed": "Nd",
+          "n": 15,
+          "flips": 8
+        },
+        {
+          "removed": "Sm",
+          "n": 15,
+          "flips": 8
+        },
+        {
+          "removed": "Gd",
+          "n": 15,
+          "flips": 11
+        },
+        {
+          "removed": "Dy",
+          "n": 15,
+          "flips": 11
+        },
+        {
+          "removed": "Er",
+          "n": 15,
+          "flips": 12
+        },
+        {
+          "removed": "Lu",
+          "n": 15,
+          "flips": 10
+        }
+      ]
+    }
+  ],
+  "input_blobs": [
+    {
+      "path": "outputs/u386/U386_CONDITION_LEDGER.csv",
+      "sha": "8864cbbab5acef62f691e98bddfc70c97764b417"
+    },
+    {
+      "path": "outputs/u37/U37_DISTRIBUTION_MATRIX_WIDE.csv",
+      "sha": "79e27df48bba93ccb0ca5a778b90e7370f87696f"
+    },
+    {
+      "path": "PLAN_C/raw/tables/mowafy2014_table1_D_transcribed.csv",
+      "sha": "e843530f05faba18a9a6e1fde51204fb724b1f36"
+    },
+    {
+      "path": "outputs/u387/tables/U387_C_REAL_PAIR_FEASIBILITY.csv",
+      "sha": "cd8c06afc1e98fa5bb044fbcdd032e08c5ad6fb9"
+    }
+  ],
+  "limitations": [
+    "Existing repository transcriptions, not original raw files; no third-party raw data republished.",
+    "Alias mapping from scripts/u387/u387_reversal_analysis.py; no new structure verification.",
+    "Censored conflict excluded before all downstream contrasts and predictions; original source needs review.",
+    "Pair contrasts overlap; no independent-sample significance claim.",
+    "Held-out cells/metals are not independent sources. No mechanistic fit or external validation certified.",
+    "Only four accessible source files audited; not an exhaustive inventory of ignored local training datasets."
+  ]
+}
