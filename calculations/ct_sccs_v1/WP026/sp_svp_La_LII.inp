@@ -1,0 +1,4 @@
+! PBE def2-SVP def2/J RIJCOSX TightSCF
+%pal nprocs 8 end
+%maxcore 1800
+* xyzfile 0 1 La_LII.xyz
