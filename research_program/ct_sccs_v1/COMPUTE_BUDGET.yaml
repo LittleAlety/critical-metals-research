@@ -35,3 +35,4 @@ prediction gates.
 | 2026-12-18 | u405_freq (4 states) | 5185227 | COMPLETED partial | La_LI freq OK (G-Eel 0.59598 Eh, 0 imag, lowest 5.97 cm-1); other 3 failed input %% bug |
 | 2026-12-18 | u405_freq2 (3 states) | 5186171 | COMPLETED | La_LII/Lu_LI/Lu_LII freq done, 0 imag; gas Gibbs ddG -4.82 kJ/mol |
 | 2026-12-18 | u405_basis (20 SP) | 5190319 | SUBMITTED PENDING | def2-SVP/TZVP/TZVPP ± D3BJ on 4 converged states |
+| 2026-12-18 | u405_solv (12 SP) | 5191579 | SUBMITTED RUNNING | CPCM water/octanol/toluene PBE/def2-TZVP on 4 converged states |

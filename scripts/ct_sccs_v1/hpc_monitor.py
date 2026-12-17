@@ -15,7 +15,7 @@ import time
 HPC = r"E:\软件\超算连接\hpc\hpc.cmd"
 REPO = r"F:\偷偷做点东西\Critical-Metals-Research-v0.2"
 OUT = os.path.join(REPO, "outputs", "ct_sccs_v1", "WP019", "logs")
-JOB = "5190319"
+JOB = "5191579"
 
 
 def queue():
