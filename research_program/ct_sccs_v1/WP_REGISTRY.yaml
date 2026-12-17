@@ -391,8 +391,8 @@ work_packages:
     dependencies: [WP044, WP046]
     output_dir: "outputs/ct_sccs_v1/WP049"
     gate: "G07"
-    engineering_status: PLANNED
-    scientific_status: NOT_TESTED
+    engineering_status: EXECUTED_PASS
+    scientific_status: SUPPORTED
   - id: WP050
     title: "CT-SCCS v0.2 theory integration"
     stage: "VII"

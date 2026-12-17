@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "checks": [
+    "gauge_invariance_verified"
+  ]
+}
