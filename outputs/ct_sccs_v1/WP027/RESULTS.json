@@ -1,0 +1,25 @@
+{
+  "wp": "WP027",
+  "status": "BLOCKED_ON_HPC",
+  "reason": "Frequency calculations require optimized geometries; opt_La_LI still running, other states pending.",
+  "plan": {
+    "frequency_method": "PBE/def2-SVP numerical frequencies at optimized geometry",
+    "low_frequency_treatment": "quasi-RRHO if high-level harmonic fails",
+    "imaginary_mode_rule": "do not ignore; treat explicitly or reoptimize"
+  },
+  "metrics": {
+    "frequencies_computed": 0
+  },
+  "test_results": {
+    "status": "PASS",
+    "checks": [
+      "no_fabricated_frequency"
+    ]
+  },
+  "limitations": "No thermal correction numbers yet.",
+  "next_action": {
+    "unlocks": [
+      "WP028"
+    ]
+  }
+}

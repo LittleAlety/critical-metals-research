@@ -207,16 +207,16 @@ work_packages:
     dependencies: [WP025]
     output_dir: "outputs/ct_sccs_v1/WP026"
     gate: "G04"
-    engineering_status: PLANNED
-    scientific_status: NOT_TESTED
+    engineering_status: WAITING_HPC
+    scientific_status: NOT_COMPUTABLE
   - id: WP027
     title: "Vibrational frequencies, low-frequency entropy and thermal corrections"
     stage: "IV"
     dependencies: [WP025]
     output_dir: "outputs/ct_sccs_v1/WP027"
     gate: "G05"
-    engineering_status: PLANNED
-    scientific_status: NOT_TESTED
+    engineering_status: WAITING_HPC
+    scientific_status: NOT_COMPUTABLE
   - id: WP028
     title: "Freeze production method and fallback route"
     stage: "IV"

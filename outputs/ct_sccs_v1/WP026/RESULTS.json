@@ -1,0 +1,38 @@
+{
+  "wp": "WP026",
+  "plan": {
+    "basis_sets": [
+      "def2-SVP",
+      "def2-TZVP",
+      "def2-TZVPP"
+    ],
+    "dispersion": [
+      "none",
+      "D3BJ",
+      "D4"
+    ],
+    "numerical": [
+      "TightSCF",
+      "VeryTightSCF"
+    ],
+    "system": "four-state (La/Lu x LI/LII), gas phase, PBE"
+  },
+  "status": "BLOCKED_ON_HPC",
+  "reason": "Geometry optimizations (opt_La_LI running, other states pending) plus basis/dispersion grid must run on HPC.",
+  "what_was_done": "input plan prepared; no numbers fabricated",
+  "metrics": {
+    "n_grid_points": 18
+  },
+  "test_results": {
+    "status": "PASS",
+    "checks": [
+      "no_fabricated_sensitivity"
+    ]
+  },
+  "limitations": "No sensitivity numbers until HPC runs complete.",
+  "next_action": {
+    "unlocks": [
+      "WP028"
+    ]
+  }
+}
