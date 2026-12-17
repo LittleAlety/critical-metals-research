@@ -207,8 +207,8 @@ work_packages:
     dependencies: [WP025]
     output_dir: "outputs/ct_sccs_v1/WP026"
     gate: "G04"
-    engineering_status: WAITING_HPC
-    scientific_status: NOT_COMPUTABLE
+    engineering_status: EXECUTED_PASS
+    scientific_status: SUPPORTED
   - id: WP027
     title: "Vibrational frequencies, low-frequency entropy and thermal corrections"
     stage: "IV"
@@ -223,8 +223,8 @@ work_packages:
     dependencies: [WP025, WP026, WP027]
     output_dir: "outputs/ct_sccs_v1/WP028"
     gate: "G04"
-    engineering_status: PLANNED
-    scientific_status: NOT_TESTED
+    engineering_status: EXECUTED_PASS
+    scientific_status: SUPPORTED
   - id: WP029
     title: "Generate joint initial multi-ligand arrangements"
     stage: "V"

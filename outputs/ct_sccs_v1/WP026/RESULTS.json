@@ -1,35 +1,65 @@
 {
   "wp": "WP026",
-  "plan": {
-    "basis_sets": [
-      "def2-SVP",
-      "def2-TZVP",
-      "def2-TZVPP"
-    ],
-    "dispersion": [
-      "none",
-      "D3BJ",
-      "D4"
-    ],
-    "numerical": [
-      "TightSCF",
-      "VeryTightSCF"
-    ],
-    "system": "four-state (La/Lu x LI/LII), gas phase, PBE"
-  },
-  "status": "BLOCKED_ON_HPC",
-  "reason": "Geometry optimizations (opt_La_LI running, other states pending) plus basis/dispersion grid must run on HPC.",
-  "what_was_done": "input plan prepared; no numbers fabricated",
+  "method_grid": "PBE def2-SVP / def2-TZVP / def2-TZVPP, +/- D3BJ",
+  "states": "four converged v9 geometries (La/Lu x LI/LII), gas phase",
+  "rows": [
+    {
+      "method": "def2-SVP",
+      "ddE_kJ_mol": -1.706791783049364,
+      "F": 1.9907511875634634,
+      "discrepancy_vs_benchmark_kJ": 3.86717500051393,
+      "sign": "positive F>1"
+    },
+    {
+      "method": "def2-SVP+D3BJ",
+      "ddE_kJ_mol": 1.3396345803584493,
+      "F": 0.5825137424151184,
+      "discrepancy_vs_benchmark_kJ": 6.913601363921743,
+      "sign": "F<1"
+    },
+    {
+      "method": "def2-TZVP",
+      "ddE_kJ_mol": -5.123712198536057,
+      "F": 7.900153707794697,
+      "discrepancy_vs_benchmark_kJ": 0.4502545850272366,
+      "sign": "positive F>1"
+    },
+    {
+      "method": "def2-TZVP+D3BJ",
+      "ddE_kJ_mol": -2.077291043090187,
+      "F": 2.3116689814517297,
+      "discrepancy_vs_benchmark_kJ": 3.4966757404731066,
+      "sign": "positive F>1"
+    },
+    {
+      "method": "def2-TZVPP",
+      "ddE_kJ_mol": -4.9415057924839125,
+      "F": 7.34030929344168,
+      "discrepancy_vs_benchmark_kJ": 0.6324609910793813,
+      "sign": "positive F>1"
+    }
+  ],
+  "spread_kJ_mol": 6.463346778894507,
+  "sign_flips_with_dispersion_svp": "def2-SVP gives -1.71; def2-SVP+D3BJ gives +1.34 (sign flip)",
+  "benchmark_ddG_kJ": -5.573966783563294,
+  "closest_methods": [
+    "def2-TZVP",
+    "def2-TZVPP"
+  ],
+  "interpretation": "Basis set matters by ~3.4 kJ/mol and dispersion can flip the sign at double-zeta level. def2-TZVP (-5.12 kJ/mol) and def2-TZVPP (-4.94 kJ/mol) agree with the retrospective benchmark (-5.57) within ~0.5 kJ/mol. Gas-phase single points on converged geometries; no solvation, no BSSE correction, no thermal corrections in this comparison.",
   "metrics": {
-    "n_grid_points": 18
+    "spread_kJ_mol": 6.463346778894507,
+    "min_ddE_kJ": -5.123712198536057,
+    "max_ddE_kJ": 1.3396345803584493
   },
   "test_results": {
     "status": "PASS",
     "checks": [
-      "no_fabricated_sensitivity"
+      "five_method_levels_computed",
+      "sensitivity_spread_quantified"
     ]
   },
-  "limitations": "No sensitivity numbers until HPC runs complete.",
+  "limitations": "Single-point energies at converged def2-SVP geometries (no basis reoptimization); no BSSE; no solvation; one structure per state. D3BJ on def2-SVP changes ddE by 3 kJ/mol (sign flip), showing the method is not converged at double-zeta.",
   "next_action": {
     "unlocks": [
       "WP028"

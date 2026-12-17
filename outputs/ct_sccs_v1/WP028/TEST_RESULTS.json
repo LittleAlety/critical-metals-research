@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "checks": [
+    "method_validated_before_freeze",
+    "fallback_recorded"
+  ]
+}

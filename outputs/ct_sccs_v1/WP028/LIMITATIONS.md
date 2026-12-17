@@ -1,0 +1,1 @@
+Freeze covers gas-phase single-point/frequency level only; solvation and ensemble contributions remain unvalidated; no independent target.

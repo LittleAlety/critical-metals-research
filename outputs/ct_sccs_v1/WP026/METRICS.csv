@@ -1,2 +1,4 @@
 metric,value
-n_grid_points,18
+spread_kJ_mol,6.463346778894507
+min_ddE_kJ,-5.123712198536057
+max_ddE_kJ,1.3396345803584493

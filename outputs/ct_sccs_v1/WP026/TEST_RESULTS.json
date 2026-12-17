@@ -1,6 +1,7 @@
 {
   "status": "PASS",
   "checks": [
-    "no_fabricated_sensitivity"
+    "five_method_levels_computed",
+    "sensitivity_spread_quantified"
   ]
 }

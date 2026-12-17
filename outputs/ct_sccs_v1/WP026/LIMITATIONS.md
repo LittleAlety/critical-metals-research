@@ -1,1 +1,1 @@
-No sensitivity numbers until HPC runs complete.
+Single-point energies at converged def2-SVP geometries (no basis reoptimization); no BSSE; no solvation; one structure per state. D3BJ on def2-SVP changes ddE by 3 kJ/mol (sign flip), showing the method is not converged at double-zeta.
