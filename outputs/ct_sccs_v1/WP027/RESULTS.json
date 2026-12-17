@@ -19,11 +19,20 @@
       "terminated_normally": true,
       "lowest_freq_cm-1": 7.09,
       "n_freq_values": 252
+    },
+    "Lu_LI": {
+      "final_gibbs_eh": -3273.37894217,
+      "G_minus_Eel_eh": 0.59747822,
+      "n_imaginary": 0,
+      "final_single_point_eh": -3273.976420388093,
+      "terminated_normally": true,
+      "lowest_freq_cm-1": 5.25,
+      "n_freq_values": 252
     }
   },
   "status": "PARTIAL",
   "metrics": {
-    "n_states_parsed": 2
+    "n_states_parsed": 3
   },
   "test_results": {
     "status": "PASS",
