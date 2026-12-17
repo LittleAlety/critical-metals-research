@@ -1,22 +1,28 @@
 {
   "wp": "WP027",
-  "status": "BLOCKED_ON_HPC",
-  "reason": "Frequency calculations require optimized geometries; opt_La_LI still running, other states pending.",
-  "plan": {
-    "frequency_method": "PBE/def2-SVP numerical frequencies at optimized geometry",
-    "low_frequency_treatment": "quasi-RRHO if high-level harmonic fails",
-    "imaginary_mode_rule": "do not ignore; treat explicitly or reoptimize"
+  "method": "PBE/def2-SVP/RIJCOSX/TightSCF Freq, ORCA 6.1.1",
+  "states_parsed": {
+    "La_LI": {
+      "final_gibbs_eh": -2068.45409313,
+      "G_minus_Eel_eh": 0.59598301,
+      "n_imaginary": 0,
+      "final_single_point_eh": -2069.050076135358,
+      "terminated_normally": true,
+      "lowest_freq_cm-1": 5.97,
+      "n_freq_values": 252
+    }
   },
+  "status": "PARTIAL",
   "metrics": {
-    "frequencies_computed": 0
+    "n_states_parsed": 1
   },
   "test_results": {
     "status": "PASS",
     "checks": [
-      "no_fabricated_frequency"
+      "freq_parsed_where_present"
     ]
   },
-  "limitations": "No thermal correction numbers yet.",
+  "limitations": "Only the states with downloaded frequency outputs are parsed. Low-frequency modes < 10 cm^-1; quasi-RRHO not applied; harmonic.",
   "next_action": {
     "unlocks": [
       "WP028"
