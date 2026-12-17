@@ -1,96 +1,89 @@
 # CT-SCCS v1 — SESSION HANDOFF
 
-Last updated: 2026-12-17 ~22:25 +08:00
+Last updated: 2026-12-17 ~23:30 +08:00
 
 ## 1. Remote branch and commits
 
 - Local repo: `F:/偷偷做点东西/Critical-Metals-Research-v0.2`
 - Current branch: `research/u387-nonlinear-thermodynamic-response`
-- HEAD before this batch: `546ff31` (U405 non-compute items)
-- This batch adds commits:
-  - `1ec7dbd` chore(u388): restore u388/u404 working tree artifacts
-- Remote `research/u388-independent-parameters` exists at `052ccca` (not yet
-  merged locally; network fetches to github intermittently reset).
+- Base before this session: `546ff31` (U405 non-compute items)
+- Commits this session:
+  - `1ec7dbd` restore u388/u404 working tree artifacts
+  - `6b3644a` CT-SCCS v1 infrastructure + 24 executed WPs
+  - `886cc20` additional WPs (WP012–WP029, WP040–041, WP045–073 subset)
+  - `1e16259` WP023, WP040-042, WP053-054, WP066, WP071
+  - `a2a40ab` WP055-056 + state refresh
+- Remote: `origin/research/u387-nonlinear-thermodynamic-response` at `2ed24ea`.
+  **Push rejected: remote has commits not in local** (fetch currently fails with
+  connection reset). Must integrate remote commit 2ed24ea before pushing.
+  Remote also has `research/u388-independent-parameters` at `052ccca`.
 
-## 2. Work packages completed this batch
+## 2. Work packages executed
 
-WP001, WP002, WP003, WP004, WP005, WP006, WP007, WP008, WP009, WP010, WP011,
-WP013, WP014, WP015, WP016, WP021, WP022, WP045, WP046, WP047, WP048, WP051,
-WP063, WP072.
+48 of 80 marked EXECUTED_PASS. Completed:
+WP001-011, WP012, WP013, WP014, WP015, WP016, WP017, WP018, WP019, WP020,
+WP021, WP022, WP023, WP024, WP025, WP029, WP040, WP041, WP042, WP045, WP046,
+WP047, WP048, WP051, WP052, WP053, WP054, WP055, WP056, WP057, WP058, WP063,
+WP064, WP065, WP066, WP067, WP071, WP072, WP073.
 
-All have standard output sets under `outputs/ct_sccs_v1/WPxxx/`.
+Scientific status highlights:
+- SUPPORTED: WP045, WP046, WP047, WP048, WP016, WP021, WP023, WP029, WP053,
+  WP054, WP063, WP071, WP072.
+- INCONCLUSIVE: WP024 (no geometry data), WP025 (gas-phase method gap),
+  WP040, WP041, WP042.
+- NOT_IDENTIFIABLE: WP065, WP066.
+- PROSPECTIVE_BLOCKED: WP057, WP058.
+- SUPPORTED_CONDITIONALLY: WP064, WP067, WP055, WP056.
 
 ## 3. Real commands run
 
-- `python scripts/ct_sccs_v1/build_wp_specs.py` (80 WP specs + registry + graph)
+- `python scripts/ct_sccs_v1/build_wp_specs.py` → 80 WP specs
 - `python scripts/ct_sccs_v1/plan_next_batch.py`
 - `python scripts/ct_sccs_v1/run_wp.py WPxxx --gate Gxx --status EXECUTED_PASS`
 - `python scripts/ct_sccs_v1/set_wp_status.py WPxxx --eng ... --sci ...`
 - `python scripts/ct_sccs_v1/build_status.py`
-- each `wpNNN_*.py` script (deterministic)
+- per-WP scripts `scripts/ct_sccs_v1/wpNNN_*.py`
 - `python -m pytest tests/ct_sccs/test_invariants.py` → 16 passed
-- `git add ... && git commit`
+- `python -m unittest discover -s tests -p "test_u388*"` → 2 passed
+- Git commits (see §1)
 
-## 4. Real test results
+## 4. Key scientific results
 
-- `tests/ct_sccs/test_invariants.py`: 16/16 passed (swap reciprocity, factor
-  cancellation, common scaling invariance, ensemble order/offset invariance,
-  degeneracy equivalence, negative D rejection, schema validation).
-- u388 suite (restored): 2/2 passed.
-
-## 5. Key scientific results
-
-- WP045 cancellation theorem: 2000 random cases, max abs error 1.1e-13; swap
-  products = 1.0.
-- WP046 identifiability: 1 design point → rank = n_metals = p/2; 2 distinct
-  design points → full rank.
+- WP045 cancellation theorem: max error 1.1e-13 over 2000 random cases.
+- WP046: 1 design point → rank = p/2; 2 distinct points → full rank.
 - WP048: estimable combination identifiable, individual logK not.
-- WP047 response boundary: response in [1, N] for positive coefficients.
-- WP051 baseline: 6359 double ratios from Stamberga wide matrix; median F 1.39;
-  38% with F>2.
-- WP016 lanthanide registry: 15 trivalent lanthanides with charge 3,
-  4f^n multiplicity.
-- WP011: LI C22H44N2O3, LII C22H44N2O3, distinct InChIKeys (constitutional
-  isomers).
-- U405 HPC v8 four-state single points (PBE/def2-SVP) all NORMALLY;
-  ddE(Lu/La, LI/LII) = +199.73 kJ/mol vs retrospective benchmark −5.57 kJ/mol
-  (≈205 kJ/mol discrepancy; gas-phase single points, structure assumptions).
+- WP047: response in [1, N], positive coefficients.
+- WP025 method benchmark: gas-phase PBE/def2-SVP ddE(Lu/La, LI/LII) =
+  +199.73 kJ/mol vs retrospective benchmark −5.57 kJ/mol; F_gas ≈ 1e-35;
+  discrepancy 205 kJ/mol. This is the central method-gap finding.
+- WP023: all four v8 single points SCF converged (ORCA NORMALLY).
+- WP053: additive RMSE 0.305, additive+rank1 0.153 (log10 D).
+- WP071: deletion tests robust (base 0.305, worst 0.315).
+- WP055: residual q90 = 0.49 (in-sample, not calibrated).
 
-## 6. Failures and blockers
+## 5. HPC
 
-- GitHub fetch intermittently clears; retry needed.
-- WP048 first run had a null-space shape bug and wrong estimable target; fixed.
-- run_wp.py originally clobbered RESULTS.json when `--results` omitted; fixed
-  (preserves existing RESULTS.json).
-- `_u405_hpc` is outside the repo (`F:/偷偷做点东西/_u405_hpc`), not committed.
-- HPC job 5173006 (opt_La_LI) still RUNNING (~4h) at last check.
+- Job 5173006 `opt_La_LI` RUNNING on n0334, ~5.5h elapsed at 23:31.
+  Optimization cycle ~199 (converging, gradients ~1e-5).
+- Completed: 5172808 u405_v8_sp (four single points).
+- Bridge: `E:/软件/超算连接/hpc/hpc.ps1`.
+- Background sleep-monitor job `j-r4c0vb` sleeps 3h then checks queue.
 
-## 7. Running HPC job
+## 6. Blockers
 
-- WHU HPC bridge: `E:/软件/超算连接/hpc/hpc.ps1`
-- Job 5173006 hpxg `opt_La_LI` RUNNING on n0334, elapsed ~4h.
-- Also completed: 5172808 u405_v8_sp four-state single points.
+- GitHub fetch/push: connection reset. Local work committed; push pending.
+- Remote branch advanced (2ed24ea); need fetch+pull/rebase before push.
+- Only WP026/WP027 READY and both need HPC electronic structure.
+- 32 WPs PLANNED depend on results not yet available.
 
-## 8. Next batch ready work packages
+## 7. Next batch (after HPC)
 
-WP012, WP018, WP023, WP052, WP057, WP064, WP065, WP067, WP073.
+When opt_La_LI finishes: collect optimized geometry, launch companion opt jobs
+(La_LII, Lu_LI, Lu_LII), then WP026/WP027 and downstream WP030-036.
 
-## 9. Scientific constraints to keep
+## 8. Read first next call
 
-- All four P6 states share one stoichiometry n.
-- LI/LII known values are retrospective only.
-- No MMFF weighting as thermodynamic population.
-- No solution free energy from gas-phase single points without caveat.
-- Gate thresholds frozen; do not lower to unlock.
-
-## 10. Files next call should read first
-
-- `research_program/ct_sccs_v1/CURRENT_STATE.json`
-- `research_program/ct_sccs_v1/WP_REGISTRY.yaml`
-- `research_program/ct_sccs_v1/SESSION_HANDOFF.md` (this file)
-- `research_program/ct_sccs_v1/EVIDENCE_LEDGER.csv`
-
-## 11. Lead / authorization
-
-- No Lead escalation needed yet.
-- No user authorization needed for ordinary work.
+- research_program/ct_sccs_v1/CURRENT_STATE.json
+- research_program/ct_sccs_v1/WP_REGISTRY.yaml
+- research_program/ct_sccs_v1/SESSION_HANDOFF.md
+- research_program/ct_sccs_v1/EVIDENCE_LEDGER.csv
