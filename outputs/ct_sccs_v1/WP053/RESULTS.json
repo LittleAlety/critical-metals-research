@@ -1,0 +1,32 @@
+{
+  "wp": "WP053",
+  "data": "outputs/u37/U37_DISTRIBUTION_MATRIX_WIDE.csv (log10 D)",
+  "rmse_grand_mean": 1.2080448576432874,
+  "rmse_additive": 0.30511493752851676,
+  "rmse_additive_plus_rank1": 0.15344426981479342,
+  "top_singular_values": [
+    3.5490339057335256,
+    1.5432433334104716,
+    0.8860544529546778,
+    0.7733256779211998,
+    0.6482083461444004
+  ],
+  "metrics": {
+    "rmse_grand_mean": 1.2080448576432874,
+    "rmse_additive": 0.30511493752851676,
+    "rmse_additive_plus_rank1": 0.15344426981479342
+  },
+  "test_results": {
+    "status": "PASS",
+    "checks": [
+      "models_fitted_on_observed_cells"
+    ]
+  },
+  "limitations": "In-sample fits only; no grouped cross-validation yet; interaction rank-1 is descriptive (U387 found low-rank within-source).",
+  "next_action": {
+    "unlocks": [
+      "WP054",
+      "WP055"
+    ]
+  }
+}

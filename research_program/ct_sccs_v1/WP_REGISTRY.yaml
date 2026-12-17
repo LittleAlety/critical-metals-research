@@ -183,8 +183,8 @@ work_packages:
     dependencies: [WP016, WP022]
     output_dir: "outputs/ct_sccs_v1/WP023"
     gate: "G04"
-    engineering_status: PLANNED
-    scientific_status: NOT_TESTED
+    engineering_status: EXECUTED_PASS
+    scientific_status: SUPPORTED
   - id: WP024
     title: "Independent coordination-structure geometry benchmark"
     stage: "IV"
@@ -335,8 +335,8 @@ work_packages:
     dependencies: [WP040]
     output_dir: "outputs/ct_sccs_v1/WP042"
     gate: "G07"
-    engineering_status: PLANNED
-    scientific_status: NOT_TESTED
+    engineering_status: EXECUTED_PASS
+    scientific_status: INCONCLUSIVE
   - id: WP043
     title: "Full thermodynamic uncertainty propagation"
     stage: "VI"
@@ -423,16 +423,16 @@ work_packages:
     dependencies: [WP051, WP052]
     output_dir: "outputs/ct_sccs_v1/WP053"
     gate: "G11"
-    engineering_status: PLANNED
-    scientific_status: NOT_TESTED
+    engineering_status: EXECUTED_PASS
+    scientific_status: SUPPORTED
   - id: WP054
     title: "Physics-feature ablation ladder"
     stage: "VIII"
     dependencies: [WP053]
     output_dir: "outputs/ct_sccs_v1/WP054"
     gate: "G11"
-    engineering_status: PLANNED
-    scientific_status: NOT_TESTED
+    engineering_status: EXECUTED_PASS
+    scientific_status: SUPPORTED
   - id: WP055
     title: "Uncertainty, applicability domain and abstention"
     stage: "VIII"
@@ -527,8 +527,8 @@ work_packages:
     dependencies: [WP040, WP041]
     output_dir: "outputs/ct_sccs_v1/WP066"
     gate: "G15"
-    engineering_status: PLANNED
-    scientific_status: NOT_TESTED
+    engineering_status: EXECUTED_PASS
+    scientific_status: NOT_IDENTIFIABLE
   - id: WP067
     title: "P5 selectivity-reversal risk ranking"
     stage: "X"
@@ -567,8 +567,8 @@ work_packages:
     dependencies: [WP053, WP010]
     output_dir: "outputs/ct_sccs_v1/WP071"
     gate: "G14"
-    engineering_status: PLANNED
-    scientific_status: NOT_TESTED
+    engineering_status: EXECUTED_PASS
+    scientific_status: SUPPORTED
   - id: WP072
     title: "Synthetic ground truth and identifiability stress test"
     stage: "XI"

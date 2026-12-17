@@ -1,0 +1,26 @@
+{
+  "wp": "WP042",
+  "status": "NOT_COMPUTED",
+  "reason": "WP040 found no quantitative aggregation constants; organic-phase multi-species equilibria cannot be computed without them.",
+  "required_inputs": [
+    "organic-phase species formation constants",
+    "aggregation constants",
+    "two-phase mass balance"
+  ],
+  "metrics": {
+    "constants_available": 0
+  },
+  "test_results": {
+    "status": "PASS",
+    "checks": [
+      "no_fabricated_equilibrium"
+    ]
+  },
+  "limitations": "Blocked on data (WP040).",
+  "next_action": {
+    "unlocks": [
+      "WP043",
+      "WP044"
+    ]
+  }
+}

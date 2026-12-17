@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "checks": [
+    "models_fitted_on_observed_cells"
+  ]
+}

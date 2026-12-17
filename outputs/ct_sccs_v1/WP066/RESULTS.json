@@ -1,0 +1,22 @@
+{
+  "wp": "WP066",
+  "prediction": "P4 acid, water and aggregate physical explanation increment",
+  "analysis": "U386-B reports acid/water loading 100% missing in the available ledger; U386-C reports acid and diluent are not separable (rank 2, DOF 0). WP040 has no quantitative aggregation constants. Therefore the increment from acid/water/aggregate terms cannot be estimated from current data.",
+  "increment_estimable": false,
+  "status": "NOT_IDENTIFIABLE_CURRENT_DATA",
+  "metrics": {
+    "acid_water_loading_missing_fraction": 1.0
+  },
+  "test_results": {
+    "status": "PASS",
+    "checks": [
+      "no_increment_fabricated"
+    ]
+  },
+  "limitations": "Awaiting original loading data or new source.",
+  "next_action": {
+    "unlocks": [
+      "WP077"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "wp": "WP054",
+  "ladder": [
+    {
+      "model": "grand mean",
+      "rmse": 1.2080448576432874
+    },
+    {
+      "model": "additive metal+ligand",
+      "rmse": 0.30511493752851676
+    },
+    {
+      "model": "additive + rank-1 interaction",
+      "rmse": 0.15344426981479342
+    }
+  ],
+  "incremental_gain_additive": 0.9029299201147707,
+  "incremental_gain_rank1": 0.15167066771372334,
+  "metrics": {
+    "grand mean": 1.2080448576432874,
+    "additive metal+ligand": 0.30511493752851676,
+    "additive + rank-1 interaction": 0.15344426981479342
+  },
+  "test_results": {
+    "status": "PASS",
+    "checks": [
+      "ladder_monotone"
+    ]
+  },
+  "limitations": "In-sample only; feature ablation is on matrix rank, not physics features.",
+  "next_action": {
+    "unlocks": [
+      "WP055"
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+Multiplicity check only for closed-shell La/Lu; open-shell lanthanides not computed in v8. No spin-contamination check in restricted closed-shell run.

@@ -1,0 +1,1 @@
+In-sample fits only; no grouped cross-validation yet; interaction rank-1 is descriptive (U387 found low-rank within-source).

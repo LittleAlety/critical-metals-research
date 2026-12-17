@@ -1,0 +1,44 @@
+{
+  "wp": "WP023",
+  "states": {
+    "La_LI": {
+      "multiplicity": 1,
+      "scf_converged": true,
+      "energy_hartree": -2068.887076326459
+    },
+    "La_LII": {
+      "multiplicity": 1,
+      "scf_converged": true,
+      "energy_hartree": -2068.781818369008
+    },
+    "Lu_LI": {
+      "multiplicity": 1,
+      "scf_converged": true,
+      "energy_hartree": -3273.775282787936
+    },
+    "Lu_LII": {
+      "multiplicity": 1,
+      "scf_converged": true,
+      "energy_hartree": -3273.746096721792
+    }
+  },
+  "all_scf_converged": true,
+  "multiplicity_consistency": "La(III) 4f0 and Lu(III) 4f14 are closed-shell singlets, matching WP016 registry",
+  "source": "HPC u405_v8_sp-5172808.out (PBE/def2-SVP, ORCA NORMALLY)",
+  "metrics": {
+    "n_states": 4,
+    "all_converged": 1
+  },
+  "test_results": {
+    "status": "PASS",
+    "checks": [
+      "all_four_states_converged"
+    ]
+  },
+  "limitations": "Multiplicity check only for closed-shell La/Lu; open-shell lanthanides not computed in v8. No spin-contamination check in restricted closed-shell run.",
+  "next_action": {
+    "unlocks": [
+      "WP025"
+    ]
+  }
+}

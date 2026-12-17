@@ -1,0 +1,4 @@
+metric,value
+rmse_grand_mean,1.2080448576432874
+rmse_additive,0.30511493752851676
+rmse_additive_plus_rank1,0.15344426981479342

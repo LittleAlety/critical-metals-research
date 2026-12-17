@@ -1,0 +1,4 @@
+metric,value
+base_rmse,0.30511493752851676
+max_rmse_after_metal_delete,0.31449741149852506
+max_rmse_after_ligand_delete,0.31556925930447066

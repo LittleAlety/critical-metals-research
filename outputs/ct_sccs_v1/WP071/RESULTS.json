@@ -1,0 +1,141 @@
+{
+  "wp": "WP071",
+  "base_additive_rmse": 0.30511493752851676,
+  "delete_one_metal": [
+    {
+      "removed": "La",
+      "additive_rmse": 0.27074774256762774
+    },
+    {
+      "removed": "Ce",
+      "additive_rmse": 0.29365297452421574
+    },
+    {
+      "removed": "Pr",
+      "additive_rmse": 0.29748945302070806
+    },
+    {
+      "removed": "Nd",
+      "additive_rmse": 0.30475179300266486
+    },
+    {
+      "removed": "Sm",
+      "additive_rmse": 0.30235013611394934
+    },
+    {
+      "removed": "Eu",
+      "additive_rmse": 0.31154240839985753
+    },
+    {
+      "removed": "Gd",
+      "additive_rmse": 0.31449741149852506
+    },
+    {
+      "removed": "Tb",
+      "additive_rmse": 0.3111324130994118
+    },
+    {
+      "removed": "Dy",
+      "additive_rmse": 0.31431999456877413
+    },
+    {
+      "removed": "Ho",
+      "additive_rmse": 0.30909372742301905
+    },
+    {
+      "removed": "Er",
+      "additive_rmse": 0.306625418504027
+    },
+    {
+      "removed": "Tm",
+      "additive_rmse": 0.3063597527275469
+    },
+    {
+      "removed": "Yb",
+      "additive_rmse": 0.30643200881285837
+    },
+    {
+      "removed": "Lu",
+      "additive_rmse": 0.30410544010221907
+    }
+  ],
+  "delete_one_ligand": [
+    {
+      "removed": "DGA_1",
+      "additive_rmse": 0.3100030819097485
+    },
+    {
+      "removed": "DGA_2",
+      "additive_rmse": 0.26893918932531474
+    },
+    {
+      "removed": "DGA_3",
+      "additive_rmse": 0.30699491823833036
+    },
+    {
+      "removed": "DGA_4",
+      "additive_rmse": 0.3075633019504506
+    },
+    {
+      "removed": "DGA_5",
+      "additive_rmse": 0.31351872190277413
+    },
+    {
+      "removed": "DGA_6",
+      "additive_rmse": 0.30486057848167913
+    },
+    {
+      "removed": "DGA_7",
+      "additive_rmse": 0.31105423393297793
+    },
+    {
+      "removed": "DGA_8",
+      "additive_rmse": 0.3105488922178023
+    },
+    {
+      "removed": "DGA_9",
+      "additive_rmse": 0.2987794936492942
+    },
+    {
+      "removed": "DGA_10",
+      "additive_rmse": 0.31390744332533105
+    },
+    {
+      "removed": "DGA_11",
+      "additive_rmse": 0.30037750639739075
+    },
+    {
+      "removed": "DGA_12",
+      "additive_rmse": 0.3028877134968178
+    },
+    {
+      "removed": "DGA_13",
+      "additive_rmse": 0.31556925930447066
+    },
+    {
+      "removed": "DGA_14",
+      "additive_rmse": 0.30071603714595846
+    },
+    {
+      "removed": "DGA_15",
+      "additive_rmse": 0.2947850525233541
+    }
+  ],
+  "metrics": {
+    "base_rmse": 0.30511493752851676,
+    "max_rmse_after_metal_delete": 0.31449741149852506,
+    "max_rmse_after_ligand_delete": 0.31556925930447066
+  },
+  "test_results": {
+    "status": "PASS",
+    "checks": [
+      "deletion_tests_executed"
+    ]
+  },
+  "limitations": "In-sample additive fit; deletion sensitivity is descriptive.",
+  "next_action": {
+    "unlocks": [
+      "WP076"
+    ]
+  }
+}
