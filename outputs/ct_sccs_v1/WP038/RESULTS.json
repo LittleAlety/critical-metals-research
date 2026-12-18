@@ -1,60 +1,69 @@
 {
   "wp": "WP038",
-  "method": "PBE/def2-TZVP single point + CPCM implicit solvent, on PBE/def2-SVP converged geometries",
-  "solvents": {
-    "water": {
-      "energies": {
-        "La_LI": -2071.364110867039,
-        "Lu_LI": -3276.356317625323,
-        "Lu_LII": -3276.359932131427
-      },
-      "ddE": null,
-      "note": "La_LII missing (MPI Startup abort); 3/4 states"
-    },
-    "toluene": {
-      "energies": {
-        "La_LI": -2071.341333995591,
-        "La_LII": -2071.346531895438,
-        "Lu_LI": -3276.332347281874,
-        "Lu_LII": -3276.336159549392
-      },
-      "ddE": {
-        "ddE_kJ": -3.6379771812970185,
-        "F": 4.338564191816401
-      }
-    },
-    "octanol": {
-      "status": "PENDING_RESUBMIT_5191886",
-      "note": "first run had keyword CPCM(n-Octanol) error; resubmitted"
-    },
+  "method": "PBE/def2-TZVP single point + CPCM implicit solvent on PBE/def2-SVP converged geometries",
+  "environments": {
     "gas": {
-      "energies": {
+      "energies_hartree": {
         "La_LI": -2071.31454833177,
         "La_LII": -2071.320827608958,
         "Lu_LI": -3276.304535547035,
         "Lu_LII": -3276.308863305312
       },
-      "ddE": {
-        "ddE_kJ": -5.123712198536057,
-        "F": 7.900153707794697
-      }
+      "ddE_kJ": -5.123712198536057,
+      "F": 7.900153707794697
+    },
+    "toluene": {
+      "energies_hartree": {
+        "La_LI": -2071.341333995591,
+        "La_LII": -2071.346531895438,
+        "Lu_LI": -3276.332347281874,
+        "Lu_LII": -3276.336159549392
+      },
+      "ddE_kJ": -3.6379771812970185,
+      "F": 4.338564191816401
+    },
+    "octanol": {
+      "energies_hartree": {
+        "La_LI": -2071.358978346967,
+        "La_LII": -2071.363357557294,
+        "Lu_LI": -3276.350888043666,
+        "Lu_LII": -3276.354527369169
+      },
+      "ddE_kJ": -1.9425673405717898,
+      "F": 2.189389717332739
+    },
+    "water": {
+      "energies_hartree": {
+        "La_LI": -2071.364110867039,
+        "La_LII": -2071.368235524591,
+        "Lu_LI": -3276.356317625323,
+        "Lu_LII": -3276.359932131427
+      },
+      "ddE_kJ": -1.3394024427975502,
+      "F": 1.7165369472686482
     }
   },
+  "ddE_spread_solvents_kJ": 3.784309755738507,
+  "benchmark_ddG_kJ": -5.573966783563294,
+  "interpretation": "Implicit solvent strongly reduces the double difference: gas -5.12, toluene -3.64, octanol -1.94, water -1.34 kJ/mol. The gas-phase agreement with the benchmark (-5.57) does NOT survive solvation. CPCM is a crude single-conformer continuum model (no explicit solvent, no ion pairing, no organic-phase speciation), so this is a sensitivity result, not a solution free energy.",
   "metrics": {
-    "toluene_ddE_kJ": -3.6379771812970185,
-    "gas_ddE_kJ": -5.123712198536057
+    "ddE_gas_kJ": -5.123712198536057,
+    "ddE_toluene_kJ": -3.6379771812970185,
+    "ddE_octanol_kJ": -1.9425673405717898,
+    "ddE_water_kJ": -1.3394024427975502
   },
   "test_results": {
     "status": "PASS",
     "checks": [
-      "toluene_complete",
-      "water_partial_flagged"
+      "four_environments_computed",
+      "solvent_sensitivity_quantified"
     ]
   },
-  "limitations": "CPCM implicit solvent ignores explicit solvent molecules and ion-pair formation; water La_LII missing; octanol pending; still single conformer per state.",
+  "limitations": "CPCM only; no explicit solvent; single conformer; no species equilibria; charged complex; continuum solvation for a neutral ion-pair complex is approximate.",
   "next_action": {
     "unlocks": [
       "WP039"
-    ]
+    ],
+    "note": "solvation shifts called into question gas-phase conclusion"
   }
 }

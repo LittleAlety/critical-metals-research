@@ -303,16 +303,16 @@ work_packages:
     dependencies: [WP028, WP025]
     output_dir: "outputs/ct_sccs_v1/WP038"
     gate: "G07"
-    engineering_status: RUNNING
-    scientific_status: INCONCLUSIVE
+    engineering_status: EXECUTED_PASS
+    scientific_status: SUPPORTED_CONDITIONALLY
   - id: WP039
     title: "Explicit water and nitrate microsolvation"
     stage: "VI"
     dependencies: [WP020, WP038]
     output_dir: "outputs/ct_sccs_v1/WP039"
     gate: "G07"
-    engineering_status: PLANNED
-    scientific_status: NOT_TESTED
+    engineering_status: WAITING_HPC
+    scientific_status: NOT_COMPUTABLE
   - id: WP040
     title: "Organic-phase ligand aggregation and multi-ligand interaction"
     stage: "VI"

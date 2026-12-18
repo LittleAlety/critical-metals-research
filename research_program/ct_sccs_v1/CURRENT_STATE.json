@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T00:10:31.007901+00:00",
+  "generated_at": "2026-12-18T00:55:33.811940+00:00",
   "program": "CT-SCCS v1",
   "registry_path": "research_program/ct_sccs_v1/WP_REGISTRY.yaml",
   "engineering_states": {
@@ -40,8 +40,8 @@
     "WP035": "PLANNED",
     "WP036": "NEEDS_REVIEW",
     "WP037": "EXECUTED_PASS",
-    "WP038": "RUNNING",
-    "WP039": "PLANNED",
+    "WP038": "EXECUTED_PASS",
+    "WP039": "WAITING_HPC",
     "WP040": "EXECUTED_PASS",
     "WP041": "EXECUTED_PASS",
     "WP042": "EXECUTED_PASS",
@@ -87,10 +87,9 @@
   "scientific_states": {},
   "ready_next": [],
   "counts": {
-    "EXECUTED_PASS": 72,
+    "EXECUTED_PASS": 73,
     "NEEDS_REVIEW": 1,
-    "PLANNED": 5,
-    "RUNNING": 1,
-    "WAITING_HPC": 1
+    "PLANNED": 4,
+    "WAITING_HPC": 2
   }
 }

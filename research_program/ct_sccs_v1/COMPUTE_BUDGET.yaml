@@ -36,4 +36,4 @@ prediction gates.
 | 2026-12-18 | u405_freq2 (3 states) | 5186171 | COMPLETED | La_LII/Lu_LI/Lu_LII freq done, 0 imag; gas Gibbs ddG -4.82 kJ/mol |
 | 2026-12-18 | u405_basis (20 SP) | 5190319 | SUBMITTED PENDING | def2-SVP/TZVP/TZVPP ± D3BJ on 4 converged states |
 | 2026-12-18 | u405_solv (12 SP) | 5191579 | COMPLETED partial | water 3/4 (La_LII MPI abort), toluene 4/4 (ddE -3.64), octanol keyword error |
-| 2026-12-18 | u405_solv2 (5 SP) | 5191886 | SUBMITTED RUNNING | octanol 4 (fixed keyword) + water La_LII retry |
+| 2026-12-18 | u405_solv2 (5 SP) | 5191886 | COMPLETED | octanol 4 + water La_LII done; solvent ddE gas -5.12 toluene -3.64 octanol -1.94 water -1.34 |

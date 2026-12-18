@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "checks": [
+    "plan_recorded"
+  ]
+}

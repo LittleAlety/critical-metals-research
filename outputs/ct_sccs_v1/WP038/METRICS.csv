@@ -1,3 +1,5 @@
 metric,value
-toluene_ddE_kJ,-3.6379771812970185
-gas_ddE_kJ,-5.123712198536057
+ddE_gas_kJ,-5.123712198536057
+ddE_toluene_kJ,-3.6379771812970185
+ddE_octanol_kJ,-1.9425673405717898
+ddE_water_kJ,-1.3394024427975502
