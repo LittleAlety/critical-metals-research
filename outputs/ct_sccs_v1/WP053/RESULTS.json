@@ -12,21 +12,46 @@
     0.6482083461444004
   ],
   "metrics": {
-    "rmse_grand_mean": 1.2080448576432874,
-    "rmse_additive": 0.30511493752851676,
-    "rmse_additive_plus_rank1": 0.15344426981479342
+    "leave_one_metal_out_additive": 0.9585769178142047,
+    "leave_one_metal_out_additive+rank1": 0.9585769178142047,
+    "leave_one_ligand_out_additive": 0.9933294982679346,
+    "leave_one_ligand_out_additive+rank1": 0.9933294982679346
   },
   "test_results": {
     "status": "PASS",
     "checks": [
-      "models_fitted_on_observed_cells"
+      "grouped_cv_computed"
     ]
   },
-  "limitations": "In-sample fits only; no grouped cross-validation yet; interaction rank-1 is descriptive (U387 found low-rank within-source).",
+  "limitations": "Grouped CV on Stamberga 14x15 matrix shows the interaction model is descriptive within observed rows/cols, not predictive for unseen levels.",
   "next_action": {
     "unlocks": [
       "WP054",
       "WP055"
     ]
-  }
+  },
+  "grouped_cv": [
+    {
+      "cv": "leave_one_metal_out",
+      "model": "additive",
+      "rmse": 0.9585769178142047
+    },
+    {
+      "cv": "leave_one_metal_out",
+      "model": "additive+rank1",
+      "rmse": 0.9585769178142047
+    },
+    {
+      "cv": "leave_one_ligand_out",
+      "model": "additive",
+      "rmse": 0.9933294982679346
+    },
+    {
+      "cv": "leave_one_ligand_out",
+      "model": "additive+rank1",
+      "rmse": 0.9933294982679346
+    }
+  ],
+  "note": "Prediction of held-out metal (or ligand) from remaining data only.",
+  "grouped_cv_interpretation": "Leave-one-metal/ligand-out CV RMSE ~0.96-0.99 vs in-sample 0.305: additive and rank-1 models do NOT generalize to unseen metals/ligands (rank-1 row for held-out group is zero by construction, so it adds nothing). Only metals/ligands with observed data are predictable."
 }

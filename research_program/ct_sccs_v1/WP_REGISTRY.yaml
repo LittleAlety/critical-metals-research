@@ -247,8 +247,8 @@ work_packages:
     dependencies: [WP030]
     output_dir: "outputs/ct_sccs_v1/WP031"
     gate: "G06"
-    engineering_status: PLANNED
-    scientific_status: NOT_TESTED
+    engineering_status: WAITING_HPC
+    scientific_status: NOT_COMPUTABLE
   - id: WP032
     title: "Batch geometry optimization and species-preservation checks"
     stage: "V"
