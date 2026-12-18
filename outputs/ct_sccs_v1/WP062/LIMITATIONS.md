@@ -1,0 +1,1 @@
+Full P6 prospective verdict remains open.

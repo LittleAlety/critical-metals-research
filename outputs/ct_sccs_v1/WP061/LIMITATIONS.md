@@ -1,0 +1,1 @@
+Requires a real sealed target and prediction.

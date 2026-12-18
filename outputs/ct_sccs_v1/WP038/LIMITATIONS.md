@@ -1,0 +1,1 @@
+CPCM implicit solvent ignores explicit solvent molecules and ion-pair formation; water La_LII missing; octanol pending; still single conformer per state.

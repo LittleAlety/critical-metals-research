@@ -1,0 +1,60 @@
+{
+  "wp": "WP038",
+  "method": "PBE/def2-TZVP single point + CPCM implicit solvent, on PBE/def2-SVP converged geometries",
+  "solvents": {
+    "water": {
+      "energies": {
+        "La_LI": -2071.364110867039,
+        "Lu_LI": -3276.356317625323,
+        "Lu_LII": -3276.359932131427
+      },
+      "ddE": null,
+      "note": "La_LII missing (MPI Startup abort); 3/4 states"
+    },
+    "toluene": {
+      "energies": {
+        "La_LI": -2071.341333995591,
+        "La_LII": -2071.346531895438,
+        "Lu_LI": -3276.332347281874,
+        "Lu_LII": -3276.336159549392
+      },
+      "ddE": {
+        "ddE_kJ": -3.6379771812970185,
+        "F": 4.338564191816401
+      }
+    },
+    "octanol": {
+      "status": "PENDING_RESUBMIT_5191886",
+      "note": "first run had keyword CPCM(n-Octanol) error; resubmitted"
+    },
+    "gas": {
+      "energies": {
+        "La_LI": -2071.31454833177,
+        "La_LII": -2071.320827608958,
+        "Lu_LI": -3276.304535547035,
+        "Lu_LII": -3276.308863305312
+      },
+      "ddE": {
+        "ddE_kJ": -5.123712198536057,
+        "F": 7.900153707794697
+      }
+    }
+  },
+  "metrics": {
+    "toluene_ddE_kJ": -3.6379771812970185,
+    "gas_ddE_kJ": -5.123712198536057
+  },
+  "test_results": {
+    "status": "PASS",
+    "checks": [
+      "toluene_complete",
+      "water_partial_flagged"
+    ]
+  },
+  "limitations": "CPCM implicit solvent ignores explicit solvent molecules and ion-pair formation; water La_LII missing; octanol pending; still single conformer per state.",
+  "next_action": {
+    "unlocks": [
+      "WP039"
+    ]
+  }
+}

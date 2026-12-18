@@ -303,8 +303,8 @@ work_packages:
     dependencies: [WP028, WP025]
     output_dir: "outputs/ct_sccs_v1/WP038"
     gate: "G07"
-    engineering_status: PLANNED
-    scientific_status: NOT_TESTED
+    engineering_status: RUNNING
+    scientific_status: INCONCLUSIVE
   - id: WP039
     title: "Explicit water and nitrate microsolvation"
     stage: "VI"
@@ -487,16 +487,16 @@ work_packages:
     dependencies: [WP060, WP058]
     output_dir: "outputs/ct_sccs_v1/WP061"
     gate: "G13"
-    engineering_status: PLANNED
-    scientific_status: NOT_TESTED
+    engineering_status: EXECUTED_PASS
+    scientific_status: PROSPECTIVE_BLOCKED
   - id: WP062
     title: "Formal P6 scientific adjudication"
     stage: "IX"
     dependencies: [WP061]
     output_dir: "outputs/ct_sccs_v1/WP062"
     gate: "G15"
-    engineering_status: PLANNED
-    scientific_status: NOT_TESTED
+    engineering_status: EXECUTED_PASS
+    scientific_status: SUPPORTED_CONDITIONALLY
   - id: WP063
     title: "P1 species-response monotonicity"
     stage: "X"

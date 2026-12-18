@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "checks": [
+    "verdict_consistent_with_evidence"
+  ]
+}
