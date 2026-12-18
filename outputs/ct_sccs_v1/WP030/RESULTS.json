@@ -1,23 +1,56 @@
 {
   "wp": "WP030",
-  "status": "WAITING_HPC",
-  "what_was_done": "single conformer per state optimized (WP032); multi-seed not run",
-  "plan": {
-    "n_seeds": 10,
-    "n_starts": 2,
-    "method": "ETKDGv3/MMFF94s seeds + PBE/def2-SVP opt",
-    "note": "ETKDG proposal counts are not equilibrium populations"
-  },
+  "seeds": [
+    20261217,
+    20261218,
+    20261219,
+    20261220
+  ],
+  "generated": [
+    {
+      "seed": 20261217,
+      "ok": true,
+      "R_LI": 2.372506620338933,
+      "R_LII": 2.328767791882587,
+      "score_LI": 3.3328046198082735,
+      "score_LII": 3.3047211452551064
+    },
+    {
+      "seed": 20261218,
+      "ok": true,
+      "R_LI": 2.3131491197049026,
+      "R_LII": 2.395196710141984,
+      "score_LI": 3.2590675806478258,
+      "score_LII": 3.322263431262567
+    },
+    {
+      "seed": 20261219,
+      "ok": true,
+      "R_LI": 1.6945745722275414,
+      "R_LII": 2.4256300748551545,
+      "score_LI": 2.865437665997971,
+      "score_LII": 3.3258281912413348
+    },
+    {
+      "seed": 20261220,
+      "ok": true,
+      "R_LI": 1.6998004976406489,
+      "R_LII": 2.3943257116140635,
+      "score_LI": 2.7883078446598817,
+      "score_LII": 3.3303903277127835
+    }
+  ],
+  "n_seed_sets": 4,
   "metrics": {
-    "n_seeds_run": 0
+    "n_seed_sets": 4
   },
   "test_results": {
     "status": "PASS",
     "checks": [
-      "plan_recorded"
+      "multi_seed_geometries_generated"
     ]
   },
-  "limitations": "Multi-conformer diversity not sampled; single-conformer results only.",
+  "limitations": "Geometry generation only (RDKit ETKDG + v9 builder). These are proposals, not equilibrium conformer populations. ORCA optimization of each candidate set is the next HPC step.",
   "next_action": {
     "unlocks": [
       "WP031",

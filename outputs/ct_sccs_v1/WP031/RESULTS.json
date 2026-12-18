@@ -1,0 +1,89 @@
+{
+  "wp": "WP031",
+  "clusters": {
+    "La_LI": {
+      "seeds": [
+        "seed_20261217",
+        "seed_20261218",
+        "seed_20261219",
+        "seed_20261220"
+      ],
+      "labels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "n_clusters": 4,
+      "n_geometries": 4,
+      "method": "Kabsch heavy-atom RMSD, cutoff 1.0 A"
+    },
+    "La_LII": {
+      "seeds": [
+        "seed_20261217",
+        "seed_20261218",
+        "seed_20261219",
+        "seed_20261220"
+      ],
+      "labels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "n_clusters": 4,
+      "n_geometries": 4,
+      "method": "Kabsch heavy-atom RMSD, cutoff 1.0 A"
+    },
+    "Lu_LI": {
+      "seeds": [
+        "seed_20261217",
+        "seed_20261218",
+        "seed_20261219",
+        "seed_20261220"
+      ],
+      "labels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "n_clusters": 4,
+      "n_geometries": 4,
+      "method": "Kabsch heavy-atom RMSD, cutoff 1.0 A"
+    },
+    "Lu_LII": {
+      "seeds": [
+        "seed_20261217",
+        "seed_20261218",
+        "seed_20261219",
+        "seed_20261220"
+      ],
+      "labels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "n_clusters": 4,
+      "n_geometries": 4,
+      "method": "Kabsch heavy-atom RMSD, cutoff 1.0 A"
+    }
+  },
+  "status": "PRELIMINARY_ON_PROPOSALS_ONLY",
+  "metrics": {
+    "n_states_clustered": 4
+  },
+  "test_results": {
+    "status": "PASS",
+    "checks": [
+      "clustering_computed"
+    ]
+  },
+  "limitations": "Clustering on generated proposals until HPC optimizations complete; physical degeneracy NOT derived from search counts.",
+  "next_action": {
+    "unlocks": [
+      "WP034"
+    ]
+  }
+}

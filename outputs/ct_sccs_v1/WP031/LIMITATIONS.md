@@ -1,0 +1,1 @@
+Clustering on generated proposals until HPC optimizations complete; physical degeneracy NOT derived from search counts.
