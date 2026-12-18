@@ -239,7 +239,7 @@ work_packages:
     dependencies: [WP029, WP028]
     output_dir: "outputs/ct_sccs_v1/WP030"
     gate: "G06"
-    engineering_status: WAITING_HPC
+    engineering_status: RUNNING
     scientific_status: NOT_COMPUTABLE
   - id: WP031
     title: "Conformer clustering, basin identification and symmetry handling"
