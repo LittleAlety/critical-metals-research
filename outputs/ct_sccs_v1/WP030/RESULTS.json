@@ -42,19 +42,264 @@
   ],
   "n_seed_sets": 4,
   "metrics": {
-    "n_seed_sets": 4
+    "n_structures": 16
   },
   "test_results": {
     "status": "PASS",
     "checks": [
-      "multi_seed_geometries_generated"
+      "composition_matches_v9",
+      "no_atom_overlap"
     ]
   },
-  "limitations": "Geometry generation only (RDKit ETKDG + v9 builder). These are proposals, not equilibrium conformer populations. ORCA optimization of each candidate set is the next HPC step.",
+  "limitations": "distance check on coordinates; vdW overlap thresholds are approximate.",
   "next_action": {
     "unlocks": [
       "WP031",
       "WP032"
     ]
-  }
+  },
+  "geometry_qc": [
+    {
+      "seed": "seed_20261217",
+      "state": "La_LI",
+      "exists": true,
+      "n_atoms": 84,
+      "composition": {
+        "C": 22,
+        "N": 5,
+        "O": 12,
+        "H": 44,
+        "La": 1
+      },
+      "composition_matches_v9": true,
+      "min_dist_A": 1.0740781050383872
+    },
+    {
+      "seed": "seed_20261217",
+      "state": "La_LII",
+      "exists": true,
+      "n_atoms": 84,
+      "composition": {
+        "C": 22,
+        "N": 5,
+        "O": 12,
+        "H": 44,
+        "La": 1
+      },
+      "composition_matches_v9": true,
+      "min_dist_A": 1.0887536643129747
+    },
+    {
+      "seed": "seed_20261217",
+      "state": "Lu_LI",
+      "exists": true,
+      "n_atoms": 84,
+      "composition": {
+        "C": 22,
+        "N": 5,
+        "O": 12,
+        "H": 44,
+        "Lu": 1
+      },
+      "composition_matches_v9": true,
+      "min_dist_A": 1.0740781050383872
+    },
+    {
+      "seed": "seed_20261217",
+      "state": "Lu_LII",
+      "exists": true,
+      "n_atoms": 84,
+      "composition": {
+        "C": 22,
+        "N": 5,
+        "O": 12,
+        "H": 44,
+        "Lu": 1
+      },
+      "composition_matches_v9": true,
+      "min_dist_A": 1.0887536643129747
+    },
+    {
+      "seed": "seed_20261218",
+      "state": "La_LI",
+      "exists": true,
+      "n_atoms": 84,
+      "composition": {
+        "C": 22,
+        "N": 5,
+        "O": 12,
+        "H": 44,
+        "La": 1
+      },
+      "composition_matches_v9": true,
+      "min_dist_A": 1.0789987538841461
+    },
+    {
+      "seed": "seed_20261218",
+      "state": "La_LII",
+      "exists": true,
+      "n_atoms": 84,
+      "composition": {
+        "C": 22,
+        "N": 5,
+        "O": 12,
+        "H": 44,
+        "La": 1
+      },
+      "composition_matches_v9": true,
+      "min_dist_A": 1.08039765276108
+    },
+    {
+      "seed": "seed_20261218",
+      "state": "Lu_LI",
+      "exists": true,
+      "n_atoms": 84,
+      "composition": {
+        "C": 22,
+        "N": 5,
+        "O": 12,
+        "H": 44,
+        "Lu": 1
+      },
+      "composition_matches_v9": true,
+      "min_dist_A": 1.0789987538841461
+    },
+    {
+      "seed": "seed_20261218",
+      "state": "Lu_LII",
+      "exists": true,
+      "n_atoms": 84,
+      "composition": {
+        "C": 22,
+        "N": 5,
+        "O": 12,
+        "H": 44,
+        "Lu": 1
+      },
+      "composition_matches_v9": true,
+      "min_dist_A": 1.08039765276108
+    },
+    {
+      "seed": "seed_20261219",
+      "state": "La_LI",
+      "exists": true,
+      "n_atoms": 84,
+      "composition": {
+        "C": 22,
+        "N": 5,
+        "O": 12,
+        "H": 44,
+        "La": 1
+      },
+      "composition_matches_v9": true,
+      "min_dist_A": 1.0881179009320447
+    },
+    {
+      "seed": "seed_20261219",
+      "state": "La_LII",
+      "exists": true,
+      "n_atoms": 84,
+      "composition": {
+        "C": 22,
+        "N": 5,
+        "O": 12,
+        "H": 44,
+        "La": 1
+      },
+      "composition_matches_v9": true,
+      "min_dist_A": 1.0867512557783485
+    },
+    {
+      "seed": "seed_20261219",
+      "state": "Lu_LI",
+      "exists": true,
+      "n_atoms": 84,
+      "composition": {
+        "C": 22,
+        "N": 5,
+        "O": 12,
+        "H": 44,
+        "Lu": 1
+      },
+      "composition_matches_v9": true,
+      "min_dist_A": 1.0881179009320447
+    },
+    {
+      "seed": "seed_20261219",
+      "state": "Lu_LII",
+      "exists": true,
+      "n_atoms": 84,
+      "composition": {
+        "C": 22,
+        "N": 5,
+        "O": 12,
+        "H": 44,
+        "Lu": 1
+      },
+      "composition_matches_v9": true,
+      "min_dist_A": 1.0867512557783485
+    },
+    {
+      "seed": "seed_20261220",
+      "state": "La_LI",
+      "exists": true,
+      "n_atoms": 84,
+      "composition": {
+        "C": 22,
+        "N": 5,
+        "O": 12,
+        "H": 44,
+        "La": 1
+      },
+      "composition_matches_v9": true,
+      "min_dist_A": 1.0961665968309582
+    },
+    {
+      "seed": "seed_20261220",
+      "state": "La_LII",
+      "exists": true,
+      "n_atoms": 84,
+      "composition": {
+        "C": 22,
+        "N": 5,
+        "O": 12,
+        "H": 44,
+        "La": 1
+      },
+      "composition_matches_v9": true,
+      "min_dist_A": 1.0882190582495692
+    },
+    {
+      "seed": "seed_20261220",
+      "state": "Lu_LI",
+      "exists": true,
+      "n_atoms": 84,
+      "composition": {
+        "C": 22,
+        "N": 5,
+        "O": 12,
+        "H": 44,
+        "Lu": 1
+      },
+      "composition_matches_v9": true,
+      "min_dist_A": 1.0961665968309582
+    },
+    {
+      "seed": "seed_20261220",
+      "state": "Lu_LII",
+      "exists": true,
+      "n_atoms": 84,
+      "composition": {
+        "C": 22,
+        "N": 5,
+        "O": 12,
+        "H": 44,
+        "Lu": 1
+      },
+      "composition_matches_v9": true,
+      "min_dist_A": 1.0882190582495692
+    }
+  ],
+  "all_compositions_match": true,
+  "min_min_dist": 1.0740781050383872
 }
