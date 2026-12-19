@@ -239,16 +239,16 @@ work_packages:
     dependencies: [WP029, WP028]
     output_dir: "outputs/ct_sccs_v1/WP030"
     gate: "G06"
-    engineering_status: RUNNING
-    scientific_status: NOT_COMPUTABLE
+    engineering_status: WAITING_HPC
+    scientific_status: INCONCLUSIVE
   - id: WP031
     title: "Conformer clustering, basin identification and symmetry handling"
     stage: "V"
     dependencies: [WP030]
     output_dir: "outputs/ct_sccs_v1/WP031"
     gate: "G06"
-    engineering_status: WAITING_HPC
-    scientific_status: NOT_COMPUTABLE
+    engineering_status: NEEDS_REVIEW
+    scientific_status: INCONCLUSIVE
   - id: WP032
     title: "Batch geometry optimization and species-preservation checks"
     stage: "V"
@@ -271,16 +271,16 @@ work_packages:
     dependencies: [WP031, WP033]
     output_dir: "outputs/ct_sccs_v1/WP034"
     gate: "G06"
-    engineering_status: PLANNED
-    scientific_status: NOT_TESTED
+    engineering_status: NEEDS_REVIEW
+    scientific_status: INCONCLUSIVE
   - id: WP035
     title: "Ensemble convergence and uncertainty assessment"
     stage: "V"
     dependencies: [WP034]
     output_dir: "outputs/ct_sccs_v1/WP035"
     gate: "G06"
-    engineering_status: PLANNED
-    scientific_status: NOT_TESTED
+    engineering_status: NEEDS_REVIEW
+    scientific_status: INCONCLUSIVE
   - id: WP036
     title: "P6 known four-state retrospective benchmark"
     stage: "V"

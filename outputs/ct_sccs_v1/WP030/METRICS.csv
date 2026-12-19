@@ -1,2 +1,5 @@
 metric,value
-n_seeds_run,0
+n_structures,16
+converged_states,5
+unconverged_states,2
+not_started_states,5

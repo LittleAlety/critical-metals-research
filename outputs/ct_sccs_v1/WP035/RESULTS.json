@@ -1,0 +1,60 @@
+{
+  "wp": "WP035",
+  "states": {
+    "La_LI": {
+      "n": 2,
+      "G_ensemble": -5432293.773310762,
+      "leave_one_out_G": [
+        -5432293.095078785,
+        -5432290.2289360035
+      ],
+      "max_leave_one_out_delta_kJ": 3.5443747583776712,
+      "energy_spread_kJ": 2.8661427806033135
+    },
+    "La_LII": {
+      "n": 2,
+      "G_ensemble": -5432307.91866321,
+      "leave_one_out_G": [
+        -5432307.908515278,
+        -5432294.283483839
+      ],
+      "max_leave_one_out_delta_kJ": 13.635179371573031,
+      "energy_spread_kJ": 13.625031439672357
+    },
+    "Lu_LI": {
+      "n": 2,
+      "G_ensemble": -8595827.799312986,
+      "leave_one_out_G": [
+        -8595827.219976097,
+        -8595823.911601067
+      ],
+      "max_leave_one_out_delta_kJ": 3.8877119198441505,
+      "energy_spread_kJ": 3.3083750303550676
+    },
+    "Lu_LII": {
+      "n": 2,
+      "G_ensemble": -8595839.887930477,
+      "leave_one_out_G": [
+        -8595839.884155618,
+        -8595823.804478208
+      ],
+      "max_leave_one_out_delta_kJ": 16.08345226943493,
+      "energy_spread_kJ": 16.079677409823173
+    }
+  },
+  "metrics": {
+    "La_LI": 3.5443747583776712,
+    "La_LII": 13.635179371573031,
+    "Lu_LI": 3.8877119198441505,
+    "Lu_LII": 16.08345226943493
+  },
+  "status": "NOT_CONVERGED",
+  "test_results": {
+    "status": "PASS",
+    "checks": [
+      "convergence_delta_computed",
+      "nonconvergence_not_mislabeled"
+    ]
+  },
+  "limitations": "Only two complete seeds; leave-one-out values use electronic energies, not thermal Gibbs. This is a heuristic diagnostic and indicates nonconvergence when large."
+}

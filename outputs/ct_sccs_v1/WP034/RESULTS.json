@@ -1,0 +1,80 @@
+{
+  "wp": "WP034",
+  "T_K": 298.15,
+  "states": {
+    "La_LI": {
+      "n_basins": 2,
+      "electronic_energies_kJ": [
+        -5432290.2289360035,
+        -5432293.095078785
+      ],
+      "E_ensemble_electronic_kJ": -5432293.773310762,
+      "weights": [
+        0.23936045819926147,
+        0.7606395418007386
+      ],
+      "degeneracy_source": "1 per basin (no symmetry degeneracy yet)"
+    },
+    "La_LII": {
+      "n_basins": 2,
+      "electronic_energies_kJ": [
+        -5432307.908515278,
+        -5432294.283483839
+      ],
+      "E_ensemble_electronic_kJ": -5432307.91866321,
+      "weights": [
+        0.9959147379066176,
+        0.004085262093382398
+      ],
+      "degeneracy_source": "1 per basin (no symmetry degeneracy yet)"
+    },
+    "Lu_LI": {
+      "n_basins": 2,
+      "electronic_energies_kJ": [
+        -8595823.911601067,
+        -8595827.219976097
+      ],
+      "E_ensemble_electronic_kJ": -8595827.799312986,
+      "weights": [
+        0.20840221909346926,
+        0.7915977809065309
+      ],
+      "degeneracy_source": "1 per basin (no symmetry degeneracy yet)"
+    },
+    "Lu_LII": {
+      "n_basins": 2,
+      "electronic_energies_kJ": [
+        -8595839.884155618,
+        -8595823.804478208
+      ],
+      "E_ensemble_electronic_kJ": -8595839.887930477,
+      "weights": [
+        0.9984783980025024,
+        0.0015216019974977244
+      ],
+      "degeneracy_source": "1 per basin (no symmetry degeneracy yet)"
+    }
+  },
+  "ddE_ensemble_electronic_kJ": -2.056734958663583,
+  "F_from_ddE_formal_only": 2.292579345391763,
+  "warning": "Electronic energy cross-ratio only; not Gibbs free energy or an extraction prediction.",
+  "status": "MULTI_SEED_PRELIMINARY",
+  "seed_coverage": {
+    "complete_four_state_seeds": [
+      "20261217",
+      "20261218"
+    ],
+    "partial_seed19_La_LII_excluded_from_cross_state_ensemble": true,
+    "seed19_unconverged_structures_excluded": true,
+    "seed20_not_started": true
+  },
+  "interpretation": "Preliminary ensemble over two complete seeds only; do not treat as converged. WP035 leave-one-out changes are large.",
+  "test_results": {
+    "status": "PASS",
+    "checks": [
+      "electronic_energy_proxy_computed",
+      "partial_seed_excluded"
+    ]
+  },
+  "limitations": "Only two complete seeds; electronic energies only (no thermal/solvation corrections); degeneracy d_c=1 (no symmetry); physical degeneracy must come from symmetry, not search count."
+}

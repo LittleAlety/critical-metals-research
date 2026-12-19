@@ -4,83 +4,73 @@
     "La_LI": {
       "seeds": [
         "seed_20261217",
-        "seed_20261218",
-        "seed_20261219",
-        "seed_20261220"
+        "seed_20261218"
       ],
       "labels": [
         0,
-        1,
-        2,
-        3
+        1
       ],
-      "n_clusters": 4,
-      "n_geometries": 4,
+      "n_clusters": 2,
+      "n_geometries": 2,
       "method": "Kabsch heavy-atom RMSD, cutoff 1.0 A"
     },
     "La_LII": {
       "seeds": [
         "seed_20261217",
         "seed_20261218",
-        "seed_20261219",
-        "seed_20261220"
+        "seed_20261219"
       ],
       "labels": [
         0,
         1,
-        2,
-        3
+        2
       ],
-      "n_clusters": 4,
-      "n_geometries": 4,
+      "n_clusters": 3,
+      "n_geometries": 3,
       "method": "Kabsch heavy-atom RMSD, cutoff 1.0 A"
     },
     "Lu_LI": {
       "seeds": [
         "seed_20261217",
-        "seed_20261218",
-        "seed_20261219",
-        "seed_20261220"
+        "seed_20261218"
       ],
       "labels": [
         0,
-        1,
-        2,
-        3
+        1
       ],
-      "n_clusters": 4,
-      "n_geometries": 4,
+      "n_clusters": 2,
+      "n_geometries": 2,
       "method": "Kabsch heavy-atom RMSD, cutoff 1.0 A"
     },
     "Lu_LII": {
       "seeds": [
         "seed_20261217",
-        "seed_20261218",
-        "seed_20261219",
-        "seed_20261220"
+        "seed_20261218"
       ],
       "labels": [
         0,
-        1,
-        2,
-        3
+        1
       ],
-      "n_clusters": 4,
-      "n_geometries": 4,
+      "n_clusters": 2,
+      "n_geometries": 2,
       "method": "Kabsch heavy-atom RMSD, cutoff 1.0 A"
     }
   },
-  "status": "PRELIMINARY_ON_PROPOSALS_ONLY",
+  "status": "PARTIAL_OPTIMIZED",
   "metrics": {
-    "n_states_clustered": 4
+    "n_states_clustered": 4,
+    "n_optimized": 9,
+    "n_observed": 9,
+    "n_expected": 16
   },
   "test_results": {
     "status": "PASS",
     "checks": [
-      "clustering_computed"
+      "optimized_geometries_only",
+      "partial_seed_not_treated_as_full_set"
     ]
   },
-  "limitations": "Clustering on generated proposals until HPC optimizations complete; physical degeneracy NOT derived from search counts.",
+  "limitations": "Nine optimized geometries across four states were clustered; only five belong to a complete new four-state seed set plus the existing seed17. Partial seed19 La_LII is not used in ensemble. Remaining proposals excluded.",
   "next_action": {
     "unlocks": [
       "WP034"

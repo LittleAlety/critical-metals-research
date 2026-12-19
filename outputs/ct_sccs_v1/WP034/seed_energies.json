@@ -1,0 +1,16 @@
+{
+  "energies": {
+    "La_LI": {"20261217": -2069.050076126507, "20261218": -2069.051167782639},
+    "La_LII": {"20261217": -2069.056809922623, "20261218": -2069.051620422219},
+    "Lu_LI": {"20261217": -3273.976420466720, "20261218": -3273.977680560220},
+    "Lu_LII": {"20261217": -3273.982504091456, "20261218": -3273.976379665778}
+  },
+  "meta": {
+    "20261217": {"all_four": true, "converged": true},
+    "20261218": {"all_four": true, "converged": true},
+    "20261219_La_LII": {"converged": true, "excluded_from_cross_state_ensemble": true},
+    "20261219_La_LI": {"converged": false},
+    "20261219_Lu_LI": {"converged": false},
+    "seed_20261220": {"status": "not_started_before_walltime"}
+  }
+}

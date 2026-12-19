@@ -1,6 +1,7 @@
 {
   "status": "PASS",
   "checks": [
-    "plan_recorded"
+    "composition_matches_v9",
+    "no_atom_overlap"
   ]
 }

@@ -1,6 +1,6 @@
 # CT-SCCS v1 — SESSION HANDOFF
 
-Last updated: 2026-12-18 ~09:00 +08:00
+Last updated: 2026-12-19 15:25 +08:00
 
 ## 1. Branch and commits
 
@@ -14,16 +14,18 @@ Last updated: 2026-12-18 ~09:00 +08:00
   different lineage; do NOT force-push over it.
 - `origin/research/u388-independent-parameters` at `052ccca`.
 
-## 2. Work packages state (latest CURRENT_STATE)
+## 2. Work packages state (regenerated 2026-12-19)
 
-- EXECUTED_PASS: most WPs (about 76)
-- WAITING_HPC: WP026 done actually (see below), WP030 (conformer plan),
-  WP039 (explicit microsolvation plan)
-- NEEDS_REVIEW: WP036 (preliminary retrospective benchmark — WP034 conformer
-  ensemble not done)
-- PROSPECTIVE_BLOCKED: WP057, WP058, WP059, WP060, WP061
-- READY: 0 (all unblocked work done; remaining depend on HPC explicit solvent
-  / conformer search / unseen target)
+- CURRENT_STATE was regenerated from WP_REGISTRY. The earlier manually written
+  count was stale; use CURRENT_STATE.json as authoritative.
+- WP030: WAITING_HPC after batch 5194946 hit 24-hour time limit.
+- WP031/WP034/WP035: NEEDS_REVIEW / INCONCLUSIVE partial analysis only; do not
+  treat raw proposals as optimized basins or partial seed coverage as converged.
+- WP036: NEEDS_REVIEW pending multi-seed ensemble.
+- WP039: WAITING_HPC (explicit microsolvation plan only).
+- WP057-WP062: PROSPECTIVE_BLOCKED (no unseen independent target).
+- READY: 0 at last scheduler run; continuation depends on HPC recovery and/or
+  independent-target data.
 
 ## 3. Key scientific results (new this continuation)
 
@@ -41,24 +43,56 @@ Last updated: 2026-12-18 ~09:00 +08:00
 
 ## 4. HPC
 
-- All jobs completed; queue empty at last check:
-  - 5172808 four-state SP; 5173006 opt_La_LI (max cycles); 5182892 La_LI restart (converged)
-  - 5185227 La_LI freq; 5186171 La_LII/Lu_LI/Lu_LII freq (all 0 imaginary)
-  - 5190319 20 basis/dispersion SP (WP026)
-  - 5191579 solvent SP (water partial, toluene done, octanol keyword fail)
-  - 5191886 solvent resubmit (octanol 4 + water La_LII) completed
-- Bridge: `E:/软件/超算连接/hpc/hpc.ps1`
-- Background: monitor job j-kna9fh (watch 5191886, job done — can kill);
-  sleep job j-d0l3jr (3h, started ~05:31, fires ~08:31).
+- WP030 job 5194946 `u405_mseed` **CANCELLED_TIME_LIMIT** at 24h on
+  2026-12-19 10:04. Six shell commands were attempted. Five geometries converged:
+  seed18 four states and seed19 La_LII. Seed19 La_LI and Lu_LI did not HURRAY;
+  seed19 Lu_LII and seed20 four states were not started.
+- Energies (Eh): seed18 La_LI -2069.051167782639, La_LII -2069.051620422219,
+  Lu_LI -3273.977680560220, Lu_LII -3273.976379665778; seed19 La_LII
+  -2069.052153972644. Seed19 unconverged final energies are excluded from ensembles.
+- Existing seed17 plus complete seed18 electronic-energy ensemble proxy gives
+  ddE=-2.0567 kJ/mol (F=2.293), explicitly NOT Gibbs / NOT predictive.
+  WP035 leave-one-out changes 3.54-16.08 kJ/mol -> NOT_CONVERGED.
+- WP031 now clusters optimized geometries only: 9 optimized geometry files
+  across 4 states, five in one complete new seed + four baseline seed17; status
+  PARTIAL_OPTIMIZED; raw proposals are excluded.
+- Preliminary seed17/seed18 complete-set double difference: seed18 alone
+  -4.6039 kJ/mol (F=6.406); two-seed Boltzmann cross ratio from energies
+  -2.0567 kJ/mol (F=2.293), with WP035 leave-one-out sensitivity 3.54-16.08
+  kJ/mol -> explicitly NOT_CONVERGED / INCONCLUSIVE.
+- Recovery attempt for seven remaining/interrupted jobs was prepared locally,
+  but not submitted: current session cannot find PowerShell 7 (`pwsh.exe`), and
+  the HPC bridge refuses to run under Windows PowerShell 5.1. Do not claim
+  these jobs are queued. The attempt failed at the bridge launcher before any
+  new submission; next session must restore/locate pwsh, verify queue and remote
+  inputs, then submit `calculations/ct_sccs_v1/WP030/u405_mseed_r2.sbatch`.
+- Other completed jobs: 5172808 four-state SP; 5173006 opt_La_LI max cycles;
+  5182892 La_LI restart converged; 5185227/5186171 frequencies;
+  5190319 basis sensitivity; 5191579/5191886 CPCM solvent jobs.
+- Bridge path: `E:/软件/超算连接/hpc/hpc.ps1`; once pwsh is available, upload
+  `calculations/ct_sccs_v1/WP030/` recovery files and submit
+  `u405_mseed_r2.sbatch`.
+- No active queue known; last usable query was before the PowerShell 7 lookup.
 
 ## 5. Blockers / next
 
 - Remaining READY: none. Open items:
-  - WP039 explicit microsolvation (needs heavy HPC; plan written)
-  - WP030 multi-seed conformer search (plan written, WAITING_HPC)
-  - WP060-062 independent prediction: PROSPECTIVE_BLOCKED (no unseen target)
-  - WP036 NEEDS_REVIEW (conformer ensemble WP034 not done)
-- GitHub push intermittently fails; retry.
+  - WP030 multi-seed: five converged geometries archived; seven states need
+    restart/initial optimization. Recovery input builder is
+    `scripts/ct_sccs_v1/wp030_prepare_resume.py`; output sbatch is
+    `calculations/ct_sccs_v1/WP030/u405_mseed_r2.sbatch`.
+  - WP031 cluster only optimized geometries; the earlier proposal clustering
+    result was corrected. Current WP031 is INCONCLUSIVE with five optimized
+    geometries and four distinct seeds (not a complete four-state seed set).
+  - WP034/WP035 partial 2-seed ensemble is NOT_CONVERGED. Current energies are
+    electronic energies, not thermal Gibbs; use only as preliminary sensitivity.
+  - WP039 explicit microsolvation (heavy HPC; plan written).
+  - WP057-WP062 independent prediction: PROSPECTIVE_BLOCKED (no unseen target).
+  - WP036 NEEDS_REVIEW pending complete ensemble / solution contributions.
+- HPC recovery is blocked until a PowerShell 7 executable is restored in this
+  session; the bridge will not run under Windows PowerShell 5.1.
+- GitHub push intermittently fails; latest local commits should be pushed when
+  network permits.
 
 ## 6. Read first next call
 

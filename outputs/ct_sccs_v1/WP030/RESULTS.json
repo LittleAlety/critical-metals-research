@@ -42,7 +42,10 @@
   ],
   "n_seed_sets": 4,
   "metrics": {
-    "n_structures": 16
+    "n_structures": 16,
+    "converged_states": 5,
+    "unconverged_states": 2,
+    "not_started_states": 5
   },
   "test_results": {
     "status": "PASS",
@@ -51,7 +54,7 @@
       "no_atom_overlap"
     ]
   },
-  "limitations": "distance check on coordinates; vdW overlap thresholds are approximate.",
+  "limitations": "Partial batch only; do not interpret partial seed coverage as a complete ensemble.",
   "next_action": {
     "unlocks": [
       "WP031",
@@ -301,5 +304,29 @@
     }
   ],
   "all_compositions_match": true,
-  "min_min_dist": 1.0740781050383872
+  "min_min_dist": 1.0740781050383872,
+  "hpc_batch": {
+    "job_id": "5194946",
+    "status": "CANCELLED_TIME_LIMIT",
+    "walltime_hours": 24,
+    "converged_states": [
+      "seed_20261218_La_LI",
+      "seed_20261218_La_LII",
+      "seed_20261218_Lu_LI",
+      "seed_20261218_Lu_LII",
+      "seed_20261219_La_LII"
+    ],
+    "unconverged_states": [
+      "seed_20261219_La_LI",
+      "seed_20261219_Lu_LI"
+    ],
+    "not_started_states": [
+      "seed_20261219_Lu_LII",
+      "seed_20261220_La_LI",
+      "seed_20261220_La_LII",
+      "seed_20261220_Lu_LI",
+      "seed_20261220_Lu_LII"
+    ]
+  },
+  "status": "PARTIAL_WAITING_HPC"
 }

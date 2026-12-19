@@ -61,12 +61,18 @@ def main():
     data = {}
     for st in states:
         for seed in seeds:
-            opt = os.path.join(STRUCT, f"opt_{seed}_{st}.xyz")
+            opt_candidates = [
+                os.path.join(STRUCT, f"opt_{seed}_{st}.xyz"),
+                os.path.join(STRUCT, f"{seed}_{st}_opt.xyz"),
+            ]
+            opt = next((x for x in opt_candidates if os.path.exists(x)), None)
             raw = os.path.join(STRUCT, seed, st + ".xyz")
-            p = opt if os.path.exists(opt) else (raw if os.path.exists(raw) else None)
+            # For WP031 production clustering, include only optimized geometries.
+            # Raw proposals are not equilibrium basins and must not enter this result.
+            p = opt if opt else None
             if p:
                 syms, pos = read_xyz(p)
-                data.setdefault(st, {}).setdefault(seed, (syms, pos, bool(os.path.exists(opt))))
+                data.setdefault(st, {}).setdefault(seed, (syms, pos, bool(opt)))
 
     clusters = {}
     for st in states:
@@ -95,16 +101,22 @@ def main():
             "n_geometries": len(names),
             "method": "Kabsch heavy-atom RMSD, cutoff 1.0 A",
         }
+    n_optimized = sum(1 for st in data for s in data[st] if data[st][s][2])
+    n_observed = sum(len(data[st]) for st in data)
+    expected_structures = 16  # 4 seeds x 4 states registered in WP030
+    status = ("ON_OPTIMIZED" if n_optimized == expected_structures else
+              "PARTIAL_OPTIMIZED" if n_optimized else
+              "PRELIMINARY_ON_PROPOSALS_ONLY")
     results = {
         "wp": "WP031",
         "clusters": clusters,
-        "status": "PRELIMINARY_ON_PROPOSALS_ONLY" if not any(
-            data[st][s][2] for st in data for s in data[st]) else "ON_OPTIMIZED",
-        "metrics": {"n_states_clustered": len(clusters)},
+        "status": status,
+        "metrics": {"n_states_clustered": len(clusters), "n_optimized": n_optimized, "n_observed": n_observed, "n_expected": expected_structures},
         "test_results": {"status": "PASS", "checks": ["clustering_computed"]},
         "limitations": (
-            "Clustering on generated proposals until HPC optimizations complete; "
-            "physical degeneracy NOT derived from search counts."
+            "Only geometries with *_opt.xyz are optimized; remaining seed entries "
+            "are proposal structures and are not equilibrium basins. Physical "
+            "degeneracy is NOT derived from search counts."
         ),
         "next_action": {"unlocks": ["WP034"]},
     }

@@ -1,1 +1,1 @@
-Multi-conformer diversity not sampled; single-conformer results only.
+Partial batch only; do not interpret partial seed coverage as a complete ensemble.
