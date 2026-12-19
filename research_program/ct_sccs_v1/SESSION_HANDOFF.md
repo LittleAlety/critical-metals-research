@@ -6,9 +6,9 @@ Last updated: 2026-12-19 15:25 +08:00
 
 - Local repo: `F:/偷偷做点东西/Critical-Metals-Research-v0.2`
 - Branch: `research/u387-nonlinear-thermodynamic-response`
-- Local branch currently contains commit `3c72798` (partial WP030 audit and
-  ensemble-semantic correction). The local `origin/research/ct-sccs-v1-longrun`
-  tracking ref is stale;
+- Local branch currently contains commit `0599ac6` (verified partial WP030
+  geometries, corrected ensemble semantics, and refreshed state). The local
+  `origin/research/ct-sccs-v1-longrun` tracking ref is stale at `49bfced`;
   pushes/fetches have been failing due to GitHub connection resets. Retry after
   network recovers; do not claim the local partial-batch reconciliation is
   already on the remote.
