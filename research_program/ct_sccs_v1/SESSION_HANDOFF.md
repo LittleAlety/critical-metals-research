@@ -1,14 +1,15 @@
 # CT-SCCS v1 — SESSION HANDOFF
 
-Last updated: 2026-12-19 17:15 +08:00
+Last updated: 2026-12-20 02:26 +08:00
 
 ## 1. Branch and commits
 
 - Local repo: `F:/偷偷做点东西/Critical-Metals-Research-v0.2`
 - Branch: `research/u387-nonlinear-thermodynamic-response`
-- Local branch currently contains `37ab0bb` (seed19 La_LI recovery result and
-  handoff update). The remote tracking ref was last verified at `fce80fc`; newer
-  local commits are not yet confirmed remote because GitHub HTTPS resets continue.
+- Local and remote `research/ct-sccs-v1-longrun` are both at `9a7fe64`
+  (WP034 seed sensitivity + optimized-geometry QC), verified with `git ls-remote`.
+- EVIDENCE_LEDGER.csv and RISK_REGISTER.csv were repaired into well-formed CSV
+  (quoted internal commas; literal \n removed; missing uncertainty marked).
 - `origin/research/u387-nonlinear-thermodynamic-response` at `2ed24ea` is a
   different lineage; do NOT force-push over it.
 - `origin/research/u388-independent-parameters` at `052ccca`.
