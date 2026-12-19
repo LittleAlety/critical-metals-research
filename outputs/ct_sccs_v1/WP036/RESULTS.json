@@ -37,7 +37,8 @@
     "status": "PASS",
     "checks": [
       "comparison_reported",
-      "retrospective_status_stated"
+      "retrospective_status_stated",
+      "partial_scope_not_mislabeled"
     ]
   },
   "limitations": "Not a solution free energy; ASSUMPTION geometry; singleton structure per state; method-level not ensemble-level; no uncertainty budget.",
@@ -47,5 +48,8 @@
       "WP043",
       "WP059"
     ]
-  }
+  },
+  "status": "NEEDS_REVIEW",
+  "scientific_status": "INCONCLUSIVE",
+  "reason": "Retrospective single-conformer comparison only; multi-seed ensemble and solution-phase contributions are incomplete."
 }
