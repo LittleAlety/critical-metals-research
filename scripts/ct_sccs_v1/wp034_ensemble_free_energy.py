@@ -46,7 +46,13 @@ def main():
         raw = json.load(open(en_path, encoding="utf-8"))
         seed_energies = raw.get("energies", raw)
 
-    complete_seeds = sorted(set.intersection(*(set(v) for v in seed_energies.values()))) if seed_energies else []
+    STATES = ["La_LI", "La_LII", "Lu_LI", "Lu_LII"]
+    all_seeds = sorted(set().union(*(set(v) for v in seed_energies.values()))) if seed_energies else []
+    if all(st in seed_energies for st in STATES) and seed_energies:
+        complete_seeds = sorted(set.intersection(*(set(seed_energies[st]) for st in STATES)))
+    else:
+        complete_seeds = []
+    partial_seeds = [s for s in all_seeds if s not in complete_seeds]
     results = {"wp": "WP034", "T_K": T, "states": {}}
     for st in ["La_LI", "La_LII", "Lu_LI", "Lu_LII"]:
         if st in seed_energies and seed_energies[st] and complete_seeds:
@@ -79,16 +85,16 @@ def main():
     results["status"] = "MULTI_SEED_PRELIMINARY" if complete_seeds else "SINGLE_CONFORMER_ONLY"
     results["seed_coverage"] = {
         "complete_four_state_seeds": complete_seeds,
-        "partial_seed19_La_LII_excluded_from_cross_state_ensemble": True,
-        "seed19_unconverged_structures_excluded": True,
-        "seed20_not_started": True,
+        "partial_seeds_excluded_from_cross_state_ensemble": partial_seeds,
+        "rule": "a seed enters only when all four state electronic energies are present and converged",
     }
     results["interpretation"] = (
-        "Preliminary ensemble over two complete seeds only; do not treat as converged. "
-        "WP035 leave-one-out changes are large."
+        "Preliminary electronic-energy ensemble over complete four-state seeds only; no thermal or "
+        "solvation corrections, so this is a sensitivity proxy, not a Gibbs free energy."
     )
     results["test_results"] = {"status": "PASS", "checks": ["electronic_energy_proxy_computed", "partial_seed_excluded"]}
-    results["limitations"] = ("Only two complete seeds; electronic energies only (no thermal/solvation corrections); degeneracy d_c=1 (no symmetry); physical degeneracy must come from symmetry, not search count.")
+    results["limitations"] = ("Electronic energies only (no thermal/solvation corrections); degeneracy d_c=1 (no symmetry); "
+        "physical degeneracy must come from symmetry, not search count; convergence assessed separately in WP035.")
     os.makedirs(OUT, exist_ok=True)
     json.dump(results, open(os.path.join(OUT, "RESULTS.json"), "w", encoding="utf-8"), indent=2, ensure_ascii=False)
     print("WP034 status:", results["status"],

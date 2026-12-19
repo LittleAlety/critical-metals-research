@@ -45,7 +45,8 @@
     "n_structures": 16,
     "converged_states": 7,
     "unconverged_states": 0,
-    "not_started_states": 5
+    "not_started_states": 4,
+    "in_progress_states": 1
   },
   "test_results": {
     "status": "PASS",
@@ -320,14 +321,22 @@
     ],
     "unconverged_states": [],
     "not_started_states": [
-      "seed_20261219_Lu_LII",
       "seed_20261220_La_LI",
       "seed_20261220_La_LII",
       "seed_20261220_Lu_LI",
       "seed_20261220_Lu_LII"
-    ]
+    ],
+    "in_progress_states": [
+      "seed_20261219_Lu_LII"
+    ],
+    "recovery_job": {
+      "job_id": "5217027",
+      "name": "u405_mseed_r2",
+      "state": "RUNNING",
+      "node": "n0348"
+    }
   },
-  "status": "PARTIAL_WAITING_HPC",
+  "status": "PARTIAL_RECOVERY_RUNNING",
   "verified_energy_hartree": {
     "seed_20261218_La_LI": -2069.051167782639,
     "seed_20261218_La_LII": -2069.051620422219,

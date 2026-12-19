@@ -7,7 +7,8 @@
     },
     "La_LII": {
       "20261217": -2069.056809922623,
-      "20261218": -2069.051620422219
+      "20261218": -2069.051620422219,
+      "20261219": -2069.052153972644
     },
     "Lu_LI": {
       "20261217": -3273.97642046672,
@@ -30,19 +31,19 @@
     },
     "20261219_La_LII": {
       "converged": true,
-      "excluded_from_cross_state_ensemble": true
+      "excluded_from_cross_state_ensemble": "seed19 Lu_LII optimization still running (job 5217027)"
     },
     "20261219_La_LI": {
       "converged": true,
-      "excluded_from_cross_state_ensemble": "seed19 Lu_LI and Lu_LII not both converged yet"
+      "excluded_from_cross_state_ensemble": "seed19 Lu_LII optimization still running (job 5217027)"
     },
     "20261219_Lu_LI": {
       "converged": true,
-      "excluded_from_cross_state_ensemble": "seed19 La_LII/Lu_LII not both available as complete converged set"
+      "excluded_from_cross_state_ensemble": "seed19 Lu_LII optimization still running (job 5217027)"
     },
     "seed_20261220": {
-      "status": "not_started_before_walltime"
+      "status": "not_started; queued behind seed19 Lu_LII in job 5217027"
     }
   },
-  "interpretation": "Only complete seeds 20261217 and 20261218 enter cross-state ensemble. Energies are electronic single-point values; no thermal/solvation corrections. Seed19 partial/unconverged entries excluded."
+  "interpretation": "Only complete four-state seeds (20261217, 20261218) enter the cross-state ensemble. Seed19 has 3/4 states converged; it enters only after Lu_LII convergence is verified. Energies are electronic single points; no thermal/solvation corrections."
 }

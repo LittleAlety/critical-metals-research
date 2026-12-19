@@ -64,11 +64,12 @@
       "20261217",
       "20261218"
     ],
-    "partial_seed19_La_LII_excluded_from_cross_state_ensemble": true,
-    "seed19_unconverged_structures_excluded": true,
-    "seed20_not_started": true
+    "partial_seeds_excluded_from_cross_state_ensemble": [
+      "20261219"
+    ],
+    "rule": "a seed enters only when all four state electronic energies are present and converged"
   },
-  "interpretation": "Preliminary ensemble over two complete seeds only; do not treat as converged. WP035 leave-one-out changes are large.",
+  "interpretation": "Preliminary electronic-energy ensemble over complete four-state seeds only; no thermal or solvation corrections, so this is a sensitivity proxy, not a Gibbs free energy.",
   "test_results": {
     "status": "PASS",
     "checks": [
@@ -76,5 +77,5 @@
       "partial_seed_excluded"
     ]
   },
-  "limitations": "Only two complete seeds; electronic energies only (no thermal/solvation corrections); degeneracy d_c=1 (no symmetry); physical degeneracy must come from symmetry, not search count."
+  "limitations": "Electronic energies only (no thermal/solvation corrections); degeneracy d_c=1 (no symmetry); physical degeneracy must come from symmetry, not search count; convergence assessed separately in WP035."
 }

@@ -2,20 +2,27 @@
   "wp": "WP035",
   "states": {
     "La_LI": {
-      "n": 3,
-      "G_ensemble": -5432293.7763146665,
-      "leave_one_out_G": [
-        -5432290.241461624,
-        -5432293.0990272155,
-        -5432293.773310762
+      "n_complete_seeds": 2,
+      "electronic_energies_Eh": [
+        -2069.051167782639,
+        -2069.050076126507
       ],
-      "max_leave_one_out_delta_kJ": 3.53485304210335,
-      "energy_spread_kJ": 15.968148497673571
+      "E_ensemble_electronic_kJ": -5432293.773310762,
+      "leave_one_out_E_electronic_kJ": [
+        -5432293.095078785,
+        -5432290.2289360035
+      ],
+      "max_leave_one_out_delta_kJ": 3.5443747583776712,
+      "energy_spread_kJ": 2.8661427806033135
     },
     "La_LII": {
-      "n": 2,
-      "G_ensemble": -5432307.91866321,
-      "leave_one_out_G": [
+      "n_complete_seeds": 2,
+      "electronic_energies_Eh": [
+        -2069.056809922623,
+        -2069.051620422219
+      ],
+      "E_ensemble_electronic_kJ": -5432307.91866321,
+      "leave_one_out_E_electronic_kJ": [
         -5432307.908515278,
         -5432294.283483839
       ],
@@ -23,20 +30,27 @@
       "energy_spread_kJ": 13.625031439672357
     },
     "Lu_LI": {
-      "n": 3,
-      "G_ensemble": -8595827.80172664,
-      "leave_one_out_G": [
-        -8595823.92316141,
-        -8595827.223024797,
-        -8595827.799312986
+      "n_complete_seeds": 2,
+      "electronic_energies_Eh": [
+        -3273.97768056022,
+        -3273.97642046672
       ],
-      "max_leave_one_out_delta_kJ": 3.878565229475498,
-      "energy_spread_kJ": 16.60966517224686
+      "E_ensemble_electronic_kJ": -8595827.799312986,
+      "leave_one_out_E_electronic_kJ": [
+        -8595827.219976097,
+        -8595823.911601067
+      ],
+      "max_leave_one_out_delta_kJ": 3.8877119198441505,
+      "energy_spread_kJ": 3.3083750303550676
     },
     "Lu_LII": {
-      "n": 2,
-      "G_ensemble": -8595839.887930477,
-      "leave_one_out_G": [
+      "n_complete_seeds": 2,
+      "electronic_energies_Eh": [
+        -3273.982504091456,
+        -3273.976379665778
+      ],
+      "E_ensemble_electronic_kJ": -8595839.887930477,
+      "leave_one_out_E_electronic_kJ": [
         -8595839.884155618,
         -8595823.804478208
       ],
@@ -45,18 +59,24 @@
     }
   },
   "metrics": {
-    "La_LI": 3.53485304210335,
+    "La_LI": 3.5443747583776712,
     "La_LII": 13.635179371573031,
-    "Lu_LI": 3.878565229475498,
+    "Lu_LI": 3.8877119198441505,
     "Lu_LII": 16.08345226943493
   },
+  "complete_four_state_seeds": [
+    "20261217",
+    "20261218"
+  ],
+  "partial_seed19_excluded": true,
   "status": "NOT_CONVERGED",
   "test_results": {
     "status": "PASS",
     "checks": [
+      "complete_seed_filter_applied",
       "convergence_delta_computed",
       "nonconvergence_not_mislabeled"
     ]
   },
-  "limitations": "Only two complete seeds; leave-one-out values use electronic energies, not thermal Gibbs. This is a heuristic diagnostic and indicates nonconvergence when large."
+  "limitations": "Electronic-energy proxy only (no thermal/solvation corrections). Only complete four-state seeds are used; partial seed19 coverage is excluded. With two complete seeds the leave-one-out spread is a minimal diagnostic, not a calibrated uncertainty."
 }

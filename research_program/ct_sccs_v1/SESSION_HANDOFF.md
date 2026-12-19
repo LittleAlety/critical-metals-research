@@ -47,26 +47,32 @@ Last updated: 2026-12-19 17:15 +08:00
   La_LII); seed19 La_LI/Lu_LI did not converge, and the remaining five were not
   started in that batch.
 - Recovery job 5217027 is **RUNNING** on node n0348 (submitted 2026-12-19
-  17:11). Seed19 La_LI and Lu_LI have converged (HURRAY=1; E=-2069.045085836080
-  and -3273.971354272864 Eh). Seed19 Lu_LII remains in progress: restarted
-  output observed at cycle 56 without HURRAY at 00:55. Do not duplicate job.
+  17:11; started 17:44; elapsed ~8.6h at 2026-12-20 02:19). Converged so far
+  (7 states): seed18 La_LI/La_LII/Lu_LI/Lu_LII; seed19 La_LI (HURRAY=1,
+  E=-2069.045085836080 Eh), seed19 La_LII (HURRAY=1, E=-2069.052153972644 Eh),
+  seed19 Lu_LI (HURRAY=1, E=-3273.971354272864 Eh). Seed19 Lu_LII is optimizing
+  (cycle 104 at 02:19, RMS gradient ~8.4e-4, no HURRAY yet); seed20 four states
+  not started. Do not duplicate job 5217027.
 - Energies (Eh): seed18 La_LI -2069.051167782639, La_LII -2069.051620422219,
   Lu_LI -3273.977680560220, Lu_LII -3273.976379665778; seed19 La_LII
-  -2069.052153972644. Seed19 unconverged final energies are excluded from ensembles.
-- Existing seed17 plus complete seed18 electronic-energy ensemble proxy gives
-  ddE=-2.0567 kJ/mol (F=2.293), explicitly NOT Gibbs / NOT predictive.
-  WP035 leave-one-out changes 3.54-16.08 kJ/mol -> NOT_CONVERGED.
-- WP031 now clusters optimized geometries only: 9 optimized geometry files
-  across 4 states, five in one complete new seed + four baseline seed17; status
-  PARTIAL_OPTIMIZED; raw proposals are excluded.
+  -2069.052153972644. Unconverged final energies are excluded from ensembles.
+- WP034 `MULTI_SEED_PRELIMINARY` uses only complete four-state seeds
+  [20261217, 20261218]; seed19 (3/4 states converged) is excluded until Lu_LII
+  converges. Electronic-energy ensemble proxy ddE=-2.0567 kJ/mol (F=2.293); this
+  is NOT Gibbs free energy and NOT a predictive result.
+- WP035 (fixed to filter complete seeds only; partial seed19 excluded):
+  leave-one-out deltas La_LI 3.54, La_LII 13.64, Lu_LI 3.89, Lu_LII 16.08 kJ/mol
+  -> NOT_CONVERGED.
+- WP031 clusters optimized geometries only: 11 optimized geometry files across
+  4 states (La_LI 3 clusters, La_LII 3, Lu_LI 3, Lu_LII 2); status
+  PARTIAL_OPTIMIZED (11 of 16 expected). Raw proposal XYZs are excluded.
 - Preliminary seed17/seed18 complete-set double difference: seed18 alone
   -4.6039 kJ/mol (F=6.406); two-seed Boltzmann cross ratio from energies
   -2.0567 kJ/mol (F=2.293), with WP035 leave-one-out sensitivity 3.54-16.08
   kJ/mol -> explicitly NOT_CONVERGED / INCONCLUSIVE.
 - PowerShell 7 is available at `C:/Users/Little Alety/.local/pwsh7/pwsh.exe`.
-  Recovery job 5217027 is running; the latest check showed seed19 Lu_LI at cycle
-  133 without HURRAY. Seed19 La_LI has converged (HURRAY=1). Do not duplicate
-  this job. Batch: `calculations/ct_sccs_v1/WP030/u405_mseed_r2.sbatch`.
+  Recovery job 5217027 is running; keep checking queue/output until it ends.
+  Batch: `calculations/ct_sccs_v1/WP030/u405_mseed_r2.sbatch`.
 - Other completed jobs: 5172808 four-state SP; 5173006 opt_La_LI max cycles;
   5182892 La_LI restart converged; 5185227/5186171 frequencies;
   5190319 basis sensitivity; 5191579/5191886 CPCM solvent jobs.

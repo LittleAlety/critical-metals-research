@@ -4,14 +4,16 @@
     "La_LI": {
       "seeds": [
         "seed_20261217",
-        "seed_20261218"
+        "seed_20261218",
+        "seed_20261219"
       ],
       "labels": [
         0,
-        1
+        1,
+        2
       ],
-      "n_clusters": 2,
-      "n_geometries": 2,
+      "n_clusters": 3,
+      "n_geometries": 3,
       "method": "Kabsch heavy-atom RMSD, cutoff 1.0 A"
     },
     "La_LII": {
@@ -32,14 +34,16 @@
     "Lu_LI": {
       "seeds": [
         "seed_20261217",
-        "seed_20261218"
+        "seed_20261218",
+        "seed_20261219"
       ],
       "labels": [
         0,
-        1
+        1,
+        2
       ],
-      "n_clusters": 2,
-      "n_geometries": 2,
+      "n_clusters": 3,
+      "n_geometries": 3,
       "method": "Kabsch heavy-atom RMSD, cutoff 1.0 A"
     },
     "Lu_LII": {
@@ -59,8 +63,8 @@
   "status": "PARTIAL_OPTIMIZED",
   "metrics": {
     "n_states_clustered": 4,
-    "n_optimized": 9,
-    "n_observed": 9,
+    "n_optimized": 11,
+    "n_observed": 11,
     "n_expected": 16
   },
   "test_results": {
