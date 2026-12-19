@@ -1,17 +1,17 @@
 # CT-SCCS v1 — SESSION HANDOFF
 
-Last updated: 2026-12-19 15:25 +08:00
+Last updated: 2026-12-19 16:30 +08:00
 
 ## 1. Branch and commits
 
 - Local repo: `F:/偷偷做点东西/Critical-Metals-Research-v0.2`
 - Branch: `research/u387-nonlinear-thermodynamic-response`
-- Local branch currently contains commit `0599ac6` (verified partial WP030
-  geometries, corrected ensemble semantics, and refreshed state). The local
+- Local branch currently contains commit `42a9135` (handoff correction after
+  verified partial WP030 archive). The local
   `origin/research/ct-sccs-v1-longrun` tracking ref is stale at `49bfced`;
-  pushes/fetches have been failing due to GitHub connection resets. Retry after
-  network recovers; do not claim the local partial-batch reconciliation is
-  already on the remote.
+  pushes/fetches have been failing due to GitHub HTTPS connection resets.
+  Local commits after the tracking ref are not confirmed remote; retry only
+  when connectivity recovers.
 - `origin/research/u387-nonlinear-thermodynamic-response` at `2ed24ea` is a
   different lineage; do NOT force-push over it.
 - `origin/research/u388-independent-parameters` at `052ccca`.
@@ -96,7 +96,7 @@ Last updated: 2026-12-19 15:25 +08:00
 - GitHub push intermittently fails; latest local commits should be pushed when
   network permits.
 
-## 5b. WP030 continuation audit (2026-12-19 15:25 +08)
+## 5b. WP030 continuation audit (2026-12-19 16:30 +08)
 
 - Reconfirmed job 5194946 was CANCELLED_TIME_LIMIT after 24h; no active HPC
   queue could be queried because the bridge launcher now reports `pwsh.exe`
@@ -111,9 +111,9 @@ Last updated: 2026-12-19 15:25 +08:00
   the complete seeds 20261217 and 20261218; its -2.0567 kJ/mol electronic
   cross-ratio is a sensitivity proxy only. WP035 leave-one-out deltas are
   3.54-16.08 kJ/mol and status `NOT_CONVERGED`.
-- WP031 now clusters optimized XYZ files only: 9 optimized structures across
-  states; status `PARTIAL_OPTIMIZED`, not a complete ensemble. Proposal XYZs
-  are not included in that clustering result.
+- WP031 now clusters optimized XYZ files only: 9 observed optimized files out
+  of 16 expected; status `PARTIAL_OPTIMIZED`, not a complete ensemble. Proposal
+  XYZs are excluded.
 - Recovery files: `scripts/ct_sccs_v1/wp030_prepare_resume.py` and
   `calculations/ct_sccs_v1/WP030/u405_mseed_r2.sbatch`; the sbatch contains
   restart work for seed19 La_LI/Lu_LI and fresh optimizations for seed19 Lu_LII
