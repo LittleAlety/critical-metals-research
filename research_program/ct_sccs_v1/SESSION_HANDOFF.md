@@ -17,9 +17,11 @@ Last updated: 2026-12-19 17:15 +08:00
 
 - CURRENT_STATE was regenerated from WP_REGISTRY. The earlier manually written
   count was stale; use CURRENT_STATE.json as authoritative.
-- WP030: WAITING_HPC after batch 5194946 hit 24-hour time limit.
-- WP031/WP034/WP035: NEEDS_REVIEW / INCONCLUSIVE partial analysis only; do not
-  treat raw proposals as optimized basins or partial seed coverage as converged.
+- WP030: batch 5194946 hit its 24-hour limit; recovery job 5217027 is RUNNING
+  (7 converged states archived; seed19 Lu_LII in progress; seed20 not started).
+- WP031/WP034/WP035: partial optimized results only (11/16 optimized geometries;
+  complete four-state seeds = 2). Do not treat proposals as basins or partial
+  seed19 coverage as a converged ensemble.
 - WP036: NEEDS_REVIEW pending multi-seed ensemble.
 - WP039: WAITING_HPC (explicit microsolvation plan only).
 - WP057-WP062: PROSPECTIVE_BLOCKED (no unseen independent target).
@@ -76,23 +78,21 @@ Last updated: 2026-12-19 17:15 +08:00
 - Other completed jobs: 5172808 four-state SP; 5173006 opt_La_LI max cycles;
   5182892 La_LI restart converged; 5185227/5186171 frequencies;
   5190319 basis sensitivity; 5191579/5191886 CPCM solvent jobs.
-- Bridge path: `E:/软件/超算连接/hpc/hpc.ps1`; once pwsh is available, upload
-  `calculations/ct_sccs_v1/WP030/` recovery files and submit
-  `u405_mseed_r2.sbatch`.
-- No active queue known; last usable query was before the PowerShell 7 lookup.
+- Bridge: `E:/软件/超算连接/hpc/hpc.ps1` invoked through
+  `C:/Users/Little Alety/.local/pwsh7/pwsh.exe` (Windows PowerShell 5.1 cannot
+  run it). Job 5217027 is active; do not resubmit while it is RUNNING.
 
 ## 5. Blockers / next
 
 - Remaining READY: none. Open items:
-  - WP030 multi-seed: five converged geometries archived; seven states need
-    restart/initial optimization. Recovery input builder is
-    `scripts/ct_sccs_v1/wp030_prepare_resume.py`; output sbatch is
-    `calculations/ct_sccs_v1/WP030/u405_mseed_r2.sbatch`.
-  - WP031 cluster only optimized geometries; the earlier proposal clustering
-    result was corrected. Current WP031 is INCONCLUSIVE with five optimized
-    geometries and four distinct seeds (not a complete four-state seed set).
-  - WP034/WP035 partial 2-seed ensemble is NOT_CONVERGED. Current energies are
-    electronic energies, not thermal Gibbs; use only as preliminary sensitivity.
+  - WP030 multi-seed: recovery job 5217027 RUNNING. Converged states (7):
+    seed18 four states; seed19 La_LI, La_LII, Lu_LI. In progress: seed19 Lu_LII
+    (cycle 104, no HURRAY at 02:19). Not started: seed20 four states. Check job
+    state and only archive a state after HURRAY=1 and ORCA NORMAL termination.
+  - WP031 clusters optimized geometries only (11 observed of 16 expected);
+    PARTIAL_OPTIMIZED. Proposal XYZs are excluded.
+  - WP034/WP035 partial complete-seed ensemble is NOT_CONVERGED. Current energies
+    are electronic energies, not thermal Gibbs; use only as preliminary sensitivity.
   - WP039 explicit microsolvation (heavy HPC; plan written).
   - WP057-WP062 independent prediction: PROSPECTIVE_BLOCKED (no unseen target).
   - WP036 NEEDS_REVIEW pending complete ensemble / solution contributions.
@@ -101,21 +101,26 @@ Last updated: 2026-12-19 17:15 +08:00
 - GitHub pushes have succeeded intermittently; verify `git ls-remote` after each
   push before claiming the remote is current.
 
-## 5b. WP030 continuation audit (2026-12-19 21:45 +08)
+## 5b. WP030 recovery audit (updated 2026-12-20 02:30 +08)
 
-- Job 5194946 was CANCELLED_TIME_LIMIT after 24h. Recovery job 5217027 has now
-  been submitted and is RUNNING on node n0348.
-- Seed19 La_LI converged in recovery (HURRAY=1, E=-2069.045085836080 Eh) and its
-  optimized XYZ is archived locally. Seed19 Lu_LI was at cycle 128 without
-  HURRAY at 21:43; do not include it until convergence is confirmed.
+- Job 5194946 was CANCELLED_TIME_LIMIT after 24h. Recovery job 5217027 has been
+  submitted and is RUNNING on node n0348 (elapsed ~8.6h at 02:19).
+- Converged and archived (7 states): seed18 La_LI/La_LII/Lu_LI/Lu_LII; seed19
+  La_LI (HURRAY=1, -2069.045085836080 Eh), seed19 La_LII (HURRAY=1,
+  -2069.052153972644 Eh), seed19 Lu_LI (HURRAY=1, -3273.971354272864 Eh).
+- Seed19 Lu_LII optimization still in progress (cycle 104 at 02:19, RMS gradient
+  8.4e-4). Seed20 four states not started yet. Do not include partial seed19 in
+  cross-state ensembles.
 - Seed18 four-state electronic double difference: -4.60390294 kJ/mol (formal
-  F=6.4057). This is electronic energy only, not Gibbs and not a converged
-  conformer ensemble.
-- WP034 `MULTI_SEED_PRELIMINARY` uses only complete seeds 20261217/20261218;
-  electronic cross-ratio -2.0567 kJ/mol is a sensitivity proxy only. WP035
-  leave-one-out deltas 3.53-16.08 kJ/mol -> `NOT_CONVERGED`.
-- WP031 clusters optimized XYZ files only: 9 observed optimized files out of 16
-  expected; `PARTIAL_OPTIMIZED`. Raw proposal geometries are excluded.
+  F=6.4057). Electronic energy only; not Gibbs and not a converged ensemble.
+- WP034 `MULTI_SEED_PRELIMINARY`: complete four-state seeds [20261217, 20261218];
+  seed19 excluded (partial). Electronic cross-ratio -2.0567 kJ/mol is a
+  sensitivity proxy only.
+- WP035 was fixed to filter complete seeds only (partial seed19 had leaked into
+  LOO deltas); corrected LOO deltas: La_LI 3.54, La_LII 13.64, Lu_LI 3.89,
+  Lu_LII 16.08 kJ/mol -> `NOT_CONVERGED`.
+- WP031 clusters optimized XYZ files only: 11 observed optimized files of 16
+  expected; `PARTIAL_OPTIMIZED`.
 - Recovery sbatch: `calculations/ct_sccs_v1/WP030/u405_mseed_r2.sbatch`.
 - Python 3.10 tests: CT-SCCS 16/16 and u388 2/2 pass.
 - HPC bridge works via `C:/Users/Little Alety/.local/pwsh7/pwsh.exe`.
