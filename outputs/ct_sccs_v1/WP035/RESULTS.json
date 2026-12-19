@@ -2,71 +2,80 @@
   "wp": "WP035",
   "states": {
     "La_LI": {
-      "n_complete_seeds": 2,
+      "n_complete_seeds": 3,
       "electronic_energies_Eh": [
         -2069.051167782639,
-        -2069.050076126507
+        -2069.050076126507,
+        -2069.04508583608
       ],
-      "E_ensemble_electronic_kJ": -5432293.773310762,
+      "E_ensemble_electronic_kJ": -5432293.7763146665,
       "leave_one_out_E_electronic_kJ": [
-        -5432293.095078785,
-        -5432290.2289360035
+        -5432290.241461624,
+        -5432293.0990272155,
+        -5432293.773310762
       ],
-      "max_leave_one_out_delta_kJ": 3.5443747583776712,
-      "energy_spread_kJ": 2.8661427806033135
+      "max_leave_one_out_delta_kJ": 3.53485304210335,
+      "energy_spread_kJ": 15.968148497673571
     },
     "La_LII": {
-      "n_complete_seeds": 2,
+      "n_complete_seeds": 3,
       "electronic_energies_Eh": [
         -2069.056809922623,
+        -2069.052153972644,
         -2069.051620422219
       ],
-      "E_ensemble_electronic_kJ": -5432307.91866321,
+      "E_ensemble_electronic_kJ": -5432307.93641935,
       "leave_one_out_E_electronic_kJ": [
-        -5432307.908515278,
-        -5432294.283483839
+        -5432296.799844961,
+        -5432307.91866321,
+        -5432307.926343992
       ],
-      "max_leave_one_out_delta_kJ": 13.635179371573031,
+      "max_leave_one_out_delta_kJ": 11.136574389413,
       "energy_spread_kJ": 13.625031439672357
     },
     "Lu_LI": {
-      "n_complete_seeds": 2,
+      "n_complete_seeds": 3,
       "electronic_energies_Eh": [
         -3273.97768056022,
-        -3273.97642046672
+        -3273.97642046672,
+        -3273.971354272864
       ],
-      "E_ensemble_electronic_kJ": -8595827.799312986,
+      "E_ensemble_electronic_kJ": -8595827.80172664,
       "leave_one_out_E_electronic_kJ": [
-        -8595827.219976097,
-        -8595823.911601067
+        -8595823.92316141,
+        -8595827.223024797,
+        -8595827.799312986
       ],
-      "max_leave_one_out_delta_kJ": 3.8877119198441505,
-      "energy_spread_kJ": 3.3083750303550676
+      "max_leave_one_out_delta_kJ": 3.878565229475498,
+      "energy_spread_kJ": 16.60966517224686
     },
     "Lu_LII": {
-      "n_complete_seeds": 2,
+      "n_complete_seeds": 3,
       "electronic_energies_Eh": [
         -3273.982504091456,
+        -3273.978866889691,
         -3273.976379665778
       ],
-      "E_ensemble_electronic_kJ": -8595839.887930477,
+      "E_ensemble_electronic_kJ": -8595839.939935958,
       "leave_one_out_E_electronic_kJ": [
-        -8595839.884155618,
-        -8595823.804478208
+        -8595830.506509455,
+        -8595839.887930477,
+        -8595839.936239526
       ],
-      "max_leave_one_out_delta_kJ": 16.08345226943493,
+      "max_leave_one_out_delta_kJ": 9.43342650309205,
       "energy_spread_kJ": 16.079677409823173
     }
   },
   "metrics": {
-    "La_LI": 3.5443747583776712,
-    "La_LII": 13.635179371573031,
-    "Lu_LI": 3.8877119198441505,
-    "Lu_LII": 16.08345226943493
+    "La_LI": 3.53485304210335,
+    "La_LII": 11.136574389413,
+    "Lu_LI": 3.878565229475498,
+    "Lu_LII": 9.43342650309205
   },
   "complete_four_state_seeds": [
     "20261217",
-    "20261218"
+    "20261218",
+    "20261219"
   ],
   "partial_seed19_excluded": true,
   "status": "NOT_CONVERGED",

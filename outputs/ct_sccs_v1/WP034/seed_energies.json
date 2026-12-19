@@ -17,7 +17,8 @@
     },
     "Lu_LII": {
       "20261217": -3273.982504091456,
-      "20261218": -3273.976379665778
+      "20261218": -3273.976379665778,
+      "20261219": -3273.978866889691
     }
   },
   "meta": {
@@ -29,21 +30,16 @@
       "all_four": true,
       "converged": true
     },
-    "20261219_La_LII": {
-      "converged": true,
-      "excluded_from_cross_state_ensemble": "seed19 Lu_LII optimization still running (job 5217027)"
-    },
-    "20261219_La_LI": {
-      "converged": true,
-      "excluded_from_cross_state_ensemble": "seed19 Lu_LII optimization still running (job 5217027)"
-    },
-    "20261219_Lu_LI": {
-      "converged": true,
-      "excluded_from_cross_state_ensemble": "seed19 Lu_LII optimization still running (job 5217027)"
-    },
     "seed_20261220": {
-      "status": "not_started; queued behind seed19 Lu_LII in job 5217027"
+      "status": "La_LI in progress (cycle 82 at 06:56); La_LII, Lu_LI, Lu_LII not started"
+    },
+    "20261219": {
+      "all_four": true,
+      "converged": true
+    },
+    "20261219_Lu_LII": {
+      "converged": true
     }
   },
-  "interpretation": "Only complete four-state seeds (20261217, 20261218) enter the cross-state ensemble. Seed19 has 3/4 states converged; it enters only after Lu_LII convergence is verified. Energies are electronic single points; no thermal/solvation corrections."
+  "interpretation": "Complete four-state seeds 20261217, 20261218, 20261219 enter the cross-state electronic-energy proxy. Energies are PBE/def2-SVP electronic single points; no thermal/solvation corrections."
 }

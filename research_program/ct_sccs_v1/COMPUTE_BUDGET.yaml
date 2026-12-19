@@ -39,4 +39,4 @@ prediction gates.
 | 2026-12-18 | u405_solv2 (5 SP) | 5191886 | COMPLETED | octanol 4 + water La_LII done; solvent ddE gas -5.12 toluene -3.64 octanol -1.94 water -1.34 |
 | 2026-12-18/19 | u405_mseed (12 opt) | 5194946 | CANCELLED_TIME_LIMIT | 24h limit; 5 converged (seed18 four states, seed19 La_LII), 2 unfinished (seed19 La_LI/Lu_LI), 5 not started |
 | 2026-12-19 | u405_mseed_r2 recovery | 5217027 | RUNNING | 7 remaining/interrupted WP030 optimizations; started 17:44, hpxg node n0348 |
-| 2026-12-19/20 | u405_mseed_r2 progress | 5217027 | RUNNING | seed18 four + seed19 La_LI/La_LII/Lu_LI converged; seed19 Lu_LII cycle 155 at 03:55, RMS grad 5.9e-5 YES but MAX grad 5.0e-4 NO, no HURRAY; seed20 not started |
+| 2026-12-20 | u405_mseed_r2 progress | 5217027 | RUNNING | seed19 Lu_LII converged (HURRAY=1, -3273.978866889691 Eh, NORMALLY); seed19 complete 4/4; seed20 La_LI cycle 82 at 06:56, La_LII/Lu_LI/Lu_LII not started |

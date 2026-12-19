@@ -3,60 +3,68 @@
   "T_K": 298.15,
   "states": {
     "La_LI": {
-      "n_basins": 2,
+      "n_basins": 3,
       "electronic_energies_kJ": [
         -5432290.2289360035,
-        -5432293.095078785
+        -5432293.095078785,
+        -5432277.126930287
       ],
-      "E_ensemble_electronic_kJ": -5432293.773310762,
+      "E_ensemble_electronic_kJ": -5432293.7763146665,
       "weights": [
-        0.23936045819926147,
-        0.7606395418007386
+        0.2390705860697008,
+        0.7597183862954867,
+        0.0012110276348125011
       ],
       "degeneracy_source": "1 per basin (no symmetry degeneracy yet)"
     },
     "La_LII": {
-      "n_basins": 2,
+      "n_basins": 3,
       "electronic_energies_kJ": [
         -5432307.908515278,
-        -5432294.283483839
+        -5432294.283483839,
+        -5432295.684320288
       ],
-      "E_ensemble_electronic_kJ": -5432307.91866321,
+      "E_ensemble_electronic_kJ": -5432307.93641935,
       "weights": [
-        0.9959147379066176,
-        0.004085262093382398
+        0.9888067403396367,
+        0.0040561049457722735,
+        0.007137154714591021
       ],
       "degeneracy_source": "1 per basin (no symmetry degeneracy yet)"
     },
     "Lu_LI": {
-      "n_basins": 2,
+      "n_basins": 3,
       "electronic_energies_kJ": [
         -8595823.911601067,
-        -8595827.219976097
+        -8595827.219976097,
+        -8595810.610310925
       ],
-      "E_ensemble_electronic_kJ": -8595827.799312986,
+      "E_ensemble_electronic_kJ": -8595827.80172664,
       "weights": [
-        0.20840221909346926,
-        0.7915977809065309
+        0.20819940570958237,
+        0.790827411832145,
+        0.0009731824582727944
       ],
       "degeneracy_source": "1 per basin (no symmetry degeneracy yet)"
     },
     "Lu_LII": {
-      "n_basins": 2,
+      "n_basins": 3,
       "electronic_energies_kJ": [
         -8595839.884155618,
-        -8595823.804478208
+        -8595823.804478208,
+        -8595830.334683694
       ],
-      "E_ensemble_electronic_kJ": -8595839.887930477,
+      "E_ensemble_electronic_kJ": -8595839.939935958,
       "weights": [
-        0.9984783980025024,
-        0.0015216019974977244
+        0.9777497354667766,
+        0.0014900131575359232,
+        0.020760251375687686
       ],
       "degeneracy_source": "1 per basin (no symmetry degeneracy yet)"
     }
   },
-  "ddE_ensemble_electronic_kJ": -2.056734958663583,
-  "F_from_ddE_formal_only": 2.292579345391763,
+  "ddE_ensemble_electronic_kJ": -2.0218953639268875,
+  "F_from_ddE_formal_only": 2.260584484303439,
   "warning": "Electronic energy cross-ratio only; not Gibbs free energy or an extraction prediction.",
   "status": "MULTI_SEED_PRELIMINARY",
   "seed_sensitivity": {
@@ -68,19 +76,22 @@
       "20261218": {
         "ddE_electronic_kJ": -4.603902942839844,
         "F_formal_from_E": 6.405733985652952
+      },
+      "20261219": {
+        "ddE_electronic_kJ": 1.1669827691032726,
+        "F_formal_from_E": 0.6245302288808988
       }
     },
-    "spread_single_seed_kJ": 2.896878219902569,
+    "spread_single_seed_kJ": 5.770885711943117,
     "note": "Electronic-energy sensitivity to which seed's geometry is used; not Gibbs."
   },
   "seed_coverage": {
     "complete_four_state_seeds": [
       "20261217",
-      "20261218"
-    ],
-    "partial_seeds_excluded_from_cross_state_ensemble": [
+      "20261218",
       "20261219"
     ],
+    "partial_seeds_excluded_from_cross_state_ensemble": [],
     "rule": "a seed enters only when all four state electronic energies are present and converged"
   },
   "interpretation": "Preliminary electronic-energy ensemble over complete four-state seeds only; no thermal or solvation corrections, so this is a sensitivity proxy, not a Gibbs free energy.",

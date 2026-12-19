@@ -43,9 +43,9 @@
   "n_seed_sets": 4,
   "metrics": {
     "n_structures": 16,
-    "converged_states": 7,
+    "converged_states": 8,
     "unconverged_states": 0,
-    "not_started_states": 4,
+    "not_started_states": 3,
     "in_progress_states": 1
   },
   "test_results": {
@@ -317,17 +317,17 @@
       "seed_20261218_Lu_LII",
       "seed_20261219_La_LI",
       "seed_20261219_La_LII",
-      "seed_20261219_Lu_LI"
+      "seed_20261219_Lu_LI",
+      "seed_20261219_Lu_LII"
     ],
     "unconverged_states": [],
     "not_started_states": [
-      "seed_20261220_La_LI",
       "seed_20261220_La_LII",
       "seed_20261220_Lu_LI",
       "seed_20261220_Lu_LII"
     ],
     "in_progress_states": [
-      "seed_20261219_Lu_LII"
+      "seed_20261220_La_LI"
     ],
     "recovery_job": {
       "job_id": "5217027",
@@ -346,21 +346,55 @@
     "seed_20261219_La_LI_unconverged": -2069.045085540703,
     "seed_20261219_Lu_LI_unconverged": -3273.966918410623,
     "seed_20261219_La_LI": -2069.04508583608,
-    "seed_20261219_Lu_LI": -3273.971354272864
+    "seed_20261219_Lu_LI": -3273.971354272864,
+    "seed_20261219_Lu_LII": -3273.978866889691
   },
   "verified_convergence_flags": {
     "seed_20261218_all_four": true,
     "seed_20261219_La_LII": true,
     "seed_20261219_La_LI": true,
-    "seed_20261219_Lu_LI": true
+    "seed_20261219_Lu_LI": true,
+    "seed_20261219_Lu_LII": true
   },
   "seed18_ddE_electronic_kJ": -4.603902942839844,
   "seed18_F_formal": 6.405733985652952,
   "seed18_note": "Electronic energies from one complete optimized seed only; not Gibbs or a converged ensemble.",
   "optimized_geometry_qc": {
-    "checked": 7,
+    "checked": 12,
     "all_ok": true,
     "files": [
+      {
+        "file": "opt_seed_20261217_La_LI.xyz",
+        "n_atoms": 84,
+        "metal": [
+          "La"
+        ],
+        "composition_ok": true
+      },
+      {
+        "file": "opt_seed_20261217_La_LII.xyz",
+        "n_atoms": 84,
+        "metal": [
+          "La"
+        ],
+        "composition_ok": true
+      },
+      {
+        "file": "opt_seed_20261217_Lu_LI.xyz",
+        "n_atoms": 84,
+        "metal": [
+          "Lu"
+        ],
+        "composition_ok": true
+      },
+      {
+        "file": "opt_seed_20261217_Lu_LII.xyz",
+        "n_atoms": 84,
+        "metal": [
+          "Lu"
+        ],
+        "composition_ok": true
+      },
       {
         "file": "seed_20261218_La_LII_opt.xyz",
         "n_atoms": 84,
@@ -410,6 +444,14 @@
         "composition_ok": true
       },
       {
+        "file": "seed_20261219_Lu_LII_opt.xyz",
+        "n_atoms": 84,
+        "metal": [
+          "Lu"
+        ],
+        "composition_ok": true
+      },
+      {
         "file": "seed_20261219_Lu_LI_opt.xyz",
         "n_atoms": 84,
         "metal": [
@@ -418,5 +460,6 @@
         "composition_ok": true
       }
     ]
-  }
+  },
+  "seed19_status": "COMPLETE_FOUR_STATE_SEED (La_LI, La_LII, Lu_LI, Lu_LII all HURRAY=1)"
 }
