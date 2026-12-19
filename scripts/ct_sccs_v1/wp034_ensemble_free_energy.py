@@ -83,6 +83,20 @@ def main():
         results["F_from_ddE_formal_only"] = math.exp(-dd / (R_KJ * T))
         results["warning"] = "Electronic energy cross-ratio only; not Gibbs free energy or an extraction prediction."
     results["status"] = "MULTI_SEED_PRELIMINARY" if complete_seeds else "SINGLE_CONFORMER_ONLY"
+    # Single-seed electronic double differences among complete four-state seeds.
+    seed_rows = {}
+    for sd in complete_seeds:
+        dd_s = ((seed_energies["Lu_LI"][sd] + seed_energies["La_LII"][sd])
+                - (seed_energies["Lu_LII"][sd] + seed_energies["La_LI"][sd])) * HARTREE_KJ
+        seed_rows[sd] = {"ddE_electronic_kJ": dd_s,
+                         "F_formal_from_E": math.exp(-dd_s / (R_KJ * T))}
+    if len(seed_rows) >= 2:
+        vals = [v["ddE_electronic_kJ"] for v in seed_rows.values()]
+        results["seed_sensitivity"] = {
+            "single_seed": seed_rows,
+            "spread_single_seed_kJ": max(vals) - min(vals),
+            "note": "Electronic-energy sensitivity to which seed's geometry is used; not Gibbs.",
+        }
     results["seed_coverage"] = {
         "complete_four_state_seeds": complete_seeds,
         "partial_seeds_excluded_from_cross_state_ensemble": partial_seeds,

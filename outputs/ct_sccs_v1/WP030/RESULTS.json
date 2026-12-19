@@ -356,5 +356,67 @@
   },
   "seed18_ddE_electronic_kJ": -4.603902942839844,
   "seed18_F_formal": 6.405733985652952,
-  "seed18_note": "Electronic energies from one complete optimized seed only; not Gibbs or a converged ensemble."
+  "seed18_note": "Electronic energies from one complete optimized seed only; not Gibbs or a converged ensemble.",
+  "optimized_geometry_qc": {
+    "checked": 7,
+    "all_ok": true,
+    "files": [
+      {
+        "file": "seed_20261218_La_LII_opt.xyz",
+        "n_atoms": 84,
+        "metal": [
+          "La"
+        ],
+        "composition_ok": true
+      },
+      {
+        "file": "seed_20261218_La_LI_opt.xyz",
+        "n_atoms": 84,
+        "metal": [
+          "La"
+        ],
+        "composition_ok": true
+      },
+      {
+        "file": "seed_20261218_Lu_LII_opt.xyz",
+        "n_atoms": 84,
+        "metal": [
+          "Lu"
+        ],
+        "composition_ok": true
+      },
+      {
+        "file": "seed_20261218_Lu_LI_opt.xyz",
+        "n_atoms": 84,
+        "metal": [
+          "Lu"
+        ],
+        "composition_ok": true
+      },
+      {
+        "file": "seed_20261219_La_LII_opt.xyz",
+        "n_atoms": 84,
+        "metal": [
+          "La"
+        ],
+        "composition_ok": true
+      },
+      {
+        "file": "seed_20261219_La_LI_opt.xyz",
+        "n_atoms": 84,
+        "metal": [
+          "La"
+        ],
+        "composition_ok": true
+      },
+      {
+        "file": "seed_20261219_Lu_LI_opt.xyz",
+        "n_atoms": 84,
+        "metal": [
+          "Lu"
+        ],
+        "composition_ok": true
+      }
+    ]
+  }
 }

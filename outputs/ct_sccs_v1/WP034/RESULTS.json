@@ -59,6 +59,20 @@
   "F_from_ddE_formal_only": 2.292579345391763,
   "warning": "Electronic energy cross-ratio only; not Gibbs free energy or an extraction prediction.",
   "status": "MULTI_SEED_PRELIMINARY",
+  "seed_sensitivity": {
+    "single_seed": {
+      "20261217": {
+        "ddE_electronic_kJ": -1.7070247229372748,
+        "F_formal_from_E": 1.9909382610548785
+      },
+      "20261218": {
+        "ddE_electronic_kJ": -4.603902942839844,
+        "F_formal_from_E": 6.405733985652952
+      }
+    },
+    "spread_single_seed_kJ": 2.896878219902569,
+    "note": "Electronic-energy sensitivity to which seed's geometry is used; not Gibbs."
+  },
   "seed_coverage": {
     "complete_four_state_seeds": [
       "20261217",
