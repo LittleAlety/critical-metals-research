@@ -6,9 +6,9 @@ Last updated: 2026-12-19 17:15 +08:00
 
 - Local repo: `F:/偷偷做点东西/Critical-Metals-Research-v0.2`
 - Branch: `research/u387-nonlinear-thermodynamic-response`
-- Local branch currently contains `f2fd616` (seed19 La_LI recovery result).
-  Remote `research/ct-sccs-v1-longrun` was last verified at `fce80fc`; this newer
-  local commit is not yet confirmed remote because GitHub HTTPS resets continue.
+- Local branch currently contains `37ab0bb` (seed19 La_LI recovery result and
+  handoff update). The remote tracking ref was last verified at `fce80fc`; newer
+  local commits are not yet confirmed remote because GitHub HTTPS resets continue.
 - `origin/research/u387-nonlinear-thermodynamic-response` at `2ed24ea` is a
   different lineage; do NOT force-push over it.
 - `origin/research/u388-independent-parameters` at `052ccca`.
@@ -43,9 +43,13 @@ Last updated: 2026-12-19 17:15 +08:00
 ## 4. HPC
 
 - WP030 job 5194946 `u405_mseed` **CANCELLED_TIME_LIMIT** at 24h on
-  2026-12-19 10:04. Six shell commands were attempted. Five geometries converged:
-  seed18 four states and seed19 La_LII. Seed19 La_LI and Lu_LI did not HURRAY;
-  seed19 Lu_LII and seed20 four states were not started.
+  2026-12-19 10:04. Five states converged (seed18 four states and seed19
+  La_LII); seed19 La_LI/Lu_LI did not converge, and the remaining five were not
+  started in that batch.
+- Recovery job 5217027 is currently **RUNNING** on node n0348 (submitted
+  2026-12-19 17:11). Seed19 La_LI has since converged (HURRAY=1,
+  E=-2069.045085836080 Eh); seed19 Lu_LI was at cycle 137 without HURRAY at
+  22:00. Do not duplicate job 5217027.
 - Energies (Eh): seed18 La_LI -2069.051167782639, La_LII -2069.051620422219,
   Lu_LI -3273.977680560220, Lu_LII -3273.976379665778; seed19 La_LII
   -2069.052153972644. Seed19 unconverged final energies are excluded from ensembles.
@@ -59,11 +63,10 @@ Last updated: 2026-12-19 17:15 +08:00
   -4.6039 kJ/mol (F=6.406); two-seed Boltzmann cross ratio from energies
   -2.0567 kJ/mol (F=2.293), with WP035 leave-one-out sensitivity 3.54-16.08
   kJ/mol -> explicitly NOT_CONVERGED / INCONCLUSIVE.
-- PowerShell 7 was found at `C:/Users/Little Alety/.local/pwsh7/pwsh.exe`.
-  Recovery job **5217027** was submitted using `hpc.ps1`; verified status is
-  PENDING with `QOSMaxCpuPerUserLimit`. Do not duplicate this submission.
-  The batch script is `calculations/ct_sccs_v1/WP030/u405_mseed_r2.sbatch`.
-  Recheck with the same pwsh path after queue resources free.
+- PowerShell 7 is available at `C:/Users/Little Alety/.local/pwsh7/pwsh.exe`.
+  Recovery job 5217027 is running; the latest check showed seed19 Lu_LI at cycle
+  133 without HURRAY. Seed19 La_LI has converged (HURRAY=1). Do not duplicate
+  this job. Batch: `calculations/ct_sccs_v1/WP030/u405_mseed_r2.sbatch`.
 - Other completed jobs: 5172808 four-state SP; 5173006 opt_La_LI max cycles;
   5182892 La_LI restart converged; 5185227/5186171 frequencies;
   5190319 basis sensitivity; 5191579/5191886 CPCM solvent jobs.
@@ -87,37 +90,29 @@ Last updated: 2026-12-19 17:15 +08:00
   - WP039 explicit microsolvation (heavy HPC; plan written).
   - WP057-WP062 independent prediction: PROSPECTIVE_BLOCKED (no unseen target).
   - WP036 NEEDS_REVIEW pending complete ensemble / solution contributions.
-- HPC recovery is blocked until a PowerShell 7 executable is restored in this
-  session; the bridge will not run under Windows PowerShell 5.1.
-- GitHub push intermittently fails; latest local commits should be pushed when
-  network permits.
+- HPC recovery is active in job 5217027; continue checking status and archive
+  only states with HURRAY=1. Remaining seed19/20 work may still hit time limit.
+- GitHub pushes have succeeded intermittently; verify `git ls-remote` after each
+  push before claiming the remote is current.
 
-## 5b. WP030 continuation audit (2026-12-19 16:30 +08)
+## 5b. WP030 continuation audit (2026-12-19 21:45 +08)
 
-- Reconfirmed job 5194946 was CANCELLED_TIME_LIMIT after 24h; no active HPC
-  queue could be queried because the bridge launcher now reports `pwsh.exe`
-  missing. The earlier recovery attempt did not submit a job.
-- Verified converged structures downloaded locally: seed18 four states and
-  seed19 La_LII. Seed19 La_LI and Lu_LI lack HURRAY; other five states were not
-  started. They remain excluded from cross-state energy ensembles.
+- Job 5194946 was CANCELLED_TIME_LIMIT after 24h. Recovery job 5217027 has now
+  been submitted and is RUNNING on node n0348.
+- Seed19 La_LI converged in recovery (HURRAY=1, E=-2069.045085836080 Eh) and its
+  optimized XYZ is archived locally. Seed19 Lu_LI was at cycle 128 without
+  HURRAY at 21:43; do not include it until convergence is confirmed.
 - Seed18 four-state electronic double difference: -4.60390294 kJ/mol (formal
   F=6.4057). This is electronic energy only, not Gibbs and not a converged
   conformer ensemble.
-- WP034 output is now explicitly labeled `MULTI_SEED_PRELIMINARY` and uses only
-  the complete seeds 20261217 and 20261218; its -2.0567 kJ/mol electronic
-  cross-ratio is a sensitivity proxy only. WP035 leave-one-out deltas are
-  3.54-16.08 kJ/mol and status `NOT_CONVERGED`.
-- WP031 now clusters optimized XYZ files only: 9 observed optimized files out
-  of 16 expected; status `PARTIAL_OPTIMIZED`, not a complete ensemble. Proposal
-  XYZs are excluded.
-- Recovery files: `scripts/ct_sccs_v1/wp030_prepare_resume.py` and
-  `calculations/ct_sccs_v1/WP030/u405_mseed_r2.sbatch`; the sbatch contains
-  restart work for seed19 La_LI/Lu_LI and fresh optimizations for seed19 Lu_LII
-  plus seed20 four states. It is prepared locally but NOT submitted.
-- Python 3.10 + pytest regression: 16 CT-SCCS invariants passed; u388 tests 2/2.
-- `MASTER_PROMPT_DEEPSEEK_FLASH.md` now exists. HPC resubmission is blocked only
-  because PowerShell 7 is absent from the current runtime; do not state that
-  recovery jobs are queued.
+- WP034 `MULTI_SEED_PRELIMINARY` uses only complete seeds 20261217/20261218;
+  electronic cross-ratio -2.0567 kJ/mol is a sensitivity proxy only. WP035
+  leave-one-out deltas 3.53-16.08 kJ/mol -> `NOT_CONVERGED`.
+- WP031 clusters optimized XYZ files only: 9 observed optimized files out of 16
+  expected; `PARTIAL_OPTIMIZED`. Raw proposal geometries are excluded.
+- Recovery sbatch: `calculations/ct_sccs_v1/WP030/u405_mseed_r2.sbatch`.
+- Python 3.10 tests: CT-SCCS 16/16 and u388 2/2 pass.
+- HPC bridge works via `C:/Users/Little Alety/.local/pwsh7/pwsh.exe`.
 
 ## 6. Read first next call
 
