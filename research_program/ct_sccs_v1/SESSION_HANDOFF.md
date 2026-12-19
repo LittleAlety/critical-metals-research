@@ -6,8 +6,10 @@ Last updated: 2026-12-20 02:26 +08:00
 
 - Local repo: `F:/偷偷做点东西/Critical-Metals-Research-v0.2`
 - Branch: `research/u387-nonlinear-thermodynamic-response`
-- Local and remote `research/ct-sccs-v1-longrun` are both at `9a7fe64`
-  (WP034 seed sensitivity + optimized-geometry QC), verified with `git ls-remote`.
+- Remote `research/ct-sccs-v1-longrun` was last verified at `9a7fe64`
+  (WP034 seed sensitivity + optimized-geometry QC). Local HEAD is `244c9eb`
+  (CSV ledger repair + handoff refresh); its push failed with GitHub connection
+  timeouts and is pending — retry `git push origin HEAD:refs/heads/research/ct-sccs-v1-longrun`.
 - EVIDENCE_LEDGER.csv and RISK_REGISTER.csv were repaired into well-formed CSV
   (quoted internal commas; literal \n removed; missing uncertainty marked).
 - `origin/research/u387-nonlinear-thermodynamic-response` at `2ed24ea` is a
