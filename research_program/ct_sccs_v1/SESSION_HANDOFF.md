@@ -6,12 +6,9 @@ Last updated: 2026-12-19 16:40 +08:00
 
 - Local repo: `F:/偷偷做点东西/Critical-Metals-Research-v0.2`
 - Branch: `research/u387-nonlinear-thermodynamic-response`
-- Local branch currently contains commit `0fcd047` (state refresh after the
-  verified partial WP030 archive). The local
-  `origin/research/ct-sccs-v1-longrun` tracking ref is stale at `49bfced`;
-  pushes/fetches have been failing due to GitHub HTTPS connection resets.
-  Local commits `49d45b5` through `0fcd047` are not confirmed remote; last push
-  failed with `Could not connect to github.com:443`. Retry when connectivity recovers.
+- Local and remote `research/ct-sccs-v1-longrun` both point to `c2e756d`,
+  verified with `git ls-remote`. The partial WP030 archive, corrected ensemble
+  semantics, current state, and handoff are present on the remote branch.
 - `origin/research/u387-nonlinear-thermodynamic-response` at `2ed24ea` is a
   different lineage; do NOT force-push over it.
 - `origin/research/u388-independent-parameters` at `052ccca`.
