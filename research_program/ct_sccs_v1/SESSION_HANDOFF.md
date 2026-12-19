@@ -6,7 +6,7 @@ Last updated: 2026-12-19 16:40 +08:00
 
 - Local repo: `F:/偷偷做点东西/Critical-Metals-Research-v0.2`
 - Branch: `research/u387-nonlinear-thermodynamic-response`
-- Local and remote `research/ct-sccs-v1-longrun` both point to `d04f518`,
+- Local and remote `research/ct-sccs-v1-longrun` both point to `95c58d0`,
   verified with `git ls-remote`. The partial WP030 archive, corrected ensemble
   semantics, current state, and handoff are present on the remote branch.
 - `origin/research/u387-nonlinear-thermodynamic-response` at `2ed24ea` is a
