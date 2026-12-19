@@ -2,7 +2,8 @@
   "energies": {
     "La_LI": {
       "20261217": -2069.050076126507,
-      "20261218": -2069.051167782639
+      "20261218": -2069.051167782639,
+      "20261219": -2069.04508583608
     },
     "La_LII": {
       "20261217": -2069.056809922623,
@@ -31,7 +32,8 @@
       "excluded_from_cross_state_ensemble": true
     },
     "20261219_La_LI": {
-      "converged": false
+      "converged": true,
+      "excluded_from_cross_state_ensemble": "seed19 Lu_LI and Lu_LII not both converged yet"
     },
     "20261219_Lu_LI": {
       "converged": false

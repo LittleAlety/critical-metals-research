@@ -43,8 +43,8 @@
   "n_seed_sets": 4,
   "metrics": {
     "n_structures": 16,
-    "converged_states": 5,
-    "unconverged_states": 2,
+    "converged_states": 6,
+    "unconverged_states": 1,
     "not_started_states": 5
   },
   "test_results": {
@@ -314,10 +314,10 @@
       "seed_20261218_La_LII",
       "seed_20261218_Lu_LI",
       "seed_20261218_Lu_LII",
+      "seed_20261219_La_LI",
       "seed_20261219_La_LII"
     ],
     "unconverged_states": [
-      "seed_20261219_La_LI",
       "seed_20261219_Lu_LI"
     ],
     "not_started_states": [
@@ -336,12 +336,13 @@
     "seed_20261218_Lu_LII": -3273.976379665778,
     "seed_20261219_La_LII": -2069.052153972644,
     "seed_20261219_La_LI_unconverged": -2069.045085540703,
-    "seed_20261219_Lu_LI_unconverged": -3273.966918410623
+    "seed_20261219_Lu_LI_unconverged": -3273.966918410623,
+    "seed_20261219_La_LI": -2069.04508583608
   },
   "verified_convergence_flags": {
     "seed_20261218_all_four": true,
     "seed_20261219_La_LII": true,
-    "seed_20261219_La_LI": false,
+    "seed_20261219_La_LI": true,
     "seed_20261219_Lu_LI": false
   },
   "seed18_ddE_electronic_kJ": -4.603902942839844,
