@@ -6,9 +6,9 @@ Last updated: 2026-12-19 17:15 +08:00
 
 - Local repo: `F:/偷偷做点东西/Critical-Metals-Research-v0.2`
 - Branch: `research/u387-nonlinear-thermodynamic-response`
-- Local and remote `research/ct-sccs-v1-longrun` both point to `1aa43ec`,
-  verified with `git ls-remote`. The partial WP030 archive, corrected ensemble
-  semantics, current state, and handoff are present on the remote branch.
+- Local branch currently contains `7bb18c9` (verified WP030 recovery queue
+  status). Remote tracking last confirmed at `1aa43ec`; the latest recovery-status
+  commit is not confirmed remote because GitHub HTTPS resets continue.
 - `origin/research/u387-nonlinear-thermodynamic-response` at `2ed24ea` is a
   different lineage; do NOT force-push over it.
 - `origin/research/u388-independent-parameters` at `052ccca`.
