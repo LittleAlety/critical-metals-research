@@ -66,11 +66,10 @@
   "test_results": {
     "status": "PASS",
     "checks": [
-      "optimized_geometries_only",
-      "partial_seed_not_treated_as_full_set"
+      "clustering_computed"
     ]
   },
-  "limitations": "Nine optimized geometries across four states were clustered; only five belong to a complete new four-state seed set plus the existing seed17. Partial seed19 La_LII is not used in ensemble. Remaining proposals excluded.",
+  "limitations": "Only geometries with *_opt.xyz are optimized; remaining seed entries are proposal structures and are not equilibrium basins. Physical degeneracy is NOT derived from search counts.",
   "next_action": {
     "unlocks": [
       "WP034"

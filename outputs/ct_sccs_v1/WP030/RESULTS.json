@@ -328,5 +328,23 @@
       "seed_20261220_Lu_LII"
     ]
   },
-  "status": "PARTIAL_WAITING_HPC"
+  "status": "PARTIAL_WAITING_HPC",
+  "verified_energy_hartree": {
+    "seed_20261218_La_LI": -2069.051167782639,
+    "seed_20261218_La_LII": -2069.051620422219,
+    "seed_20261218_Lu_LI": -3273.97768056022,
+    "seed_20261218_Lu_LII": -3273.976379665778,
+    "seed_20261219_La_LII": -2069.052153972644,
+    "seed_20261219_La_LI_unconverged": -2069.045085540703,
+    "seed_20261219_Lu_LI_unconverged": -3273.966918410623
+  },
+  "verified_convergence_flags": {
+    "seed_20261218_all_four": true,
+    "seed_20261219_La_LII": true,
+    "seed_20261219_La_LI": false,
+    "seed_20261219_Lu_LI": false
+  },
+  "seed18_ddE_electronic_kJ": -4.603902942839844,
+  "seed18_F_formal": 6.405733985652952,
+  "seed18_note": "Electronic energies from one complete optimized seed only; not Gibbs or a converged ensemble."
 }

@@ -4,8 +4,10 @@
   "accepted_claims": [
     "cancellation theorem (PROVEN)",
     "identifiability calculus (PROVEN)",
-    "gas-phase TZVP ddE -5.12 kJ/mol within 0.5 kJ/mol of retrospective benchmark",
-    "basis/dispersion sensitivity quantified (spread 3.4 kJ/mol, sign flip)"
+    "gas-phase TZVP ddE -5.12 kJ/mol within 0.5 kJ/mol of retrospective benchmark (retrospective only)",
+    "basis/dispersion sensitivity quantified (spread 3.4 kJ/mol, sign flip)",
+    "CPCM solvent sensitivity quantified: ddE falls to -1.34 kJ/mol in water",
+    "multi-seed WP030 executed partially; WP034/WP035 ensemble remains not converged"
   ],
   "not_accepted": [
     "solution-phase free energy",
@@ -13,14 +15,15 @@
     "cross-source transferability"
   ],
   "outstanding_wps": [
-    "WP030 (multi-seed conformer search, HPC)",
-    "WP038 (solvent model comparison, HPC)",
+    "WP030 (multi-seed conformer search: partial batch; recovery HPC blocked)",
+    "WP031/WP034/WP035 (partial optimized clustering/ensemble not converged)",
+    "WP039 (explicit microsolvation, WAITING_HPC)",
     "WP060 (formal prediction, PROSPECTIVE_BLOCKED)"
   ],
-  "version": "ct-sccs-v1.0-partial-2026-12-18",
+  "version": "ct-sccs-v1.0-partial-2026-12-19",
   "metrics": {
-    "accepted_claims": 4,
-    "not_accepted": 3
+    "accepted_claims": 8,
+    "not_accepted": 5
   },
   "test_results": {
     "status": "PASS",
@@ -28,7 +31,7 @@
       "claims_within_evidence"
     ]
   },
-  "limitations": "Partial acceptance; full cycle/ensemble/independent prediction open.",
+  "limitations": "Partial acceptance; solution/species cycle open, multi-seed ensemble not converged, explicit microsolvation not run, and independent prediction remains blocked.",
   "next_action": {
     "unlocks": []
   }

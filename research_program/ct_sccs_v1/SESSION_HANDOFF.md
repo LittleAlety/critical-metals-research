@@ -6,10 +6,11 @@ Last updated: 2026-12-19 15:25 +08:00
 
 - Local repo: `F:/偷偷做点东西/Critical-Metals-Research-v0.2`
 - Branch: `research/u387-nonlinear-thermodynamic-response`
-- **Pushed to `research/ct-sccs-v1-longrun`** (verified remote-tracking).
-  Latest pushed commit: `47ac884`. There are a few local commits after that
-  (WP038 complete / WP039 plan) that failed to push due to GitHub connection
-  reset — retry push when network recovers.
+- Local branch currently contains commit `49d45b5` (partial WP030 audit). The
+  local `origin/research/ct-sccs-v1-longrun` tracking ref is stale at `49bfced`;
+  pushes/fetches have been failing due to GitHub connection resets. Retry after
+  network recovers; do not claim the local partial-batch reconciliation is
+  already on the remote.
 - `origin/research/u387-nonlinear-thermodynamic-response` at `2ed24ea` is a
   different lineage; do NOT force-push over it.
 - `origin/research/u388-independent-parameters` at `052ccca`.
@@ -93,6 +94,33 @@ Last updated: 2026-12-19 15:25 +08:00
   session; the bridge will not run under Windows PowerShell 5.1.
 - GitHub push intermittently fails; latest local commits should be pushed when
   network permits.
+
+## 5b. WP030 continuation audit (2026-12-19 15:25 +08)
+
+- Reconfirmed job 5194946 was CANCELLED_TIME_LIMIT after 24h; no active HPC
+  queue could be queried because the bridge launcher now reports `pwsh.exe`
+  missing. The earlier recovery attempt did not submit a job.
+- Verified converged structures downloaded locally: seed18 four states and
+  seed19 La_LII. Seed19 La_LI and Lu_LI lack HURRAY; other five states were not
+  started. They remain excluded from cross-state energy ensembles.
+- Seed18 four-state electronic double difference: -4.60390294 kJ/mol (formal
+  F=6.4057). This is electronic energy only, not Gibbs and not a converged
+  conformer ensemble.
+- WP034 output is now explicitly labeled `MULTI_SEED_PRELIMINARY` and uses only
+  the complete seeds 20261217 and 20261218; its -2.0567 kJ/mol electronic
+  cross-ratio is a sensitivity proxy only. WP035 leave-one-out deltas are
+  3.54-16.08 kJ/mol and status `NOT_CONVERGED`.
+- WP031 now clusters optimized XYZ files only: 9 optimized structures across
+  states; status `PARTIAL_OPTIMIZED`, not a complete ensemble. Proposal XYZs
+  are not included in that clustering result.
+- Recovery files: `scripts/ct_sccs_v1/wp030_prepare_resume.py` and
+  `calculations/ct_sccs_v1/WP030/u405_mseed_r2.sbatch`; the sbatch contains
+  restart work for seed19 La_LI/Lu_LI and fresh optimizations for seed19 Lu_LII
+  plus seed20 four states. It is prepared locally but NOT submitted.
+- Python 3.10 + pytest regression: 16 CT-SCCS invariants passed; u388 tests 2/2.
+- `MASTER_PROMPT_DEEPSEEK_FLASH.md` now exists. HPC resubmission is blocked only
+  because PowerShell 7 is absent from the current runtime; do not state that
+  recovery jobs are queued.
 
 ## 6. Read first next call
 

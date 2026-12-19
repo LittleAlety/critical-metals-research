@@ -18,6 +18,16 @@
       "grade": "COMPUTED_RETROSPECTIVE"
     },
     {
+      "claim": "CPCM solvent models reduce ddE from gas -5.12 to water -1.34 kJ/mol",
+      "evidence": "WP038",
+      "grade": "COMPUTED_MODEL_SENSITIVITY"
+    },
+    {
+      "claim": "Two complete optimized seeds yield electronic ensemble proxy ddE -2.06 kJ/mol, but leave-one-out sensitivity 3.54-16.08 kJ/mol",
+      "evidence": "WP030/WP034/WP035",
+      "grade": "COMPUTED_PRELIMINARY_NOT_CONVERGED"
+    },
+    {
       "claim": "Method/basis sensitivity is material (3.4 kJ/mol spread; sign flip)",
       "evidence": "WP026/WP074",
       "grade": "COMPUTED"
@@ -42,7 +52,7 @@
     "gas-phase PBE/def2-SVP/TZVP single points on one ASSUMPTION-grade structure per state",
     "Stamberga 14-metal x 15-ligand wide matrix (in-repo transcription)",
     "separable model D = a_M b_L h_M,L; positive coefficients",
-    "retrospective only; no solution free energy; no ensemble; no unseen target"
+    "retrospective only; CPCM single-conformer solvent sensitivity only; multi-seed ensemble not converged; no unseen target"
   ],
   "not_supported": [
     "solution-phase Gibbs ddG from these gas-phase numbers",
