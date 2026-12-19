@@ -11,7 +11,8 @@
     },
     "Lu_LI": {
       "20261217": -3273.97642046672,
-      "20261218": -3273.97768056022
+      "20261218": -3273.97768056022,
+      "20261219": -3273.971354272864
     },
     "Lu_LII": {
       "20261217": -3273.982504091456,
@@ -36,7 +37,8 @@
       "excluded_from_cross_state_ensemble": "seed19 Lu_LI and Lu_LII not both converged yet"
     },
     "20261219_Lu_LI": {
-      "converged": false
+      "converged": true,
+      "excluded_from_cross_state_ensemble": "seed19 La_LII/Lu_LII not both available as complete converged set"
     },
     "seed_20261220": {
       "status": "not_started_before_walltime"

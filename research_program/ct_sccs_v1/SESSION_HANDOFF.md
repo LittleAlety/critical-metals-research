@@ -46,10 +46,10 @@ Last updated: 2026-12-19 17:15 +08:00
   2026-12-19 10:04. Five states converged (seed18 four states and seed19
   La_LII); seed19 La_LI/Lu_LI did not converge, and the remaining five were not
   started in that batch.
-- Recovery job 5217027 is currently **RUNNING** on node n0348 (submitted
-  2026-12-19 17:11). Seed19 La_LI has since converged (HURRAY=1,
-  E=-2069.045085836080 Eh); seed19 Lu_LI was at cycle 137 without HURRAY at
-  22:00. Do not duplicate job 5217027.
+- Recovery job 5217027 is **RUNNING** on node n0348 (submitted 2026-12-19
+  17:11). Seed19 La_LI and Lu_LI have converged (HURRAY=1; E=-2069.045085836080
+  and -3273.971354272864 Eh). Seed19 Lu_LII remains in progress: restarted
+  output observed at cycle 56 without HURRAY at 00:55. Do not duplicate job.
 - Energies (Eh): seed18 La_LI -2069.051167782639, La_LII -2069.051620422219,
   Lu_LI -3273.977680560220, Lu_LII -3273.976379665778; seed19 La_LII
   -2069.052153972644. Seed19 unconverged final energies are excluded from ensembles.
