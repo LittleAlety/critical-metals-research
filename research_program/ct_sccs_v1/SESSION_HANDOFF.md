@@ -1,6 +1,6 @@
 # CT-SCCS v1 — SESSION HANDOFF
 
-Last updated: 2026-12-19 16:40 +08:00
+Last updated: 2026-12-19 17:15 +08:00
 
 ## 1. Branch and commits
 
@@ -59,12 +59,10 @@ Last updated: 2026-12-19 16:40 +08:00
   -4.6039 kJ/mol (F=6.406); two-seed Boltzmann cross ratio from energies
   -2.0567 kJ/mol (F=2.293), with WP035 leave-one-out sensitivity 3.54-16.08
   kJ/mol -> explicitly NOT_CONVERGED / INCONCLUSIVE.
-- Recovery attempt for seven remaining/interrupted jobs was prepared locally,
-  but not submitted: current session cannot find PowerShell 7 (`pwsh.exe`), and
-  the HPC bridge refuses to run under Windows PowerShell 5.1. Do not claim
-  these jobs are queued. The attempt failed at the bridge launcher before any
-  new submission; next session must restore/locate pwsh, verify queue and remote
-  inputs, then submit `calculations/ct_sccs_v1/WP030/u405_mseed_r2.sbatch`.
+- PowerShell 7 was found at `C:/Users/Little Alety/.local/pwsh7/pwsh.exe`.
+  Recovery job **5217027** was submitted using `hpc.ps1`; it is currently
+  PENDING with `QOSMaxCpuPerUserLimit`. Do not duplicate this submission.
+  The batch script is `calculations/ct_sccs_v1/WP030/u405_mseed_r2.sbatch`.
 - Other completed jobs: 5172808 four-state SP; 5173006 opt_La_LI max cycles;
   5182892 La_LI restart converged; 5185227/5186171 frequencies;
   5190319 basis sensitivity; 5191579/5191886 CPCM solvent jobs.
