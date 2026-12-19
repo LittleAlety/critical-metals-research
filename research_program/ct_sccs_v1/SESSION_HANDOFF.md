@@ -1,6 +1,6 @@
 # CT-SCCS v1 — SESSION HANDOFF
 
-Last updated: 2026-12-20 02:26 +08:00
+Last updated: 2026-12-20 03:56 +08:00
 
 ## 1. Branch and commits
 
@@ -111,9 +111,10 @@ Last updated: 2026-12-20 02:26 +08:00
 - Converged and archived (7 states): seed18 La_LI/La_LII/Lu_LI/Lu_LII; seed19
   La_LI (HURRAY=1, -2069.045085836080 Eh), seed19 La_LII (HURRAY=1,
   -2069.052153972644 Eh), seed19 Lu_LI (HURRAY=1, -3273.971354272864 Eh).
-- Seed19 Lu_LII optimization still in progress (cycle 104 at 02:19, RMS gradient
-  8.4e-4). Seed20 four states not started yet. Do not include partial seed19 in
-  cross-state ensembles.
+- Seed19 Lu_LII optimization still in progress: cycle 155 at 03:55, RMS
+  gradient 5.9e-5 (converged criterion YES), MAX gradient 5.0e-4 (NO, tol 3e-4),
+  RMS step 0.0038 (NO, tol 0.002), no HURRAY. Latest energy -3273.978609 Eh.
+  Seed20 four states not started. Do not include partial seed19 in ensembles.
 - Seed18 four-state electronic double difference: -4.60390294 kJ/mol (formal
   F=6.4057). Electronic energy only; not Gibbs and not a converged ensemble.
 - WP034 `MULTI_SEED_PRELIMINARY`: complete four-state seeds [20261217, 20261218];
