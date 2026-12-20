@@ -39,4 +39,5 @@ prediction gates.
 | 2026-12-18 | u405_solv2 (5 SP) | 5191886 | COMPLETED | octanol 4 + water La_LII done; solvent ddE gas -5.12 toluene -3.64 octanol -1.94 water -1.34 |
 | 2026-12-18/19 | u405_mseed (12 opt) | 5194946 | CANCELLED_TIME_LIMIT | 24h limit; 5 converged (seed18 four states, seed19 La_LII), 2 unfinished (seed19 La_LI/Lu_LI), 5 not started |
 | 2026-12-19 | u405_mseed_r2 recovery | 5217027 | RUNNING | 7 remaining/interrupted WP030 optimizations; started 17:44, hpxg node n0348 |
-| 2026-12-20 | u405_mseed_r2 progress | 5217027 | RUNNING | seed19 complete + seed20 La_LI converged (9 states archived); seed20 La_LII cycle 180 at 13:02: RMS grad 6.4e-5 YES, MAX grad 8.7e-4 NO, RMS step 0.0107 NO, no HURRAY; maxiter 200 per opt; Lu_LI/Lu_LII not started; walltime deadline 17:44 |
+| 2026-12-20 | u405_mseed_r2 progress | 5217027 | RUNNING | seed20 La_LII ended NORMALLY but HURRAY=0 at max cycles (252, 6h55m) E=-2069.051123185181 unconverged (gradients YES, RMS step 0.0055 NO); seed20 Lu_LI cycle 10 at 15:06; Lu_LII not started; r3 restart inputs prepared (La_LII + Lu_LII), r3 not yet submitted |
+| 2026-12-20 | u405_mseed_r3 (La_LII restart, Lu_LI, Lu_LII) | NOT_SUBMITTED | PREPARED | r3_La_LII (from final geometry) + r3_Lu_LII (initial) prepared; add Lu_LI latest geometry after 5217027 ends; submit after job ends (walltime 17:44) |
