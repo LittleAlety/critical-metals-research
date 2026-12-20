@@ -1,15 +1,15 @@
 # CT-SCCS v1 — SESSION HANDOFF
 
-Last updated: 2026-12-20 07:00 +08:00
+Last updated: 2026-12-20 10:01 +08:00
 
 ## 1. Branch and commits
 
 - Local repo: `F:/偷偷做点东西/Critical-Metals-Research-v0.2`
 - Branch: `research/u387-nonlinear-thermodynamic-response`
-- Local and remote `research/ct-sccs-v1-longrun` were verified at `83f7231`
-  before this update (progress: Lu_LII cycle 155). This batch's commit (seed19
-  completion + 3-seed ensemble + ledger E027/E028 + handoff refresh) is pushed
-  immediately after commit; verify with `git ls-remote`.
+- Local and remote `research/ct-sccs-v1-longrun` were verified at `57136ea`
+  (seed19 completion, 3-seed electronic ensemble, E027/E028). This batch's
+  commit (seed20 La_LI archive, QC to 13 geometries, E029, handoff refresh) is
+  pushed immediately after commit; verify with `git ls-remote`.
 - EVIDENCE_LEDGER.csv and RISK_REGISTER.csv were repaired into well-formed CSV
   (quoted internal commas; literal \n removed; missing uncertainty marked).
 - `origin/research/u387-nonlinear-thermodynamic-response` at `2ed24ea` is a
@@ -50,16 +50,15 @@ Last updated: 2026-12-20 07:00 +08:00
 - WP030 job 5194946 `u405_mseed` was **CANCELLED_TIME_LIMIT** after 24h on
   2026-12-19 10:04 with 5 converged states (seed18 four states; seed19 La_LII).
 - Recovery job **5217027** `u405_mseed_r2` is **RUNNING** on node n0348 (started
-  2026-12-19 17:44; elapsed ~13.2h at 2026-12-20 06:56). Do not duplicate it.
-- Converged in recovery: seed19 La_LI (HURRAY=1, E=-2069.045085836080 Eh),
-  seed19 Lu_LI (HURRAY=1, E=-3273.971354272864 Eh), and **seed19 Lu_LII**
-  (HURRAY=1, E=-3273.978866889691 Eh, ORCA TERMINATED NORMALLY, 5h29m run).
-  With seed19 La_LII (-2069.052153972644 Eh) this makes **seed19 a complete
-  four-state seed (4/4)**.
-- Now running: seed20 La_LI (cycle 82 at 06:56, no HURRAY). Not started:
-  seed20 La_LII, Lu_LI, Lu_LII.
-- Archived optimized geometries: 12 files (seed17 four, seed18 four, seed19
-  four), all QC pass: 84 atoms, C22 N5 O12 H44 + one La/Lu.
+  2026-12-19 17:44; elapsed ~16.3h at 2026-12-20 10:00). Do not duplicate it.
+- Converged in recovery: seed19 La_LI / Lu_LI / Lu_LII, and **seed20 La_LI**
+  (HURRAY=1, ORCA TERMINATED NORMALLY, E=-2069.045706788156 Eh). With seed19
+  La_LII (-2069.052153972644 Eh), **seed19 is a complete four-state seed**;
+  seed20 is partial (1/4).
+- Now running: seed20 La_LII (cycle 67 at 10:00, no HURRAY). Not started:
+  seed20 Lu_LI, Lu_LII.
+- Archived optimized geometries: 13 files (seed17 four, seed18 four, seed19
+  four, seed20 La_LI), all QC pass: 84 atoms, C22 N5 O12 H44 + one La/Lu.
 - WP034 `MULTI_SEED_PRELIMINARY`: complete four-state seeds [20261217, 20261218,
   20261219]. Electronic-energy ensemble proxy ddE=-2.0219 kJ/mol (F=2.2606).
   Single-seed ddE: seed17 -1.707, seed18 -4.604, seed19 **+1.167** kJ/mol
@@ -67,8 +66,11 @@ Last updated: 2026-12-20 07:00 +08:00
   Gibbs free energy and NOT an extraction prediction.
 - WP035 `NOT_CONVERGED` (3 complete seeds, electronic energies): leave-one-out
   deltas La_LI 3.53, La_LII 11.14, Lu_LI 3.88, Lu_LII 9.43 kJ/mol.
-- WP031 `PARTIAL_OPTIMIZED`: 12 optimized geometry files of 16 expected;
-  3 clusters per state; proposal XYZs excluded.
+- WP031 `PARTIAL_OPTIMIZED`: 13 optimized geometry files of 16 expected;
+  La_LI 4 clusters (seed20 La_LI is a distinct basin by 1.0 A heavy-atom RMSD),
+  La_LII/Lu_LI/Lu_LII 3 clusters each; proposal XYZs excluded.
+- WP034 complete-seed coverage excludes seed20 (1/4 states) until all four
+  states converge.
 - Other completed jobs: 5172808 four-state SP; 5173006 opt_La_LI max cycles;
   5182892 La_LI restart converged; 5185227/5186171 frequencies; 5190319 basis
   sensitivity; 5191579/5191886 CPCM solvent jobs.
@@ -78,10 +80,10 @@ Last updated: 2026-12-20 07:00 +08:00
 ## 5. Blockers / next
 
 - READY: 0. Open items:
-  - WP030 multi-seed: seed20 four states remain (La_LI optimizing; La_LII, Lu_LI,
-    Lu_LII queued in job 5217027). For each state archive only after HURRAY=1 and
-    ORCA NORMALLY; then update WP030 `verified_energy_hartree`,
-    `seed_energies.json`, and rerun WP031/WP034/WP035.
+  - WP030 multi-seed: seed20 La_LI is archived; La_LII is optimizing (cycle 67 at
+    10:00); Lu_LI and Lu_LII are queued in job 5217027. For each state archive
+    only after HURRAY=1 and ORCA NORMALLY; then update WP030
+    `verified_energy_hartree`, `seed_energies.json`, and rerun WP031/034/035.
   - WP034/WP035 partial electronic ensemble is NOT_CONVERGED; no thermal or
     solvation contributions; sign unstable across seeds.
   - WP039 explicit microsolvation WAITING_HPC (plan only).
@@ -90,11 +92,13 @@ Last updated: 2026-12-20 07:00 +08:00
 - Check job 5217027 periodically (~3h intervals) with pwsh7; cancel/requeue only
   if it ends or hits its 24h walltime (deadline 2026-12-20 17:44).
 
-## 5b. WP030 recovery audit (updated 2026-12-20 07:00 +08)
+## 5b. WP030 recovery audit (updated 2026-12-20 10:01 +08)
 
-- job 5194946 ended with 24h time limit; recovery 5217027 is RUNNING.
-- seed19 Lu_LII converged after 5h29m in recovery; seed19 is complete.
-- 12 optimized geometries archived, all composition QC pass.
+- job 5194946 ended with 24h time limit; recovery 5217027 is RUNNING (~16.3h).
+- seed19 Lu_LII converged after 5h29m; seed19 is a complete four-state seed.
+- seed20 La_LI converged (HURRAY=1, E=-2069.045706788156 Eh, NORMALLY); seed20
+  La_LII is optimizing at cycle 67; Lu_LI/Lu_LII not started.
+- 13 optimized geometries archived, all composition QC pass.
 - WP034 three-seed electronic proxy: ddE -2.0219 kJ/mol, F 2.2606; single-seed
   ddE spans -4.604 to +1.167 kJ/mol (sign flip) -> convergence/sensitivity only.
 - WP035 LOO deltas 3.53-11.14 kJ/mol -> NOT_CONVERGED.

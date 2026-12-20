@@ -91,7 +91,9 @@
       "20261218",
       "20261219"
     ],
-    "partial_seeds_excluded_from_cross_state_ensemble": [],
+    "partial_seeds_excluded_from_cross_state_ensemble": [
+      "20261220"
+    ],
     "rule": "a seed enters only when all four state electronic energies are present and converged"
   },
   "interpretation": "Preliminary electronic-energy ensemble over complete four-state seeds only; no thermal or solvation corrections, so this is a sensitivity proxy, not a Gibbs free energy.",

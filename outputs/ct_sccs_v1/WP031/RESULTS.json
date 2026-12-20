@@ -5,15 +5,17 @@
       "seeds": [
         "seed_20261217",
         "seed_20261218",
-        "seed_20261219"
+        "seed_20261219",
+        "seed_20261220"
       ],
       "labels": [
         0,
         1,
-        2
+        2,
+        3
       ],
-      "n_clusters": 3,
-      "n_geometries": 3,
+      "n_clusters": 4,
+      "n_geometries": 4,
       "method": "Kabsch heavy-atom RMSD, cutoff 1.0 A"
     },
     "La_LII": {
@@ -65,8 +67,8 @@
   "status": "PARTIAL_OPTIMIZED",
   "metrics": {
     "n_states_clustered": 4,
-    "n_optimized": 12,
-    "n_observed": 12,
+    "n_optimized": 13,
+    "n_observed": 13,
     "n_expected": 16
   },
   "test_results": {

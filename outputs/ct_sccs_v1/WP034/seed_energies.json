@@ -3,7 +3,8 @@
     "La_LI": {
       "20261217": -2069.050076126507,
       "20261218": -2069.051167782639,
-      "20261219": -2069.04508583608
+      "20261219": -2069.04508583608,
+      "20261220": -2069.045706788156
     },
     "La_LII": {
       "20261217": -2069.056809922623,
@@ -39,7 +40,21 @@
     },
     "20261219_Lu_LII": {
       "converged": true
+    },
+    "20261220": {
+      "La_LI": {
+        "converged": true
+      },
+      "La_LII": {
+        "status": "in progress cycle 67 at 10:00"
+      },
+      "Lu_LI": {
+        "status": "not_started"
+      },
+      "Lu_LII": {
+        "status": "not_started"
+      }
     }
   },
-  "interpretation": "Complete four-state seeds 20261217, 20261218, 20261219 enter the cross-state electronic-energy proxy. Energies are PBE/def2-SVP electronic single points; no thermal/solvation corrections."
+  "interpretation": "Complete four-state seeds 20261217/20261218/20261219 enter the cross-state electronic-energy proxy. seed20 is partial (La_LI converged) and is excluded from cross-state ensembles until all four states converge. Energies are PBE/def2-SVP electronic single points; no thermal/solvation corrections."
 }
