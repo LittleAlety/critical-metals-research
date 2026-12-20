@@ -1,15 +1,14 @@
 # CT-SCCS v1 — SESSION HANDOFF
 
-Last updated: 2026-12-20 10:01 +08:00
+Last updated: 2026-12-20 13:05 +08:00
 
 ## 1. Branch and commits
 
 - Local repo: `F:/偷偷做点东西/Critical-Metals-Research-v0.2`
 - Branch: `research/u387-nonlinear-thermodynamic-response`
-- Local and remote `research/ct-sccs-v1-longrun` were verified at `57136ea`
-  (seed19 completion, 3-seed electronic ensemble, E027/E028). This batch's
-  commit (seed20 La_LI archive, QC to 13 geometries, E029, handoff refresh) is
-  pushed immediately after commit; verify with `git ls-remote`.
+- Local and remote `research/ct-sccs-v1-longrun` were verified at `87c1de5`
+  (seed20 La_LI archived, QC to 13 geometries, E029, handoff). Current status
+  update is pushed after commit; verify with `git ls-remote`.
 - EVIDENCE_LEDGER.csv and RISK_REGISTER.csv were repaired into well-formed CSV
   (quoted internal commas; literal \n removed; missing uncertainty marked).
 - `origin/research/u387-nonlinear-thermodynamic-response` at `2ed24ea` is a
@@ -50,13 +49,17 @@ Last updated: 2026-12-20 10:01 +08:00
 - WP030 job 5194946 `u405_mseed` was **CANCELLED_TIME_LIMIT** after 24h on
   2026-12-19 10:04 with 5 converged states (seed18 four states; seed19 La_LII).
 - Recovery job **5217027** `u405_mseed_r2` is **RUNNING** on node n0348 (started
-  2026-12-19 17:44; elapsed ~16.3h at 2026-12-20 10:00). Do not duplicate it.
+  2026-12-19 17:44; elapsed ~19.3h at 2026-12-20 13:02; walltime deadline
+  2026-12-20 17:44). Do not duplicate it. Each r2 input has %geom MaxIter 200.
 - Converged in recovery: seed19 La_LI / Lu_LI / Lu_LII, and **seed20 La_LI**
   (HURRAY=1, ORCA TERMINATED NORMALLY, E=-2069.045706788156 Eh). With seed19
   La_LII (-2069.052153972644 Eh), **seed19 is a complete four-state seed**;
   seed20 is partial (1/4).
-- Now running: seed20 La_LII (cycle 67 at 10:00, no HURRAY). Not started:
-  seed20 Lu_LI, Lu_LII.
+- Now running: seed20 La_LII (cycle 180 at 13:02; RMS gradient 6.4e-5 YES
+  but MAX gradient 8.7e-4 NO, RMS step 0.0107 NO, no HURRAY; may hit MaxIter
+  200 unconverged). Not started: seed20 Lu_LI, Lu_LII — likely truncated at
+  the 24h walltime; prepare an r3 continuation batch for them (and La_LII if
+  it ends unconverged) after job 5217027 ends.
 - Archived optimized geometries: 13 files (seed17 four, seed18 four, seed19
   four, seed20 La_LI), all QC pass: 84 atoms, C22 N5 O12 H44 + one La/Lu.
 - WP034 `MULTI_SEED_PRELIMINARY`: complete four-state seeds [20261217, 20261218,
@@ -89,8 +92,11 @@ Last updated: 2026-12-20 10:01 +08:00
   - WP039 explicit microsolvation WAITING_HPC (plan only).
   - WP057-WP062 PROSPECTIVE_BLOCKED (no unseen independent target).
   - WP036 NEEDS_REVIEW pending complete ensemble / solution contributions.
-- Check job 5217027 periodically (~3h intervals) with pwsh7; cancel/requeue only
-  if it ends or hits its 24h walltime (deadline 2026-12-20 17:44).
+- Check job 5217027 periodically with pwsh7; when it ends (walltime 17:44 or
+  earlier), collect each state only if HURRAY=1 + ORCA NORMALLY, then create an
+  r3 batch (new input names, restart from last HXYZ for unconverged La_LII/Lu_LI,
+  original input for unstarted Lu_LII) and submit a new job. Do not duplicate
+  running job 5217027.
 
 ## 5b. WP030 recovery audit (updated 2026-12-20 10:01 +08)
 
