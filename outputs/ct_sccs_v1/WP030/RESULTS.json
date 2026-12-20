@@ -44,9 +44,9 @@
   "metrics": {
     "n_structures": 16,
     "converged_states": 9,
-    "unconverged_states": 1,
+    "unconverged_states": 2,
     "not_started_states": 1,
-    "in_progress_states": 1
+    "in_progress_states": 0
   },
   "test_results": {
     "status": "PASS",
@@ -322,19 +322,19 @@
       "seed_20261220_La_LI"
     ],
     "unconverged_states": [
-      "seed_20261220_La_LII"
+      "seed_20261220_La_LII",
+      "seed_20261220_Lu_LI"
     ],
     "not_started_states": [
       "seed_20261220_Lu_LII"
     ],
-    "in_progress_states": [
-      "seed_20261220_Lu_LI"
-    ],
+    "in_progress_states": [],
     "recovery_job": {
       "job_id": "5217027",
       "name": "u405_mseed_r2",
-      "state": "RUNNING",
-      "node": "n0348"
+      "state": "TIMEOUT_TimeLimit",
+      "exit": "0:15",
+      "ended": "2026-12-20T17:44:54+08:00"
     }
   },
   "status": "PARTIAL_RECOVERY_RUNNING",
@@ -358,7 +358,8 @@
     "seed_20261219_Lu_LI": true,
     "seed_20261219_Lu_LII": true,
     "seed_20261220_La_LI": true,
-    "seed_20261220_La_LII": false
+    "seed_20261220_La_LII": false,
+    "seed_20261220_Lu_LI": false
   },
   "seed18_ddE_electronic_kJ": -4.603902942839844,
   "seed18_F_formal": 6.405733985652952,
@@ -476,9 +477,12 @@
   "seed19_status": "COMPLETE_FOUR_STATE_SEED (La_LI, La_LII, Lu_LI, Lu_LII all HURRAY=1)",
   "seed20_status": "La_LI converged; La_LII optimizing (cycle 67 at 10:00); Lu_LI, Lu_LII not started",
   "unconverged_final_energy_hartree": {
-    "seed_20261220_La_LII": -2069.051123185181
+    "seed_20261220_La_LII": -2069.051123185181,
+    "seed_20261220_Lu_LI": -3273.971947978174
   },
   "notes": {
-    "seed_20261220_La_LII": "ORCA TERMINATED NORMALLY but HURRAY=0: reached maximum optimization cycles (252, 6h55m). Final gradients YES (RMS 3.45e-5, MAX 2.50e-4) but RMS step 0.0055 NO and energy change -6.49e-6 NO. Not converged; restart from final geometry in r3."
+    "seed_20261220_La_LII": "ORCA TERMINATED NORMALLY but HURRAY=0: reached maximum optimization cycles (252, 6h55m). Final gradients YES (RMS 3.45e-5, MAX 2.50e-4) but RMS step 0.0055 NO and energy change -6.49e-6 NO. Not converged; restart from final geometry in r3.",
+    "seed_20261220_Lu_LI": "Job 5217027 hit 24h walltime (TIMEOUT TimeLimit, 17:44:54). Lu_LI was at cycle 94, no HURRAY, no ORCA NORMALLY; final single-point energy -3273.971947978174 Eh. Final geometry archived for r3 restart.",
+    "seed_20261220_Lu_LII": "Not started in r2 (walltime); initial geometry prepared for r3."
   }
 }
