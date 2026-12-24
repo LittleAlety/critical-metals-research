@@ -1,0 +1,21 @@
+# SUPERSEDED — 整表作废（2026-12-09）
+# 原因：本表假设 U37_DISTRIBUTION_MATRIX_WIDE.csv 存的是原始 D，
+# 但该文件存的是 log10 D（含 46 个非正值）。表内 "D_raw" 行与
+# "lnD 0.7064" 均由对已是对数的值再取 log 得到，是 bug 产物。
+# 正确值：0.291105（10 完整列）/ 0.4348（全 15 列 ALS）。
+# 见 U387_00_CORRECTIONS.md C-09-R / C-20 / C-21。不得引用本表任何数字。
+space,n,lam,sigma2_over_sigma1,note
+D_raw,,,0.291105,matches U387-B reported 0.2911
+lnD,,,0.706355,correct space per U387-B protocol
+lnD_load_only,2.0,0.0001,7.063557e-01,theta=0.00011
+lnD_load_only,2.0,0.001,7.063585e-01,theta=0.00113
+lnD_load_only,2.0,0.01,7.063823e-01,theta=0.01120
+lnD_load_only,2.0,0.07,7.063693e-01,theta=0.07412
+lnD_load_only,2.0,0.3,7.059277e-01,theta=0.25456
+lnD_load_only,2.0,1,7.206836e-01,theta=0.49541
+lnD_load_only,3.0,0.0001,7.063561e-01,theta=0.00017
+lnD_load_only,3.0,0.001,7.063623e-01,theta=0.00169
+lnD_load_only,3.0,0.01,7.064057e-01,theta=0.01661
+lnD_load_only,3.0,0.07,7.061400e-01,theta=0.10263
+lnD_load_only,3.0,0.3,7.091204e-01,theta=0.28956
+lnD_load_only,3.0,1,7.251795e-01,theta=0.47402
