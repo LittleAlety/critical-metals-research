@@ -1,0 +1,573 @@
+{
+  "baseline": "d2a5dbcffc85e8a4823334ab293635c4bea986c9",
+  "source_blob_sha": {
+    "PLAN_E/g06_zhao2025/zhao2025_fig6_slopes.csv": "fa98a4202cff03db82a6da9aad7ea71532dbb4cd",
+    "PLAN_E/g04_tokheim2020/tokheim2020_acidity_slopes.csv": "94a616854c1a47db073998cdfa722f61d4cabe60",
+    "PLAN_E/g05_tokheim_stoich/tokheim2020_table2_stoich.csv": "2ac785ecc1ab468de921e45b848150c007eed93f",
+    "PLAN_E/g11_ravi2012/ravi2012_fig5_slopes.csv": "304c3bee45c9fb099f353251e8a5a7cb9e0199e8",
+    "PLAN_E/g108_kajan_diluent/kajan_slopes.csv": "fef521083e69532e914f5ddedef2c06cc4f01689",
+    "chemistry/notes/shannon_radii.md": "fb994f263b0744236cf24e663aee968bdf0a7b3b",
+    "outputs/u32_p0p1/kajan2021_table3_full.csv": "e56e90c531a35c9f8dbe06e94fc6dc28dc507009",
+    "outputs/u32_p0p1/metal_descriptors.csv": "988d001a48cb9688ded1c943cea3e67b263a5f09",
+    "outputs/u32_p0p1/slope_response_dataset.csv": "50054fdcae6d771ae26244780337b409fd340e06"
+  },
+  "record_counts": {
+    "total": 92,
+    "liu2022": 14,
+    "mowafy2021": 4,
+    "zhao2025_quarantined": 12,
+    "tokheim_table2": 7,
+    "tokheim_acid_response": 6,
+    "ravi2013": 3,
+    "kajan2021": 46,
+    "kajan2021_diluents": 23
+  },
+  "computed": {
+    "liu2022": {
+      "n": 14,
+      "group_means": [
+        {
+          "group": "La-Pr",
+          "mean_n": 1.8874667
+        },
+        {
+          "group": "Nd",
+          "mean_n": 2.8625
+        },
+        {
+          "group": "Sm-Lu",
+          "mean_n": 3.06241
+        }
+      ],
+      "linear_Z_RMSE": 0.2968757,
+      "three_band_step_RMSE": 0.0705724,
+      "step_RMSE_reduction": 0.7624,
+      "Spearman_Z": 0.7406593,
+      "radius_curvature": {
+        "n": 14,
+        "shannon_CN8_ionic_radius_A_range": [
+          0.977,
+          1.16
+        ],
+        "Pearson_radius_vs_n": -0.8300643,
+        "LOOCV_RMSE": {
+          "Z_linear": 0.3503254,
+          "Z_quadratic": 0.2407952,
+          "Z_cubic": 0.2736931,
+          "radius_linear": 0.3153961,
+          "radius_quadratic": 0.2230869,
+          "radius_cubic": 0.3290299,
+          "Z_quadratic_plus_fixed_tetrad": 0.2183475,
+          "radius_quadratic_plus_fixed_tetrad": 0.1898534
+        },
+        "fixed_tetrad_template_improvement_vs_radius_quadratic": 0.148965,
+        "warning": "exploratory; fixed tetrad basis not pre-registered for these slope data; CN8 solid-state descriptor not solution coordination"
+      }
+    },
+    "kajan2021": {
+      "n_diluents": 23,
+      "n_paired_slopes": 46,
+      "class_mean_Eu_minus_Am": [
+        {
+          "class": "alkane",
+          "n": 5,
+          "mean": 0.02,
+          "concentration_window_mmol_L": "1,2,5"
+        },
+        {
+          "class": "primary_alcohol",
+          "n": 6,
+          "mean": 0.4683333,
+          "concentration_window_mmol_L": "5,20,40"
+        },
+        {
+          "class": "secondary_alcohol",
+          "n": 6,
+          "mean": 0.3533333,
+          "concentration_window_mmol_L": "5,20,40"
+        },
+        {
+          "class": "secondary_ketone",
+          "n": 6,
+          "mean": 0.48,
+          "concentration_window_mmol_L": "5,20,40"
+        }
+      ],
+      "polar_mean": 0.4338889,
+      "polar_minus_alkane": 0.4138889,
+      "uncertainty": "Table 3 caption: ± values are two standard deviations",
+      "confound": "TODGA concentration ranges differ by diluent family; no causal diluent-only interpretation or pooled p-value",
+      "common_support": {
+        "alkane_concentrations_mmol_L": [
+          1,
+          2,
+          5
+        ],
+        "polar_concentrations_mmol_L": [
+          5,
+          20,
+          40
+        ],
+        "intersection_mmol_L": [
+          5
+        ],
+        "common_interval": false,
+        "common_range_refit": "NOT POSSIBLE from published Table 3 slopes alone; requires raw D points at >=2 shared concentrations"
+      }
+    },
+    "mowafy2021": {
+      "LaPrNd_mean_n": 2.1366667,
+      "Dy_n": 2.82,
+      "Dy_minus_light_mean": 0.6833333
+    },
+    "zhao2025_quarantined": {
+      "n": 12,
+      "alpha_minus_beta_by_metal": [
+        {
+          "metal": "La",
+          "diff": 0.55
+        },
+        {
+          "metal": "Pr",
+          "diff": -0.07
+        },
+        {
+          "metal": "Eu",
+          "diff": -0.01
+        },
+        {
+          "metal": "Tb",
+          "diff": 0.02
+        },
+        {
+          "metal": "Er",
+          "diff": 0.07
+        },
+        {
+          "metal": "Yb",
+          "diff": 0.08
+        }
+      ],
+      "La_minus_mean_other5": 0.532
+    },
+    "tokheim2020": {
+      "table2_n": 7,
+      "table2_min": 2.93,
+      "table2_max": 3.36,
+      "table2_mean": 3.1585714,
+      "acid_slope_increments": [
+        {
+          "ligand": "DOpyrDGA",
+          "increment": 1.1
+        },
+        {
+          "ligand": "DOpipDGA",
+          "increment": 2.2
+        },
+        {
+          "ligand": "DOmorDGA",
+          "increment": 5.4
+        }
+      ]
+    },
+    "ravi2013": {
+      "n": 3,
+      "Am_ligand_order": [
+        {
+          "ligand": "DHDODGA",
+          "n": 4
+        },
+        {
+          "ligand": "D2DODGA",
+          "n": 3
+        },
+        {
+          "ligand": "D3DODGA",
+          "n": 3
+        }
+      ]
+    },
+    "cross_source_same_metal_descriptive": [
+      {
+        "metal": "La",
+        "Liu2022": 1.8423,
+        "Mowafy2021": 2.1,
+        "difference": -0.2577
+      },
+      {
+        "metal": "Pr",
+        "Liu2022": 1.9578,
+        "Mowafy2021": 2.17,
+        "difference": -0.2122
+      },
+      {
+        "metal": "Nd",
+        "Liu2022": 2.8625,
+        "Mowafy2021": 2.14,
+        "difference": 0.7225
+      },
+      {
+        "metal": "Dy",
+        "Liu2022": 2.9093,
+        "Mowafy2021": 2.82,
+        "difference": 0.0893
+      }
+    ]
+  },
+  "limits": [
+    "Zhao 2025 rows quarantined pending condition reconciliation",
+    "Liu2022 and Mowafy2021 fixed acid molarity not stated in slope figure captions",
+    "Ravi Fig5 fixed acid molarity unknown",
+    "no global meta-regression due incomplete crossing and confounding",
+    "Mowafy2014 numeric Table2/Fig5-7 not extracted because source PDF/page image absent from tracked repo",
+    "Kajan 2021 diluent-family contrast is confounded by different TODGA concentration windows (alkanes 1/2/5 vs polar 5/20/40 mmol/L)."
+  ],
+  "assertions": [
+    "68 rows",
+    "14 Liu2022 Fig4 slopes",
+    "11 Kajan diluents",
+    "exact permutation p<0.01",
+    "acid_order separated from ligand_order"
+  ],
+  "p1_20261209": {
+    "source_blob_sha_before_p1": "50054fdcae6d771ae26244780337b409fd340e06",
+    "new_source_links": {
+      "kajan2021": "https://doi.org/10.1039/D1RA07534A",
+      "zhao2025": "https://doi.org/10.1016/j.net.2024.103379",
+      "liu2020_candidate": "https://doi.org/10.1007/s10967-020-07242-1"
+    },
+    "dataset": {
+      "total_records": 92,
+      "ligand_order_records": 86,
+      "acid_order_records": 6,
+      "comparability_status": "Kajan 46 rows RANGE_CONDITIONAL_NO_COMMON_INTERVAL; all other rows NOT_APPLICABLE"
+    },
+    "identifiability": {
+      "rows": 86,
+      "source_metal_ligand": {
+        "columns": 33,
+        "rank": 29,
+        "nullity": 4
+      },
+      "source_metal_ligand_acid_acidM_diluent": {
+        "columns": 65,
+        "rank": 51,
+        "nullity": 14
+      },
+      "full_main_effects": {
+        "columns": 68,
+        "rank": 51,
+        "nullity": 17
+      },
+      "method": "reference-coded one-hot matrix, missing values retained as explicit MISSING level, Gaussian elimination tolerance 1e-9"
+    },
+    "kajan_common_support": {
+      "alkanes_mmol_L": [
+        1,
+        2,
+        5
+      ],
+      "polar_mmol_L": [
+        5,
+        20,
+        40
+      ],
+      "intersection_mmol_L": [
+        5
+      ],
+      "common_interval": false,
+      "refit_possible_from_table3_slopes": false
+    },
+    "zhao2025": {
+      "rows": 12,
+      "status": "QUARANTINED",
+      "conflict": "condition record lists [L]=0.02 M while rows are classified ligand_order; Fig6 axis not yet verified from original PDF"
+    },
+    "cross_source_validation": {
+      "priority_candidate_doi": "10.1007/s10967-020-07242-1",
+      "status": "candidate; numeric Ln-specific slope table not yet recovered; same author group as Liu2022"
+    },
+    "limits": [
+      "Rank calculation is structural and not a fit statistic.",
+      "Kajan family differences are range-conditional, not causal diluent-only effects.",
+      "Zhao 2025 values remain quarantined.",
+      "No independent external validation set yet."
+    ],
+    "source_blob_sha_current_dataset": "767c80373022cdaf4d9f417ecc623a31201f23f4",
+    "mowafy2021_verified": {
+      "doi": "10.1080/07366299.2021.1925002",
+      "figure": "Fig.8",
+      "response": "logD vs log[DiBD2DGA]",
+      "acid": "2 M HCl",
+      "diluent": "75/25 n-dodecane/n-octanol",
+      "temperature_C": "25±0.5",
+      "temperature_K": 298.15,
+      "ligand_concentration_M": "0.02–0.1",
+      "slopes": [
+        {
+          "metal": "La",
+          "n": 2.1,
+          "se": 0.13
+        },
+        {
+          "metal": "Pr",
+          "n": 2.17,
+          "se": 0.11
+        },
+        {
+          "metal": "Nd",
+          "n": 2.14,
+          "se": 0.12
+        },
+        {
+          "metal": "Dy",
+          "n": 2.82,
+          "se": 0.15
+        }
+      ],
+      "source_crosscheck": "ResearchGate public full text, Figure8 and conclusion"
+    },
+    "kajan_condition_verified": {
+      "temperature_K": "298±0.2",
+      "O_A": "1:1",
+      "aqueous_volume_mL": 1,
+      "organic_volume_mL": 1,
+      "metal_tracer_M": {
+        "Eu": "~1e-7",
+        "Am": "~1e-8"
+      },
+      "acid_M": 4,
+      "uncertainty": "Table3 ±2SD; Pearson R>0.99",
+      "source_url": "https://pubs.rsc.org/en/content/articlehtml/2021/ra/d1ra07534a"
+    },
+    "cross_source_comparison_Liu2022_vs_Mowafy2021": {
+      "metals": [
+        "La",
+        "Pr",
+        "Nd",
+        "Dy"
+      ],
+      "Liu2022_n": [
+        1.8423,
+        1.9578,
+        2.8625,
+        2.9093
+      ],
+      "Mowafy2021_n": [
+        2.1,
+        2.17,
+        2.14,
+        2.82
+      ],
+      "paired_difference_Liu_minus_Mowafy": [
+        -0.2577,
+        -0.2122,
+        0.7225,
+        0.0893
+      ],
+      "pearson_r": 0.6125817,
+      "spearman_rho": 0.8,
+      "n": 4,
+      "interpretation": "descriptive cross-ligand/cross-medium rank resemblance; Nd mismatch; not matched-condition validation"
+    },
+    "Liu2020_access": "EBSCO HTML/PDF full-text route was found but redirects to institutional login; no numeric slope data recovered."
+  },
+  "mowafy2014_source_recovery": {
+    "doi": "10.1016/j.seppur.2014.03.005",
+    "source_pdf_sha256": "02257dfdea533f993c577e194fdb257fa34cdf91c7f3820f2dd77939f66210fb",
+    "printed_page20_table1": {
+      "ligands": 10,
+      "metals": 8,
+      "distribution_ratio_cells": 80,
+      "conditions": "1.5 M HNO3; 0.1 M DGA in toluene; 25±0.5 C"
+    },
+    "printed_page22_table2": {
+      "reported_slope_rows": 9,
+      "metals": [
+        "La",
+        "Nd",
+        "Eu"
+      ],
+      "acid_M": [
+        1,
+        3,
+        5
+      ],
+      "values": {
+        "La": [
+          3.75,
+          3.56,
+          3.34
+        ],
+        "Nd": [
+          3.9,
+          3.63,
+          3.2
+        ],
+        "Eu": [
+          3.8,
+          3.6,
+          3.3
+        ]
+      },
+      "interpretation": "1 M only can be treated as stoichiometric under author assumptions; 3/5 M are apparent slopes"
+    },
+    "figures5to7": {
+      "digitized_vector_marker_centers": 41,
+      "counts": {
+        "La_Fig5": 15,
+        "Nd_Fig6": 14,
+        "Eu_Fig7": 12
+      },
+      "digitized_ols_slopes": {
+        "La": {
+          "figure": "Fig.5",
+          "metal": "La(III)",
+          "series": {
+            "1": {
+              "n_points": 5,
+              "digitized_slope": 2.684,
+              "table2_reported_slope": 3.75,
+              "digitized_minus_table2": -1.066,
+              "digitized_intercept": 2.4506,
+              "concentration_range_M": [
+                0.05,
+                0.3998
+              ]
+            },
+            "3": {
+              "n_points": 5,
+              "digitized_slope": 2.3286,
+              "table2_reported_slope": 3.56,
+              "digitized_minus_table2": -1.2314,
+              "digitized_intercept": 2.5757,
+              "concentration_range_M": [
+                0.05,
+                0.3998
+              ]
+            },
+            "5": {
+              "n_points": 5,
+              "digitized_slope": 2.1836,
+              "table2_reported_slope": 3.34,
+              "digitized_minus_table2": -1.1564,
+              "digitized_intercept": 2.5968,
+              "concentration_range_M": [
+                0.05,
+                0.3998
+              ]
+            }
+          },
+          "marker_counts": {
+            "square": 5,
+            "circle": 5,
+            "triangle": 5
+          }
+        },
+        "Nd": {
+          "figure": "Fig.6",
+          "metal": "Nd(III)",
+          "series": {
+            "1": {
+              "n_points": 5,
+              "digitized_slope": 2.6097,
+              "table2_reported_slope": 3.9,
+              "digitized_minus_table2": -1.2903,
+              "digitized_intercept": 2.7258,
+              "concentration_range_M": [
+                0.05,
+                0.3999
+              ]
+            },
+            "3": {
+              "n_points": 5,
+              "digitized_slope": 2.4335,
+              "table2_reported_slope": 3.63,
+              "digitized_minus_table2": -1.1965,
+              "digitized_intercept": 2.7389,
+              "concentration_range_M": [
+                0.05,
+                0.3998
+              ]
+            },
+            "5": {
+              "n_points": 4,
+              "digitized_slope": 2.2993,
+              "table2_reported_slope": 3.2,
+              "digitized_minus_table2": -0.9007,
+              "digitized_intercept": 2.7703,
+              "concentration_range_M": [
+                0.05,
+                0.3
+              ]
+            }
+          },
+          "marker_counts": {
+            "square": 5,
+            "circle": 5,
+            "triangle": 4
+          }
+        },
+        "Eu": {
+          "figure": "Fig.7",
+          "metal": "Eu(III)",
+          "series": {
+            "1": {
+              "n_points": 4,
+              "digitized_slope": 3.1542,
+              "table2_reported_slope": 3.8,
+              "digitized_minus_table2": -0.6458,
+              "digitized_intercept": 2.9097,
+              "concentration_range_M": [
+                0.07,
+                0.3
+              ]
+            },
+            "3": {
+              "n_points": 4,
+              "digitized_slope": 3.0912,
+              "table2_reported_slope": 3.6,
+              "digitized_minus_table2": -0.5088,
+              "digitized_intercept": 3.3335,
+              "concentration_range_M": [
+                0.05,
+                0.1999
+              ]
+            },
+            "5": {
+              "n_points": 4,
+              "digitized_slope": 2.8498,
+              "table2_reported_slope": 3.3,
+              "digitized_minus_table2": -0.4502,
+              "digitized_intercept": 3.2718,
+              "concentration_range_M": [
+                0.05,
+                0.1999
+              ]
+            }
+          },
+          "marker_counts": {
+            "square": 4,
+            "circle": 4,
+            "triangle": 4
+          }
+        }
+      }
+    },
+    "table1_descriptive": {
+      "all_ligand_spearman_range": [
+        0.881,
+        1
+      ],
+      "pairwise_profile_spearman_mean": 0.9275,
+      "two_way_logD_ss_fraction": {
+        "metal": 0.790694,
+        "ligand": 0.14102,
+        "interaction_residual": 0.068286
+      },
+      "replicate_uncertainty": "not reported"
+    },
+    "source_internal_issue": "Table2 slopes are 0.45–1.29 higher than all-marker OLS slopes digitized from Figs5–7; keep representations separate and quarantine from pooled slope model pending reconciliation",
+    "status": "SOURCE_RECOVERED_TABLES_TRANSCRIBED_FIGURE_TABLE_RECONCILIATION_OPEN"
+  }
+}
