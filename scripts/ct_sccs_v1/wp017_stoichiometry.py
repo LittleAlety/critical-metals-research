@@ -29,8 +29,10 @@ def main():
         "wp": "WP017",
         "stoichiometries": enum,
         "shared_n_constraint": (
-            "All four P6 states MUST share one n. If La is ML2 and Lu is ML3, "
-            "F measures a stoichiometry difference, not selectivity."
+            "A fixed-species interaction cycle must share n_ligand. "
+            "Experimental selectivity may contain different stoichiometries and "
+            "requires a multispecies model with consistent chemical potentials. "
+            "Historical 84-atom coordinates are ML1 with three nitrates, not ML3."
         ),
         "x_terms": [
             {"n": 2, "label": "ML2", "evidence": "U382 La-Ce-Pr", "use": True},

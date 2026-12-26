@@ -1,0 +1,253 @@
+{
+  "files": [
+    {
+      "id": 11984150,
+      "name": "oc8b00223_si_001.pdf",
+      "size": 701986,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/11984150",
+      "supplied_md5": "d5075cb6fd3147149521d6f3412b2544",
+      "computed_md5": "d5075cb6fd3147149521d6f3412b2544",
+      "mimetype": "application/pdf"
+    }
+  ],
+  "folder_structure": {},
+  "authors": [
+    {
+      "id": 3397013,
+      "full_name": "Anna G. Baldwin",
+      "first_name": "Anna G.",
+      "last_name": "Baldwin",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": ""
+    },
+    {
+      "id": 1661719,
+      "full_name": "Alexander S. Ivanov",
+      "first_name": "Alexander S.",
+      "last_name": "Ivanov",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": ""
+    },
+    {
+      "id": 667190,
+      "full_name": "Neil J. Williams",
+      "first_name": "Neil J.",
+      "last_name": "Williams",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": ""
+    },
+    {
+      "id": 1262691,
+      "full_name": "Ross J. Ellis",
+      "first_name": "Ross J.",
+      "last_name": "Ellis",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": ""
+    },
+    {
+      "id": 667195,
+      "full_name": "Bruce A. Moyer",
+      "first_name": "Bruce A.",
+      "last_name": "Moyer",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": ""
+    },
+    {
+      "id": 1275849,
+      "full_name": "Vyacheslav S. Bryantsev",
+      "first_name": "Vyacheslav S.",
+      "last_name": "Bryantsev",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": ""
+    },
+    {
+      "id": 4242310,
+      "full_name": "Jenifer C. Shafer",
+      "first_name": "Jenifer C.",
+      "last_name": "Shafer",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": ""
+    }
+  ],
+  "custom_fields": [],
+  "figshare_url": "https://acs.figshare.com/articles/journal_contribution/Outer-Sphere_Water_Clusters_Tune_the_Lanthanide_Selectivity_of_Diglycolamides/6515942",
+  "download_disabled": false,
+  "description": "Fundamental\nunderstanding of the selective recognition and separation of <i>f</i>-block metal ions by chelating agents is of crucial importance\nfor advancing sustainable energy systems. Current investigations in\nthis area are mostly focused on the study of inner-sphere interactions\nbetween metal ions and donor groups of ligands, while the effects\non the selectivity resulting from molecular interactions in the outer-sphere\nregion have been largely overlooked. Herein, we explore the fundamental\norigins of the selectivity of the solvating extractant <i>N</i>,<i>N</i>,<i>N</i>\u2032,<i>N</i>\u2032-tetraoctyl diglycolamide (TODGA) for adjacent lanthanides\nin a liquid\u2013liquid extraction system, which is of relevance\nto nuclear fuel reprocessing and rare-earth refining technologies.\nComplementary investigations integrating distribution studies, quantum\nmechanical calculations, and classical molecular dynamics simulations\nestablish a relationship between coextracted water and lanthanide\nextraction by TODGA across the series, pointing to the importance\nof the hydrogen-bonding interactions between outer-sphere nitrate\nions and water clusters in a nonpolar environment. Our findings have\nsignificant implications for the design of novel efficient separation\nsystems and processes, emphasizing the importance of tuning both inner-\nand outer-sphere interactions to obtain total control over selectivity\nin the biphasic extraction of lanthanides.",
+  "funding": null,
+  "funding_list": [],
+  "version": 1,
+  "status": "public",
+  "size": 701986,
+  "created_date": "2018-06-13T21:29:28Z",
+  "modified_date": "2023-06-10T21:04:08Z",
+  "is_public": true,
+  "is_confidential": false,
+  "is_metadata_record": false,
+  "confidential_reason": "",
+  "metadata_reason": "",
+  "license": {
+    "value": 10,
+    "name": "CC BY-NC 4.0",
+    "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+  },
+  "tags": [
+    "distribution studies",
+    "metal ions",
+    "Lanthanide Selectivity",
+    "inner-sphere interactions",
+    "Outer-Sphere Water Clusters Tune",
+    "selectivity",
+    "extractant N",
+    "outer-sphere interactions",
+    "TODGA",
+    "Complementary investigations",
+    "importance",
+    "fuel reprocessing",
+    "separation systems",
+    "outer-sphere nitrate ions",
+    "water clusters",
+    "biphasic extraction",
+    "rare-earth refining technologies",
+    "nonpolar environment",
+    "lanthanide extraction",
+    "coextracted water",
+    "Current investigations",
+    "block metal ions",
+    "hydrogen-bonding interactions",
+    "energy systems",
+    "outer-sphere region",
+    "chelating agents",
+    "donor groups",
+    "dynamics simulations"
+  ],
+  "keywords": [
+    "distribution studies",
+    "metal ions",
+    "Lanthanide Selectivity",
+    "inner-sphere interactions",
+    "Outer-Sphere Water Clusters Tune",
+    "selectivity",
+    "extractant N",
+    "outer-sphere interactions",
+    "TODGA",
+    "Complementary investigations",
+    "importance",
+    "fuel reprocessing",
+    "separation systems",
+    "outer-sphere nitrate ions",
+    "water clusters",
+    "biphasic extraction",
+    "rare-earth refining technologies",
+    "nonpolar environment",
+    "lanthanide extraction",
+    "coextracted water",
+    "Current investigations",
+    "block metal ions",
+    "hydrogen-bonding interactions",
+    "energy systems",
+    "outer-sphere region",
+    "chelating agents",
+    "donor groups",
+    "dynamics simulations"
+  ],
+  "categories": [
+    {
+      "id": 146,
+      "title": "Space Science",
+      "parent_id": 43,
+      "path": "",
+      "source_id": "",
+      "taxonomy_id": 10
+    },
+    {
+      "id": 12,
+      "title": "Cell Biology",
+      "parent_id": 48,
+      "path": "",
+      "source_id": "",
+      "taxonomy_id": 10
+    },
+    {
+      "id": 272,
+      "title": "Environmental Sciences not elsewhere classified",
+      "parent_id": 33,
+      "path": "",
+      "source_id": "",
+      "taxonomy_id": 10
+    },
+    {
+      "id": 873,
+      "title": "Chemical Sciences not elsewhere classified",
+      "parent_id": 38,
+      "path": "",
+      "source_id": "",
+      "taxonomy_id": 10
+    },
+    {
+      "id": 734,
+      "title": "Biological Sciences not elsewhere classified",
+      "parent_id": 48,
+      "path": "",
+      "source_id": "",
+      "taxonomy_id": 10
+    },
+    {
+      "id": 931,
+      "title": "Information Systems not elsewhere classified",
+      "parent_id": 52,
+      "path": "",
+      "source_id": "",
+      "taxonomy_id": 10
+    }
+  ],
+  "references": [
+    "https://doi.org/10.1021/acscentsci.8b00223"
+  ],
+  "has_linked_file": false,
+  "citation": "Baldwin, Anna G.; Ivanov, Alexander S.; Williams, Neil J.; Ellis, Ross J.; Moyer, Bruce A.; Bryantsev, Vyacheslav S.; et al. (2018). Outer-Sphere Water Clusters Tune the Lanthanide Selectivity\nof Diglycolamides. ACS Publications. Journal contribution. https://doi.org/10.1021/acscentsci.8b00223.s001",
+  "related_materials": [
+    {
+      "id": 67954691,
+      "identifier": "10.1021/acscentsci.8b00223",
+      "title": "Outer-Sphere Water Clusters Tune the Lanthanide Selectivity\nof Diglycolamides",
+      "relation": "IsSupplementTo",
+      "identifier_type": "DOI",
+      "is_linkout": true,
+      "link": "https://doi.org/10.1021/acscentsci.8b00223"
+    }
+  ],
+  "is_embargoed": false,
+  "embargo_date": null,
+  "embargo_type": null,
+  "embargo_title": "",
+  "embargo_reason": "",
+  "embargo_options": [],
+  "id": 6515942,
+  "title": "Outer-Sphere Water Clusters Tune the Lanthanide Selectivity\nof Diglycolamides",
+  "doi": "10.1021/acscentsci.8b00223.s001",
+  "handle": "",
+  "url": "https://api.figshare.com/v2/articles/6515942",
+  "published_date": "2018-06-13T21:29:28Z",
+  "thumb": "https://ndownloader.figshare.com/files/11984150/preview/11984150/thumb.png",
+  "defined_type": 6,
+  "defined_type_name": "journal contribution",
+  "group_id": 2466,
+  "url_private_api": "https://api.figshare.com/v2/account/articles/6515942",
+  "url_public_api": "https://api.figshare.com/v2/articles/6515942",
+  "url_private_html": "https://figshare.com/account/articles/6515942",
+  "url_public_html": "https://acs.figshare.com/articles/journal_contribution/Outer-Sphere_Water_Clusters_Tune_the_Lanthanide_Selectivity_of_Diglycolamides/6515942",
+  "timeline": {
+    "posted": "2018-06-13T21:29:28",
+    "firstOnline": "2018-06-27"
+  },
+  "resource_title": "Outer-Sphere Water Clusters Tune the Lanthanide Selectivity\nof Diglycolamides",
+  "resource_doi": "10.1021/acscentsci.8b00223"
+}

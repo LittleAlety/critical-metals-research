@@ -1,0 +1,26 @@
+JobId=5407234 JobName=c06tzvpd
+   UserId=pengqihang(59540) GroupId=pengqihang(59540) MCS_label=N/A
+   Priority=32448 Nice=0 Account=pengqihang QOS=normal
+   JobState=RUNNING Reason=None Dependency=(null)
+   Requeue=1 Restarts=0 BatchFlag=1 Reboot=0 ExitCode=0:0
+   RunTime=00:19:22 TimeLimit=10:00:00 TimeMin=N/A
+   SubmitTime=2026-12-27T00:01:55 EligibleTime=2026-12-27T00:01:55
+   AccrueTime=2026-12-27T00:01:55
+   StartTime=2026-12-27T00:02:01 EndTime=2026-12-27T10:02:01 Deadline=N/A
+   SuspendTime=None SecsPreSuspend=0 LastSchedEval=2026-12-27T00:02:01 Scheduler=Backfill
+   Partition=hpxg AllocNode:Sid=swarm02:1984874
+   ReqNodeList=(null) ExcNodeList=(null)
+   NodeList=n0368
+   BatchHost=n0368
+   NumNodes=1 NumCPUs=8 NumTasks=8 CPUs/Task=1 ReqB:S:C:T=0:0:*:*
+   ReqTRES=cpu=8,mem=45000M,node=1,billing=8
+   AllocTRES=cpu=8,mem=45000M,node=1,billing=8
+   Socks/Node=* NtasksPerN:B:S:C=8:0:*:* CoreSpec=*
+   MinCPUsNode=8 MinMemoryCPU=5625M MinTmpDiskNode=0
+   Features=(null) DelayBoot=00:00:00
+   OverSubscribe=OK Contiguous=0 Licenses=(null) LicensesAlloc=(null) Network=(null)
+   Command=/home/pengqihang/project/jobs/run_c06c_20261227-000153.sbatch
+   WorkDir=/project/pengqihang/uer_v1_2/c06c_tzvpd
+   StdErr=/project/pengqihang/uer_v1_2/c06c_tzvpd/c06tzvpd-5407234.out
+   StdIn=/dev/null
+   StdOut=/project/pengqihang/uer_v1_2/c06c_tzvpd/c06tzvpd-5407234.out

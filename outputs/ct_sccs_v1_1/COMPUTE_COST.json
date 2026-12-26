@@ -1,0 +1,10 @@
+{
+  "historical_listed_jobs_allocated_core_hours": 513.9422222222222,
+  "scope": "only 11 explicitly queried job IDs, not total project cost",
+  "r3_allocated_core_hours": 26.697777777777777,
+  "new_pilot_max_allocated_core_hours": 4,
+  "new_pilot_measured_cost": "RUNNING; allocation to snapshot only, not final utilization",
+  "new_production_jobs_submitted": 0,
+  "new_pilot_allocated_core_hours_at_snapshot": 1.2955555555555556,
+  "new_pilot_checked_at_utc": "2026-12-26T16:35:36.841509+00:00"
+}

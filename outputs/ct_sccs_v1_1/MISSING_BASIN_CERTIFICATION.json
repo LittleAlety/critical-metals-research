@@ -1,0 +1,10 @@
+{
+  "known_ddE_proxy": -1.9766458868980408,
+  "conditional_example_ratio_bounds_all_1": [
+    -5.413210038431007,
+    1.459918264634926
+  ],
+  "physical_ratio_bounds_available": false,
+  "direction_certified": false,
+  "warning": "ratio bound of one is a mathematical example, not supported for these structures"
+}

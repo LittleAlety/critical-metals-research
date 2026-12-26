@@ -1,0 +1,485 @@
+{
+  "version": "1.1-recovery",
+  "work_packages": [
+    {
+      "id": "WP081",
+      "execution_status": "PARTIAL",
+      "actual_work": "repository/queue snapshot",
+      "limitation": "remaining environment and all branch semantics not certified",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP082",
+      "execution_status": "PARTIAL",
+      "actual_work": "80-WP artifact/content triage",
+      "limitation": "full scientific acceptance audits not complete",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP083",
+      "execution_status": "PARTIAL",
+      "actual_work": "SMILES/InChI/formula and WP019 inferred topology",
+      "limitation": "paper-figure identity correspondence still unverified",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP084",
+      "execution_status": "PARTIAL",
+      "actual_work": "58 local XYZ inventory; WP019 ML1 confirmed",
+      "limitation": "not all historical SDF/output coordinate blocks reconciled",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP085",
+      "execution_status": "PARTIAL",
+      "actual_work": "direct/transitive impact map and exact textual witnesses",
+      "limitation": "claim-by-claim manuscript verdict incomplete",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP086",
+      "execution_status": "PARTIAL",
+      "actual_work": "explicit species schema and legacy inventory registry",
+      "limitation": "full migration of every consumer not complete",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP087",
+      "execution_status": "PARTIAL",
+      "actual_work": "raw output recovery and convergence/electron reparse",
+      "limitation": "SCF stability and all historical settings not certified",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP088",
+      "execution_status": "PARTIAL",
+      "actual_work": "raw five-method/eight-medium and r3 numerical reconciliation",
+      "limitation": "not all source uncertainties audited",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP089",
+      "execution_status": "PARTIAL",
+      "actual_work": "scientific fields preserved; conservative production dependency gates",
+      "limitation": "whole state-transition model not fully migrated",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP090",
+      "execution_status": "PARTIAL",
+      "actual_work": "chemical identity correction published in batch report",
+      "limitation": "WP081-089 full gates not satisfied",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP091",
+      "execution_status": "PARTIAL",
+      "actual_work": "independent coordination motif and SI coordinate recovery",
+      "limitation": "matched experimental distance benchmark absent",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP092",
+      "execution_status": "PARTIAL",
+      "actual_work": "8 ML2 initial proposals",
+      "limitation": "only outer nitrate/deleted-third-ligand topology; not validated",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP093",
+      "execution_status": "PARTIAL",
+      "actual_work": "8 ML3 initial proposals",
+      "limitation": "only outer nitrate motif; Lu borrows Yb geometry; not validated",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP094",
+      "execution_status": "PARTIAL",
+      "actual_work": "independent core conformers with joint steric beam selection",
+      "limitation": "handedness/symmetry/topology coverage not established",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP095",
+      "execution_status": "RUNNING_HPC",
+      "actual_work": "2 capped ML3 ORCA capability/cost pilots",
+      "limitation": "not independent method benchmark or low-cost method validation",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP096",
+      "execution_status": "PLANNED",
+      "actual_work": "not executed",
+      "limitation": "requires upstream scientific evidence",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP097",
+      "execution_status": "PLANNED",
+      "actual_work": "not executed",
+      "limitation": "requires upstream scientific evidence",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP098",
+      "execution_status": "PLANNED",
+      "actual_work": "not executed",
+      "limitation": "requires upstream scientific evidence",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP099",
+      "execution_status": "PLANNED",
+      "actual_work": "not executed",
+      "limitation": "requires upstream scientific evidence",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP100",
+      "execution_status": "PLANNED",
+      "actual_work": "not executed",
+      "limitation": "requires upstream scientific evidence",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP101",
+      "execution_status": "PLANNED",
+      "actual_work": "not executed",
+      "limitation": "requires upstream scientific evidence",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP102",
+      "execution_status": "PLANNED",
+      "actual_work": "not executed",
+      "limitation": "requires upstream scientific evidence",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP103",
+      "execution_status": "PLANNED",
+      "actual_work": "not executed",
+      "limitation": "requires upstream scientific evidence",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP104",
+      "execution_status": "PLANNED",
+      "actual_work": "not executed",
+      "limitation": "requires upstream scientific evidence",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP105",
+      "execution_status": "PLANNED",
+      "actual_work": "not executed",
+      "limitation": "requires upstream scientific evidence",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP106",
+      "execution_status": "PLANNED",
+      "actual_work": "not executed",
+      "limitation": "requires upstream scientific evidence",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP107",
+      "execution_status": "PLANNED",
+      "actual_work": "not executed",
+      "limitation": "requires upstream scientific evidence",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP108",
+      "execution_status": "PARTIAL_CONTROL_ONLY",
+      "actual_work": "four ML1 seed proxy and omissions",
+      "limitation": "not ML2/ML3 ensemble; no physical basin weights",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP109",
+      "execution_status": "PLANNED",
+      "actual_work": "not executed",
+      "limitation": "requires upstream scientific evidence",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP110",
+      "execution_status": "PLANNED",
+      "actual_work": "not executed",
+      "limitation": "requires upstream scientific evidence",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP111",
+      "execution_status": "PLANNED",
+      "actual_work": "not executed",
+      "limitation": "requires upstream scientific evidence",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP112",
+      "execution_status": "PLANNED",
+      "actual_work": "not executed",
+      "limitation": "requires upstream scientific evidence",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP113",
+      "execution_status": "PLANNED",
+      "actual_work": "not executed",
+      "limitation": "requires upstream scientific evidence",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP114",
+      "execution_status": "PLANNED",
+      "actual_work": "not executed",
+      "limitation": "requires upstream scientific evidence",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP115",
+      "execution_status": "PLANNED",
+      "actual_work": "not executed",
+      "limitation": "requires upstream scientific evidence",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP116",
+      "execution_status": "PLANNED",
+      "actual_work": "not executed",
+      "limitation": "requires upstream scientific evidence",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP117",
+      "execution_status": "PLANNED",
+      "actual_work": "not executed",
+      "limitation": "requires upstream scientific evidence",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP118",
+      "execution_status": "PLANNED",
+      "actual_work": "not executed",
+      "limitation": "requires upstream scientific evidence",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP119",
+      "execution_status": "PLANNED",
+      "actual_work": "not executed",
+      "limitation": "requires upstream scientific evidence",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP120",
+      "execution_status": "PLANNED",
+      "actual_work": "not executed",
+      "limitation": "requires upstream scientific evidence",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP121",
+      "execution_status": "PARTIAL",
+      "actual_work": "source reuse audit",
+      "limitation": "no new protected target selection; blind target not acquired",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP122",
+      "execution_status": "PROSPECTIVE_BLOCKED",
+      "actual_work": "hash-only custody explicitly rejected",
+      "limitation": "no real independent access isolation",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP123",
+      "execution_status": "PLANNED",
+      "actual_work": "not executed",
+      "limitation": "requires upstream scientific evidence",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP124",
+      "execution_status": "PLANNED",
+      "actual_work": "not executed",
+      "limitation": "requires upstream scientific evidence",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP125",
+      "execution_status": "PLANNED",
+      "actual_work": "not executed",
+      "limitation": "requires upstream scientific evidence",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP126",
+      "execution_status": "PLANNED",
+      "actual_work": "not executed",
+      "limitation": "requires upstream scientific evidence",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP127",
+      "execution_status": "PLANNED",
+      "actual_work": "not executed",
+      "limitation": "requires upstream scientific evidence",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP128",
+      "execution_status": "PLANNED",
+      "actual_work": "not executed",
+      "limitation": "requires upstream scientific evidence",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP129",
+      "execution_status": "PLANNED",
+      "actual_work": "not executed",
+      "limitation": "requires upstream scientific evidence",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP130",
+      "execution_status": "PLANNED",
+      "actual_work": "not executed",
+      "limitation": "requires upstream scientific evidence",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP131",
+      "execution_status": "PARTIAL",
+      "actual_work": "gauge and rectangle invariants proved algebraically",
+      "limitation": "no novelty verdict",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP132",
+      "execution_status": "PARTIAL",
+      "actual_work": "fixed-reservoir multispecies response identity and numerical checks",
+      "limitation": "no calibrated physical species model",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP133",
+      "execution_status": "PARTIAL",
+      "actual_work": "minimal measurements linked to nonidentifiability",
+      "limitation": "no experiment performed",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP134",
+      "execution_status": "PLANNED",
+      "actual_work": "not executed",
+      "limitation": "requires upstream scientific evidence",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP135",
+      "execution_status": "PLANNED",
+      "actual_work": "not executed",
+      "limitation": "requires upstream scientific evidence",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP136",
+      "execution_status": "PARTIAL",
+      "actual_work": "separate standard algebra and new application candidates",
+      "limitation": "systematic novelty review incomplete",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP137",
+      "execution_status": "PLANNED",
+      "actual_work": "not executed",
+      "limitation": "requires upstream scientific evidence",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP138",
+      "execution_status": "PLANNED",
+      "actual_work": "not executed",
+      "limitation": "requires upstream scientific evidence",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP139",
+      "execution_status": "PLANNED",
+      "actual_work": "not executed",
+      "limitation": "requires upstream scientific evidence",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    },
+    {
+      "id": "WP140",
+      "execution_status": "PLANNED",
+      "actual_work": "not executed",
+      "limitation": "requires upstream scientific evidence",
+      "scientific_acceptance": "NOT_CERTIFIED",
+      "prediction_qualification": "NOT_QUALIFIED"
+    }
+  ]
+}

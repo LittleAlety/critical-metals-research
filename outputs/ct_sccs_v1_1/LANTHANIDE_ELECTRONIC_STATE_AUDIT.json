@@ -1,0 +1,35 @@
+[
+  {
+    "system": "r3_La_LII",
+    "metal": "La",
+    "raw_version": "7.0.0",
+    "all_electron_count_neutral": 364,
+    "ecp_core_electrons": 46,
+    "explicit_electrons_reported": 318,
+    "electron_count_matches": true,
+    "multiplicity": 1,
+    "note": "electron bookkeeping passes; does not validate accuracy or SCF stability"
+  },
+  {
+    "system": "r3_Lu_LI",
+    "metal": "Lu",
+    "raw_version": "7.0.0",
+    "all_electron_count_neutral": 378,
+    "ecp_core_electrons": 28,
+    "explicit_electrons_reported": 350,
+    "electron_count_matches": true,
+    "multiplicity": 1,
+    "note": "electron bookkeeping passes; does not validate accuracy or SCF stability"
+  },
+  {
+    "system": "r3_Lu_LII",
+    "metal": "Lu",
+    "raw_version": "7.0.0",
+    "all_electron_count_neutral": 378,
+    "ecp_core_electrons": 28,
+    "explicit_electrons_reported": 350,
+    "electron_count_matches": true,
+    "multiplicity": 1,
+    "note": "electron bookkeeping passes; does not validate accuracy or SCF stability"
+  }
+]

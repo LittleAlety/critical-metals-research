@@ -21,6 +21,8 @@ SRC_DIR = os.path.join(SRC, "four_state_v8")
 
 sys.path.insert(0, os.path.join(REPO, "src"))
 from ct_sccs import schema as S  # noqa: E402
+from pathlib import Path
+from ct_sccs.identity import read_xyz as read_coordinates, inventory
 
 
 def read_xyz(path):
@@ -46,15 +48,19 @@ def main():
         n, atoms, comment = read_xyz(src)
         from collections import Counter
         elem = Counter(atoms)
+        chemical_inventory = inventory(read_coordinates(Path(src)))
+        if not chemical_inventory["formula_reconciled"] or chemical_inventory["n_ligand"] != 1 or chemical_inventory["n_nitrate_total"] != 3:
+            raise ValueError(f"{st}: historical ML1 identity gate failed")
         dst = os.path.join(STRUCT, f"{st}.xyz")
         shutil.copyfile(src, dst)
-        # composition expectation: C22 H44 N5 O12 + metal (La/Lu) + 3 NO3 -> we
-        # record the actual counts rather than assert an unverified formula.
+        # C22 H44 N5 O12 Ln includes one DGA and THREE nitrates already.
         checks.append({
             "state": st, "present": True, "n_atoms": n,
             "elements": dict(elem), "comment": comment,
             "has_metal": any(k in elem for k in ("La", "Lu")),
-            "n_nitrate_N": elem.get("N", 0),
+            "n_ligand": chemical_inventory["n_ligand"],
+            "n_nitrate_total": chemical_inventory["n_nitrate_total"],
+            "n_water": chemical_inventory["n_water"],
             "charge": 0, "multiplicity": 1,
         })
     same_n = len({c["n_atoms"] for c in checks if c["present"]}) == 1
@@ -63,8 +69,8 @@ def main():
         "four_states": checks,
         "all_present": all(c["present"] for c in checks),
         "same_atom_count": same_n,
-        "stoichiometry": {"shared_n": 3,
-                          "note": "all four states use n=3 per U405-C"},
+        "stoichiometry": {"n_ligand": 1, "n_nitrate_total": 3, "n_water": 0,
+                          "model_scope": "ML1 local-coordination control; not ML3"},
         "geometry_grade": "ASSUMPTION",
         "metrics": {"n_states": len(checks),
                     "all_present": int(all(c["present"] for c in checks)),

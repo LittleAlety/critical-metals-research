@@ -1,0 +1,648 @@
+{
+  "generated_at_utc": "2026-12-26T16:26:19.627198+00:00",
+  "work_packages": {
+    "WP001": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "UNREVIEWED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "requires semantic audit"
+    },
+    "WP002": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "UNREVIEWED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "requires semantic audit"
+    },
+    "WP003": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "UNREVIEWED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "requires semantic audit"
+    },
+    "WP004": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "UNREVIEWED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "requires semantic audit"
+    },
+    "WP005": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "UNREVIEWED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "requires semantic audit"
+    },
+    "WP006": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "UNREVIEWED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "requires semantic audit"
+    },
+    "WP007": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "UNREVIEWED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "requires semantic audit"
+    },
+    "WP008": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "UNREVIEWED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "requires semantic audit"
+    },
+    "WP009": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "UNREVIEWED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "requires semantic audit"
+    },
+    "WP010": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "UNREVIEWED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "requires semantic audit"
+    },
+    "WP011": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "UNREVIEWED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "requires semantic audit"
+    },
+    "WP012": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "UNREVIEWED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "requires semantic audit"
+    },
+    "WP013": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "UNREVIEWED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "requires semantic audit"
+    },
+    "WP014": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "UNREVIEWED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "requires semantic audit"
+    },
+    "WP015": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "UNREVIEWED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "requires semantic audit"
+    },
+    "WP016": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "UNREVIEWED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "requires semantic audit"
+    },
+    "WP017": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "IDENTITY_SCOPE_REOPENED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "ML1 control only"
+    },
+    "WP018": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "UNREVIEWED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "requires semantic audit"
+    },
+    "WP019": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "IDENTITY_SCOPE_REOPENED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "ML1 control only"
+    },
+    "WP020": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "IDENTITY_SCOPE_REOPENED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "ML1 control only"
+    },
+    "WP021": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "UNREVIEWED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "requires semantic audit"
+    },
+    "WP022": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "UNREVIEWED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "requires semantic audit"
+    },
+    "WP023": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "UNREVIEWED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "requires semantic audit"
+    },
+    "WP024": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "IDENTITY_SCOPE_REOPENED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "ML1 control only"
+    },
+    "WP025": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "IDENTITY_SCOPE_REOPENED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "ML1 control only"
+    },
+    "WP026": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "IDENTITY_SCOPE_REOPENED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "ML1 control only"
+    },
+    "WP027": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "IDENTITY_SCOPE_REOPENED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "ML1 control only"
+    },
+    "WP028": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "IDENTITY_SCOPE_REOPENED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "ML1 control only"
+    },
+    "WP029": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "IDENTITY_SCOPE_REOPENED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "ML1 control only"
+    },
+    "WP030": {
+      "execution": "WAITING_HPC",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "IDENTITY_SCOPE_REOPENED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "ML1 control only"
+    },
+    "WP031": {
+      "execution": "NEEDS_REVIEW",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "IDENTITY_SCOPE_REOPENED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "ML1 control only"
+    },
+    "WP032": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "IDENTITY_SCOPE_REOPENED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "ML1 control only"
+    },
+    "WP033": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "IDENTITY_SCOPE_REOPENED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "ML1 control only"
+    },
+    "WP034": {
+      "execution": "NEEDS_REVIEW",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "IDENTITY_SCOPE_REOPENED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "ML1 control only"
+    },
+    "WP035": {
+      "execution": "NEEDS_REVIEW",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "IDENTITY_SCOPE_REOPENED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "ML1 control only"
+    },
+    "WP036": {
+      "execution": "NEEDS_REVIEW",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "IDENTITY_SCOPE_REOPENED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "ML1 control only"
+    },
+    "WP037": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "DEPENDENCY_REVIEW",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "requires semantic audit"
+    },
+    "WP038": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "IDENTITY_SCOPE_REOPENED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "ML1 control only"
+    },
+    "WP039": {
+      "execution": "WAITING_HPC",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "IDENTITY_SCOPE_REOPENED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "ML1 control only"
+    },
+    "WP040": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "IDENTITY_SCOPE_REOPENED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "ML1 control only"
+    },
+    "WP041": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "IDENTITY_SCOPE_REOPENED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "ML1 control only"
+    },
+    "WP042": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "IDENTITY_SCOPE_REOPENED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "ML1 control only"
+    },
+    "WP043": {
+      "execution": "PLANNED",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "IDENTITY_SCOPE_REOPENED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "ML1 control only"
+    },
+    "WP044": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "IDENTITY_SCOPE_REOPENED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "ML1 control only"
+    },
+    "WP045": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "UNREVIEWED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "requires semantic audit"
+    },
+    "WP046": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "UNREVIEWED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "requires semantic audit"
+    },
+    "WP047": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "UNREVIEWED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "requires semantic audit"
+    },
+    "WP048": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "UNREVIEWED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "requires semantic audit"
+    },
+    "WP049": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "DEPENDENCY_REVIEW",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "requires semantic audit"
+    },
+    "WP050": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "DEPENDENCY_REVIEW",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "requires semantic audit"
+    },
+    "WP051": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "UNREVIEWED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "requires semantic audit"
+    },
+    "WP052": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "UNREVIEWED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "requires semantic audit"
+    },
+    "WP053": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "UNREVIEWED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "requires semantic audit"
+    },
+    "WP054": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "UNREVIEWED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "requires semantic audit"
+    },
+    "WP055": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "UNREVIEWED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "requires semantic audit"
+    },
+    "WP056": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "UNREVIEWED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "requires semantic audit"
+    },
+    "WP057": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "PROSPECTIVE_BLOCKED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "requires semantic audit"
+    },
+    "WP058": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "PROSPECTIVE_BLOCKED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "requires semantic audit"
+    },
+    "WP059": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "PROSPECTIVE_BLOCKED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "requires semantic audit"
+    },
+    "WP060": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "PROSPECTIVE_BLOCKED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "requires semantic audit"
+    },
+    "WP061": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "PROSPECTIVE_BLOCKED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "requires semantic audit"
+    },
+    "WP062": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "IDENTITY_SCOPE_REOPENED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "ML1 control only"
+    },
+    "WP063": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "UNREVIEWED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "requires semantic audit"
+    },
+    "WP064": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "UNREVIEWED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "requires semantic audit"
+    },
+    "WP065": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "UNREVIEWED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "requires semantic audit"
+    },
+    "WP066": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "DEPENDENCY_REVIEW",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "requires semantic audit"
+    },
+    "WP067": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "UNREVIEWED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "requires semantic audit"
+    },
+    "WP068": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "DEPENDENCY_REVIEW",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "requires semantic audit"
+    },
+    "WP069": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "DEPENDENCY_REVIEW",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "requires semantic audit"
+    },
+    "WP070": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "DEPENDENCY_REVIEW",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "requires semantic audit"
+    },
+    "WP071": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "UNREVIEWED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "requires semantic audit"
+    },
+    "WP072": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "UNREVIEWED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "requires semantic audit"
+    },
+    "WP073": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "UNREVIEWED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "requires semantic audit"
+    },
+    "WP074": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "IDENTITY_SCOPE_REOPENED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "ML1 control only"
+    },
+    "WP075": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "DEPENDENCY_REVIEW",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "requires semantic audit"
+    },
+    "WP076": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "DEPENDENCY_REVIEW",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "requires semantic audit"
+    },
+    "WP077": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "IDENTITY_SCOPE_REOPENED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "ML1 control only"
+    },
+    "WP078": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "IDENTITY_SCOPE_REOPENED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "ML1 control only"
+    },
+    "WP079": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "IDENTITY_SCOPE_REOPENED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "ML1 control only"
+    },
+    "WP080": {
+      "execution": "EXECUTED_PASS",
+      "artifact_completeness": "INSUFFICIENT",
+      "scientific_evidence": "PARTIAL_ACCEPTED_REOPENED",
+      "prediction_qualification": "NOT_QUALIFIED",
+      "dependency_satisfied_for_production": false,
+      "scope": "ML1 control only"
+    }
+  },
+  "production_gate": "CLOSED: G19 independent method benchmark and G20 ML2/ML3 validation absent",
+  "legacy_evidence_preserved": true,
+  "audit_depth": "artifact and content triage, not full WP acceptance"
+}

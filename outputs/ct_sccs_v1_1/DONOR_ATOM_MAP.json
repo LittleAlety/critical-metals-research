@@ -1,0 +1,39 @@
+{
+  "index_basis": "zero-based input SMILES, not canonical SMILES or XYZ",
+  "ligands": {
+    "LI": [
+      {
+        "index": 11,
+        "element": "O",
+        "type": "carbonyl"
+      },
+      {
+        "index": 13,
+        "element": "O",
+        "type": "ether"
+      },
+      {
+        "index": 16,
+        "element": "O",
+        "type": "carbonyl"
+      }
+    ],
+    "LII": [
+      {
+        "index": 4,
+        "element": "O",
+        "type": "carbonyl"
+      },
+      {
+        "index": 6,
+        "element": "O",
+        "type": "ether"
+      },
+      {
+        "index": 9,
+        "element": "O",
+        "type": "carbonyl"
+      }
+    ]
+  }
+}

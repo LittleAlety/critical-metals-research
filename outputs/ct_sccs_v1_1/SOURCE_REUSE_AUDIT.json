@@ -1,0 +1,34 @@
+{
+  "sources": [
+    {
+      "doi": "10.1021/acscentsci.8b00223",
+      "url": "https://acs.figshare.com/articles/journal_contribution/6515942",
+      "evidence": "La and Yb TEDGA3(NO3)3 computed coordinates from SI; carbonyl/ether core geometry; outer nitrates",
+      "independence": "different ligands and source from historical LI/LII target",
+      "limit": "computed template, not experimental geometric validation; not independent blinded target after reading",
+      "use": "proposal geometry only",
+      "access": "SI full download; sha256 and CC BY-NC 4.0 metadata retained"
+    },
+    {
+      "doi": "10.1039/C4DT01775G",
+      "url": "https://pubs.rsc.org/en/content/articlelanding/2015/dt/c4dt01775g",
+      "evidence": "Eu TODGA 1:3 inner-shell 9 oxygen donor EXAFS evidence",
+      "independence": "different source and ligand; does not use LI/LII selection ratio",
+      "limit": "Eu/TODGA solid salt, not matched La/Lu LI/LII liquid",
+      "use": "coordination motif support; numeric distances not yet extracted",
+      "access": "publisher abstract/search record"
+    },
+    {
+      "doi": "10.1039/D1RA07020G",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8978646/",
+      "evidence": "historical LI/LII identity and varying apparent stoichiometry context",
+      "independence": "NOT independent: historical target source",
+      "limit": "must not qualify methods or new blinded tests",
+      "use": "historical context only",
+      "access": "indexed primary-paper text"
+    }
+  ],
+  "new_blind_target_acquired": false,
+  "target_custody_status": "PROSPECTIVE_BLOCKED",
+  "reason": "no independently isolated custodian or target execution environment exists in this run"
+}

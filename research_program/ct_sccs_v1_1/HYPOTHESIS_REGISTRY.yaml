@@ -1,0 +1,25 @@
+{
+  "hypotheses": [
+    {
+      "id": "H_IDENTITY_ML3_LEGACY",
+      "statement": "historical84 atom complexes contain3 DGA ligands",
+      "verdict": "FALSIFIED_BY_COMPOSITION",
+      "evidence": [
+        "E001",
+        "E002"
+      ]
+    },
+    {
+      "id": "H_MULTILIGAND_MECHANISM",
+      "statement": "ML3 joint ensembles explain LI/LII extraction interaction",
+      "verdict": "NOT_TESTED",
+      "reason": "validated physical ML3 basin/free energy absent"
+    },
+    {
+      "id": "H_INDEPENDENT_P6",
+      "statement": "independent frozen physics model passes original P6 criteria",
+      "verdict": "PROSPECTIVE_BLOCKED",
+      "reason": "no qualified model or isolated target"
+    }
+  ]
+}

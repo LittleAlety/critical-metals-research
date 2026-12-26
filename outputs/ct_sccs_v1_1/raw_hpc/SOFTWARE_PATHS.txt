@@ -1,0 +1,2 @@
+-rwxr-xr-x 1 pengqihang pengqihang 12M Dec  7 17:12 /home/pengqihang/project/soft/orca7/orca
+-rwxr-xr-x 1 pengqihang pengqihang 61M Jul 23  2024 /home/pengqihang/project/soft/xtb/bin/xtb

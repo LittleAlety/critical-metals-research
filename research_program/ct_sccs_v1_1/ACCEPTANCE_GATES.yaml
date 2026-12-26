@@ -1,0 +1,30 @@
+{
+  "legacy_gates": "research_program/ct_sccs_v1/ACCEPTANCE_GATES.yaml (unchanged)",
+  "gates": {
+    "G16": "actual ligand inventory and formula, no nitrate alias",
+    "G17": "input/output/coordinate identity match",
+    "G18": "claim propagation reviewed",
+    "G19": "independent geometry AND energy benchmark; no target-based method choice",
+    "G20": "multiligand geometry validation",
+    "G21": "common chemical potentials/reference states",
+    "G22": "explicit physical basin weights and symmetry",
+    "G23": "complete uncertainty sources",
+    "G24": "independent externally verified access isolation",
+    "G25": "no double counted terms",
+    "G26": "claims match qualified evidence",
+    "G27": "systematic novelty review",
+    "G28": "actual independent reproduction"
+  },
+  "current_numeric_audit_tolerances": {
+    "historical_ddE_reparse_kJ": 1e-05,
+    "integer_formula_atom_count": 0,
+    "bond_scale_sensitivity_grid": [
+      1.1,
+      1.2,
+      1.25
+    ],
+    "geometric_contact_cutoff_A": 3.0,
+    "note": "3A is a descriptive inventory threshold, not validated coordination definition"
+  },
+  "future_production_tolerances": "UNFROZEN: define independently before production, no retrospective acceptance"
+}

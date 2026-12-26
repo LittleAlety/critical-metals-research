@@ -1,0 +1,8 @@
+{
+  "sign_convention": "A=Lu, B=La, I=LI, II=LII",
+  "electronic_five_method_span_kJ": 6.4633467777005675,
+  "min": -5.123712197342118,
+  "max": 1.3396345803584493,
+  "basis_only_span_kJ": 3.4169204154866932,
+  "independent_method_qualification": "NOT_ESTABLISHED; span is sensitivity, not calibrated uncertainty"
+}

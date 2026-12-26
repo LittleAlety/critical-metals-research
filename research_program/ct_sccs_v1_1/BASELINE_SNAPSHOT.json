@@ -1,0 +1,78 @@
+{
+  "checked_at_utc": "2026-12-26T16:26:19.627198+00:00",
+  "head": {
+    "command": [
+      "git",
+      "rev-parse",
+      "HEAD"
+    ],
+    "exit_code": 0,
+    "stdout": "178e01c968e01e015ddc498ebdcb09233a42ebc7",
+    "stderr": ""
+  },
+  "status": {
+    "command": [
+      "git",
+      "status",
+      "--short"
+    ],
+    "exit_code": 0,
+    "stdout": "M research_program/ct_sccs_v1/CURRENT_STATE.json\n M scripts/ct_sccs_v1/build_status.py\n M scripts/ct_sccs_v1/wp017_stoichiometry.py\n M scripts/ct_sccs_v1/wp019_four_state.py\n?? calculations/ct_sccs_v1_1/\n?? data/\n?? outputs/ct_sccs_v1_1/\n?? reports/daily/2026-12-10.md\n?? reports/daily/2026-12-12.md\n?? reports/weekly/2026-W50.md\n?? research_program/ct_sccs_v1_1/\n?? scripts/ct_sccs_v1_1/\n?? src/ct_sccs/identity.py\n?? src/ct_sccs/orca_audit.py\n?? src/ct_sccs/recovery.py\n?? structures/ct_sccs_v1_1/\n?? tests/ct_sccs_v1_1/",
+    "stderr": ""
+  },
+  "branches": {
+    "command": [
+      "git",
+      "branch",
+      "-avv"
+    ],
+    "exit_code": 0,
+    "stdout": "main                                                                     61ff982 docs: critical metals research evidence base (v0.3)\n* research/ct-sccs-v1-1-recovery                                           178e01c calc(ct-sccs): r2 timed out; archive Lu_LI partial geometry; submit r3 job 5236596\n  research/u386-source-conditioned-cpfe-plan-20261209                      61ff982 docs: critical metals research evidence base (v0.3)\n  research/u387-nonlinear-thermodynamic-response                           178e01c calc(ct-sccs): r2 timed out; archive Lu_LI partial geometry; submit r3 job 5236596\n  remotes/origin/HEAD                                                      -> origin/main\n  remotes/origin/main                                                      f21c0d2 revert: remove accidentally default-branch source transcription\n  remotes/origin/pe-data-hypotheses-20261204                               76b0d58 research: integrate unified theory INTEGRATED_THEORY.md\n  remotes/origin/plan-u-v02-finite-loading                                 9c2a9ae PLAN U v0.2: add REPORT.md\n  remotes/origin/research/ct-sccs-v1-longrun                               8a08b5e docs(ct-sccs): refresh handoff for La_LII max-iteration and r3 preparation\n  remotes/origin/research/u32-tetrad-curvature-20261208                    29df795 correct SHA256 manifest to match committed Mowafy2014 artifacts\n  remotes/origin/research/u33-unified-response-20261209                    94a7473 code(u38): add reproducible design-rank audit\n  remotes/origin/research/u38-speciation-thermodynamics-20261209           fc141c7 test(u38): add analytic mixed species model checks\n  remotes/origin/research/u385-source-conditioned-identifiability-20261209 b5e7766 Add U385 guard for common ligand-pair cross-source result\n  remotes/origin/research/u386-source-conditioned-cpfe-plan-20261209       e9fc373 Quantify offset-null departure and contrast margin sensitivity\n  remotes/origin/research/u387-nonlinear-thermodynamic-response            2ed24ea U387: nonlinear thermodynamic response, low-rank emergence, and rare-earth extraction unified theory\n  remotes/origin/research/u387-nonlinear-thermodynamic-response-20261209   d4fd2be U387-C6: derive shared-pool cancellation and test conditional loading correction\n  remotes/origin/research/u388-independent-parameters                      052ccca feat(u405): species database, loading baseline, structure checklist\n  remotes/origin/u040-source-audit-20261206                                1f9d43e chore(PLAN U 2.1): register new planning artifacts in SHA256 manifest\n  remotes/origin/u041-preflight-20261206                                   d592539 docs(U041): record preflight status and provenance\n  remotes/origin/u041-source-reconciliation-20261206                       d592539 docs(U041): record preflight status and provenance",
+    "stderr": ""
+  },
+  "remote_heads": {
+    "command": [
+      "git",
+      "ls-remote",
+      "--heads",
+      "origin"
+    ],
+    "exit_code": 0,
+    "stdout": "f21c0d2c54b5bd557ce4c88670d26fe30ea5bc2b\trefs/heads/main\n76b0d58c0e5743ca5e08fd1c925fce3ca594eb04\trefs/heads/pe-data-hypotheses-20261204\n9c2a9ae823ba0a303a48e5c6b63f1048564ce5a5\trefs/heads/plan-u-v02-finite-loading\n8a08b5e1527c3103df58df4d6597e71c6a944e11\trefs/heads/research/ct-sccs-v1-longrun\n29df795f1738e70895270671cc8db26faeca4569\trefs/heads/research/u32-tetrad-curvature-20261208\n94a74733e4566f925edc6f41a746a7b350149ef1\trefs/heads/research/u33-unified-response-20261209\nfc141c73c71b29451afa3637b41fc2cbac95d271\trefs/heads/research/u38-speciation-thermodynamics-20261209\nb5e7766ab528f0cfe8115ca3068ae5ec10caa510\trefs/heads/research/u385-source-conditioned-identifiability-20261209\ne9fc37382bfea44bd813f5dfc63b66c18d6722c6\trefs/heads/research/u386-source-conditioned-cpfe-plan-20261209\n2ed24eac38fb8f4941ededce930b3da7c4c78a15\trefs/heads/research/u387-nonlinear-thermodynamic-response\nd4fd2bed2f520d5a0c5e7d18a9827a5c57677e5a\trefs/heads/research/u387-nonlinear-thermodynamic-response-20261209\n052ccca661f20687384fcfe7b092f67188ed9ca7\trefs/heads/research/u388-independent-parameters\n1f9d43e29822d65cd78942700bb4ad0da0577948\trefs/heads/u040-source-audit-20261206\nd592539a8b0f017d63f2a05cf0ceeb90189dd588\trefs/heads/u041-preflight-20261206\nd592539a8b0f017d63f2a05cf0ceeb90189dd588\trefs/heads/u041-source-reconciliation-20261206",
+    "stderr": ""
+  },
+  "ancestor_reference_to_head": {
+    "command": [
+      "git",
+      "merge-base",
+      "--is-ancestor",
+      "8a08b5e",
+      "HEAD"
+    ],
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "merge_base_u388": {
+    "command": [
+      "git",
+      "merge-base",
+      "HEAD",
+      "origin/research/u388-independent-parameters"
+    ],
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": ""
+  },
+  "merge_base_remote_same_named_old_branch": {
+    "command": [
+      "git",
+      "merge-base",
+      "HEAD",
+      "origin/research/u387-nonlinear-thermodynamic-response"
+    ],
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": ""
+  }
+}

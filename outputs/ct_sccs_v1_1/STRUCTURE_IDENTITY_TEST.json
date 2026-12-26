@@ -1,0 +1,54 @@
+{
+  "checks": [
+    {
+      "path": "structures/ct_sccs_v1/WP019/La_LI.xyz",
+      "ligand_id": "LI",
+      "canonical_smiles": "CCCCCCCCN(C)C(=O)COCC(=O)N(C)CCCCCCCC",
+      "matches_repository_ligand": true
+    },
+    {
+      "path": "structures/ct_sccs_v1/WP019/La_LI_opt.xyz",
+      "ligand_id": "LI",
+      "canonical_smiles": "CCCCCCCCN(C)C(=O)COCC(=O)N(C)CCCCCCCC",
+      "matches_repository_ligand": true
+    },
+    {
+      "path": "structures/ct_sccs_v1/WP019/La_LII.xyz",
+      "ligand_id": "LII",
+      "canonical_smiles": "CCCCCCCCN(CCCCCCCC)C(=O)COCC(=O)N(C)C",
+      "matches_repository_ligand": true
+    },
+    {
+      "path": "structures/ct_sccs_v1/WP019/La_LII_opt.xyz",
+      "ligand_id": "LII",
+      "canonical_smiles": "CCCCCCCCN(CCCCCCCC)C(=O)COCC(=O)N(C)C",
+      "matches_repository_ligand": true
+    },
+    {
+      "path": "structures/ct_sccs_v1/WP019/Lu_LI.xyz",
+      "ligand_id": "LI",
+      "canonical_smiles": "CCCCCCCCN(C)C(=O)COCC(=O)N(C)CCCCCCCC",
+      "matches_repository_ligand": true
+    },
+    {
+      "path": "structures/ct_sccs_v1/WP019/Lu_LI_opt.xyz",
+      "ligand_id": "LI",
+      "canonical_smiles": "CCCCCCCCN(C)C(=O)COCC(=O)N(C)CCCCCCCC",
+      "matches_repository_ligand": true
+    },
+    {
+      "path": "structures/ct_sccs_v1/WP019/Lu_LII.xyz",
+      "ligand_id": "LII",
+      "canonical_smiles": "CCCCCCCCN(CCCCCCCC)C(=O)COCC(=O)N(C)C",
+      "matches_repository_ligand": true
+    },
+    {
+      "path": "structures/ct_sccs_v1/WP019/Lu_LII_opt.xyz",
+      "ligand_id": "LII",
+      "canonical_smiles": "CCCCCCCCN(CCCCCCCC)C(=O)COCC(=O)N(C)C",
+      "matches_repository_ligand": true
+    }
+  ],
+  "all_match_repository_ligand": true,
+  "scope": "coordinate-inferred bond topology of WP019; no paper-image or stereochemical certification"
+}

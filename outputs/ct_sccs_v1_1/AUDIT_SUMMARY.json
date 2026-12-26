@@ -1,0 +1,79 @@
+{
+  "generated_at_utc": "2026-12-26T16:26:19.627198+00:00",
+  "structure_count": 58,
+  "ligand_count_distribution": {
+    "1": 58
+  },
+  "formula_failures": [],
+  "bond_scale_sensitive": [
+    "calculations/ct_sccs_v1/WP030/seed_20261218_La_LI.xyz",
+    "calculations/ct_sccs_v1/WP030/seed_20261218_Lu_LI.xyz",
+    "calculations/ct_sccs_v1/WP030/seed_20261220_La_LI.xyz",
+    "calculations/ct_sccs_v1/WP030/seed_20261220_Lu_LI.xyz",
+    "structures/ct_sccs_v1/WP019/La_LI.xyz",
+    "structures/ct_sccs_v1/WP019/Lu_LI.xyz",
+    "structures/ct_sccs_v1/WP030/seed_20261217/La_LI.xyz",
+    "structures/ct_sccs_v1/WP030/seed_20261217/Lu_LI.xyz",
+    "structures/ct_sccs_v1/WP030/seed_20261218/La_LI.xyz",
+    "structures/ct_sccs_v1/WP030/seed_20261218/Lu_LI.xyz",
+    "structures/ct_sccs_v1/WP030/seed_20261220/La_LI.xyz",
+    "structures/ct_sccs_v1/WP030/seed_20261220/Lu_LI.xyz"
+  ],
+  "legacy_WP_count": 80,
+  "placeholder_reports": 80,
+  "execution_scientific_conflicts": 8,
+  "raw_output_count": 54,
+  "r3": [
+    {
+      "normal_termination": true,
+      "scf_converged_last_marker": true,
+      "geometry_converged": true,
+      "final_energy_Eh": -2069.051139991379,
+      "n_energy_records": 3,
+      "n_atoms_reported": "84",
+      "n_electrons_reported": "318",
+      "charge_reported": "0",
+      "multiplicity_reported": "1",
+      "final_gibbs_Eh": null,
+      "frequency_count": 0,
+      "scope": "last energy is not necessarily a converged minimum or solution free energy",
+      "path": "F:\\偷偷做点东西\\Critical-Metals-Research-v0.2\\outputs\\ct_sccs_v1_1\\raw_hpc\\r3_La_LII.out",
+      "sha256": "148691b846fabb91e202cce1754c1a808fc043fac3b09cc00c50954b040eaaa7",
+      "audited_at_utc": "2026-12-26T16:26:19.627198+00:00"
+    },
+    {
+      "normal_termination": true,
+      "scf_converged_last_marker": true,
+      "geometry_converged": true,
+      "final_energy_Eh": -3273.971949140919,
+      "n_energy_records": 2,
+      "n_atoms_reported": "84",
+      "n_electrons_reported": "350",
+      "charge_reported": "0",
+      "multiplicity_reported": "1",
+      "final_gibbs_Eh": null,
+      "frequency_count": 0,
+      "scope": "last energy is not necessarily a converged minimum or solution free energy",
+      "path": "F:\\偷偷做点东西\\Critical-Metals-Research-v0.2\\outputs\\ct_sccs_v1_1\\raw_hpc\\r3_Lu_LI.out",
+      "sha256": "04640f75555634fa9e533c016be8eeedfec4407361dd182d48e0935a8cf8eb4d",
+      "audited_at_utc": "2026-12-26T16:26:19.627198+00:00"
+    },
+    {
+      "normal_termination": true,
+      "scf_converged_last_marker": true,
+      "geometry_converged": true,
+      "final_energy_Eh": -3273.978849655137,
+      "n_energy_records": 106,
+      "n_atoms_reported": "84",
+      "n_electrons_reported": "350",
+      "charge_reported": "0",
+      "multiplicity_reported": "1",
+      "final_gibbs_Eh": null,
+      "frequency_count": 0,
+      "scope": "last energy is not necessarily a converged minimum or solution free energy",
+      "path": "F:\\偷偷做点东西\\Critical-Metals-Research-v0.2\\outputs\\ct_sccs_v1_1\\raw_hpc\\r3_Lu_LII.out",
+      "sha256": "237aa0cc85ed846cc983b23002cb5bea6a1be5de26b9714f31c62b4827607aaf",
+      "audited_at_utc": "2026-12-26T16:26:19.627198+00:00"
+    }
+  ]
+}

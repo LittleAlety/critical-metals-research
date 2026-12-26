@@ -1,0 +1,99 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "metal_id",
+    "ligand_id",
+    "n_ligand",
+    "n_nitrate_total",
+    "n_nitrate_inner",
+    "n_water",
+    "coordination_number",
+    "formal_charge",
+    "multiplicity",
+    "phase",
+    "reference_state",
+    "evidence_grade"
+  ],
+  "properties": {
+    "metal_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ligand_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "n_ligand": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "n_nitrate_total": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "n_nitrate_inner": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "n_water": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "coordination_number": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "formal_charge": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "multiplicity": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1
+    },
+    "phase": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "reference_state": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "evidence_grade": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "description": "Null is unknown, never permission to enter production; Ln(III)/neutral DGA charge balance checked by validate_species_v2."
+}

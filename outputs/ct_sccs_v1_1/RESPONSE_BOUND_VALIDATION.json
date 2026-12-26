@@ -1,0 +1,23 @@
+[
+  {
+    "ln_activity": -5.0,
+    "slope": 2.006692850924285,
+    "variance": 0.0066480566707901555,
+    "finite_difference_slope_error": 1.1180389947185176e-11,
+    "slope_within_stoichiometry_hull": true
+  },
+  {
+    "ln_activity": 0.0,
+    "slope": 2.5,
+    "variance": 0.25,
+    "finite_difference_slope_error": 2.753353101070388e-13,
+    "slope_within_stoichiometry_hull": true
+  },
+  {
+    "ln_activity": 5.0,
+    "slope": 2.993307149075716,
+    "variance": 0.0066480566707901555,
+    "finite_difference_slope_error": 2.283417899207052e-11,
+    "slope_within_stoichiometry_hull": true
+  }
+]

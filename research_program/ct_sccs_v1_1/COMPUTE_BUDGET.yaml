@@ -1,0 +1,9 @@
+{
+  "new_pilot_jobs": [
+    5407878,
+    5407879
+  ],
+  "total_max_allocated_core_hours": 4,
+  "new_production_allowed": false,
+  "paid_resource_expansion_allowed": false
+}

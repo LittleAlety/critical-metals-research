@@ -1,0 +1,70 @@
+{
+  "states": {
+    "La_LI": {
+      "normal_termination": true,
+      "scf_converged_last_marker": true,
+      "geometry_converged": false,
+      "final_energy_Eh": -2069.050076135358,
+      "n_energy_records": 1,
+      "n_atoms_reported": "84",
+      "n_electrons_reported": "318",
+      "charge_reported": "0",
+      "multiplicity_reported": "1",
+      "final_gibbs_Eh": "-2068.45409313",
+      "frequency_count": 252,
+      "scope": "last energy is not necessarily a converged minimum or solution free energy",
+      "path": "outputs/ct_sccs_v1_1/raw_hpc/freq_La_LI.out",
+      "sha256": "37c9b2d3733257ea0e1914110797e3f65d14d918a4f74e80ec579f87715d4a41"
+    },
+    "La_LII": {
+      "normal_termination": true,
+      "scf_converged_last_marker": true,
+      "geometry_converged": false,
+      "final_energy_Eh": -2069.056809903822,
+      "n_energy_records": 1,
+      "n_atoms_reported": "84",
+      "n_electrons_reported": "318",
+      "charge_reported": "0",
+      "multiplicity_reported": "1",
+      "final_gibbs_Eh": "-2068.46050020",
+      "frequency_count": 252,
+      "scope": "last energy is not necessarily a converged minimum or solution free energy",
+      "path": "outputs/ct_sccs_v1_1/raw_hpc/freq_La_LII.out",
+      "sha256": "95e37de548b2d4d6e4f3cde7c97cecb82c1a290f16703b79eda89cc0cd108346"
+    },
+    "Lu_LI": {
+      "normal_termination": true,
+      "scf_converged_last_marker": true,
+      "geometry_converged": false,
+      "final_energy_Eh": -3273.976420388093,
+      "n_energy_records": 1,
+      "n_atoms_reported": "84",
+      "n_electrons_reported": "350",
+      "charge_reported": "0",
+      "multiplicity_reported": "1",
+      "final_gibbs_Eh": "-3273.37894217",
+      "frequency_count": 252,
+      "scope": "last energy is not necessarily a converged minimum or solution free energy",
+      "path": "outputs/ct_sccs_v1_1/raw_hpc/freq_Lu_LI.out",
+      "sha256": "b96d59aadad2fd3fdae030fbf2f22ae4f00e373c1141afd4e1e84f7dd50fa975"
+    },
+    "Lu_LII": {
+      "normal_termination": true,
+      "scf_converged_last_marker": true,
+      "geometry_converged": false,
+      "final_energy_Eh": -3273.9825040739,
+      "n_energy_records": 1,
+      "n_atoms_reported": "84",
+      "n_electrons_reported": "350",
+      "charge_reported": "0",
+      "multiplicity_reported": "1",
+      "final_gibbs_Eh": "-3273.38351248",
+      "frequency_count": 252,
+      "scope": "last energy is not necessarily a converged minimum or solution free energy",
+      "path": "outputs/ct_sccs_v1_1/raw_hpc/freq_Lu_LII.out",
+      "sha256": "4083e12a0ff5fedc60eba1c1022e7859ea3541d52ff7f80653e11a2ec2c1fd78"
+    }
+  },
+  "ddG_kJ": -4.822412716775131,
+  "scope": "single-conformer ideal-gas harmonic Gibbs; not liquid extraction Gibbs"
+}

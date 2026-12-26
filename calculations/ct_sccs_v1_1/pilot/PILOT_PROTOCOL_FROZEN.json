@@ -1,0 +1,32 @@
+{
+  "purpose": "resource and SCF capability measurement only; NOT production, NOT method qualification",
+  "method": "PBE/def2-SVP/RIJCOSX/CPCM(toluene), ORCA 7.0.0",
+  "systems": [
+    "La_LI_ML3_outer_v0",
+    "Lu_LI_ML3_outer_v0"
+  ],
+  "cap_per_job": {
+    "cores": 4,
+    "wall_minutes": 30,
+    "maxcore_MB_per_process": 3000,
+    "SCF_max_iterations": 60,
+    "max_allocated_core_hours": 2
+  },
+  "pre_submission_gates": [
+    "226 atoms",
+    "3 covalent DGA components",
+    "3 nitrates",
+    "no unresolved components",
+    "formal charge 0 from LnIII and nitrate",
+    "singlet LaIII/LuIII proposal"
+  ],
+  "interpretation": [
+    "no geometry optimization",
+    "no frequency or Gibbs result",
+    "Lu derived from Yb template; unvalidated",
+    "method not chosen by target agreement",
+    "all completed and failed pilots retained"
+  ],
+  "acceptance": "record elapsed time, MaxRSS/CPUTime, SCF iterations and termination; failure is admissible capability evidence",
+  "production_qualification": false
+}

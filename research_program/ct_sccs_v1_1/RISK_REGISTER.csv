@@ -1,0 +1,7 @@
+risk,evidence,consequence,current_action
+species misidentification,84 atoms contain1 DGA,invalid ML3 mechanism scope,relabel ML1; preserve history
+target-selected method,WP028 benchmark agreement,no independent prediction qualification,close G19 production gate
+missing basins,four seeds sign reversals;10.654kJ leave-one change,no certified direction,retain nonpredictive proxy status
+unvalidated ML2/ML3 geometries,Yb->Lu and incomplete topology coverage,proposals may reorganize/dissociate,only capped SCF pilots
+target access not isolated,no external custody receipt,blind prediction impossible,PROSPECTIVE_BLOCKED
+minor metadata helper terminology,CODE_REVIEW.md,future misuse if wired to production,must rename or verify trusted evidence before use

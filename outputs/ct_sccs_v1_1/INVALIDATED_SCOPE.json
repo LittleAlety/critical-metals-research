@@ -1,0 +1,14 @@
+{
+  "confirmed_error": "84 atoms represent Ln(L)(NO3)3, not Ln(L)3(NO3)3",
+  "withdrawn_scope": [
+    "historical geometries as ML3",
+    "historical ensemble as multiligand cooperativity",
+    "WP028 as independent method qualification"
+  ],
+  "retained_scope": [
+    "ML1 local coordination/method sensitivity control",
+    "raw numerical outputs with qualified physical meaning"
+  ],
+  "historical_data_deleted": false,
+  "physical_predictions_allowed": false
+}

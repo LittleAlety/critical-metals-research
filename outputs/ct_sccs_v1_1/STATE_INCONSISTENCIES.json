@@ -1,0 +1,98 @@
+[
+  {
+    "wp": "WP024",
+    "legacy_execution": "EXECUTED_PASS",
+    "result_status": "NOT_AVAILABLE",
+    "results_present": true,
+    "report_present": true,
+    "placeholder_flag": true,
+    "status_conflict": true,
+    "scientific_evidence": "IDENTITY_SCOPE_REOPENED",
+    "result_sha256": "5993024c7c1de2d22052c52d525a36d67e87c44f7f638d7055f2d399b1da6941",
+    "limitation": "file/content triage; does not certify historical execution or scientific validity"
+  },
+  {
+    "wp": "WP057",
+    "legacy_execution": "EXECUTED_PASS",
+    "result_status": "PROSPECTIVE_BLOCKED",
+    "results_present": true,
+    "report_present": true,
+    "placeholder_flag": true,
+    "status_conflict": true,
+    "scientific_evidence": "PROSPECTIVE_BLOCKED",
+    "result_sha256": "08442db793d46c99f11086732e75c86c9b4f9e4c8de6e69d7069497b8c2ad63d",
+    "limitation": "file/content triage; does not certify historical execution or scientific validity"
+  },
+  {
+    "wp": "WP058",
+    "legacy_execution": "EXECUTED_PASS",
+    "result_status": "PROSPECTIVE_BLOCKED",
+    "results_present": true,
+    "report_present": true,
+    "placeholder_flag": true,
+    "status_conflict": true,
+    "scientific_evidence": "PROSPECTIVE_BLOCKED",
+    "result_sha256": "30fd832df0d7b9126884d744442db3010990ba305cd8ade4ea365dce053f4b3b",
+    "limitation": "file/content triage; does not certify historical execution or scientific validity"
+  },
+  {
+    "wp": "WP059",
+    "legacy_execution": "EXECUTED_PASS",
+    "result_status": "PROSPECTIVE_BLOCKED",
+    "results_present": true,
+    "report_present": true,
+    "placeholder_flag": true,
+    "status_conflict": true,
+    "scientific_evidence": "PROSPECTIVE_BLOCKED",
+    "result_sha256": "da24fe40f5db3dfbfff19f98ffe6b4c24801180ffdc668db554ed9ce8f04f921",
+    "limitation": "file/content triage; does not certify historical execution or scientific validity"
+  },
+  {
+    "wp": "WP060",
+    "legacy_execution": "EXECUTED_PASS",
+    "result_status": "PROSPECTIVE_BLOCKED",
+    "results_present": true,
+    "report_present": true,
+    "placeholder_flag": true,
+    "status_conflict": true,
+    "scientific_evidence": "PROSPECTIVE_BLOCKED",
+    "result_sha256": "eca457f56fb96353cb07b4089df6c8494a4538b8e94773e3b8528588bd2fdd9f",
+    "limitation": "file/content triage; does not certify historical execution or scientific validity"
+  },
+  {
+    "wp": "WP061",
+    "legacy_execution": "EXECUTED_PASS",
+    "result_status": "PROSPECTIVE_BLOCKED",
+    "results_present": true,
+    "report_present": true,
+    "placeholder_flag": true,
+    "status_conflict": true,
+    "scientific_evidence": "PROSPECTIVE_BLOCKED",
+    "result_sha256": "f2c2f0a10a92920aafe5667b12ba665d673f3f2ad2c38155f2e9153a23c71e95",
+    "limitation": "file/content triage; does not certify historical execution or scientific validity"
+  },
+  {
+    "wp": "WP062",
+    "legacy_execution": "EXECUTED_PASS",
+    "result_status": "PROSPECTIVE_BLOCKED",
+    "results_present": true,
+    "report_present": true,
+    "placeholder_flag": true,
+    "status_conflict": true,
+    "scientific_evidence": "IDENTITY_SCOPE_REOPENED",
+    "result_sha256": "2864082c66f592b6a2dd5f04459da3d010e551ed8ab69c682f976dd70a3be9ca",
+    "limitation": "file/content triage; does not certify historical execution or scientific validity"
+  },
+  {
+    "wp": "WP080",
+    "legacy_execution": "EXECUTED_PASS",
+    "result_status": "PARTIAL_ACCEPTED",
+    "results_present": true,
+    "report_present": true,
+    "placeholder_flag": true,
+    "status_conflict": true,
+    "scientific_evidence": "PARTIAL_ACCEPTED_REOPENED",
+    "result_sha256": "1325491f6b113f0d98ac5cfc9d2a4ca19f7f924f3d398e0dc94393c43a71872a",
+    "limitation": "file/content triage; does not certify historical execution or scientific validity"
+  }
+]

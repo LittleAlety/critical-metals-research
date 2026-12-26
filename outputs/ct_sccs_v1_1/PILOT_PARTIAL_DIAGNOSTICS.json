@@ -1,0 +1,37 @@
+[
+  {
+    "snapshot": "outputs/ct_sccs_v1_1/pilot_live/La_LI_ML3_outer_v0.partial.out",
+    "sha256": "fa5515dfe4bd9a44e347209189179550049aeac10c06c4141582ceaeb71d1ec2",
+    "checked_at_utc": "2026-12-26T16:35:36.841509+00:00",
+    "normal_termination": false,
+    "geometry_converged": false,
+    "last_energy_Eh": null,
+    "n_atoms": "226",
+    "electron_count": "746",
+    "SCF_iteration_time_samples_seconds": [
+      88.5,
+      84.6,
+      79.7,
+      75.7,
+      73.4
+    ],
+    "scope": "running single-point capability pilot; partial output; no final result"
+  },
+  {
+    "snapshot": "outputs/ct_sccs_v1_1/pilot_live/Lu_LI_ML3_outer_v0.partial.out",
+    "sha256": "7d009f02959d2820c1814c0cac680e3b038efa106f099030794aaa034d561adc",
+    "checked_at_utc": "2026-12-26T16:35:36.841509+00:00",
+    "normal_termination": false,
+    "geometry_converged": false,
+    "last_energy_Eh": null,
+    "n_atoms": "226",
+    "electron_count": "778",
+    "SCF_iteration_time_samples_seconds": [
+      93.3,
+      92.2,
+      87.9,
+      85.4
+    ],
+    "scope": "running single-point capability pilot; partial output; no final result"
+  }
+]

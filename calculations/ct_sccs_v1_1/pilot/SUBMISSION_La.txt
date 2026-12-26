@@ -1,0 +1,6 @@
+已上传: $HOME/project/jobs/La_20261227-002450.sbatch
+
+作业已提交，JobID = 5407878
+  查看状态: hpc jobs
+  查看输出: hpc logs 5407878
+  取消作业: hpc cancel 5407878

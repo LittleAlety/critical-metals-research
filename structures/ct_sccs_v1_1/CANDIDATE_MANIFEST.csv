@@ -1,0 +1,17 @@
+id,path,n_ligand_expected,n_atoms,n_ligand_detected,n_nitrate_total,formula_reconciled,CN_geometric_3A,n_nitrate_inner_geometric,template_metal,charge,multiplicity_proposed,steric_overlap_score,status,production_ready,sha256
+La_LI_ML2_outer_v0,structures/ct_sccs_v1_1/La_LI_ML2_outer_v0.xyz,2,155,2,3,True,6,0,La,0,1,0.0,PROPOSAL_UNVALIDATED,False,dbed4c5d099687305fa63119d04d60b17b07b8846edc3334c6b19e39ed780111
+La_LI_ML2_outer_v1,structures/ct_sccs_v1_1/La_LI_ML2_outer_v1.xyz,2,155,2,3,True,6,0,La,0,1,0.0,PROPOSAL_UNVALIDATED,False,abb120763fe483518670e285ef417204e6b6ee9371d1181d05d3b4bbe4ff7f40
+La_LI_ML3_outer_v0,structures/ct_sccs_v1_1/La_LI_ML3_outer_v0.xyz,3,226,3,3,True,9,0,La,0,1,0.0,PROPOSAL_UNVALIDATED,False,42e139d261963b5f6a336c71337f2967c967e3c7491900ed7d29cca1c7fb0055
+La_LI_ML3_outer_v1,structures/ct_sccs_v1_1/La_LI_ML3_outer_v1.xyz,3,226,3,3,True,9,0,La,0,1,0.0,PROPOSAL_UNVALIDATED,False,265732af4502baac012e9f9e67e7166c5ec2b38b39a5aebe31553e589b9b5355
+La_LII_ML2_outer_v0,structures/ct_sccs_v1_1/La_LII_ML2_outer_v0.xyz,2,155,2,3,True,6,0,La,0,1,0.0,PROPOSAL_UNVALIDATED,False,63a42d557420b5f856bf358ceddfb5bd422c6eb8f651b4507b49d8a39e2c17ab
+La_LII_ML2_outer_v1,structures/ct_sccs_v1_1/La_LII_ML2_outer_v1.xyz,2,155,2,3,True,6,0,La,0,1,0.0,PROPOSAL_UNVALIDATED,False,e3c16e837221597402fd84d5f616346012324e3b7e6f4c6fc7b676dd38128aa0
+La_LII_ML3_outer_v0,structures/ct_sccs_v1_1/La_LII_ML3_outer_v0.xyz,3,226,3,3,True,9,0,La,0,1,0.0,PROPOSAL_UNVALIDATED,False,d0ff3214707f95c2b1e23d353f9f02ae87c93143e231e41f842986a1cad6cebc
+La_LII_ML3_outer_v1,structures/ct_sccs_v1_1/La_LII_ML3_outer_v1.xyz,3,226,3,3,True,9,0,La,0,1,0.0,PROPOSAL_UNVALIDATED,False,8e0a8c5ea8eebb9644d62645024b6fc673d58b08cf471b5b167d5d06fd0378e3
+Lu_LI_ML2_outer_v0,structures/ct_sccs_v1_1/Lu_LI_ML2_outer_v0.xyz,2,155,2,3,True,6,0,Yb,0,1,0.0,PROPOSAL_UNVALIDATED,False,b3dfc4d15906daadbde5e28457cd50759e628be1e55be85bf3aae81412d06365
+Lu_LI_ML2_outer_v1,structures/ct_sccs_v1_1/Lu_LI_ML2_outer_v1.xyz,2,155,2,3,True,6,0,Yb,0,1,0.0,PROPOSAL_UNVALIDATED,False,69f339a44bcafd05938f9d4468a00c16ed7c9a862360800c5610e7c199914a2d
+Lu_LI_ML3_outer_v0,structures/ct_sccs_v1_1/Lu_LI_ML3_outer_v0.xyz,3,226,3,3,True,9,0,Yb,0,1,0.0,PROPOSAL_UNVALIDATED,False,435c14a128df5457896e224365fd9ac8bfeb192d7bf949bf8c8e5277d0fb33c7
+Lu_LI_ML3_outer_v1,structures/ct_sccs_v1_1/Lu_LI_ML3_outer_v1.xyz,3,226,3,3,True,9,0,Yb,0,1,0.0,PROPOSAL_UNVALIDATED,False,f1d0d19fd28f23d3da51eaccdb12fa96e84aafc3d2392a4bc4a8662f2d40800b
+Lu_LII_ML2_outer_v0,structures/ct_sccs_v1_1/Lu_LII_ML2_outer_v0.xyz,2,155,2,3,True,6,0,Yb,0,1,0.0,PROPOSAL_UNVALIDATED,False,30fb1fc145d55544c70f5030581ceecba490292bb5d19e94c3f7050e1cbb5944
+Lu_LII_ML2_outer_v1,structures/ct_sccs_v1_1/Lu_LII_ML2_outer_v1.xyz,2,155,2,3,True,6,0,Yb,0,1,0.0,PROPOSAL_UNVALIDATED,False,55f658eff5c7d0ae69473c3b31c8091659bfc79ca20d6bc661e120e9716f13fd
+Lu_LII_ML3_outer_v0,structures/ct_sccs_v1_1/Lu_LII_ML3_outer_v0.xyz,3,226,3,3,True,9,0,Yb,0,1,0.0,PROPOSAL_UNVALIDATED,False,137aa15f28d874c633a5eb46fac5df209812fb693f7597792853300764df8b96
+Lu_LII_ML3_outer_v1,structures/ct_sccs_v1_1/Lu_LII_ML3_outer_v1.xyz,3,226,3,3,True,9,0,Yb,0,1,0.0,PROPOSAL_UNVALIDATED,False,a0ccbf4a6167d2da2a579536c12dec59d6961e12c54e93a24c698d60adb72615

@@ -1,0 +1,15 @@
+{
+  "C1_math": "PARTIAL_ALGEBRA_CHECKED",
+  "C2_identity": "ML1_CONFIRMED; ML2_ML3_PROPOSALS_ONLY",
+  "C3_methods": "INDEPENDENT_VALIDATION_NOT_PASSED",
+  "C4_ensemble": "NOT_CONVERGED",
+  "C5_liquid_cycle": "NOT_CLOSED",
+  "C6_independent_physical_parameters": "INSUFFICIENT",
+  "C7_P6": "PROSPECTIVE_BLOCKED",
+  "C8_baselines": "NOT_EVALUATED",
+  "C9_transferability": "NOT_EVALUATED",
+  "C10_novelty": "NOT_ESTABLISHED",
+  "C11_independent_reproduction": "NOT_PERFORMED",
+  "C12_domain": "ML1 control and unvalidated proposal domain explicitly restricted",
+  "project_complete": false
+}

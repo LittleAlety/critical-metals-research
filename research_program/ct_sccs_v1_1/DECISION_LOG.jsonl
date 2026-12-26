@@ -1,0 +1,4 @@
+{"decision": "relabel historical 84 atom models ML1", "evidence": ["E001", "E002"], "historical_outputs_preserved": true}
+{"decision": "reopen independent method qualification", "evidence": "WP028 target agreement rationale; no independent benchmark pass"}
+{"decision": "allow only capped SCF capability pilots", "jobs": [5407878, 5407879], "max_core_hours": 4, "production_unlocked": false}
+{"decision": "retain PROSPECTIVE_BLOCKED", "reason": "no independently verified target access isolation"}

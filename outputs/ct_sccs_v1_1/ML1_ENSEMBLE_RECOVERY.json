@@ -1,0 +1,407 @@
+{
+  "sign_convention": "A=Lu, B=La",
+  "energy_kJ": {
+    "La_LI": {
+      "20261217": -5432290.2289360035,
+      "20261218": -5432293.095078785,
+      "20261219": -5432277.126930287,
+      "20261220": -5432278.7572397385
+    },
+    "La_LII": {
+      "20261217": -5432307.908515278,
+      "20261218": -5432294.283483839,
+      "20261219": -5432295.684320288,
+      "20261220": -5432293.022112842
+    },
+    "Lu_LI": {
+      "20261217": -8595823.911601067,
+      "20261218": -8595827.219976097,
+      "20261219": -8595810.610310925,
+      "20261220": -8595812.17213679
+    },
+    "Lu_LII": {
+      "20261217": -8595839.884155618,
+      "20261218": -8595823.804478208,
+      "20261219": -8595830.334683694,
+      "20261220": -8595830.289434379
+    }
+  },
+  "complete_seeds": [
+    20261217,
+    20261218,
+    20261219,
+    20261220
+  ],
+  "single_seed_ddE_kJ": {
+    "20261217": -1.707024723291397,
+    "20261218": -4.603902943432331,
+    "20261219": 1.1669827681034803,
+    "20261220": 3.8524244874715805
+  },
+  "paired_ddE_proxy_kJ": -1.9766458868980408,
+  "statewise_ddE_proxy_kJ": -1.9766458868980408,
+  "leave_one_state_candidate_out": [
+    {
+      "state": "La_LI",
+      "removed_seed": 20261217,
+      "ddE_proxy_kJ": -2.6521176155656576,
+      "change_kJ": -0.6754717286676168
+    },
+    {
+      "state": "La_LI",
+      "removed_seed": 20261218,
+      "ddE_proxy_kJ": -5.493286717683077,
+      "change_kJ": -3.516640830785036
+    },
+    {
+      "state": "La_LI",
+      "removed_seed": 20261219,
+      "ddE_proxy_kJ": -1.9796427823603153,
+      "change_kJ": -0.0029968954622745514
+    },
+    {
+      "state": "La_LI",
+      "removed_seed": 20261220,
+      "ddE_proxy_kJ": -1.982433957979083,
+      "change_kJ": -0.00578807108104229
+    },
+    {
+      "state": "La_LII",
+      "removed_seed": 20261217,
+      "ddE_proxy_kJ": 8.677383244037628,
+      "change_kJ": 10.654029130935669
+    },
+    {
+      "state": "La_LII",
+      "removed_seed": 20261218,
+      "ddE_proxy_kJ": -1.9665950872004032,
+      "change_kJ": 0.010050799697637558
+    },
+    {
+      "state": "La_LII",
+      "removed_seed": 20261219,
+      "ddE_proxy_kJ": -1.9589330963790417,
+      "change_kJ": 0.0177127905189991
+    },
+    {
+      "state": "La_LII",
+      "removed_seed": 20261220,
+      "ddE_proxy_kJ": -1.9706082567572594,
+      "change_kJ": 0.006037630140781403
+    },
+    {
+      "state": "Lu_LI",
+      "removed_seed": 20261217,
+      "ddE_proxy_kJ": -1.3991326801478863,
+      "change_kJ": 0.5775132067501545
+    },
+    {
+      "state": "Lu_LI",
+      "removed_seed": 20261218,
+      "ddE_proxy_kJ": 1.8848830834031105,
+      "change_kJ": 3.8615289703011513
+    },
+    {
+      "state": "Lu_LI",
+      "removed_seed": 20261219,
+      "ddE_proxy_kJ": -1.974236637353897,
+      "change_kJ": 0.0024092495441436768
+    },
+    {
+      "state": "Lu_LI",
+      "removed_seed": 20261220,
+      "ddE_proxy_kJ": -1.9721201732754707,
+      "change_kJ": 0.004525713622570038
+    },
+    {
+      "state": "Lu_LII",
+      "removed_seed": 20261217,
+      "ddE_proxy_kJ": -9.847977282479405,
+      "change_kJ": -7.871331395581365
+    },
+    {
+      "state": "Lu_LII",
+      "removed_seed": 20261218,
+      "ddE_proxy_kJ": -1.980268420651555,
+      "change_kJ": -0.00362253375351429
+    },
+    {
+      "state": "Lu_LII",
+      "removed_seed": 20261219,
+      "ddE_proxy_kJ": -2.0276016760617495,
+      "change_kJ": -0.05095578916370869
+    },
+    {
+      "state": "Lu_LII",
+      "removed_seed": 20261220,
+      "ddE_proxy_kJ": -2.0266706366091967,
+      "change_kJ": -0.05002474971115589
+    }
+  ],
+  "raw_evidence": {
+    "La_LI_restart": {
+      "normal_termination": true,
+      "scf_converged_last_marker": true,
+      "geometry_converged": true,
+      "final_energy_Eh": -2069.050076126507,
+      "n_energy_records": 25,
+      "n_atoms_reported": "84",
+      "n_electrons_reported": "318",
+      "charge_reported": "0",
+      "multiplicity_reported": "1",
+      "final_gibbs_Eh": null,
+      "frequency_count": 0,
+      "scope": "last energy is not necessarily a converged minimum or solution free energy",
+      "path": "outputs/ct_sccs_v1_1/raw_hpc/La_LI_restart.out",
+      "sha256": "0598d8db7bf11603177a5b737159e7f639833267e245c087fda63d5ee0db2bb2"
+    },
+    "seed_20261218_La_LI": {
+      "normal_termination": true,
+      "scf_converged_last_marker": true,
+      "geometry_converged": true,
+      "final_energy_Eh": -2069.051167782639,
+      "n_energy_records": 93,
+      "n_atoms_reported": "84",
+      "n_electrons_reported": "318",
+      "charge_reported": "0",
+      "multiplicity_reported": "1",
+      "final_gibbs_Eh": null,
+      "frequency_count": 0,
+      "scope": "last energy is not necessarily a converged minimum or solution free energy",
+      "path": "outputs/ct_sccs_v1_1/raw_hpc/seed_20261218_La_LI.out",
+      "sha256": "e599d2b9d737b63b121d4629c0345e1040ba0b84b8f5875995993a7820801cba"
+    },
+    "seed_20261219_La_LI": {
+      "normal_termination": true,
+      "scf_converged_last_marker": true,
+      "geometry_converged": true,
+      "final_energy_Eh": -2069.04508583608,
+      "n_energy_records": 2,
+      "n_atoms_reported": "84",
+      "n_electrons_reported": "318",
+      "charge_reported": "0",
+      "multiplicity_reported": "1",
+      "final_gibbs_Eh": null,
+      "frequency_count": 0,
+      "scope": "last energy is not necessarily a converged minimum or solution free energy",
+      "path": "outputs/ct_sccs_v1_1/raw_hpc/seed_20261219_La_LI.out",
+      "sha256": "74718555a19cb7ea93a76129d4a3a9bb7735a5fbec65282d04681c773480e2fc"
+    },
+    "seed_20261220_La_LI": {
+      "normal_termination": true,
+      "scf_converged_last_marker": true,
+      "geometry_converged": true,
+      "final_energy_Eh": -2069.045706788156,
+      "n_energy_records": 125,
+      "n_atoms_reported": "84",
+      "n_electrons_reported": "318",
+      "charge_reported": "0",
+      "multiplicity_reported": "1",
+      "final_gibbs_Eh": null,
+      "frequency_count": 0,
+      "scope": "last energy is not necessarily a converged minimum or solution free energy",
+      "path": "outputs/ct_sccs_v1_1/raw_hpc/seed_20261220_La_LI.out",
+      "sha256": "db14af10e79f17c40ec99d008e6ee4ad7f539f5235387383a15b9fac44d9674f"
+    },
+    "La_LII": {
+      "normal_termination": true,
+      "scf_converged_last_marker": true,
+      "geometry_converged": true,
+      "final_energy_Eh": -2069.056809922623,
+      "n_energy_records": 50,
+      "n_atoms_reported": "84",
+      "n_electrons_reported": "318",
+      "charge_reported": "0",
+      "multiplicity_reported": "1",
+      "final_gibbs_Eh": null,
+      "frequency_count": 0,
+      "scope": "last energy is not necessarily a converged minimum or solution free energy",
+      "path": "outputs/ct_sccs_v1_1/raw_hpc/La_LII.out",
+      "sha256": "e58deab0cddd02a8a72d245c058957b76d28216ffbb586aab5552ad0f8527e5f"
+    },
+    "seed_20261218_La_LII": {
+      "normal_termination": true,
+      "scf_converged_last_marker": true,
+      "geometry_converged": true,
+      "final_energy_Eh": -2069.051620422219,
+      "n_energy_records": 169,
+      "n_atoms_reported": "84",
+      "n_electrons_reported": "318",
+      "charge_reported": "0",
+      "multiplicity_reported": "1",
+      "final_gibbs_Eh": null,
+      "frequency_count": 0,
+      "scope": "last energy is not necessarily a converged minimum or solution free energy",
+      "path": "outputs/ct_sccs_v1_1/raw_hpc/seed_20261218_La_LII.out",
+      "sha256": "c39863124ac25fa47bd5ff8cb2b6f99e06d30e5678fe57c3c202f028ada58642"
+    },
+    "seed_20261219_La_LII": {
+      "normal_termination": true,
+      "scf_converged_last_marker": true,
+      "geometry_converged": true,
+      "final_energy_Eh": -2069.052153972644,
+      "n_energy_records": 143,
+      "n_atoms_reported": "84",
+      "n_electrons_reported": "318",
+      "charge_reported": "0",
+      "multiplicity_reported": "1",
+      "final_gibbs_Eh": null,
+      "frequency_count": 0,
+      "scope": "last energy is not necessarily a converged minimum or solution free energy",
+      "path": "outputs/ct_sccs_v1_1/raw_hpc/seed_20261219_La_LII.out",
+      "sha256": "30c6e6ce5cd7462d308b788ed7e99237d36d251995649e16e727cb21a0704184"
+    },
+    "r3_La_LII": {
+      "normal_termination": true,
+      "scf_converged_last_marker": true,
+      "geometry_converged": true,
+      "final_energy_Eh": -2069.051139991379,
+      "n_energy_records": 3,
+      "n_atoms_reported": "84",
+      "n_electrons_reported": "318",
+      "charge_reported": "0",
+      "multiplicity_reported": "1",
+      "final_gibbs_Eh": null,
+      "frequency_count": 0,
+      "scope": "last energy is not necessarily a converged minimum or solution free energy",
+      "path": "outputs/ct_sccs_v1_1/raw_hpc/r3_La_LII.out",
+      "sha256": "26d86f8cf6b46aa00f5736f763d15b5ef35f2d2df871b47857c9de44598380e7"
+    },
+    "Lu_LI": {
+      "normal_termination": true,
+      "scf_converged_last_marker": true,
+      "geometry_converged": true,
+      "final_energy_Eh": -3273.97642046672,
+      "n_energy_records": 106,
+      "n_atoms_reported": "84",
+      "n_electrons_reported": "350",
+      "charge_reported": "0",
+      "multiplicity_reported": "1",
+      "final_gibbs_Eh": null,
+      "frequency_count": 0,
+      "scope": "last energy is not necessarily a converged minimum or solution free energy",
+      "path": "outputs/ct_sccs_v1_1/raw_hpc/Lu_LI.out",
+      "sha256": "423f3f1cacf04abdfa9763cf7a0380c7704941ac46d9f375d3b1f16d48760437"
+    },
+    "seed_20261218_Lu_LI": {
+      "normal_termination": true,
+      "scf_converged_last_marker": true,
+      "geometry_converged": true,
+      "final_energy_Eh": -3273.97768056022,
+      "n_energy_records": 121,
+      "n_atoms_reported": "84",
+      "n_electrons_reported": "350",
+      "charge_reported": "0",
+      "multiplicity_reported": "1",
+      "final_gibbs_Eh": null,
+      "frequency_count": 0,
+      "scope": "last energy is not necessarily a converged minimum or solution free energy",
+      "path": "outputs/ct_sccs_v1_1/raw_hpc/seed_20261218_Lu_LI.out",
+      "sha256": "6989b5271420c28ceb6c7a3e11427dd59fd2245df44cdce1ee14b53d2bea1e38"
+    },
+    "seed_20261219_Lu_LI": {
+      "normal_termination": true,
+      "scf_converged_last_marker": true,
+      "geometry_converged": true,
+      "final_energy_Eh": -3273.971354272864,
+      "n_energy_records": 176,
+      "n_atoms_reported": "84",
+      "n_electrons_reported": "350",
+      "charge_reported": "0",
+      "multiplicity_reported": "1",
+      "final_gibbs_Eh": null,
+      "frequency_count": 0,
+      "scope": "last energy is not necessarily a converged minimum or solution free energy",
+      "path": "outputs/ct_sccs_v1_1/raw_hpc/seed_20261219_Lu_LI.out",
+      "sha256": "c925a724649fbc884c6fd347bfaf031a6667b0bfa1452424670f4b7148fb47a7"
+    },
+    "r3_Lu_LI": {
+      "normal_termination": true,
+      "scf_converged_last_marker": true,
+      "geometry_converged": true,
+      "final_energy_Eh": -3273.971949140919,
+      "n_energy_records": 2,
+      "n_atoms_reported": "84",
+      "n_electrons_reported": "350",
+      "charge_reported": "0",
+      "multiplicity_reported": "1",
+      "final_gibbs_Eh": null,
+      "frequency_count": 0,
+      "scope": "last energy is not necessarily a converged minimum or solution free energy",
+      "path": "outputs/ct_sccs_v1_1/raw_hpc/r3_Lu_LI.out",
+      "sha256": "56130837d5787c7606009ac5eabb35ac433265196399803bf5c5573bd0b643f3"
+    },
+    "Lu_LII": {
+      "normal_termination": true,
+      "scf_converged_last_marker": true,
+      "geometry_converged": true,
+      "final_energy_Eh": -3273.982504091456,
+      "n_energy_records": 113,
+      "n_atoms_reported": "84",
+      "n_electrons_reported": "350",
+      "charge_reported": "0",
+      "multiplicity_reported": "1",
+      "final_gibbs_Eh": null,
+      "frequency_count": 0,
+      "scope": "last energy is not necessarily a converged minimum or solution free energy",
+      "path": "outputs/ct_sccs_v1_1/raw_hpc/Lu_LII.out",
+      "sha256": "1fec1c7c6bfb925d96ac5a6454cd39f49941a29f005cce4507c43d823869aa2b"
+    },
+    "seed_20261218_Lu_LII": {
+      "normal_termination": true,
+      "scf_converged_last_marker": true,
+      "geometry_converged": true,
+      "final_energy_Eh": -3273.976379665778,
+      "n_energy_records": 98,
+      "n_atoms_reported": "84",
+      "n_electrons_reported": "350",
+      "charge_reported": "0",
+      "multiplicity_reported": "1",
+      "final_gibbs_Eh": null,
+      "frequency_count": 0,
+      "scope": "last energy is not necessarily a converged minimum or solution free energy",
+      "path": "outputs/ct_sccs_v1_1/raw_hpc/seed_20261218_Lu_LII.out",
+      "sha256": "ad497dc12a7b5e59e6e498dc7c602264cf8c13326f610d86f9e6a6566168d5fe"
+    },
+    "seed_20261219_Lu_LII": {
+      "normal_termination": true,
+      "scf_converged_last_marker": true,
+      "geometry_converged": true,
+      "final_energy_Eh": -3273.978866889691,
+      "n_energy_records": 180,
+      "n_atoms_reported": "84",
+      "n_electrons_reported": "350",
+      "charge_reported": "0",
+      "multiplicity_reported": "1",
+      "final_gibbs_Eh": null,
+      "frequency_count": 0,
+      "scope": "last energy is not necessarily a converged minimum or solution free energy",
+      "path": "outputs/ct_sccs_v1_1/raw_hpc/seed_20261219_Lu_LII.out",
+      "sha256": "4d1daac27898aa928fe1b09817983e55cfe4297f44d4e7fd5ec786d05d03c1b6"
+    },
+    "r3_Lu_LII": {
+      "normal_termination": true,
+      "scf_converged_last_marker": true,
+      "geometry_converged": true,
+      "final_energy_Eh": -3273.978849655137,
+      "n_energy_records": 106,
+      "n_atoms_reported": "84",
+      "n_electrons_reported": "350",
+      "charge_reported": "0",
+      "multiplicity_reported": "1",
+      "final_gibbs_Eh": null,
+      "frequency_count": 0,
+      "scope": "last energy is not necessarily a converged minimum or solution free energy",
+      "path": "outputs/ct_sccs_v1_1/raw_hpc/r3_Lu_LII.out",
+      "sha256": "f78145e74e02449714c833ba6bf239d244d5bfb7e23ca032a8274776644da698"
+    }
+  },
+  "status": "NOT_CONVERGED_NOT_PREDICTIVE",
+  "limitations": [
+    "electronic energy only",
+    "no independently measured basin weights",
+    "symmetry duplicate basins not resolved",
+    "no thermal/solvation corrections",
+    "old outputs may contain overwritten restart lineage; provenance is current recovered file hash"
+  ]
+}
